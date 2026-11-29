@@ -15,6 +15,16 @@
       "description": null
     },
     {
+      "headline": "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSDdfTVdoNVRMd3liZlNQV2pHZmIyWHJ2MG9Mc3dqd3ZMNVhqRHMtbUtfR293ODg0T0ZuMDBXTlp0VThVODlNVHV2X3NLYVAxMXJCalRvY0plbDB4UHV1SUE5M0t2ZE82QVZDY1M4cUFZSF9YR3JlWFJTVEl3LXJJMW1WdmdCbExSaWRHd3FLTFBLSXRYOFR4eUVvREo2MmppOXNIX0pR?oc=5",
+      "pub_date": 1795950656.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/sharplink-ceo-expects-ethereum-bitcoin-111056341.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/dab988e95a29260d01b09bf524c6e6bda87a9225162f33dfcb9945905305c7e8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F914eeedc069e6b321c793d0d8a577014.jpg",
+      "description": "SharpLink CEO called institutions building on crypto networks \"very bullish for Ethereum and other blockchains.\""
+    },
+    {
       "headline": "Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know",
       "source": "CoinDesk",
       "source_url": "https://www.coindesk.com",
@@ -23,6 +33,16 @@
       "article_url": "https://www.coindesk.com/tech/2026/11/27/ethereum-s-much-awaited-glamsterdam-upgrade-cleared-for-december-test-here-s-what-to-know",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Staking Ethereum ETFs can earn investors extra income but getting out could come at a hidden cost",
+      "source": "CryptoSlate",
+      "source_url": "https://cryptoslate.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUk1qckNoekhJTXliU2VNenFrMzVSM0JGdzFTczVreDNQY3lUSDlGdFNvekFEbGNZNDRQZWFUdmtsUTk4cEV0N2ZvMTBQMTdfU3FpelpXcUNaaE0wZGc3My0zckxQRTFTdzMxOEJfei1zU3JQS2w5dncwMFF4bGV0NzNCRQ?oc=5",
+      "pub_date": 1795941014.0,
+      "article_url": "https://cryptoslate.com/grayscale-ethereum-etf-cash-redemptions-staked-ether/",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/11/01-cash-now-ether-later.webp",
+      "description": "Grayscale's Ethereum ETF has a cash-first redemption arrangement. See how its terms compare with BlackRock and Morgan Stanley financing."
     },
     {
       "headline": "Ethereum leads way as large cryptocurrencies fall",
@@ -35,14 +55,14 @@
       "description": null
     },
     {
-      "headline": "Bullish expands equity tokenization services to Aptos and Ethereum",
-      "source": "Crypto Briefing",
-      "source_url": "https://cryptobriefing.com",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oZWU1R2lDVVc2eVJvYldhdGpoYWx1XzNxdnU3cDAweFdXRzZ0RUJiLVpMSi1BQTNwSnA1QjUyNHRjVVdvdGtfYlBWZ2gzcW5odjd2TVpPN3VVal9RQklwaXF6LVRfX2p1aEJYZktsM0ZBUVN3Vnl3Rkpn?oc=5",
-      "pub_date": 1795831542.0,
-      "article_url": "https://cryptobriefing.com/bullish-equity-tokenization-aptos-ethereum/",
-      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/27210535/library-bullish-expands-equity-tokenization-services-to-aptos-an-800x450.jpg",
-      "description": "Bullish names Solana, Aptos and Ethereum as initial networks for issuer-sponsored tokenized shares, with Equiniti keeping official records."
+      "headline": "Ethereum (ETH-USD) Plans Major Security Upgrade by 2029 to Defend Against Quantum and AI Attacks",
+      "source": "TipRanks",
+      "source_url": "https://www.tipranks.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQXo5dmJaQkVOM2JvRW1mc2JoeXB5T0lHRk5IajRVVndGT3hMN0RhT1hmRTZIeEFvYVVUTmRKc1dENXZ5OTF6VUpUcFJEVFA4eGpQcmM4VWprQzBxVkF1X2tCVVlDQVJrT01IbTNBMUNWU1loWjJTNS1VaUhRWUJXa0ljMW5oTV9mQ2Y5WG9VVjZjRXFkenpwcFZ5WW9GZjI5dWR4Wk1qdFotTEFtWmppdmpXb0k2eXpmcld3Z0hRWWozUQ?oc=5",
+      "pub_date": 1795954891.0,
+      "article_url": "https://www.tipranks.com/news/ethereum-eth-usd-plans-major-security-upgrade-by-2029-to-defend-against-quantum-and-ai-attacks",
+      "image": null,
+      "description": null
     },
     {
       "headline": "Bitcoin, Ethereum, XRP, Dogecoin Steady on Thanksgiving: Top Analyst Says BTC Rebound to $100,000 Will Re",
@@ -55,56 +75,36 @@
       "description": null
     },
     {
-      "headline": "Vitalik Buterin warns against rushing Ethereum gas change that could break some contracts",
-      "source": "CryptoSlate",
-      "source_url": "https://cryptoslate.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSms4a1c5NUc4Q3VzSF90T0lRenJMNzI3TUxHTVgxVG5NUTZHanFEemtQVWRPaVVYYm54aFZDMnVVUmNUUUJDWHRoMWtERHJ4aHJ6WGtXUDVwdlAzaFI5TWZ6X0pxbHJjeF93RlFzNmVLd2gzZWdlMmw5cUJMR3FyVEwzRVg0RWdaOWtoc3lIampRR2d1REp4Tm5aYmNoNWNsWUQ3VUlMVDc2ZlRHZEZ6b0RTdm0?oc=5",
-      "pub_date": 1795863635.0,
-      "article_url": "https://cryptoslate.com/vitalik-buterin-warns-against-rushing-ethereum-gas-change-that-could-break-some-contracts/",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/11/glamsterdam-01-meter-bypass.jpg",
-      "description": "Vitalik Buterin warned that Glamsterdam\u2019s gas changes could break some Ethereum smart contracts. Developers are targeting Dec. 15 for the Hoodi test."
+      "headline": "How Much Ethereum Does Trump\u2019s World Liberty Hold After Its $19 Million Loss?",
+      "source": "24/7 Wall St.",
+      "source_url": "https://247wallst.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOUNNeUFXMDdQbXVMSTNTVGFfQi1SYlZwSm1pdmM3WVpWcGFLUHY1VVluYUIwUFVUdlBzYUhIcXdLaHJFNDhuR1hBS1Jrc1R1S1NNZWdVc1BnY1NKOTRoenpfOEVmMFVhYWVBQ2IyZWVtM253YU5sUU84MDhrX2pKVno4Uldta0V3d0xnMlpSMDZHN1g1RURGZl9sNU9zdFBLcV83MDBZTlllWmJISUtxcEtrdmhxaVVNWUp2eDZlc1dVcXBvcmZESDhFX3lYdw?oc=5",
+      "pub_date": 1795874580.0,
+      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/11/28/how-much-ethereum-does-trumps-world-liberty-hold-after-its-19-million-loss/",
+      "image": "https://247wallst.com/wp-content/uploads/2018/07/imageforentry1004.jpg",
+      "description": "World Liberty's Ethereum reserve wallet sold at a $19 million loss. Here's what's left and whether another sale could move Ethereum."
     },
     {
-      "headline": "Trump Crypto News: World Liberty Financial Sells $20 Million in Ethereum Assets, Data Shows",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaHZDTmNYbFJBNUNRdklVejQxWk9HQWZDRDhyM2RGaTFwb2daRVJMMzR5V3JzNWt4VGU0ZnpYbnRIWXJsUnNjcXZaX21kQUIxd001N1Fuc19wQTFPUS15YjB6dk5NOGhleTdVOG43MG9PYU9PTWdEV0pVZ1lKb2o1WlFCNU0wb1RBMDh0MW5wc19HZ2xFSkplaThLUGp3azg4Q0ZYQWMwUnZSWnBTVlNYNzR1ZW9DMDhDMXZ2TjVqYlFkSV9JaDN1c1I4VDJ3b0w5ajRDU0piNzU4d3dqRkZF?oc=5",
-      "pub_date": 1795849140.0,
-      "article_url": "https://www.tradingview.com/news/newsbtc:2b39263e1094b:0-trump-crypto-news-world-liberty-financial-sells-20-million-in-ethereum-assets-data-shows/",
-      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "description": "Key takeawaysTrump-backed crypto project World Liberty Financial has reportedly reduced its Ethereum exposure by approximately $20 million, converting two large holdings into dollar-pegged stablecoins during the latest cryptocurrency market downturn.Blockchain monitoring platform Lookonchain report\u2026"
+      "headline": "PQAI #1: One hash to rule them all \u2014 Keccak-256 for Ethereum's post-quantum, post-AI era",
+      "source": "ethereum.org",
+      "source_url": "https://blog.ethereum.org",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZVGsxYXo3dm5uRG5xQktOcmNmak5pby1OU01WVm9reXZob09RQXhTdjBvTWpDWU1SenN4T1VlV2c0bmdkNFZUNEpsUnNLWjNiWXdVOXdB?oc=5",
+      "pub_date": 1795556349.0,
+      "article_url": "https://blog.ethereum.org/2026/11/24/pqai-1",
+      "image": "https://blog.ethereum.org/images/eth-org.jpeg",
+      "description": "We recommend Keccak-256 as the hash function for Ethereum's hash-based cryptography."
     },
     {
-      "headline": "Not A Bitcoin Believer? Bitmine Sells Ethereum At ~0.84X NAV (NYSE:BMNR)",
-      "source": "Seeking Alpha",
-      "source_url": "https://seekingalpha.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZDRZNHRJU2djY3dLVm1TYjdrZEtDZ0k1YkRhd1NQUDlwWGFWNjRFWFNGalMxeXRwUl9ZR0toc2FuUC1TTVZkNFRYbTNLbkJ0ci1LbWkyRFU5b3BWR3JQcXBBSlcxYktpYzBwdFRQM1hEYmxSSThwRnVKYkp3RWx0emVESzdEbVVOYTlvRzJvTlR2UDU4YTAtZ2swVzVUQ0l1?oc=5",
-      "pub_date": 1795694400.0,
-      "article_url": "https://seekingalpha.com/article/4972194-not-a-bitcoin-believer-bitmine-sells-ethereum-at-0-84x-nav",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/908436480/image_908436480.jpg?io=getty-c-og",
-      "description": "Analyst rates Bitmine a Buy: shares could reach ~$21 in the base case or ~$42 in the bull case, as it trades below NAV and 86% of ETH is staked."
-    },
-    {
-      "headline": "Ethereum\u2019s Staking Bet Takes a $25.8 Million Hit as ETH Slides",
-      "source": "TipRanks",
-      "source_url": "https://www.tipranks.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNkhMQUdTSTQxd3FiX2NpS0daRnJyazBwZkRJU3B1Vk9vblcwRU9PUVFRTTh3TDI1cThUZklCUFhTcWNTX01oZ3NrSDVBWjZaaUh5QWpUT1RIeFBrVTQ4V2RFcHpOOFJXMzRjVnhGUTRyUjRFYklpbktzdHhNVnpPalhlWlB1VUxfVzdxRjF0UFFfcFg3S2I4dEZRZGZOdmV3OWZvUmxDODhVUzA?oc=5",
-      "pub_date": 1795860294.0,
-      "article_url": "https://www.tipranks.com/news/cryptocurrencies/ethereums-staking-bet-takes-a-25-8-million-hit-as-eth-slides",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Crypto Market Today, Nov. 25: Bitcoin, Ethereum, and Solana as Short Liquidations Fuel Fragile Rebound",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcUJPRkhPQ09wcEFCcjEwTTkyV05Rcmk4aV9uZF9HcFpORjRXQzhJQm51ckk3T1NBYlNneE9xeC1aTTdiX1JwTkhSRTU3Smt2ZDhmVWRZTkxHRUxDWUwtV2dNNmxHckhqLXVVeXNwUGNhdHYxNnRKNTF2UmcxdzNqa1dJa3BoTG5rcW5XV1BrOHJ3YTBYN3c?oc=5",
-      "pub_date": 1795645579.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-nov-25-222619217.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/0957894453443142c714f824551f9d75536510725169531a741d04bf7232b509/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fbaf22de5907b2fa57bad4047676595bb.jpg",
-      "description": "Cryptocurrencies edged higher as short covering provided temporary relief, but major ETF withdrawals raise questions about whether the rebound can last."
+      "headline": "Crypto foundation demanded employees endorse suicide pledge, then fired leaders who objected, Colorado lawsuit alleges",
+      "source": "The Denver Post",
+      "source_url": "https://www.denverpost.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa2dvSTJleHFjZ21zb01tM3d1WHY5cFZBNUlFc3YxclJadjJqSzMxM1Y3Sl85X2E3ekxTc2dBOFdYbGxMLVBqU2lyalRJSktiR2ZaRUZlSmtnWkxtYXBtMDE4S19hNVZqTkVxUlJqR3NVLUdaRkE4Y3poM1oyVDJGcGN2RHdfbE5TTjFBVC1EdmdENWs2Wm4yWg?oc=5",
+      "pub_date": 1793952000.0,
+      "article_url": "https://www.denverpost.com/2026/11/06/ethereum-suicide-pledge-lawsuit-mandate-boulder-crypto/",
+      "image": "https://www.denverpost.com/wp-content/uploads/2026/11/TDP-Z-GettyImages-1243256258.jpg?w=5093&h=3395",
+      "description": "On a Friday in March, employees at an international technology foundation received a 38-page document outlining leadership\u2019s vision for the foundation for the next 1,000 years."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-11-29T09:55:11.536902+00:00"
+  "fetched_at": "2026-11-29T18:33:03.860046+00:00"
 }
