@@ -5,6 +5,16 @@
   "search_query": "robotics",
   "articles": [
     {
+      "headline": "Humanoid robots are coming\u2014sooner than you think",
+      "source": "The Economist",
+      "source_url": "https://www.economist.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTVcwd25vNlVhVThFSlJUVHRacFpnZzgtbElYaExPOGt4cHA3SEFCWE9XcmZMVUJCWDNhNi0ycDdOWTV5ajU4N0J3akZzTGVqR3NDZmQyQ1h5UGptRnItcGxWOXdNQ3o2eHEzRzVBc2QxREdPV3Yxclc3Qkt0MXVEc1MyUk9GSzY2U25GSU0xcmhuZy1XWEx2Znpn?oc=5",
+      "pub_date": 1795690118.0,
+      "article_url": "https://www.economist.com/briefing/2026/11/26/humanoid-robots-are-coming-sooner-than-you-think",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
       "source": "CNBC",
       "source_url": "https://www.cnbc.com",
@@ -13,6 +23,56 @@
       "article_url": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
       "image": "https://image.cnbcfm.com/api/v1/image/108559771-1795666498962-gettyimages-2306353593-CHINA_XPENG.jpeg?v=1795666528&w=1920&h=1080",
       "description": "Xpeng Co-President Brian Gu shared his humanoid robot predictions with CNBC in an interview Thursday."
+    },
+    {
+      "headline": "Samsung Electronics gears up for debut of its first humanoid robot",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUJwYm81by1zNHIzak9HcVdjQ2cxLUloZXRPd1NmZFZvTXcySHhhbmpzaUYtdFlmelo2Q2JMWDNUajNudTNmcC0tZnM3d1FzemJacU9EdjRhTzRVVnEzVUlXeXZTZDhfdTZkUkx0Yk14a1ROcXpneFpfY3VOZW13em9YU3JKejYxallOTDVqeFhfVFIxWWNDM08tYUVnbzdyMUZHaTJ0UVhlNGFGLXowcnZZTVY?oc=5",
+      "pub_date": 1795923060.0,
+      "article_url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Why Goldman Sachs rates Unitree a sell and thinks shares could fall 48%",
+      "source": "South China Morning Post",
+      "source_url": "https://www.scmp.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ3I5SlFuRUYzOVBZV05BajZadDgxMXJaZ2dsZnhTdGw5T09jNjJfV3hlRm02NXNrcDM1b3FHV3h4ZXFBMm5FeGZzR1AyYWxGOEtwbTA2UTdhN1JLcGZQV2FzUksxVjlNU3VtdUVhQkI2aWppZW50SFhkWWZfSmZ3bDdpRW1BdU9aYWwxck5iZEszcDhXMDBvTGtaN1RDcUlHbmcwSjhKQzZtbTkxVGVteHZ6YkFOY0FtYW95S3FpYjFGZ9IBwgFBVV95cUxQcWdpanFoVFN2OHRWaTBqRjdvNUFFUFdha0tLajhrYWlORlRIRzd4cWhSNGVqbDJGMEhsYmEwM3lSV0FRbmFKaFpRQmEtUUpaQ1ZiVTBrU1dMRkRSRldpNEkxRXMwcGVVRnJ2Y1YtNmlzTTIwYXdhRF9nb3lPMTI1OThMS3pPZmFxS1ZkYWFyS0dOTkVVR3Y1bklGVUEwN201NWtIRVBDOFNDb09YT2x4cExabjZ4X0xCRmtFSk8wOWV1Zw?oc=5",
+      "pub_date": 1795788958.0,
+      "article_url": "https://www.scmp.com/tech/big-tech/article/3376095/why-goldman-sachs-gives-unitree-robotics-sell-rating-and-sees-48-downside",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "From Cassette Tapes to Humanoids: TDK Chases Demand for Sensors in Data Centers, Robots",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVUx0VnQtMktySjRnREJFSjhwSjl0Mk9kNXVFQ1FqV1hwZmM5WUJwdmNITDZpaHU1WER2akJ3b1FWbVRtSnpqQTU0MGRpQWNYMTl0aW54YlpQdl9NcVEzR19Fc1cxLXlQamJ6VFBzNVY2Mnozd29JRDQwX1pna25XREFMa25YSHNyTHNVVjlBZk5IcUd3LUo4dnRRWlVIcXNnOEpONzc3dlBzdlBSTWZGcA?oc=5",
+      "pub_date": 1795726800.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-11-26/tdk-bets-on-ai-data-centers-and-robots-to-fuel-sensor-growth",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Volvo Is Bringing Humanoid Robots Into Its Factories. Here's When They'll Start Working",
+      "source": "InsideEVs",
+      "source_url": "https://insideevs.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTU05aENBbHI3RTBRVFl6QWFILV9Vdzk1UWc0SHRoLXFrR3lybVhsdzZCbXZwaWhkZ29TcFJLTkxUSERBMWREYXpYQlhLZkV6OHlEbm9MMjRFMjdFY2paSFltN2ZBSW80Y3hhTnFMZVlDUWFjbm1jN3ZpZG1PRmJJQTM1ajE?oc=5",
+      "pub_date": 1795681980.0,
+      "article_url": "https://insideevs.com/news/816850/volvo-cars-humanoid-robots-training-factory/",
+      "image": "https://cdn.motor1.com/images/mgl/0epk9j/s1/volvo-cars-is-training-aeon-humanoid-robots-for-future-work-in-factories.jpg",
+      "description": "The first Aeon units are already being trained at Volvo\u2019s factory in Ghent, Belgium. The next step is giving them real work."
+    },
+    {
+      "headline": "Video: AGIBOT shows multiple X2 humanoid robots dancing as one team",
+      "source": "Interesting Engineering",
+      "source_url": "https://interestingengineering.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRzFSdFhyRGFqbGNXNDlkRUZBWUd6aUh2LTBmd2pMMnRHMWZTVEtuckhuekdfeDFjNjBRQjgtNFY1U0JWczAtd1RERU1qVFEwZEtRVzJYSzNkX0FjREZBdGwtN1E4bVFSc1oxRWx2a25RbGhJcHdSMHduTW1uaG5VMXYzSnJDRzQ?oc=5",
+      "pub_date": 1795685400.0,
+      "article_url": "https://interestingengineering.com/ai-robotics/agibot-x2-humanoids-dance-as-team",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Untitled-Design-2-13.jpg",
+      "description": "AGIBOT's X2 humanoids use swarm intelligence and perception to coordinate dance routines, avoid obstacles, and reposition autonomously."
     },
     {
       "headline": "Robots will have a staggering economic impact",
@@ -25,6 +85,16 @@
       "description": null
     },
     {
+      "headline": "Xpeng humanoid robot makes 'ominous' public debut \u2014 as co-president says it will hit homes in 'one to two years'",
+      "source": "TechRadar",
+      "source_url": "https://www.techradar.com",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMTFsY1lkMmRSbnJsRUVNRmhNQWV4VHpLXzFsMGswM3ltVlB1Y25yYk14dDFCM09aY3ZIOXZTb2xsQ1REcmpHWTNCenpLcUs5M3NkSWxUVlJDejFtZ2tlUElmQnlSb3ZOUGJHdXZvUl9ZcUpMSHA5SmkzQmF6OHNlMXRUYjYyYjFIbWJaUHRRMjlDUTAxSmpaYW5rU2NBREpocXBCVzVQa245TldjRThBamJlV2llM3FjTVMwc1RISVlPWjZDS3pMVXk0dEYwWUREUDR3M0lsR3ZtMTJXcVVnUGhwNHFMXzhDRHo0dzg3V29OWGphQUpzR0lCYVJaUQ?oc=5",
+      "pub_date": 1795795583.0,
+      "article_url": "https://www.techradar.com/science/robotics/xpengs-human-like-robot-will-hit-homes-in-one-to-two-years-iron-humanoid-combines-1-500-touch-sensors-with-solid-state-battery",
+      "image": "https://cdn.mos.cms.futurecdn.net/bi4wMKSAqqJHtgag7MpsC3-1920-80.jpg",
+      "description": "Xpeng says its robots could be doing household chores in a few years at most, as latest generation of humanoid is revealed."
+    },
+    {
       "headline": "Nanoscale \u2018Robots\u2019 Deliver Lifesaving Treatments to the Brain \u2013Then Biodegrade Afterward",
       "source": "Good News Network",
       "source_url": "https://www.goodnewsnetwork.org",
@@ -33,78 +103,8 @@
       "article_url": "https://www.goodnewsnetwork.org/nanoscale-robots-deliver-lifesaving-treatments-to-brain/",
       "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/tiny-robot-for-brain-medicine-by-Wei-Gao-lab-Caltech-SWNS.jpeg",
       "description": "Tiny \u201crobots\u201d that can deliver lifesaving treatments to the brain have been developed by CalTech scientists."
-    },
-    {
-      "headline": "How an army of rolling robots acts as Santa\u2019s little helpers in Los Angeles",
-      "source": "Los Angeles Times",
-      "source_url": "https://www.latimes.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcDdFWkVSWXNZcTJPNTYxbTJ3LTlHUjFGdG5vTWJ4cTNVMy1NQ2pOY25UTnNfQ2hPbTRzUGpvcnlIYURyQ0lkSlBOeXJIejFJX2hWRnR6bkx6ZVRBWFNoTi0yR1FNSXREdm0zaGE0dXlqY3VtS3pUMzBCMXlFOVdJOThna0pNWTNjQ0hrMA?oc=5",
-      "pub_date": 1795879080.0,
-      "article_url": "https://www.latimes.com/business/story/2026-11-28/puma-autonomous-robots-los-angeles",
-      "image": "https://ca-times.brightspotcdn.com/dims4/default/ebe5f40/2147483647/strip/true/crop/4788x2514+0+339/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F98%2F40%2F88a1148548848a036f51216cb805%2F1577027-fi-autonomous-retail-robots-puma-0091-rb.jpg",
-      "description": "Autonomous robots in Los Angeles are organizing millions of items for the sportswear maker Puma ahead of the holiday season."
-    },
-    {
-      "headline": "Last-Mile Challenges For Enterprise Robotics",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRFF0QWVuT25xaTRfSDd2UDhCUG9ySFRGdFdBUmdtZzViMHlaaGRBV2VOVl9weWVDRno2cnNBdGlHZjA5M2w3QzN4dFdGdzdJNXFQUVg5LVBaSDlmQTZEQjdmLXFPUW5NbWt0ZDVxNmhYekxlTzZoZ2VTTWpMY2lEOEh3Y2V4Q2JOeFRDOVBXQWZvaEoxQVU3TkZCQUY?oc=5",
-      "pub_date": 1795907498.0,
-      "article_url": "https://www.forbes.com/sites/johnwerner/2026/11/28/last-mile-challenges-for-enterprise-robotics/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Warren G. Harding robotics team hosts craft show fundraiser",
-      "source": "Yahoo",
-      "source_url": "https://www.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMl85RkdPOFJUekhJaE5qYTVaeVNmMUhCWnVRZ3dLSXhabEhCLWN6NnNtSVRSNTc5d212NHRkV0FiRFdrUlgzc1pmeGhiMmtTSlcxY1JnVWVxSzNicHc1Tk5JNlBuTGlRMVdiTXJER1Q1ZlZRbkJ4RDFBVUR0bUhYZzR4NkltM3Qt?oc=5",
-      "pub_date": 1795906728.0,
-      "article_url": "https://www.yahoo.com/news/articles/warren-g-harding-robotics-team-225848422.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/ae0d23ea4229a08b113a892a2f9b46933df9529b407ceb59c867bfc9cf2dfb9b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwkbn_youngstown_articles_560%2F11491c0c205b4468e85464cec05261ff.jpg_up.jpg",
-      "description": "Christmas at Harding is a holiday market that brings together around 75 vendors and community members."
-    },
-    {
-      "headline": "'Nobody is going to help us': India's drone and robotics firms face hurdles amid growing military demand",
-      "source": "CNA",
-      "source_url": "https://www.channelnewsasia.com",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTU1nb1VZSTVmbWxPMFEtdFpmSjJ6TE5pSFpsQ3BnT19tOEpHb1JXd0Zuc3lpNGRoaS1RMUFkemlPZHFlNHNyMllSNlR5MVcxMk9MbUUwclI1VnhzWG1kYzVyS1V5UXlGcER3QXJuRTRoTVBSUGNSWG1VU1AtSG11UXI3R1J2V1IyU2gtaDNrNWg2Y1BiNkRDdFI0NV9pTGJfU2tRRUpSQnR2VzdwYU9JTHpvc3BHRmF0Z29hN3lQYTRud0ZwYW9taTU5dzBydmFYTkVXdHFR?oc=5",
-      "pub_date": 1795816800.0,
-      "article_url": "https://www.channelnewsasia.com/asia/nobody-going-help-us-indias-drone-and-robotics-firms-face-hurdles-amid-growing-military-demand-6587486",
-      "image": "https://dam.mediacorp.sg/image/upload/s--mg1LR13W--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/one-cms/core/india_kashmir_drills_photo_gallery_54041.jpg?itok=jQ9OsGvY",
-      "description": "Border tensions and government support are driving India's drone and robotics manufacturers towards defence applications. But experts warn that reliance on imported components and unpredictable military orders could hinder long-term growth."
-    },
-    {
-      "headline": "110 Teams Compete in the 2026 Robotics Skills Competition",
-      "source": "USA Today",
-      "source_url": "https://www.usatoday.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVUJSdE5xODh5RVg5dzNOVVdWMXB1N3NmZTBsS2VnSUFiY3lHdlhEX1VvdUFXb0lNRUp3bVBWbEtlYUtJNVl3OGxSQ2l5eGxBVzFLYkkwWi1oemFVSm1HWEZWSC1Lc1U3MkxKS0s0aDRCdmFHZ1h3VVU0eHA0MTZja2hoUlVVbGFTRUJJR2NzWVVnSjdlTnZKdWZkbmM4QmNHTXlPVUdLZ0t4SUJMTHc?oc=5",
-      "pub_date": 1795877342.0,
-      "article_url": "https://www.usatoday.com/press-release/story/61076/110-teams-compete-in-the-2026-robotics-skills-competition/",
-      "image": "https://pix.xpr.media/p/eyJzIjoiYjExYTc5MjQtYzNiNS00ZGQxLTgwZDgtNTk4YjYxNGYxNTkxIiwiYyI6ImMzNGY2NWRlLTdiZjUtNDVkYi1iYWMzLTljZmM4MDdhMTExZCIsInYiOjF9.aLYBusP1B-_0i3VNmwpWnIz7Ke-vemtb-VVk71WwVhA.gif",
-      "description": "Shenzhen, China - Nov. 28, 2026 - The 2026 Robotics Skills Competition concluded on November 26 in Longgang District,"
-    },
-    {
-      "headline": "Kraken Robotics: I Don't Buy The Doom And Gloom (OTCMKTS:KRKNF)",
-      "source": "Seeking Alpha",
-      "source_url": "https://seekingalpha.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQWhhMFI4TXNqbUZnUzVoMnl5QUFXUXJKZHBvaGx5NVJuSnBWN1oxbkhxd2RMUVpNM3M3NU9NdjVncWJBckVFb2R3RmN0RWI4Uy1ibXE2VWhmVlBCd2tuRGp4MkpDWGRSOWlPT2t1dTB6Nm9uZW9FN21XQmp0aG9Id1hLTWdvWElYRjR0em5mcw?oc=5",
-      "pub_date": 1795853640.0,
-      "article_url": "https://seekingalpha.com/article/4972715-kraken-robotics-i-dont-buy-the-doom-and-gloom",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Qualcomm, Cava, and Dutch Bros Earnings and a Robotics IPO",
-      "source": "The Motley Fool",
-      "source_url": "https://www.fool.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMVlJaVZ1VVlld0t4bEs2djlsSUItWlVYTktEcVRqWnFneml2OEx4YkQ4ZHR6OGlFZWlsX09zSTRMRUVSVnhXUGZteHRqNHk1cUVDN0h6dm42WlZGM0Y2NTJaOU1LRVh1bW51YWRCeVNTU3lmdVpQUERHd2ZIQWlYdXVGVmZNaS1TdGFHMXRzVlY0Yk1SMk9xTnN3UHYxcldJ?oc=5",
-      "pub_date": 1795801562.0,
-      "article_url": "https://www.fool.com/investing/2026/11/27/qualcomm-cava-and-dutch-bros-earnings-and-a-robotics-ipo/",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fca6c7b42ba9b6aa04e214b2c0bb65625ef990afd-1280x720.jpg&w=1200&op=resize",
-      "description": "Knowing how to control one\u2019s emotions can be just as important as picking the right stocks. Plus, Qualcomm, Cava, and Dutch Bros earnings and a first look at robotics stock Agility Robotics."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-11-29T01:53:46.234636+00:00"
+  "fetched_at": "2026-11-29T09:55:14.195111+00:00"
 }

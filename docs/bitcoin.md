@@ -3,22 +3,22 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-11-29T01:53:48.259015+00:00'
+updated: '2026-11-29T09:55:16.204226+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- social
 - news
 - videos
 - cryptocurrency
+- social
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Last Updated:** November 29, 2026 at 01:53 UTC  
+**Last Updated:** November 29, 2026 at 09:55 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -38,39 +38,39 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $59,229.60
+### $58,521.08
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** -1.2%  
-**7d:** -3.3%  
-**30d:** -23.6%  
-**90d:** -23.5%  
-**1y:** -34.6%  
+**24h:** -1.1%  
+**7d:** -4.4%  
+**30d:** -24.5%  
+**90d:** -24.3%  
+**1y:** -35.3%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $1191.29B
+**Market Cap:** $1178.11B
 Rank #1
 
 **Circulating Supply:** 20,117,925 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--53.0%
+-53.6%
 
 **All-Time Low:** $67.81
-+87217.5%
++86258.9%
 
 ---
 
 ## Fear & Greed Index
 
-### 10
+### 11
 **EXTREME FEAR**
 
 ---
@@ -117,7 +117,7 @@ Trezor confirmed three Safe 5 hardware wallets sold through Southeast Asian rese
 
 **[It's so over guys!!!](https://www.reddit.com/r/Bitcoin/comments/1xwnz3q/its_so_over_guys/)**
 
-13d ago
+14d ago
 
 ---
 
@@ -125,7 +125,7 @@ Trezor confirmed three Safe 5 hardware wallets sold through Southeast Asian rese
 
 62 > 64.5
 
-13d ago
+14d ago
 
 ---
 
@@ -147,7 +147,7 @@ I really have no words of hope. But I am holding on.
 
 What is going on with Bitcoin today?
 
-13d ago
+14d ago
 
 ---
 
@@ -157,7 +157,7 @@ What is going on with Bitcoin today?
 
 **[Donald Trump’s Crypto Empire Is Suddenly Crashing Down—Adding To Bitcoin Price Crash Panic](https://www.forbes.com/sites/digital-assets/2026/11/28/donald-trumps-crypto-empire-is-suddenly-crashing-down-adding-to-bitcoin-price-crash-panic/)**
 
-Forbes • 12h ago
+Forbes • 20h ago
 
 ---
 
@@ -167,47 +167,19 @@ CoinDesk • 1d ago
 
 ---
 
-**[Could Bitcoin Reach Brian Armstrong’s $400,000 Target by 2030?](https://finance.yahoo.com/markets/crypto/articles/could-bitcoin-reach-brian-armstrong-132721732.html)**
+**[What Is the P Versus NP Problem? AI Claims and Bitcoin Risk](https://bitcoinfoundation.org/news/ai/ai-labs-claim-p-versus-np-proof-but-bitcoin-keys-stay-safe-for-now/)**
 
-Coinbase's CEO has already slashed his Bitcoin forecast once, and the coin now sits more than half below its peak. What would it take for his revised 2030 target to survive, and why is his own company's stock sinking even faster?
+P versus NP explains why some math problems are easy to check but hard to solve, why AI labs claim a proof, and why Bitcoin's encryption is not at risk yet.
 
-Yahoo Finance • 12h ago
-
----
-
-**[Bitcoin Bounces as Optimism Returns to Markets After Holiday](https://www.bloomberg.com/news/articles/2026-11-27/bitcoin-bounces-as-optimism-returns-to-markets-after-holiday)**
-
-Bloomberg • 1d ago
+Bitcoin Foundation • 1h ago
 
 ---
 
-**[Bitcoin pares losses near $59,500 after volatile week as ETF outflows persist](https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-falls-below-60-062650457.html)**
+**[Gemini Neon Names the Year Bitcoin Could Reclaim Its $126,000 All-Time High](https://finance.yahoo.com/markets/crypto/articles/gemini-neon-names-bitcoin-could-152702216.html)**
 
-Investing.com -- Bitcoin pared earlier losses on Saturday to trade near $59,500 after a volatile week that saw the world’s largest cryptocurrency briefly fall to a two-year low before recovering above $64,000, although persistent withdrawals from spot exchange-traded funds continued to weigh on institutional demand.
+Google's newest AI model put a date on Bitcoin's comeback, but it also sees a painful slide first. What has to go right with the Fed, ETF flows, and a key moving-average signal before the rebound can begin?
 
-Yahoo Finance • 19h ago
-
----
-
-**[Live updates: Bitcoin slips below $60,000 as Nvidia falls more than 2%](https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains)**
-
-CoinDesk • 1d ago
-
----
-
-**[JPMorgan says bitcoin 'capitulation' signaled by Strategy's record-low NAV multiple](https://www.theblock.co/news/markets/2026-11-26-jpmorgan-bitcoin-capitulation-strategy-low-nav-multiple-447007)**
-
-JPMorgan said Strategy's NAV multiple has fallen to around 0.88x, below the previous low seen in late June.
-
-The Block • 2d ago
-
----
-
-**[4 Scary Bitcoin Charts That Suggest This Bear Market Is Different](https://decrypt.co/384177/bitcoin-4-scary-charts-crypto-winter-bear-market)**
-
-Bitcoin is trading below several of its most popular long-term price models, breaking historical support levels. Here's what it means.
-
-Decrypt • 1d ago
+Yahoo Finance • 18h ago
 
 ---
 
@@ -219,11 +191,41 @@ The Motley Fool • 1d ago
 
 ---
 
-**[Bitcoin wallet from 2010 wakes up, sparks AI hacking fears](https://www.tradingview.com/news/cryptobriefing:61fb9c1c1094b:0-bitcoin-wallet-from-2010-wakes-up-sparks-ai-hacking-fears/)**
+**[More Americans own Bitcoin than ETFs, says Bloomberg's Eric Balchunas](https://www.tradingview.com/news/cryptobriefing:718cb28ff094b:0-more-americans-own-bitcoin-than-etfs-says-bloomberg-s-eric-balchunas/)**
 
-A Bitcoin wallet from 2010 just spent its coins after years of silence. Within hours, parts of the internet had decided artificial intelligence must have cracked it.The math says otherwise. The wallet's public key stayed hidden until the moment the transaction went out, and that makes the AI theory…
+About 50 million Americans own Bitcoin, compared with roughly 20 million who own an ETF, according to Bloomberg senior ETF analyst Eric Balchunas. If he is right, one digital asset has more American owners than an entire category of investment product.The claim is unusual coming from someone whose…
 
-TradingView • 11h ago
+TradingView • 15h ago
+
+---
+
+**[4 Scary Bitcoin Charts That Suggest This Bear Market Is Different](https://decrypt.co/384177/bitcoin-4-scary-charts-crypto-winter-bear-market)**
+
+Bitcoin is trading below several of its most popular long-term price models, breaking historical support levels. Here's what it means.
+
+Decrypt • 1d ago
+
+---
+
+**[Scaramucci Claims JPMorgan Is Building a Major Bitcoin Business - JPMorgan Chase (NYSE:JPM)](https://www.benzinga.com/news/26/11/63689496/anthony-scaramucci-jpmorgan-bitcoin-business-claim)**
+
+Benzinga • 7h ago
+
+---
+
+**[Bitcoin falls nearly $800 in one minute as $69 million in longs get liquidated](https://cryptobriefing.com/bitcoin-falls-800-one-minute-liquidations/)**
+
+Bitcoin dropped nearly $800 in one minute and Ethereum fell over 2%, triggering more than $69 million in long liquidations across exchanges.
+
+Crypto Briefing • 12m ago
+
+---
+
+**[Claude AI Responds to Chamath Palihapitiya’s Claim That AI Could Break Bitcoin](https://247wallst.com/investing/cryptocurrency/2026/11/28/claude-ai-responds-to-chamath-palihapitiyas-claim-that-ai-could-break-bitcoin/)**
+
+Claude AI rates Chamath Palihapitiya's claim that AI could break Bitcoin as partly right. Here is the weak spot and the price risk.
+
+24/7 Wall St. • 18h ago
 
 ---
 
@@ -273,27 +275,7 @@ No B.S. Just Charts. Bitcoin may be the leading indicator for every other market
 
 📺 Gareth Soloway
 
-👁️ 105K • 👍 3K • 💬 211 • ⏱️ 15:18 • 10h ago
-
----
-
-**[He Already Knows the Month BTC Peaks | Peter Brandt](https://www.youtube.com/watch?v=AxL7exwbi_I)**
-
-Bitcoin has been cut in half from its $126K top, and Peter Brandt, a trading legend with 51 years in markets, says his #Bitcoin cycle ...
-
-📺 Kyle Chasse crypto
-
-👁️ 50K • 👍 1K • 💬 181 • ⏱️ 51:39 • 1d ago
-
----
-
-**[Bitcoin: The Death Cross Is COMING (do this now)](https://www.youtube.com/watch?v=7ToXCJGpmQ0)**
-
-Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as a new user on BTCC: ...
-
-📺 Altcoin Daily
-
-👁️ 52K • 👍 1K • 💬 58 • ⏱️ 9:40 • 1d ago
+👁️ 133K • 👍 4K • 💬 247 • ⏱️ 15:18 • 18h ago
 
 ---
 
@@ -303,7 +285,47 @@ My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe 
 
 📺 Crypto Nutshell
 
-👁️ 13K • 👍 199 • 💬 41 • ⏱️ 27:52 • 9h ago
+👁️ 17K • 👍 243 • 💬 55 • ⏱️ 27:52 • 17h ago
+
+---
+
+**[Bitcoin Is $59K. Is It Never Hitting New Highs Again?](https://www.youtube.com/watch?v=wbNX_8RS-zA)**
+
+FTX Creditor: https://www.ftxcreditor.com/ Louis on X: https://x.com/LouisOrigny Trezor SALE: https://aaronbtc.com/TrezorSale ...
+
+📺 Aaron Bennett
+
+👁️ 6K • 👍 200 • 💬 55 • ⏱️ 13:01 • 4h ago
+
+---
+
+**[BITCOIN: THIS HAS NEVER HAPPENED BEFORE...](https://www.youtube.com/watch?v=n94dNc3Tv_4)**
+
+WEEX: https://www.weex.com/events/weex-trading-competition/wwfc-2026?vipCode=00dt Join the $5m Competition ✓My ...
+
+📺 Crypto Rover
+
+👁️ 3K • 👍 313 • 💬 19 • ⏱️ 10:54 • 2h ago
+
+---
+
+**[He Already Knows the Month BTC Peaks | Peter Brandt](https://www.youtube.com/watch?v=AxL7exwbi_I)**
+
+Bitcoin has been cut in half from its $126K top, and Peter Brandt, a trading legend with 51 years in markets, says his #Bitcoin cycle ...
+
+📺 Kyle Chasse crypto
+
+👁️ 61K • 👍 1K • 💬 206 • ⏱️ 51:39 • 1d ago
+
+---
+
+**[Gareth Soloway: I Just Changed My Prediction For Bitcoin Because of This](https://www.youtube.com/watch?v=upBu-iWA8EE)**
+
+This is the same Gareth Soloway interview you sent on Nov 25, so here's a fresh description with a different angle: The VIX hit 40, ...
+
+📺 Crypto Talks
+
+👁️ 25K • 👍 370 • 💬 36 • ⏱️ 23:35 • 1d ago
 
 ---
 
@@ -313,57 +335,37 @@ Is this the worst Bitcoin bear market ever, or has something deeper than the Bit
 
 📺 Simply Bitcoin
 
-👁️ 80K • 👍 2K • 💬 285 • ⏱️ 15:29 • 2d ago
+👁️ 81K • 👍 2K • 💬 287 • ⏱️ 15:29 • 2d ago
 
 ---
 
-**[Bitcoin Is On Sale Because of AI?!](https://www.youtube.com/watch?v=x9RGaIJz5s4)**
+**[Bitcoin: The Death Cross Is COMING (do this now)](https://www.youtube.com/watch?v=7ToXCJGpmQ0)**
 
-Jordi Visser (@JordiVisserLabs) is a veteran macro investor with 30+ years of experience and the author of the VisserLabs ...
-
-📺 Anthony Pompliano
-
-👁️ 91K • 👍 2K • 💬 101 • ⏱️ 56:36 • 11h ago
-
----
-
-**[Bitcoin Has An ETF Problem…](https://www.youtube.com/watch?v=BGc0bwX5YiQ)**
-
-AMERICANS LONG AND SHORT CRYPTO ON KALSHI - $25 FREE and 0.01% FEES ONLY WITH THIS LINK ...
-
-📺 Lark Davis
-
-👁️ 5K • 👍 146 • 💬 23 • ⏱️ 9:43 • 3h ago
-
----
-
-**[The Truth About Bitcoins Crash No One Wants To Admit....](https://www.youtube.com/watch?v=cDxCpPoOH4Q)**
-
-Bitcoin bounced at $55k. But this is why that bounce may not hold. Sign up for Market Cipher & Level Up Your Trading!
-
-📺 Crypto Jebb
-
-👁️ 11K • 👍 253 • 💬 72 • ⏱️ 11:33 • 1d ago
-
----
-
-**[Bitcoin: Dubious Speculation](https://www.youtube.com/watch?v=Ta3ZE0k3XgA)**
-
-Into The Cryptoverse Premium BLACK Friday Sale (use discount code blackfriday for 50% off your 1st invoice): ...
-
-📺 Benjamin Cowen
-
-👁️ 185K • 👍 6K • 💬 213 • ⏱️ 18:43 • 1d ago
-
----
-
-**[Grant Cardone: MASSIVE WARNING To Bitcoin &amp; Real Estate Investors](https://www.youtube.com/watch?v=xeDE3-FQik8)**
-
-Grant Cardone: MASSIVE WARNING To Bitcoin & Real Estate Investors Follow Grant on X: https://twitter.com/GrantCardone ...
+Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as a new user on BTCC: ...
 
 📺 Altcoin Daily
 
-👁️ 52K • 👍 1K • 💬 99 • ⏱️ 32:56 • 2d ago
+👁️ 55K • 👍 1K • 💬 59 • ⏱️ 9:40 • 1d ago
+
+---
+
+**[BITCOIN: THE CALM BEFORE THE STORM (Prepare Now)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=QJdQwEllkaM)**
+
+BITCOIN: THE CALM BEFORE THE STORM (Prepare Now)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+
+📺 Crypto World
+
+👁️ 6K • 👍 211 • 💬 56 • ⏱️ 15:35 • 5h ago
+
+---
+
+**[If Bitcoin Isn&#39;t Zero, It&#39;s $1 MILLION](https://www.youtube.com/watch?v=tdQK_OQdpnY)**
+
+Michael Saylor: “An Urgent Message To All Bitcoin Holders!” Earn $14550 as a new user on Bitbase (sign-up & trading ...
+
+📺 Altcoin Daily
+
+👁️ 5K • 👍 194 • 💬 12 • ⏱️ 1:06 • 10h ago
 
 ---
 

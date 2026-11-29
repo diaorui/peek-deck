@@ -55,16 +55,6 @@
       "description": null
     },
     {
-      "headline": "\u2018Not your Silicon, not your keys\u2019 \u2014 Ethereum\u2019s Buterin calls for open-source chip design",
-      "source": "AMBCrypto",
-      "source_url": "https://ambcrypto.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYkZVMkNVU2VJcDdDeTZfdWxiWDdIU25zX0NHR0tDTWFaV2lsbGRpcWtUdFYwZVNzVXdQNGRVakVUWGFycThKQkpfVUtLWEVxRDBGcm0zY1FxLVkwNXBkeHBIME1fQzd5elpXTFJWWXpUY1dTekhESkxMTEZpc1Vvd09DaHl2SDRCeldISlVoR2wyV0lsRWRJUnh0QzJIUkpwVWtqa2k3RWs?oc=5",
-      "pub_date": 1795831235.0,
-      "article_url": "https://ambcrypto.com/not-your-silicon-not-your-keys-ethereums-buterin-calls-for-open-source-chip-design/",
-      "image": "https://ambcrypto.com/wp-content/uploads/2026/11/FI_QB.CN_VITALIK_BUTERIN_27-11-2026.webp",
-      "description": "Why does he think hardware security is a growing concern for crypto users?"
-    },
-    {
       "headline": "Vitalik Buterin warns against rushing Ethereum gas change that could break some contracts",
       "source": "CryptoSlate",
       "source_url": "https://cryptoslate.com",
@@ -73,6 +63,16 @@
       "article_url": "https://cryptoslate.com/vitalik-buterin-warns-against-rushing-ethereum-gas-change-that-could-break-some-contracts/",
       "image": "https://cryptoslate.com/wp-content/uploads/2026/11/glamsterdam-01-meter-bypass.jpg",
       "description": "Vitalik Buterin warned that Glamsterdam\u2019s gas changes could break some Ethereum smart contracts. Developers are targeting Dec. 15 for the Hoodi test."
+    },
+    {
+      "headline": "Trump Crypto News: World Liberty Financial Sells $20 Million in Ethereum Assets, Data Shows",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaHZDTmNYbFJBNUNRdklVejQxWk9HQWZDRDhyM2RGaTFwb2daRVJMMzR5V3JzNWt4VGU0ZnpYbnRIWXJsUnNjcXZaX21kQUIxd001N1Fuc19wQTFPUS15YjB6dk5NOGhleTdVOG43MG9PYU9PTWdEV0pVZ1lKb2o1WlFCNU0wb1RBMDh0MW5wc19HZ2xFSkplaThLUGp3azg4Q0ZYQWMwUnZSWnBTVlNYNzR1ZW9DMDhDMXZ2TjVqYlFkSV9JaDN1c1I4VDJ3b0w5ajRDU0piNzU4d3dqRkZF?oc=5",
+      "pub_date": 1795849140.0,
+      "article_url": "https://www.tradingview.com/news/newsbtc:2b39263e1094b:0-trump-crypto-news-world-liberty-financial-sells-20-million-in-ethereum-assets-data-shows/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "Key takeawaysTrump-backed crypto project World Liberty Financial has reportedly reduced its Ethereum exposure by approximately $20 million, converting two large holdings into dollar-pegged stablecoins during the latest cryptocurrency market downturn.Blockchain monitoring platform Lookonchain report\u2026"
     },
     {
       "headline": "Not A Bitcoin Believer? Bitmine Sells Ethereum At ~0.84X NAV (NYSE:BMNR)",
@@ -85,26 +85,26 @@
       "description": "Analyst rates Bitmine a Buy: shares could reach ~$21 in the base case or ~$42 in the bull case, as it trades below NAV and 86% of ETH is staked."
     },
     {
-      "headline": "Ethereum devs schedule Glamsterdam upgrade for Hoodi testnet on Dec. 15",
-      "source": "The Block",
-      "source_url": "https://www.theblock.co",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONXAyVzlGczQydm1aZlZ0UEFrZndNeEdCYjA0aDRLUGVvck84T3hndmMwNGFVMnREZ2dZOU16NG5wdTczem0tVllaa1ZVdVFEbEJkMGJxdndSQWV5TlpTMmM3aE1DVGdQal92VHoyanlDS0w1LXBmMmxQWTlaaWZpclEwYVlpSDVnUW5vdk9IYXJ1Y2ZQXy1xRUZIREtDM0JrMDlCaVhPbTlnUQ?oc=5",
-      "pub_date": 1795765860.0,
-      "article_url": "https://www.theblock.co/news/ecosystems/2026-11-27-ethereum-devs-schedule-glamsterdam-upgrade-hoodi-447051",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/ethereum-2-scaled-e1795764449268.jpg",
-      "description": "Developers also discussed whether post-quantum readiness should trump other proposals set for the subsequent Ethereum upgrade, Hegot\u00e1."
+      "headline": "Ethereum\u2019s Staking Bet Takes a $25.8 Million Hit as ETH Slides",
+      "source": "TipRanks",
+      "source_url": "https://www.tipranks.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNkhMQUdTSTQxd3FiX2NpS0daRnJyazBwZkRJU3B1Vk9vblcwRU9PUVFRTTh3TDI1cThUZklCUFhTcWNTX01oZ3NrSDVBWjZaaUh5QWpUT1RIeFBrVTQ4V2RFcHpOOFJXMzRjVnhGUTRyUjRFYklpbktzdHhNVnpPalhlWlB1VUxfVzdxRjF0UFFfcFg3S2I4dEZRZGZOdmV3OWZvUmxDODhVUzA?oc=5",
+      "pub_date": 1795860294.0,
+      "article_url": "https://www.tipranks.com/news/cryptocurrencies/ethereums-staking-bet-takes-a-25-8-million-hit-as-eth-slides",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "How Much Ethereum Does Trump\u2019s World Liberty Hold After Its $19 Million Loss?",
-      "source": "24/7 Wall St.",
-      "source_url": "https://247wallst.com",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOUNNeUFXMDdQbXVMSTNTVGFfQi1SYlZwSm1pdmM3WVpWcGFLUHY1VVluYUIwUFVUdlBzYUhIcXdLaHJFNDhuR1hBS1Jrc1R1S1NNZWdVc1BnY1NKOTRoenpfOEVmMFVhYWVBQ2IyZWVtM253YU5sUU84MDhrX2pKVno4Uldta0V3d0xnMlpSMDZHN1g1RURGZl9sNU9zdFBLcV83MDBZTlllWmJISUtxcEtrdmhxaVVNWUp2eDZlc1dVcXBvcmZESDhFX3lYdw?oc=5",
-      "pub_date": 1795874580.0,
-      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/11/28/how-much-ethereum-does-trumps-world-liberty-hold-after-its-19-million-loss/",
-      "image": "https://247wallst.com/wp-content/uploads/2018/07/imageforentry1004.jpg",
-      "description": "World Liberty's Ethereum reserve wallet sold at a $19 million loss. Here's what's left and whether another sale could move Ethereum."
+      "headline": "Crypto Market Today, Nov. 25: Bitcoin, Ethereum, and Solana as Short Liquidations Fuel Fragile Rebound",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcUJPRkhPQ09wcEFCcjEwTTkyV05Rcmk4aV9uZF9HcFpORjRXQzhJQm51ckk3T1NBYlNneE9xeC1aTTdiX1JwTkhSRTU3Smt2ZDhmVWRZTkxHRUxDWUwtV2dNNmxHckhqLXVVeXNwUGNhdHYxNnRKNTF2UmcxdzNqa1dJa3BoTG5rcW5XV1BrOHJ3YTBYN3c?oc=5",
+      "pub_date": 1795645579.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-nov-25-222619217.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/0957894453443142c714f824551f9d75536510725169531a741d04bf7232b509/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fbaf22de5907b2fa57bad4047676595bb.jpg",
+      "description": "Cryptocurrencies edged higher as short covering provided temporary relief, but major ETF withdrawals raise questions about whether the rebound can last."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-11-29T01:53:28.264149+00:00"
+  "fetched_at": "2026-11-29T09:55:11.536902+00:00"
 }
