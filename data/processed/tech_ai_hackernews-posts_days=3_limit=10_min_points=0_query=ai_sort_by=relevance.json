@@ -9,8 +9,8 @@
       "url": "https://janlukas.blog/posts/ai-self-hosting",
       "hn_url": "https://news.ycombinator.com/item?id=50660180",
       "author": "jlelse",
-      "points": 1147,
-      "num_comments": 540,
+      "points": 1151,
+      "num_comments": 542,
       "created_at": "2026-11-26T21:47:45Z",
       "object_id": "50660180",
       "image": null,
@@ -23,7 +23,7 @@
       "url": "https://construct22.com/",
       "hn_url": "https://news.ycombinator.com/item?id=50663595",
       "author": "utiiiD",
-      "points": 731,
+      "points": 734,
       "num_comments": 294,
       "created_at": "2026-11-27T06:44:34Z",
       "object_id": "50663595",
@@ -33,25 +33,11 @@
       "site_name": "construct22.com"
     },
     {
-      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-      "hn_url": "https://news.ycombinator.com/item?id=50653477",
-      "author": "ritzaco",
-      "points": 422,
-      "num_comments": 334,
-      "created_at": "2026-11-26T09:44:23Z",
-      "object_id": "50653477",
-      "image": "https://techstackups.com/img/articles/google-workspace-agent-api/cover.jpg",
-      "description": "From February 2027, Google's terms require AI agents to reach Gmail, Drive and the rest of Workspace through Google's own MCP servers. What the rule says, what the servers can and can't do, and what to change before the deadline.",
-      "favicon": "https://techstackups.com/img/apple-touch-icon.png",
-      "site_name": "techstackups.com"
-    },
-    {
       "title": "US Air Force's cloud computing platform hacked",
       "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
       "hn_url": "https://news.ycombinator.com/item?id=50666375",
       "author": "freakynit",
-      "points": 359,
+      "points": 361,
       "num_comments": 216,
       "created_at": "2026-11-27T12:54:11Z",
       "object_id": "50666375",
@@ -66,7 +52,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50657307",
       "author": "spoofyroot",
       "points": 325,
-      "num_comments": 200,
+      "num_comments": 201,
       "created_at": "2026-11-26T17:16:41Z",
       "object_id": "50657307",
       "image": null,
@@ -79,8 +65,8 @@
       "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
       "hn_url": "https://news.ycombinator.com/item?id=50673521",
       "author": "Tiwariparth6165",
-      "points": 220,
-      "num_comments": 179,
+      "points": 224,
+      "num_comments": 181,
       "created_at": "2026-11-28T01:32:56Z",
       "object_id": "50673521",
       "image": null,
@@ -93,7 +79,7 @@
       "url": "https://thesoapbox.email/archive/3",
       "hn_url": "https://news.ycombinator.com/item?id=50669561",
       "author": "mgirkins",
-      "points": 219,
+      "points": 220,
       "num_comments": 255,
       "created_at": "2026-11-27T17:45:31Z",
       "object_id": "50669561",
@@ -101,6 +87,20 @@
       "description": "A stranger writes to the whole list every morning. Nobody picks them for being interesting. Tomorrow it could be you.",
       "favicon": "https://thesoapbox.email/apple-touch-icon.png",
       "site_name": "thesoapbox.email"
+    },
+    {
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "hn_url": "https://news.ycombinator.com/item?id=50677861",
+      "author": "RiccardoSottini",
+      "points": 130,
+      "num_comments": 90,
+      "created_at": "2026-11-28T14:09:39Z",
+      "object_id": "50677861",
+      "image": "https://opengraph.githubassets.com/dfb9aa8ea39f1880284d325f5ff96d276d2413cc9eb9dff61474c7495009f158/RiccardoSottini/AffrescoUI",
+      "description": "Any application, written in one format and rendered natively. Its users reshape it live, just by asking an AI. - RiccardoSottini/AffrescoUI",
+      "favicon": "https://github.githubassets.com/favicons/favicon.png",
+      "site_name": "GitHub"
     },
     {
       "title": "AI on brink of making online security useless, mathematicians fear",
@@ -117,20 +117,6 @@
       "site_name": "thetimes.com"
     },
     {
-      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "url": "https://github.com/RiccardoSottini/AffrescoUI",
-      "hn_url": "https://news.ycombinator.com/item?id=50677861",
-      "author": "RiccardoSottini",
-      "points": 104,
-      "num_comments": 80,
-      "created_at": "2026-11-28T14:09:39Z",
-      "object_id": "50677861",
-      "image": "https://opengraph.githubassets.com/dfb9aa8ea39f1880284d325f5ff96d276d2413cc9eb9dff61474c7495009f158/RiccardoSottini/AffrescoUI",
-      "description": "Any application, written in one format and rendered natively. Its users reshape it live, just by asking an AI. - RiccardoSottini/AffrescoUI",
-      "favicon": "https://github.githubassets.com/favicons/favicon.png",
-      "site_name": "GitHub"
-    },
-    {
       "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
       "url": "https://github.com/skeeto/prospero",
       "hn_url": "https://news.ycombinator.com/item?id=50671275",
@@ -143,9 +129,23 @@
       "description": "Prospero coding harness. Contribute to skeeto/prospero development by creating an account on GitHub.",
       "favicon": "https://github.githubassets.com/favicons/favicon.png",
       "site_name": "GitHub"
+    },
+    {
+      "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+      "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+      "hn_url": "https://news.ycombinator.com/item?id=50681538",
+      "author": "haunter",
+      "points": 67,
+      "num_comments": 15,
+      "created_at": "2026-11-28T20:10:36Z",
+      "object_id": "50681538",
+      "image": "https://www.chosun.com/resizer/v2/EAGNNTCN4NG5XPIGBL5DPRPAOM.png?auth=3cb1a4deedde378d28be73f73910ab2c3864f59640828b3cb8873a569019c8a4&width=1200&height=630&smart=true",
+      "description": "Character.AI Bankruptcy Auctions 21M Users Private Conversations South Korean AI chatbots face privacy risks during sales, experts warn",
+      "favicon": "https://www.chosun.com/pf/resources/icons/favicon_chosun.png?d=2465",
+      "site_name": "The Chosun Daily"
     }
   ],
-  "total_hits": 447,
+  "total_hits": 435,
   "has_metadata": true,
-  "fetched_at": "2026-11-29T01:53:10.218136+00:00"
+  "fetched_at": "2026-11-29T09:54:47.929783+00:00"
 }

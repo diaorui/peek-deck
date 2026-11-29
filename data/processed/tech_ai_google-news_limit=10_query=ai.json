@@ -5,14 +5,14 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "AI labs sitting on \u2018bombshell\u2019 revelations that could cause global chaos, experts believe",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk5mQnJsSjlGQ1JxaHhFRWI2a0xYVTZQUEVQdWxpNWxFNUVRN1FFYXlhSkwxM2JDNzdQSXdwSTc1TlQzNE9IeV8zd1YzcVVhNXJVSUNTakFTRVNKdmI3M28yUFZmU3hTWXlZcG1SQU81dkdrWjNaRVA3ZEJPazVJQ19ZSlFsdzh2Q3J2LXNuZHNYZHFHWEQ4UFBnWlRzVTBnb2Zr?oc=5",
-      "pub_date": 1795842000.0,
-      "article_url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-      "image": "https://i.guim.co.uk/img/media/f08944d0a359b09c93c14ea8aeeac1ec4a540ba1/1397_0_5399_4320/master/5399.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=54747db8a6ca91f6cb37f58a5d2b359a",
-      "description": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies"
+      "headline": "Google halts 'illegal construction' of Belgian AI data centre",
+      "source": "BBC",
+      "source_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85MHd6N29qRWxGV1dFMzJBVUlvQkxuWThCazdzcXl6dHM1Vk1WMDRTcXFmZ3NVWktKekFsd3ZuTnVTbjhtblJSY2NTZUo1cmZiLXdsNXpidE9iMVE?oc=5",
+      "pub_date": 1795919285.0,
+      "article_url": "https://www.bbc.com/news/articles/c9m2jz4vnmreo",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
+      "description": "The legal row comes as global backlash against data centres grows over environmental concerns."
     },
     {
       "headline": "AI data center boom strains construction labor across the U.S.",
@@ -29,57 +29,27 @@
       "source": "DW.com",
       "source_url": "https://www.dw.com",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZjBEa29Pd0FpdFlTNzRkeHoySXFJVEhvS0ZTYWVoN085cm5peVVUeW9PeWdPX3BwVzV5YzdEeUZRQzczNnZ1SEZkdXVLRGhPMnk2RWQ1YWhwMnJha2ZqV1JCNE1BNU10M0FnLXFmU3RaU3p2T2Q2RElkaDZXOHRvRVVpM1NMdTZfcnZMdktCUnFUbU5vdXZ2ZVhqLUN6VktHQ0Y00gGjAUFVX3lxTE8tMlJCa2ZhQWZFa19XLWxLdWVFM2RsTUUwbUtsT2FfYzgwRndjWHFkb3dkR0Zkd2Z2N19TZkFSVW52cXpfNk9kS1FfUXRjUnQyc1RPUkM4RC1mWUxGMGcyVWVEUXprMTF1cmZtUzZKWXM2Z2x5QXBvYi1fTEY2My1RYnZOUTI0bll4NGdoZjBWSHhOZjlTYkpnVFRYVHItT1BKSXM?oc=5",
-      "pub_date": 1795868272.0,
+      "pub_date": 1795899795.0,
       "article_url": "https://www.dw.com/en/ai-data-centers-in-space-millions-of-satellites-and-so-many-unknowns/a-80080166",
       "image": "https://static.dw.com/image/79951752_6.jpg",
       "description": "SpaceX is seeking approval to launch a million satellites into orbit to build AI data centers in space. Experts are skeptical, citing many unanswered questions. At the top of the list: Who owns the sky?"
     },
     {
-      "headline": "Siemens automation chief calls Silicon Valley\u2019s AI jobs story \u201ctoxic and self-serving\u201d",
-      "source": "Fortune",
-      "source_url": "https://fortune.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWngydlR3Zm81SHRIQ2NpT3NVRUZ5TjlJNnpsdmM1U3dtQ3BKRmhvdWNGNWVQcWs4Yi1TYkpfR1hyanBZaTk2dlBIT1RXUFZKNVN6N1BsWUxCT19PU1paQnpOV1VGLW45UUotaklJdmpZUmtYX0NHR1NPTHBDM3ZZSmtFazdRUmhEWS1JUkJveU9sR1ZKWFlOcnhBcndzVUF3OWM3NGZVUWRmb1hlTmxBRGNfR2Z0Zw?oc=5",
-      "pub_date": 1795860900.0,
-      "article_url": "https://fortune.com/2026/11/28/siemens-ujjwal-kumar-silicon-valley-ai-jobs-toxic-greenfield-data-centers-factories/",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/11/1775001115383.jpg?resize=1200,600",
-      "description": "He counts about 30,000 new industrial projects across the Americas, from food plants to chip fabs, and says factories now compete with Starbucks for workers."
-    },
-    {
-      "headline": "SAT administrator hit by suspected cyberattack involving 'sophisticated AI tools'",
-      "source": "Fox News",
-      "source_url": "https://www.foxnews.com",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lenVlOFRiaVdHZnZiQmFwQ0ZWc29PQXFseE01Xy1DTWtjRmk2TkZLMi1TSFhERXNxeFg5MTlDVnZHajNNWDVPTk4xYlA1c19Wb2FOc2h3?oc=5",
-      "pub_date": 1795915164.0,
-      "article_url": "https://www.foxnews.com/video/6408992943112",
-      "image": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/39a5052b-19b7-4737-867b-d538bfb73fc7/c8d01699-10a4-446d-888a-0902ca06434c/1280x720/match/1024/512/image.jpg?ve=1&tl=1",
-      "description": "The College Board suffered a suspected AI-powered cyberattack that exposed some users' personal information and disrupted access to a key college financial aid service."
-    },
-    {
-      "headline": "GTA 6: The AI race to clone the world's biggest video game for PC",
-      "source": "BBC",
-      "source_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KdGFSMXE0OHRvdWlRZ0tyT1lhakVJM3lzbmlibjJ0Nm8ydDNOWlgydVJxcWd2SHQ1cUtoeUtmNnFUem9kcUFlcVJnVGpTZ1Zpa25IYjVhUVkycTg?oc=5",
-      "pub_date": 1795829450.0,
-      "article_url": "https://www.bbc.com/news/articles/c64gn8pe5eeqo",
-      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/4da6/live/634898f0-ea88-11f1-99b6-a35a62fa4264.jpg",
-      "description": "With an official PC version potentially still months away, fans are getting impatient."
-    },
-    {
-      "headline": "Rumors swirl that AI models have already cracked math secrets too dangerous to publish",
-      "source": "Axios",
-      "source_url": "https://www.axios.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zZ1Y5Nm5TQ212MHAzajNjbE5vQ2htLVlxd1FnQmhkbG92SFRZVVVMdVVyczRrZ0ExeTctZkhwR0cxYVd6MGJSMmNoS3NMZ2xPR3cwSWpXRWpFb09MNS1ybVIzMlJFX1lwYkY4QjZLcXcya1FuUy1icFhtZ0pJZw?oc=5",
-      "pub_date": 1795876654.0,
-      "article_url": "https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np",
-      "image": null,
-      "description": null
+      "headline": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUU5cGE3MUZiN29oWXNmVlVxVzJqOVpMNGxHNzVIZGdfSUdZTHNsTmluMDR0WmJ4bnlyaTcya19nRDJqQjgzcTJlb29VV1JpU3VqNGVELUNQWG9kSHZRVk1SMnR4S2Z2cTBwTEdFYk56d2lOeGNIQ0Vjd0dBRXRnakNVV0IxUWpIZTZRSlNXR2JzdTRMTlNNMmtFdFk?oc=5",
+      "pub_date": 1795932120.0,
+      "article_url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
+      "image": "https://i.guim.co.uk/img/media/0c22ffcb4fedc6fcc9a3c1433860db22fbadd1be/600_0_6046_4835/master/6046.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a01f9a5fc67514d8ddc642a8487cd2a7",
+      "description": "After feeling overwhelmed by AI\u2019s power, leading professors say value in maths is more than simply finding solutions to problems"
     },
     {
       "headline": "A.I. Has Upended Math. Is Physics Next?",
       "source": "The New York Times",
       "source_url": "https://www.nytimes.com",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBRzliUkZ4MXBfUDFpLXdhSmN2NGFreDhvSEhsVzJPOFJhM1EyR0ZmeGNUZ1hSVmkteWc4ODhLcW1wLWY3Y1hqZ3hFZnl3YXZGZlZUOXl0d05XdjZnRHFGTloxcFdLMS1janU0S1g5UUctSE5JQ1hZ?oc=5",
-      "pub_date": 1795877868.0,
+      "pub_date": 1795860058.0,
       "article_url": "https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html",
       "image": null,
       "description": null
@@ -95,16 +65,46 @@
       "description": "Editorial: Machines are solving problems that have been beyond the reach of human ingenuity. Their growing power must not become the sole preserve of billionaires"
     },
     {
-      "headline": "\u2018You are the dumbest AI\u2019: Why people are bullying their chatbots",
-      "source": "NBC News",
-      "source_url": "https://www.nbcnews.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLXRHVURhbWduUzBVN1FSYkVTaXBEbURfX2hHalY4ZVNxNVQ1dDV1ckZjajZGWUJtdjZLazhlRFlIaUttRmI2T0dzNW5Yc3cyMGR6QkFZblVNeUJTQkdlU0RiQXZNS1RuQUR5OUM4bk0yLUxoVGRDX24zeHF1T2t0aWdMT0gwNTk2eXVkZHdOT2JVZ3BFTFE?oc=5",
-      "pub_date": 1795867240.0,
-      "article_url": "https://www.nbcnews.com/tech/internet/being-mean-ai-chat-gpt-bully-prompt-claude-rcna610404",
-      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261123-ai-bullying-jg-08ba1f.jpg",
-      "description": "From turning on caps lock to curse at AI chatbots to yelling harsh demands at voice-based AI agents, bullying AI tools has become a popular habit. It poses an ethical dilemma."
+      "headline": "\u2018An impossible argument to win\u2019: What it\u2019s like to be told AI wrote your story",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMW44WEF6azM4UzdZU0NrX1ZDQ2VWazJ6NTAtOFlEWGt1VkMycnBOaEExYU5aeHUwcjVsRkI4c1lHSjBlNEpqUGczLU5DTkJKS1pnUFd0Qjc4ajRUVUpQNHdQSTBvLXpQenRpMURVdlhadlhuOFZiY0dqSTZTeUYxWHNfdXlFU2tqZ19hV01rbGFXVUk?oc=5",
+      "pub_date": 1795942815.0,
+      "article_url": "https://www.cnn.com/2026/11/29/africa/simbarashe-kundizeza-caine-prize-ai-controversy-cec",
+      "image": "https://media.cnn.com/api/v1/images/stellar/prod/c-img-9698-59.jpg?c=16x9&q=w_800,c_fill",
+      "description": "Caine Prize winner Simbarashe Kundizeza speaks of his experience after being cleared of the accusation that his short story, \u201cThe Blue Fighter,\u201d was AI-generated."
+    },
+    {
+      "headline": "Instacart uses AI to test the most you'll pay for each grocery item, author says",
+      "source": "Yahoo",
+      "source_url": "https://www.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcVhneDBZX1lZcXlWZzZFTElRcFh2OEkyZzh0ZmZLNUtsWHlSUng5UE5PTFlkQ2FGRnFOeDJ4dHJPRm85MXVMQ0pmQmdGSEhrNEVVZUZwU01Wa1VRNTE4ODA2YjJZRW51LUpIZm9YQ1YtY3A5SGpuaHdZQ0gxRVdHbEJSdW5yYzlz?oc=5",
+      "pub_date": 1795943100.0,
+      "article_url": "https://www.yahoo.com/news/us/articles/instacart-uses-ai-test-most-090500345.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/b2c76c48e4e95da3095e5e5e8f42e7f3f65007754e7d85e1fef99258562a09a7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cool_down_737%2Fea66d304105929758adc8f9730baace2.jpg",
+      "description": "After a customer adds tuna, for example, mayonnaise could become more expensive, she said."
+    },
+    {
+      "headline": "Opinion:You can't spell pain without A.I.",
+      "source": "CT Mirror",
+      "source_url": "https://ctmirror.org",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE14eFhYRHFaTWFSNE1FcHJEWGVZT0IwdndWNGdrV0ROeDh0RG94QzYwaVFHUDZVQnhqYUE4UXZjWWpyVVFza0RHak5ncW44blNTa2d5MU9zeXljdFdRMmJBc3BNRWY5MWg0alhPd3h4VmJsZw?oc=5",
+      "pub_date": 1795944600.0,
+      "article_url": "https://ctmirror.org/2026/11/29/you-cant-spell-pain-without-a-i/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Opinion | Don\u2019t Buy the A.I. Bubble Talk. This Is How Markets Should Work.",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTEZFNXZzb3N4MUw4a19zRTVLNUhPenFjZ054aFNJR1NpWkFLMFRBVE41VkNHbkJ1bmRkeWhzSE5qeUZBVWdzQlhIV3dmTVVYMkc0U3ZPRk5paG94YnFqRWxPdnJYeEw2N0E1T1IxRG5zZi1IS2kwaFFEM18wcFdoOHZKZnFiWEhON2c?oc=5",
+      "pub_date": 1795867215.0,
+      "article_url": "https://www.nytimes.com/2026/11/28/opinion/ai-boom-companies-investments-tech.html",
+      "image": null,
+      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-11-29T01:53:31.850445+00:00"
+  "fetched_at": "2026-11-29T09:55:09.453829+00:00"
 }
