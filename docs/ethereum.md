@@ -3,14 +3,14 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-11-28T20:46:01.203444+00:00'
+updated: '2026-11-29T01:53:48.263171+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
-- videos
-- news
 - social
+- news
+- videos
 - cryptocurrency
 ---
 
@@ -18,7 +18,7 @@ data_types:
 
 Live Ethereum monitoring dashboard
 
-**Last Updated:** November 28, 2026 at 20:46 UTC  
+**Last Updated:** November 29, 2026 at 01:53 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -36,23 +36,23 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Price
 
-### $1,651.96
+### $1,643.45
 
 ---
 
 ## Ethereum Chart
 
-**24h:** -1.2%  
-**7d:** -4.7%  
-**30d:** -26.8%  
-**90d:** -33.4%  
-**1y:** -45.0%  
+**24h:** -1.3%  
+**7d:** -4.0%  
+**30d:** -27.2%  
+**90d:** -32.1%  
+**1y:** -45.1%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $200.92B
+**Market Cap:** $200.69B
 Rank #2
 
 **Circulating Supply:** 122,259,585 ETH
@@ -62,7 +62,7 @@ No max supply
 -66.8%
 
 **All-Time Low:** $0.43
-+379338.7%
++378966.9%
 
 ---
 
@@ -96,7 +96,7 @@ Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP 
 
 Ethereum's Lean Ethereum and post-quantum roadmap targeting 2029 has a clear technical direction for consensus and execution: replacing BLS attestations with hash-based leanXMSS aggregated via leanVM, and giving user accounts flexible post-quantum authentication paths. While active EOA users and smart accounts can gradually migrate to post-quantum signature verification once native account abstraction and precompiles ship, two legacy state bottlenecks on mainnet are much harder to untangle cleanly: First, 0x01 and 0x02 validator withdrawal credentials. Setting a withdrawal credential is a one-time, irreversible operation tied to a 20-byte execution-layer address. If that execution-layer withdrawal address is a standard EOA whose public key has already been exposed on-chain by a prior transaction, a validator operator cannot simply rotate the withdrawal credential to a new post-quantum smart account in place without fully exiting the validator and re-depositing. Second, immutable vesting contracts, multi-sigs, and cross-chain bridges with hardcoded 20-byte beneficiary addresses. Thousands of deployed contracts store recipient addresses in immutable storage slots with no admin setter. Even if Ethereum introduces protocol-level EOA deactivation or forced migration rules later this decade, funds locked inside immutable contracts pointing to legacy elliptic curve addresses cannot be redirected without custom wrapper standards or social-layer recovery rules. For stakers and protocol developers following the Lean Ethereum and Glamsterdam/Hegota milestones, how do you see validator operators handling existing 0x01/0x02 withdrawal credentials when execution-layer PQ migration opens up?
 
-13d ago
+14d ago
 
 ---
 
@@ -144,7 +144,7 @@ Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP 
 
 Why Ethereum should become post-quantum and post-AI in 2027, and what that means for Hegotá and quick slots
 
-🔗 [Ethlabs](https://ethlabs.org/writings/pqai27.html) • 16d ago
+🔗 [Ethlabs](https://ethlabs.org/writings/pqai27.html) • 17d ago
 
 ---
 
@@ -154,7 +154,7 @@ Why Ethereum should become post-quantum and post-AI in 2027, and what that means
 
 **[Trump-Backed WLFI Falls 50% as World Liberty Dumps Ethereum at a $19M Loss](https://beincrypto.com/wlfi-crashes-world-liberty-sells-ethereum/)**
 
-BeInCrypto • 5h ago
+BeInCrypto • 10h ago
 
 ---
 
@@ -170,6 +170,14 @@ MarketWatch • 1d ago
 
 ---
 
+**[Bullish expands equity tokenization services to Aptos and Ethereum](https://cryptobriefing.com/bullish-equity-tokenization-aptos-ethereum/)**
+
+Bullish names Solana, Aptos and Ethereum as initial networks for issuer-sponsored tokenized shares, with Equiniti keeping official records.
+
+Crypto Briefing • 23h ago
+
+---
+
 **[Bitcoin, Ethereum, XRP, Dogecoin Steady on Thanksgiving: Top Analyst Says BTC Rebound to $100,000 Will Re](https://www.benzinga.com/crypto/cryptocurrency/26/11/63664704/bitcoin-ethereum-xrp-dogecoin-crypto-thanksgiving)**
 
 Benzinga • 1d ago
@@ -180,7 +188,15 @@ Benzinga • 1d ago
 
 Why does he think hardware security is a growing concern for crypto users?
 
-AMBCrypto • 18h ago
+AMBCrypto • 23h ago
+
+---
+
+**[Vitalik Buterin warns against rushing Ethereum gas change that could break some contracts](https://cryptoslate.com/vitalik-buterin-warns-against-rushing-ethereum-gas-change-that-could-break-some-contracts/)**
+
+Vitalik Buterin warned that Glamsterdam’s gas changes could break some Ethereum smart contracts. Developers are targeting Dec. 15 for the Hoodi test.
+
+CryptoSlate • 14h ago
 
 ---
 
@@ -192,19 +208,11 @@ Seeking Alpha • 2d ago
 
 ---
 
-**[Vitalik Buterin warns against rushing Ethereum gas change that could break some contracts](https://cryptoslate.com/vitalik-buterin-warns-against-rushing-ethereum-gas-change-that-could-break-some-contracts/)**
+**[Ethereum devs schedule Glamsterdam upgrade for Hoodi testnet on Dec. 15](https://www.theblock.co/news/ecosystems/2026-11-27-ethereum-devs-schedule-glamsterdam-upgrade-hoodi-447051)**
 
-Vitalik Buterin warned that Glamsterdam’s gas changes could break some Ethereum smart contracts. Developers are targeting Dec. 15 for the Hoodi test.
+Developers also discussed whether post-quantum readiness should trump other proposals set for the subsequent Ethereum upgrade, Hegotá.
 
-CryptoSlate • 9h ago
-
----
-
-**[Crypto Market Today, Nov. 25: Bitcoin, Ethereum, and Solana as Short Liquidations Fuel Fragile Rebound](https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-nov-25-222619217.html)**
-
-Cryptocurrencies edged higher as short covering provided temporary relief, but major ETF withdrawals raise questions about whether the rebound can last.
-
-Yahoo Finance • 2d ago
+The Block • 1d ago
 
 ---
 
@@ -212,15 +220,7 @@ Yahoo Finance • 2d ago
 
 World Liberty's Ethereum reserve wallet sold at a $19 million loss. Here's what's left and whether another sale could move Ethereum.
 
-24/7 Wall St. • 6h ago
-
----
-
-**[Tether’s USDT Unfreezing Rate Falls to 1.2% on Ethereum as Recovery Risks Grow](https://financefeeds.com/tethers-usdt-unfreezing-rate-falls-to-1-2-on-ethereum-as-recovery-risks-grow/)**
-
-BitOK data: just 1.2% of USDT Tether targeted on Ethereum was later unfrozen, down from nearly one in five a year earlier, as Binance hack recovery drags on.
-
-FinanceFeeds • 23h ago
+24/7 Wall St. • 11h ago
 
 ---
 
@@ -228,13 +228,23 @@ FinanceFeeds • 23h ago
 
 ## YouTube Videos: "ethereum"
 
+**[Joseph Chalom: Is Ethereum’s Price Missing the Bigger Picture?](https://www.youtube.com/watch?v=-AvmjHkFtIs)**
+
+Is the market overlooking Ethereum's role in the future of finance? Joseph Chalom joins Tai Wong on Global Money Talk to ...
+
+📺 Global Money Talk
+
+👁️ 4K • 👍 66 • 💬 33 • ⏱️ 34:29 • 14h ago
+
+---
+
 **[Ethereum: Dubious Speculation](https://www.youtube.com/watch?v=MNuNpDbFXjI)**
 
 Into The Cryptoverse Premium BLACK Friday Sale (use discount code blackfriday for 50% off your 1st invoice): ...
 
 📺 Benjamin Cowen
 
-👁️ 36K • 👍 2K • 💬 93 • ⏱️ 15:16 • 4h ago
+👁️ 71K • 👍 2K • 💬 134 • ⏱️ 15:16 • 9h ago
 
 ---
 
@@ -244,27 +254,7 @@ Standard Chartered's Geoffrey Kendrick explains why he believes Ethereum could r
 
 📺 Cointelegraph
 
-👁️ 26K • 👍 237 • 💬 57 • ⏱️ 5:13 • 1d ago
-
----
-
-**[Joseph Chalom: Is Ethereum’s Price Missing the Bigger Picture?](https://www.youtube.com/watch?v=-AvmjHkFtIs)**
-
-Is the market overlooking Ethereum's role in the future of finance? Joseph Chalom joins Tai Wong on Global Money Talk to ...
-
-📺 Global Money Talk
-
-👁️ 487 • 👍 14 • 💬 17 • ⏱️ 34:29 • 9h ago
-
----
-
-**[Raoul Pal Just Said The UNTHINKABLE About Ethereum &amp; Bitcoin! [Load Up Before December]](https://www.youtube.com/watch?v=Z8ISTt2Sul4)**
-
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
-
-📺 Crypto Nutshell
-
-👁️ 9K • 👍 146 • 💬 93 • ⏱️ 25:02 • 1d ago
+👁️ 30K • 👍 262 • 💬 64 • ⏱️ 5:13 • 1d ago
 
 ---
 
@@ -274,7 +264,47 @@ Get Our Top Altcoin Picks Early: https://altcoinpro.com/altcoinpicks?el=yr2y&ts=
 
 📺 BULLRUNNERS
 
-👁️ 2K • 👍 17 • 💬 16 • ⏱️ 15:35 • 21h ago
+👁️ 2K • 👍 17 • 💬 16 • ⏱️ 15:35 • 1d ago
+
+---
+
+**[Raoul Pal Just Said The UNTHINKABLE About Ethereum &amp; Bitcoin! [Load Up Before December]](https://www.youtube.com/watch?v=Z8ISTt2Sul4)**
+
+My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
+
+📺 Crypto Nutshell
+
+👁️ 9K • 👍 152 • 💬 93 • ⏱️ 25:02 • 1d ago
+
+---
+
+**[Ethereum Finally Turns Green: Is the Bounce Starting?](https://www.youtube.com/watch?v=-EPk04pdOrM)**
+
+Ethereum is showing green candles and the plan is unchanged: a wave 2 bounce in three waves toward the resistance at $1937 ...
+
+📺 More Crypto Online
+
+👁️ 6K • 👍 153 • 💬 13 • ⏱️ 6:38 • 1d ago
+
+---
+
+**[Ethereum’s First Big CRISIS and the ICO Explosion](https://www.youtube.com/watch?v=fA_Hoz40Kmo)**
+
+Coin Bureau Telegram https://t.me/+tqtucAbFjkszNGFh Get The Hottest Crypto Deals https://www.coinbureau.com/deals/ ...
+
+📺 Coin Bureau
+
+👁️ 60K • 👍 716 • 💬 34 • ⏱️ 24:26 • 2d ago
+
+---
+
+**[Michael Saylor :“This Is EXACTLY How The 2026 Bull Run Starts” [Bitcoin &amp; Ethereum Prediction 2026]](https://www.youtube.com/watch?v=AbAnTcrp8ic)**
+
+My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
+
+📺 Crypto Nutshell
+
+👁️ 17K • 👍 233 • 💬 21 • ⏱️ 25:12 • 2d ago
 
 ---
 
@@ -288,43 +318,13 @@ Ethereum is trying to bounce just above the important support from June. One mor
 
 ---
 
-**[Ethereum’s First Big CRISIS and the ICO Explosion](https://www.youtube.com/watch?v=fA_Hoz40Kmo)**
+**[STRATEGY’S BITCOIN IS NOW DOWN BILLIONS!📉#bitcoin #btc #xrp #ethereum #crypto](https://www.youtube.com/watch?v=UCAN-_hiwUE)**
 
-Coin Bureau Telegram https://t.me/+tqtucAbFjkszNGFh Get The Hottest Crypto Deals https://www.coinbureau.com/deals/ ...
+STRATEGY'S BITCOIN IS NOW DOWN BILLIONS!  #bitcoin #btc #xrp #ethereum #crypto.
 
-📺 Coin Bureau
+📺 Crypto AiMan
 
-👁️ 59K • 👍 709 • 💬 34 • ⏱️ 24:26 • 2d ago
-
----
-
-**[Tom Lee :&quot;A TSUNAMI Is Coming For Bitcoin &amp; Ethereum&quot; | 2026 Crypto Prediction](https://www.youtube.com/watch?v=k450XlTsdoU)**
-
-Tom Lee believes the crypto market is still in the early stages of a major bull cycle. He argues that people often call a bubble too ...
-
-📺 Daily Crypto Update
-
-👁️ 82 • 👍 1 • ⏱️ 14:27 • 1d ago
-
----
-
-**[Ethereum Finally Turns Green: Is the Bounce Starting?](https://www.youtube.com/watch?v=-EPk04pdOrM)**
-
-Ethereum is showing green candles and the plan is unchanged: a wave 2 bounce in three waves toward the resistance at $1937 ...
-
-📺 More Crypto Online
-
-👁️ 6K • 👍 150 • 💬 13 • ⏱️ 6:38 • 1d ago
-
----
-
-**[Bitcoin &amp; Ethereum Price Analysis Today | Market Trend &amp; Next Move | BTC &amp; ETH Price Prediction 2026](https://www.youtube.com/watch?v=NeeG4x6f7Wo)**
-
-Bitcoin & Ethereum Price Analysis Today | Market Trend & Next Move | BTC & ETH Price Prediction 2026 get 10% discount on ...
-
-📺 Profit First
-
-👁️ 3K • 👍 86 • ⏱️ 6:32 • 17h ago
+👁️ 525 • 👍 8 • ⏱️ 0:54 • 4h ago
 
 ---
 
