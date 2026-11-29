@@ -3,14 +3,14 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-11-28T20:46:01.199371+00:00'
+updated: '2026-11-29T01:53:48.259015+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- videos
-- news
 - social
+- news
+- videos
 - cryptocurrency
 ---
 
@@ -18,7 +18,7 @@ data_types:
 
 Live Bitcoin monitoring dashboard
 
-**Last Updated:** November 28, 2026 at 20:46 UTC  
+**Last Updated:** November 29, 2026 at 01:53 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -38,23 +38,23 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $59,282.52
+### $59,229.60
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** -0.9%  
+**24h:** -1.2%  
 **7d:** -3.3%  
-**30d:** -23.4%  
-**90d:** -24.6%  
-**1y:** -34.8%  
+**30d:** -23.6%  
+**90d:** -23.5%  
+**1y:** -34.6%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $1191.87B
+**Market Cap:** $1191.29B
 Rank #1
 
 **Circulating Supply:** 20,117,925 BTC
@@ -64,7 +64,7 @@ Rank #1
 -53.0%
 
 **All-Time Low:** $67.81
-+87267.6%
++87217.5%
 
 ---
 
@@ -97,7 +97,7 @@ We’re so back! /s
 
 Congrats everyone.
 
-13d ago
+14d ago
 
 ---
 
@@ -133,13 +133,13 @@ Trezor confirmed three Safe 5 hardware wallets sold through Southeast Asian rese
 
 I really have no words of hope. But I am holding on.
 
-13d ago
+14d ago
 
 ---
 
 **[HODL](https://www.reddit.com/r/Bitcoin/comments/1xwizma/hodl/)**
 
-13d ago
+14d ago
 
 ---
 
@@ -157,7 +157,7 @@ What is going on with Bitcoin today?
 
 **[Donald Trump’s Crypto Empire Is Suddenly Crashing Down—Adding To Bitcoin Price Crash Panic](https://www.forbes.com/sites/digital-assets/2026/11/28/donald-trumps-crypto-empire-is-suddenly-crashing-down-adding-to-bitcoin-price-crash-panic/)**
 
-Forbes • 7h ago
+Forbes • 12h ago
 
 ---
 
@@ -171,35 +171,27 @@ CoinDesk • 1d ago
 
 Coinbase's CEO has already slashed his Bitcoin forecast once, and the coin now sits more than half below its peak. What would it take for his revised 2030 target to survive, and why is his own company's stock sinking even faster?
 
-Yahoo Finance • 7h ago
+Yahoo Finance • 12h ago
 
 ---
 
 **[Bitcoin Bounces as Optimism Returns to Markets After Holiday](https://www.bloomberg.com/news/articles/2026-11-27/bitcoin-bounces-as-optimism-returns-to-markets-after-holiday)**
 
-Bloomberg.com • 1d ago
+Bloomberg • 1d ago
 
 ---
 
-**[Bitcoin on course to end seven-week losing streak while trailing stock rebound](https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound)**
+**[Bitcoin pares losses near $59,500 after volatile week as ETF outflows persist](https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-falls-below-60-062650457.html)**
+
+Investing.com -- Bitcoin pared earlier losses on Saturday to trade near $59,500 after a volatile week that saw the world’s largest cryptocurrency briefly fall to a two-year low before recovering above $64,000, although persistent withdrawals from spot exchange-traded funds continued to weigh on institutional demand.
+
+Yahoo Finance • 19h ago
+
+---
+
+**[Live updates: Bitcoin slips below $60,000 as Nvidia falls more than 2%](https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains)**
 
 CoinDesk • 1d ago
-
----
-
-**[Bitcoin Tops $60,000 as Risk Assets Rise in Holiday Trading](https://finance.yahoo.com/markets/crypto/articles/bitcoin-tops-60-000-risk-162823539.html)**
-
-Bitcoin rose above the $60,000 mark on Thursday as risky assets tracked a rebound in tech equities, pushing crypto markets higher as they head into a period of thin holiday trading.
-
-Yahoo Finance • 2d ago
-
----
-
-**[Strategy Just Bought Bitcoin for the 4th Straight Week. So Why Aren't Crypto Investors Bullish on MSTR Stock?](https://www.fool.com/investing/2026/11/27/strategy-just-bought-bitcoin-for-the-4th-straight-week-so-why-aren-t-crypto-investors-bullish-on-mstr-stock/)**
-
-Strategy's latest buying streak might not be enough to turn things around for its stock.
-
-The Motley Fool • 1d ago
 
 ---
 
@@ -219,11 +211,19 @@ Decrypt • 1d ago
 
 ---
 
+**[Strategy Just Bought Bitcoin for the 4th Straight Week. So Why Aren't Crypto Investors Bullish on MSTR Stock?](https://www.fool.com/investing/2026/11/27/strategy-just-bought-bitcoin-for-the-4th-straight-week-so-why-aren-t-crypto-investors-bullish-on-mstr-stock/)**
+
+Strategy's latest buying streak might not be enough to turn things around for its stock.
+
+The Motley Fool • 1d ago
+
+---
+
 **[Bitcoin wallet from 2010 wakes up, sparks AI hacking fears](https://www.tradingview.com/news/cryptobriefing:61fb9c1c1094b:0-bitcoin-wallet-from-2010-wakes-up-sparks-ai-hacking-fears/)**
 
 A Bitcoin wallet from 2010 just spent its coins after years of silence. Within hours, parts of the internet had decided artificial intelligence must have cracked it.The math says otherwise. The wallet's public key stayed hidden until the moment the transaction went out, and that makes the AI theory…
 
-TradingView • 6h ago
+TradingView • 11h ago
 
 ---
 
@@ -235,7 +235,7 @@ TradingView • 6h ago
 
 The all-in cost of buying $1,000 of Bitcoin in 58 countries: exchange fee, spread, deposit, currency conversion and withdrawal, at the cheapest exchange in each.
 
-⬆️ 2 • 💬 1 • 3d ago • [CryptoTrueCost](https://www.cryptotruecost.com/en/bitcoin-cost-map/)
+⬆️ 2 • 💬 1 • 4d ago • [CryptoTrueCost](https://www.cryptotruecost.com/en/bitcoin-cost-map/)
 
 ---
 
@@ -273,7 +273,7 @@ No B.S. Just Charts. Bitcoin may be the leading indicator for every other market
 
 📺 Gareth Soloway
 
-👁️ 64K • 👍 3K • 💬 173 • ⏱️ 15:18 • 5h ago
+👁️ 105K • 👍 3K • 💬 211 • ⏱️ 15:18 • 10h ago
 
 ---
 
@@ -283,17 +283,7 @@ Bitcoin has been cut in half from its $126K top, and Peter Brandt, a trading leg
 
 📺 Kyle Chasse crypto
 
-👁️ 42K • 👍 920 • 💬 163 • ⏱️ 51:39 • 23h ago
-
----
-
-**[Bitcoin ETFs just set a record nobody wanted.](https://www.youtube.com/watch?v=mlam9ihnbGw)**
-
-Bitcoin ETFs just set a record for money pulled out in a single month, and November isn't over. Scott Melker walks through $453 ...
-
-📺 Yahoo Finance
-
-👁️ 22K • 👍 367 • 💬 112 • ⏱️ 14:53 • 1d ago
+👁️ 50K • 👍 1K • 💬 181 • ⏱️ 51:39 • 1d ago
 
 ---
 
@@ -303,17 +293,17 @@ Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as a new user on BTCC: ...
 
 📺 Altcoin Daily
 
-👁️ 48K • 👍 1K • 💬 57 • ⏱️ 9:40 • 20h ago
+👁️ 52K • 👍 1K • 💬 58 • ⏱️ 9:40 • 1d ago
 
 ---
 
-**[The Truth About Bitcoins Crash No One Wants To Admit....](https://www.youtube.com/watch?v=cDxCpPoOH4Q)**
+**[5 MINS AGO! Michael Saylor &amp; Lyn Alden Shared Terrifying Predictions | New BTC Price Update](https://www.youtube.com/watch?v=YZ3po4n4wvw)**
 
-Bitcoin bounced at $55k. But this is why that bounce may not hold. Sign up for Market Cipher & Level Up Your Trading!
+My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
 
-📺 Crypto Jebb
+📺 Crypto Nutshell
 
-👁️ 10K • 👍 236 • 💬 72 • ⏱️ 11:33 • 1d ago
+👁️ 13K • 👍 199 • 💬 41 • ⏱️ 27:52 • 9h ago
 
 ---
 
@@ -323,17 +313,7 @@ Is this the worst Bitcoin bear market ever, or has something deeper than the Bit
 
 📺 Simply Bitcoin
 
-👁️ 77K • 👍 2K • 💬 282 • ⏱️ 15:29 • 1d ago
-
----
-
-**[Bitcoin: Dubious Speculation](https://www.youtube.com/watch?v=Ta3ZE0k3XgA)**
-
-Into The Cryptoverse Premium BLACK Friday Sale (use discount code blackfriday for 50% off your 1st invoice): ...
-
-📺 Benjamin Cowen
-
-👁️ 178K • 👍 6K • 💬 209 • ⏱️ 18:43 • 1d ago
+👁️ 80K • 👍 2K • 💬 285 • ⏱️ 15:29 • 2d ago
 
 ---
 
@@ -343,27 +323,47 @@ Jordi Visser (@JordiVisserLabs) is a veteran macro investor with 30+ years of ex
 
 📺 Anthony Pompliano
 
-👁️ 60K • 👍 2K • 💬 79 • ⏱️ 56:36 • 6h ago
+👁️ 91K • 👍 2K • 💬 101 • ⏱️ 56:36 • 11h ago
 
 ---
 
-**[THIS WILL BE A HUGE PROBLEM FOR BITCOIN!!!!](https://www.youtube.com/watch?v=NLZa6jZCaYY)**
+**[Bitcoin Has An ETF Problem…](https://www.youtube.com/watch?v=BGc0bwX5YiQ)**
 
-YUBIT hhttps://ckenny.com/YBN 1 BTC EACH!!! MY FREE TRADE ALERTS https://ckenny.com/YBTM FREE 1000 USDT ...
+AMERICANS LONG AND SHORT CRYPTO ON KALSHI - $25 FREE and 0.01% FEES ONLY WITH THIS LINK ...
 
-📺 Conor Kenny
+📺 Lark Davis
 
-👁️ 14K • 👍 496 • 💬 111 • ⏱️ 15:05 • 14h ago
+👁️ 5K • 👍 146 • 💬 23 • ⏱️ 9:43 • 3h ago
 
 ---
 
-**[ATTENTION: Are Bitcoin Bulls Etching A Path To Recovery?](https://www.youtube.com/watch?v=3EuvPCidCSg)**
+**[The Truth About Bitcoins Crash No One Wants To Admit....](https://www.youtube.com/watch?v=cDxCpPoOH4Q)**
 
-In today's video we outline whether or not Bitcoin bulls are etching out a path to recovery and if so what would that look like?
+Bitcoin bounced at $55k. But this is why that bounce may not hold. Sign up for Market Cipher & Level Up Your Trading!
 
-📺 Crypto Banter
+📺 Crypto Jebb
 
-👁️ 18K • 👍 780 • 💬 9 • ⏱️ 35:54 • 1d ago
+👁️ 11K • 👍 253 • 💬 72 • ⏱️ 11:33 • 1d ago
+
+---
+
+**[Bitcoin: Dubious Speculation](https://www.youtube.com/watch?v=Ta3ZE0k3XgA)**
+
+Into The Cryptoverse Premium BLACK Friday Sale (use discount code blackfriday for 50% off your 1st invoice): ...
+
+📺 Benjamin Cowen
+
+👁️ 185K • 👍 6K • 💬 213 • ⏱️ 18:43 • 1d ago
+
+---
+
+**[Grant Cardone: MASSIVE WARNING To Bitcoin &amp; Real Estate Investors](https://www.youtube.com/watch?v=xeDE3-FQik8)**
+
+Grant Cardone: MASSIVE WARNING To Bitcoin & Real Estate Investors Follow Grant on X: https://twitter.com/GrantCardone ...
+
+📺 Altcoin Daily
+
+👁️ 52K • 👍 1K • 💬 99 • ⏱️ 32:56 • 2d ago
 
 ---
 

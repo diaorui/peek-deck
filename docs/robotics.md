@@ -3,21 +3,21 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-11-28T20:46:01.205644+00:00'
+updated: '2026-11-29T01:53:48.265322+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- videos
 - social
 - news
+- videos
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Last Updated:** November 28, 2026 at 20:46 UTC  
+**Last Updated:** November 29, 2026 at 01:53 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -88,7 +88,7 @@ Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie ch
 
 **[Meet WAAAGH-E!!!](https://www.reddit.com/r/robotics/comments/1xvkqbd/meet_waaaghe/)**
 
-14d ago
+15d ago
 
 ---
 
@@ -124,45 +124,11 @@ The Economist • 2d ago
 
 ---
 
-**[I spent a day only using robot services. Here's how I'd rank them.](https://www.businessinsider.com/robot-services-ranking-list-costs-humanoids-robotaxis-2026-11)**
+**[Nanoscale ‘Robots’ Deliver Lifesaving Treatments to the Brain –Then Biodegrade Afterward](https://www.goodnewsnetwork.org/nanoscale-robots-deliver-lifesaving-treatments-to-brain/)**
 
-Business Insider's Lloyd Lee used every robot service he could find in San Francisco, from robotaxis to humanoid cleaning services.
+Tiny “robots” that can deliver lifesaving treatments to the brain have been developed by CalTech scientists.
 
-Business Insider • 1d ago
-
----
-
-**[From Cassette Tapes to Humanoids: TDK Chases Demand for Sensors in Data Centers, Robots](https://www.bloomberg.com/news/articles/2026-11-26/tdk-bets-on-ai-data-centers-and-robots-to-fuel-sensor-growth)**
-
-Bloomberg.com • 1d ago
-
----
-
-**[Why Goldman Sachs rates Unitree a sell and thinks shares could fall 48%](https://www.scmp.com/tech/big-tech/article/3376095/why-goldman-sachs-gives-unitree-robotics-sell-rating-and-sees-48-downside)**
-
-South China Morning Post • 1d ago
-
----
-
-**[Volvo Is Bringing Humanoid Robots Into Its Factories. Here's When They'll Start Working](https://insideevs.com/news/816850/volvo-cars-humanoid-robots-training-factory/)**
-
-The first Aeon units are already being trained at Volvo’s factory in Ghent, Belgium. The next step is giving them real work.
-
-InsideEVs • 2d ago
-
----
-
-**[Video: AGIBOT shows multiple X2 humanoid robots dancing as one team](https://interestingengineering.com/ai-robotics/agibot-x2-humanoids-dance-as-team)**
-
-AGIBOT's X2 humanoids use swarm intelligence and perception to coordinate dance routines, avoid obstacles, and reposition autonomously.
-
-Interesting Engineering • 2d ago
-
----
-
-**[Humanoid robots are coming—sooner than you think](https://www.economist.com/briefing/2026/11/26/humanoid-robots-are-coming-sooner-than-you-think)**
-
-The Economist • 2d ago
+Good News Network • 9h ago
 
 ---
 
@@ -170,15 +136,51 @@ The Economist • 2d ago
 
 Autonomous robots in Los Angeles are organizing millions of items for the sportswear maker Puma ahead of the holiday season.
 
-Los Angeles Times • 5h ago
+Los Angeles Times • 10h ago
 
 ---
 
-**[Robotic exoskeleton helps Shrewsbury seven-year-old take first steps](https://www.bbc.com/news/articles/c6m2517m8804o)**
+**[Last-Mile Challenges For Enterprise Robotics](https://www.forbes.com/sites/johnwerner/2026/11/28/last-mile-challenges-for-enterprise-robotics/)**
 
-Seeing Ellison Fishwick, who has a condition affecting strength, walk was amazing, his family says.
+Forbes • 2h ago
 
-BBC • 1d ago
+---
+
+**[Warren G. Harding robotics team hosts craft show fundraiser](https://www.yahoo.com/news/articles/warren-g-harding-robotics-team-225848422.html)**
+
+Christmas at Harding is a holiday market that brings together around 75 vendors and community members.
+
+Yahoo • 2h ago
+
+---
+
+**['Nobody is going to help us': India's drone and robotics firms face hurdles amid growing military demand](https://www.channelnewsasia.com/asia/nobody-going-help-us-indias-drone-and-robotics-firms-face-hurdles-amid-growing-military-demand-6587486)**
+
+Border tensions and government support are driving India's drone and robotics manufacturers towards defence applications. But experts warn that reliance on imported components and unpredictable military orders could hinder long-term growth.
+
+CNA • 1d ago
+
+---
+
+**[110 Teams Compete in the 2026 Robotics Skills Competition](https://www.usatoday.com/press-release/story/61076/110-teams-compete-in-the-2026-robotics-skills-competition/)**
+
+Shenzhen, China - Nov. 28, 2026 - The 2026 Robotics Skills Competition concluded on November 26 in Longgang District,
+
+USA Today • 11h ago
+
+---
+
+**[Kraken Robotics: I Don't Buy The Doom And Gloom (OTCMKTS:KRKNF)](https://seekingalpha.com/article/4972715-kraken-robotics-i-dont-buy-the-doom-and-gloom)**
+
+Seeking Alpha • 17h ago
+
+---
+
+**[Qualcomm, Cava, and Dutch Bros Earnings and a Robotics IPO](https://www.fool.com/investing/2026/11/27/qualcomm-cava-and-dutch-bros-earnings-and-a-robotics-ipo/)**
+
+Knowing how to control one’s emotions can be just as important as picking the right stocks. Plus, Qualcomm, Cava, and Dutch Bros earnings and a first look at robotics stock Agility Robotics.
+
+The Motley Fool • 1d ago
 
 ---
 
@@ -192,7 +194,7 @@ Tesla Optimus is moving closer to becoming a real household assistant. Elon Musk
 
 📺 Fresh Discovery
 
-👁️ 18K • 👍 159 • 💬 42 • ⏱️ 21:24 • 1d ago
+👁️ 18K • 👍 166 • 💬 42 • ⏱️ 21:24 • 1d ago
 
 ---
 
@@ -202,7 +204,7 @@ Roomba brought robots into millions of homes, but never delivered the iPhone mom
 
 📺 MTS 
 
-👁️ 37K • 👍 110 • 💬 13 • ⏱️ 16:20 • 5d ago
+👁️ 38K • 👍 117 • 💬 13 • ⏱️ 16:20 • 5d ago
 
 ---
 
@@ -220,7 +222,7 @@ Unboxing a 100k Robot from Agibot so it can do my job.
 
 📺 Insert Richie
 
-👁️ 984K • 👍 36K • 💬 581 • ⏱️ 2:04 • 5d ago
+👁️ 993K • 👍 36K • 💬 583 • ⏱️ 2:04 • 5d ago
 
 ---
 
@@ -230,7 +232,7 @@ China is rolling out new humanoid robots at a pace the rest of the world can bar
 
 📺 Prime Insights
 
-👁️ 508K • 👍 5K • 💬 74 • ⏱️ 29:03 • 4d ago
+👁️ 528K • 👍 5K • 💬 81 • ⏱️ 29:03 • 4d ago
 
 ---
 
@@ -240,7 +242,7 @@ Robots are ditching metal joints and growing muscles instead. The 3D-printed leg
 
 📺 Digital Species
 
-👁️ 29K • 👍 793 • 💬 42 • ⏱️ 1:23 • 5d ago
+👁️ 30K • 👍 797 • 💬 42 • ⏱️ 1:23 • 6d ago
 
 ---
 
@@ -250,7 +252,7 @@ A San Francisco lab is showing off Iris, a humanoid robot with a mood informed b
 
 📺 NBC News
 
-👁️ 45K • 👍 328 • 💬 122 • ⏱️ 3:53 • 3d ago
+👁️ 45K • 👍 329 • 💬 124 • ⏱️ 3:53 • 4d ago
 
 ---
 
@@ -260,27 +262,25 @@ I finally got my first humanoid robot! Meet Boomy, a bipedal AI humanoid robot f
 
 📺 Eric’s Tech World
 
-👁️ 30K • 👍 313 • 💬 45 • ⏱️ 13:13 • 6d ago
+👁️ 31K • 👍 319 • 💬 46 • ⏱️ 13:13 • 6d ago
 
 ---
 
-**[Elon Just Gave A Huge Optimus Update | It&#39;s Not Good News](https://www.youtube.com/watch?v=PcIUEgNQyXM)**
+**[Putin Raises His Eyebrows As Humanoid Robots Put On A Spectacular Dance Show](https://www.youtube.com/watch?v=95TM0MbfP6g)**
 
-Thanks to Albert for sponsoring this video. Genius is an AI-powered financial assistant. Genius can make mistakes. Albert Genius ...
+Russian President Vladimir Putin witnesses a spectacular dance performance by AI-powered humanoid robots at the AI Journey ...
 
-📺 Ryan Shaw
+📺 NDTV Profit
 
-👁️ 140K • 👍 2K • 💬 298 • ⏱️ 16:03 • 5d ago
+👁️ 143K • 👍 677 • 💬 130 • ⏱️ 3:28 • 2d ago
 
 ---
 
-**[This indigenous Indian robot is a game changer](https://www.youtube.com/watch?v=AdZ03ntczI4)**
+**[RC Dinosaur Trips During a Park!🦖Who will  win ?Encounter #robot #ruko #toys #robotics #funny #rc](https://www.youtube.com/watch?v=tlpxeb-BkZs)**
 
-XMachines is a Hyderabad-based robotics and AI company founded in 2017 to bridge the technology gap in Indian agriculture.
+📺 Smarttoy Ruko
 
-📺 RuntimeBRT
-
-👁️ 74K • 👍 3K • 💬 59 • ⏱️ 2:22 • 5d ago
+👁️ 5K • 👍 51 • ⏱️ 0:23 • 2h ago
 
 ---
 
