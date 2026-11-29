@@ -3,21 +3,21 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-11-29T09:55:16.209837+00:00'
+updated: '2026-11-29T18:33:19.957464+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
+- social
 - news
 - videos
-- social
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Last Updated:** November 29, 2026 at 09:55 UTC  
+**Last Updated:** November 29, 2026 at 18:33 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -52,7 +52,7 @@ We're now testing Asimov 1 outdoors, starting with the new walking gait. We're w
 
 I made teleop demo of the open source Enhanced Amazing Hand by Lerobot/Hugging Face/Pollen. I already made video on how to build one if you are interested: https://youtu.be/J6ybTv8J3jY The cost is around 200-300$ if you use more expensive servos and 100$ if you use cheaper ones. Next step is to integrate it with SO101 arms and do "full body" teleop. Here's this video on YT: https://youtu.be/z-As3tA0Qe4 Amazing Hand repo: https://github.com/pollen-robotics/AmazingHand
 
-13d ago
+14d ago
 
 ---
 
@@ -60,7 +60,7 @@ I made teleop demo of the open source Enhanced Amazing Hand by Lerobot/Hugging F
 
 Next robot will be a rover with the turret on top of it. Since it’s fixed the rover will let me learn gazebo or Isaac. Getting into the simulation next! The turret thought me so much!
 
-14d ago
+15d ago
 
 ---
 
@@ -82,7 +82,7 @@ Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie ch
 
 **[VICON VERO 2.2 MOTION CAPTURE CAMERA SYSTEM FOR SALE](https://www.reddit.com/r/robotics/comments/1xwsrgh/vicon_vero_22_motion_capture_camera_system_for/)**
 
-13d ago
+14d ago
 
 ---
 
@@ -94,7 +94,7 @@ Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie ch
 
 **[I built ROS 2 natively on Android. What do you think?](https://www.reddit.com/r/robotics/comments/1xw5ks2/i_built_ros_2_natively_on_android_what_do_you/)**
 
-14d ago
+15d ago
 
 ---
 
@@ -112,55 +112,7 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 **[Humanoid robots are coming—sooner than you think](https://www.economist.com/briefing/2026/11/26/humanoid-robots-are-coming-sooner-than-you-think)**
 
-The Economist • 2d ago
-
----
-
-**[Robots could be doing household chores in just 1-2 years, Chinese EV firm says](https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html)**
-
-Xpeng Co-President Brian Gu shared his humanoid robot predictions with CNBC in an interview Thursday.
-
-CNBC • 3d ago
-
----
-
-**[Samsung Electronics gears up for debut of its first humanoid robot](https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/)**
-
-Reuters • 6h ago
-
----
-
-**[Why Goldman Sachs rates Unitree a sell and thinks shares could fall 48%](https://www.scmp.com/tech/big-tech/article/3376095/why-goldman-sachs-gives-unitree-robotics-sell-rating-and-sees-48-downside)**
-
-South China Morning Post • 1d ago
-
----
-
-**[From Cassette Tapes to Humanoids: TDK Chases Demand for Sensors in Data Centers, Robots](https://www.bloomberg.com/news/articles/2026-11-26/tdk-bets-on-ai-data-centers-and-robots-to-fuel-sensor-growth)**
-
-Bloomberg.com • 2d ago
-
----
-
-**[Volvo Is Bringing Humanoid Robots Into Its Factories. Here's When They'll Start Working](https://insideevs.com/news/816850/volvo-cars-humanoid-robots-training-factory/)**
-
-The first Aeon units are already being trained at Volvo’s factory in Ghent, Belgium. The next step is giving them real work.
-
-InsideEVs • 3d ago
-
----
-
-**[Video: AGIBOT shows multiple X2 humanoid robots dancing as one team](https://interestingengineering.com/ai-robotics/agibot-x2-humanoids-dance-as-team)**
-
-AGIBOT's X2 humanoids use swarm intelligence and perception to coordinate dance routines, avoid obstacles, and reposition autonomously.
-
-Interesting Engineering • 3d ago
-
----
-
-**[Robots will have a staggering economic impact](https://www.economist.com/leaders/2026/11/26/robots-will-have-a-staggering-economic-impact)**
-
-The Economist • 2d ago
+The Economist • 3d ago
 
 ---
 
@@ -168,15 +120,63 @@ The Economist • 2d ago
 
 Xpeng says its robots could be doing household chores in a few years at most, as latest generation of humanoid is revealed.
 
-TechRadar • 1d ago
+TechRadar • 2d ago
 
 ---
 
-**[Nanoscale ‘Robots’ Deliver Lifesaving Treatments to the Brain –Then Biodegrade Afterward](https://www.goodnewsnetwork.org/nanoscale-robots-deliver-lifesaving-treatments-to-brain/)**
+**[Samsung Electronics gears up for debut of its first humanoid robot](https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/)**
 
-Tiny “robots” that can deliver lifesaving treatments to the brain have been developed by CalTech scientists.
+Reuters • 15h ago
 
-Good News Network • 17h ago
+---
+
+**[AI helps a robot dog go on a solo hike in the Swiss Alps](https://techxplore.com/news/2026-11-ai-robot-dog-solo-hike.html)**
+
+Tech Xplore • 5h ago
+
+---
+
+**[7 medical robots changing modern healthcare from surgery to hospital logistics](https://interestingengineering.com/ai-robotics/7-medical-robots-changing-modern-healthcare)**
+
+Discover 7 medical robots advancing cardiac surgery, lung biopsies, brain stimulation, and 24/7 clinical supply delivery in modern hospitals.
+
+Interesting Engineering • 15h ago
+
+---
+
+**[Fire-suited robot dog withstood 1,832 Fahrenheit blaze in tests — operated for 10 minutes in the extreme heat without damage, lightweight 6mm material will soon be tested for human firefighters](https://www.tomshardware.com/tech-industry/robotics/fire-suited-robot-dog-withstood-1-832-fahrenheit-blaze-in-tests-operated-for-10-minutes-in-the-extreme-heat-without-damage-lightweight-6mm-material-will-soon-be-tested-for-human-firefighters)**
+
+Chinese robotics engineers have developed a fireproof robotic dog.
+
+Tom's Hardware • 6h ago
+
+---
+
+**[Samsung Will Reportedly Reveal Its First Humanoid Robot At CES](https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/)**
+
+The debut will follow up on the company’s recently-created robotics division.
+
+Engadget • 50m ago
+
+---
+
+**[Robots will have a staggering economic impact](https://www.economist.com/leaders/2026/11/26/robots-will-have-a-staggering-economic-impact)**
+
+The Economist • 3d ago
+
+---
+
+**[India’s Humyn Labs raises $47M to feed US robotics companies the data they need](https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/)**
+
+Founded in February, Humyn Labs competes with startups such as Mecka AI and XDOF, with about 90% of its revenue coming from the U.S.
+
+TechCrunch • 11d ago
+
+---
+
+**[Exclusive | Genesis AI, a Robotics Startup, Raises $500 Million](https://www.wsj.com/cio-journal/genesis-ai-a-robotics-startup-raises-500-million-35198457)**
+
+WSJ • 12d ago
 
 ---
 
@@ -184,23 +184,11 @@ Good News Network • 17h ago
 
 ## YouTube Videos: "robotics"
 
-**[China&#39;s New IRON AI Robot Just Made History (Breaks the Rules of Robotics)](https://www.youtube.com/watch?v=KZrbRlAaS2c)**
+**[He Built a Secret Robot Inside His Weakest Fighter and Shocked Everyone!](https://www.youtube.com/watch?v=2zQX8tU2hU4)**
 
-China's XPENG just made history with IRON, the humanoid robot that hosted an automotive press conference, gave its own ...
+📺 Lazy Kitten
 
-📺 MACHINEKIND
-
-👁️ 6K • 👍 111 • 💬 24 • ⏱️ 12:18 • 11h ago
-
----
-
-**[Everyone is Getting Humanoids Wrong](https://www.youtube.com/watch?v=ai1Gg0oeVTk)**
-
-Roomba brought robots into millions of homes, but never delivered the iPhone moment for home robotics. Matic thinks it can.
-
-📺 MTS 
-
-👁️ 38K • 👍 126 • 💬 13 • ⏱️ 16:20 • 5d ago
+👁️ 73K • 👍 1K • 💬 44 • ⏱️ 2:14 • 4d ago
 
 ---
 
@@ -210,35 +198,17 @@ Unboxing a 100k Robot from Agibot so it can do my job.
 
 📺 Insert Richie
 
-👁️ 1.0M • 👍 37K • 💬 587 • ⏱️ 2:04 • 6d ago
+👁️ 1.0M • 👍 37K • 💬 594 • ⏱️ 2:04 • 6d ago
 
 ---
 
-**[He Built a Secret Robot Inside His Weakest Fighter and Shocked Everyone!](https://www.youtube.com/watch?v=2zQX8tU2hU4)**
+**[Everyone is Getting Humanoids Wrong](https://www.youtube.com/watch?v=ai1Gg0oeVTk)**
 
-📺 Lazy Kitten
+Roomba brought robots into millions of homes, but never delivered the iPhone moment for home robotics. Matic thinks it can.
 
-👁️ 72K • 👍 1K • 💬 43 • ⏱️ 2:14 • 3d ago
+📺 MTS 
 
----
-
-**[Unitree Human Harness – Control a Robot With Your Body](https://www.youtube.com/watch?v=dENUtEqLV2k)**
-
-Unitree has demonstrated its Guardian V3.0 full-body teleoperation system, allowing humans to control humanoid robots through ...
-
-📺 RainDust
-
-👁️ 1K • 👍 42 • 💬 11 • ⏱️ 1:58 • 7h ago
-
----
-
-**[3D-Printed Robot Muscles?! The Wild Rise of Bionic Bots #technology #futuretech #robotics](https://www.youtube.com/watch?v=QMSpwvOttIc)**
-
-Robots are ditching metal joints and growing muscles instead. The 3D-printed legs at the start are wild enough, but the second ...
-
-📺 Digital Species
-
-👁️ 30K • 👍 801 • 💬 43 • ⏱️ 1:23 • 6d ago
+👁️ 40K • 👍 144 • 💬 14 • ⏱️ 16:20 • 6d ago
 
 ---
 
@@ -248,7 +218,27 @@ China is rolling out new humanoid robots at a pace the rest of the world can bar
 
 📺 Prime Insights
 
-👁️ 546K • 👍 6K • 💬 94 • ⏱️ 29:03 • 4d ago
+👁️ 555K • 👍 6K • 💬 97 • ⏱️ 29:03 • 4d ago
+
+---
+
+**[3D-Printed Robot Muscles?! The Wild Rise of Bionic Bots #technology #futuretech #robotics](https://www.youtube.com/watch?v=QMSpwvOttIc)**
+
+Robots are ditching metal joints and growing muscles instead. The 3D-printed legs at the start are wild enough, but the second ...
+
+📺 Digital Species
+
+👁️ 31K • 👍 821 • 💬 45 • ⏱️ 1:23 • 6d ago
+
+---
+
+**[This Chinese Humanoid Robot Is Dancing Better Than Humans! 🤯🤖](https://www.youtube.com/watch?v=UAUUU2gZ6fY)**
+
+A humanoid robot taking on human dancers! AiMOGA's full-sized robot performs synchronized dance and martial arts moves ...
+
+📺 Nexio Core
+
+👁️ 40K • 💬 3 • ⏱️ 0:06 • 6d ago
 
 ---
 
@@ -262,23 +252,33 @@ A San Francisco lab is showing off Iris, a humanoid robot with a mood informed b
 
 ---
 
-**[My FIRST Programmable Humanoid Robot! | Noetix Boomy Full Test](https://www.youtube.com/watch?v=6cbdl5iDC1U)**
+**[Unitree Human Harness – Control a Robot With Your Body](https://www.youtube.com/watch?v=dENUtEqLV2k)**
 
-I finally got my first humanoid robot! Meet Boomy, a bipedal AI humanoid robot from @NoetixRobotics that walks on two legs and ...
+Unitree has demonstrated its Guardian V3.0 full-body teleoperation system, allowing humans to control humanoid robots through ...
 
-📺 Eric’s Tech World
+📺 RainDust
 
-👁️ 32K • 👍 321 • 💬 45 • ⏱️ 13:13 • 6d ago
+👁️ 2K • 👍 49 • 💬 14 • ⏱️ 1:58 • 16h ago
 
 ---
 
-**[This indigenous Indian robot is a game changer](https://www.youtube.com/watch?v=AdZ03ntczI4)**
+**[Putin Raises His Eyebrows As Humanoid Robots Put On A Spectacular Dance Show](https://www.youtube.com/watch?v=95TM0MbfP6g)**
 
-XMachines is a Hyderabad-based robotics and AI company founded in 2017 to bridge the technology gap in Indian agriculture.
+Russian President Vladimir Putin witnesses a spectacular dance performance by AI-powered humanoid robots at the AI Journey ...
 
-📺 RuntimeBRT
+📺 NDTV Profit
 
-👁️ 75K • 👍 3K • 💬 59 • ⏱️ 2:22 • 6d ago
+👁️ 155K • 👍 740 • 💬 141 • ⏱️ 3:28 • 3d ago
+
+---
+
+**[What happens when you let #robots run your life for a day? #AI #tech #AIrobots #robotics](https://www.youtube.com/watch?v=n73GYyaSjUg)**
+
+Business Insider is a global newsroom covering business, technology, innovation, and the economy. Visit our homepage for the ...
+
+📺 Business Insider
+
+👁️ 29K • 👍 1K • 💬 54 • ⏱️ 2:56 • 3d ago
 
 ---
 
