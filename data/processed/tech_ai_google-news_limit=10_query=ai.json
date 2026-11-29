@@ -5,6 +5,76 @@
   "search_query": "ai",
   "articles": [
     {
+      "headline": "A.I. Is His Wingman",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObF9tRFlzckZldXB1b2diSXRhNzZxbWVneW02NUZBZVpBTDcxU01rVjdTemJrcnU4NkdTR05fMXduYlYtbEpRZFBaUEsyQmU1NEJKT080dU91UzZIUmlxQTJHT19JdGFrTmhseC1qYVBwcVdpS3UyOTBFV0RJRXNyYw?oc=5",
+      "pub_date": 1795954593.0,
+      "article_url": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "I\u2019ve joined the Muse mafia: but Meta\u2019s new AI assistant is basically a protection racket | Emily Bell",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLUw4RmxhUFdIWXpZRmRzLTllRW90N0d5eUZ6RGJpNmJjMjBVMlRDWWVONEF6NndycHdPVXhUS3hzeC15dVYtTW5oUFVLM0Q4eTdmcDluU1YtZXNXN1BwcGx6clJycE1pXzByQUFiSTRaYzhZVGdDS2xCNnJkaWlyQS1EMkNDNWktbE1qTWZGMVNSNUxNRVdpUEN0c25wVDM5SHFQMEFINA?oc=5",
+      "pub_date": 1795957200.0,
+      "article_url": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
+      "image": "https://i.guim.co.uk/img/media/2db042e2d6173eb91cf36ec356a8098aa7d6359b/404_0_2156_1724/master/2156.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=3010f50f3d2a08ca03aaf961d51f6804",
+      "description": "The application clearly has good uses, but in truth it is being sold to protect us from the world AI itself created, says writer and academic Emily Bell"
+    },
+    {
+      "headline": "First AI-Enabled Black Friday Results In Fewer Store Shoppers, More Spending",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLTZ2emZzYi01blpLM290SGtmbGVWNkNpSVFQX2x3WXk0dEpaRDhLZEpRcFRsYmhxdEhxVG5VWFEzeGtvUXp5LVhMdm01RU5mV3J6ZGF4WWpzQTlJNTY4ZWp4Mm4xYU8xaU1RRkM3MmFCaUFRNl9LUHdDdG5tQTc5YzA2U0VHaS02ZWZrMXNncEJ3elJSTE1mMm12VWd0RS05ei1DeXJ5a1F5NGh5d0NudlJKVjVLYm9UVF9FVHB4V3htZ1A3Tzc4?oc=5",
+      "pub_date": 1795974848.0,
+      "article_url": "https://www.forbes.com/sites/pamdanziger/2026/11/29/first-ai-enabled-black-friday-results-in-fewer-store-shoppers-more-spending/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Mercor Plans Asia Expansion as Demand for AI Training Data Grows",
+      "source": "The Information",
+      "source_url": "https://www.theinformation.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQVhxLURiaF9weGZfdlg1dzZ6M1haaW5DTklhelRsaXNPMDZ2a2NCWURoeUtwNVFKZE5IUXRURFdPcGVOazhUdGpzYTlZOU5MQlVWbjZjZHlJQjhMWDZqdzkyOXFWS3RDTFB1bFJaMnQzeTI0RHd1ZUJYUkFkTFNwUHVyX3dnc1NXSy1la291S0ZWT1ZjdFQ1ZGM3X2Uwdw?oc=5",
+      "pub_date": 1795975200.0,
+      "article_url": "https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows",
+      "image": "https://tii.imgix.net/production/articles/18301/4cbd0513-b7ed-41b5-9679-001f2d04d977.png?fm=jpg&auto=compress&w=1200&frame=0",
+      "description": "AI data startup Mercor is planning to open an office in Asia next year as it seeks to expand its clientele in the region, including Chinese AI model developers, according to two people with knowledge of the plan. San Francisco-based Mercor, which provides AI training data and services for ..."
+    },
+    {
+      "headline": "Using Muse, ChatGPT's dots or Grok Bot on Cyber Monday? How to let an AI agent shop without getting burned",
+      "source": "Yahoo",
+      "source_url": "https://www.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPemxtNVoyR1puclM0c3hwRzFFV1FkazRYbmc5TmtnT1Q3RlRaYjJRa0ZnWndHUi1SWjhfQTF4enJLM2dDRnpNWUVDaUhoOVZCTk1Nb3VFakZCbFQtdHVFeUpjeGMtUlVFVmVndEFDazNkck8wVmpGSm1TWFJCd0owN1pOTkM1QUoxcjJYbXQtTGxFajVLOTFKVlB4VUtvT1pLVW5rOV9WbVh3WnR3NmJDLUlRejhaWHN2bk9zbTZuTzl0MmNCM1kxRl9NaVpTRU9IdmdfTTFpTTUxZUl5UXNOVE5iN3p4czY3aGcxdw?oc=5",
+      "pub_date": 1795973753.0,
+      "article_url": "https://www.yahoo.com/news/us/article/using-muse-chatgpts-dots-or-grok-bot-on-cyber-monday-how-to-let-an-ai-agent-shop-without-getting-burned-173553106.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/7c71e32b5f63ec9ea93ae0c11a58a7f1efb0c1312e76e787bc541e8726b62071/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F51399dae-51e4-4e1a-88d9-386078947b50",
+      "description": "AI agents from Meta, OpenAI and xAI can now buy things for you. How Muse, ChatGPT's dots and Grok Bot pay, and what to do and avoid on Cyber Monday."
+    },
+    {
+      "headline": "Will AI kill the stop-motion star? This director says it\u2019s up to you",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRTA4RlBuYUlPNEJkQUNsREZtb1BjUjdVZ05NWW1VNndodUNkU2Qwb09fZWY5dy16bENjSmNRZmRNS1VISjNCek1DdDBETW9SVTZRU2NycUp0bEhNM0JvOXl4bXJpMm95V1Vqa1gxNlJZcHpERkN3T2dpNjdMQjZsZjV5QUxSb1poM3locE1fSWVjUllV?oc=5",
+      "pub_date": 1795946415.0,
+      "article_url": "https://www.cnn.com/2026/11/29/business/wildwood-stop-motion-animation-movies-ai-hollywood",
+      "image": "https://media.cnn.com/api/v1/images/stellar/prod/wwd-bts-00093-rgb-approved.jpg?c=16x9&q=w_800,c_fill",
+      "description": "Ask an AI chatbot what the Oscar frontrunner is for best animated feature and the answer is \u201cWildwood.\u201d That\u2019s a bit ironic, since the film is defiantly anti-AI, using 233 puppets with 142,030 interchangeable facial expressions shot across 132 hand-built sets."
+    },
+    {
+      "headline": "College Board says hackers likely used AI to access student accounts",
+      "source": "NPR",
+      "source_url": "https://www.npr.org",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOUhKVzlmekh0dWt3VE5SWXM1SWpiRUxvRkJYbEExTkNtSzVTM3BTamFRa0FweERkdC1RdVRXWjhWVTRvTHJaWFh4bmkxTHR0R3k4TlJGcDVNR1FhXzl1MVp3S0xERXNvQnA5a00yek5TYUJiX2ROdGNDRU1jZ3VMRHVkUkNJbnVPeWpkNHJSV3RaNU44LW85MA?oc=5",
+      "pub_date": 1795969970.0,
+      "article_url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4667x2625+0+204/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fad%2Fb7%2F5f03292a47d6a55a21f0d68e176c%2Fgettyimages-2304715858.jpg",
+      "description": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users."
+    },
+    {
       "headline": "Google halts 'illegal construction' of Belgian AI data centre",
       "source": "BBC",
       "source_url": "https://www.bbc.com",
@@ -15,96 +85,26 @@
       "description": "The legal row comes as global backlash against data centres grows over environmental concerns."
     },
     {
-      "headline": "AI data center boom strains construction labor across the U.S.",
+      "headline": "AI is tackling one of healthcare\u2019s least glamorous problems: The staff rota",
       "source": "CNBC",
       "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZlk5SXpqS0dld25tZjVZb0dndDNRaG0zS01pU2p0WUlQdl9EV3N6Q3h0T2F3ekdzbV9vazFDRWdEajByOHV3bUt5V2lJZ3NHSkpWWjBuc2N2dkY0NVZ4TlJfN21LanJ3aThJMUNLZkxDOWNuS1c4QWxsRW9pc1BmREw0TkE1WEdXTXJ1cWgxSdIBlAFBVV95cUxQQldXT0NtOGotNWMxTUxEUVktZkhiS3FYRHFPLVUzSU9zN3BvSzkyQmpZRlpmSnVnczFGd0taY1ZXNDJZM1drMW8wZXlqMTRnT3RqNU1FdFYtR1hZeG9tVFBWdXZHU3lkNUNqbXZsMElSejN2cnBVejNDTTUwR3lMVkFnVkF5WFBEbVotUGctaW5JN21F?oc=5",
-      "pub_date": 1795874401.0,
-      "article_url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108558526-1795538783249-gene.jpg?v=1795538827&w=1920&h=1080",
-      "description": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways."
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOG42R3VBTC16R2l1ZkNRd0RIS1dtbllmeG9yRHB3SGpTZFpZaGVHamJ3QVdOck9IN1JkSTJuMDh6LVdaSUxyV0NuZ256ZGJ4YnlSaFVwdF9yZGpZeXpaYkZJWlhZLThLTFZFNDkxeEpIRGExeWVOOFl5enMyOHRTYtIBhgFBVV95cUxQaXhGU1FlaHgyTnlTZnAwbk5DRnZhdzNMRmdrbkxidEMtWFFvVXpwOE9xX3dZMEIxQm9TdklqWUx2QThtUHh2a2JnOUFDRHI5bElySm5XN052WmxUVHpKM2RzWW85QVFIeE1DUFQ1ZTBhdHpCWU1mOHJ0RFlOOUZpcmhVQzhZUQ?oc=5",
+      "pub_date": 1795932002.0,
+      "article_url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108560115-1795787470816-gettyimages-1178748290-f0268869.jpeg?v=1795787490&w=1920&h=1080",
+      "description": "Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork."
     },
     {
-      "headline": "How feasible are AI data centers in space? Unpacking SpaceX's plan to launch a million satellites",
-      "source": "DW.com",
-      "source_url": "https://www.dw.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZjBEa29Pd0FpdFlTNzRkeHoySXFJVEhvS0ZTYWVoN085cm5peVVUeW9PeWdPX3BwVzV5YzdEeUZRQzczNnZ1SEZkdXVLRGhPMnk2RWQ1YWhwMnJha2ZqV1JCNE1BNU10M0FnLXFmU3RaU3p2T2Q2RElkaDZXOHRvRVVpM1NMdTZfcnZMdktCUnFUbU5vdXZ2ZVhqLUN6VktHQ0Y00gGjAUFVX3lxTE8tMlJCa2ZhQWZFa19XLWxLdWVFM2RsTUUwbUtsT2FfYzgwRndjWHFkb3dkR0Zkd2Z2N19TZkFSVW52cXpfNk9kS1FfUXRjUnQyc1RPUkM4RC1mWUxGMGcyVWVEUXprMTF1cmZtUzZKWXM2Z2x5QXBvYi1fTEY2My1RYnZOUTI0bll4NGdoZjBWSHhOZjlTYkpnVFRYVHItT1BKSXM?oc=5",
-      "pub_date": 1795899795.0,
-      "article_url": "https://www.dw.com/en/ai-data-centers-in-space-millions-of-satellites-and-so-many-unknowns/a-80080166",
-      "image": "https://static.dw.com/image/79951752_6.jpg",
-      "description": "SpaceX is seeking approval to launch a million satellites into orbit to build AI data centers in space. Experts are skeptical, citing many unanswered questions. At the top of the list: Who owns the sky?"
-    },
-    {
-      "headline": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUU5cGE3MUZiN29oWXNmVlVxVzJqOVpMNGxHNzVIZGdfSUdZTHNsTmluMDR0WmJ4bnlyaTcya19nRDJqQjgzcTJlb29VV1JpU3VqNGVELUNQWG9kSHZRVk1SMnR4S2Z2cTBwTEdFYk56d2lOeGNIQ0Vjd0dBRXRnakNVV0IxUWpIZTZRSlNXR2JzdTRMTlNNMmtFdFk?oc=5",
-      "pub_date": 1795932120.0,
-      "article_url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
-      "image": "https://i.guim.co.uk/img/media/0c22ffcb4fedc6fcc9a3c1433860db22fbadd1be/600_0_6046_4835/master/6046.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a01f9a5fc67514d8ddc642a8487cd2a7",
-      "description": "After feeling overwhelmed by AI\u2019s power, leading professors say value in maths is more than simply finding solutions to problems"
-    },
-    {
-      "headline": "A.I. Has Upended Math. Is Physics Next?",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBRzliUkZ4MXBfUDFpLXdhSmN2NGFreDhvSEhsVzJPOFJhM1EyR0ZmeGNUZ1hSVmkteWc4ODhLcW1wLWY3Y1hqZ3hFZnl3YXZGZlZUOXl0d05XdjZnRHFGTloxcFdLMS1janU0S1g5UUctSE5JQ1hZ?oc=5",
-      "pub_date": 1795860058.0,
-      "article_url": "https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "The Guardian view on AI and the Riemann hypothesis: a triumph of intelligence, a test of democracy | Editorial",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNck85T2V2MDhYbndMQnZoUE1qRHB4a0FnUmRfS3FhemZZMlJaZmtmb0hWVEhIaTZVX09TYlprdExOMGcyNFZlM2h5X1JQZXNuUHAtT1dDWGYwTjNRNkZLUm1tX082bjFLSThPYVF6ZW4xU085dWZOXzA2ZGRFUTlQekRtaDhzNEZmYldIM09oTjVuV1VfYlRmcm04T2FoTnlGMnIwMkQ0YmlaZnpTNDlfU2NnTnpjTHgwcG9YM3pCWFQzVW5SeXJEQjJYNzFnYWJlcC0tdElYb0lHUVlqMXk0NkVndTU?oc=5",
-      "pub_date": 1795806660.0,
-      "article_url": "https://www.theguardian.com/commentisfree/2026/nov/27/the-guardian-view-on-ai-and-the-riemann-hypothesis-a-triumph-of-intelligence-a-test-of-democracy",
-      "image": "https://i.guim.co.uk/img/media/bd8b97989478ecff9f2fcd62d27b70788c8ca338/1000_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=d65e92ad9db1c02cf98c1e0cfbd262c8",
-      "description": "Editorial: Machines are solving problems that have been beyond the reach of human ingenuity. Their growing power must not become the sole preserve of billionaires"
-    },
-    {
-      "headline": "\u2018An impossible argument to win\u2019: What it\u2019s like to be told AI wrote your story",
-      "source": "CNN",
-      "source_url": "https://www.cnn.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMW44WEF6azM4UzdZU0NrX1ZDQ2VWazJ6NTAtOFlEWGt1VkMycnBOaEExYU5aeHUwcjVsRkI4c1lHSjBlNEpqUGczLU5DTkJKS1pnUFd0Qjc4ajRUVUpQNHdQSTBvLXpQenRpMURVdlhadlhuOFZiY0dqSTZTeUYxWHNfdXlFU2tqZ19hV01rbGFXVUk?oc=5",
-      "pub_date": 1795942815.0,
-      "article_url": "https://www.cnn.com/2026/11/29/africa/simbarashe-kundizeza-caine-prize-ai-controversy-cec",
-      "image": "https://media.cnn.com/api/v1/images/stellar/prod/c-img-9698-59.jpg?c=16x9&q=w_800,c_fill",
-      "description": "Caine Prize winner Simbarashe Kundizeza speaks of his experience after being cleared of the accusation that his short story, \u201cThe Blue Fighter,\u201d was AI-generated."
-    },
-    {
-      "headline": "Instacart uses AI to test the most you'll pay for each grocery item, author says",
-      "source": "Yahoo",
-      "source_url": "https://www.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcVhneDBZX1lZcXlWZzZFTElRcFh2OEkyZzh0ZmZLNUtsWHlSUng5UE5PTFlkQ2FGRnFOeDJ4dHJPRm85MXVMQ0pmQmdGSEhrNEVVZUZwU01Wa1VRNTE4ODA2YjJZRW51LUpIZm9YQ1YtY3A5SGpuaHdZQ0gxRVdHbEJSdW5yYzlz?oc=5",
-      "pub_date": 1795943100.0,
-      "article_url": "https://www.yahoo.com/news/us/articles/instacart-uses-ai-test-most-090500345.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/b2c76c48e4e95da3095e5e5e8f42e7f3f65007754e7d85e1fef99258562a09a7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cool_down_737%2Fea66d304105929758adc8f9730baace2.jpg",
-      "description": "After a customer adds tuna, for example, mayonnaise could become more expensive, she said."
-    },
-    {
-      "headline": "Opinion:You can't spell pain without A.I.",
-      "source": "CT Mirror",
-      "source_url": "https://ctmirror.org",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE14eFhYRHFaTWFSNE1FcHJEWGVZT0IwdndWNGdrV0ROeDh0RG94QzYwaVFHUDZVQnhqYUE4UXZjWWpyVVFza0RHak5ncW44blNTa2d5MU9zeXljdFdRMmJBc3BNRWY5MWg0alhPd3h4VmJsZw?oc=5",
-      "pub_date": 1795944600.0,
-      "article_url": "https://ctmirror.org/2026/11/29/you-cant-spell-pain-without-a-i/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Opinion | Don\u2019t Buy the A.I. Bubble Talk. This Is How Markets Should Work.",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTEZFNXZzb3N4MUw4a19zRTVLNUhPenFjZ054aFNJR1NpWkFLMFRBVE41VkNHbkJ1bmRkeWhzSE5qeUZBVWdzQlhIV3dmTVVYMkc0U3ZPRk5paG94YnFqRWxPdnJYeEw2N0E1T1IxRG5zZi1IS2kwaFFEM18wcFdoOHZKZnFiWEhON2c?oc=5",
-      "pub_date": 1795867215.0,
-      "article_url": "https://www.nytimes.com/2026/11/28/opinion/ai-boom-companies-investments-tech.html",
-      "image": null,
-      "description": null
+      "headline": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings",
+      "source": "NBC News",
+      "source_url": "https://www.nbcnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOclE5WEE1WmQyd09ld054RHJoTFg5T0dOejRuN3BfV0xlRVhpTjJHc2NfRWJ4WG9zSGdxc2d5bUg1SUpUOHRja0lSU1BKcHQ1NkZyS1QzYnY0Zjc1VS1RRlFBYkV2Y3hhR19relhESUVRVFg0d0VySEtPclFxNkp3VzZidDV1QTB6Qy1HTkNBVTREOHhRYmgwM3pGNWh1TThXZk9sNUFMY2FuWkxRR0NhNERKZVFTX3RpMEIw?oc=5",
+      "pub_date": 1795972303.0,
+      "article_url": "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261116-3x2-huang-sjr-1352-6782b0.jpg",
+      "description": "The California Democrat said if China is smuggling the company\u2019s chips, it could allow the country to catch up or beat the U.S. in what he called the \u201cAI race.\u201d"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-11-29T09:55:09.453829+00:00"
+  "fetched_at": "2026-11-29T18:33:09.199775+00:00"
 }
