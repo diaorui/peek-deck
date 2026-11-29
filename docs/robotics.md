@@ -3,21 +3,21 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-11-29T01:53:48.265322+00:00'
+updated: '2026-11-29T09:55:16.209837+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- social
 - news
 - videos
+- social
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Last Updated:** November 29, 2026 at 01:53 UTC  
+**Last Updated:** November 29, 2026 at 09:55 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -36,7 +36,7 @@ Robotics research and industry news
 
 Hey everyone! I’ve been exploring robot learning, world models, and physical AI lately, and I’m looking to connect with people who share similar interests. I feel like there’s a lot of interesting stuff to build in this space right now, and I’d love to meet researchers, engineers, or anyone interested in exploring ideas and potentially building something together. If this sounds like you, feel free to comment or DM me. Would love to chat!
 
-13d ago
+14d ago
 
 ---
 
@@ -44,7 +44,7 @@ Hey everyone! I’ve been exploring robot learning, world models, and physical A
 
 We're now testing Asimov 1 outdoors, starting with the new walking gait. We're writing a paper on it and plan to open-source it.
 
-13d ago
+14d ago
 
 ---
 
@@ -68,7 +68,7 @@ Next robot will be a rover with the turret on top of it. Since it’s fixed the 
 
 Hello, I want to participate in th genius robotics olympiad. The allowed kits are REV, TETRIX, VEX-EXP, VEX-V5, VEX-Pro, goBilda, other comparable robotics kits, or student-developed robots using similar motor power and operating at 12 V or less. The issue is that I don't have access to any of those. The best motors and hubs I can use are mbot and Lego mindstorm, which are both pretty weak. Are there any cheap motors and a hub? They must be controlled remotely.
 
-13d ago
+14d ago
 
 ---
 
@@ -76,7 +76,7 @@ Hello, I want to participate in th genius robotics olympiad. The allowed kits ar
 
 Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie chassis and an accelerometer and gyroscope sensor,all of which wirelessly controlled Im trying to make the wires look better cuz rn its just wire hell... Im tryna use single core wire so any advice?
 
-13d ago
+14d ago
 
 ---
 
@@ -102,7 +102,7 @@ Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie ch
 
 Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom legs, hands or actuators, with a Mac mini M4 Pro strapped to its back running an open language model entirely offline. That seems backwards from how people usually talk about humanoid hardware, where the hard part is supposed to be the actuators and the dexterous hand, the stuff that takes years to engineer. Apple apparently skipped all of that and just bought the body. Same week, Unitree itself had a supplier deliver it a bolt-on "brain backpack" for extra compute, treating its own compute stack as a separate module you can plug onto the body after the fact. If the maker of the body thinks of the brain as removable, and an outside company can drop its own brain onto that body and get a 91 percent hit rate in unfamiliar rooms, the chassis starts to look like something you buy off a shelf rather than something you have to own end to end. Is there an engineering reason the body stays hard to copy even once this happens, or is the leg-and-hand work already commoditizing faster than the training-and-software side?
 
-14d ago
+15d ago
 
 ---
 
@@ -110,11 +110,51 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
+**[Humanoid robots are coming—sooner than you think](https://www.economist.com/briefing/2026/11/26/humanoid-robots-are-coming-sooner-than-you-think)**
+
+The Economist • 2d ago
+
+---
+
 **[Robots could be doing household chores in just 1-2 years, Chinese EV firm says](https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html)**
 
 Xpeng Co-President Brian Gu shared his humanoid robot predictions with CNBC in an interview Thursday.
 
-CNBC • 2d ago
+CNBC • 3d ago
+
+---
+
+**[Samsung Electronics gears up for debut of its first humanoid robot](https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/)**
+
+Reuters • 6h ago
+
+---
+
+**[Why Goldman Sachs rates Unitree a sell and thinks shares could fall 48%](https://www.scmp.com/tech/big-tech/article/3376095/why-goldman-sachs-gives-unitree-robotics-sell-rating-and-sees-48-downside)**
+
+South China Morning Post • 1d ago
+
+---
+
+**[From Cassette Tapes to Humanoids: TDK Chases Demand for Sensors in Data Centers, Robots](https://www.bloomberg.com/news/articles/2026-11-26/tdk-bets-on-ai-data-centers-and-robots-to-fuel-sensor-growth)**
+
+Bloomberg.com • 2d ago
+
+---
+
+**[Volvo Is Bringing Humanoid Robots Into Its Factories. Here's When They'll Start Working](https://insideevs.com/news/816850/volvo-cars-humanoid-robots-training-factory/)**
+
+The first Aeon units are already being trained at Volvo’s factory in Ghent, Belgium. The next step is giving them real work.
+
+InsideEVs • 3d ago
+
+---
+
+**[Video: AGIBOT shows multiple X2 humanoid robots dancing as one team](https://interestingengineering.com/ai-robotics/agibot-x2-humanoids-dance-as-team)**
+
+AGIBOT's X2 humanoids use swarm intelligence and perception to coordinate dance routines, avoid obstacles, and reposition autonomously.
+
+Interesting Engineering • 3d ago
 
 ---
 
@@ -124,63 +164,19 @@ The Economist • 2d ago
 
 ---
 
+**[Xpeng humanoid robot makes 'ominous' public debut — as co-president says it will hit homes in 'one to two years'](https://www.techradar.com/science/robotics/xpengs-human-like-robot-will-hit-homes-in-one-to-two-years-iron-humanoid-combines-1-500-touch-sensors-with-solid-state-battery)**
+
+Xpeng says its robots could be doing household chores in a few years at most, as latest generation of humanoid is revealed.
+
+TechRadar • 1d ago
+
+---
+
 **[Nanoscale ‘Robots’ Deliver Lifesaving Treatments to the Brain –Then Biodegrade Afterward](https://www.goodnewsnetwork.org/nanoscale-robots-deliver-lifesaving-treatments-to-brain/)**
 
 Tiny “robots” that can deliver lifesaving treatments to the brain have been developed by CalTech scientists.
 
-Good News Network • 9h ago
-
----
-
-**[How an army of rolling robots acts as Santa’s little helpers in Los Angeles](https://www.latimes.com/business/story/2026-11-28/puma-autonomous-robots-los-angeles)**
-
-Autonomous robots in Los Angeles are organizing millions of items for the sportswear maker Puma ahead of the holiday season.
-
-Los Angeles Times • 10h ago
-
----
-
-**[Last-Mile Challenges For Enterprise Robotics](https://www.forbes.com/sites/johnwerner/2026/11/28/last-mile-challenges-for-enterprise-robotics/)**
-
-Forbes • 2h ago
-
----
-
-**[Warren G. Harding robotics team hosts craft show fundraiser](https://www.yahoo.com/news/articles/warren-g-harding-robotics-team-225848422.html)**
-
-Christmas at Harding is a holiday market that brings together around 75 vendors and community members.
-
-Yahoo • 2h ago
-
----
-
-**['Nobody is going to help us': India's drone and robotics firms face hurdles amid growing military demand](https://www.channelnewsasia.com/asia/nobody-going-help-us-indias-drone-and-robotics-firms-face-hurdles-amid-growing-military-demand-6587486)**
-
-Border tensions and government support are driving India's drone and robotics manufacturers towards defence applications. But experts warn that reliance on imported components and unpredictable military orders could hinder long-term growth.
-
-CNA • 1d ago
-
----
-
-**[110 Teams Compete in the 2026 Robotics Skills Competition](https://www.usatoday.com/press-release/story/61076/110-teams-compete-in-the-2026-robotics-skills-competition/)**
-
-Shenzhen, China - Nov. 28, 2026 - The 2026 Robotics Skills Competition concluded on November 26 in Longgang District,
-
-USA Today • 11h ago
-
----
-
-**[Kraken Robotics: I Don't Buy The Doom And Gloom (OTCMKTS:KRKNF)](https://seekingalpha.com/article/4972715-kraken-robotics-i-dont-buy-the-doom-and-gloom)**
-
-Seeking Alpha • 17h ago
-
----
-
-**[Qualcomm, Cava, and Dutch Bros Earnings and a Robotics IPO](https://www.fool.com/investing/2026/11/27/qualcomm-cava-and-dutch-bros-earnings-and-a-robotics-ipo/)**
-
-Knowing how to control one’s emotions can be just as important as picking the right stocks. Plus, Qualcomm, Cava, and Dutch Bros earnings and a first look at robotics stock Agility Robotics.
-
-The Motley Fool • 1d ago
+Good News Network • 17h ago
 
 ---
 
@@ -188,13 +184,13 @@ The Motley Fool • 1d ago
 
 ## YouTube Videos: "robotics"
 
-**[Tesla Optimus Just Changed Everything! Incredible New AI Robot Abilities Revealed](https://www.youtube.com/watch?v=pJIeqg4uJhM)**
+**[China&#39;s New IRON AI Robot Just Made History (Breaks the Rules of Robotics)](https://www.youtube.com/watch?v=KZrbRlAaS2c)**
 
-Tesla Optimus is moving closer to becoming a real household assistant. Elon Musk has revealed new capabilities, including ...
+China's XPENG just made history with IRON, the humanoid robot that hosted an automotive press conference, gave its own ...
 
-📺 Fresh Discovery
+📺 MACHINEKIND
 
-👁️ 18K • 👍 166 • 💬 42 • ⏱️ 21:24 • 1d ago
+👁️ 6K • 👍 111 • 💬 24 • ⏱️ 12:18 • 11h ago
 
 ---
 
@@ -204,15 +200,7 @@ Roomba brought robots into millions of homes, but never delivered the iPhone mom
 
 📺 MTS 
 
-👁️ 38K • 👍 117 • 💬 13 • ⏱️ 16:20 • 5d ago
-
----
-
-**[He Built a Secret Robot Inside His Weakest Fighter and Shocked Everyone!](https://www.youtube.com/watch?v=2zQX8tU2hU4)**
-
-📺 Lazy Kitten
-
-👁️ 71K • 👍 1K • 💬 42 • ⏱️ 2:14 • 3d ago
+👁️ 38K • 👍 126 • 💬 13 • ⏱️ 16:20 • 5d ago
 
 ---
 
@@ -222,17 +210,25 @@ Unboxing a 100k Robot from Agibot so it can do my job.
 
 📺 Insert Richie
 
-👁️ 993K • 👍 36K • 💬 583 • ⏱️ 2:04 • 5d ago
+👁️ 1.0M • 👍 37K • 💬 587 • ⏱️ 2:04 • 6d ago
 
 ---
 
-**[China&#39;s New Humanoid Robot Is Shocking The Entire World!](https://www.youtube.com/watch?v=5iFsRHIfTUQ)**
+**[He Built a Secret Robot Inside His Weakest Fighter and Shocked Everyone!](https://www.youtube.com/watch?v=2zQX8tU2hU4)**
 
-China is rolling out new humanoid robots at a pace the rest of the world can barely keep up with, and ten of them are genuinely ...
+📺 Lazy Kitten
 
-📺 Prime Insights
+👁️ 72K • 👍 1K • 💬 43 • ⏱️ 2:14 • 3d ago
 
-👁️ 528K • 👍 5K • 💬 81 • ⏱️ 29:03 • 4d ago
+---
+
+**[Unitree Human Harness – Control a Robot With Your Body](https://www.youtube.com/watch?v=dENUtEqLV2k)**
+
+Unitree has demonstrated its Guardian V3.0 full-body teleoperation system, allowing humans to control humanoid robots through ...
+
+📺 RainDust
+
+👁️ 1K • 👍 42 • 💬 11 • ⏱️ 1:58 • 7h ago
 
 ---
 
@@ -242,7 +238,17 @@ Robots are ditching metal joints and growing muscles instead. The 3D-printed leg
 
 📺 Digital Species
 
-👁️ 30K • 👍 797 • 💬 42 • ⏱️ 1:23 • 6d ago
+👁️ 30K • 👍 801 • 💬 43 • ⏱️ 1:23 • 6d ago
+
+---
+
+**[China&#39;s New Humanoid Robot Is Shocking The Entire World!](https://www.youtube.com/watch?v=5iFsRHIfTUQ)**
+
+China is rolling out new humanoid robots at a pace the rest of the world can barely keep up with, and ten of them are genuinely ...
+
+📺 Prime Insights
+
+👁️ 546K • 👍 6K • 💬 94 • ⏱️ 29:03 • 4d ago
 
 ---
 
@@ -252,7 +258,7 @@ A San Francisco lab is showing off Iris, a humanoid robot with a mood informed b
 
 📺 NBC News
 
-👁️ 45K • 👍 329 • 💬 124 • ⏱️ 3:53 • 4d ago
+👁️ 45K • 👍 330 • 💬 125 • ⏱️ 3:53 • 4d ago
 
 ---
 
@@ -262,25 +268,17 @@ I finally got my first humanoid robot! Meet Boomy, a bipedal AI humanoid robot f
 
 📺 Eric’s Tech World
 
-👁️ 31K • 👍 319 • 💬 46 • ⏱️ 13:13 • 6d ago
+👁️ 32K • 👍 321 • 💬 45 • ⏱️ 13:13 • 6d ago
 
 ---
 
-**[Putin Raises His Eyebrows As Humanoid Robots Put On A Spectacular Dance Show](https://www.youtube.com/watch?v=95TM0MbfP6g)**
+**[This indigenous Indian robot is a game changer](https://www.youtube.com/watch?v=AdZ03ntczI4)**
 
-Russian President Vladimir Putin witnesses a spectacular dance performance by AI-powered humanoid robots at the AI Journey ...
+XMachines is a Hyderabad-based robotics and AI company founded in 2017 to bridge the technology gap in Indian agriculture.
 
-📺 NDTV Profit
+📺 RuntimeBRT
 
-👁️ 143K • 👍 677 • 💬 130 • ⏱️ 3:28 • 2d ago
-
----
-
-**[RC Dinosaur Trips During a Park!🦖Who will  win ?Encounter #robot #ruko #toys #robotics #funny #rc](https://www.youtube.com/watch?v=tlpxeb-BkZs)**
-
-📺 Smarttoy Ruko
-
-👁️ 5K • 👍 51 • ⏱️ 0:23 • 2h ago
+👁️ 75K • 👍 3K • 💬 59 • ⏱️ 2:22 • 6d ago
 
 ---
 
