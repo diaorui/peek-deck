@@ -1,0 +1,110 @@
+{
+  "title": "Google News",
+  "query": "robotics",
+  "site": null,
+  "search_query": "robotics",
+  "articles": [
+    {
+      "headline": "Meta Built Humanoid Prototype With Chinese Startup To Ramp Up Robotics Push",
+      "source": "The Information",
+      "source_url": "https://www.theinformation.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbTRaOVBSZ3JDRTFyM2FSVWNjdWFhOU9VNjVSSGxfUzh4T0h2Vzg3eTlYUGFzaHhScDk1Yl9hd200aVl3QVl1ekNhVjRHS2YtczJiaHB0Q0ViZXlNMzRzOTI5QjVaS2c3czdLb3E4c2x1LWJYeTBHWTVYQ2dNd2lKWkRrUnlpTlRXMDN0M2dLUEhtOXZIeWJTcTRxYlFBMW9XZXFNalZxWQ?oc=5",
+      "pub_date": 1793462400.0,
+      "article_url": "https://www.theinformation.com/articles/meta-built-humanoid-prototype-chinese-startup-ramp-robotics-push",
+      "image": "https://tii.imgix.net/production/articles/18087/e0dccb6e-5d64-40c7-be5e-76da17926003.png?fm=jpg&auto=compress&w=1200&frame=0",
+      "description": "Meta Platforms has built a prototype humanoid with Chinese robotics company Fourier and is already working on a second version, as the social media giant steps up efforts to develop robots for people\u2019s homes, according to people familiar with the initiative. Meta and Fourier built the roughly ..."
+    },
+    {
+      "headline": "\u200bFactory robot maker opens Madison Heights HQ to get closer to Detroit automakers\u200b",
+      "source": "Crain's Detroit",
+      "source_url": "https://www.crainsdetroit.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWk94djZpdW05WmZCemhoUjgxVW5HZmd1UHRRZGg1R1ZaOThKMEp5N294QkhyNkxQZkhiZ2pEZHRTdDdjTDlxREF6V2RkWWVDb2l5WmY2d2NnYk5QWXZ2SjRDOWhiS2lSMzJlZ1hUdE9MQVI3SVVpWE1Kd3d3MWNXTll3d2tmLVpORDlwbEx2MHFBbnFtXzNPYkZVTWhyWVFuQzJtdA?oc=5",
+      "pub_date": 1793353500.0,
+      "article_url": "https://www.crainsdetroit.com/manufacturing-logistics/cdb-ati-robotics-opens-madison-heights-20261029/",
+      "image": "https://www.crainsdetroit.com/resizer/v2/SVKJVYGEYFFYLCISDDBQ5DDLUA.jpg?auth=739d40306c70fa96361fa08a0873c6beca90c27ba0f65d695f5bdab11b74e014&width=1200",
+      "description": "Ati Robotics is betting that proximity to Detroit\u2019s automakers and suppliers will position it as a frontrunner in the future of factory innovation."
+    },
+    {
+      "headline": "Dream's seed, Foundry Robotics' Series A and Fragment's exit from stealth",
+      "source": "Axios",
+      "source_url": "https://www.axios.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa0FrUktnQ2NhdTl4TFFrbkh1RU5fMFRXZnlrcHYydjdGNHlacjRRZFBIZnh2SmRTTWg2Z2hENXBPZi1pNXY3c25WcF9WaUdqXzUwcklFd0JMUHc5LXlZTjdqajhoNEozMHQ4MDdFUFRyaVdQOEhMTFV5R3JBbWpldHNqUHpTN0o2SEVEaUpwOW1xTkVNUFZrcGwtSG9rdWNvTUw0Zg?oc=5",
+      "pub_date": 1793450204.0,
+      "article_url": "https://www.axios.com/pro/supply-chain-deals/2026/10/31/supply-chain-deals-week-dream-foundry-robotics",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Better Start Hitting the Gym Finally Because AI Robots Already Are",
+      "source": "Futurism",
+      "source_url": "https://futurism.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCbFEwRUhTUlRpdFF3QllQVW9mUndwMVJhbjBJYVFBUGZQUzhjUExOSjVJVGVKUHVNOV85ZnJZU1ZrdkpzdWNmNjV4cTNmZ0NHeTY2LVRVeXRHNDl6Vl9TM2FvaUllUFBUVzlsdG1hYw?oc=5",
+      "pub_date": 1793461920.0,
+      "article_url": "https://futurism.com/robots-and-machines/ai-robots-hitting-gym",
+      "image": "https://futurism.com/wp-content/uploads/2026/10/ai-robots-hitting-gym.jpg?quality=85&w=1200",
+      "description": "A startup called Neura is training humanoid robots in a \"robogym\" where the machines constantly practice and perform tasks."
+    },
+    {
+      "headline": "Ukraine's war robots keep soldiers out of danger, but humans still risk their lives to keep them running",
+      "source": "Yahoo",
+      "source_url": "https://www.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORTRsdFZjV3l4dzBHR3B4dUhLUlExWDRFWWV3YjgyM0oxWTAxS0Q4ZGJCbG15a09vbGJOMFo3am45SWMyRXhHc3dGNWtVQmI1S0xBZW5GaG5JWmNuM1NUWEVubll0VktJZXhnRUF3TGlTdzlfcDkxa1JmUy04NW5vTm1IejBTOG5wMm5LTXpBSE8wMWJx?oc=5",
+      "pub_date": 1793441634.0,
+      "article_url": "https://www.yahoo.com/news/world/articles/ukraines-war-robots-keep-soldiers-101354313.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/0816fff4022cd25383c716e59a86951fe4426835dd111c722883bd5a248f8d39/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness_insider_consolidated_articles_886%2F804dc8d2ea19032a34ef7bdae92e8fa0.jpg",
+      "description": "The point of Ukraine's growing robot fleet is to replace humans in dangerous areas, but their use still puts some soldiers in risky positions."
+    },
+    {
+      "headline": "SF Startup Behind \u2018Robot-Dog Walkers Wanted\u2019 Ad Gets Visit, Threatening Texts From Angry Resident",
+      "source": "SFist",
+      "source_url": "https://sfist.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTmV5cHp4YjAzMWx0R0U2VlFHYUVpXzl5UVkzeVVrRVpuVEt4ZnBqVklYUWxKM1FxZHhkTy1kaGYwal9ZTlJYakN4bXVwV3NRWU83dkROdFczamxaZGJBQVN1V2t0aUVmZXBrNDJIeUJjd2RCWWlIelEyazhld05OUi11ZDBHNTRTN3hsbjB2SE1idDdia1VHR3ZsVnFoTXlwYVNZSkl4dl8zY3JxUHlWTE1qUTBROTJGQ29pWnZUcjZsWXdk?oc=5",
+      "pub_date": 1793398680.0,
+      "article_url": "https://sfist.com/2026/10/30/sf-startup-behind-robo-dog-walkers-wanted-ad-gets-visit-threatening-messages-from-angry-resident/",
+      "image": "https://img.sfist.com/2026/10/GettyImages-2243596706.jpg",
+      "description": "An SF startup is training AI agents to control robots independently through the use of paid \"robot-dog walkers,\" and the project has already drawn threatening messages and a visit to the company's office from a disgruntled resident."
+    },
+    {
+      "headline": "New robotic vision system processes event-camera data up to 440 times per second",
+      "source": "Interesting Engineering",
+      "source_url": "https://interestingengineering.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjlSQU1rUXZoUW0yRFRSdmZKdG94VDFSNjJjZVZHS29ISzdnc2xDRzhmazRETFVTeEdQRkVkRTR0MjE2ZnlaSXRUZC12Nl82R1g4SDJrOUVYWlFCbTlNYlNGZ3FtMXJPRS0xZlNfUmNnT3N5Y0x5WTlkcjZtdThnSi1tekNsMmpLcmF0QUI1WUFlc3VQY1hRemZB?oc=5",
+      "pub_date": 1793397120.0,
+      "article_url": "https://interestingengineering.com/ai-robotics/robot-vision-event-cameras-440-times-per-second",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/10/ai-robot-vision.jpg",
+      "description": "Penn researchers developed a tool that processes event-camera data at 440 fps, enabling faster robotic vision."
+    },
+    {
+      "headline": "Trump says imported robotics pose national security risks but does not impose tariffs",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSzYzMENTbWlLLWdKa2YzdVN4bXhKZUpVeG8tWm1RUVFHcmg5bXdiQ2dtY3lWYlY0dlF4anMyWWc2NF9zQld1TjlSMlFhR3hfMkxzY05iRGM5MmFXNGpQaGRNN3p6NW9YYm9sVXZXV0IwTE9BdDE5WkdHN3cwUnFzWGRDRHVPR2MxU1M2ZXktSk5MWG9aOHg4c0Rxc2diRzQ1RWUxZzlNRnJoMi1wTEFZWHNCWEJ0eGlxX01CektB?oc=5",
+      "pub_date": 1793225503.0,
+      "article_url": "https://www.reuters.com/world/china/trump-says-imported-robotics-pose-national-security-risks-does-not-impose-2026-10-28/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "'It\u2019s pretty awesome': High school robotics team is number one in the world",
+      "source": "Village Report",
+      "source_url": "https://www.villagereport.ca",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMndjcS0tajhKWkRhNUxKQ3k3Ym16ZGlCdERUTm1uTE1IOXd0UG4wM1RiSDhTeHgyZzcyTnI5S25JVzJfU1EwV1dza3M4cTFlaDJ4U1lZYmExaE0ta2tRVmF2dzRweXNKQ05pNXpXcHFKaHVfOFNnYzRnWF8xQUVra3g4WWdjMFVpQlVrNmtPaUpmWG1uMVROVnhKb3ZZZGUwRDFOZlJ4UERqdGRqZ21JNWlsWF8yQ3hNVUtHcHdJRGo?oc=5",
+      "pub_date": 1793386889.0,
+      "article_url": "https://www.villagereport.ca/village-picks/its-pretty-awesome-high-school-robotics-team-is-number-one-in-the-world-12961777",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Halloween robotics competition to take over Wayne High School",
+      "source": "WANE 15",
+      "source_url": "https://www.wane.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOG13ckdsc0Q3NlQ0YVFJTU54LXFaUGVNUHcwN0FDc1g1STRVZGhGM0tuTGVzQmdsQTgzU0N2TXN5SHBHckpfMU5fQ1dJTUxZUUxaSGpPQU9oYVBZQ3RHM3FVMGFvMDNrdzJRQVlpeW1TYno1T3N2ZWVycXFIUVBsa1JpX0w0Rm13QkI5ZjcyRUFzQlRzMmtkUng4SWNZSFZD0gGmAUFVX3lxTE1iUVFiek5pZXp4OHpqbGFBVk5rZmdsWGZJRURvMy1lWUl5NjhpcHpyTm4zQzJLUElWVk14V1FtdlhHMVlMeHlwX0FfWWJOeXczcXpqVWhpYXoxb3VPR2NDZGhXanpndExCTGxpQUlVUi1RT2FLd1RCc3hzWURnOFBEVjJvS0JqUG1maDZwMkQybklGNDNOLVcxN2dxbEtrOVlQZU14Rnc?oc=5",
+      "pub_date": 1793394533.0,
+      "article_url": "https://www.wane.com/news/local-news/halloween-robotics-competition-to-take-over-wayne-high-school/",
+      "image": null,
+      "description": null
+    }
+  ],
+  "has_metadata": true,
+  "fetched_at": "2026-10-31T19:27:51.619861+00:00"
+}

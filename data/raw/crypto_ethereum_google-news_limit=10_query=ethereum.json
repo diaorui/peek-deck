@@ -1,0 +1,110 @@
+{
+  "title": "Google News",
+  "query": "ethereum",
+  "site": null,
+  "search_query": "ethereum",
+  "articles": [
+    {
+      "headline": "Here\u2019s how an Ethereum upgrade helped drain part of Binance\u2019s $6 billion loss",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZGhzOFlLbHBwd0t6eWlFNGszeXZGZ2ZTak5CMmFjMFZpbFB1MW5STm1TQnhXU3pLb1BjQXRBMnNrZ0ZfWThmSWJnZnlGbWpZQzFXbUtGNm10VzBoTVlTdEREeGNJWFUya3EyendOZmlmMGhZRTA2Z2NHRVVIU3ZFdXd5OXFDQ0JQbzE1ZEk0UW9RaEt6eVE4TnJLYnY5XzlLbWhOUWVjRWtob2xIbXJSZmF3cHZwampFMWxMRi1zR1NobGM?oc=5",
+      "pub_date": 1793360116.0,
+      "article_url": "https://www.coindesk.com/tech/2026/10/30/here-s-how-one-ethereum-permission-let-an-attacker-drain-usd2-5-billion-from-binance",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "The Binance Hacker Now Holds More Than 420,000 ETH. Could Selling It Push Ethereum Below $2,000?",
+      "source": "24/7 Wall St.",
+      "source_url": "https://247wallst.com",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQb3lnbHA4MEp0Tktsem83YTNua3VwdERHQVNseThiRFl4Y0NpeVhwc0gzSW9ZS3ZCLURUdTJEU1N5SEd4ZjlZSnpUSVdTYXRBNkFEM2JSRUZZV0xpbEctMkF3ZXNWVm1HSjVaakg5N1RwVlNDdy1LcFhrOEFJS3JhVzdhdVVBSFl2ZjV5UHJRVW93WU45OEViVWpsZktSOWw3alU0ZHpZeXNjaFA2Q1VNaFRyRkRXVnNKTFJ0WTRNNG5lMXRzUXBXMWpIU20wMy1vMG1sa2JEaXlOYjgwSFk3OS1vS04?oc=5",
+      "pub_date": 1793377140.0,
+      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/10/30/the-binance-hacker-now-holds-more-than-420000-eth-could-selling-it-push-ethereum-below-2000/",
+      "image": "https://247wallst.com/wp-content/uploads/2026/10/shutterstock_2027855198-scaled.jpg",
+      "description": "A hacker holding 420,000 stolen ETH has Ethereum traders watching $2,000. Here's why that stash alone probably won't get it there."
+    },
+    {
+      "headline": "Bitcoin, Ethereum, XRP Plunge 4%: A Dip Worth Buying?",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPei1zUnkzek9fcThYYnV3dG4tYXVITzkxS3ZCNUY2MWNVVkVxQVRqLVd3SnRwRVphMUtlZkVzOElmdzVsVDBvS2hPRWZYN05oT2s5OGk1TG1ILUxTdEtLTmhXSFQ0YzJ4U1VtS0xaZ0I4RlU2UHA1TVdYYW5rSlZUZXJOOWU0N1RtMHRlSmNFamFqZ2xzLXpFdU9UNWtiVU9TakFyZVVVUDlnTWM?oc=5",
+      "pub_date": 1793378383.0,
+      "article_url": "https://www.tradingview.com/news/benzinga:43a4bbcb1094b:0-bitcoin-ethereum-xrp-plunge-4-a-dip-worth-buying/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "Bitcoin CRYPTO:BTCUSD, Ethereum CRYPTO:ETHUSD and XRP CRYPTO:XRPUSD are down over 4% on the day as chart analyst Ali Martinez identifies key levels where investors could consider buying the dip.Can BTC Find Support At $73,000?In an X post on Oct. 30, Martinez noted that Bitcoin faced rejection afte\u2026"
+    },
+    {
+      "headline": "Binance Says User Funds Are \u2018Completely Safe\u2019 After $3.5 Billion Drains From Its Hot Wallets - Unchained",
+      "source": "unchainedcrypto.com",
+      "source_url": "https://unchainedcrypto.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTEyQmZULVo1NU5GWjQ1M3JwV0VoR3ljaGhvVlBjNmNTakREUVZ1NWgzLV9pbmpOUjlXUF9uMzdVSlpVaHR3OTFvMEhha1ZtQUh3VkhRTmpFNnA2LVFTSVNXSFMxa0s4NmFEN1dxaU82OGd2ME9ILUtwSDZhZGJ4QnNQLXBOSU9icHVJTGViT3RYSHc0TDQ2Z1J2SHA1QmFpUWhpZ2xVZGEtZERKTWJ2QjFBWnl0QXkwMGc?oc=5",
+      "pub_date": 1793313840.0,
+      "article_url": "https://unchainedcrypto.com/binance-says-user-funds-are-completely-safe-after-3-5-billion-drains-from-its-hot-wallets/",
+      "image": "https://unchainedcrypto.com/wp-content/uploads/2026/10/binance-66a32478-b4e3-46a7-8704-d2c284cf58d2-1024x576.png",
+      "description": "Binance says \"user funds are completely safe\" as Unchained's own count shows about $3.5 billion left wallets Etherscan labels as Binance's, on Ethereum alone."
+    },
+    {
+      "headline": "Binance Hacker Hunts for Exit Ramps as DeFi Exchanges Pause Markets",
+      "source": "Decrypt",
+      "source_url": "https://decrypt.co",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qbGx5ejkxem5zNUN3UjQ3Z3NwMDFoX18tY2xhOXVPaW53TlNpVDJrOUU4dG9JVVQyZ3pKX1hpNnBxVXJpbGJRUUlzbE9RV0FsQVBCRUNKZjdQS01VMUN2dVJLUEJKZmpCZi1tQ0lhdVV6TEFyZWswM19reDA?oc=5",
+      "pub_date": 1793314668.0,
+      "article_url": "https://decrypt.co/382194/binance-hack-exit-ramps-defi-exchange-ethereum",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Hacker-decrypt-style-02-gID_7.png",
+      "description": "Etherscan records show wallets tied to the suspected Binance hack swapping freezable stablecoins for Ethereum on decentralized exchanges."
+    },
+    {
+      "headline": "How Hackers Stole $6.3 Billion From Binance in Minutes",
+      "source": "Gizmodo",
+      "source_url": "https://gizmodo.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOEhxZ0VKZ0xHQWVCc1YxNERvdDdTU0l5Vzk2SDdnMlFxNFlWY1o1QlhDY2J2a1VpSFhoVDFRTU0xdDFJajBDdThFdk5TU3EyNzVDQXN4SVh0WVhab0k0U1RzYVdmbmM4ZWFMWEVUOV9lS0FyV3M4eTk5ZVNwTzJramY2dVV3cjBLRnVadw?oc=5",
+      "pub_date": 1793380286.0,
+      "article_url": "https://gizmodo.com/how-hackers-stole-6-3-billion-from-binance-in-minutes-2000833158",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Binance Hack Drives Bitcoin Below $77,000, Ethereum, XRP, Dogecoin Also in the Red: Top Analyst Identifies Where to Buy the 'Dip' in the \u2018Bloodbath' (UPDATED)",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQLTRzNEtZcG81WUg3Wm85SFdBNGFtUmpaWm5tMFdYTW9KVkVTR0NXTmwxVTh1T192OVNhcXJ4bXRTQkRuSDVCQWFyUm1LRFh3WUZLcUpTeXhzclgyMU9qU2QxN3BOeF9ULWpBakVjYkhmVE1hVk9XbDBBWC1ZNkNOZ1ZUa3FPVnM1OWhiVjF5T0FVbVdhVUtkSTlzVzV4YXVhbG5GMm01ZzJIN2YydmNHaXA0SlhLSnpLdFZoUzJTcDgzb2U0R0syWk1nMWxzNmd6cnFoUkRVYW0ydUdhUG5sTjFMSUNmRmlVR3R0T2hkZHVQdGtfZ2ZOQUZkU2FxTUdxbEs3d2t4ZVFwSmMzZmdNSFd4dl82UkctWVlqTmJxYjJGV3Z1WXVlRDdlQjJwT3M?oc=5",
+      "pub_date": 1793324580.0,
+      "article_url": "https://www.tradingview.com/news/benzinga:608f8ca51094b:0-binance-hack-drives-bitcoin-below-77-000-ethereum-xrp-dogecoin-also-in-the-red-top-analyst-identifies-where-to-buy-the-dip-in-the-bloodbath-updated/",
+      "image": "https://s3.tradingview.com/news/image/benzinga:608f8ca51094b-f85c57d6582615d87b0907ae11e02687-resized.jpeg",
+      "description": "Editor\u2019s Note: This story has been updated to include a comment from a Binance spokesperson.Leading cryptocurrencies tumbled on Thursday after news of a multi-billion-dollar hack targeting the Binance cryptocurrency exchange.Crypto Market Spooked by Binance HackBitcoin fell below $77,000, and Ether\u2026"
+    },
+    {
+      "headline": "EIP-7702 didn\u2019t cause Binance hack, but may have amplified losses",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkJLOHo2TmV5TkJSM3MyYkpjRDUxT2V3TjlTRE0yOWN6UHdQNkVleWd6OEtrb2JlQXBINkN6eWNiVmV4YzFGQzRCUGtLTEF4eG55SGZqRTJ3UjlucXIxMjN3Mk9qbklORnhmVzg4bFlnbFE3aHJJakw0dWdDUUdvQ1QzdUhUejNacF93aWRPaXd1S200Rl9XUm5PbkhKbGlFbEU2empuUnJ6WnV1YVRzTDRyQUJmdElXMFdhcXZPV25qRHlaVmpJ?oc=5",
+      "pub_date": 1793358010.0,
+      "article_url": "https://www.tradingview.com/news/cointelegraph:9d267a38f094b:0-eip-7702-didn-t-cause-binance-hack-but-may-have-amplified-losses/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "Compromised signing systems likely enabled Binance\u2019s $6.3 billion hack, while Ethereum\u2019s EIP-7702 upgrade may have helped attackers bypass security checks, according to blockchain security firm Blockaid.Attackers could have stolen the funds without EIP-7702, Ido Ben-Natan, Blockaid\u2019s co-founder and\u2026"
+    },
+    {
+      "headline": "Current price of Ethereum for MM-DD-YYYY",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mTDNVY2Y3bUlWQnAtb21veWlzYlpDZ0NWV3pjWm9tbVRyTnM5RWlpenRnSU0tbElRS1dSZGh1cWFUQi1scVZJcUtKWWgyT2h5S1k2Z0RSVGVTdk5GTzNPUVhRUkhEUm13?oc=5",
+      "pub_date": 1793377943.0,
+      "article_url": "https://fortune.com/article/price-of-ethereum-10-30-2026/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/10/Price-of-Ethereum-Oct-30.jpg?resize=1200,600",
+      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
+    },
+    {
+      "headline": "Silicon Valley shifts AI funding to crypto using an Ethereum ICO blueprint",
+      "source": "CryptoSlate",
+      "source_url": "https://cryptoslate.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTFdRSWx4SWt0elhXZzFzZ1BDR25rYXJucWNQeWRvNFY3YjFfVF9ONlV6dHpHN2l2RHctbEV6Yk9qV1pTVjd3VU52VGVJQXRVZmxnQnVpeEFld2ZLSEU0MzdiSEtfMXlyNHFhUmhvdm5wVUF6OUJzSEVieG9YbVh4ejNWNENDMndzVFp5dlUwWTVJMUVobUlyZktxcFp2Mjht?oc=5",
+      "pub_date": 1793299859.0,
+      "article_url": "https://cryptoslate.com/silicon-valley-shifts-ai-funding-to-crypto-using-an-ethereum-ico-blueprint/",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/10/yc-crypto-startup-request-standard.jpg",
+      "description": "Y Combinator is targeting crypto startups that can finance the AI boom, expand stablecoin banking, and build the financial infrastructure for autonomous agents."
+    }
+  ],
+  "has_metadata": true,
+  "fetched_at": "2026-10-31T19:27:41.451847+00:00"
+}
