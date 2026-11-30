@@ -8,10 +8,10 @@
       "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
       "url": "https://github.com/ersinkoc/phonebox",
       "preview_image": "https://opengraph.githubassets.com/8293c03a897c0b972e3ba3238895d6adceaece41e3cd8b5e6b53d228df8ff124/ersinkoc/phonebox",
-      "stars": 8983,
-      "stars_display": "9.0k",
-      "forks": 960,
-      "forks_display": "960",
+      "stars": 9170,
+      "stars_display": "9.2k",
+      "forks": 951,
+      "forks_display": "951",
       "language": "JavaScript",
       "topics": [
         "android",
@@ -20,7 +20,7 @@
         "dashboard",
         "desk-panel"
       ],
-      "updated_at": "2026-11-30T01:04:46Z"
+      "updated_at": "2026-11-30T10:13:48Z"
     },
     {
       "full_name": "XinaTian/MROffice",
@@ -30,10 +30,10 @@
       "description": "MR Office \u2014 the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.",
       "url": "https://github.com/XinaTian/MROffice",
       "preview_image": "https://repository-images.githubusercontent.com/1453006141/75f31f17-76f4-4edb-90b9-240933a16c0b",
-      "stars": 5839,
-      "stars_display": "5.8k",
-      "forks": 449,
-      "forks_display": "449",
+      "stars": 5958,
+      "stars_display": "6.0k",
+      "forks": 457,
+      "forks_display": "457",
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -52,10 +52,10 @@
       "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech\u2019s grip on AI by bringing powerful local AI to everyday computers through efficient model\u2013harness co-design, so everyone can run their own.",
       "url": "https://github.com/simplexai-labs/linger",
       "preview_image": "https://repository-images.githubusercontent.com/1452175380/82670003-b765-410c-8566-9c1675720087",
-      "stars": 5435,
-      "stars_display": "5.4k",
-      "forks": 501,
-      "forks_display": "501",
+      "stars": 5499,
+      "stars_display": "5.5k",
+      "forks": 507,
+      "forks_display": "507",
       "language": "TypeScript",
       "topics": [
         "agent-teams",
@@ -64,7 +64,7 @@
         "personal-agent",
         "proactive-agent"
       ],
-      "updated_at": "2026-11-29T19:54:31Z"
+      "updated_at": "2026-11-30T10:14:41Z"
     },
     {
       "full_name": "FrigadeHQ/yogurt",
@@ -74,10 +74,10 @@
       "description": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
       "url": "https://github.com/FrigadeHQ/yogurt",
       "preview_image": "https://repository-images.githubusercontent.com/1453132706/97e29410-2cc5-4b5b-9223-bcec6ec9ca4a",
-      "stars": 3896,
+      "stars": 3922,
       "stars_display": "3.9k",
-      "forks": 353,
-      "forks_display": "353",
+      "forks": 362,
+      "forks_display": "362",
       "language": "TypeScript",
       "topics": [
         "ai-meeting-assistant",
@@ -86,7 +86,29 @@
         "granola-alternative",
         "linux"
       ],
-      "updated_at": "2026-11-30T00:38:46Z"
+      "updated_at": "2026-11-30T09:53:49Z"
+    },
+    {
+      "full_name": "nexu-io/opengame",
+      "name": "opengame",
+      "owner": "nexu-io",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/263625318?v=4",
+      "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "url": "https://github.com/nexu-io/opengame",
+      "preview_image": "https://repository-images.githubusercontent.com/1471624301/e913bd79-c296-47cb-a727-ff4124bedcf2",
+      "stars": 3922,
+      "stars_display": "3.9k",
+      "forks": 593,
+      "forks_display": "593",
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-game-generator",
+        "claude-code",
+        "codex"
+      ],
+      "updated_at": "2026-11-30T10:17:36Z"
     },
     {
       "full_name": "wquguru/cicada",
@@ -96,10 +118,10 @@
       "description": "\u77e5\u4e86 Cicada \u00b7 \u4efb\u4f55\u4f1a\u8bae\u548c\u76f4\u64ad\u7684\u5b9e\u65f6\u5b57\u5e55\u3001\u540c\u58f0\u4f20\u8bd1\u3001AI \u4f1a\u8bae\u7eaa\u8981\uff0cMac\u3001Windows\u3001Linux\u3001Android \u514d\u8d39\u5f00\u6e90\u3002Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android.",
       "url": "https://github.com/wquguru/cicada",
       "preview_image": "https://opengraph.githubassets.com/2c1c30693cc1a765689b06dfcf05299341657f09b750e3456ecc67fdb79b4147/wquguru/cicada",
-      "stars": 3830,
-      "stars_display": "3.8k",
-      "forks": 615,
-      "forks_display": "615",
+      "stars": 3874,
+      "stars_display": "3.9k",
+      "forks": 626,
+      "forks_display": "626",
       "language": "Swift",
       "topics": [
         "android",
@@ -108,45 +130,7 @@
         "macos",
         "meeting-notes"
       ],
-      "updated_at": "2026-11-29T11:25:48Z"
-    },
-    {
-      "full_name": "nexu-io/opengame",
-      "name": "opengame",
-      "owner": "nexu-io",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/263625318?v=4",
-      "description": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-      "url": "https://github.com/nexu-io/opengame",
-      "preview_image": "https://repository-images.githubusercontent.com/1471624301/e913bd79-c296-47cb-a727-ff4124bedcf2",
-      "stars": 3569,
-      "stars_display": "3.6k",
-      "forks": 550,
-      "forks_display": "550",
-      "language": "TypeScript",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-game-generator",
-        "claude-code",
-        "codex"
-      ],
-      "updated_at": "2026-11-29T20:28:37Z"
-    },
-    {
-      "full_name": "sarpstar/cinecode",
-      "name": "cinecode",
-      "owner": "sarpstar",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/56429320?v=4",
-      "description": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.",
-      "url": "https://github.com/sarpstar/cinecode",
-      "preview_image": "https://opengraph.githubassets.com/c36fa3040a67b6bfae051c53f7a45d2e25bedcf3b33a3728b5683041a3af8ba9/sarpstar/cinecode",
-      "stars": 3253,
-      "stars_display": "3.3k",
-      "forks": 535,
-      "forks_display": "535",
-      "language": "Python",
-      "topics": [],
-      "updated_at": "2026-11-12T21:40:34Z"
+      "updated_at": "2026-11-30T01:30:22Z"
     },
     {
       "full_name": "ZiChuanLan/freebie-radar",
@@ -156,13 +140,29 @@
       "description": "\u767d\u5ad6\u4e0e\u8d44\u8baf\u8d44\u6e90\u805a\u5408\u96f7\u8fbe\uff1a100+\u4e2a\u6e90\u5b9a\u65f6\u91c7\u96c6 + AI \u4e8c\u5ba1\u8fc7\u6ee4\u5047\u798f\u5229 + \u83b7\u53d6\u65b9\u5f0f\u5206\u7ea7\u9694\u79bb\u62bd\u5956/\u8bd5\u7528/\u63a8\u5e7f + Telegram \u5373\u65f6\u63a8\u9001",
       "url": "https://github.com/ZiChuanLan/freebie-radar",
       "preview_image": "https://opengraph.githubassets.com/527c8708a369e0bb0acba34ac9c975886dc6786e632d479693b440511e570cc9/ZiChuanLan/freebie-radar",
-      "stars": 3251,
+      "stars": 3294,
       "stars_display": "3.3k",
-      "forks": 515,
-      "forks_display": "515",
+      "forks": 522,
+      "forks_display": "522",
       "language": "TypeScript",
       "topics": [],
       "updated_at": "2026-11-27T09:41:16Z"
+    },
+    {
+      "full_name": "sarpstar/cinecode",
+      "name": "cinecode",
+      "owner": "sarpstar",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/56429320?v=4",
+      "description": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.",
+      "url": "https://github.com/sarpstar/cinecode",
+      "preview_image": "https://opengraph.githubassets.com/c36fa3040a67b6bfae051c53f7a45d2e25bedcf3b33a3728b5683041a3af8ba9/sarpstar/cinecode",
+      "stars": 3267,
+      "stars_display": "3.3k",
+      "forks": 537,
+      "forks_display": "537",
+      "language": "Python",
+      "topics": [],
+      "updated_at": "2026-11-12T21:40:34Z"
     },
     {
       "full_name": "Immortal-Protocols/lastbook",
@@ -172,13 +172,13 @@
       "description": "Offline knowledge AI, maps and videos for survival and rebuilding",
       "url": "https://github.com/Immortal-Protocols/lastbook",
       "preview_image": "https://opengraph.githubassets.com/a30dee072ac4b882aa650314832bef97fbd4b8dceebefb6136f2e9b8a06ff9a0/Immortal-Protocols/lastbook",
-      "stars": 3132,
+      "stars": 3141,
       "stars_display": "3.1k",
-      "forks": 394,
-      "forks_display": "394",
+      "forks": 396,
+      "forks_display": "396",
       "language": "Python",
       "topics": [],
-      "updated_at": "2026-11-30T01:04:20Z"
+      "updated_at": "2026-11-30T01:15:19Z"
     },
     {
       "full_name": "DIYgod/pinky",
@@ -188,10 +188,10 @@
       "description": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.",
       "url": "https://github.com/DIYgod/pinky",
       "preview_image": "https://opengraph.githubassets.com/4965ebd73238f5749348d2bcc40f55c10389ad1b67053035e20bb64ccc682433/DIYgod/pinky",
-      "stars": 2889,
+      "stars": 2904,
       "stars_display": "2.9k",
-      "forks": 307,
-      "forks_display": "307",
+      "forks": 308,
+      "forks_display": "308",
       "language": "Go",
       "topics": [
         "ai-agent",
@@ -200,13 +200,13 @@
         "ios",
         "iphone"
       ],
-      "updated_at": "2026-11-29T10:10:52Z"
+      "updated_at": "2026-11-30T07:36:05Z"
     }
   ],
   "query": "ai",
   "search_query": "ai created:>2026-10-31",
   "days": 30,
   "limit": 10,
-  "total_count": 608948,
-  "fetched_at": "2026-11-30T01:07:54.353758+00:00"
+  "total_count": 617514,
+  "fetched_at": "2026-11-30T10:18:58.484562+00:00"
 }
