@@ -3,21 +3,21 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-11-29T18:33:19.957464+00:00'
+updated: '2026-11-30T01:08:27.747856+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- social
 - news
 - videos
+- social
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Last Updated:** November 29, 2026 at 18:33 UTC  
+**Last Updated:** November 30, 2026 at 01:08 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -88,7 +88,7 @@ Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie ch
 
 **[Meet WAAAGH-E!!!](https://www.reddit.com/r/robotics/comments/1xvkqbd/meet_waaaghe/)**
 
-15d ago
+16d ago
 
 ---
 
@@ -110,9 +110,61 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
-**[Humanoid robots are coming—sooner than you think](https://www.economist.com/briefing/2026/11/26/humanoid-robots-are-coming-sooner-than-you-think)**
+**[Leopold Aschenbrenner’s next big AI bet: billions of robots](https://www.businessinsider.com/leopold-aschenbrenner-says-robotics-chatgpt-moment-could-come-in-2027-2026-11)**
 
-The Economist • 3d ago
+Situational Awareness' leaked memo reveals its Physical Intelligence investment and search for robotics supply chain opportunities.
+
+Business Insider • 4h ago
+
+---
+
+**[AI helps a robot dog go on a solo hike in the Swiss Alps](https://techxplore.com/news/2026-11-ai-robot-dog-solo-hike.html)**
+
+Tech Xplore • 12h ago
+
+---
+
+**[Samsung Electronics gears up for debut of its first humanoid robot](https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/)**
+
+Reuters • 21h ago
+
+---
+
+**[Samsung Prepares to Unveil Humanoid Robot Model](https://www.pymnts.com/news/artificial-intelligence/2026/samsung-prepares-to-unveil-humanoid-robot-model/)**
+
+Samsung is reportedly planning to debut a humanoid robot in the new year. The South Korean electronics company presented a prototype of the robot to its
+
+PYMNTS.com • 46m ago
+
+---
+
+**[Samsung to Unveil Humanoid Robot at CES as Tesla and Boston Dynamics Face New Rival - SAMSUNG ELECT LTD b](https://www.benzinga.com/markets/tech/26/11/63689821/samsung-humanoid-robot-ces-debut-robotics-market)**
+
+Benzinga • 16h ago
+
+---
+
+**[Fire-suited robot dog withstood 1,832 Fahrenheit blaze in tests — operated for 10 minutes in the extreme heat without damage, lightweight 6mm material will soon be tested for human firefighters](https://www.tomshardware.com/tech-industry/robotics/fire-suited-robot-dog-withstood-1-832-fahrenheit-blaze-in-tests-operated-for-10-minutes-in-the-extreme-heat-without-damage-lightweight-6mm-material-will-soon-be-tested-for-human-firefighters)**
+
+Chinese robotics engineers have developed a fireproof robotic dog.
+
+Tom's Hardware • 12h ago
+
+---
+
+**[7 medical robots changing modern healthcare from surgery to hospital logistics](https://interestingengineering.com/ai-robotics/7-medical-robots-changing-modern-healthcare)**
+
+Discover 7 medical robots advancing cardiac surgery, lung biopsies, brain stimulation, and 24/7 clinical supply delivery in modern hospitals.
+
+Interesting Engineering • 22h ago
+
+---
+
+**[DEEP Robotics Robot Dog Automates 200 Inspection Points at Nestlé Factory in Thailand](https://www.wboc.com/online_features/press_releases/deep-robotics-robot-dog-automates-200-inspection-points-at-nestl-factory-in-thailand/article_13d29560-4d71-58b6-8ae7-10f502ae6c0c.html)**
+
+RAYONG, THAILAND / ACCESS Newswire / November 29, 2026 / A DEEP Robotics X30 robot dog now performs daily inspections
+
+WBOC TV • 12h ago
 
 ---
 
@@ -124,59 +176,11 @@ TechRadar • 2d ago
 
 ---
 
-**[Samsung Electronics gears up for debut of its first humanoid robot](https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/)**
+**[MindWave Innovations Signs Agreement with Digital Prizm to Build and Operate VishwasChain for Humanoid Robots](https://www.wboc.com/online_features/press_releases/mindwave-innovations-signs-agreement-with-digital-prizm-to-build-and-operate-vishwaschain-for-humanoid-robots/article_e8595913-4342-5945-b822-7ddc63e43cbb.html)**
 
-Reuters • 15h ago
+MindWave will develop the platform on its RoboTech network under an agreement that provides for technology service fees
 
----
-
-**[AI helps a robot dog go on a solo hike in the Swiss Alps](https://techxplore.com/news/2026-11-ai-robot-dog-solo-hike.html)**
-
-Tech Xplore • 5h ago
-
----
-
-**[7 medical robots changing modern healthcare from surgery to hospital logistics](https://interestingengineering.com/ai-robotics/7-medical-robots-changing-modern-healthcare)**
-
-Discover 7 medical robots advancing cardiac surgery, lung biopsies, brain stimulation, and 24/7 clinical supply delivery in modern hospitals.
-
-Interesting Engineering • 15h ago
-
----
-
-**[Fire-suited robot dog withstood 1,832 Fahrenheit blaze in tests — operated for 10 minutes in the extreme heat without damage, lightweight 6mm material will soon be tested for human firefighters](https://www.tomshardware.com/tech-industry/robotics/fire-suited-robot-dog-withstood-1-832-fahrenheit-blaze-in-tests-operated-for-10-minutes-in-the-extreme-heat-without-damage-lightweight-6mm-material-will-soon-be-tested-for-human-firefighters)**
-
-Chinese robotics engineers have developed a fireproof robotic dog.
-
-Tom's Hardware • 6h ago
-
----
-
-**[Samsung Will Reportedly Reveal Its First Humanoid Robot At CES](https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/)**
-
-The debut will follow up on the company’s recently-created robotics division.
-
-Engadget • 50m ago
-
----
-
-**[Robots will have a staggering economic impact](https://www.economist.com/leaders/2026/11/26/robots-will-have-a-staggering-economic-impact)**
-
-The Economist • 3d ago
-
----
-
-**[India’s Humyn Labs raises $47M to feed US robotics companies the data they need](https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/)**
-
-Founded in February, Humyn Labs competes with startups such as Mecka AI and XDOF, with about 90% of its revenue coming from the U.S.
-
-TechCrunch • 11d ago
-
----
-
-**[Exclusive | Genesis AI, a Robotics Startup, Raises $500 Million](https://www.wsj.com/cio-journal/genesis-ai-a-robotics-startup-raises-500-million-35198457)**
-
-WSJ • 12d ago
+WBOC TV • 2h ago
 
 ---
 
@@ -184,21 +188,21 @@ WSJ • 12d ago
 
 ## YouTube Videos: "robotics"
 
+**[Tesla Optimus Just Changed Everything! Incredible New AI Robot Abilities Revealed](https://www.youtube.com/watch?v=pJIeqg4uJhM)**
+
+Tesla Optimus is moving closer to becoming a real household assistant. Elon Musk has revealed new capabilities, including ...
+
+📺 Fresh Discovery
+
+👁️ 20K • 👍 179 • 💬 42 • ⏱️ 21:24 • 2d ago
+
+---
+
 **[He Built a Secret Robot Inside His Weakest Fighter and Shocked Everyone!](https://www.youtube.com/watch?v=2zQX8tU2hU4)**
 
 📺 Lazy Kitten
 
-👁️ 73K • 👍 1K • 💬 44 • ⏱️ 2:14 • 4d ago
-
----
-
-**[Unboxing a 100K Agibot Robot #agibot #agibotanz #agibotsea](https://www.youtube.com/watch?v=0dQUVUhq90w)**
-
-Unboxing a 100k Robot from Agibot so it can do my job.
-
-📺 Insert Richie
-
-👁️ 1.0M • 👍 37K • 💬 594 • ⏱️ 2:04 • 6d ago
+👁️ 74K • 👍 1K • 💬 44 • ⏱️ 2:14 • 4d ago
 
 ---
 
@@ -208,37 +212,7 @@ Roomba brought robots into millions of homes, but never delivered the iPhone mom
 
 📺 MTS 
 
-👁️ 40K • 👍 144 • 💬 14 • ⏱️ 16:20 • 6d ago
-
----
-
-**[China&#39;s New Humanoid Robot Is Shocking The Entire World!](https://www.youtube.com/watch?v=5iFsRHIfTUQ)**
-
-China is rolling out new humanoid robots at a pace the rest of the world can barely keep up with, and ten of them are genuinely ...
-
-📺 Prime Insights
-
-👁️ 555K • 👍 6K • 💬 97 • ⏱️ 29:03 • 4d ago
-
----
-
-**[3D-Printed Robot Muscles?! The Wild Rise of Bionic Bots #technology #futuretech #robotics](https://www.youtube.com/watch?v=QMSpwvOttIc)**
-
-Robots are ditching metal joints and growing muscles instead. The 3D-printed legs at the start are wild enough, but the second ...
-
-📺 Digital Species
-
-👁️ 31K • 👍 821 • 💬 45 • ⏱️ 1:23 • 6d ago
-
----
-
-**[This Chinese Humanoid Robot Is Dancing Better Than Humans! 🤯🤖](https://www.youtube.com/watch?v=UAUUU2gZ6fY)**
-
-A humanoid robot taking on human dancers! AiMOGA's full-sized robot performs synchronized dance and martial arts moves ...
-
-📺 Nexio Core
-
-👁️ 40K • 💬 3 • ⏱️ 0:06 • 6d ago
+👁️ 41K • 👍 153 • 💬 15 • ⏱️ 16:20 • 6d ago
 
 ---
 
@@ -248,27 +222,47 @@ A San Francisco lab is showing off Iris, a humanoid robot with a mood informed b
 
 📺 NBC News
 
-👁️ 45K • 👍 330 • 💬 125 • ⏱️ 3:53 • 4d ago
+👁️ 45K • 👍 332 • 💬 126 • ⏱️ 3:53 • 4d ago
 
 ---
 
-**[Unitree Human Harness – Control a Robot With Your Body](https://www.youtube.com/watch?v=dENUtEqLV2k)**
+**[Foundation Phantom MK2: A Waterproof Super-Strong Robot](https://www.youtube.com/watch?v=Zg6_hfl0D2g)**
 
-Unitree has demonstrated its Guardian V3.0 full-body teleoperation system, allowing humans to control humanoid robots through ...
+Foundation Robotics unveils the Phantom MK2, a humanoid robot designed for heavy industry and military operations. With a ...
 
 📺 RainDust
 
-👁️ 2K • 👍 49 • 💬 14 • ⏱️ 1:58 • 16h ago
+👁️ 1K • 👍 28 • 💬 5 • ⏱️ 2:33 • 4h ago
 
 ---
 
-**[Putin Raises His Eyebrows As Humanoid Robots Put On A Spectacular Dance Show](https://www.youtube.com/watch?v=95TM0MbfP6g)**
+**[China&#39;s New Humanoid Robot Is Shocking The Entire World!](https://www.youtube.com/watch?v=5iFsRHIfTUQ)**
 
-Russian President Vladimir Putin witnesses a spectacular dance performance by AI-powered humanoid robots at the AI Journey ...
+China is rolling out new humanoid robots at a pace the rest of the world can barely keep up with, and ten of them are genuinely ...
 
-📺 NDTV Profit
+📺 Prime Insights
 
-👁️ 155K • 👍 740 • 💬 141 • ⏱️ 3:28 • 3d ago
+👁️ 564K • 👍 6K • 💬 101 • ⏱️ 29:03 • 5d ago
+
+---
+
+**[This Humanoid Robot Copies Human Movements in Real Time! 🤯🤖](https://www.youtube.com/watch?v=FPREOnJAR0k)**
+
+Unitree's Embodied Avatar V3.0 Guardian mirrors human movements with incredible precision! With a reported 99.8% ...
+
+📺 Nexio Core
+
+👁️ 54K • 💬 18 • ⏱️ 0:06 • 1d ago
+
+---
+
+**[Elon Just Gave A Huge Optimus Update | It&#39;s Not Good News](https://www.youtube.com/watch?v=PcIUEgNQyXM)**
+
+Thanks to Albert for sponsoring this video. Genius is an AI-powered financial assistant. Genius can make mistakes. Albert Genius ...
+
+📺 Ryan Shaw
+
+👁️ 143K • 👍 2K • 💬 302 • ⏱️ 16:03 • 6d ago
 
 ---
 
@@ -278,7 +272,17 @@ Business Insider is a global newsroom covering business, technology, innovation,
 
 📺 Business Insider
 
-👁️ 29K • 👍 1K • 💬 54 • ⏱️ 2:56 • 3d ago
+👁️ 30K • 👍 1K • 💬 56 • ⏱️ 2:56 • 4d ago
+
+---
+
+**[Putin Raises His Eyebrows As Humanoid Robots Put On A Spectacular Dance Show](https://www.youtube.com/watch?v=95TM0MbfP6g)**
+
+Russian President Vladimir Putin witnesses a spectacular dance performance by AI-powered humanoid robots at the AI Journey ...
+
+📺 NDTV Profit
+
+👁️ 158K • 👍 754 • 💬 174 • ⏱️ 3:28 • 3d ago
 
 ---
 

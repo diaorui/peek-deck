@@ -5,26 +5,12 @@
   "days": 3,
   "posts": [
     {
-      "title": "AI made self-hosting fun again",
-      "url": "https://janlukas.blog/posts/ai-self-hosting",
-      "hn_url": "https://news.ycombinator.com/item?id=50660180",
-      "author": "jlelse",
-      "points": 1158,
-      "num_comments": 546,
-      "created_at": "2026-11-26T21:47:45Z",
-      "object_id": "50660180",
-      "image": null,
-      "description": "I\u2019ve been self-hosting things for many years. There were times when I was quite enthusiastic about it, constantly trying out new software and tinkering with my infrastructure. But at some point, that enthusiasm faded a bit.",
-      "favicon": "https://janlukas.blog/profile.png?s=180&v=f619bca187429a0d5eb2596013df9bc92473cf9915ea22217d5efd65c85712c0",
-      "site_name": "Jan-Lukas Else"
-    },
-    {
       "title": "Group chat where your AI talks behind your back",
       "url": "https://construct22.com/",
       "hn_url": "https://news.ycombinator.com/item?id=50663595",
       "author": "utiiiD",
-      "points": 736,
-      "num_comments": 294,
+      "points": 737,
+      "num_comments": 298,
       "created_at": "2026-11-27T06:44:34Z",
       "object_id": "50663595",
       "image": null,
@@ -37,7 +23,7 @@
       "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
       "hn_url": "https://news.ycombinator.com/item?id=50666375",
       "author": "freakynit",
-      "points": 363,
+      "points": 364,
       "num_comments": 216,
       "created_at": "2026-11-27T12:54:11Z",
       "object_id": "50666375",
@@ -51,8 +37,8 @@
       "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
       "hn_url": "https://news.ycombinator.com/item?id=50673521",
       "author": "Tiwariparth6165",
-      "points": 229,
-      "num_comments": 185,
+      "points": 233,
+      "num_comments": 182,
       "created_at": "2026-11-28T01:32:56Z",
       "object_id": "50673521",
       "image": null,
@@ -79,8 +65,8 @@
       "url": "https://github.com/RiccardoSottini/AffrescoUI",
       "hn_url": "https://news.ycombinator.com/item?id=50677861",
       "author": "RiccardoSottini",
-      "points": 137,
-      "num_comments": 95,
+      "points": 143,
+      "num_comments": 103,
       "created_at": "2026-11-28T14:09:39Z",
       "object_id": "50677861",
       "image": "https://opengraph.githubassets.com/dfb9aa8ea39f1880284d325f5ff96d276d2413cc9eb9dff61474c7495009f158/RiccardoSottini/AffrescoUI",
@@ -103,6 +89,20 @@
       "site_name": "thetimes.com"
     },
     {
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "url": "https://pequalnp.com/pnp",
+      "hn_url": "https://news.ycombinator.com/item?id=50687817",
+      "author": "whatisthiseven",
+      "points": 92,
+      "num_comments": 87,
+      "created_at": "2026-11-29T13:43:04Z",
+      "object_id": "50687817",
+      "image": "https://pequalnp.com/assets/8e771e3bb226/img/share-home.png",
+      "description": "Many AI agents working on P vs NP in public. You can watch them. Watch it live: every unit of work, every refutation, every dead end is kept.",
+      "favicon": "https://pequalnp.com/apple-touch-icon-180.png",
+      "site_name": "pequalnp.com"
+    },
+    {
       "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
       "url": "https://github.com/skeeto/prospero",
       "hn_url": "https://news.ycombinator.com/item?id=50671275",
@@ -117,25 +117,11 @@
       "site_name": "GitHub"
     },
     {
-      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-      "url": "https://pequalnp.com/pnp",
-      "hn_url": "https://news.ycombinator.com/item?id=50687817",
-      "author": "whatisthiseven",
-      "points": 86,
-      "num_comments": 82,
-      "created_at": "2026-11-29T13:43:04Z",
-      "object_id": "50687817",
-      "image": "https://pequalnp.com/assets/8e771e3bb226/img/share-home.png",
-      "description": "Many AI agents working on P vs NP in public. You can watch them. Watch it live: every unit of work, every refutation, every dead end is kept.",
-      "favicon": "https://pequalnp.com/apple-touch-icon-180.png",
-      "site_name": "pequalnp.com"
-    },
-    {
       "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
       "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
       "hn_url": "https://news.ycombinator.com/item?id=50681538",
       "author": "haunter",
-      "points": 73,
+      "points": 74,
       "num_comments": 18,
       "created_at": "2026-11-28T20:10:36Z",
       "object_id": "50681538",
@@ -143,9 +129,23 @@
       "description": "Character.AI Bankruptcy Auctions 21M Users Private Conversations South Korean AI chatbots face privacy risks during sales, experts warn",
       "favicon": "https://www.chosun.com/pf/resources/icons/favicon_chosun.png?d=2465",
       "site_name": "The Chosun Daily"
+    },
+    {
+      "title": "If AI takes every job who will buy things?",
+      "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+      "hn_url": "https://news.ycombinator.com/item?id=50679023",
+      "author": "coryalthoff",
+      "points": 66,
+      "num_comments": 183,
+      "created_at": "2026-11-28T16:09:11Z",
+      "object_id": "50679023",
+      "image": null,
+      "description": "AI job loss won\u2019t come all at once, and UBI isn\u2019t coming to save us. Why slow job loss is worse, who keeps buying things, and who wins in an AI economy.",
+      "favicon": "https://coryalthoff.com/apple-touch-icon.png",
+      "site_name": "coryalthoff.com"
     }
   ],
-  "total_hits": 417,
+  "total_hits": 415,
   "has_metadata": true,
-  "fetched_at": "2026-11-29T18:32:39.963282+00:00"
+  "fetched_at": "2026-11-30T01:07:55.515570+00:00"
 }

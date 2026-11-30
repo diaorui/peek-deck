@@ -3,22 +3,22 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-11-29T18:33:19.954239+00:00'
+updated: '2026-11-30T01:08:27.745697+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
-- social
 - news
-- videos
 - cryptocurrency
+- social
+- videos
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Last Updated:** November 29, 2026 at 18:33 UTC  
+**Last Updated:** November 30, 2026 at 01:08 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -36,33 +36,33 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Price
 
-### $1,670.25
+### $1,650.79
 
 ---
 
 ## Ethereum Chart
 
-**24h:** +1.4%  
-**7d:** -2.4%  
-**30d:** -26.0%  
-**90d:** -30.9%  
-**1y:** -44.2%  
+**24h:** +0.8%  
+**7d:** -1.2%  
+**30d:** -27.1%  
+**90d:** -30.6%  
+**1y:** -40.8%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $204.39B
+**Market Cap:** $202.55B
 Rank #2
 
 **Circulating Supply:** 122,262,572 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--66.2%
+-66.5%
 
 **All-Time Low:** $0.43
-+386006.5%
++382516.7%
 
 ---
 
@@ -80,7 +80,7 @@ Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP 
 
 Does anybody know of any good decentralized email services?
 
-12d ago
+13d ago
 
 ---
 
@@ -96,7 +96,7 @@ Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP 
 
 Ethereum's Lean Ethereum and post-quantum roadmap targeting 2029 has a clear technical direction for consensus and execution: replacing BLS attestations with hash-based leanXMSS aggregated via leanVM, and giving user accounts flexible post-quantum authentication paths. While active EOA users and smart accounts can gradually migrate to post-quantum signature verification once native account abstraction and precompiles ship, two legacy state bottlenecks on mainnet are much harder to untangle cleanly: First, 0x01 and 0x02 validator withdrawal credentials. Setting a withdrawal credential is a one-time, irreversible operation tied to a 20-byte execution-layer address. If that execution-layer withdrawal address is a standard EOA whose public key has already been exposed on-chain by a prior transaction, a validator operator cannot simply rotate the withdrawal credential to a new post-quantum smart account in place without fully exiting the validator and re-depositing. Second, immutable vesting contracts, multi-sigs, and cross-chain bridges with hardcoded 20-byte beneficiary addresses. Thousands of deployed contracts store recipient addresses in immutable storage slots with no admin setter. Even if Ethereum introduces protocol-level EOA deactivation or forced migration rules later this decade, funds locked inside immutable contracts pointing to legacy elliptic curve addresses cannot be redirected without custom wrapper standards or social-layer recovery rules. For stakers and protocol developers following the Lean Ethereum and Glamsterdam/Hegota milestones, how do you see validator operators handling existing 0x01/0x02 withdrawal credentials when execution-layer PQ migration opens up?
 
-14d ago
+15d ago
 
 ---
 
@@ -144,7 +144,7 @@ Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP 
 
 Why Ethereum should become post-quantum and post-AI in 2027, and what that means for Hegotá and quick slots
 
-🔗 [Ethlabs](https://ethlabs.org/writings/pqai27.html) • 17d ago
+🔗 [Ethlabs](https://ethlabs.org/writings/pqai27.html) • 18d ago
 
 ---
 
@@ -158,11 +158,11 @@ BeInCrypto • 1d ago
 
 ---
 
-**[SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing](https://finance.yahoo.com/markets/crypto/articles/sharplink-ceo-expects-ethereum-bitcoin-111056341.html)**
+**[SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing](https://www.tradingview.com/news/stocktwits:0e1aefd72094b:0-sharplink-ceo-expects-ethereum-bitcoin-rally-after-anthropic-ipo-points-to-40-eth-jump-that-followed-spacex-listing/)**
 
-SharpLink CEO called institutions building on crypto networks "very bullish for Ethereum and other blockchains."
+SharpLink (SBET) CEO Joseph Chalom said that he expects Ethereum (ETH) and Bitcoin (BTC) to rally after the Anthropic (ANT) IPO, pointing to a 40% jump in Ethereum that followed SpaceX's (SPCX) listing.Investors sold liquid and risky assets like Bitcoin and Ethereum to generate cash for the Anthrop…
 
-Yahoo Finance • 7h ago
+TradingView • 13h ago
 
 ---
 
@@ -172,29 +172,11 @@ CoinDesk • 2d ago
 
 ---
 
-**[Staking Ethereum ETFs can earn investors extra income but getting out could come at a hidden cost](https://cryptoslate.com/grayscale-ethereum-etf-cash-redemptions-staked-ether/)**
+**[Bitcoin’s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink](https://cryptoslate.com/bitcoins-recovery-faces-a-12-9-billion-liquidity-problem-as-tether-supply-continues-to-shrink/)**
 
-Grayscale's Ethereum ETF has a cash-first redemption arrangement. See how its terms compare with BlackRock and Morgan Stanley financing.
+Bitcoin has recorded none of its 39 record closes since 2022 during a USDT supply contraction, complicating its recovery prospects.
 
-CryptoSlate • 10h ago
-
----
-
-**[Ethereum leads way as large cryptocurrencies fall](https://www.marketwatch.com/data-news/ethereum-leads-way-as-large-cryptocurrencies-fall-fa5b1e2a-e2e963f90acf)**
-
-MarketWatch • 2d ago
-
----
-
-**[Ethereum (ETH-USD) Plans Major Security Upgrade by 2029 to Defend Against Quantum and AI Attacks](https://www.tipranks.com/news/ethereum-eth-usd-plans-major-security-upgrade-by-2029-to-defend-against-quantum-and-ai-attacks)**
-
-TipRanks • 6h ago
-
----
-
-**[Bitcoin, Ethereum, XRP, Dogecoin Steady on Thanksgiving: Top Analyst Says BTC Rebound to $100,000 Will Re](https://www.benzinga.com/crypto/cryptocurrency/26/11/63664704/bitcoin-ethereum-xrp-dogecoin-crypto-thanksgiving)**
-
-Benzinga • 2d ago
+CryptoSlate • 1d ago
 
 ---
 
@@ -206,19 +188,39 @@ World Liberty's Ethereum reserve wallet sold at a $19 million loss. Here's what'
 
 ---
 
-**[PQAI #1: One hash to rule them all — Keccak-256 for Ethereum's post-quantum, post-AI era](https://blog.ethereum.org/2026/11/24/pqai-1)**
+**[Over $317 million in crypto positions liquidated in 24 hours](https://cryptobriefing.com/crypto-liquidations-317-million-24-hours/)**
 
-We recommend Keccak-256 as the hash function for Ethereum's hash-based cryptography.
+Over $317 million in crypto positions were liquidated in 24 hours, hitting 87,389 traders as Ethereum longs took the heaviest losses.
 
-ethereum.org • 4d ago
+Crypto Briefing • 3h ago
 
 ---
 
-**[Crypto foundation demanded employees endorse suicide pledge, then fired leaders who objected, Colorado lawsuit alleges](https://www.denverpost.com/2026/11/06/ethereum-suicide-pledge-lawsuit-mandate-boulder-crypto/)**
+**[Bitcoin, Ethereum, XRP, Dogecoin Steady on Thanksgiving: Top Analyst Says BTC Rebound to $100,000 Will Re](https://www.benzinga.com/crypto/cryptocurrency/26/11/63664704/bitcoin-ethereum-xrp-dogecoin-crypto-thanksgiving)**
 
-On a Friday in March, employees at an international technology foundation received a 38-page document outlining leadership’s vision for the foundation for the next 1,000 years.
+Benzinga • 2d ago
 
-The Denver Post • 23d ago
+---
+
+**[Bitcoin, XRP, Ethereum face brutal crash risk as key levels crack](https://www.thestreet.com/crypto/markets/bitcoin-xrp-ethereum-face-brutal-crash-risk-as-key-levels-crack)**
+
+TheStreet • 3d ago
+
+---
+
+**[SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Citing SpaceX Precedent](https://stocktwits.com/news-articles/markets/cryptocurrency/sharp-link-ceo-expects-ethereum-bitcoin-rally-after-anthropic-ipo-points-to-40-eth-jump-that-followed-space-x-listing/cNR5dmAR9nk)**
+
+SharpLink (SBET) CEO Joseph Chalom said that he expects Ethereum (ETH) and Bitcoin (BTC) to rally after the Anthropic (ANT) IPO, pointing to a 40% jump in Ethereum that followed SpaceX's (SPCX) listing.
+
+Stocktwits • 13h ago
+
+---
+
+**[PQAI #0: Preparing Ethereum for a post-quantum, post-AI world](https://blog.ethereum.org/2026/11/23/pqai-0)**
+
+Coming away from Devcon in Mumbai, one thing was clear across client teams, researchers, and the wider Ethereum community: people are ready to take on...
+
+ethereum.org • 6d ago
 
 ---
 
@@ -232,7 +234,7 @@ Is the market overlooking Ethereum's role in the future of finance? Joseph Chalo
 
 📺 Global Money Talk
 
-👁️ 12K • 👍 141 • 💬 48 • ⏱️ 34:29 • 1d ago
+👁️ 15K • 👍 161 • 💬 50 • ⏱️ 34:29 • 1d ago
 
 ---
 
@@ -242,7 +244,7 @@ Into The Cryptoverse Premium BLACK Friday Sale (use discount code blackfriday fo
 
 📺 Benjamin Cowen
 
-👁️ 118K • 👍 3K • 💬 161 • ⏱️ 15:16 • 1d ago
+👁️ 126K • 👍 3K • 💬 164 • ⏱️ 15:16 • 1d ago
 
 ---
 
@@ -252,17 +254,7 @@ Black Friday at MCO: 20% off your first year, the new Digital Assets + Markets b
 
 📺 More Crypto Online
 
-👁️ 9K • 👍 196 • 💬 27 • ⏱️ 13:44 • 16h ago
-
----
-
-**[Ethereum to $40,000? Standard Chartered Reveals Its Bold Crypto Predictions for 2030](https://www.youtube.com/watch?v=FRT2PV_JZRg)**
-
-Standard Chartered's Geoffrey Kendrick explains why he believes Ethereum could reach $40000 by 2030 and outperform Bitcoin ...
-
-📺 Cointelegraph
-
-👁️ 39K • 👍 315 • 💬 42 • ⏱️ 5:13 • 2d ago
+👁️ 10K • 👍 203 • 💬 23 • ⏱️ 13:44 • 23h ago
 
 ---
 
@@ -272,7 +264,17 @@ My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe 
 
 📺 Crypto Nutshell
 
-👁️ 46K • 👍 666 • 💬 106 • ⏱️ 25:40 • 14h ago
+👁️ 58K • 👍 758 • 💬 125 • ⏱️ 25:40 • 20h ago
+
+---
+
+**[Ethereum to $40,000? Standard Chartered Reveals Its Bold Crypto Predictions for 2030](https://www.youtube.com/watch?v=FRT2PV_JZRg)**
+
+Standard Chartered's Geoffrey Kendrick explains why he believes Ethereum could reach $40000 by 2030 and outperform Bitcoin ...
+
+📺 Cointelegraph
+
+👁️ 43K • 👍 330 • 💬 42 • ⏱️ 5:13 • 2d ago
 
 ---
 
@@ -282,7 +284,7 @@ My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe 
 
 📺 Crypto Nutshell
 
-👁️ 10K • 👍 161 • 💬 47 • ⏱️ 25:02 • 2d ago
+👁️ 10K • 👍 162 • 💬 47 • ⏱️ 25:02 • 2d ago
 
 ---
 
@@ -292,7 +294,7 @@ BITCOIN: THE CALM BEFORE THE STORM (Prepare Now)!!! - Bitcoin News Today, Ethere
 
 📺 Crypto World
 
-👁️ 13K • 👍 294 • 💬 82 • ⏱️ 15:35 • 14h ago
+👁️ 16K • 👍 327 • 💬 81 • ⏱️ 15:35 • 21h ago
 
 ---
 
@@ -302,27 +304,27 @@ Get Our Top Altcoin Picks Early: https://altcoinpro.com/altcoinpicks?el=yr2y&ts=
 
 📺 BULLRUNNERS
 
-👁️ 2K • 👍 19 • 💬 16 • ⏱️ 15:35 • 1d ago
+👁️ 2K • 👍 19 • 💬 16 • ⏱️ 15:35 • 2d ago
 
 ---
 
-**[Tom Lee AI Bubble, Ethereum Cycle, Arthur Hayes Bitcoin, Inflation, Clarity Act](https://www.youtube.com/watch?v=Cu4DKT-SvsI)**
+**[Ethereum Finally Turns Green: Is the Bounce Starting?](https://www.youtube.com/watch?v=-EPk04pdOrM)**
 
-Buy your Ethereum, Bitcoin and other crypto currency on the best exchanges: Coinbase: Bitcoin, Ethereum ...
+Ethereum is showing green candles and the plan is unchanged: a wave 2 bounce in three waves toward the resistance at $1937 ...
 
-📺 Basty ETH
+📺 More Crypto Online
 
-👁️ 211 • 👍 10 • 💬 4 • ⏱️ 24:58 • 23h ago
+👁️ 6K • 👍 155 • 💬 13 • ⏱️ 6:38 • 2d ago
 
 ---
 
-**[Bitcoin &amp; Ethereum. Bitcoin nächste Woche Richtung 53-54k! DAS ist meine Strategie!](https://www.youtube.com/watch?v=CTe1PaD3-OY)**
+**[XRP, Solana, &amp; Ethereum Investors, This Is A Trap &amp; No One Notices.](https://www.youtube.com/watch?v=GU9Mzk3Vo0Q)**
 
-DIE BESTE EXCHANGE AUF DEM KRYPTOMARKT!! OKX!! Bei mir bekommt ihr 400€ +8% Bonus auf eure Einzahlung + ...
+I hope you enjoyed today's video USE CODE BLACKFRIDAY AT CHECKOUT FOR OUR MASSIVE TOOLKIT SALE ...
 
-📺 Krypto Trading & Investing
+📺 Tyler Hill Crypto
 
-👁️ 5K • 👍 533 • 💬 103 • ⏱️ 10:24 • 12h ago
+👁️ 4K • 👍 149 • 💬 27 • ⏱️ 14:20 • 5h ago
 
 ---
 
