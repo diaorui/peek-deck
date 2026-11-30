@@ -3,21 +3,21 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-11-30T01:08:27.747856+00:00'
+updated: '2026-11-30T10:19:36.272166+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- news
-- videos
 - social
+- videos
+- news
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Last Updated:** November 30, 2026 at 01:08 UTC  
+**Last Updated:** November 30, 2026 at 10:19 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -36,7 +36,7 @@ Robotics research and industry news
 
 Hey everyone! I’ve been exploring robot learning, world models, and physical AI lately, and I’m looking to connect with people who share similar interests. I feel like there’s a lot of interesting stuff to build in this space right now, and I’d love to meet researchers, engineers, or anyone interested in exploring ideas and potentially building something together. If this sounds like you, feel free to comment or DM me. Would love to chat!
 
-14d ago
+15d ago
 
 ---
 
@@ -44,7 +44,7 @@ Hey everyone! I’ve been exploring robot learning, world models, and physical A
 
 We're now testing Asimov 1 outdoors, starting with the new walking gait. We're writing a paper on it and plan to open-source it.
 
-14d ago
+15d ago
 
 ---
 
@@ -68,7 +68,7 @@ Next robot will be a rover with the turret on top of it. Since it’s fixed the 
 
 Hello, I want to participate in th genius robotics olympiad. The allowed kits are REV, TETRIX, VEX-EXP, VEX-V5, VEX-Pro, goBilda, other comparable robotics kits, or student-developed robots using similar motor power and operating at 12 V or less. The issue is that I don't have access to any of those. The best motors and hubs I can use are mbot and Lego mindstorm, which are both pretty weak. Are there any cheap motors and a hub? They must be controlled remotely.
 
-14d ago
+15d ago
 
 ---
 
@@ -76,7 +76,7 @@ Hello, I want to participate in th genius robotics olympiad. The allowed kits ar
 
 Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie chassis and an accelerometer and gyroscope sensor,all of which wirelessly controlled Im trying to make the wires look better cuz rn its just wire hell... Im tryna use single core wire so any advice?
 
-14d ago
+15d ago
 
 ---
 
@@ -102,7 +102,7 @@ Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie ch
 
 Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom legs, hands or actuators, with a Mac mini M4 Pro strapped to its back running an open language model entirely offline. That seems backwards from how people usually talk about humanoid hardware, where the hard part is supposed to be the actuators and the dexterous hand, the stuff that takes years to engineer. Apple apparently skipped all of that and just bought the body. Same week, Unitree itself had a supplier deliver it a bolt-on "brain backpack" for extra compute, treating its own compute stack as a separate module you can plug onto the body after the fact. If the maker of the body thinks of the brain as removable, and an outside company can drop its own brain onto that body and get a 91 percent hit rate in unfamiliar rooms, the chassis starts to look like something you buy off a shelf rather than something you have to own end to end. Is there an engineering reason the body stays hard to copy even once this happens, or is the leg-and-hand work already commoditizing faster than the training-and-software side?
 
-15d ago
+16d ago
 
 ---
 
@@ -110,45 +110,45 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
-**[Leopold Aschenbrenner’s next big AI bet: billions of robots](https://www.businessinsider.com/leopold-aschenbrenner-says-robotics-chatgpt-moment-could-come-in-2027-2026-11)**
-
-Situational Awareness' leaked memo reveals its Physical Intelligence investment and search for robotics supply chain opportunities.
-
-Business Insider • 4h ago
-
----
-
 **[AI helps a robot dog go on a solo hike in the Swiss Alps](https://techxplore.com/news/2026-11-ai-robot-dog-solo-hike.html)**
 
-Tech Xplore • 12h ago
+Tech Xplore • 21h ago
 
 ---
 
-**[Samsung Electronics gears up for debut of its first humanoid robot](https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/)**
+**[From Fine Grasping to High Loads, RYSEN Robotics Showcases Apex Hand at the China Hi-Tech Fair](https://markets.businessinsider.com/news/stocks/from-fine-grasping-to-high-loads-rysen-robotics-showcases-apex-hand-at-the-china-hi-tech-fair-1036807749)**
 
-Reuters • 21h ago
+Shenzhen, China , Nov.  30, 2026  (GLOBE NEWSWIRE) -- RYSEN Robotics showcased Apex Hand, its five-finger dexterous robotic hand, at the 28th Chin...
 
----
-
-**[Samsung Prepares to Unveil Humanoid Robot Model](https://www.pymnts.com/news/artificial-intelligence/2026/samsung-prepares-to-unveil-humanoid-robot-model/)**
-
-Samsung is reportedly planning to debut a humanoid robot in the new year. The South Korean electronics company presented a prototype of the robot to its
-
-PYMNTS.com • 46m ago
+markets.businessinsider.com • 1h ago
 
 ---
 
-**[Samsung to Unveil Humanoid Robot at CES as Tesla and Boston Dynamics Face New Rival - SAMSUNG ELECT LTD b](https://www.benzinga.com/markets/tech/26/11/63689821/samsung-humanoid-robot-ces-debut-robotics-market)**
+**[Robotics startup Qualia raises $9M to scale up in Stockholm](https://app.dealroom.co/news/note/robotics-startup-qualia-raises-9m-to-scale-up-in-stockholm)**
 
-Benzinga • 16h ago
+Dealroom • 1h ago
 
 ---
 
-**[Fire-suited robot dog withstood 1,832 Fahrenheit blaze in tests — operated for 10 minutes in the extreme heat without damage, lightweight 6mm material will soon be tested for human firefighters](https://www.tomshardware.com/tech-industry/robotics/fire-suited-robot-dog-withstood-1-832-fahrenheit-blaze-in-tests-operated-for-10-minutes-in-the-extreme-heat-without-damage-lightweight-6mm-material-will-soon-be-tested-for-human-firefighters)**
+**[Vietnam-China JV launches autos factory, starts building chip, robotics plants](https://www.reuters.com/markets/emerging/vietnam-china-jv-launches-automobile-factory-starts-building-chip-robotics-2026-11-30/)**
 
-Chinese robotics engineers have developed a fireproof robotic dog.
+Reuters • 8h ago
 
-Tom's Hardware • 12h ago
+---
+
+**[meet ardan, the colorful little robot giving workplace automation a friendlier look](https://www.designboom.com/technology/ardan-colorful-little-robot-workplace-automation-friendlier-look-heirloom-verne-robotics/)**
+
+heirloom and verne robotics introduce ardan, a general-purpose robot with a design intended to make workplace automation more approachable.
+
+Designboom • 44m ago
+
+---
+
+**[Nanoscale ‘Robots’ Deliver Lifesaving Treatments to the Brain –Then Biodegrade Afterward](https://www.goodnewsnetwork.org/nanoscale-robots-deliver-lifesaving-treatments-to-brain/)**
+
+Tiny “robots” that can deliver lifesaving treatments to the brain have been developed by CalTech scientists.
+
+Good News Network • 1d ago
 
 ---
 
@@ -156,31 +156,31 @@ Tom's Hardware • 12h ago
 
 Discover 7 medical robots advancing cardiac surgery, lung biopsies, brain stimulation, and 24/7 clinical supply delivery in modern hospitals.
 
-Interesting Engineering • 22h ago
+Interesting Engineering • 1d ago
 
 ---
 
-**[DEEP Robotics Robot Dog Automates 200 Inspection Points at Nestlé Factory in Thailand](https://www.wboc.com/online_features/press_releases/deep-robotics-robot-dog-automates-200-inspection-points-at-nestl-factory-in-thailand/article_13d29560-4d71-58b6-8ae7-10f502ae6c0c.html)**
+**[BLDC.com Highlights Versatile Brushless DC Motors for Robotics, Electric Mobility and Industrial Applications](https://www.usatoday.com/press-release/story/61097/bldc-com-highlights-versatile-brushless-dc-motors-for-robotics-electric-mobility-and-industrial-applications/)**
 
-RAYONG, THAILAND / ACCESS Newswire / November 29, 2026 / A DEEP Robotics X30 robot dog now performs daily inspections
+CALIFORNIA, USA - November 29, 2026 - BLDC.com is showcasing its range of brushless DC (BLDC) motors designed for
 
-WBOC TV • 12h ago
-
----
-
-**[Xpeng humanoid robot makes 'ominous' public debut — as co-president says it will hit homes in 'one to two years'](https://www.techradar.com/science/robotics/xpengs-human-like-robot-will-hit-homes-in-one-to-two-years-iron-humanoid-combines-1-500-touch-sensors-with-solid-state-battery)**
-
-Xpeng says its robots could be doing household chores in a few years at most, as latest generation of humanoid is revealed.
-
-TechRadar • 2d ago
+USA Today • 6h ago
 
 ---
 
-**[MindWave Innovations Signs Agreement with Digital Prizm to Build and Operate VishwasChain for Humanoid Robots](https://www.wboc.com/online_features/press_releases/mindwave-innovations-signs-agreement-with-digital-prizm-to-build-and-operate-vishwaschain-for-humanoid-robots/article_e8595913-4342-5945-b822-7ddc63e43cbb.html)**
+**[Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring](https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring/)**
 
-MindWave will develop the platform on its RoboTech network under an agreement that provides for technology service fees
+On Oct. 28, the White House announced the long-awaited results of last year’s Section 232 investigation into robotics and industrial machinery. Finding
 
-WBOC TV • 2h ago
+War on the Rocks • 2h ago
+
+---
+
+**[Robotic exoskeleton helps Shrewsbury seven-year-old take first steps](https://www.bbc.co.uk/news/articles/c6m2517m8804o)**
+
+Seeing Ellison Fishwick, who has a condition affecting strength, walk was amazing, his family says.
+
+BBC • 2d ago
 
 ---
 
@@ -194,7 +194,17 @@ Tesla Optimus is moving closer to becoming a real household assistant. Elon Musk
 
 📺 Fresh Discovery
 
-👁️ 20K • 👍 179 • 💬 42 • ⏱️ 21:24 • 2d ago
+👁️ 21K • 👍 182 • 💬 42 • ⏱️ 21:24 • 3d ago
+
+---
+
+**[Unitree Embodied Avatar V3.0 Guardian](https://www.youtube.com/watch?v=QfGNLCojRvM)**
+
+Maximum synchronization rate 99.8%, minimum end-to-end latency 80 ms. In addition to fully autonomous mode, real-time ...
+
+📺 Unitree Robotics
+
+👁️ 143K • 👍 2K • 💬 326 • ⏱️ 0:59 • 2d ago
 
 ---
 
@@ -212,7 +222,7 @@ Roomba brought robots into millions of homes, but never delivered the iPhone mom
 
 📺 MTS 
 
-👁️ 41K • 👍 153 • 💬 15 • ⏱️ 16:20 • 6d ago
+👁️ 42K • 👍 166 • 💬 17 • ⏱️ 16:20 • 6d ago
 
 ---
 
@@ -222,17 +232,7 @@ A San Francisco lab is showing off Iris, a humanoid robot with a mood informed b
 
 📺 NBC News
 
-👁️ 45K • 👍 332 • 💬 126 • ⏱️ 3:53 • 4d ago
-
----
-
-**[Foundation Phantom MK2: A Waterproof Super-Strong Robot](https://www.youtube.com/watch?v=Zg6_hfl0D2g)**
-
-Foundation Robotics unveils the Phantom MK2, a humanoid robot designed for heavy industry and military operations. With a ...
-
-📺 RainDust
-
-👁️ 1K • 👍 28 • 💬 5 • ⏱️ 2:33 • 4h ago
+👁️ 46K • 👍 333 • 💬 126 • ⏱️ 3:53 • 5d ago
 
 ---
 
@@ -242,27 +242,7 @@ China is rolling out new humanoid robots at a pace the rest of the world can bar
 
 📺 Prime Insights
 
-👁️ 564K • 👍 6K • 💬 101 • ⏱️ 29:03 • 5d ago
-
----
-
-**[This Humanoid Robot Copies Human Movements in Real Time! 🤯🤖](https://www.youtube.com/watch?v=FPREOnJAR0k)**
-
-Unitree's Embodied Avatar V3.0 Guardian mirrors human movements with incredible precision! With a reported 99.8% ...
-
-📺 Nexio Core
-
-👁️ 54K • 💬 18 • ⏱️ 0:06 • 1d ago
-
----
-
-**[Elon Just Gave A Huge Optimus Update | It&#39;s Not Good News](https://www.youtube.com/watch?v=PcIUEgNQyXM)**
-
-Thanks to Albert for sponsoring this video. Genius is an AI-powered financial assistant. Genius can make mistakes. Albert Genius ...
-
-📺 Ryan Shaw
-
-👁️ 143K • 👍 2K • 💬 302 • ⏱️ 16:03 • 6d ago
+👁️ 569K • 👍 6K • 💬 105 • ⏱️ 29:03 • 5d ago
 
 ---
 
@@ -276,13 +256,33 @@ Business Insider is a global newsroom covering business, technology, innovation,
 
 ---
 
+**[Procter &amp; Gamble To Replace Thousands Of Workers With ROBOTS](https://www.youtube.com/watch?v=32i8DlanyzY)**
+
+Procter & Gamble announced plans to cut nearly 7000 jobs as they push toward automation. Ana Kasparian discusses on The ...
+
+📺 The Young Turks
+
+👁️ 190K • 👍 2K • 💬 949 • ⏱️ 11:37 • 1d ago
+
+---
+
+**[Foundation Phantom MK2: A Waterproof Super-Strong Robot](https://www.youtube.com/watch?v=Zg6_hfl0D2g)**
+
+Foundation Robotics unveils the Phantom MK2, a humanoid robot designed for heavy industry and military operations. With a ...
+
+📺 RainDust
+
+👁️ 1K • 👍 27 • 💬 5 • ⏱️ 2:33 • 13h ago
+
+---
+
 **[Putin Raises His Eyebrows As Humanoid Robots Put On A Spectacular Dance Show](https://www.youtube.com/watch?v=95TM0MbfP6g)**
 
 Russian President Vladimir Putin witnesses a spectacular dance performance by AI-powered humanoid robots at the AI Journey ...
 
 📺 NDTV Profit
 
-👁️ 158K • 👍 754 • 💬 174 • ⏱️ 3:28 • 3d ago
+👁️ 162K • 👍 767 • 💬 179 • ⏱️ 3:28 • 3d ago
 
 ---
 
