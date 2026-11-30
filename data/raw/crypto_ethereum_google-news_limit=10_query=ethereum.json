@@ -5,14 +5,14 @@
   "search_query": "ethereum",
   "articles": [
     {
-      "headline": "Trump-Backed WLFI Falls 50% as World Liberty Dumps Ethereum at a $19M Loss",
-      "source": "BeInCrypto",
-      "source_url": "https://beincrypto.com",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45ZkY3emZYUDVQdVI3dEFUZzFNWm5HMXhTUE0tNmVQTFFvd2owM3kzRDd4RDByYTF1UWpIbXdOazRBcUtldUk1UTZwR2RhQ2VEVWI5eXhtdnJSc3RTSXotOHFyWjZCUl9NY1dsX0lHU3dQamM?oc=5",
-      "pub_date": 1795878653.0,
-      "article_url": "https://beincrypto.com/wlfi-crashes-world-liberty-sells-ethereum/",
-      "image": null,
-      "description": null
+      "headline": "Ethereum vs Bitcoin: Which Could Recover Faster in 2027?",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc08zOUV3Zml1NmhxSk81QWRNVFJNT1V2V3FzR3p5U2N6aE9DVGRoaVZNbkZTbHl2UkU2WGpKWHczbnV1NnQ0OG1JWXJfNlF1eFNUZm5DeDI1bE9mSTRNTEQ4UHc2S1FyZkgzam1sTVNOSHZ0UGdua09adDBlaDl6Y2lDdlVUV19yQmF3N0Q1U09CclJDa2tmd2duamxwRXM?oc=5",
+      "pub_date": 1795979633.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/ethereum-vs-bitcoin-could-recover-191353081.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/f0bea0c0acc72af66ff9a56771e9d0c7c3c93287e60ba4bfb2a443db3fe0c7bb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F8ce6a176ccf96abe9b1c70957e183451.jpg_up.jpg",
+      "description": "Both coins just hit 30-day lows, but one faces a far steeper climb back to where 2026 began. ETF flows, corporate buyers, and a delayed upgrade could decide which rebound arrives first."
     },
     {
       "headline": "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing",
@@ -25,6 +25,26 @@
       "description": "SharpLink (SBET) CEO Joseph Chalom said that he expects Ethereum (ETH) and Bitcoin (BTC) to rally after the Anthropic (ANT) IPO, pointing to a 40% jump in Ethereum that followed SpaceX's (SPCX) listing.Investors sold liquid and risky assets like Bitcoin and Ethereum to generate cash for the Anthrop\u2026"
     },
     {
+      "headline": "Bitcoin\u2019s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink",
+      "source": "CryptoSlate",
+      "source_url": "https://cryptoslate.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR1FOeTlzY294V3NxMktEZTJ3T3h1S1A0SDdhWER4cW13ZGZUNXlfQW05YTlkN2NyS0RIQUJ5Y2tVSzlfXzQyZVJrZG8tYnREcUpGdlVyZEd6SjJYaVYyM2s3UjJHY1BkZEtPbmQxNldjQmtMNGNnb2E5a3FJTUxTVTlKSmE3ZnJmUU9lWk5wQ0hmTXhRVXBfYU5UdGYxSnJvVm5QQVY0NXc0Z0ZlZXNSY0FYVVVkQjg3U0E?oc=5",
+      "pub_date": 1795896013.0,
+      "article_url": "https://cryptoslate.com/bitcoins-recovery-faces-a-12-9-billion-liquidity-problem-as-tether-supply-continues-to-shrink/",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/11/bitcoin-usdt-liquidity-drain.webp",
+      "description": "Bitcoin has recorded none of its 39 record closes since 2022 during a USDT supply contraction, complicating its recovery prospects."
+    },
+    {
+      "headline": "Trump-Backed WLFI Falls 50% as World Liberty Dumps Ethereum at a $19M Loss",
+      "source": "BeInCrypto",
+      "source_url": "https://beincrypto.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45ZkY3emZYUDVQdVI3dEFUZzFNWm5HMXhTUE0tNmVQTFFvd2owM3kzRDd4RDByYTF1UWpIbXdOazRBcUtldUk1UTZwR2RhQ2VEVWI5eXhtdnJSc3RTSXotOHFyWjZCUl9NY1dsX0lHU3dQamM?oc=5",
+      "pub_date": 1795878653.0,
+      "article_url": "https://beincrypto.com/wlfi-crashes-world-liberty-sells-ethereum/",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know",
       "source": "CoinDesk",
       "source_url": "https://www.coindesk.com",
@@ -35,14 +55,24 @@
       "description": null
     },
     {
-      "headline": "Bitcoin\u2019s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink",
-      "source": "CryptoSlate",
-      "source_url": "https://cryptoslate.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR1FOeTlzY294V3NxMktEZTJ3T3h1S1A0SDdhWER4cW13ZGZUNXlfQW05YTlkN2NyS0RIQUJ5Y2tVSzlfXzQyZVJrZG8tYnREcUpGdlVyZEd6SjJYaVYyM2s3UjJHY1BkZEtPbmQxNldjQmtMNGNnb2E5a3FJTUxTVTlKSmE3ZnJmUU9lWk5wQ0hmTXhRVXBfYU5UdGYxSnJvVm5QQVY0NXc0Z0ZlZXNSY0FYVVVkQjg3U0E?oc=5",
-      "pub_date": 1795896013.0,
-      "article_url": "https://cryptoslate.com/bitcoins-recovery-faces-a-12-9-billion-liquidity-problem-as-tether-supply-continues-to-shrink/",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/11/bitcoin-usdt-liquidity-drain.webp",
-      "description": "Bitcoin has recorded none of its 39 record closes since 2022 during a USDT supply contraction, complicating its recovery prospects."
+      "headline": "US Crypto ETFs Lose $459 Million as BlackRock Leads Bitcoin and Ethereum Withdrawals",
+      "source": "FinanceFeeds",
+      "source_url": "https://financefeeds.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSjJIZmlZaEhvUEtGSmFEbUkwWF80VjN5eDBULWVWbk9lTUdYdmppZ2NYeW9ZdWxfMm9DNU1tUlNvU2Vwd19ySThJYkZKSlNnNWt2N1dQREdyRTdpQm9vSzlDNk10bVRpWFhGR3lUeDA3UncyakJmMGs1Zjhhb2p5dlFVYWNKSC0ySU1GZlZqdkxvRk5WNFZnRlR6enhXNnhaVHlFdkc2OEJZdU8wVHc?oc=5",
+      "pub_date": 1796027819.0,
+      "article_url": "https://financefeeds.com/us-crypto-etfs-lose-459-million-as-blackrock-leads-bitcoin-and-ethereum-withdrawals/",
+      "image": "https://financefeeds.com/wp-content/uploads/2026/10/Bitcoin-ETFs-Streak-Four-Inflow-Days-Into-the-Binance-Hack.jpg",
+      "description": "Spot Bitcoin, Ether and Solana ETFs shed $459.3M on Nov 27 as IBIT lost $327.2M and Bitcoin funds extended their outflow streak to eight sessions."
+    },
+    {
+      "headline": "Ethereum (ETH-USD) Plans Major Security Upgrade by 2029 to Defend Against Quantum and AI Attacks",
+      "source": "TipRanks",
+      "source_url": "https://www.tipranks.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQXo5dmJaQkVOM2JvRW1mc2JoeXB5T0lHRk5IajRVVndGT3hMN0RhT1hmRTZIeEFvYVVUTmRKc1dENXZ5OTF6VUpUcFJEVFA4eGpQcmM4VWprQzBxVkF1X2tCVVlDQVJrT01IbTNBMUNWU1loWjJTNS1VaUhRWUJXa0ljMW5oTV9mQ2Y5WG9VVjZjRXFkenpwcFZ5WW9GZjI5dWR4Wk1qdFotTEFtWmppdmpXb0k2eXpmcld3Z0hRWWozUQ?oc=5",
+      "pub_date": 1795954891.0,
+      "article_url": "https://www.tipranks.com/news/ethereum-eth-usd-plans-major-security-upgrade-by-2029-to-defend-against-quantum-and-ai-attacks",
+      "image": null,
+      "description": null
     },
     {
       "headline": "How Much Ethereum Does Trump\u2019s World Liberty Hold After Its $19 Million Loss?",
@@ -55,16 +85,6 @@
       "description": "World Liberty's Ethereum reserve wallet sold at a $19 million loss. Here's what's left and whether another sale could move Ethereum."
     },
     {
-      "headline": "Over $317 million in crypto positions liquidated in 24 hours",
-      "source": "Crypto Briefing",
-      "source_url": "https://cryptobriefing.com",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2bmlMQnFNUGxpcVlKNDhUaDNhREFSdjVMdUhZMnIwYXp0dldOT3hDRy1sYldKN3NQSk5SQVdONldzSXI0Q09JN0pfYXZzSk5EcU8tS1RZLWhtMnhadk1TRWUzcWhmdDRYM2JtOUJjQVNPS1RtVVBB?oc=5",
-      "pub_date": 1795989955.0,
-      "article_url": "https://cryptobriefing.com/crypto-liquidations-317-million-24-hours/",
-      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/29170529/library-over-317-million-in-crypto-positions-liquidated-in-24-ho-800x450.jpg",
-      "description": "Over $317 million in crypto positions were liquidated in 24 hours, hitting 87,389 traders as Ethereum longs took the heaviest losses."
-    },
-    {
       "headline": "Bitcoin, Ethereum, XRP, Dogecoin Steady on Thanksgiving: Top Analyst Says BTC Rebound to $100,000 Will Re",
       "source": "Benzinga",
       "source_url": "https://www.benzinga.com",
@@ -75,36 +95,16 @@
       "description": null
     },
     {
-      "headline": "Bitcoin, XRP, Ethereum face brutal crash risk as key levels crack",
-      "source": "TheStreet",
-      "source_url": "https://www.thestreet.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa19SeWZ3Z3JuaVFJaElZMVZCNVRseHhrNWFDTllCRVRYaXE0eDg5cU1ZVW1UNWlfTkFsZTNZT1NyMllLSUJkTE5tMlY4ZWtLSFlzbnBIcjZTUHNmZFdwWnFpMVJ6R2RqbUp0eF9XZWdkbjdVZHdia2hZSXc3NjFSWEhpZUM0OVBHVEtURy05bE9KMl8zalR1T2tqOXBoa3Q2Rnp2YjIwSQ?oc=5",
-      "pub_date": 1795716000.0,
-      "article_url": "https://www.thestreet.com/crypto/markets/bitcoin-xrp-ethereum-face-brutal-crash-risk-as-key-levels-crack",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Citing SpaceX Precedent",
-      "source": "Stocktwits",
-      "source_url": "https://stocktwits.com",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPSXRmSC1qUC1tTHhsUG4zOG0tWjZSaG1xUnBGT25ybFZwRU80Z1ZiU0JPTXNKWC1MdjZRVXR5S3BpcTBzMFI3T3VMeGU4Tll0WDE1VFZsQ1c0RXFYTXpyMVBYZEM4MHRmbjJWWWV1THJmYk10N1FETDNxblZCYnl5WUZNcmo0OWZjN3NBVlpGczlSWExqXzJBMm84NG13ZC1veE8wdjZzM2ozbXNaRlpoMmtQWTc1MUxrODdMMVhTSFR3V0tsWGNLWU9fRURZamFNakh6amRFZ3pQak9yWmJhaGtRTVU1TXkyeEg1UlpuWWE5TnB2NnhIYWVLTnhHZ1lnbDlPdjVFbjI1OU1VTk9BYkFQUUtXWElH?oc=5",
-      "pub_date": 1795950600.0,
-      "article_url": "https://stocktwits.com/news-articles/markets/cryptocurrency/sharp-link-ceo-expects-ethereum-bitcoin-rally-after-anthropic-ipo-points-to-40-eth-jump-that-followed-space-x-listing/cNR5dmAR9nk",
-      "image": "https://news.stocktwits-cdn.com/large_Getty_Images_1244631476_940cc30246.jpg",
-      "description": "SharpLink (SBET) CEO Joseph Chalom said that he expects Ethereum (ETH) and Bitcoin (BTC) to rally after the Anthropic (ANT) IPO, pointing to a 40% jump in Ethereum that followed SpaceX's (SPCX) listing."
-    },
-    {
-      "headline": "PQAI #0: Preparing Ethereum for a post-quantum, post-AI world",
-      "source": "ethereum.org",
-      "source_url": "https://blog.ethereum.org",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yTm5WenFYZld0MUQ4c0pZV1lReDZURzVWbEs4aFpUcWg4Z0ZTbGNnOGxVMTJQd3o4RmVwTk05MkJFeUp6MVVQX09MQUdIRFpzT2VOY1Fn?oc=5",
-      "pub_date": 1795475282.0,
-      "article_url": "https://blog.ethereum.org/2026/11/23/pqai-0",
-      "image": "https://blog.ethereum.org/images/eth-org.jpeg",
-      "description": "Coming away from Devcon in Mumbai, one thing was clear across client teams, researchers, and the wider Ethereum community: people are ready to take on..."
+      "headline": "Ark buys $146 million in Anthropic shares last week, trims Ethereum and Solana Staking ETF holdings",
+      "source": "The Block",
+      "source_url": "https://www.theblock.co",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR2FFc2tTNVUzSzg2R19hOXVxOUo2VnQ2c3UzZWw1U2JpelZNdkxPa3dOY1NtRER3ejVJcS1LUG0yR1RxYTg4U1o5RmdvNU4zNDNyUW9udDljcnlkN1hGVGN2ZUJBcEJTa2IwWWxlSXZCR1Q2N29yNVNnWDUyaHVsc051N3o3YnBUMWZMcTlsYklUM1VjZHptUGYzU2tSb3Z1RGM1UmQ5bw?oc=5",
+      "pub_date": 1795417920.0,
+      "article_url": "https://www.theblock.co/news/business/2026-11-23-ark-buys-146-million-worth-anthropic-since-debut-444866",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/cathie-wood-scaled.jpg",
+      "description": "Ark purchased a combined 1.64 million Anthropic shares, worth $145.9 million, on Thursday and Friday across its exchange-traded funds, according to the firm's trading disclosures."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-11-30T01:08:20.262568+00:00"
+  "fetched_at": "2026-11-30T10:19:18.260028+00:00"
 }

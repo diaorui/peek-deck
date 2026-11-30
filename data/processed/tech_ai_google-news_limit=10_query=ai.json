@@ -5,106 +5,106 @@
   "search_query": "ai",
   "articles": [
     {
+      "headline": "I\u2019ve joined the Muse mafia: but Meta\u2019s new AI assistant is basically a protection racket | Emily Bell",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLUw4RmxhUFdIWXpZRmRzLTllRW90N0d5eUZ6RGJpNmJjMjBVMlRDWWVONEF6NndycHdPVXhUS3hzeC15dVYtTW5oUFVLM0Q4eTdmcDluU1YtZXNXN1BwcGx6clJycE1pXzByQUFiSTRaYzhZVGdDS2xCNnJkaWlyQS1EMkNDNWktbE1qTWZGMVNSNUxNRVdpUEN0c25wVDM5SHFQMEFINA?oc=5",
+      "pub_date": 1795957200.0,
+      "article_url": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
+      "image": "https://i.guim.co.uk/img/media/2db042e2d6173eb91cf36ec356a8098aa7d6359b/404_0_2156_1724/master/2156.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=3010f50f3d2a08ca03aaf961d51f6804",
+      "description": "The application clearly has good uses, but in truth it is being sold to protect us from the world AI itself created, says writer and academic Emily Bell"
+    },
+    {
       "headline": "A.I. Is His Wingman",
       "source": "The New York Times",
       "source_url": "https://www.nytimes.com",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObF9tRFlzckZldXB1b2diSXRhNzZxbWVneW02NUZBZVpBTDcxU01rVjdTemJrcnU4NkdTR05fMXduYlYtbEpRZFBaUEsyQmU1NEJKT080dU91UzZIUmlxQTJHT19JdGFrTmhseC1qYVBwcVdpS3UyOTBFV0RJRXNyYw?oc=5",
-      "pub_date": 1795954593.0,
+      "pub_date": 1795946408.0,
       "article_url": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
       "image": null,
       "description": null
     },
     {
-      "headline": "AI is tackling one of healthcare\u2019s least glamorous problems: The staff rota",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOG42R3VBTC16R2l1ZkNRd0RIS1dtbllmeG9yRHB3SGpTZFpZaGVHamJ3QVdOck9IN1JkSTJuMDh6LVdaSUxyV0NuZ256ZGJ4YnlSaFVwdF9yZGpZeXpaYkZJWlhZLThLTFZFNDkxeEpIRGExeWVOOFl5enMyOHRTYtIBhgFBVV95cUxQaXhGU1FlaHgyTnlTZnAwbk5DRnZhdzNMRmdrbkxidEMtWFFvVXpwOE9xX3dZMEIxQm9TdklqWUx2QThtUHh2a2JnOUFDRHI5bElySm5XN052WmxUVHpKM2RzWW85QVFIeE1DUFQ1ZTBhdHpCWU1mOHJ0RFlOOUZpcmhVQzhZUQ?oc=5",
-      "pub_date": 1795932002.0,
-      "article_url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108560115-1795787470816-gettyimages-1178748290-f0268869.jpeg?v=1795787490&w=1920&h=1080",
-      "description": "Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork."
+      "headline": "The AI trade isn\u2019t quite back, even though Jensen Huang is",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuOEVrMFRwU2FYTnl0WEhJNVVYdzhKUEVENTZ1alp3bXlZVkZJU2pBN2dZMm16TEtVcWpCUWtfSHR5V0FIV3dPbUc0czhzcExJcVhKa1RvRnhlT3pzWDN6UUxScXRmS2FscXc?oc=5",
+      "pub_date": 1796032816.0,
+      "article_url": "https://www.cnn.com/2026/11/30/business/us-stocks-ai-trade",
+      "image": "https://media.cnn.com/api/v1/images/stellar/prod/01-gettyimages-2299714527.JPG?c=16x9&q=w_800,c_fill",
+      "description": "Jed Ellerbroek was getting ready for a client call early last Monday when he pulled out his phone to check his portfolio. Nvidia, one of his holdings, was up 30% pre-market."
     },
     {
-      "headline": "AI labs sitting on \u2018bombshell\u2019 revelations that could cause global chaos, experts believe",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk5mQnJsSjlGQ1JxaHhFRWI2a0xYVTZQUEVQdWxpNWxFNUVRN1FFYXlhSkwxM2JDNzdQSXdwSTc1TlQzNE9IeV8zd1YzcVVhNXJVSUNTakFTRVNKdmI3M28yUFZmU3hTWXlZcG1SQU81dkdrWjNaRVA3ZEJPazVJQ19ZSlFsdzh2Q3J2LXNuZHNYZHFHWEQ4UFBnWlRzVTBnb2Zr?oc=5",
-      "pub_date": 1795842000.0,
-      "article_url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-      "image": "https://i.guim.co.uk/img/media/f08944d0a359b09c93c14ea8aeeac1ec4a540ba1/1397_0_5399_4320/master/5399.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=54747db8a6ca91f6cb37f58a5d2b359a",
-      "description": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies"
-    },
-    {
-      "headline": "Could AI break encryption? What mathematical breakthroughs mean for cybersecurity",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNHAxM3BibFJQcXdRTThreUROWVplVFpnQnVjRktrbHJROHZxLWs0a1JnejVVeW93RjVOb0dZX25JcXhVUWttUFNwQnVkenRQM3p6ZHN1ankwazRIWFI2SWdKZlNkQkRxSHJ5cEFsbXZMV28yZTZ5SmZVeWdWbHBpck5uM1BCbEVhQ0tUVWtVRnhTYm52ZmdJdXExOUF5dWtGUVg2NkUwaUZjTUFpd29XbF9IWVMxSlJZVFlLUmR6djJyN3hEMjI3NVZXYw?oc=5",
-      "pub_date": 1795842000.0,
-      "article_url": "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity",
-      "image": "https://i.guim.co.uk/img/media/7b3c245cf23380f751f0177a251f8961f4cecd5a/0_0_2502_2003/master/2502.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=afa5dbcb980305efc42bbaaf06c95819",
-      "description": "Experts suggest AI companies may be sitting on \u2018bombshell\u2019 that could have severe consequences for secret information"
-    },
-    {
-      "headline": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
-      "source": "The Decoder",
-      "source_url": "https://the-decoder.com",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcGtmSUh5N3F4SDNpR2RodkJCcGVyYklrcGlncjduT3BPRzVwSnRNQzNYam1IeWdYWGVzRDd0QW56cjUzdEItTzNILTRVYWhmS1Frdkw5N212Y2hVdC1KXzVRalVjVG1SOS1EM056Wllack9wZXVXTUlyczVrYWl6X1FVenZSUTB1VDZmRFdIN0NaTGpXTU1VRmVJQ2pOTHdmdzY4WjJFdmFWalZVNTlTTzBGRWJfbkdUVVRnUlRUTXFHbFJMU2NzYWM0dnc3MGdoeEM2bA?oc=5",
-      "pub_date": 1795979071.0,
-      "article_url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/11/math-crypto.png",
-      "description": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major breakthrough in theoretical cryptanalysis. He says it won't put current cryptosystems in immediate danger."
-    },
-    {
-      "headline": "AI Stocks Look Cheap, But Skeptics Say It\u2019s a Mirage",
-      "source": "WSJ",
-      "source_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOUtjOGRZckRRUERwSU5yNFE0SFczdnJoV19fMFMyTEdXZUFmYi1NMVVQZVNzTlVJNl9rNU9ZajN2LWVXR1BUOHNqMkt2SWc4a2puTTRoc0hNYTF6VXdMb3ZaSGU4ZERnX29EMFdSb002cmZIeE5aRkxjMFZoTGhQYXRoR2pZejhubk8xZm9yZTZCS2JPcW5KZEp3?oc=5",
-      "pub_date": 1795996800.0,
-      "article_url": "https://www.wsj.com/finance/stocks/ai-stocks-look-cheap-but-skeptics-say-its-a-mirage-c42b72a0",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZHAzRTZWNDduNTh0MHlaRU5RMXREdkFmdEdEc2lDczhnaGtQOGNXN2w0U1M2ck1MSm1iODhWTE5keC13M0FDNWZxY29LbnZrZDRXbUlOZEhaM0tMTHR3UmxtTG1SU29xUHZ0ZnBLUmx5amZEUnVSb0J0QW9LV2JLWnc0Y0dGZHFoaDVNc3ZYckNaNms?oc=5",
-      "pub_date": 1795977077.0,
-      "article_url": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108558512-1795538318621-108558512-17955382272025-12-03t204335z_757741984_rc269iain83y_rtrmadp_0_nvidia-huang-congress.jpg?v=1795991064&w=1920&h=1080",
-      "description": "The Nvidia CEO is heading to Washington."
-    },
-    {
-      "headline": "Why Is Nvidia (NVDA) Tied To A $44 Billion Space AI Build?",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNFgxVXNGN1kydkYwbmVuQTlHV0g1elZKMWNYenhJdjZjUVJLSkM2b1hzZHBCcWEtcWtLR0xraDBmSVJSRDlwWUI1U1JPcDltblNwRnZPOXduYW1pbUk1U3ZkanFfU3BQYjdDY3ZPMHZYZWh1cE44QWVOS04zVFJRSmt3M1pCaVJmZkh2dkZaZ2g?oc=5",
-      "pub_date": 1795961156.0,
-      "article_url": "https://finance.yahoo.com/technology/ai/articles/why-nvidia-nvda-tied-44-140556040.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/9a40ecd0a68b78beea47e34d053daf091f9842d15181c72d5beec5f4b4c388d9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fe6251d5b66a3d9915d9c3c1b9b27c900.jpg",
-      "description": "NVIDIA (NasdaqGS: NVDA) is set to supply chips to SpaceX\u2019s newly approved satellite based AI data center project, backed by US$44b from Apollo and Goldman Sachs. The FCC granted conditional approval for SpaceX to deploy up to 1 million AI focused satellites, with specific oversight of communications control and safety protocols. Regulators required complex legal protections, including escrowed control codes to enable asset recovery and management in a potential bankruptcy process. SpaceX\u2019s..."
-    },
-    {
-      "headline": "What Would World-Leading AI Leadership Look Like In 2027",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb2ZYaUtpWWdBZnBMQ2dQU1FsdEtYcy1qX2dTcktUMUpYTFZVLTc5ZkRkU3RFeG82dTl3Nkx3WUlBYlluZjZ1TTlyeG9BcHlCeGJDcGlEWlMyb3ZpWWFrbnJ0NW0tNDB1b1VKYTh1aGw1Uk9oQW1OS2pBSklWZHRaa014eTJlMHpSQmlOaU9iY3VkZ3lkdHkzSWRPalVHdmJMakZUMEMyalpwWXRoaFktUjhn?oc=5",
-      "pub_date": 1795995350.0,
-      "article_url": "https://www.forbes.com/sites/melissawheeler/2026/11/29/what-would-world-leading-ai-leadership-look-like-in-2027/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "College Board says hackers likely used AI to access student accounts",
+      "headline": "San Francisco officials want to make life more affordable for residents amid AI boom",
       "source": "NPR",
       "source_url": "https://www.npr.org",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOUhKVzlmekh0dWt3VE5SWXM1SWpiRUxvRkJYbEExTkNtSzVTM3BTamFRa0FweERkdC1RdVRXWjhWVTRvTHJaWFh4bmkxTHR0R3k4TlJGcDVNR1FhXzl1MVp3S0xERXNvQnA5a00yek5TYUJiX2ROdGNDRU1jZ3VMRHVkUkNJbnVPeWpkNHJSV3RaNU44LW85MA?oc=5",
-      "pub_date": 1795969970.0,
-      "article_url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4667x2625+0+204/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fad%2Fb7%2F5f03292a47d6a55a21f0d68e176c%2Fgettyimages-2304715858.jpg",
-      "description": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users."
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcjY2U2pSaWFFUXZDckwzQm1fX2JHTVc0SzRSVE13YWt0VGVxbDBManROckQzYTZNQ0xnZk81ak14N3l5SmxkMWtTTGh1MzFWV05GN2xNRWtCcmtwYUgyQ3lObDdUbm1QLWIxbFM5VXBnVlhwRGs3ZXJoeFZ0cWpzMzd4MUdkbU9tS0l0Y1ZIY2NkaFllVU9VUmpHVmg3NUFRM1MtT0ZMWHFzMGQwQXpZWDNqZGhCaFg5bmNDa1lBX24tS2ktME02ag?oc=5",
+      "pub_date": 1796031509.0,
+      "article_url": "https://www.npr.org/2026/11/30/nx-s1-6019616/san-francisco-officials-want-to-make-life-more-affordable-for-residents-amid-ai-boom",
+      "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "description": "As the AI boom draws more people to San Francisco and raises the price of rent, local leaders are trying to roll out new policies that make life more affordable for families."
+    },
+    {
+      "headline": "Could today's AI data centers become tomorrow's abandoned eyesores?",
+      "source": "NPR",
+      "source_url": "https://www.npr.org",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fWUs3RDdSQ0gwWnlPZWM3ZHpJcWt4UndYYURVMFVMb2dpQmdYUWxFSlM2Y0Y2VjNGQ2xYXzNIcVluNXNTYTk4R0RDa2Y2OWZXb0w5OVg2TnYtSEQ2VWNVNlZNb2VVcURHRXBYNmpxVWxfcmtrRHFJVw?oc=5",
+      "pub_date": 1796032800.0,
+      "article_url": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4032x2268+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9c%2F76%2Fd714afcd4881b6170ebe18edc74e%2Fgettyimages-2292054951.jpg",
+      "description": "Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt."
+    },
+    {
+      "headline": "The harder it gets to build AI data centers, the more valuable existing ones become",
+      "source": "Business Insider",
+      "source_url": "https://www.businessinsider.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORWtGMmx4aVU1NUFLYlNyZjJHWm1hVnNIOWRZYWF6VEJLb0FZcnRTSFM1WWpwMTlBeURKM3FYc25zMmdXalRfdWk3QnBDZFk3S25QUzZhOUMyUTdCMkphUVpKblF5NjJraUxFdnR5YzljUHBfbktSLV8yRXZTVDh6WEl6WndPMF9BTXhpN0xmSE12b0xoWTVNUFRtOWpOQW03cDlNMHlR?oc=5",
+      "pub_date": 1796032800.0,
+      "article_url": "https://www.businessinsider.com/ai-data-center-backlash-boosts-nvidia-gpu-prices-existing-sites-2026-11",
+      "image": "https://i.insider.com/6b063d6273f126f9eccba4e4?width=1200&format=jpeg",
+      "description": "Opposition to new AI data centers is constraining supply, driving up Nvidia GPU rental prices and benefiting existing operators."
+    },
+    {
+      "headline": "AI data center boom strains construction labor across the U.S.",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZlk5SXpqS0dld25tZjVZb0dndDNRaG0zS01pU2p0WUlQdl9EV3N6Q3h0T2F3ekdzbV9vazFDRWdEajByOHV3bUt5V2lJZ3NHSkpWWjBuc2N2dkY0NVZ4TlJfN21LanJ3aThJMUNLZkxDOWNuS1c4QWxsRW9pc1BmREw0TkE1WEdXTXJ1cWgxSdIBlAFBVV95cUxQQldXT0NtOGotNWMxTUxEUVktZkhiS3FYRHFPLVUzSU9zN3BvSzkyQmpZRlpmSnVnczFGd0taY1ZXNDJZM1drMW8wZXlqMTRnT3RqNU1FdFYtR1hZeG9tVFBWdXZHU3lkNUNqbXZsMElSejN2cnBVejNDTTUwR3lMVkFnVkF5WFBEbVotUGctaW5JN21F?oc=5",
+      "pub_date": 1795874401.0,
+      "article_url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108558526-1795538783249-gene.jpg?v=1795538827&w=1920&h=1080",
+      "description": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways."
+    },
+    {
+      "headline": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSmlWQUZmWGdmNTFGaDlMUGhPRlUzWU9OdmVQZFJEVW9mWjUxR2gtYlVHWEdiQkFYZ1JpdHRXalE4VFdiS3RxV0MtQzgycHhFeG9wZVVnMnRjaXNGZEFScXJjUDZ3dkZETjBZUHBRa3Z4SUhCdXFUR0ZVSURSdlZfWNIBhgFBVV95cUxOVzc3QjYtbDhoUF94RWNFUFVWUGVnTjk4cTJ0YjJYRFB3MjMzSHRsSWMzeEhzQmw4UXliUkpiY1RNRGRTc0NIM3k3SlJBQzVwQTlUa1E1SGsxX1JqRHBEVUszUFNrbnB3ZC1NbzU5TkR3elB1VEcwelRGdE84bEY1OFJMUDdHUQ?oc=5",
+      "pub_date": 1796025661.0,
+      "article_url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108560397-1795978106948-gettyimages-2188101069-776246284_02_ujevay1k.jpeg?v=1795978172&w=1920&h=1080",
+      "description": "Amazon announces alternatives to Microsoft's Word, Excel and PowerPoint as Microsoft's Azure has gained ground on Amazon Web Services."
+    },
+    {
+      "headline": "Giant AI stock listings undercut key source of support for US stocks",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVWJFYnV3dDJQSUd2X0RwWnlSUnBhN21KWlZLWlMzbDNxQTlEN01YOWgtOUdnSUJYTE9Xc1pFX2dvUEVBS01PeW5sb2VPQjBFRzhubS1ZMXhfQjRmbmFmNGZjNFlqczItbFpObjRvaDJqSjJLdlpwNDlIX2pub2dUQkQ0dk5NZXljV0U3c0xSNGNEc1lmZTNoaXVsS3ZCaXpmZmJSYkJKNHcydHZVZ2VJc3RfZ3FvcTFE?oc=5",
+      "pub_date": 1796018520.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "AI study to feature in 'once-in-a-generation' curriculum overhaul",
+      "source": "BBC",
+      "source_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZZGRKWEl3OGxwTHFtbWJuR3J5S0lFUEFLRHRscnRxNE5nUU11ZEFEdVhpNmxKTDQyMm5pNWxKUjRRWnh2UFRaY1U3M01TeTkzNFRvRzJST2NwNmc?oc=5",
+      "pub_date": 1796023259.0,
+      "article_url": "https://www.bbc.com/news/articles/cqn8340xvvxlo",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/5b4e/live/76ec7f10-ec2d-11f1-a116-1d5ead48141a.jpg",
+      "description": "Prime Minister Andy Burnham says the current education system in England is \"built for some but not all\"."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-11-30T01:08:18.842941+00:00"
+  "fetched_at": "2026-11-30T10:19:17.423568+00:00"
 }

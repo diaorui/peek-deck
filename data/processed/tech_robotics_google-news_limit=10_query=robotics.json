@@ -5,16 +5,6 @@
   "search_query": "robotics",
   "articles": [
     {
-      "headline": "Leopold Aschenbrenner\u2019s next big AI bet: billions of robots",
-      "source": "Business Insider",
-      "source_url": "https://www.businessinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVGZUZTljenN0aFhhMXRDemJTNGpnVDhHYTFwOEtvZ1FxemFoWFU4bTA1VThIZDhxTm4tZTA5SlVkU2J6dWduaVpQcFVXUGowMHpEWnNuSUJILTE2R1hXbHo1TkpjQVpxaWVKRS1tajRFTngxWE5vMU9sdUU0U0o2U014Y1cyc1N3MjVyVUQzdzJWZ2xoMVB0TjIyZlZkN3JaMlRPTUNST1NRV01iYXc?oc=5",
-      "pub_date": 1795983120.0,
-      "article_url": "https://www.businessinsider.com/leopold-aschenbrenner-says-robotics-chatgpt-moment-could-come-in-2027-2026-11",
-      "image": "https://i.insider.com/6b0c821273f126f9eccbb79c?width=1200&format=jpeg",
-      "description": "Situational Awareness' leaked memo reveals its Physical Intelligence investment and search for robotics supply chain opportunities."
-    },
-    {
       "headline": "AI helps a robot dog go on a solo hike in the Swiss Alps",
       "source": "Tech Xplore",
       "source_url": "https://techxplore.com",
@@ -25,44 +15,54 @@
       "description": null
     },
     {
-      "headline": "Samsung Electronics gears up for debut of its first humanoid robot",
+      "headline": "From Fine Grasping to High Loads, RYSEN Robotics Showcases Apex Hand at the China Hi-Tech Fair",
+      "source": "markets.businessinsider.com",
+      "source_url": "https://markets.businessinsider.com",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPazFKd3d5Q3VFTG04T1FHQnU0alUweW1mU1QzMEdmZTM5RzNaWU1iTUd1anRuc21zQWN1c0lhcjhjbm1VZzBxX3huUHF4X1F3U2tjUDFmQzZ0aGFKODZYNmxPVTBhbDNyX2E3QzdEQWtXbllOaTZ4NjZuZ3lkSGFrdXZxOHp0bnBfX3Q5aFVDZVR5Q3FzNGVJOVJtQ1dTTlo1QVh6NEtHdUxWOEc0N3dVbUxiOUJGSTNONW1abTBGSHBDa01jZThfTHlQR2Y4T3B1LVBodW5xRVZDaWZ6Yjktd0RaSnpHUWc?oc=5",
+      "pub_date": 1796028672.0,
+      "article_url": "https://markets.businessinsider.com/news/stocks/from-fine-grasping-to-high-loads-rysen-robotics-showcases-apex-hand-at-the-china-hi-tech-fair-1036807749",
+      "image": "https://ml.globenewswire.com/Resource/Download/77393926-4ea0-4cef-8678-fe15bd169f4f/20261130-110615.jpeg",
+      "description": "Shenzhen, China , Nov.  30, 2026  (GLOBE NEWSWIRE) -- RYSEN Robotics showcased Apex Hand, its five-finger dexterous robotic hand, at the 28th Chin..."
+    },
+    {
+      "headline": "Robotics startup Qualia raises $9M to scale up in Stockholm",
+      "source": "Dealroom",
+      "source_url": "https://app.dealroom.co",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc3VhclRhV3pNQlpjOHQ5bFdMVW80c21EbTBVS1U5TlUtbEViX1d4ZjZtcWU3WGNpSjFhRUhvbXIzYjdsTWVYcEFVR2lWN0Z1WVNvbGJKUWJJV3NFbjkyeEg4eXl0eHhiU0VlUW91MkdfNnB6eGxaSlJFeWx2S3R6YkNDR2x2Y1VxS1FTUnZwQVNxd2F1N2Zz?oc=5",
+      "pub_date": 1796027545.0,
+      "article_url": "https://app.dealroom.co/news/note/robotics-startup-qualia-raises-9m-to-scale-up-in-stockholm",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
       "source": "Reuters",
       "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUJwYm81by1zNHIzak9HcVdjQ2cxLUloZXRPd1NmZFZvTXcySHhhbmpzaUYtdFlmelo2Q2JMWDNUajNudTNmcC0tZnM3d1FzemJacU9EdjRhTzRVVnEzVUlXeXZTZDhfdTZkUkx0Yk14a1ROcXpneFpfY3VOZW13em9YU3JKejYxallOTDVqeFhfVFIxWWNDM08tYUVnbzdyMUZHaTJ0UVhlNGFGLXowcnZZTVY?oc=5",
-      "pub_date": 1795923060.0,
-      "article_url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORHh2X1Q0cG9MMW91ZHVKRHhIWFV2VGFJYXlnUGVZZGNTSWJJSk8zSXlvdzI3N0JYcTRFOWFENUwtSGpFQk5hZEtsLUd4dWVJZkNxVVU2YjR0c25idXN0S1lwcnJFdmdES1Zzc3h3ajdJRU1KbzdRY1hmOTM2amJxSEVXeTNUbHZ3b2Y4TXZuSEljcnQyR0VMNWpmSDlWWEQ1SU1ReG43ZXZHcWgzd1RFTk11aTctODEyY0RVRS1BZXRwSHl4cEE?oc=5",
+      "pub_date": 1796004420.0,
+      "article_url": "https://www.reuters.com/markets/emerging/vietnam-china-jv-launches-automobile-factory-starts-building-chip-robotics-2026-11-30/",
       "image": null,
       "description": null
     },
     {
-      "headline": "Samsung Prepares to Unveil Humanoid Robot Model",
-      "source": "PYMNTS.com",
-      "source_url": "https://www.pymnts.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWUxOXVLNUpDZkpTbXgxNG15YmlPRnZiRnZjUDVmTlVyaXpDakNGU0dWZHRCcXQ2dkVDa1Fma3pOQXo4UE9UbEJna2htQlAtS0ZNYzZUYmdkSzV6OW1LS25qNlg4VFdmR3FIYmV1LWtPYWdiYU1tVk5sM1lqSjBWckQxWldEZGxJdkg4NzNVcFVXcjFibXRrb3NrbVY0VGQxR1d1TGFBRjk?oc=5",
-      "pub_date": 1795998094.0,
-      "article_url": "https://www.pymnts.com/news/artificial-intelligence/2026/samsung-prepares-to-unveil-humanoid-robot-model/",
-      "image": "https://www.pymnts.com/wp-content/uploads/2026/11/Samsung-robot-1.jpg",
-      "description": "Samsung is reportedly planning to debut a humanoid robot in the new year. The South Korean electronics company presented a prototype of the robot to its"
+      "headline": "meet ardan, the colorful little robot giving workplace automation a friendlier look",
+      "source": "Designboom",
+      "source_url": "https://www.designboom.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMlZXTUhuMXlfMXZyOGk3Y205RHVOdU5sQ0FMTXgyak1lS3RvNVF5U0JfalBROXlNUUxVbnNGOFpLQ3I1Q1ZpRU9neWQ3Y1F4WjhLZGV5SnM5azlUdlR1X28wMHJoVWVRcHRJWkR6Ml84UjdzQ1VHMmlIZE5GQ1VrWHpXZS03bjI1cDJFV3ZpTmRZQ0IwVTJLV1QtN3puc2JGWjNfTnF3M3pvZ3hGOFQzMy1sRDI4QzR2YmsxbEwwa0E0ckRXanc?oc=5",
+      "pub_date": 1796031327.0,
+      "article_url": "https://www.designboom.com/technology/ardan-colorful-little-robot-workplace-automation-friendlier-look-heirloom-verne-robotics/",
+      "image": "https://www.designboom.com/twitterimages/uploads/2026/11/ardan-robot-humanoid-looks-soft-shapes-human-automation-heirloom-verne-robotics-designboom-1200.jpg",
+      "description": "heirloom and verne robotics introduce ardan, a general-purpose robot with a design intended to make workplace automation more approachable."
     },
     {
-      "headline": "Samsung to Unveil Humanoid Robot at CES as Tesla and Boston Dynamics Face New Rival - SAMSUNG ELECT LTD b",
-      "source": "Benzinga",
-      "source_url": "https://www.benzinga.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTWFFOFZxS21TdXdaWi1pcGR2Y19nVWIyaFJRSHJURkFKSEx0SnRpTnNwYko3QXoyM0hWS1JZZTVPNUlRcXZzVTN5UG5LQW9MUXVHdEFyZUxadGNqbENtZ3FYaXE3eW5Hbm1LSXpKN3pLYVFnM3pPSzJuWlhSanlLQ2lUTFZjMFI2dlN5XzRkQVFEZ0NvLTZaaDRwa2ZENWc3enhj?oc=5",
-      "pub_date": 1795941790.0,
-      "article_url": "https://www.benzinga.com/markets/tech/26/11/63689821/samsung-humanoid-robot-ces-debut-robotics-market",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Fire-suited robot dog withstood 1,832 Fahrenheit blaze in tests \u2014 operated for 10 minutes in the extreme heat without damage, lightweight 6mm material will soon be tested for human firefighters",
-      "source": "Tom's Hardware",
-      "source_url": "https://www.tomshardware.com",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNeFRTallVTm1IVF9ScVF1MjNMMUp1Z1JjcWZEVE1lNTJTbkJkYTVoR0dIbDY1TTV0OWl4VmpBcFZrQUhBQmRSQmVUZ24zdnNsbzIyMFM3TVdRRHZMczA2Wkx1LTNFUk1xZ05YdENmOWJvYTk3LWZQWlJCVmstOXZaLWZuSFptNnpCa0FyTU5GWi1BN3JBWGtzZnVHcmZoOWIzaVA3aVpWX0VuNEg3N0ltUGxIRW1YdEkxV3ZpN21PZTROM2NOeXpqVkNvU0ZmUEhhT2FHc2Zwdzd2SFhGQk5PNVk4cWwxSF9JQlhyVVZ3YVB1UjNhbmFfMjZkSDVvb0NHRGtkcDNzV3F1dV9FbVhrMExfb1k2TmQ4UmZhSEZwYXdteUhmaFVYb1o3NnB6STMzQjFoRkxvRnhLX2ZVTU5qTnF6QThkZ2FmWG10ZmZkbS05VUZKUE44bF90Slg4SEU?oc=5",
-      "pub_date": 1795955444.0,
-      "article_url": "https://www.tomshardware.com/tech-industry/robotics/fire-suited-robot-dog-withstood-1-832-fahrenheit-blaze-in-tests-operated-for-10-minutes-in-the-extreme-heat-without-damage-lightweight-6mm-material-will-soon-be-tested-for-human-firefighters",
-      "image": "https://cdn.mos.cms.futurecdn.net/NQvRJeM7kwYqLBLUq3u7gF-1920-80.png",
-      "description": "Chinese robotics engineers have developed a fireproof robotic dog."
+      "headline": "Nanoscale \u2018Robots\u2019 Deliver Lifesaving Treatments to the Brain \u2013Then Biodegrade Afterward",
+      "source": "Good News Network",
+      "source_url": "https://www.goodnewsnetwork.org",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbjFpNlJQWkF1N3NIaTFFX3dEZERCOVkyb2JqSG5keW1rdDJ4VDNGZktGaUFQSk0yTUhEWmdYdDUwazJFcUhKUnVhY1ZndWZYOVU0TDBlcVhiRDRURUdLclA4UHJjLWJEaUZNMDA4WWZYa1M5Q3RiSWkxb1M0SXBYNGVZbk5DbHl6ZVF2MUpVS3pjQQ?oc=5",
+      "pub_date": 1795883411.0,
+      "article_url": "https://www.goodnewsnetwork.org/nanoscale-robots-deliver-lifesaving-treatments-to-brain/",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/tiny-robot-for-brain-medicine-by-Wei-Gao-lab-Caltech-SWNS.jpeg",
+      "description": "Tiny \u201crobots\u201d that can deliver lifesaving treatments to the brain have been developed by CalTech scientists."
     },
     {
       "headline": "7 medical robots changing modern healthcare from surgery to hospital logistics",
@@ -75,36 +75,36 @@
       "description": "Discover 7 medical robots advancing cardiac surgery, lung biopsies, brain stimulation, and 24/7 clinical supply delivery in modern hospitals."
     },
     {
-      "headline": "DEEP Robotics Robot Dog Automates 200 Inspection Points at Nestl\u00e9 Factory in Thailand",
-      "source": "WBOC TV",
-      "source_url": "https://www.wboc.com",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNOUdSYTRWbV83ZlBFbDBCaTBuX3V2aGdRZzltY2hQVk1tQjFvb1VtT0xOV2czeExKYzF0MnVmWDBTak54S3NrR2JqdmlvdWZKRXF0WHBGcGNVdXI2RXNZbTJaX0puWGJKZldvc2k4Y3NWWkQwd2lhcVpGMHNfMmFQMFdpV2xFS3pCeHRSQ2JlaV83eDF0QTFEaXZrdEpwU3hXUjU3R3Fqano3VHdUdXJJbmQ2d3ctNWstYjVSNTRtV3NnU3pVZ2E5ZlI2Y1haUHFlckd4VmZNbXhEUmpPX1YzcGZRbW1FQ2lJa29ES01DU3o3aDYwUlVKMktBV2N2d3liQU9iQUZ1c1BKVEFqTG14eV9DdDc?oc=5",
-      "pub_date": 1795954200.0,
-      "article_url": "https://www.wboc.com/online_features/press_releases/deep-robotics-robot-dog-automates-200-inspection-points-at-nestl-factory-in-thailand/article_13d29560-4d71-58b6-8ae7-10f502ae6c0c.html",
-      "image": "https://bloximages.newyork1.vip.townnews.com/wboc.com/content/tncms/assets/v3/editorial/a/ad/aad184f9-8504-569d-8893-5c0313f7d124/6b0c25ffe0060.image.png?crop=844%2C443%2C0%2C16",
-      "description": "RAYONG, THAILAND / ACCESS Newswire / November 29, 2026 / A DEEP Robotics X30 robot dog now performs daily inspections"
+      "headline": "BLDC.com Highlights Versatile Brushless DC Motors for Robotics, Electric Mobility and Industrial Applications",
+      "source": "USA Today",
+      "source_url": "https://www.usatoday.com",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZTdYV0NiU29CYXJ4ZDJNaHE5b2daRWdYUDdia0NJbFB6b2JVQjVMSVNoc3RZRkYxeW94ZjlONlM2c0VLTTlSdENJZmFlMDJlWklvR2M4a1J2RWJ2dWQ5MU9icldBMUJXUXQtSE92VUI1U3BsZzNyQUxzSGR0a3dJQ1NyalBoT2dvU01mazlaWkViWGJRdGY3eU9obGloak9mR0pabFExTEpnM3NDTm5Kekc3bXRVNHlOZVROdVBOdllnTHRGNVk0cWlTRF9nbkxFQjQtTC1mb24zYzVIZDBUYjI4YnNpWE1fM1JqOFFJdXZCdw?oc=5",
+      "pub_date": 1796009342.0,
+      "article_url": "https://www.usatoday.com/press-release/story/61097/bldc-com-highlights-versatile-brushless-dc-motors-for-robotics-electric-mobility-and-industrial-applications/",
+      "image": "https://pix.xpr.media/p/eyJzIjoiMzU5NGY1NzEtODg4Ny00YzY2LWIwMmItNjM5NDc2YmE0ZTAwIiwiYyI6ImMzNGY2NWRlLTdiZjUtNDVkYi1iYWMzLTljZmM4MDdhMTExZCIsInYiOjF9.5AXPh_THQ8y3QVF81H84jnx_JOuoEvm8bI94SGq6OmQ.gif",
+      "description": "CALIFORNIA, USA - November 29, 2026 - BLDC.com is showcasing its range of brushless DC (BLDC) motors designed for"
     },
     {
-      "headline": "Xpeng humanoid robot makes 'ominous' public debut \u2014 as co-president says it will hit homes in 'one to two years'",
-      "source": "TechRadar",
-      "source_url": "https://www.techradar.com",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMTFsY1lkMmRSbnJsRUVNRmhNQWV4VHpLXzFsMGswM3ltVlB1Y25yYk14dDFCM09aY3ZIOXZTb2xsQ1REcmpHWTNCenpLcUs5M3NkSWxUVlJDejFtZ2tlUElmQnlSb3ZOUGJHdXZvUl9ZcUpMSHA5SmkzQmF6OHNlMXRUYjYyYjFIbWJaUHRRMjlDUTAxSmpaYW5rU2NBREpocXBCVzVQa245TldjRThBamJlV2llM3FjTVMwc1RISVlPWjZDS3pMVXk0dEYwWUREUDR3M0lsR3ZtMTJXcVVnUGhwNHFMXzhDRHo0dzg3V29OWGphQUpzR0lCYVJaUQ?oc=5",
-      "pub_date": 1795795583.0,
-      "article_url": "https://www.techradar.com/science/robotics/xpengs-human-like-robot-will-hit-homes-in-one-to-two-years-iron-humanoid-combines-1-500-touch-sensors-with-solid-state-battery",
-      "image": "https://cdn.mos.cms.futurecdn.net/bi4wMKSAqqJHtgag7MpsC3-1920-80.jpg",
-      "description": "Xpeng says its robots could be doing household chores in a few years at most, as latest generation of humanoid is revealed."
+      "headline": "Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring",
+      "source": "War on the Rocks",
+      "source_url": "https://warontherocks.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdWNKUjIzc01BdFAxZG45NDhOM3k0OThnS29DV3pGZi1RMmdYb2JLZ2RNQUc3U1ZJcXh4emZ6VTEzRXJGRXRjTUs4S2RFcDlNOVdzYVBQZWI4d0lJU0xlZ0ZVbERad2dGX0hudWxPZlVaSUxxU0xMMVBTZXpTdTUtd3J1LXdNNm8wQTRiZVUtdVJxRU8zWS03cTRPWExFS3RYWWZNX2htZlZpTGs?oc=5",
+      "pub_date": 1796025862.0,
+      "article_url": "https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring/",
+      "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48795-e973acfeaee9.jpg",
+      "description": "On Oct. 28, the White House announced the long-awaited results of last year\u2019s Section 232 investigation into robotics and industrial machinery. Finding"
     },
     {
-      "headline": "MindWave Innovations Signs Agreement with Digital Prizm to Build and Operate VishwasChain for Humanoid Robots",
-      "source": "WBOC TV",
-      "source_url": "https://www.wboc.com",
-      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOMG44S0JKbHFHZmkyWTg1QldPZGJnVk5SUzFxR2JBal85cUlZZkJKYTVvU1RZbEloU3lBRC1FV0JsNkY2WmdfLTBMRXR5YTNxTEhSb21LSFJ5Y3NxckxIMjdZeFVSb1AzVDE4U3Q4V2l5enVyUjdHQmtkeEEyRW1pRGt6RDltcnBGZG53ZkpoQzF5aUhDRDU2bW5sWFN4WFhLTG5WdHRpSlhfUGxNcHBnVFFzMVY5QTZmWEUtdURPV0tXTmNLZUJKUXRjTlNZNFRnaDVBSW9rLXJuUGxadTBuckphUE1Sc1FNRW5taVQ0bzVreEVXSDVLUzBwTkdBaE9LS3RLMDQ1SnpGTFVFS0duNmIzWkJuTXhTODJXNVlscmZiZDFiSVJraU51cWNUd1diNjliMlZ3?oc=5",
-      "pub_date": 1795993200.0,
-      "article_url": "https://www.wboc.com/online_features/press_releases/mindwave-innovations-signs-agreement-with-digital-prizm-to-build-and-operate-vishwaschain-for-humanoid-robots/article_e8595913-4342-5945-b822-7ddc63e43cbb.html",
-      "image": "https://bloximages.newyork1.vip.townnews.com/wboc.com/content/tncms/assets/v3/editorial/d/99/d99e20ea-89b1-5ad3-9b4c-e481cd4bb0fb/6b0cbaa44b869.image.jpg?crop=720%2C378%2C0%2C13",
-      "description": "MindWave will develop the platform on its RoboTech network under an agreement that provides for technology service fees"
+      "headline": "Robotic exoskeleton helps Shrewsbury seven-year-old take first steps",
+      "source": "BBC",
+      "source_url": "https://www.bbc.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBidkYyQ1F3ZWhkM1NXVkdYbDkxQVhuMzBsYlpNVjZGWEo5eTBBRmdUZEdOQkd3UUtwR1pnbjVlUXRKMnNBck12REZzeWhsdlBuZy1TNEkxMjFGUjdwUkE?oc=5",
+      "pub_date": 1795781367.0,
+      "article_url": "https://www.bbc.co.uk/news/articles/c6m2517m8804o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ef8e/live/f0735810-e9a6-11f1-b880-15b494ba858d.jpg",
+      "description": "Seeing Ellison Fishwick, who has a condition affecting strength, walk was amazing, his family says."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-11-30T01:08:25.771126+00:00"
+  "fetched_at": "2026-11-30T10:19:33.862162+00:00"
 }
