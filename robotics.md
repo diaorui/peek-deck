@@ -3,21 +3,21 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-11-30T10:19:36.272166+00:00'
+updated: '2026-11-30T23:33:15.178882+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
 - social
-- videos
 - news
+- videos
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Last Updated:** November 30, 2026 at 10:19 UTC  
+**Last Updated:** November 30, 2026 at 23:33 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -52,7 +52,7 @@ We're now testing Asimov 1 outdoors, starting with the new walking gait. We're w
 
 I made teleop demo of the open source Enhanced Amazing Hand by Lerobot/Hugging Face/Pollen. I already made video on how to build one if you are interested: https://youtu.be/J6ybTv8J3jY The cost is around 200-300$ if you use more expensive servos and 100$ if you use cheaper ones. Next step is to integrate it with SO101 arms and do "full body" teleop. Here's this video on YT: https://youtu.be/z-As3tA0Qe4 Amazing Hand repo: https://github.com/pollen-robotics/AmazingHand
 
-14d ago
+15d ago
 
 ---
 
@@ -60,7 +60,7 @@ I made teleop demo of the open source Enhanced Amazing Hand by Lerobot/Hugging F
 
 Next robot will be a rover with the turret on top of it. Since it’s fixed the rover will let me learn gazebo or Isaac. Getting into the simulation next! The turret thought me so much!
 
-15d ago
+16d ago
 
 ---
 
@@ -82,19 +82,19 @@ Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie ch
 
 **[VICON VERO 2.2 MOTION CAPTURE CAMERA SYSTEM FOR SALE](https://www.reddit.com/r/robotics/comments/1xwsrgh/vicon_vero_22_motion_capture_camera_system_for/)**
 
-14d ago
+15d ago
 
 ---
 
 **[Meet WAAAGH-E!!!](https://www.reddit.com/r/robotics/comments/1xvkqbd/meet_waaaghe/)**
 
-16d ago
+17d ago
 
 ---
 
 **[I built ROS 2 natively on Android. What do you think?](https://www.reddit.com/r/robotics/comments/1xw5ks2/i_built_ros_2_natively_on_android_what_do_you/)**
 
-15d ago
+16d ago
 
 ---
 
@@ -110,37 +110,53 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
-**[AI helps a robot dog go on a solo hike in the Swiss Alps](https://techxplore.com/news/2026-11-ai-robot-dog-solo-hike.html)**
+**[China’s new export rules may block US access to robotics hardware](https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/)**
 
-Tech Xplore • 21h ago
+US companies like Tesla still depend heavily on China’s robotics supply chain.
 
----
-
-**[From Fine Grasping to High Loads, RYSEN Robotics Showcases Apex Hand at the China Hi-Tech Fair](https://markets.businessinsider.com/news/stocks/from-fine-grasping-to-high-loads-rysen-robotics-showcases-apex-hand-at-the-china-hi-tech-fair-1036807749)**
-
-Shenzhen, China , Nov.  30, 2026  (GLOBE NEWSWIRE) -- RYSEN Robotics showcased Apex Hand, its five-finger dexterous robotic hand, at the 28th Chin...
-
-markets.businessinsider.com • 1h ago
+Ars Technica • 1h ago
 
 ---
 
-**[Robotics startup Qualia raises $9M to scale up in Stockholm](https://app.dealroom.co/news/note/robotics-startup-qualia-raises-9m-to-scale-up-in-stockholm)**
+**[China imposes export controls on certain robots and related technology](https://www.reuters.com/world/china-impose-export-controls-some-legged-robots-related-items-2026-11-30/)**
 
-Dealroom • 1h ago
-
----
-
-**[Vietnam-China JV launches autos factory, starts building chip, robotics plants](https://www.reuters.com/markets/emerging/vietnam-china-jv-launches-automobile-factory-starts-building-chip-robotics-2026-11-30/)**
-
-Reuters • 8h ago
+Reuters • 10h ago
 
 ---
 
-**[meet ardan, the colorful little robot giving workplace automation a friendlier look](https://www.designboom.com/technology/ardan-colorful-little-robot-workplace-automation-friendlier-look-heirloom-verne-robotics/)**
+**[China Curbs Some Humanoid Robot Exports Over Security Concerns](https://www.bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns)**
 
-heirloom and verne robotics introduce ardan, a general-purpose robot with a design intended to make workplace automation more approachable.
+Bloomberg.com • 10h ago
 
-Designboom • 44m ago
+---
+
+**[Vietnam-China JV launches autos factory, starts building chip, robotics plants](https://news.google.com/rss/articles/CBMixgFBVV95cUxORHh2X1Q0cG9MMW91ZHVKRHhIWFV2VGFJYXlnUGVZZGNTSWJJSk8zSXlvdzI3N0JYcTRFOWFENUwtSGpFQk5hZEtsLUd4dWVJZkNxVVU2YjR0c25idXN0S1lwcnJFdmdES1Zzc3h3ajdJRU1KbzdRY1hmOTM2amJxSEVXeTNUbHZ3b2Y4TXZuSEljcnQyR0VMNWpmSDlWWEQ1SU1ReG43ZXZHcWgzd1RFTk11aTctODEyY0RVRS1BZXRwSHl4cEE?oc=5)**
+
+Reuters • 21h ago
+
+---
+
+**[Chemistry raises $500 million second fund to back physical AI, robotics, and drug discovery](https://fortune.com/2026/11/30/chemistry-raises-500-million-second-fund-back-physical-ai-robotics-drug-discovery/)**
+
+Chemistry has raised $500 million for its second fund, the firm exclusively confirmed to Fortune. That’s up from their $350 million first fund in 2024.
+
+Fortune • 11h ago
+
+---
+
+**[Leopold Aschenbrenner’s next big AI bet: billions of robots](https://www.businessinsider.com/leopold-aschenbrenner-says-robotics-chatgpt-moment-could-come-in-2027-2026-11)**
+
+Situational Awareness' leaked memo reveals its Physical Intelligence investment and search for robotics supply chain opportunities.
+
+Business Insider • 1d ago
+
+---
+
+**[Mondo Robotics Beni Review: The Accident-Prone, Posterior-Filming Robot Sidekick](https://petapixel.com/2026/11/30/mondo-robotics-beni-review-do-you-need-an-accident-prone-posterior-filming-robot-sidekick/)**
+
+The Mondo Robotics Beni is an adorable two-wheeled robot camera with novel low-angle tracking, but unfinished software and poor obstacle avoidance hold it back from achieving greatness.
+
+PetaPixel • 8h ago
 
 ---
 
@@ -148,39 +164,21 @@ Designboom • 44m ago
 
 Tiny “robots” that can deliver lifesaving treatments to the brain have been developed by CalTech scientists.
 
-Good News Network • 1d ago
+Good News Network • 2d ago
 
 ---
 
-**[7 medical robots changing modern healthcare from surgery to hospital logistics](https://interestingengineering.com/ai-robotics/7-medical-robots-changing-modern-healthcare)**
+**[Ground-based robotic systems may take on more infantry roles, military says](https://www.ukrinform.net/rubric-ato/4189681-groundbased-robotic-systems-may-take-on-more-infantry-roles-military-says.html)**
 
-Discover 7 medical robots advancing cardiac surgery, lung biopsies, brain stimulation, and 24/7 clinical supply delivery in modern hospitals.
+Ground-based robotic systems can carry out a wide range of tasks, including defensive, offensive, engineering, demining and mining operations, thereby helping to reduce casualties amongst Ukrainian troops. — Ukrinform.
 
-Interesting Engineering • 1d ago
-
----
-
-**[BLDC.com Highlights Versatile Brushless DC Motors for Robotics, Electric Mobility and Industrial Applications](https://www.usatoday.com/press-release/story/61097/bldc-com-highlights-versatile-brushless-dc-motors-for-robotics-electric-mobility-and-industrial-applications/)**
-
-CALIFORNIA, USA - November 29, 2026 - BLDC.com is showcasing its range of brushless DC (BLDC) motors designed for
-
-USA Today • 6h ago
+Ukrinform • 1d ago
 
 ---
 
-**[Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring](https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring/)**
+**[Serve Robotics Shares Rise After Company Furthers Autonomous Vehicle Connectivity for Nvidia Drive](https://www.marketscreener.com/news/serve-robotics-shares-rise-after-company-furthers-autonomous-vehicle-connectivity-for-nvidia-drive-ce7851dedf8cfe25)**
 
-On Oct. 28, the White House announced the long-awaited results of last year’s Section 232 investigation into robotics and industrial machinery. Finding
-
-War on the Rocks • 2h ago
-
----
-
-**[Robotic exoskeleton helps Shrewsbury seven-year-old take first steps](https://www.bbc.co.uk/news/articles/c6m2517m8804o)**
-
-Seeing Ellison Fishwick, who has a condition affecting strength, walk was amazing, his family says.
-
-BBC • 2d ago
+marketscreener.com • 9h ago
 
 ---
 
@@ -188,13 +186,31 @@ BBC • 2d ago
 
 ## YouTube Videos: "robotics"
 
+**[XPeng&#39;s &#39;Most Advanced&#39; Robot Isn&#39;t What It Claims, Insiders Say](https://www.youtube.com/watch?v=fLkhT8GnXug)**
+
+XPeng calls Iron the world's most advanced humanoid robot. I'm not buying it. Its robotics division head told me in person about 1 ...
+
+📺 The Electric Viking
+
+👁️ 7K • 👍 181 • 💬 73 • ⏱️ 4:26 • 5h ago
+
+---
+
+**[THEY WILL REMEMBER #robot #robotics #techtok #humanoid](https://www.youtube.com/watch?v=4TzDlixTANs)**
+
+📺 Oba News Now
+
+👁️ 1K • 👍 24 • 💬 2 • ⏱️ 0:23 • 2h ago
+
+---
+
 **[Tesla Optimus Just Changed Everything! Incredible New AI Robot Abilities Revealed](https://www.youtube.com/watch?v=pJIeqg4uJhM)**
 
 Tesla Optimus is moving closer to becoming a real household assistant. Elon Musk has revealed new capabilities, including ...
 
 📺 Fresh Discovery
 
-👁️ 21K • 👍 182 • 💬 42 • ⏱️ 21:24 • 3d ago
+👁️ 21K • 👍 185 • 💬 42 • ⏱️ 21:24 • 3d ago
 
 ---
 
@@ -204,25 +220,17 @@ Maximum synchronization rate 99.8%, minimum end-to-end latency 80 ms. In additio
 
 📺 Unitree Robotics
 
-👁️ 143K • 👍 2K • 💬 326 • ⏱️ 0:59 • 2d ago
+👁️ 666K • 👍 2K • 💬 343 • ⏱️ 0:59 • 3d ago
 
 ---
 
-**[He Built a Secret Robot Inside His Weakest Fighter and Shocked Everyone!](https://www.youtube.com/watch?v=2zQX8tU2hU4)**
+**[China&#39;s New IRON AI Robot Just Made History (Breaks the Rules of Robotics)](https://www.youtube.com/watch?v=KZrbRlAaS2c)**
 
-📺 Lazy Kitten
+China's XPENG just made history with IRON, the humanoid robot that hosted an automotive press conference, gave its own ...
 
-👁️ 74K • 👍 1K • 💬 44 • ⏱️ 2:14 • 4d ago
+📺 MACHINEKIND
 
----
-
-**[Everyone is Getting Humanoids Wrong](https://www.youtube.com/watch?v=ai1Gg0oeVTk)**
-
-Roomba brought robots into millions of homes, but never delivered the iPhone moment for home robotics. Matic thinks it can.
-
-📺 MTS 
-
-👁️ 42K • 👍 166 • 💬 17 • ⏱️ 16:20 • 6d ago
+👁️ 14K • 👍 228 • 💬 34 • ⏱️ 12:18 • 2d ago
 
 ---
 
@@ -232,7 +240,7 @@ A San Francisco lab is showing off Iris, a humanoid robot with a mood informed b
 
 📺 NBC News
 
-👁️ 46K • 👍 333 • 💬 126 • ⏱️ 3:53 • 5d ago
+👁️ 46K • 👍 336 • 💬 131 • ⏱️ 3:53 • 5d ago
 
 ---
 
@@ -242,37 +250,27 @@ China is rolling out new humanoid robots at a pace the rest of the world can bar
 
 📺 Prime Insights
 
-👁️ 569K • 👍 6K • 💬 105 • ⏱️ 29:03 • 5d ago
+👁️ 575K • 👍 6K • 💬 108 • ⏱️ 29:03 • 6d ago
 
 ---
 
-**[What happens when you let #robots run your life for a day? #AI #tech #AIrobots #robotics](https://www.youtube.com/watch?v=n73GYyaSjUg)**
+**[How Is This Dead Spider Still Moving 🕷️](https://www.youtube.com/watch?v=XIAk5LRidH8)**
 
-Business Insider is a global newsroom covering business, technology, innovation, and the economy. Visit our homepage for the ...
+Rice University engineers turned a dead wolf spider into a robotic gripper. In a technique called necrobotics, they used air ...
 
-📺 Business Insider
+📺  ProjectNows
 
-👁️ 30K • 👍 1K • 💬 56 • ⏱️ 2:56 • 4d ago
-
----
-
-**[Procter &amp; Gamble To Replace Thousands Of Workers With ROBOTS](https://www.youtube.com/watch?v=32i8DlanyzY)**
-
-Procter & Gamble announced plans to cut nearly 7000 jobs as they push toward automation. Ana Kasparian discusses on The ...
-
-📺 The Young Turks
-
-👁️ 190K • 👍 2K • 💬 949 • ⏱️ 11:37 • 1d ago
+👁️ 28K • 👍 344 • 💬 13 • ⏱️ 0:21 • 4h ago
 
 ---
 
-**[Foundation Phantom MK2: A Waterproof Super-Strong Robot](https://www.youtube.com/watch?v=Zg6_hfl0D2g)**
+**[China’s New AI Robot Army Is Terrifying...](https://www.youtube.com/watch?v=bOOf9boeiKE)**
 
-Foundation Robotics unveils the Phantom MK2, a humanoid robot designed for heavy industry and military operations. With a ...
+China just turned Shenzhen into a giant robot show during APEC week, and 151 humanoids set a Guinness World Record for the ...
 
-📺 RainDust
+📺 MACHINEKIND
 
-👁️ 1K • 👍 27 • 💬 5 • ⏱️ 2:33 • 13h ago
+👁️ 24K • 👍 297 • 💬 39 • ⏱️ 13:00 • 6d ago
 
 ---
 
@@ -282,7 +280,7 @@ Russian President Vladimir Putin witnesses a spectacular dance performance by AI
 
 📺 NDTV Profit
 
-👁️ 162K • 👍 767 • 💬 179 • ⏱️ 3:28 • 3d ago
+👁️ 166K • 👍 783 • 💬 182 • ⏱️ 3:28 • 4d ago
 
 ---
 
