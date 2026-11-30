@@ -5,6 +5,20 @@
   "days": 7,
   "posts": [
     {
+      "title": "Bitcoin Sheds $350B in Worst Month Since 2022 Crypto Rout",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout",
+      "hn_url": "https://news.ycombinator.com/item?id=50700509",
+      "author": "snikolaev",
+      "points": 5,
+      "num_comments": 2,
+      "created_at": "2026-11-30T14:46:34Z",
+      "object_id": "50700509",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": "bloomberg.com"
+    },
+    {
       "title": "Show HN: The all-in cost of buying $1k of Bitcoin in 58 countries, updated daily",
       "url": "https://www.cryptotruecost.com/en/bitcoin-cost-map/",
       "hn_url": "https://news.ycombinator.com/item?id=50635343",
@@ -17,6 +31,20 @@
       "description": "The all-in cost of buying $1,000 of Bitcoin in 58 countries: exchange fee, spread, deposit, currency conversion and withdrawal, at the cheapest exchange in each.",
       "favicon": "https://www.cryptotruecost.com/apple-touch-icon.png",
       "site_name": "CryptoTrueCost"
+    },
+    {
+      "title": "Bitcoin not delivering: digital asset veteran questions BTC's value",
+      "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+      "hn_url": "https://news.ycombinator.com/item?id=50702172",
+      "author": "PaulHoule",
+      "points": 2,
+      "num_comments": 0,
+      "created_at": "2026-11-30T16:45:21Z",
+      "object_id": "50702172",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": "coindesk.com"
     },
     {
       "title": "Nevis turns to Bitcoin tycoon to save its economy as citizenship program ends",
@@ -73,9 +101,51 @@
       "description": "In November, an attacker rerouted internet traffic to redirect bitcoin miners on unencrypted Stratum V1 connections to an imposter pool. The attack didn\u2019t breach Braiins Pool or the miners\u2019 infrastructure. It didn\u2019t need to. Here is the data, what it means for mining, and how to secure your miners today.",
       "favicon": "https://cdn.prod.website-files.com/5e5ee6f9b325a6509259421f/5f8438e2c6be0ee267da273e_II%20logo%402x.png",
       "site_name": "braiins.com"
+    },
+    {
+      "title": "Show HN: The S&P 500 hasn't gained since 1961",
+      "url": "https://goldprice.cafe/",
+      "hn_url": "https://news.ycombinator.com/item?id=50699079",
+      "author": "mrPaul658",
+      "points": 1,
+      "num_comments": 1,
+      "created_at": "2026-11-30T12:45:32Z",
+      "object_id": "50699079",
+      "image": "https://goldprice.cafe/og-image.png",
+      "description": "Track spot prices, compare metal ratios, explore historical charts and follow market news at GoldPrice.Cafe.",
+      "favicon": "https://goldprice.cafe/gold-valuation-apple-touch-icon.png?v=20260426",
+      "site_name": "GoldPrice.Cafe"
+    },
+    {
+      "title": "Roku RSG 2.0 SDK: What TypeScript on Roku Means for Your App",
+      "url": "https://bitmovin.com/blog/roku-rsg-2-0-typescript/",
+      "hn_url": "https://news.ycombinator.com/item?id=50702820",
+      "author": "kaali1",
+      "points": 2,
+      "num_comments": 0,
+      "created_at": "2026-11-30T17:24:27Z",
+      "object_id": "50702820",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": "bitmovin.com"
+    },
+    {
+      "title": "AI's favourite example wallet has $975M of crypto in it",
+      "url": "https://blog.peng.ly/example-wallet-is-bitfinex/",
+      "hn_url": "https://news.ycombinator.com/item?id=50706811",
+      "author": "pengly",
+      "points": 1,
+      "num_comments": 0,
+      "created_at": "2026-11-30T21:38:53Z",
+      "object_id": "50706811",
+      "image": "https://blog.peng.ly/_astro/og.C4qsP8on.png",
+      "description": "Ask an AI for an example Ethereum address and you might get Bitfinex's cold wallet. Claude's 4.5 models garble it, and the broken copies are spreading.",
+      "favicon": "https://blog.peng.ly/apple-touch-icon.png",
+      "site_name": "Peng.ly Blog"
     }
   ],
-  "total_hits": 5,
+  "total_hits": 10,
   "has_metadata": true,
-  "fetched_at": "2026-11-30T10:19:00.375177+00:00"
+  "fetched_at": "2026-11-30T23:32:48.517157+00:00"
 }
