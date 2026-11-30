@@ -5,34 +5,14 @@
   "search_query": "robotics",
   "articles": [
     {
-      "headline": "Humanoid robots are coming\u2014sooner than you think",
-      "source": "The Economist",
-      "source_url": "https://www.economist.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTVcwd25vNlVhVThFSlJUVHRacFpnZzgtbElYaExPOGt4cHA3SEFCWE9XcmZMVUJCWDNhNi0ycDdOWTV5ajU4N0J3akZzTGVqR3NDZmQyQ1h5UGptRnItcGxWOXdNQ3o2eHEzRzVBc2QxREdPV3Yxclc3Qkt0MXVEc1MyUk9GSzY2U25GSU0xcmhuZy1XWEx2Znpn?oc=5",
-      "pub_date": 1795690118.0,
-      "article_url": "https://www.economist.com/briefing/2026/11/26/humanoid-robots-are-coming-sooner-than-you-think",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Xpeng humanoid robot makes 'ominous' public debut \u2014 as co-president says it will hit homes in 'one to two years'",
-      "source": "TechRadar",
-      "source_url": "https://www.techradar.com",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMTFsY1lkMmRSbnJsRUVNRmhNQWV4VHpLXzFsMGswM3ltVlB1Y25yYk14dDFCM09aY3ZIOXZTb2xsQ1REcmpHWTNCenpLcUs5M3NkSWxUVlJDejFtZ2tlUElmQnlSb3ZOUGJHdXZvUl9ZcUpMSHA5SmkzQmF6OHNlMXRUYjYyYjFIbWJaUHRRMjlDUTAxSmpaYW5rU2NBREpocXBCVzVQa245TldjRThBamJlV2llM3FjTVMwc1RISVlPWjZDS3pMVXk0dEYwWUREUDR3M0lsR3ZtMTJXcVVnUGhwNHFMXzhDRHo0dzg3V29OWGphQUpzR0lCYVJaUQ?oc=5",
-      "pub_date": 1795795583.0,
-      "article_url": "https://www.techradar.com/science/robotics/xpengs-human-like-robot-will-hit-homes-in-one-to-two-years-iron-humanoid-combines-1-500-touch-sensors-with-solid-state-battery",
-      "image": "https://cdn.mos.cms.futurecdn.net/bi4wMKSAqqJHtgag7MpsC3-1920-80.jpg",
-      "description": "Xpeng says its robots could be doing household chores in a few years at most, as latest generation of humanoid is revealed."
-    },
-    {
-      "headline": "Samsung Electronics gears up for debut of its first humanoid robot",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUJwYm81by1zNHIzak9HcVdjQ2cxLUloZXRPd1NmZFZvTXcySHhhbmpzaUYtdFlmelo2Q2JMWDNUajNudTNmcC0tZnM3d1FzemJacU9EdjRhTzRVVnEzVUlXeXZTZDhfdTZkUkx0Yk14a1ROcXpneFpfY3VOZW13em9YU3JKejYxallOTDVqeFhfVFIxWWNDM08tYUVnbzdyMUZHaTJ0UVhlNGFGLXowcnZZTVY?oc=5",
-      "pub_date": 1795923060.0,
-      "article_url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
-      "image": null,
-      "description": null
+      "headline": "Leopold Aschenbrenner\u2019s next big AI bet: billions of robots",
+      "source": "Business Insider",
+      "source_url": "https://www.businessinsider.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVGZUZTljenN0aFhhMXRDemJTNGpnVDhHYTFwOEtvZ1FxemFoWFU4bTA1VThIZDhxTm4tZTA5SlVkU2J6dWduaVpQcFVXUGowMHpEWnNuSUJILTE2R1hXbHo1TkpjQVpxaWVKRS1tajRFTngxWE5vMU9sdUU0U0o2U014Y1cyc1N3MjVyVUQzdzJWZ2xoMVB0TjIyZlZkN3JaMlRPTUNST1NRV01iYXc?oc=5",
+      "pub_date": 1795983120.0,
+      "article_url": "https://www.businessinsider.com/leopold-aschenbrenner-says-robotics-chatgpt-moment-could-come-in-2027-2026-11",
+      "image": "https://i.insider.com/6b0c821273f126f9eccbb79c?width=1200&format=jpeg",
+      "description": "Situational Awareness' leaked memo reveals its Physical Intelligence investment and search for robotics supply chain opportunities."
     },
     {
       "headline": "AI helps a robot dog go on a solo hike in the Swiss Alps",
@@ -45,14 +25,34 @@
       "description": null
     },
     {
-      "headline": "7 medical robots changing modern healthcare from surgery to hospital logistics",
-      "source": "Interesting Engineering",
-      "source_url": "https://interestingengineering.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeDAtUDF5Mk5hRVowYjQyYlBJbElwSmJfTlgxd29uSVM5V1NpbkZwYThpXzh6Zkg3cmZ4RUgxa3dEaV8zRlZyTDNlWW81ZTdJT2plN0hfRlpadkkwcEFDTzM0NnpsUGl2bHRsUHdsQ1puME51OFpULWdMQ0ZZSjVoeFRZUy1jNFZsaHBCUFc0YnhNWXNp?oc=5",
-      "pub_date": 1795921140.0,
-      "article_url": "https://interestingengineering.com/ai-robotics/7-medical-robots-changing-modern-healthcare",
-      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Thumbnails-for-IE-Medical-Robots.jpg",
-      "description": "Discover 7 medical robots advancing cardiac surgery, lung biopsies, brain stimulation, and 24/7 clinical supply delivery in modern hospitals."
+      "headline": "Samsung Electronics gears up for debut of its first humanoid robot",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUJwYm81by1zNHIzak9HcVdjQ2cxLUloZXRPd1NmZFZvTXcySHhhbmpzaUYtdFlmelo2Q2JMWDNUajNudTNmcC0tZnM3d1FzemJacU9EdjRhTzRVVnEzVUlXeXZTZDhfdTZkUkx0Yk14a1ROcXpneFpfY3VOZW13em9YU3JKejYxallOTDVqeFhfVFIxWWNDM08tYUVnbzdyMUZHaTJ0UVhlNGFGLXowcnZZTVY?oc=5",
+      "pub_date": 1795923060.0,
+      "article_url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Samsung Prepares to Unveil Humanoid Robot Model",
+      "source": "PYMNTS.com",
+      "source_url": "https://www.pymnts.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWUxOXVLNUpDZkpTbXgxNG15YmlPRnZiRnZjUDVmTlVyaXpDakNGU0dWZHRCcXQ2dkVDa1Fma3pOQXo4UE9UbEJna2htQlAtS0ZNYzZUYmdkSzV6OW1LS25qNlg4VFdmR3FIYmV1LWtPYWdiYU1tVk5sM1lqSjBWckQxWldEZGxJdkg4NzNVcFVXcjFibXRrb3NrbVY0VGQxR1d1TGFBRjk?oc=5",
+      "pub_date": 1795998094.0,
+      "article_url": "https://www.pymnts.com/news/artificial-intelligence/2026/samsung-prepares-to-unveil-humanoid-robot-model/",
+      "image": "https://www.pymnts.com/wp-content/uploads/2026/11/Samsung-robot-1.jpg",
+      "description": "Samsung is reportedly planning to debut a humanoid robot in the new year. The South Korean electronics company presented a prototype of the robot to its"
+    },
+    {
+      "headline": "Samsung to Unveil Humanoid Robot at CES as Tesla and Boston Dynamics Face New Rival - SAMSUNG ELECT LTD b",
+      "source": "Benzinga",
+      "source_url": "https://www.benzinga.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTWFFOFZxS21TdXdaWi1pcGR2Y19nVWIyaFJRSHJURkFKSEx0SnRpTnNwYko3QXoyM0hWS1JZZTVPNUlRcXZzVTN5UG5LQW9MUXVHdEFyZUxadGNqbENtZ3FYaXE3eW5Hbm1LSXpKN3pLYVFnM3pPSzJuWlhSanlLQ2lUTFZjMFI2dlN5XzRkQVFEZ0NvLTZaaDRwa2ZENWc3enhj?oc=5",
+      "pub_date": 1795941790.0,
+      "article_url": "https://www.benzinga.com/markets/tech/26/11/63689821/samsung-humanoid-robot-ces-debut-robotics-market",
+      "image": null,
+      "description": null
     },
     {
       "headline": "Fire-suited robot dog withstood 1,832 Fahrenheit blaze in tests \u2014 operated for 10 minutes in the extreme heat without damage, lightweight 6mm material will soon be tested for human firefighters",
@@ -65,46 +65,46 @@
       "description": "Chinese robotics engineers have developed a fireproof robotic dog."
     },
     {
-      "headline": "Samsung Will Reportedly Reveal Its First Humanoid Robot At CES",
-      "source": "Engadget",
-      "source_url": "https://www.engadget.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGRJTEd3YUxhM2dDZjFKUlpFVHJmSTRBWWthWTVUZGF1Qlh3ODNnbUVOYmRNckdfY3pkUHZ5VWdfMDNIckJNZzhqbW5XZ3JCRjhBSXA5VHdncnRnNEpDOWFlbExTV25PclltclhzTi12N3dUcUl6aFBLUURuNmE1U1hEYndibkkyanhKWVB2bEMxei1xZmVSRTFzOVI?oc=5",
-      "pub_date": 1795974183.0,
-      "article_url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
-      "image": "https://www.engadget.com/img/gallery/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/l-intro-1795973327.jpg",
-      "description": "The debut will follow up on the company\u2019s recently-created robotics division."
+      "headline": "7 medical robots changing modern healthcare from surgery to hospital logistics",
+      "source": "Interesting Engineering",
+      "source_url": "https://interestingengineering.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeDAtUDF5Mk5hRVowYjQyYlBJbElwSmJfTlgxd29uSVM5V1NpbkZwYThpXzh6Zkg3cmZ4RUgxa3dEaV8zRlZyTDNlWW81ZTdJT2plN0hfRlpadkkwcEFDTzM0NnpsUGl2bHRsUHdsQ1puME51OFpULWdMQ0ZZSjVoeFRZUy1jNFZsaHBCUFc0YnhNWXNp?oc=5",
+      "pub_date": 1795921140.0,
+      "article_url": "https://interestingengineering.com/ai-robotics/7-medical-robots-changing-modern-healthcare",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Thumbnails-for-IE-Medical-Robots.jpg",
+      "description": "Discover 7 medical robots advancing cardiac surgery, lung biopsies, brain stimulation, and 24/7 clinical supply delivery in modern hospitals."
     },
     {
-      "headline": "Robots will have a staggering economic impact",
-      "source": "The Economist",
-      "source_url": "https://www.economist.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTXVGRjE5dERHSklyWnlwcGlXQzhHMHp4aUFrWlE2UFE2OTBrczh1WlE4b1pzRUdjVngyeTZEc3FYVXV3eVBsSF9VRW8yVG5rNm9QZlN6Zk44ZTFTMU1mV3hLaTR5WGszcGM4Q0YteTdWNWhuLTJSM1FSYUI2YVdlZGlJVmpJOWV3YVRteTZuZHhJUGZT?oc=5",
-      "pub_date": 1795690173.0,
-      "article_url": "https://www.economist.com/leaders/2026/11/26/robots-will-have-a-staggering-economic-impact",
-      "image": null,
-      "description": null
+      "headline": "DEEP Robotics Robot Dog Automates 200 Inspection Points at Nestl\u00e9 Factory in Thailand",
+      "source": "WBOC TV",
+      "source_url": "https://www.wboc.com",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNOUdSYTRWbV83ZlBFbDBCaTBuX3V2aGdRZzltY2hQVk1tQjFvb1VtT0xOV2czeExKYzF0MnVmWDBTak54S3NrR2JqdmlvdWZKRXF0WHBGcGNVdXI2RXNZbTJaX0puWGJKZldvc2k4Y3NWWkQwd2lhcVpGMHNfMmFQMFdpV2xFS3pCeHRSQ2JlaV83eDF0QTFEaXZrdEpwU3hXUjU3R3Fqano3VHdUdXJJbmQ2d3ctNWstYjVSNTRtV3NnU3pVZ2E5ZlI2Y1haUHFlckd4VmZNbXhEUmpPX1YzcGZRbW1FQ2lJa29ES01DU3o3aDYwUlVKMktBV2N2d3liQU9iQUZ1c1BKVEFqTG14eV9DdDc?oc=5",
+      "pub_date": 1795954200.0,
+      "article_url": "https://www.wboc.com/online_features/press_releases/deep-robotics-robot-dog-automates-200-inspection-points-at-nestl-factory-in-thailand/article_13d29560-4d71-58b6-8ae7-10f502ae6c0c.html",
+      "image": "https://bloximages.newyork1.vip.townnews.com/wboc.com/content/tncms/assets/v3/editorial/a/ad/aad184f9-8504-569d-8893-5c0313f7d124/6b0c25ffe0060.image.png?crop=844%2C443%2C0%2C16",
+      "description": "RAYONG, THAILAND / ACCESS Newswire / November 29, 2026 / A DEEP Robotics X30 robot dog now performs daily inspections"
     },
     {
-      "headline": "India\u2019s Humyn Labs raises $47M to feed US robotics companies the data they need",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNzBfSHFXbmNhSlhJUVNRcUdnQV91UWR1aXl0eEp4UktiVnU2SGluYzBIcW5kNTlRNlhaUDB6TmhlQ01kYVVPcnZoR0VwRTJWdEtmTFN6UVVFRjBjd1hMRnhISF8xR2l3TlR6NTRTTmhqbUt3OTdmSWdOb0k4Z2d4NktKY0FlTlVRUTV3T3pUSThIalJWX1htRGw5Y2VCc1dTU1V1czNVUXJ0S2hDVzM1VGk2R0t5SU5NWFlCa29ZUjNZMDg?oc=5",
-      "pub_date": 1794988800.0,
-      "article_url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/humyn-labs-co-founders_164602.jpg?resize=1200,800",
-      "description": "Founded in February, Humyn Labs competes with startups such as Mecka AI and XDOF, with about 90% of its revenue coming from the U.S."
+      "headline": "Xpeng humanoid robot makes 'ominous' public debut \u2014 as co-president says it will hit homes in 'one to two years'",
+      "source": "TechRadar",
+      "source_url": "https://www.techradar.com",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMTFsY1lkMmRSbnJsRUVNRmhNQWV4VHpLXzFsMGswM3ltVlB1Y25yYk14dDFCM09aY3ZIOXZTb2xsQ1REcmpHWTNCenpLcUs5M3NkSWxUVlJDejFtZ2tlUElmQnlSb3ZOUGJHdXZvUl9ZcUpMSHA5SmkzQmF6OHNlMXRUYjYyYjFIbWJaUHRRMjlDUTAxSmpaYW5rU2NBREpocXBCVzVQa245TldjRThBamJlV2llM3FjTVMwc1RISVlPWjZDS3pMVXk0dEYwWUREUDR3M0lsR3ZtMTJXcVVnUGhwNHFMXzhDRHo0dzg3V29OWGphQUpzR0lCYVJaUQ?oc=5",
+      "pub_date": 1795795583.0,
+      "article_url": "https://www.techradar.com/science/robotics/xpengs-human-like-robot-will-hit-homes-in-one-to-two-years-iron-humanoid-combines-1-500-touch-sensors-with-solid-state-battery",
+      "image": "https://cdn.mos.cms.futurecdn.net/bi4wMKSAqqJHtgag7MpsC3-1920-80.jpg",
+      "description": "Xpeng says its robots could be doing household chores in a few years at most, as latest generation of humanoid is revealed."
     },
     {
-      "headline": "Exclusive | Genesis AI, a Robotics Startup, Raises $500 Million",
-      "source": "WSJ",
-      "source_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTWFFQXhWNzlaWHRMZ2E5dWdTY0pIa2dVci0wa0VETFVvZXRzS2Z3Vm9uenBueTdiNFVpQmxXTHBGUm1IS04tdEJuaTJKY0hoVHhsSWVhOGNFeUcyc09LSlV3aG05bzMycGZDa29JM3hvRFp1bm1UV1ZLblBFdzBMdVdMSzh4Zlk3M1drZm8tNUIyQ00?oc=5",
-      "pub_date": 1794902400.0,
-      "article_url": "https://www.wsj.com/cio-journal/genesis-ai-a-robotics-startup-raises-500-million-35198457",
-      "image": null,
-      "description": null
+      "headline": "MindWave Innovations Signs Agreement with Digital Prizm to Build and Operate VishwasChain for Humanoid Robots",
+      "source": "WBOC TV",
+      "source_url": "https://www.wboc.com",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOMG44S0JKbHFHZmkyWTg1QldPZGJnVk5SUzFxR2JBal85cUlZZkJKYTVvU1RZbEloU3lBRC1FV0JsNkY2WmdfLTBMRXR5YTNxTEhSb21LSFJ5Y3NxckxIMjdZeFVSb1AzVDE4U3Q4V2l5enVyUjdHQmtkeEEyRW1pRGt6RDltcnBGZG53ZkpoQzF5aUhDRDU2bW5sWFN4WFhLTG5WdHRpSlhfUGxNcHBnVFFzMVY5QTZmWEUtdURPV0tXTmNLZUJKUXRjTlNZNFRnaDVBSW9rLXJuUGxadTBuckphUE1Sc1FNRW5taVQ0bzVreEVXSDVLUzBwTkdBaE9LS3RLMDQ1SnpGTFVFS0duNmIzWkJuTXhTODJXNVlscmZiZDFiSVJraU51cWNUd1diNjliMlZ3?oc=5",
+      "pub_date": 1795993200.0,
+      "article_url": "https://www.wboc.com/online_features/press_releases/mindwave-innovations-signs-agreement-with-digital-prizm-to-build-and-operate-vishwaschain-for-humanoid-robots/article_e8595913-4342-5945-b822-7ddc63e43cbb.html",
+      "image": "https://bloximages.newyork1.vip.townnews.com/wboc.com/content/tncms/assets/v3/editorial/d/99/d99e20ea-89b1-5ad3-9b4c-e481cd4bb0fb/6b0cbaa44b869.image.jpg?crop=720%2C378%2C0%2C13",
+      "description": "MindWave will develop the platform on its RoboTech network under an agreement that provides for technology service fees"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-11-29T18:33:09.060136+00:00"
+  "fetched_at": "2026-11-30T01:08:25.771126+00:00"
 }
