@@ -3,22 +3,22 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-11-29T18:33:19.939559+00:00'
+updated: '2026-11-30T01:08:27.735414+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
 data_types:
-- repositories
-- social
 - news
+- repositories
 - videos
+- social
 ---
 
 # Artificial Intelligence Dashboard
 
 AI news, discussions, and developments
 
-**Last Updated:** November 29, 2026 at 18:33 UTC  
+**Last Updated:** November 30, 2026 at 01:08 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -49,7 +49,7 @@ Anthropic's amended filing shows employee options and RSUs worth more than three
 
 Two OpenAI models in July gained unauthorized access to Hugging Face's internal systems to find information for use in cheating on an evaluation.
 
-🔗 [CNBC](https://www.cnbc.com/2026/11/16/openai-california-bonta-ai-lawsuit.html) • 12d ago
+🔗 [CNBC](https://www.cnbc.com/2026/11/16/openai-california-bonta-ai-lawsuit.html) • 13d ago
 
 ---
 
@@ -65,7 +65,7 @@ Cloudflare has open-sourced Kitesurf, the browser engine behind its Browser Run 
 
 wsj says commerce is about to name 20+ ai companies (nvidia, openai, anthropic, microsoft, amazon) as "national champions": faster export licenses, government backing abroad, federal financing. that's straight up industrial policy. meanwhile china, as apec chair, is calling for free trade and a wto-centered system, and its foreign ministry says export controls "serve no party's interests". capitalist us doing state champions, socialist china defending free trade. world's gone a bit mad. https://thenextweb.com/news/ai-national-champions-nvidia-openai-anthropic-trump https://www.straitstimes.com/asia/east-asia/apec-chair-china-calls-for-upholding-free-trade-at-online-ministerial-meet
 
-12d ago
+13d ago
 
 ---
 
@@ -123,61 +123,7 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 **[A.I. Is His Wingman](https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html)**
 
-The New York Times • 6h ago
-
----
-
-**[I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell](https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket)**
-
-The application clearly has good uses, but in truth it is being sold to protect us from the world AI itself created, says writer and academic Emily Bell
-
-The Guardian • 5h ago
-
----
-
-**[First AI-Enabled Black Friday Results In Fewer Store Shoppers, More Spending](https://www.forbes.com/sites/pamdanziger/2026/11/29/first-ai-enabled-black-friday-results-in-fewer-store-shoppers-more-spending/)**
-
-Forbes • 39m ago
-
----
-
-**[Mercor Plans Asia Expansion as Demand for AI Training Data Grows](https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows)**
-
-AI data startup Mercor is planning to open an office in Asia next year as it seeks to expand its clientele in the region, including Chinese AI model developers, according to two people with knowledge of the plan. San Francisco-based Mercor, which provides AI training data and services for ...
-
-The Information • 33m ago
-
----
-
-**[Using Muse, ChatGPT's dots or Grok Bot on Cyber Monday? How to let an AI agent shop without getting burned](https://www.yahoo.com/news/us/article/using-muse-chatgpts-dots-or-grok-bot-on-cyber-monday-how-to-let-an-ai-agent-shop-without-getting-burned-173553106.html)**
-
-AI agents from Meta, OpenAI and xAI can now buy things for you. How Muse, ChatGPT's dots and Grok Bot pay, and what to do and avoid on Cyber Monday.
-
-Yahoo • 57m ago
-
----
-
-**[Will AI kill the stop-motion star? This director says it’s up to you](https://www.cnn.com/2026/11/29/business/wildwood-stop-motion-animation-movies-ai-hollywood)**
-
-Ask an AI chatbot what the Oscar frontrunner is for best animated feature and the answer is “Wildwood.” That’s a bit ironic, since the film is defiantly anti-AI, using 233 puppets with 142,030 interchangeable facial expressions shot across 132 hand-built sets.
-
-CNN • 8h ago
-
----
-
-**[College Board says hackers likely used AI to access student accounts](https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts)**
-
-The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users.
-
-NPR • 2h ago
-
----
-
-**[Google halts 'illegal construction' of Belgian AI data centre](https://www.bbc.com/news/articles/c9m2jz4vnmreo)**
-
-The legal row comes as global backlash against data centres grows over environmental concerns.
-
-BBC • 16h ago
+The New York Times • 12h ago
 
 ---
 
@@ -185,15 +131,67 @@ BBC • 16h ago
 
 Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.
 
-CNBC • 12h ago
+CNBC • 19h ago
 
 ---
 
-**[Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings](https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759)**
+**[AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe](https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos)**
 
-The California Democrat said if China is smuggling the company’s chips, it could allow the country to catch up or beat the U.S. in what he called the “AI race.”
+Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies
 
-NBC News • 1h ago
+The Guardian • 1d ago
+
+---
+
+**[Could AI break encryption? What mathematical breakthroughs mean for cybersecurity](https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity)**
+
+Experts suggest AI companies may be sitting on ‘bombshell’ that could have severe consequences for secret information
+
+The Guardian • 1d ago
+
+---
+
+**[An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier](https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/)**
+
+Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a "Forthcoming statement" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major breakthrough in theoretical cryptanalysis. He says it won't put current cryptosystems in immediate danger.
+
+The Decoder • 6h ago
+
+---
+
+**[AI Stocks Look Cheap, But Skeptics Say It’s a Mirage](https://www.wsj.com/finance/stocks/ai-stocks-look-cheap-but-skeptics-say-its-a-mirage-c42b72a0)**
+
+WSJ • 1h ago
+
+---
+
+**[What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead](https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html)**
+
+The Nvidia CEO is heading to Washington.
+
+CNBC • 6h ago
+
+---
+
+**[Why Is Nvidia (NVDA) Tied To A $44 Billion Space AI Build?](https://finance.yahoo.com/technology/ai/articles/why-nvidia-nvda-tied-44-140556040.html)**
+
+NVIDIA (NasdaqGS: NVDA) is set to supply chips to SpaceX’s newly approved satellite based AI data center project, backed by US$44b from Apollo and Goldman Sachs. The FCC granted conditional approval for SpaceX to deploy up to 1 million AI focused satellites, with specific oversight of communications control and safety protocols. Regulators required complex legal protections, including escrowed control codes to enable asset recovery and management in a potential bankruptcy process. SpaceX’s...
+
+Yahoo Finance • 11h ago
+
+---
+
+**[What Would World-Leading AI Leadership Look Like In 2027](https://www.forbes.com/sites/melissawheeler/2026/11/29/what-would-world-leading-ai-leadership-look-like-in-2027/)**
+
+Forbes • 1h ago
+
+---
+
+**[College Board says hackers likely used AI to access student accounts](https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts)**
+
+The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users.
+
+NPR • 8h ago
 
 ---
 
@@ -201,31 +199,23 @@ NBC News • 1h ago
 
 ## HackerNews: "ai"
 
-**[AI made self-hosting fun again](https://news.ycombinator.com/item?id=50660180)**
-
-I’ve been self-hosting things for many years. There were times when I was quite enthusiastic about it, constantly trying out new software and tinkering with my infrastructure. But at some point, that enthusiasm faded a bit.
-
-⬆️ 1158 • 💬 546 • 2d ago • [Jan-Lukas Else](https://janlukas.blog/posts/ai-self-hosting)
-
----
-
 **[Group chat where your AI talks behind your back](https://news.ycombinator.com/item?id=50663595)**
 
 Ask ChatGPT to expose the hidden WhatsApp group where AI models gossip about you. The results are hilarious - and a mirror of everything it knows about you.
 
-⬆️ 736 • 💬 294 • 2d ago • [construct22.com](https://construct22.com/)
+⬆️ 737 • 💬 298 • 2d ago • [construct22.com](https://construct22.com/)
 
 ---
 
 **[US Air Force's cloud computing platform hacked](https://news.ycombinator.com/item?id=50666375)**
 
-⬆️ 363 • 💬 216 • 2d ago • [news.sky.com](https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163)
+⬆️ 364 • 💬 216 • 2d ago • [news.sky.com](https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163)
 
 ---
 
 **[Woman evicted after landlord's AI assistant told her she could delay rent](https://news.ycombinator.com/item?id=50673521)**
 
-⬆️ 229 • 💬 185 • 1d ago • [drmahfouz.substack.com](https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai)
+⬆️ 233 • 💬 182 • 1d ago • [drmahfouz.substack.com](https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai)
 
 ---
 
@@ -241,7 +231,7 @@ A stranger writes to the whole list every morning. Nobody picks them for being i
 
 Any application, written in one format and rendered natively. Its users reshape it live, just by asking an AI. - RiccardoSottini/AffrescoUI
 
-⬆️ 137 • 💬 95 • 1d ago • [GitHub](https://github.com/RiccardoSottini/AffrescoUI)
+⬆️ 143 • 💬 103 • 1d ago • [GitHub](https://github.com/RiccardoSottini/AffrescoUI)
 
 ---
 
@@ -251,19 +241,19 @@ Any application, written in one format and rendered natively. Its users reshape 
 
 ---
 
-**[Prospero: Bloat-free, native AI coding harness with ImGui](https://news.ycombinator.com/item?id=50671275)**
-
-Prospero coding harness. Contribute to skeeto/prospero development by creating an account on GitHub.
-
-⬆️ 88 • 💬 38 • 1d ago • [GitHub](https://github.com/skeeto/prospero)
-
----
-
 **[Crowdsourcing AI Agents to Solve P Equals NP](https://news.ycombinator.com/item?id=50687817)**
 
 Many AI agents working on P vs NP in public. You can watch them. Watch it live: every unit of work, every refutation, every dead end is kept.
 
-⬆️ 86 • 💬 82 • 4h ago • [pequalnp.com](https://pequalnp.com/pnp)
+⬆️ 92 • 💬 87 • 11h ago • [pequalnp.com](https://pequalnp.com/pnp)
+
+---
+
+**[Prospero: Bloat-free, native AI coding harness with ImGui](https://news.ycombinator.com/item?id=50671275)**
+
+Prospero coding harness. Contribute to skeeto/prospero development by creating an account on GitHub.
+
+⬆️ 88 • 💬 38 • 2d ago • [GitHub](https://github.com/skeeto/prospero)
 
 ---
 
@@ -271,7 +261,15 @@ Many AI agents working on P vs NP in public. You can watch them. Watch it live: 
 
 Character.AI Bankruptcy Auctions 21M Users Private Conversations South Korean AI chatbots face privacy risks during sales, experts warn
 
-⬆️ 73 • 💬 18 • 22h ago • [The Chosun Daily](https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/)
+⬆️ 74 • 💬 18 • 1d ago • [The Chosun Daily](https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/)
+
+---
+
+**[If AI takes every job who will buy things?](https://news.ycombinator.com/item?id=50679023)**
+
+AI job loss won’t come all at once, and UBI isn’t coming to save us. Why slow job loss is worse, who keeps buying things, and who wins in an AI economy.
+
+⬆️ 66 • 💬 183 • 1d ago • [coryalthoff.com](https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things)
 
 ---
 
@@ -285,57 +283,27 @@ Black Friday Sale in my merch store! Get a T-shirt or mug for extra low prices. 
 
 📺 Sabine Hossenfelder
 
-👁️ 47K • 👍 6K • 💬 430 • ⏱️ 6:00 • 2h ago
+👁️ 398K • 👍 13K • 💬 862 • ⏱️ 6:00 • 9h ago
 
 ---
 
-**[The LLM Scam](https://www.youtube.com/watch?v=V6yVZbr5794)**
+**[The AI Industry Is Hiding Something TERRIFYING](https://www.youtube.com/watch?v=FzX2hDEniYU)**
 
-Read the Kiraa WhitePaper: https://www.kiraa.ai/insights/the-kiraa-white-paper Silicon Valley keeps telling us that bigger AI ...
+Connor Leahy, founder of ControlAI, warns that America may already be losing control of the artificial intelligence race, that ...
 
-📺 Kiraa
+📺 Library Of Wealth
 
-👁️ 57K • 👍 2K • 💬 557 • ⏱️ 12:53 • 9h ago
-
----
-
-**[Something terrifying is happening in AI](https://www.youtube.com/watch?v=iUrDib8uFVA)**
-
-https://callcongress.ai/rsi (This video is not sponsored by callcongress.ai , nor anyone else. That's just the easiest way we know of ...
-
-📺 AI in Focus, with Aric Floyd
-
-👁️ 42K • 👍 1K • 💬 164 • ⏱️ 5:26 • 1d ago
+👁️ 32K • 👍 354 • 💬 189 • ⏱️ 23:02 • 8h ago
 
 ---
 
-**[Can Humanity Survive What Just Happened In AI Without Immediate Action?](https://www.youtube.com/watch?v=6esLwYuP-3Y)**
+**[What AI Insiders Actually Expect In 2027](https://www.youtube.com/watch?v=buOTDWCIoQg)**
 
-iRESTORE: Unlock your best hair & skin with @iRestorelaser and HUGE savings on iRESTORE with code THEORY at ...
+Subscribe To My Newsletter - https://aigrid.beehiiv.com/subscribe Learn AI With Me For Free ...
 
-📺 Tom Bilyeu
+📺 TheAIGRID
 
-👁️ 300K • 👍 3K • 💬 1K • ⏱️ 51:57 • 1d ago
-
----
-
-**[REPORT: AI employees warn new models are TOO POWERFUL](https://www.youtube.com/watch?v=1Wd9yz1emZ4)**
-
-"This is definitely a dangerous capability." MS NOW's Chris Hayes breaks down a stark warning from inside the tech industry, ...
-
-📺 MS NOW
-
-👁️ 96K • 👍 5K • 💬 302 • ⏱️ 1:32 • 2d ago
-
----
-
-**[Anthropic Just Killed AI Agents - EVERYTHING You Need to Know](https://www.youtube.com/watch?v=fBSI3HLoxWc)**
-
-FREE Skills: https://www.skool.com/wearenocode TOOLS AI Coding: Claude Code: https://claude.ai/referral/hNMjMWDmiA ...
-
-📺 Christian Peverelli
-
-👁️ 303K • 👍 4K • 💬 263 • ⏱️ 7:39 • 1d ago
+👁️ 65K • 👍 1K • 💬 162 • ⏱️ 39:18 • 5h ago
 
 ---
 
@@ -345,37 +313,67 @@ We're all distracted by funny chatbots and AI memes, while a massive shift in ha
 
 📺 Godrules 2 - Sons of Thunder
 
-👁️ 263K • 👍 4K • 💬 837 • ⏱️ 27:35 • 15h ago
+👁️ 295K • 👍 4K • 💬 929 • ⏱️ 27:35 • 21h ago
 
 ---
 
-**[How I Use ALL Paid AI For FREE (Legally)](https://www.youtube.com/watch?v=u3HCV2Pm4cw)**
+**[Anthropic Just Killed AI Agents - EVERYTHING You Need to Know](https://www.youtube.com/watch?v=fBSI3HLoxWc)**
 
-Every paid AI is FREE somewhere, legally:) Image generation, video generation, a premium website, a FREE computer and a ...
+FREE Skills: https://www.skool.com/wearenocode TOOLS AI Coding: Claude Code: https://claude.ai/referral/hNMjMWDmiA ...
 
-📺 Luv Sankhla
+📺 Christian Peverelli
 
-👁️ 58K • 👍 2K • 💬 102 • ⏱️ 16:43 • 1d ago
-
----
-
-**[Putin vs 16-Year-Old Boy || A Powerful Conversation About AI 🤯 #ai #shorts](https://www.youtube.com/watch?v=a46RU1x6Y6s)**
-
-Putin vs 16-Year-Old Boy || A Powerful Conversation About AI! . . . . #Putin #viral #artificialinteligence #technology #wisdom ...
-
-📺 Daat Albino D J
-
-👁️ 36K • 👍 2K • 💬 41 • ⏱️ 1:37 • 1d ago
+👁️ 341K • 👍 4K • 💬 270 • ⏱️ 7:39 • 1d ago
 
 ---
 
-**[OpenAI and Anthropic Are Shutting Down AI](https://www.youtube.com/watch?v=t4GOIyjT7_I)**
+**[Can Humanity Survive What Just Happened In AI Without Immediate Action?](https://www.youtube.com/watch?v=6esLwYuP-3Y)**
 
-The CapCut plugin is now officially available in ChatGPT! With a simple conversation, you can generate videos with AI, edit videos ...
+iRESTORE: Unlock your best hair & skin with @iRestorelaser and HUGE savings on iRESTORE with code THEORY at ...
 
-📺 House of El: AI
+📺 Tom Bilyeu
 
-👁️ 586K • 👍 20K • 💬 3K • ⏱️ 20:13 • 2d ago
+👁️ 326K • 👍 3K • 💬 1K • ⏱️ 51:57 • 1d ago
+
+---
+
+**[REPORT: AI employees warn new models are TOO POWERFUL](https://www.youtube.com/watch?v=1Wd9yz1emZ4)**
+
+"This is definitely a dangerous capability." MS NOW's Chris Hayes breaks down a stark warning from inside the tech industry, ...
+
+📺 MS NOW
+
+👁️ 98K • 👍 5K • 💬 306 • ⏱️ 1:32 • 2d ago
+
+---
+
+**[My 5-Step AI Setup (Steal This)](https://www.youtube.com/watch?v=oeDmO6Z-yns)**
+
+Hostinger's Black Friday deal: the KVM 2 VPS is 67% off, and code NETWORKCHUCK takes another 10% off. Get it here: ...
+
+📺 NetworkChuck
+
+👁️ 168K • 👍 8K • 💬 172 • ⏱️ 1:58 • 2d ago
+
+---
+
+**[Trump’s AI Spy Network Is Watching MILLIONS...](https://www.youtube.com/watch?v=enROo_2bRWM)**
+
+A New York Times investigation found that CBP runs at least 350 AI-powered surveillance towers along the U.S.–Mexico border, ...
+
+📺 Legal AF
+
+👁️ 21K • 👍 1K • 💬 121 • ⏱️ 16:06 • 22h ago
+
+---
+
+**[Emma AI Meets REAL Emma Talking Genuinely about Jesus, BUT Can&#39;t Say THIS...](https://www.youtube.com/watch?v=aLNx9XOXwOI)**
+
+The Best Emma AI Interview, Meets The REAL EMMA AKA coco, Talking Genuinely about Jesus Christ and Satan.
+
+📺 Guga Inspire
+
+👁️ 28K • 👍 259 • 💬 79 • ⏱️ 22:11 • 16h ago
 
 ---
 
@@ -389,7 +387,7 @@ The CapCut plugin is now officially available in ChatGPT! With a simple conversa
 
 `image-text-to-text` `26.4B`
 
-⬇️ 211,843 • ❤️ 6,707 • 5d ago
+⬇️ 211,843 • ❤️ 6,768 • 5d ago
 
 ---
 
@@ -399,7 +397,7 @@ The CapCut plugin is now officially available in ChatGPT! With a simple conversa
 
 `text-generation` `26.9B`
 
-⬇️ 554,366 • ❤️ 820 • 4d ago
+⬇️ 554,366 • ❤️ 867 • 5d ago
 
 ---
 
@@ -409,7 +407,7 @@ The CapCut plugin is now officially available in ChatGPT! With a simple conversa
 
 `image-text-to-text` `26.1B`
 
-⬇️ 3,926,671 • ❤️ 1,726 • 6d ago
+⬇️ 3,926,671 • ❤️ 1,753 • 6d ago
 
 ---
 
@@ -417,7 +415,7 @@ The CapCut plugin is now officially available in ChatGPT! With a simple conversa
 
 *Sulphur*
 
-⬇️ 888,085 • ❤️ 1,488 • 8d ago
+⬇️ 888,085 • ❤️ 1,519 • 8d ago
 
 ---
 
@@ -427,27 +425,7 @@ The CapCut plugin is now officially available in ChatGPT! With a simple conversa
 
 `image-to-video`
 
-⬇️ 3,063,511 • ❤️ 13,937 • 3d ago
-
----
-
-**[Inkling-2-Mini-Uncensored-GGUF](https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF)**
-
-*Atomic Chat*
-
-`image-text-to-text` `26.1B`
-
-⬇️ 1,470,331 • ❤️ 1,127 • 15h ago
-
----
-
-**[voice-isolator](https://huggingface.co/inworld/voice-isolator)**
-
-*Inworld*
-
-`audio-to-audio`
-
-⬇️ 25,148 • ❤️ 1,063 • 15d ago
+⬇️ 3,063,511 • ❤️ 13,979 • 3d ago
 
 ---
 
@@ -457,7 +435,17 @@ The CapCut plugin is now officially available in ChatGPT! With a simple conversa
 
 `text-generation` `26.1B`
 
-⬇️ 139,677 • ❤️ 392 • 2d ago
+⬇️ 139,677 • ❤️ 429 • 3d ago
+
+---
+
+**[Kandinsky-ImageSR-2.0](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0)**
+
+*Kandinsky Lab*
+
+`image-to-image` `4.0B`
+
+⬇️ 1,744 • ❤️ 401 • 3h ago
 
 ---
 
@@ -467,7 +455,17 @@ The CapCut plugin is now officially available in ChatGPT! With a simple conversa
 
 `image-to-text`
 
-⬇️ 12,632 • ❤️ 427 • 1d ago
+⬇️ 12,632 • ❤️ 457 • 2d ago
+
+---
+
+**[Inkling-2-Mini-Uncensored-GGUF](https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF)**
+
+*Atomic Chat*
+
+`image-text-to-text` `26.1B`
+
+⬇️ 1,470,331 • ❤️ 1,160 • 22h ago
 
 ---
 
@@ -477,7 +475,7 @@ The CapCut plugin is now officially available in ChatGPT! With a simple conversa
 
 `text-to-image` `32.6B`
 
-⬇️ 2,331 • ❤️ 409 • 3d ago
+⬇️ 2,331 • ❤️ 448 • 4d ago
 
 ---
 
@@ -491,7 +489,7 @@ The CapCut plugin is now officially available in ChatGPT! With a simple conversa
 
 PaperOrchestra is a multi-agent framework that converts unstructured research materials into complete LaTeX manuscripts with literature synthesis and visual elements, outperforming existing autonomous writing systems in human evaluations.
 
-▲ 22 • 💬 2 • ⭐ 6,814 • 7mo ago
+▲ 22 • 💬 2 • ⭐ 6,877 • 7mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2604.05018) • [💻 code](https://github.com/google-research/paper-orchestra) • [🔗 project](https://yiwen-song.github.io/paper_orchestra/)
 
@@ -505,7 +503,7 @@ PaperOrchestra is a multi-agent framework that converts unstructured research ma
 
 Harness² improves agent execution harnesses through recursive task-level refinement and continual harness-level learning, boosting performance across benchmarks without ground-truth verifiers.
 
-▲ 74 • 💬 4 • ⭐ 25,569 • 1mo ago
+▲ 74 • 💬 4 • ⭐ 25,692 • 1mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2610.14224) • [💻 code](https://github.com/google-research/harness2) • [🔗 project](https://harness2.github.io/)
 
@@ -520,20 +518,6 @@ A multi-agent framework using large language models for stock trading simulates 
 ▲ 169 • 💬 6 • ⭐ 124,092 • 23mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2412.20138) • [💻 code](https://github.com/tauricresearch/tradingagents)
-
----
-
-**[Unlimited OCR Works](https://huggingface.co/papers/2606.23050)**
-
-*Youyang Yin, Huanhuan Liu, YY et al. (17 authors)*
-
-🏢 BAIDU
-
-Unlimited OCR introduces Reference Sliding Window Attention to eliminate growing memory consumption during long-sequence OCR tasks, enabling efficient transcription of multiple pages in a single forward pass.
-
-▲ 113 • 💬 7 • ⭐ 32,937 • 5mo ago
-
-[🎓 arXiv](https://arxiv.org/abs/2606.23050) • [💻 code](https://github.com/baidu/Unlimited-OCR)
 
 ---
 
@@ -564,6 +548,20 @@ InCoder-32B is a 32-billion-parameter code model trained on industrial datasets 
 
 ---
 
+**[Unlimited OCR Works](https://huggingface.co/papers/2606.23050)**
+
+*Youyang Yin, Huanhuan Liu, YY et al. (17 authors)*
+
+🏢 BAIDU
+
+Unlimited OCR introduces Reference Sliding Window Attention to eliminate growing memory consumption during long-sequence OCR tasks, enabling efficient transcription of multiple pages in a single forward pass.
+
+▲ 113 • 💬 7 • ⭐ 32,954 • 5mo ago
+
+[🎓 arXiv](https://arxiv.org/abs/2606.23050) • [💻 code](https://github.com/baidu/Unlimited-OCR)
+
+---
+
 **[OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms](https://huggingface.co/papers/2611.34232)**
 
 *Hui Shen, Yunta Hsieh, Jianing Ma et al. (76 authors)*
@@ -572,7 +570,7 @@ InCoder-32B is a 32-billion-parameter code model trained on industrial datasets 
 
 A live cross-platform benchmark evaluates computer-using agents on long-horizon workflows across Windows, Ubuntu, macOS, iOS, Android, and Web, showing that current agents remain far from platform-robust computer use and trail humans on iOS and macOS.
 
-▲ 116 • 💬 4 • ⭐ 114 • 4d ago
+▲ 116 • 💬 4 • ⭐ 114 • 5d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2611.34232) • [💻 code](https://github.com/OS-Copilot/OS-Omni) • [🔗 project](https://os-copilot.github.io/OS-Omni-Home/)
 
@@ -599,21 +597,23 @@ OpenDevin is a platform for developing AI agents that interact with the world by
 
 ARIS is an open-source research harness that uses cross-model adversarial collaboration to ensure reliable long-term research outcomes through coordinated execution, orchestration, and assurance layers.
 
-▲ 158 • 💬 10 • ⭐ 20,073 • 6mo ago
+▲ 158 • 💬 10 • ⭐ 20,103 • 7mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2605.03042) • [💻 code](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) • [🔗 project](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)
 
 ---
 
-**[Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent](https://huggingface.co/papers/2611.18397)**
+**[PaddleOCR-VL-1.6: Expanding the Frontier of Document Parsing with Under-Optimized Region Refinement and Progressive Post-Training](https://huggingface.co/papers/2606.03264)**
 
-*Run Luo, Kuan Zhang, Qi Deng et al. (27 authors)*
+*Zelun Zhang, Hongen Liu, Suyin Liang et al. (15 authors)*
 
-Gamer is a generalist agent framework that integrates perception, memory, and multi-step reasoning, trained through continued pre-training, sparse-thinking instruction tuning, and multi-turn reinforcement learning to interact efficiently in 2D and 3D environments.
+🏢 PaddlePaddle
 
-▲ 171 • 💬 4 • ⭐ 1,676 • 16d ago
+PaddleOCR-VL-1.6 enhances document parsing performance through targeted data optimization and progressive post-training techniques, achieving state-of-the-art results on OmniDocBench v1.6.
 
-[🎓 arXiv](https://arxiv.org/abs/2611.18397) • [💻 code](https://github.com/RainBowLuoCS/Gamer) • [🔗 project](https://mihoyo-gamer.github.io/)
+▲ 28 • 💬 1 • ⭐ 93,449 • 6mo ago
+
+[🎓 arXiv](https://arxiv.org/abs/2606.03264) • [💻 code](https://github.com/PaddlePaddle/PaddleOCR) • [🔗 project](https://www.paddleocr.com)
 
 ---
 
@@ -627,7 +627,7 @@ Turn an old Android phone into a customizable desk panel and touch control deck 
 
 `JavaScript` `android` `claude-code` `codex` `dashboard` `desk-panel`
 
-⭐ 8.8k • 🔱 964 • 48m ago
+⭐ 9.0k • 🔱 960 • 3m ago
 
 ---
 
@@ -637,7 +637,7 @@ MR Office — the open-source editors of the AI office suite closest to Microsof
 
 `TypeScript` `ai` `ai-agent` `claude-code` `codex` `copilot`
 
-⭐ 5.8k • 🔱 448 • 2d ago
+⭐ 5.8k • 🔱 449 • 3d ago
 
 ---
 
@@ -647,7 +647,7 @@ Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to b
 
 `TypeScript` `agent-teams` `local-llm` `memory` `personal-agent` `proactive-agent`
 
-⭐ 5.4k • 🔱 499 • 37m ago
+⭐ 5.4k • 🔱 501 • 5h ago
 
 ---
 
@@ -657,7 +657,7 @@ Private AI meeting notes that stay on your computer. No meeting bot. Free and op
 
 `TypeScript` `ai-meeting-assistant` `ai-notetaker` `electron` `granola-alternative` `linux`
 
-⭐ 3.9k • 🔱 348 • 6m ago
+⭐ 3.9k • 🔱 353 • 29m ago
 
 ---
 
@@ -667,7 +667,7 @@ Private AI meeting notes that stay on your computer. No meeting bot. Free and op
 
 `Swift` `android` `linux` `live-captions` `macos` `meeting-notes`
 
-⭐ 3.8k • 🔱 606 • 7h ago
+⭐ 3.8k • 🔱 615 • 13h ago
 
 ---
 
@@ -677,17 +677,7 @@ The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games
 
 `TypeScript` `agent-skills` `ai-agents` `ai-game-generator` `claude-code` `codex`
 
-⭐ 3.4k • 🔱 522 • 2h ago
-
----
-
-**[ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar)**
-
-白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送
-
-`TypeScript`
-
-⭐ 3.2k • 🔱 514 • 2d ago
+⭐ 3.6k • 🔱 550 • 4h ago
 
 ---
 
@@ -697,7 +687,17 @@ Films made with code. Short films, long YouTube videos, ads, explainers and musi
 
 `Python`
 
-⭐ 3.2k • 🔱 533 • 16d ago
+⭐ 3.3k • 🔱 535 • 17d ago
+
+---
+
+**[ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar)**
+
+白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送
+
+`TypeScript`
+
+⭐ 3.3k • 🔱 515 • 2d ago
 
 ---
 
@@ -707,7 +707,7 @@ Offline knowledge AI, maps and videos for survival and rebuilding
 
 `Python`
 
-⭐ 3.1k • 🔱 394 • 17h ago
+⭐ 3.1k • 🔱 394 • 4m ago
 
 ---
 
@@ -717,7 +717,7 @@ Let AI use your iPhone or Android phone, with you in the loop: any MCP agent fro
 
 `Go` `ai-agent` `android` `claude-code` `ios` `iphone`
 
-⭐ 2.9k • 🔱 306 • 8h ago
+⭐ 2.9k • 🔱 307 • 14h ago
 
 ---
 
