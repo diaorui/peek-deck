@@ -5,32 +5,32 @@
   "search_query": "robotics",
   "articles": [
     {
-      "headline": "AI helps a robot dog go on a solo hike in the Swiss Alps",
-      "source": "Tech Xplore",
-      "source_url": "https://techxplore.com",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03OUljSDR5UVNKLURTTXZDbTEtSFFDWHBab3AtZVBmcjFBMVNPSThWVWVjYkZHQng5TTdyelRqRG8yUkxJLVVFQ1NVTGkzRDVWdDc3cXE3TENsVXh0M01OQlVSeUZMenZWX055eU56djY?oc=5",
-      "pub_date": 1795957201.0,
-      "article_url": "https://techxplore.com/news/2026-11-ai-robot-dog-solo-hike.html",
+      "headline": "China\u2019s new export rules may block US access to robotics hardware",
+      "source": "Ars Technica",
+      "source_url": "https://arstechnica.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb2ZuWS1pWFpySHZuWDZhR1JPdG1pdEhuODF4V2hfSTBJNXMwSEtBRFBLcThjSkVaa19jQTUzQVJXLTFiZkF1ODRZTEdTR0REX2hEV2pqMlFNR2UyeGliNDk4dXB6dXgzbGZVQjhnUko5andYM1hlNlZEZXZxUjFlMUk2TGRsTEhIYll1bU5GZDVVTm5GYUo1M2wwZXRDei1ub3p6cy1KMjY?oc=5",
+      "pub_date": 1796076450.0,
+      "article_url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg",
+      "description": "US companies like Tesla still depend heavily on China\u2019s robotics supply chain."
+    },
+    {
+      "headline": "China imposes export controls on certain robots and related technology",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVZIREpLQmpWOXkyU2cyTUhIUVZYOFFVNDQ3a09XaVp3V1ZRUUNtX2dEZFRESHVKVXFhXzNMX3MwZ2hLX2R3Y2ZUQWt3SjBlOWlDS3draTVKV2k1Q0hQVGJrOWtadGJRSW9xT0F3NlZjVFNlcWpZYXplRy1HZ0tXX2hlNjJiNElWdkI2RlNFRHFIS0F6NjYwcDBpeHlRZ3B5TFhDUVBR?oc=5",
+      "pub_date": 1796044544.0,
+      "article_url": "https://www.reuters.com/world/china-impose-export-controls-some-legged-robots-related-items-2026-11-30/",
       "image": null,
       "description": null
     },
     {
-      "headline": "From Fine Grasping to High Loads, RYSEN Robotics Showcases Apex Hand at the China Hi-Tech Fair",
-      "source": "markets.businessinsider.com",
-      "source_url": "https://markets.businessinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPazFKd3d5Q3VFTG04T1FHQnU0alUweW1mU1QzMEdmZTM5RzNaWU1iTUd1anRuc21zQWN1c0lhcjhjbm1VZzBxX3huUHF4X1F3U2tjUDFmQzZ0aGFKODZYNmxPVTBhbDNyX2E3QzdEQWtXbllOaTZ4NjZuZ3lkSGFrdXZxOHp0bnBfX3Q5aFVDZVR5Q3FzNGVJOVJtQ1dTTlo1QVh6NEtHdUxWOEc0N3dVbUxiOUJGSTNONW1abTBGSHBDa01jZThfTHlQR2Y4T3B1LVBodW5xRVZDaWZ6Yjktd0RaSnpHUWc?oc=5",
-      "pub_date": 1796028672.0,
-      "article_url": "https://markets.businessinsider.com/news/stocks/from-fine-grasping-to-high-loads-rysen-robotics-showcases-apex-hand-at-the-china-hi-tech-fair-1036807749",
-      "image": "https://ml.globenewswire.com/Resource/Download/77393926-4ea0-4cef-8678-fe15bd169f4f/20261130-110615.jpeg",
-      "description": "Shenzhen, China , Nov.  30, 2026  (GLOBE NEWSWIRE) -- RYSEN Robotics showcased Apex Hand, its five-finger dexterous robotic hand, at the 28th Chin..."
-    },
-    {
-      "headline": "Robotics startup Qualia raises $9M to scale up in Stockholm",
-      "source": "Dealroom",
-      "source_url": "https://app.dealroom.co",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc3VhclRhV3pNQlpjOHQ5bFdMVW80c21EbTBVS1U5TlUtbEViX1d4ZjZtcWU3WGNpSjFhRUhvbXIzYjdsTWVYcEFVR2lWN0Z1WVNvbGJKUWJJV3NFbjkyeEg4eXl0eHhiU0VlUW91MkdfNnB6eGxaSlJFeWx2S3R6YkNDR2x2Y1VxS1FTUnZwQVNxd2F1N2Zz?oc=5",
-      "pub_date": 1796027545.0,
-      "article_url": "https://app.dealroom.co/news/note/robotics-startup-qualia-raises-9m-to-scale-up-in-stockholm",
+      "headline": "China Curbs Some Humanoid Robot Exports Over Security Concerns",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeXo5QTQ4S0JJcnNaTW9kZV9oTzkxajZMVFpRWkN5ZWxRZVZBRnl4cGZyaVkycXJIbEVvbXFmVHJhNzZya3dRbUlNVVZmUzZLNXVEcmxnNFVVbjdFSG5VT3hvaWk4bGExaWR2R19ZVGFoQ09hR01rMWpMUmMxSUxJMnhGWU5hNnY2MGxfbHpBam9QQ2lrTXBEU0lZcUtuVmhxWXJQMEhQS2kyMkNYaGNReHYzMA?oc=5",
+      "pub_date": 1796043985.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns",
       "image": null,
       "description": null
     },
@@ -40,19 +40,39 @@
       "source_url": "https://www.reuters.com",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORHh2X1Q0cG9MMW91ZHVKRHhIWFV2VGFJYXlnUGVZZGNTSWJJSk8zSXlvdzI3N0JYcTRFOWFENUwtSGpFQk5hZEtsLUd4dWVJZkNxVVU2YjR0c25idXN0S1lwcnJFdmdES1Zzc3h3ajdJRU1KbzdRY1hmOTM2amJxSEVXeTNUbHZ3b2Y4TXZuSEljcnQyR0VMNWpmSDlWWEQ1SU1ReG43ZXZHcWgzd1RFTk11aTctODEyY0RVRS1BZXRwSHl4cEE?oc=5",
       "pub_date": 1796004420.0,
-      "article_url": "https://www.reuters.com/markets/emerging/vietnam-china-jv-launches-automobile-factory-starts-building-chip-robotics-2026-11-30/",
+      "article_url": null,
       "image": null,
       "description": null
     },
     {
-      "headline": "meet ardan, the colorful little robot giving workplace automation a friendlier look",
-      "source": "Designboom",
-      "source_url": "https://www.designboom.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMlZXTUhuMXlfMXZyOGk3Y205RHVOdU5sQ0FMTXgyak1lS3RvNVF5U0JfalBROXlNUUxVbnNGOFpLQ3I1Q1ZpRU9neWQ3Y1F4WjhLZGV5SnM5azlUdlR1X28wMHJoVWVRcHRJWkR6Ml84UjdzQ1VHMmlIZE5GQ1VrWHpXZS03bjI1cDJFV3ZpTmRZQ0IwVTJLV1QtN3puc2JGWjNfTnF3M3pvZ3hGOFQzMy1sRDI4QzR2YmsxbEwwa0E0ckRXanc?oc=5",
-      "pub_date": 1796031327.0,
-      "article_url": "https://www.designboom.com/technology/ardan-colorful-little-robot-workplace-automation-friendlier-look-heirloom-verne-robotics/",
-      "image": "https://www.designboom.com/twitterimages/uploads/2026/11/ardan-robot-humanoid-looks-soft-shapes-human-automation-heirloom-verne-robotics-designboom-1200.jpg",
-      "description": "heirloom and verne robotics introduce ardan, a general-purpose robot with a design intended to make workplace automation more approachable."
+      "headline": "Chemistry raises $500 million second fund to back physical AI, robotics, and drug discovery",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSWU0cTRJRUNsZWc1TUpUUWNIR3dEOEhnVUduSkNzMnVhd1dtY0Iya2YzTWc4N20xcjdxVmdHNnJ1RTkydzRlWmVkMEtCNHNSRmRjTk1QWGRxbGZhQkd0OXpTYy15aXYxc2xJNVgtRmk5VHpuaDlJNVotTEJqdW82OHNnd2plSnRrYktEYS1IOUFQbUJtT1lMcHB4RFNUTXJUMEF3eDdHRm5aUDNTUzdfalVkNA?oc=5",
+      "pub_date": 1796039580.0,
+      "article_url": "https://fortune.com/2026/11/30/chemistry-raises-500-million-second-fund-back-physical-ai-robotics-drug-discovery/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/11/Screenshot-2026-11-24-at-55255-PM-1.png?resize=1200,600",
+      "description": "Chemistry has raised $500 million for its second fund, the firm exclusively confirmed to Fortune. That\u2019s up from their $350 million first fund in 2024."
+    },
+    {
+      "headline": "Leopold Aschenbrenner\u2019s next big AI bet: billions of robots",
+      "source": "Business Insider",
+      "source_url": "https://www.businessinsider.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVGZUZTljenN0aFhhMXRDemJTNGpnVDhHYTFwOEtvZ1FxemFoWFU4bTA1VThIZDhxTm4tZTA5SlVkU2J6dWduaVpQcFVXUGowMHpEWnNuSUJILTE2R1hXbHo1TkpjQVpxaWVKRS1tajRFTngxWE5vMU9sdUU0U0o2U014Y1cyc1N3MjVyVUQzdzJWZ2xoMVB0TjIyZlZkN3JaMlRPTUNST1NRV01iYXc?oc=5",
+      "pub_date": 1795983120.0,
+      "article_url": "https://www.businessinsider.com/leopold-aschenbrenner-says-robotics-chatgpt-moment-could-come-in-2027-2026-11",
+      "image": "https://i.insider.com/6b0c821273f126f9eccbb79c?width=1200&format=jpeg",
+      "description": "Situational Awareness' leaked memo reveals its Physical Intelligence investment and search for robotics supply chain opportunities."
+    },
+    {
+      "headline": "Mondo Robotics Beni Review: The Accident-Prone, Posterior-Filming Robot Sidekick",
+      "source": "PetaPixel",
+      "source_url": "https://petapixel.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdGlFR18zVGVDM0ZreFh5LUVQanZXTXdfMWR2OU9UUEgzQU9xTWpKT2d2RzBSd0hFSTYtd0t3U0JUSDVtcVB1eF9DcU5ZamUzbWdlbjBrSUV1QzJiR0dmSWVUbW5iV3FxYlNnRUhEcGszVFhFMWY0Y09VRF9WREM1dHd6bkVDdTFfMGliTU8zOENtcG1NbnNRYmxxd1h6STlweVVncFJqN1Y1NHhiOGhXSzdKRE01SzlLNHp2a1R5Y1c?oc=5",
+      "pub_date": 1796050807.0,
+      "article_url": "https://petapixel.com/2026/11/30/mondo-robotics-beni-review-do-you-need-an-accident-prone-posterior-filming-robot-sidekick/",
+      "image": "https://petapixel.com/assets/uploads/2026/11/Mondo-Robotics-Beni-Review.jpg",
+      "description": "The Mondo Robotics Beni is an adorable two-wheeled robot camera with novel low-angle tracking, but unfinished software and poor obstacle avoidance hold it back from achieving greatness."
     },
     {
       "headline": "Nanoscale \u2018Robots\u2019 Deliver Lifesaving Treatments to the Brain \u2013Then Biodegrade Afterward",
@@ -65,46 +85,26 @@
       "description": "Tiny \u201crobots\u201d that can deliver lifesaving treatments to the brain have been developed by CalTech scientists."
     },
     {
-      "headline": "7 medical robots changing modern healthcare from surgery to hospital logistics",
-      "source": "Interesting Engineering",
-      "source_url": "https://interestingengineering.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeDAtUDF5Mk5hRVowYjQyYlBJbElwSmJfTlgxd29uSVM5V1NpbkZwYThpXzh6Zkg3cmZ4RUgxa3dEaV8zRlZyTDNlWW81ZTdJT2plN0hfRlpadkkwcEFDTzM0NnpsUGl2bHRsUHdsQ1puME51OFpULWdMQ0ZZSjVoeFRZUy1jNFZsaHBCUFc0YnhNWXNp?oc=5",
-      "pub_date": 1795921140.0,
-      "article_url": "https://interestingengineering.com/ai-robotics/7-medical-robots-changing-modern-healthcare",
-      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Thumbnails-for-IE-Medical-Robots.jpg",
-      "description": "Discover 7 medical robots advancing cardiac surgery, lung biopsies, brain stimulation, and 24/7 clinical supply delivery in modern hospitals."
+      "headline": "Ground-based robotic systems may take on more infantry roles, military says",
+      "source": "Ukrinform",
+      "source_url": "https://www.ukrinform.net",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVDREN0szWU1XeFVrV0h0LVRQZFgxUW9NYmVmWlJKSHhjNnh5YWJfRGFsZmJGcEh2N0NwSXhFUW5GWUlaQndwNy1LVkZaZUtVMXFJWVZFWU1ya2FiWmZGZWtIOF83SU1jR3h0Z0tqRW1tbVVwdGtXdTVUb3ZaZ3Zidk5nUy1vT2U5YjJMLWxLZG9zUllKdHFuLXFNQUFEeFBiMEdtMnNseXVyVmJvOFFnM1ZvQkY1N3hkbGNSdXc5N1_SAcYBQVVfeXFMT1FVZ1ZpbWlUNDBmMDg3NDJneDBkenE5aVh1S0VXY2RBcjVzTGlsMmFRQW02ZjFiZkNzNHcwRFF3b0x4aFRnY0stWVh6WnBlYlhmNkE1endBY3pzVVVaV0tmRU9OSGpIMlN3Q2JXZU05bjE3NzN1TmlEdHZBVjVveXhmaXlqdW1Bb1FsZlhGa3VZQVdCaHBtWmVwMmpJZENsdzdseWJqajRHQnJnUzVvMHp1eTNreV9pYVp1MVYzSEMxUDVfVVZR?oc=5",
+      "pub_date": 1795991700.0,
+      "article_url": "https://www.ukrinform.net/rubric-ato/4189681-groundbased-robotic-systems-may-take-on-more-infantry-roles-military-says.html",
+      "image": "https://static.ukrinform.com/photos/2026_05/thumb_files/630_360_1778251459-201.jpg",
+      "description": "Ground-based robotic systems can carry out a wide range of tasks, including defensive, offensive, engineering, demining and mining operations, thereby helping to reduce casualties amongst Ukrainian troops. \u2014 Ukrinform."
     },
     {
-      "headline": "BLDC.com Highlights Versatile Brushless DC Motors for Robotics, Electric Mobility and Industrial Applications",
-      "source": "USA Today",
-      "source_url": "https://www.usatoday.com",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZTdYV0NiU29CYXJ4ZDJNaHE5b2daRWdYUDdia0NJbFB6b2JVQjVMSVNoc3RZRkYxeW94ZjlONlM2c0VLTTlSdENJZmFlMDJlWklvR2M4a1J2RWJ2dWQ5MU9icldBMUJXUXQtSE92VUI1U3BsZzNyQUxzSGR0a3dJQ1NyalBoT2dvU01mazlaWkViWGJRdGY3eU9obGloak9mR0pabFExTEpnM3NDTm5Kekc3bXRVNHlOZVROdVBOdllnTHRGNVk0cWlTRF9nbkxFQjQtTC1mb24zYzVIZDBUYjI4YnNpWE1fM1JqOFFJdXZCdw?oc=5",
-      "pub_date": 1796009342.0,
-      "article_url": "https://www.usatoday.com/press-release/story/61097/bldc-com-highlights-versatile-brushless-dc-motors-for-robotics-electric-mobility-and-industrial-applications/",
-      "image": "https://pix.xpr.media/p/eyJzIjoiMzU5NGY1NzEtODg4Ny00YzY2LWIwMmItNjM5NDc2YmE0ZTAwIiwiYyI6ImMzNGY2NWRlLTdiZjUtNDVkYi1iYWMzLTljZmM4MDdhMTExZCIsInYiOjF9.5AXPh_THQ8y3QVF81H84jnx_JOuoEvm8bI94SGq6OmQ.gif",
-      "description": "CALIFORNIA, USA - November 29, 2026 - BLDC.com is showcasing its range of brushless DC (BLDC) motors designed for"
-    },
-    {
-      "headline": "Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring",
-      "source": "War on the Rocks",
-      "source_url": "https://warontherocks.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdWNKUjIzc01BdFAxZG45NDhOM3k0OThnS29DV3pGZi1RMmdYb2JLZ2RNQUc3U1ZJcXh4emZ6VTEzRXJGRXRjTUs4S2RFcDlNOVdzYVBQZWI4d0lJU0xlZ0ZVbERad2dGX0hudWxPZlVaSUxxU0xMMVBTZXpTdTUtd3J1LXdNNm8wQTRiZVUtdVJxRU8zWS03cTRPWExFS3RYWWZNX2htZlZpTGs?oc=5",
-      "pub_date": 1796025862.0,
-      "article_url": "https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring/",
-      "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-48795-e973acfeaee9.jpg",
-      "description": "On Oct. 28, the White House announced the long-awaited results of last year\u2019s Section 232 investigation into robotics and industrial machinery. Finding"
-    },
-    {
-      "headline": "Robotic exoskeleton helps Shrewsbury seven-year-old take first steps",
-      "source": "BBC",
-      "source_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBidkYyQ1F3ZWhkM1NXVkdYbDkxQVhuMzBsYlpNVjZGWEo5eTBBRmdUZEdOQkd3UUtwR1pnbjVlUXRKMnNBck12REZzeWhsdlBuZy1TNEkxMjFGUjdwUkE?oc=5",
-      "pub_date": 1795781367.0,
-      "article_url": "https://www.bbc.co.uk/news/articles/c6m2517m8804o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ef8e/live/f0735810-e9a6-11f1-b880-15b494ba858d.jpg",
-      "description": "Seeing Ellison Fishwick, who has a condition affecting strength, walk was amazing, his family says."
+      "headline": "Serve Robotics Shares Rise After Company Furthers Autonomous Vehicle Connectivity for Nvidia Drive",
+      "source": "marketscreener.com",
+      "source_url": "https://www.marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTUprc3YxdlBfSTcwX2JQVExMajF0a1VZVFpwdUNtcmNaQXRNak90eDByWWxCbDkwTjBWeFdfQk1MeGNCeG8tUldtS2xsX1RtTFE2VWpWU09HbDNlbUhxNFI3b1VwYlYtdWFsdENxakhraDh3dEQ0c1VaNVFBMl95MUt2RDdzZ2RwZnBqdTlGb2o0ellZYzhvRmZIZkM0bHdqQWZaYkx1cVRYcVJSc28ySEtzcXJocW44NmpJN1k3M2FWX1JsMXRBb2tPV3l3bUNVaVU0QV9VZVJsTEMwejJ3b044aDhGdw?oc=5",
+      "pub_date": 1796045714.0,
+      "article_url": "https://www.marketscreener.com/news/serve-robotics-shares-rise-after-company-furthers-autonomous-vehicle-connectivity-for-nvidia-drive-ce7851dedf8cfe25",
+      "image": null,
+      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-11-30T10:19:33.862162+00:00"
+  "fetched_at": "2026-11-30T23:33:12.386741+00:00"
 }
