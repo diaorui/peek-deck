@@ -10,7 +10,7 @@
       "source_url": "https://www.forbes.com",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN0RyRVpjdkc0X1ZiSXVnMmRKUHpLNXZOQUFISG4wOVBtRFRONFFLempDMkJSZjBxMmx5dG8yWkJMMS10QVlDVmpEVVlWSlRTdTVqR0tLUU5xOTBBcTE5YmxYdDVKUWVVeDIydmJlYktSSW0yRXhfWmVNeVhaLXBpTEN6SlFtSzExenFNcnNTNzRvcjdjRlFDME14R0FHSE04bmhFaDZkYlJkNm9RSDNnODA5d1hGZGJ6WWJSTjdKNkJkVG9JLTJ2ajZHRFZhVFZhQ3lsQlMxbXNPaHF3N1E?oc=5",
       "pub_date": 1795959420.0,
-      "article_url": "https://www.forbes.com/sites/digital-assets/2026/11/29/donald-trumps-crypto-empire-is-suddenly-crashing-down-adding-to-bitcoin-price-crash-panic/",
+      "article_url": null,
       "image": null,
       "description": null
     },
@@ -25,34 +25,64 @@
       "description": "Bitcoin mining electricity costs topped market price for the second time as West Texas power hit $122/MWh and BTC fell toward $55,000."
     },
     {
-      "headline": "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSDdfTVdoNVRMd3liZlNQV2pHZmIyWHJ2MG9Mc3dqd3ZMNVhqRHMtbUtfR293ODg0T0ZuMDBXTlp0VThVODlNVHV2X3NLYVAxMXJCalRvY0plbDB4UHV1SUE5M0t2ZE82QVZDY1M4cUFZSF9YR3JlWFJTVEl3LXJJMW1WdmdCbExSaWRHd3FLTFBLSXRYOFR4eUVvREo2MmppOXNIX0pR?oc=5",
-      "pub_date": 1795950656.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/sharplink-ceo-expects-ethereum-bitcoin-111056341.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/dab988e95a29260d01b09bf524c6e6bda87a9225162f33dfcb9945905305c7e8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F914eeedc069e6b321c793d0d8a577014.jpg",
-      "description": "SharpLink CEO called institutions building on crypto networks \"very bullish for Ethereum and other blockchains.\""
+      "headline": "BGP attack hijacks Bitcoin mining",
+      "source": "Risky Business Newsletters",
+      "source_url": "https://news.risky.biz",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGZEppWjZ5Y3Bhc0o5VS1OOC1UTVlVMTJ1dzFUSTlFX2wwdVZBN0pzVkprOEdMMmFESXVQRXZxUG1xbDl6b1p2aDIxTFRCWm5JdFpUYTEyVEF5TWFlYmFtaGFvU3ZTSnREdzRZbTkxN1oxMWhNaUV2aDdVYkY?oc=5",
+      "pub_date": 1795997426.0,
+      "article_url": "https://news.risky.biz/risky-bulletin-bgp-attack-hijacks-bitcoin-mining/",
+      "image": "https://storage.ghost.io/c/16/e9/16e9a748-ca66-4b3c-8590-85537131f696/content/images/2026/11/000-RBN-logo-12.png",
+      "description": "In other news: Hackers breach the US Air Force's cloud; SAP gets hacked; The Com member sentenced to 14.5 years."
     },
     {
-      "headline": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends",
-      "source": "Yahoo! Finance Canada",
-      "source_url": "https://ca.finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM1VIUHZxNWU5UU5XUl9EM2k3ZVd4YXNUV2J6R3lHOWRtMUNkZHhTYk5xV2JhNkNnalJVQTRSaUtsdFpjbldLVVJ2WTRvVDlQNWNYclFIc1NoU0R4NkFBTnRFNUxoV2ZBQzhfeFJ6SUQ1bmZUSlhHN2pHcDlEUW1SMjhfdGRZbnhrSTQ4cQ?oc=5",
-      "pub_date": 1795975192.0,
-      "article_url": "https://ca.finance.yahoo.com/news/tiny-caribbean-island-turns-bitcoin-175952864.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/ac317eab79c39f9579af649cee3252ca8e905de0b8c072a7a52d718988b00066/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcp_finance_889%2F97ff84d5f513250b6859e2ad3c654f18.jpg",
-      "description": "SAN JUAN, Puerto Rico (AP) \u2014 Leaders on the tiny Caribbean island of Nevis are mulling a $1 billion deal recently made public that would award a private developer nearly 12% of the country\u2019s territory, a proposal that has sparked intense debate on an island best known as Alexander Hamilton's birthplace."
+      "headline": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends - ABC News",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "source_url": "https://abcnews.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaG51TUNTWGRKcXVLWTlLeC1seHVQV2ZDdWtIY2hOZldIQTBNQ1RPanl6VnNaNXhXWWxsbzFYT09RRFF2NmRQNnh1ZTdyRTlKQ0tEeE15UmxfSG1fUk1ITmJCOFFYMDJySFBrdVRTMGRyakNiNXlsS0IyN0hRVkdHd01GOG9vU1RSZ0N1Y0pGNkd1S25JbnlUV0txdXdnWmFkUTdXOEJIa9IBrAFBVV95cUxNYVZ3YXFYbnRaMlJKWEE5MFk1OWVURmlDTjZHOXIwTTA4VHlvVnZOd2lHT2pUTFhkWDFpSGF3M211dEhXc1lydjdSLTRURDJqRjRRd0MxYWQwU0RzVS03UW5KUmJrM2ZQN1EwMk5pTUNwNk5QS3drUUNjNU1aeGFzSHFUSHJNVDZEZnpUUFhrY0JSUGtuOFpucVpNcEVnMHZZaGFFdUthUWYzcTNZ?oc=5",
+      "pub_date": 1795977754.0,
+      "article_url": "https://abcnews.com/Business/wireStory/tiny-caribbean-island-turns-bitcoin-tycoon-save-economy-138516882",
+      "image": "https://i.abcnewsfe.com/a/11e5528d-a162-4eb4-af73-862e807ccd87/wirestory_626eecbe2fae34762127b19aebdbd436_16x9.jpg?w=1600",
+      "description": "Leaders on the Caribbean island of Nevis are mulling a $1 billion deal that would allow a private company to develop up to nearly 12% of the country\u2019s territory"
     },
     {
-      "headline": "Bitcoin (BTC) sentiment is plumbing a new low for longtime digital asset investor",
+      "headline": "Bitcoin on course to end seven-week losing streak while trailing stock rebound",
       "source": "CoinDesk",
       "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS0VJQWZCcS1McUJjZFhVTWxGcnBYUXBkWHMtLVpqVm0tZFhIUjRBV0hzQ3REdGFoS2o5Vjl6cU90YTY1RnpCSU1INHpTM0diOERRdmJCYTM5bzFiLTVFQlQtZUhGdEI2dmZBTVdlSkxkaHFXWlJzV280WW9fdUdTOThqMlFhcU9IUUdmTVR3cEM1UVBPSTN1TWNObDYwdFRobjd6dk5SMDdEQ1Q5aGZOMk11MllmZDlIdFNTa3hBR3dtN2dRUUIwcDJENFk?oc=5",
-      "pub_date": 1795871278.0,
-      "article_url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbzRyMXdoa2NPT0RyTnMwUDhnbUtHVXc0N05lZk1zLTQxZ19nRTZYZm43RUM4Ymt5d0hDSDZVNExIR3ZoVFZ1YjRtMXZBbHdtT3E1TEh3cWpyZmJTZW1jMkh3a3ZLUU1vc1B2X25GdURkZ1ltTW9BQVZMY0xpckZkbWM4VmpWQlJPaDM5V09oRnVIUndBZDJZR2lxbEhVMWJpelliUmx1WVUxRUh1dHV3alZQUkJvak1uQXlTal9JTQ?oc=5",
+      "pub_date": 1795779947.0,
+      "article_url": "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Bitcoin Price Prediction: BTC Risks Dropping to $50K as Whales Capitulate",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWxTN0RtVENGMzZGcnFaa1RIZnNKV3ZRd3k1SGUzUm1fSjBpem03WFR6UzhGX1JEVjZrV2FLalIzSnBrXzA0aFhOQk1hVEFfQmNUdXpya280TjZqeldDZ0JzNDNIMnRyNDdNSHBCWVU1MmZYNDhPeG1CTWk1QV9lY0VjYXlYenhLN1gyWkpKX05oRkdyd0hyeVV6TC1JbHNL?oc=5",
+      "pub_date": 1795889084.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-prediction-btc-risks-180444756.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/99e642fcd834f280d813ef6ba4a021e825f1e918f193a288d3f6639eadb56110/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffx_empire_176%2F2378dda0910f196e34880bb5002ef8c5.jpg_up.jpg",
+      "description": "Bitcoin risks sliding toward $50,000 after a brief relief rally triggered by an extreme oversold daily RSI, $5.8 billion in ETF outflows in November, and 20,000 BTC sold off by whales."
+    },
+    {
+      "headline": "Bitcoin Price: $257 Million in Short Liquidations at Risk Above $59,900",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV0o4NWZsX01JOE1kUklZQW5RbktSa2hCdU9XNU1MOVcwUmF0ZVJ6ekppS1BRR3JsTV9LRDdqajhoeUJyaWVIamxDTmx2MVZsN3JXa0ZERk04bmEzVW1BX1U2MFlueGtfZ3VNRWlnZHN3c1dJWi1qakc2WXFiR0hPNWlEZEtacXdJRjNvNXo0M002M3dTcGVSREo4bk1fWXhKazZ3SnZXd3pQQ1hMaUZNcnJ5cTQ2SFRQbWEzNFM1d3hCQ2Za?oc=5",
+      "pub_date": 1795965197.0,
+      "article_url": "https://www.tradingview.com/news/newsbtc:8b4ee8621094b:0-bitcoin-price-257-million-in-short-liquidations-at-risk-above-59-900/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "Key takeawaysBitcoin short positions worth about $257 million were exposed to potential liquidation above $59,900 on Hyperliquid, according to the Bitcoin liquidation map from Ironflow. The November 29 snapshot, taken at block 1,239,160,000, shows the cumulative exposure across the displayed upside\u2026"
+    },
+    {
+      "headline": "Heidi Fleiss slams ex NY1 reporter for weaponizing past drug addiction in bitcoin case",
+      "source": "Page Six",
+      "source_url": "https://pagesix.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdXdxbExnVkR3SW45OGxyT1F4M3FaTUlmLXAwYnFEWTdESkJSaE5kTHBPWHowOEhSa1pESFNBR3JtZnZTWVpuaVlUbmsyaGprZ2FydVpDN0Exam96dUlHaDc3Q2stVkZLMm5qMXB4QXNzdGlVbk5IdTFTN3ZfVE9qQ2lvcjczcmdOa1J1ajZ6Yjl5Mk9ocVNad002T25KRmc2UDYydWdZUmtfenBjdEJRNnF2NEtHNnQ0ZzI5em1Ta3dmLTI2Y00w?oc=5",
+      "pub_date": 1795991700.0,
+      "article_url": "https://pagesix.com/2026/11/29/society/heidi-fleiss-blasts-ex-ny1-reporter-for-using-past-addiction-against-her-in-bitcoin-suit/",
+      "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/11/150392573.jpg?quality=75&strip=all&w=1200",
+      "description": "Fleiss claims Elizabeth Keatinge and her lawyer tried to paint her as unhinged by bringing up her addiction during their trial."
     },
     {
       "headline": "Bitcoin trades at a discount on Coinbase for 50 of 57 weeks, CryptoQuant data shows",
@@ -65,46 +95,16 @@
       "description": "Bitcoin has been cheaper on Coinbase than on Binance in 50 of the past 57 weeks, according to data from CryptoQuant. That is roughly a year of US buyers paying less than everyone else, and not because they negotiated well.The gap is small in dollar terms. The signal behind it is not. CryptoQuant's\u2026"
     },
     {
-      "headline": "Bitcoin price hovers near $59k as investor losses fuel bottom debate By Investing.com",
-      "source": "Investing.com",
-      "source_url": "https://www.investing.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQWRrb29QNzhYWmlERWZTTzhfN180X09iU0FHX2tnUV9yYm9KcWh4OEhMUkdET0RoNF9QQkdzYWFiNG9udEVrVWNqbW5VMlBVZDVFc0gwXy01Y084a2RQSzE5QUFlZzMzVy1NdEN6eGhteVJyb294SVJQTklOdnNHMHdQbDA2YzVza0M2eU4yajBBd3F1VFdWb0VtcUtZcFNZaWtPSm4wNXBtYlpIRXZyRkJBSEo5NXdqUjFtTVpQX2JhWmVR?oc=5",
-      "pub_date": 1795933650.0,
-      "article_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "JPMorgan's Bitcoin Plans, Trump's Memecoin Gala and XRP Recovery Hopes: Top Crypto Stories of the Week",
-      "source": "Benzinga",
-      "source_url": "https://www.benzinga.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTEFCTk9Bdnc4aFp0dFNUVGg5VDdqQTVINDZfME1RMy1kY2tXc2VWY0huREl2Mkk1b3Z5dmdNckJWSVRDbGhQUURlenBXZmtOY3ZUVHZpNHJ3RTVuY3JWUkdXS3F1YTF2cXVGVURTVU1aUHFZaUJjT3daOTdJajBBMjZWZ1d1OHozMkp6ajlrX0NKX3FVWF9zQ21nVldLcEFhQVZjOWY1SG4xLUNr?oc=5",
-      "pub_date": 1795954517.0,
-      "article_url": "https://www.benzinga.com/crypto/26/11/63689989/weekly-crypto-recap-bitcoin-trump-memecoin-xrp-market-outlook",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Gemini Neon Names the Year Bitcoin Could Reclaim Its $126,000 All-Time High",
-      "source": "24/7 Wall St.",
-      "source_url": "https://247wallst.com",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZWNiQUVZR3FRZUFmNjlVYWdReVpLbjE3dUlPZng2QnlLZEVDUnFJRnZVdkxacnk5dnF2RERmRnpCVlVNcXJHLVFqS0RFc1o5eE50S0ZGNmJ5QzZMY0M0Mm8tYjJRV2IydGpsTkFMeTZ2c1VaTWJwY3dIakNobmZncEktenJSQ0J1bnBqWl9hdnU4ZHlXMGlyOFZFR2FBTmNST1lPWmVYYnhLR2ZOaTFtUndLY2ttOGlEbm8yT1NYeWdHLUcxYjJickhkQmI?oc=5",
-      "pub_date": 1795879620.0,
-      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/11/28/gemini-neon-names-the-year-bitcoin-could-reclaim-its-126000-all-time-high/",
-      "image": "https://247wallst.com/wp-content/uploads/2025/12/shutterstock-751018363-huge-licensed-scaled.jpg",
-      "description": "Gemini AI sees Bitcoin back at its $126,000 all-time high in 2028, after a drop to $44,100. Here's what the model needs first."
-    },
-    {
-      "headline": "Black Friday isn\u2019t over: this $49.97 gadget solo-mines Bitcoin",
-      "source": "Popular Science",
-      "source_url": "https://www.popsci.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUGF5S2NSc2wxaEtaZU5DdV9FOEVVdXlXMGRWb1pKS1FVOE1IZnJLVHZMVUwyVW81WU5qa1kwSVRPSHdDaUdTTDBza0h2dWtLZnZHWmVHcTdTc00xTldkTXVJZkFrblo1WWJ2bjJzY28tRmJoengycGtSRW5jRVg5bVJycno4cU8zZDZBYXo4UmdHcmN3Y3A0V1p0aGw4Skd0endNMjdES205SmVwSWxn?oc=5",
-      "pub_date": 1795950000.0,
-      "article_url": "https://www.popsci.com/sponsored-content/black-friday-isnt-over-this-gadget-solo-mines-bitcoin-sponsored-deal/",
-      "image": "https://www.popsci.com/wp-content/uploads/2026/11/image_74f5d9.png?quality=85&w=1200",
-      "description": "A ticket miner solo-mines, submitting guesses, or tickets, so if one hits, you\u2019re up for an entire block reward instead of a tiny fraction."
+      "headline": "Chamath Palihapitiya Warns AI\u2019s \u2018Alien Mathematics\u2019 Could Break Bitcoin As AI Tackles 167-Year-Old Riemann Hypothesis",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVkyYnB3WC1ZSmJDRDlWc3RkY3pGQWRiREtsN1Q5blZCU0xrMlpzYnVHSnpFUEJqYmRLRXlqWUhPQnhKaUVZMlNqZXlNNVVRU0h1OFFSV3hDZktOSUg1aU5ub1RROWRhQjlxSng2MEU1WFdCaXJ0SC1DQl9hOGw0MHBvb0R1S2JhampsZURHVlF6UmVULWF4UnpWQjRwSWh6emc?oc=5",
+      "pub_date": 1795838400.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/chamath-palihapitiya-warns-ai-alien-040003665.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/c03f14f3e28a6976c936d7999783a4e3d2212aea40f764284e812b1b657df815/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F597196c599cad0f1666891512bbfc438.jpg",
+      "description": "Bitcoin's signatures rely on elliptic curves, a math problem different from RSA's but Chamath Palihapitiya warned that AI could find new ways to to break both encryption systems far sooner than previously expected."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-11-29T18:33:16.981626+00:00"
+  "fetched_at": "2026-11-30T01:08:15.940472+00:00"
 }

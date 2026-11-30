@@ -3,22 +3,22 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-11-29T18:33:19.948163+00:00'
+updated: '2026-11-30T01:08:27.741653+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- social
 - news
-- videos
 - cryptocurrency
+- social
+- videos
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Last Updated:** November 29, 2026 at 18:33 UTC  
+**Last Updated:** November 30, 2026 at 01:08 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -38,39 +38,39 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $60,642.87
+### $60,136.77
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** +2.2%  
-**7d:** -1.0%  
-**30d:** -21.8%  
-**90d:** -21.7%  
-**1y:** -33.1%  
+**24h:** +1.2%  
+**7d:** +0.4%  
+**30d:** -23.3%  
+**90d:** -22.1%  
+**1y:** -30.3%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $1221.88B
+**Market Cap:** $1207.45B
 Rank #1
 
 **Circulating Supply:** 20,117,925 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--51.8%
+-52.4%
 
 **All-Time Low:** $67.81
-+89467.9%
++88410.5%
 
 ---
 
 ## Fear & Greed Index
 
-### 11
+### 19
 **EXTREME FEAR**
 
 ---
@@ -103,7 +103,7 @@ Congrats everyone.
 
 **[bitcoin will be 170k-200k in sep 2029](https://www.reddit.com/r/Bitcoin/comments/1xx3wds/bitcoin_will_be_170k200k_in_sep_2029/)**
 
-13d ago
+14d ago
 
 ---
 
@@ -133,7 +133,7 @@ Trezor confirmed three Safe 5 hardware wallets sold through Southeast Asian rese
 
 I really have no words of hope. But I am holding on.
 
-14d ago
+15d ago
 
 ---
 
@@ -155,9 +155,9 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
-**[‘FTX Moment’—Donald Trump’s Crypto Empire Is Suddenly Crashing Down As ‘Death Spiral’ Fears Spark Bitcoin Price Crash Panic](https://www.forbes.com/sites/digital-assets/2026/11/29/donald-trumps-crypto-empire-is-suddenly-crashing-down-adding-to-bitcoin-price-crash-panic/)**
+**[‘FTX Moment’—Donald Trump’s Crypto Empire Is Suddenly Crashing Down As ‘Death Spiral’ Fears Spark Bitcoin Price Crash Panic](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN0RyRVpjdkc0X1ZiSXVnMmRKUHpLNXZOQUFISG4wOVBtRFRONFFLempDMkJSZjBxMmx5dG8yWkJMMS10QVlDVmpEVVlWSlRTdTVqR0tLUU5xOTBBcTE5YmxYdDVKUWVVeDIydmJlYktSSW0yRXhfWmVNeVhaLXBpTEN6SlFtSzExenFNcnNTNzRvcjdjRlFDME14R0FHSE04bmhFaDZkYlJkNm9RSDNnODA5d1hGZGJ6WWJSTjdKNkJkVG9JLTJ2ajZHRFZhVFZhQ3lsQlMxbXNPaHF3N1E?oc=5)**
 
-Forbes • 4h ago
+Forbes • 11h ago
 
 ---
 
@@ -165,29 +165,53 @@ Forbes • 4h ago
 
 Bitcoin mining electricity costs topped market price for the second time as West Texas power hit $122/MWh and BTC fell toward $55,000.
 
-Crypto Briefing • 8h ago
+Crypto Briefing • 14h ago
 
 ---
 
-**[SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing](https://finance.yahoo.com/markets/crypto/articles/sharplink-ceo-expects-ethereum-bitcoin-111056341.html)**
+**[BGP attack hijacks Bitcoin mining](https://news.risky.biz/risky-bulletin-bgp-attack-hijacks-bitcoin-mining/)**
 
-SharpLink CEO called institutions building on crypto networks "very bullish for Ethereum and other blockchains."
+In other news: Hackers breach the US Air Force's cloud; SAP gets hacked; The Com member sentenced to 14.5 years.
 
-Yahoo Finance • 7h ago
-
----
-
-**[Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends](https://ca.finance.yahoo.com/news/tiny-caribbean-island-turns-bitcoin-175952864.html)**
-
-SAN JUAN, Puerto Rico (AP) — Leaders on the tiny Caribbean island of Nevis are mulling a $1 billion deal recently made public that would award a private developer nearly 12% of the country’s territory, a proposal that has sparked intense debate on an island best known as Alexander Hamilton's birthplace.
-
-Yahoo! Finance Canada • 33m ago
+Risky Business Newsletters • 58m ago
 
 ---
 
-**[Bitcoin (BTC) sentiment is plumbing a new low for longtime digital asset investor](https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value)**
+**[Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends - ABC News](https://abcnews.com/Business/wireStory/tiny-caribbean-island-turns-bitcoin-tycoon-save-economy-138516882)**
 
-CoinDesk • 1d ago
+Leaders on the Caribbean island of Nevis are mulling a $1 billion deal that would allow a private company to develop up to nearly 12% of the country’s territory
+
+ABC News - Breaking News, Latest News and Videos • 6h ago
+
+---
+
+**[Bitcoin on course to end seven-week losing streak while trailing stock rebound](https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound)**
+
+CoinDesk • 2d ago
+
+---
+
+**[Bitcoin Price Prediction: BTC Risks Dropping to $50K as Whales Capitulate](https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-prediction-btc-risks-180444756.html)**
+
+Bitcoin risks sliding toward $50,000 after a brief relief rally triggered by an extreme oversold daily RSI, $5.8 billion in ETF outflows in November, and 20,000 BTC sold off by whales.
+
+Yahoo Finance • 1d ago
+
+---
+
+**[Bitcoin Price: $257 Million in Short Liquidations at Risk Above $59,900](https://www.tradingview.com/news/newsbtc:8b4ee8621094b:0-bitcoin-price-257-million-in-short-liquidations-at-risk-above-59-900/)**
+
+Key takeawaysBitcoin short positions worth about $257 million were exposed to potential liquidation above $59,900 on Hyperliquid, according to the Bitcoin liquidation map from Ironflow. The November 29 snapshot, taken at block 1,239,160,000, shows the cumulative exposure across the displayed upside…
+
+TradingView • 9h ago
+
+---
+
+**[Heidi Fleiss slams ex NY1 reporter for weaponizing past drug addiction in bitcoin case](https://pagesix.com/2026/11/29/society/heidi-fleiss-blasts-ex-ny1-reporter-for-using-past-addiction-against-her-in-bitcoin-suit/)**
+
+Fleiss claims Elizabeth Keatinge and her lawyer tried to paint her as unhinged by bringing up her addiction during their trial.
+
+Page Six • 2h ago
 
 ---
 
@@ -195,35 +219,15 @@ CoinDesk • 1d ago
 
 Bitcoin has been cheaper on Coinbase than on Binance in 50 of the past 57 weeks, according to data from CryptoQuant. That is roughly a year of US buyers paying less than everyone else, and not because they negotiated well.The gap is small in dollar terms. The signal behind it is not. CryptoQuant's…
 
-TradingView • 5h ago
+TradingView • 12h ago
 
 ---
 
-**[Bitcoin price hovers near $59k as investor losses fuel bottom debate By Investing.com](https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491)**
+**[Chamath Palihapitiya Warns AI’s ‘Alien Mathematics’ Could Break Bitcoin As AI Tackles 167-Year-Old Riemann Hypothesis](https://finance.yahoo.com/markets/crypto/articles/chamath-palihapitiya-warns-ai-alien-040003665.html)**
 
-Investing.com • 12h ago
+Bitcoin's signatures rely on elliptic curves, a math problem different from RSA's but Chamath Palihapitiya warned that AI could find new ways to to break both encryption systems far sooner than previously expected.
 
----
-
-**[JPMorgan's Bitcoin Plans, Trump's Memecoin Gala and XRP Recovery Hopes: Top Crypto Stories of the Week](https://www.benzinga.com/crypto/26/11/63689989/weekly-crypto-recap-bitcoin-trump-memecoin-xrp-market-outlook)**
-
-Benzinga • 6h ago
-
----
-
-**[Gemini Neon Names the Year Bitcoin Could Reclaim Its $126,000 All-Time High](https://247wallst.com/investing/cryptocurrency/2026/11/28/gemini-neon-names-the-year-bitcoin-could-reclaim-its-126000-all-time-high/)**
-
-Gemini AI sees Bitcoin back at its $126,000 all-time high in 2028, after a drop to $44,100. Here's what the model needs first.
-
-24/7 Wall St. • 1d ago
-
----
-
-**[Black Friday isn’t over: this $49.97 gadget solo-mines Bitcoin](https://www.popsci.com/sponsored-content/black-friday-isnt-over-this-gadget-solo-mines-bitcoin-sponsored-deal/)**
-
-A ticket miner solo-mines, submitting guesses, or tickets, so if one hits, you’re up for an entire block reward instead of a tiny fraction.
-
-Popular Science • 7h ago
+Yahoo Finance • 1d ago
 
 ---
 
@@ -235,7 +239,7 @@ Popular Science • 7h ago
 
 The all-in cost of buying $1,000 of Bitcoin in 58 countries: exchange fee, spread, deposit, currency conversion and withdrawal, at the cheapest exchange in each.
 
-⬆️ 2 • 💬 1 • 4d ago • [CryptoTrueCost](https://www.cryptotruecost.com/en/bitcoin-cost-map/)
+⬆️ 2 • 💬 1 • 5d ago • [CryptoTrueCost](https://www.cryptotruecost.com/en/bitcoin-cost-map/)
 
 ---
 
@@ -243,7 +247,13 @@ The all-in cost of buying $1,000 of Bitcoin in 58 countries: exchange fee, sprea
 
 bitcoin is currently trading at less than $60,000 JPMorgan estimates it costs about $86,000 to mine one
 
-⬆️ 2 • 💬 0 • 4d ago • [Molly White](https://www.mollywhite.net/micro/entry/202611212317)
+⬆️ 2 • 💬 0 • 5d ago • [Molly White](https://www.mollywhite.net/micro/entry/202611212317)
+
+---
+
+**[Nevis turns to Bitcoin tycoon to save its economy as citizenship program ends](https://news.ycombinator.com/item?id=50693227)**
+
+⬆️ 1 • 💬 0 • 2h ago • [apnews.com](https://apnews.com/article/nevis-destiny-development-brantley-olivier-cbi-626eecbe2fae34762127b19aebdbd436)
 
 ---
 
@@ -251,7 +261,7 @@ bitcoin is currently trading at less than $60,000 JPMorgan estimates it costs ab
 
 Zero-dependency Bitcoin L1 Runestone verifier (<10 MB pruned state) & Stage 1 BIP-340/341/342 Taproot channel PoC (Rune 946855:118) - geminibrc9999/nah-core
 
-⬆️ 1 • 💬 0 • 1h ago • [GitHub](https://github.com/geminibrc9999/nah-core)
+⬆️ 1 • 💬 0 • 7h ago • [GitHub](https://github.com/geminibrc9999/nah-core)
 
 ---
 
@@ -267,53 +277,53 @@ In November, an attacker rerouted internet traffic to redirect bitcoin miners on
 
 ## YouTube Videos: "bitcoin"
 
+**[Did AI Break Bitcoin? The Longest Bear Market Ever Just Got Worse! ](https://www.youtube.com/watch?v=HzoTGhnX-og)**
+
+Even the most convicted Bitcoiners are questioning everything as bear market exhaustion sets in. Opti, Hurley, and Rustin get ...
+
+📺 Simply Bitcoin
+
+👁️ 8K • 👍 531 • 💬 85 • ⏱️ 53:11 • 3h ago
+
+---
+
+**[Bitcoin: This Pattern Will Trap Everyone](https://www.youtube.com/watch?v=CWUDoSinBxM)**
+
+SCALED ORDERS ON BYBIT: https://cryptokid.io/BYBIT WEEX: https://cryptokid.io/WEEX-Bonus POSITION AIRDROP ...
+
+📺 Crypto Kid
+
+👁️ 7K • 👍 244 • 💬 26 • ⏱️ 10:49 • 8h ago
+
+---
+
+**[Bitcoin WARNING - Trump Media Faces $883 Million Debt Deadline](https://www.youtube.com/watch?v=68QS5V1aUbE)**
+
+Bitcoin News Alerts has a $50 Kalshi bonus for you! Claim yours here: https://kalshi.com/p/bitcoinnewsalerts Trump Media faces a ...
+
+📺 Bitcoin News Alerts
+
+👁️ 2K • 👍 124 • 💬 59 • ⏱️ 15:38 • 3h ago
+
+---
+
+**[I AM SHAKING!!! [bitcoin legendary signal]](https://www.youtube.com/watch?v=rocxXQPjT90)**
+
+Something extremely unusual is happening with Bitcoin right now! Bitcoin whales are accumulating BTC at a pace we haven't ...
+
+📺 Crypto Love
+
+👁️ 6K • 👍 277 • 💬 78 • ⏱️ 9:20 • 8h ago
+
+---
+
 **[Bitcoin Is $59K. Is It Never Hitting New Highs Again?](https://www.youtube.com/watch?v=wbNX_8RS-zA)**
 
 FTX Creditor: https://www.ftxcreditor.com/ Louis on X: https://x.com/LouisOrigny Trezor SALE: https://aaronbtc.com/TrezorSale ...
 
 📺 Aaron Bennett
 
-👁️ 18K • 👍 434 • 💬 98 • ⏱️ 13:01 • 13h ago
-
----
-
-**[He Already Knows the Month BTC Peaks | Peter Brandt](https://www.youtube.com/watch?v=AxL7exwbi_I)**
-
-Bitcoin has been cut in half from its $126K top, and Peter Brandt, a trading legend with 51 years in markets, says his #Bitcoin cycle ...
-
-📺 Kyle Chasse crypto
-
-👁️ 72K • 👍 1K • 💬 222 • ⏱️ 51:39 • 1d ago
-
----
-
-**[Bitcoin Leading Indicator? Charts Signal &quot;BULLISH&quot; As Long as THIS Holds, Altcoin Rally?](https://www.youtube.com/watch?v=fXpvowoxrmI)**
-
-No B.S. Just Charts. Bitcoin may be the leading indicator for every other market right now. Gareth Soloway, Chief Market Strategist ...
-
-📺 Gareth Soloway
-
-👁️ 151K • 👍 4K • 💬 269 • ⏱️ 15:18 • 1d ago
-
----
-
-**[BITCOIN: THE CALM BEFORE THE STORM (Prepare Now)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=QJdQwEllkaM)**
-
-BITCOIN: THE CALM BEFORE THE STORM (Prepare Now)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
-
-📺 Crypto World
-
-👁️ 13K • 👍 294 • 💬 82 • ⏱️ 15:35 • 14h ago
-
----
-
-**[BITCOIN: THIS HAS NEVER HAPPENED BEFORE...](https://www.youtube.com/watch?v=n94dNc3Tv_4)**
-
-WEEX: https://www.weex.com/events/weex-trading-competition/wwfc-2026?vipCode=00dt Join the $5m Competition ✓My ...
-
-📺 Crypto Rover
-
-👁️ 20K • 👍 746 • 💬 45 • ⏱️ 10:54 • 11h ago
+👁️ 22K • 👍 495 • 💬 108 • ⏱️ 13:01 • 20h ago
 
 ---
 
@@ -323,47 +333,47 @@ Coin Bureau Telegram https://t.me/+tqtucAbFjkszNGFh Get The Hottest Crypto Deals
 
 📺 Coin Bureau
 
-👁️ 58K • 👍 926 • 💬 88 • ⏱️ 15:00 • 5h ago
+👁️ 102K • 👍 1K • 💬 126 • ⏱️ 15:00 • 12h ago
 
 ---
 
-**[Bitcoin Is On Sale Because of AI?!](https://www.youtube.com/watch?v=x9RGaIJz5s4)**
+**[Bitcoin: The Death Cross Is COMING (do this now)](https://www.youtube.com/watch?v=7ToXCJGpmQ0)**
 
-Jordi Visser (@JordiVisserLabs) is a veteran macro investor with 30+ years of experience and the author of the VisserLabs ...
-
-📺 Anthony Pompliano
-
-👁️ 130K • 👍 3K • 💬 113 • ⏱️ 56:36 • 1d ago
-
----
-
-**[Raoul Pal :&quot;All Hell is About To Break Loose in Crypto&quot; | New Ethereum December Prediction](https://www.youtube.com/watch?v=BoWwPoRGm1o)**
-
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
-
-📺 Crypto Nutshell
-
-👁️ 46K • 👍 666 • 💬 106 • ⏱️ 25:40 • 14h ago
-
----
-
-**[5 MINS AGO! Michael Saylor &amp; Lyn Alden Shared Terrifying Predictions | New BTC Price Update](https://www.youtube.com/watch?v=YZ3po4n4wvw)**
-
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
-
-📺 Crypto Nutshell
-
-👁️ 20K • 👍 262 • 💬 61 • ⏱️ 27:52 • 1d ago
-
----
-
-**[If Bitcoin Isn&#39;t Zero, It&#39;s $1 MILLION](https://www.youtube.com/watch?v=tdQK_OQdpnY)**
-
-Michael Saylor: “An Urgent Message To All Bitcoin Holders!” Earn $14550 as a new user on Bitbase (sign-up & trading ...
+Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as a new user on BTCC: ...
 
 📺 Altcoin Daily
 
-👁️ 9K • 👍 242 • 💬 15 • ⏱️ 1:06 • 18h ago
+👁️ 58K • 👍 1K • 💬 49 • ⏱️ 9:40 • 2d ago
+
+---
+
+**[BITCOIN: THIS HAS NEVER HAPPENED BEFORE...](https://www.youtube.com/watch?v=n94dNc3Tv_4)**
+
+WEEX: https://www.weex.com/events/weex-trading-competition/wwfc-2026?vipCode=00dt Join the $5m Competition ✓My ...
+
+📺 Crypto Rover
+
+👁️ 23K • 👍 807 • 💬 50 • ⏱️ 10:54 • 17h ago
+
+---
+
+**[🚀 The Bitcoin Panic Signal That Marked 3 Bottoms](https://www.youtube.com/watch?v=Hfe44s_Vv6s)**
+
+Try Premium for 7 days: https://the-bitcoin-strategy.com/r/izlKhuTC SOPR shows whether the Bitcoin that moves today is sold at a ...
+
+📺 Bitcoin Strategy
+
+👁️ 2K • 👍 49 • 💬 7 • ⏱️ 5:44 • 12h ago
+
+---
+
+**[Bitcoin ETFs just set a record nobody wanted.](https://www.youtube.com/watch?v=mlam9ihnbGw)**
+
+Bitcoin ETFs just set a record for money pulled out in a single month, and November isn't over. Scott Melker walks through $453 ...
+
+📺 Yahoo Finance
+
+👁️ 26K • 👍 406 • 💬 68 • ⏱️ 14:53 • 2d ago
 
 ---
 
