@@ -5,24 +5,24 @@
   "search_query": "ethereum",
   "articles": [
     {
-      "headline": "Trump-Backed WLFI Falls 50% as World Liberty Dumps Ethereum at a $19M Loss",
-      "source": "BeInCrypto",
-      "source_url": "https://beincrypto.com",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45ZkY3emZYUDVQdVI3dEFUZzFNWm5HMXhTUE0tNmVQTFFvd2owM3kzRDd4RDByYTF1UWpIbXdOazRBcUtldUk1UTZwR2RhQ2VEVWI5eXhtdnJSc3RTSXotOHFyWjZCUl9NY1dsX0lHU3dQamM?oc=5",
-      "pub_date": 1795845900.0,
-      "article_url": "https://beincrypto.com/wlfi-crashes-world-liberty-sells-ethereum/",
-      "image": null,
-      "description": null
-    },
-    {
       "headline": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
       "source": "CoinDesk",
       "source_url": "https://www.coindesk.com",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVjRKOVo2Vi02ajFkbGY3U0M5XzJRckhNQ1Y2OVlqYlhoeGd6cG1vQkRoVjJTNVBHcnpiZncyTkY1Z0ozMVFoMFJMMlJFWG44ekV3bTZOV0lIbWp1VDNVc21xOFFqSnQySEU2WDdmRm1pa2hCQUlhYXdhX2lkTm5CZDJIaE9odVF5cmdBTDRWcTVFaWZHeHVXSTFHLTBXRXNEdnNSWnd6eHZHOWRMUjV5WjBReXN1bk44OUFmTUo3T012RDExMzdPaWd4NWpQeEp5ME1VcEVfTVB4eVpQVWo5eGdWNVJydw?oc=5",
-      "pub_date": 1796071081.0,
+      "pub_date": 1796072824.0,
       "article_url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Current price of Ethereum for December 1, 2026",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3dU1EdDNOWXVhalhLMFpzOUY5alU5alB1aTR1MWJoaU9tX3p6NEVqaTlXVFR2bTh2ZFJyVmkyZEg1RTBXN3BfOVYtN05odm8yY2cyNDRpWDZiMWtDbmdFX0Y0MklNUktj?oc=5",
+      "pub_date": 1796126499.0,
+      "article_url": "https://fortune.com/article/price-of-ethereum-12-01-2026/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-1.jpg?resize=1200,600",
+      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
     },
     {
       "headline": "Ethereum vs Bitcoin: Which Could Recover Faster in 2027?",
@@ -35,16 +35,6 @@
       "description": "Both coins just hit 30-day lows, but one faces a far steeper climb back to where 2026 began. ETF flows, corporate buyers, and a delayed upgrade could decide which rebound arrives first."
     },
     {
-      "headline": "Tom Lee\u2019s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
-      "source": "Decrypt",
-      "source_url": "https://decrypt.co",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYmhDa3dSdVJWczZzbXNVRkhmLVlLMWFIMFJ1d3A3a3pLS2ZVY0pVbzRwRHhna2ZXWVZPZEF6RkdYWEYxd3ZseWtSWHRWZklWTkdSeldPOXZwUUxyYUJaelptS21acS13a2hMUnBDeDRsczZxYkw0TlFUY2lBYnMxZDNmUWRjbURtWFE?oc=5",
-      "pub_date": 1796060762.0,
-      "article_url": "https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked",
-      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Ethereum-decrypt-style-04-gID_7.png",
-      "description": "Bitmine Chairman Tom Lee pointed to fears that AI may be breaking encryption to argue institutions will flock to blockchain settlement."
-    },
-    {
       "headline": "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum",
       "source": "The Block",
       "source_url": "https://www.theblock.co",
@@ -55,12 +45,22 @@
       "description": "Anthropic should release the research within 24 hours, according to applied cryptographer Nadim Kobeissi, who said it does not involve RSA."
     },
     {
-      "headline": "AI Is Forcing Ethereum To Rethink Its Security Roadmap",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbFByZ3l1OGZrZ2xVQUFfQ2xUYmRFVmc1RXpYbDFKbEhlOUlZYXpScEk1YUg2RUo2a29rZG80WkpBSDM5MWFiY3RPam1jY0QtMjVTNnlkNnJHS2lHY3kybEZKUnJackQ0aTlsWmhQS0RfUHZqb0V3M3htSmVUaDFzbGczcFJOdHNiN1NDT1R5N2QyWnFvbmN3aVl3c1RaTkVRT3ZjLU9CTXVHRzl6QVY0?oc=5",
-      "pub_date": 1796058000.0,
-      "article_url": "https://www.forbes.com/sites/digital-assets/2026/11/30/ai-is-forcing-ethereum-to-rethink-its-security-roadmap/",
+      "headline": "Tom Lee\u2019s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
+      "source": "Decrypt",
+      "source_url": "https://decrypt.co",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYmhDa3dSdVJWczZzbXNVRkhmLVlLMWFIMFJ1d3A3a3pLS2ZVY0pVbzRwRHhna2ZXWVZPZEF6RkdYWEYxd3ZseWtSWHRWZklWTkdSeldPOXZwUUxyYUJaelptS21acS13a2hMUnBDeDRsczZxYkw0TlFUY2lBYnMxZDNmUWRjbURtWFE?oc=5",
+      "pub_date": 1796060762.0,
+      "article_url": "https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Ethereum-decrypt-style-04-gID_7.png",
+      "description": "Bitmine Chairman Tom Lee pointed to fears that AI may be breaking encryption to argue institutions will flock to blockchain settlement."
+    },
+    {
+      "headline": "Bitcoin, XRP Slip, While Ethereum, Dogecoin Gain Amid 'Extremely Bearish' Institutional Sentiment: Analys",
+      "source": "Benzinga",
+      "source_url": "https://www.benzinga.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSm1MRlJoMG0tNTFjZ0lBUkVzRzBQOU9wU1gtVHJ6ZlhyaWJjZk9ZaEdrR09VQTFOXzVzZ09yTGJ5Z1dxNHZfT0s4YUJsbTl4UVg5c2FDOUpkWlY5OGY5MmlDRVAwTE1xUVBnTlMxcUx1UXlYVExPX3U5NlR2TnBUM1JubHhlWDJSLVhsUVdibktNeHlUNzhVa0JLd2NtaUliVWNzNk5PbGlPWW8?oc=5",
+      "pub_date": 1796089777.0,
+      "article_url": "https://www.benzinga.com/crypto/cryptocurrency/26/11/63732346/bitcoin-ethereum-xrp-dogecoin-crypto-market-6",
       "image": null,
       "description": null
     },
@@ -75,36 +75,36 @@
       "description": "Ethereum topped 215 million non-empty wallets on November 27, a record set while ETH trades 64% below its 2026 peak. Here is what the data shows."
     },
     {
-      "headline": "Current price of Ethereum for November 30, 2026",
-      "source": "Fortune",
-      "source_url": "https://fortune.com",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxWC1aNkFJbVYwNF9pQ2NzQ2N2ZG9CdFRoRTRvWElIXzJIelJINDJGcnVCYzlld3JLbTJ6ZGFERFFGODJtNDN1X25zZjNIQnpPdTVfQkNIWlM5TEVVZFc1bU1OU0pvU0lB?oc=5",
-      "pub_date": 1796044500.0,
-      "article_url": "https://fortune.com/article/price-of-ethereum-11-30-2026/",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/11/Price-of-Ethereum-Nov-30.jpg?resize=1200,600",
-      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
+      "headline": "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNjM1bXdmRkYxWXFtOUxEWGptbHJQejBUM0ZkbGtRd0xRcHlIOFBWaG5EQXBJMjQyWkNHWkFSTm54LUQ5aG1aa25fMXJwMHZpOWZLWjZFaVZZN3Q3eHQxbUZPTnBJb2w3RU05ek9QYlVjOVU4TS1qVWVHOXRzcW0yQjhjVzdnWUs1RUlaa20ySkNQZHJXTTAzXzFKQm1CUG4tOGZyRTk4ajFPTVI4OVZRTG9DTWY5R3dqQlVPTGZLa2lnN0hRckFYYWNiR29ERGZTYkJ1LUF2cHYzRzdnRjlwcGFuaTFVVzFVRlQ3NGtreHA1cm9lNDhjUldlSGxWb1paNVU4aVcwQQ?oc=5",
+      "pub_date": 1795950656.0,
+      "article_url": "https://www.tradingview.com/news/stocktwits:0e1aefd72094b:0-sharplink-ceo-expects-ethereum-bitcoin-rally-after-anthropic-ipo-points-to-40-eth-jump-that-followed-spacex-listing/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "SharpLink (SBET) CEO Joseph Chalom said that he expects Ethereum (ETH) and Bitcoin (BTC) to rally after the Anthropic (ANT) IPO, pointing to a 40% jump in Ethereum that followed SpaceX's (SPCX) listing.Investors sold liquid and risky assets like Bitcoin and Ethereum to generate cash for the Anthrop\u2026"
     },
     {
-      "headline": "Crypto Today: Could Bitcoin face further losses as Ethereum and XRP consolidate amid ETF outflows?",
-      "source": "www.tmgm.com",
-      "source_url": "https://www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWGx1NTRpZDNwSmcwdHdHOHZJaE9YNmsxdkV2MDlncW5aN21GNnViWG41Q012S2xHOHVEM3ZqSUFjREQxR2YwTjhFVWdpRjFPZGgzVGRjNC1oT0JaOEt2UTBsbmVaQkNQeDN3bmU0QjBKYlJubFNIRTJsbEdXWVI4UWFteUl1bzB5R1RwWGpuSGdndkRGUWhaS3UtY3hUUUxGNlZiRGRuOERqcWw1ZHRVVTFMQnFtSldsSV9zWFBfcWdhZlVwbGJyVWdYWTNvbm1IZFp6NDdrZnFYd0M0aVp3dTZLSjhoMV82WW9xUnBSRzU?oc=5",
-      "pub_date": 1796031793.0,
-      "article_url": "https://www.tmgm.com/en-in/analysis/market-news/article/crypto-today-bitcoin-risk-extending-losses-ethereum-and-xrp-consolidates-amid-etf-outflows-202611300900",
-      "image": "https://editorial.fxsstatic.com/images/i/Discover-f-62_Large.jpg",
-      "description": "Sentiment across cryptocurrencies is mixed on Monday as Bitcoin (BTC) slips below $80,000. Ethereum (ETH) remains in consolidation, struggling to build momentum towards $1,700, while Ripple (XRP) moves sideways between support near $0.90 and resistance at $1.00."
+      "headline": "Ethereum Price Near $1,700 as ETF Outflows Streak Persist",
+      "source": "FinanceFeeds",
+      "source_url": "https://financefeeds.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GWHh3TTV5OTgwakhGZF94Wlpmb0JxTnR3Szd0WmcxTTZadXRuZ090Q3Bfd0hBZHpsRU9TVmViYTZfQ01RTXdKNVhSVmxBanZHd2kzS2cxdjZpSDd0TE9zTWEtQmJJQ2xHb282OWdyMVB5bXM2dUZMSjR3?oc=5",
+      "pub_date": 1796125854.0,
+      "article_url": "https://financefeeds.com/ethereum-price-1700-ether-etf-outflow-streak/",
+      "image": "https://financefeeds.com/wp-content/uploads/2026/05/Ethereum-Signals-Bearish-Rounded-Top-Formation-Raising-Risk-of-Sharp-Price-Decline.jpeg",
+      "description": "Ethereum price trades near $1,700 as US spot ether ETFs log 10 straight days of outflows and BitMine's August ether sits about $10.1 billion below cost."
     },
     {
-      "headline": "Bitcoin, Ethereum to Face 6 More Weeks of Weakness, Analyst Warns",
-      "source": "Benzinga",
-      "source_url": "https://www.benzinga.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZkk4aGE0a2VBOEljbzJvM0laU2I1NjZQTk0yc2NoTEF0S0FRWXBmU3lleUpOWEJiLXA4RVBGMFJSajRnZUZIbkwzLUxvRXl3Z3V1dXprSUgyM29Oa1kxQ1U1eFpNNEFEUmt3ZGJEa2p2Z1JFcEwzTkI4QUs5cWZkdUxsaDZPc2wzMVoxT3k5eW9YdG4tdGZHaVdzNGktS3dhcFFYb0ZpQVk3YWU2TWdFQWpuS0VJZmxsc1RRMjlBRzNtaEk?oc=5",
-      "pub_date": 1796065267.0,
-      "article_url": "https://www.benzinga.com/crypto/cryptocurrency/26/11/63720863/bitcoin-ethereum-to-face-6-more-weeks-of-weakness-analyst-warns",
+      "headline": "Ethereum races 2029 deadline to protect your wallet",
+      "source": "TheStreet",
+      "source_url": "https://www.thestreet.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYnJsOHQwN3I4LXJLM19Hb1ZjZWU5aWJDVTRHSGl3VVdNTUQ4T3lkTl9SZWVuVjB5TTF4N0pMSkQxMnlReXBvLXZrY09nVEo0a2NTSWlDYm90a3ZhMGt4aTA1em9xWDNtek9JS3R0THc1ejVneDRnQ3IwTXAtek9TWHZLaGI1a1JrMHJpd0U5cUFQVzB2Tk9GNHUtaw?oc=5",
+      "pub_date": 1796077620.0,
+      "article_url": "https://www.thestreet.com/crypto/technology/ethereum-races-2029-deadline-to-protect-your-wallet",
       "image": null,
       "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-11-30T23:33:13.205423+00:00"
+  "fetched_at": "2026-12-01T14:41:17.102860+00:00"
 }
