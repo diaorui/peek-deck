@@ -5,106 +5,106 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWpFNzYzRW83NkRjOUtMbG9LcVREZFE5d3Z5UEdoaHZScHJvQUNPU1d4d1FNV2xmdFk0ejgtczFnallJb2dYMThLQVBUcnU1MHVreEREQTZseGwwdVo2SC1veTQ3RVoySk1nZTV1cnl6M2M4NUxnR2tUQkdQb3hhcXNMLWo1UWV6S0HSAY8BQVVfeXFMT2N2LWJReUNJcjVuQkdLcXlmREcybW1fbEdNNjBxWkoydlhvSENqa1RoVjRCek9ndnZQT0d5VVAwT213MVU0LVNnd0NsbEVlVW44N2Q3SUU3U1o3LUFPSmRaV2huRU81eUxjbEdBU0loRDFLcnd6R2lXWWF4RjBpSWMyUHdtR0dYNFAwMGlGSDg?oc=5",
-      "pub_date": 1796052741.0,
-      "article_url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108555372-1796055625019-108555372-1795102552807-gettyimages-2305321046-ANTHROPIC_IPO.jpg?v=1796056801&w=1920&h=1080",
-      "description": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation."
-    },
-    {
-      "headline": "Aki Avni\u2019s AI Microdrama Deal Tests A New Model For Talent Licensing",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSW4xM3RaQ3ZlMDUwbjByd0piQnZGMkFHY3dZSlZCbGlYMUg4RzdkS0NkemhIZGFZbFBlZXhtelNWc1NCakcwZlotMzZ4VGE4bkJSVThDYVpNWmhuVklXVGJONmRFVGZrNmF5c0VNNFNSNHFPeVRkbmRPZkdjT2hxWC1TUkNkZzBPUzJZN3NzSk5aVVlFbE84REl6X0t0NGJoYlQ4MzlmZTJoTXlDNHRVZkVoa2VGN1dqZlMzMg?oc=5",
-      "pub_date": 1796080561.0,
-      "article_url": "https://www.forbes.com/sites/maureenkerr/2026/11/30/aki-avnis-ai-microdrama-deal-tests-a-new-model-for-talent-licensing/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Apple makes big move for Siri AI: Here\u2019s what\u2019ll happen",
-      "source": "OregonLive.com",
-      "source_url": "https://www.oregonlive.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTWFWNkpNUkRRNm9fV2RhQ1RFWDM1dnI4ODBmbHRDQkllSXZodzZkVkIwcDNSMVBrMlBaZ25FNGMybTRPNUVfc2lxY3NSREJTcWZBZWlSNVNQN1JoaURiaVJOWFdPWFJpVG5tb1FrMXZURTdPeE9aZjlHQmxSLXE4NUZvMVdodkhiSjlVak8wNEZrMWZ6RGs5RVdURzV2LXVI?oc=5",
-      "pub_date": 1796079600.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Apple\u2019s improving Siri AI responses through licensing deals with several news publishers",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTk51bjV0dm5VbXUxc0VrREpDX0hPXzVXaHJlMHcyUUV5SnExcFhjMks4MndlQ29Ocjh0d0Y2ZlhBNnZLTzhZX2FHbURUSXJwSWJWNGF3cVhncUxMTWxYM2hSQ3pGUUlqXzRsbTlWOURjb1o4TlVsOGI1X0V3ekkwV2J3?oc=5",
-      "pub_date": 1796051741.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Apple taps news publishers to power responses from Siri AI",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlVnVzJMUkRoRkM5VFVBYWxSMGFNa2hlU0NTeDNxMzlNSHV6VWJoZHRDYnhneTE2NlNtNDlIS0NaN2lNN2RvOTJ2WGhIZ3l3RVF2dkt0bzQwWE15SENqMDc0SmYzcDhaTVYxNVRpMFp4YzcyX095dmFYcHdzMmdQV1U4SEJRTGhrZHMxUXZDN19TVEVZcmRkWFQyTTVGMy1tSUZPSUhCaDc4dTNLbWhtSg?oc=5",
-      "pub_date": 1796053133.0,
-      "article_url": "https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "SpaceX Rebrands Cursor As Grok Build in Its Push to Own AI Coding",
-      "source": "Business Insider",
-      "source_url": "https://www.businessinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE5RUnJaR1J3SnA1d0Y5TktxWXplUldQdkhLaExUUWdrcTFqaDRTUDFfS25HU0RCYkpMWHZqRm9CdEVkTDVPYlhldE9oYkh6OWhXa3JyQkw3bThsVmdTempZOTlvbjE4dWlUUFZtbUJubHo1X0h5OHlHQmxvMGNWc1FsN2F2UFViLWdPUjU4SkVJQlljdklja3hBX05sUQ?oc=5",
-      "pub_date": 1796080080.0,
-      "article_url": "https://www.businessinsider.com/spacex-rebrands-cursor-as-grokbuild-push-to-own-ai-coding-2026-11",
-      "image": "https://i.insider.com/6b0df2e3d6c5d341c9b4eaaa?width=1200&format=jpeg",
-      "description": "SpaceX has folded Cursor into Grok Build following its $60 billion acquisition in August in a push to dominate AI coding."
-    },
-    {
-      "headline": "AI Stocks Look Cheap, but Skeptics Say It\u2019s a Mirage",
-      "source": "WSJ",
-      "source_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOUtjOGRZckRRUERwSU5yNFE0SFczdnJoV19fMFMyTEdXZUFmYi1NMVVQZVNzTlVJNl9rNU9ZajN2LWVXR1BUOHNqMkt2SWc4a2puTTRoc0hNYTF6VXdMb3ZaSGU4ZERnX29EMFdSb002cmZIeE5aRkxjMFZoTGhQYXRoR2pZejhubk8xZm9yZTZCS2JPcW5KZEp3?oc=5",
-      "pub_date": 1795996880.0,
-      "article_url": "https://www.wsj.com/finance/stocks/ai-stocks-look-cheap-but-skeptics-say-its-a-mirage-c42b72a0",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "'Fast Money' traders talks if the AI trade is back on track",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVjlURzRlSU5rOEdxR2Q3X1RNRFhXUElZR3Rxekk0bTlaVmVjcEFpbjNnbWkwcEVsNUlDcHlDdE4xRGpFTjRjSGZrWGVRQkx2RXBhSUFJZDFzdV9HeGwyUVNzdUI2UGRDWTkwMUZfWG9uUG9iNWdfdE0ySlZtTi1zR0dPTlVWc2ZnOUwyMmZMdzY0N25iZjZJMzBPQy1hZjdzNHc?oc=5",
-      "pub_date": 1796078101.0,
-      "article_url": "https://www.cnbc.com/video/2026/11/30/fast-money-traders-talks-if-the-ai-trade-is-back-on-track.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108561096-17960777681796077765-49959539592-1080pnbcnews.jpg?v=1796077767&w=1920&h=1080",
-      "description": "The 'Fast Money' traders talks if the AI trade is back on track."
-    },
-    {
-      "headline": "Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels",
+      "headline": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
       "source": "The New York Times",
       "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XMml6U0RhN2pxY3lnQnVUQk54T0JWTk83Q3pVWWtOU083N0hEenlaRHFjSzZFZDAza0NaZEQ3YUk5cUg1eTZwSTk5YkdwbDJBX3VpS2xKcXduMUtDektGV0xCVTBoWV9naVZnc2trSGpRSTd1bzFkdFNITFA5LUE?oc=5",
-      "pub_date": 1796038417.0,
-      "article_url": "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlNVajFaUU0zb29ZeVJISGg4UE1Ic0xFVFctRllSM1BIZW5MUWxpbFJaSHBpWmc4eGFUaUhOX3Q5ckFfUHVXeDBfUF9ycC1ya1NrS3ZCUEdLNzF4WmtDRHhXT1hKWnpUeVV3eWRxUENFM0JhQVAxTndyUjk5aEtvWHpheVFSSjNyRDJZZEh3?oc=5",
+      "pub_date": 1796127890.0,
+      "article_url": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
       "image": null,
       "description": null
     },
     {
-      "headline": "EXCLUSIVE: Anthropic plans announcement around the security of post-quantum encryption, sources say",
+      "headline": "Canadian government detects suspected AI-assisted cyberattack",
+      "source": "NPR",
+      "source_url": "https://www.npr.org",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT0ZNQnhLMXZIOFZJMjBzU1dMeGJRUG9hRWdmZm85aDdUazJMdV9oN09JUFRROGJGTnF5QWJpMkkxajBFVXJIc3ItYWZodDQ4bGNydlI1VEJtVXIzaktFRVpBQmxHdUV0bUhWS25ybTVfTXFKLWQwNkwzSW1rVUlFX3hjNmF2QmVVOGln?oc=5",
+      "pub_date": 1796106111.0,
+      "article_url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3159+0+293/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa2%2F6b%2F228d1da5469cad025bd031961158%2Fap26334807333462.jpg",
+      "description": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline."
+    },
+    {
+      "headline": "EXCLUSIVE: Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
       "source": "Reuters",
       "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEhXMEl2bXhsTnFxbTRrQ3JQblZBN0Q2ODI5VDFCa0g5Yll4bzZhNUhUT0VvTmh0ZDJsMUV4RDVmU2pLNlZvdHRWZDJqOVJXNHJnWi1RT1FHRzV5VWx2WS0wTGdkem5sVXp4ZVRlNERaQ0pMM29NZWVWVzJtd0FYel9ydHU2V0FjQ1phbjJJeVczWlU4TnNfSEY4R19TYlRJZklYZEJDeXRkNGJyLVpJUzVFbS1pMENXS1liVVJPM3lGTjM1ZWc?oc=5",
-      "pub_date": 1796078808.0,
-      "article_url": "https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTkFJUXpwRDBWSmw1UHFPTTAtMEFPdjhNeUhIT3hvb3MyVTB6YTIzdm81Z1Q4VE10Ui1ZeHlVWkM5dzgxRjJ5ZXRfZVhGVXdLNkhwWDNFOWZfQlFVczNQR3RtT21WSkVWc2tNV3NiV3pqZ1FYZXVFX3did190QmV5MmdYa09jMkpmMkJabXhEbThlQktGMnAxMjhjMnFJMHhOU1oycnhtWFE5amR1dnhIcTZXZw?oc=5",
+      "pub_date": 1796070481.0,
+      "article_url": "https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Hakeem Jeffries says Democrats' AI recommendations coming \u2018soon\u2019",
+      "source": "Politico",
+      "source_url": "https://www.politico.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1R1ZGxTSXhsd3JFaDc1N09zVTlHc2IwZHpwV21NanZrUWxCSURwYjZaV2hoZkY4Qi00ZXd0VGNGeHZPeC1mUEUyWWI3bW10VG5xdXRkcGVBbHM3YXpBN09VcVJYdHlXckFsdWpsYkZPM3hVeU43aXEtSE5oRGF2dUF5cWU2cTVxX2RORU4xaE16MklDU2N4Rw?oc=5",
+      "pub_date": 1796088900.0,
+      "article_url": "https://www.politico.com/live-updates/2026/11/30/congress/dems-ai-report-coming-soon-01185780",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+      "source": "WIRED",
+      "source_url": "https://www.wired.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SZGcxMnZhV2U3cC1EZk1xbjVjaU5xT2dmYjlTZDZxWU5iYi15Q2c1SHZnbWpDYWpodVppMmFjNmZQVkEyWVE4Sng0ZGNtc1g0em5uNjhIRzQzdFRWd0NNb2xPSzh1UV9Yd2VlM2VRMHh1eVk2?oc=5",
+      "pub_date": 1796133600.0,
+      "article_url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+      "image": "https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/191:100/w_1280,c_limit/Cover%20-%20YouTube%20Recap.png",
+      "description": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy."
+    },
+    {
+      "headline": "Amazon\u2019s AI Book Crackdown Hits Stripe-Powered Startups",
+      "source": "The Information",
+      "source_url": "https://www.theinformation.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNXcxaDYtZzlOd0M2ZEpFV0R6ZUJ4dUp0a29WZ1F0dkt6d2hBdGlFWFBwZWE1eTJaeDQzdkVMclZLdUo1a1BYRkZCSUQ2cDF1LVc5TmdnaVZYai1yTWc3VHJuaGVjOVBFa3NXQVdBT2NFUm9rQUExcWh5eHBVTXJpbHUtMVBJdE1sQlVCamZRbm9TZVZSX2Z1Qy13?oc=5",
+      "pub_date": 1796133600.0,
+      "article_url": "https://www.theinformation.com/articles/amazons-ai-book-crackdown-hits-stripe-powered-startups",
+      "image": "https://tii.imgix.net/production/articles/18311/a585a381-de37-45d6-a4e6-5f6be4a37ce7.png?fm=jpg&auto=compress&w=1200&frame=0",
+      "description": "Amazon is clamping down on the AI slop that has increasingly dominated the self-published books it sells\u2014including by cutting off a key form of payments to the entrepreneurs producing the material. Amazon recently restricted a wide range of payment processors that were handling royalty payments ..."
+    },
+    {
+      "headline": "We're rolling out a new model training control for Search Services History.",
+      "source": "blog.google",
+      "source_url": "https://blog.google",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaTRxX1Jvc2Zyckt2c18xVFRVeGdQWm5LX3c0d1l4NWJQOURCaGNzeFBkVU1qcW1Fdm1LeWdwcjNpYkowSEVRbmFEYTlicmN0bFdheEVXYXRWQVZDQ2U4ZW91SWpzWlJTSW13Y3R3VmN6cHlNWTBQRjlCVUdpTXp0WDlBZWFnaERyWFpkUWRuSUhaa0x3ZDVN?oc=5",
+      "pub_date": 1796051015.0,
+      "article_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-1440x810.png",
+      "description": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
+    },
+    {
+      "headline": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcGppQ3ZMaldfMTNmMkNNZmU5LUZCOXRsMV9ZSmRIaXp0OXNNQmZuM2poUGF2cktsSERmNHFEbjdrTXBYR3lBMGhBVzhJZnYydkh4NG1QVDBDdTNDdjNWaUFBNGxWMTZGTGxjSGFXUlRNOGZhMTZ5YkNtallRMkgzdkx2YjQ?oc=5",
+      "pub_date": 1796102820.0,
+      "article_url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTgfdldlxH7e5aFSZvvGocVXjQEzr5bn0N67qCcuq6IIXhC7VvoleAWPVjXn65UdIH1WUx7Bo9O3LetzOXpLvUclAz1RX1gwbNCL1VOmse5FZ0COjn1Q9rgXmDx3sx3pbOzkkqjSaZTSZE1GpJrnno2ut50dGgVy21UaU-KzSL8vO6fDKvwgpzdiNq5jGt/s1700-nu-rw-lo-l85-e365/google-ai.jpg",
+      "description": "Google will let users opt out of AI training on future Search, Maps, and Shopping activity while keeping their search history enabled."
+    },
+    {
+      "headline": "Google expands AI search click data to publishers globally",
+      "source": "Digiday",
+      "source_url": "https://digiday.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ3c1SjI3S1U4MWQ3YjNUaXVRalJZUkFzMEQ1aFZWRnFBd1EtUGIxcmxPRmh5UFNFQkRNZmFuUmlrLXh6NzhRSlN6SFNsanZVdHJQSGF0X1BZcm5xaTB4NVpnRXZUbzB5OEZ6azFIOVh5Ymc1MTN2anhlUmh1MmpuTDFINDY1TjFKeG5USEFR?oc=5",
+      "pub_date": 1796132045.0,
+      "article_url": "https://digiday.com/media/google-expands-ai-search-click-data-to-publishers-globally/",
+      "image": "https://digiday.com/wp-content/uploads/sites/3/2026/10/google-zero-traffic.jpg",
+      "description": "Google is releasing Search Console data globally showing how often users click through to publishers\u2019 sites from AI Overviews and AI Mode."
+    },
+    {
+      "headline": "Anthropic\u2019s AI Finds Crack in Quantum-Proof Encryption Standards",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdW56dV9XN2ZLMTdoMG1oLTdCWm55YzFRWXctUkJaYkZta2hoY0hYbUJacXVUc3B5akw0UTV1M1l2VTZSZ0h6YzNhNU13WHVvTmlsUkJEUFVWckU4TW80dlc4OWpab2M3NHFFVmJlb0dDZmhQZjF6VWhSVnJVMmJsaWhfNFNEQm1Vb244djFFbnJvTzBZTWRJbDRCVDl3cmhqbTMwV2Z1TlQ1Z2ZScmVnWA?oc=5",
+      "pub_date": 1796084040.0,
+      "article_url": "https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e",
       "image": null,
       "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-11-30T23:33:07.033918+00:00"
+  "fetched_at": "2026-12-01T14:41:23.067190+00:00"
 }
