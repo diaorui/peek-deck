@@ -3,14 +3,14 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-11-30T23:33:15.172763+00:00'
+updated: '2026-12-01T14:41:25.546247+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- social
-- news
 - cryptocurrency
+- news
+- social
 - videos
 ---
 
@@ -18,7 +18,7 @@ data_types:
 
 Live Bitcoin monitoring dashboard
 
-**Last Updated:** November 30, 2026 at 23:33 UTC  
+**Last Updated:** December 01, 2026 at 14:41 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -38,39 +38,39 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $59,597.55
+### $60,391.87
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** -1.0%  
-**7d:** -0.4%  
-**30d:** -23.9%  
-**90d:** -22.8%  
-**1y:** -30.9%  
+**24h:** +2.6%  
+**7d:** -0.0%  
+**30d:** -21.3%  
+**90d:** -25.6%  
+**1y:** -34.0%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $1197.94B
+**Market Cap:** $1210.82B
 Rank #1
 
-**Circulating Supply:** 20,117,925 BTC
+**Circulating Supply:** 20,119,731 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--52.8%
+-52.2%
 
 **All-Time Low:** $67.81
-+87724.8%
++88720.2%
 
 ---
 
 ## Fear & Greed Index
 
-### 19
+### 12
 **EXTREME FEAR**
 
 ---
@@ -89,7 +89,7 @@ Hit my goal of a quarter of a bitcoin, feels good
 
 We’re so back! /s
 
-15d ago
+16d ago
 
 ---
 
@@ -97,7 +97,7 @@ We’re so back! /s
 
 Congrats everyone.
 
-15d ago
+16d ago
 
 ---
 
@@ -117,7 +117,7 @@ Trezor confirmed three Safe 5 hardware wallets sold through Southeast Asian rese
 
 **[It's so over guys!!!](https://www.reddit.com/r/Bitcoin/comments/1xwnz3q/its_so_over_guys/)**
 
-15d ago
+16d ago
 
 ---
 
@@ -125,7 +125,7 @@ Trezor confirmed three Safe 5 hardware wallets sold through Southeast Asian rese
 
 62 > 64.5
 
-15d ago
+16d ago
 
 ---
 
@@ -133,13 +133,13 @@ Trezor confirmed three Safe 5 hardware wallets sold through Southeast Asian rese
 
 I really have no words of hope. But I am holding on.
 
-15d ago
+16d ago
 
 ---
 
 **[HODL](https://www.reddit.com/r/Bitcoin/comments/1xwizma/hodl/)**
 
-15d ago
+16d ago
 
 ---
 
@@ -147,7 +147,7 @@ I really have no words of hope. But I am holding on.
 
 What is going on with Bitcoin today?
 
-15d ago
+16d ago
 
 ---
 
@@ -155,77 +155,73 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
-**[Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC](https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc)**
+**[Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows](https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656)**
 
-CoinDesk • 8h ago
-
----
-
-**[Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends - ABC News](https://abcnews.com/Business/wireStory/tiny-caribbean-island-turns-bitcoin-tycoon-save-economy-138516882)**
-
-Leaders on the Caribbean island of Nevis are mulling a $1 billion deal that would allow a private company to develop up to nearly 12% of the country’s territory
-
-ABC News - Breaking News, Latest News and Videos • 1d ago
-
----
-
-**[Trump Media Pays Off Nearly $900 Million In Debt With Bitcoin Financing And Cash Ahead Of Merger](https://www.forbes.com/sites/antoniopequenoiv/2026/11/30/trump-media-pays-off-nearly-900-million-in-debt-with-bitcoin-financing-and-cash-ahead-of-merger/)**
-
-Forbes • 40m ago
-
----
-
-**['Patient buyers' waiting to buy Bitcoin's encryption fear, analyst says](https://finance.yahoo.com/markets/crypto/articles/patient-buyers-waiting-buy-bitcoins-225000441.html)**
-
-As cryptographers refute claims that AI has cracked encryption, buy orders are piling up below the price of Bitcoin.
-
-Yahoo Finance • 43m ago
-
----
-
-**[Bitcoin and gold investors have never seen a year like this](https://finance.yahoo.com/markets/crypto/articles/bitcoin-gold-investors-never-seen-212800571.html)**
-
-Bitcoin is down 32% and gold is down 16% in 2026, and strategist Charlie Bilello says no calendar year has ever ranked the two at the bottom together.
-
-Yahoo Finance • 2h ago
-
----
-
-**[Miami art exhibition hides $10K in Bitcoin inside garbage bags](https://www.axios.com/local/miami/2026/11/30/miami-wynwood-big-steamy-dump-bitcoin-treasure-hunt)**
-
-Axios • 5h ago
-
----
-
-**[Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum](https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079)**
-
-Anthropic should release the research within 24 hours, according to applied cryptographer Nadim Kobeissi, who said it does not involve RSA.
+Analysts attributed macroeconomic conditions and expectations of a December Fed rate hike as core reasons.
 
 The Block • 9h ago
 
 ---
 
-**[SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile](https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile)**
+**[Live updates: Bitcoin bounces after disastrous November](https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november)**
 
-Elon Musk’s SpaceX and Tesla are closing in on an all-stock merger that would rank as the largest corporate tie-up ever.
-
-Decrypt • 4h ago
+CoinDesk • 1h ago
 
 ---
 
-**[Michael Saylor's Strategy buys $71.5M in bitcoin this week](https://finance.yahoo.com/video/michael-saylors-strategy-buys-715m-in-bitcoin-this-week-163135489.html)**
+**[Bitcoin Sheds $350 Billion in Worst Month Since 2022 Crypto Rout](https://www.bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout)**
 
-Scott Melker takes a closer look at Strategy's (MSTR) latest bitcoin (BTC-USD) holdings update.
-
-"The Daily Wolf with Scott Melker" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.
-
-Yahoo Finance • 7h ago
+Bloomberg.com • 17h ago
 
 ---
 
-**[Strategy’s (MSTR) exit from MSCI equity indexes may weigh on bitcoin’s price: Crypto Daily](https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price)**
+**[Tiny Caribbean island turns to Belgian Bitcoin tycoon to help save its economy as citizenship program ends](https://www.pbs.org/newshour/world/tiny-caribbean-island-turns-to-belgian-bitcoin-tycoon-to-help-save-its-economy-as-citizenship-program-ends)**
 
-CoinDesk • 10h ago
+PBS • 18h ago
+
+---
+
+**[Analyst Weighs $0.50 XRP Drop as Coinbase CEO Says Bitcoin Has ‘Probably’ Bottomed](https://finance.yahoo.com/markets/crypto/articles/analyst-weighs-0-50-xrp-133215630.html)**
+
+Ripple released 1 billion XRP from escrow on Dec. 1 as the token traded near $0.95. ChartNerd sees room for a rally toward $1.10–$1.20 if…
+
+Yahoo Finance • 1h ago
+
+---
+
+**[Hut 8 Sparks Rally, Swaps American Bitcoin For $7.2 Bil AI Lease](https://www.investors.com/news/hut-8-ai-data-center-lease-american-bitcoin-deal-miner-ai-stocks-hut/)**
+
+Bitcoin miners rally as Hut 8 announces $7.2 billion AI lease. Strikes deal with American Bitcoin to remove mining rigs.
+
+Investor's Business Daily • 15m ago
+
+---
+
+**[Bitcoin reclaims $61,000 and ZEC jumps 10% after Anthropic's encryption findings](https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical)**
+
+CoinDesk • 4h ago
+
+---
+
+**[Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe](https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe)**
+
+CoinDesk • 17h ago
+
+---
+
+**[Anthropic’s Quantum Research Raises Long-Term Questions, but Today’s Bitcoin Encryption Remains Secure](https://finance.yahoo.com/technology/ai/articles/anthropic-quantum-research-raises-long-031745776.html)**
+
+Anthropic PBC (NASDAQ:ANT) announced new research on Monday outlining an algorithm that could potentially bypass mainstream post-quantum encryption. Fresh Quantum Threat? The key finding was a new algorithm that solves certain math problems underlying post-quantum standards, ML-KEM and ML-DSA, “asymptotically faster” than prior methods. The National Institute of Standards and Technology finalized ML-KEM and ML-DSA in August 2024 as post-quantum cryptography standards to protect data and identity
+
+Yahoo Finance • 11h ago
+
+---
+
+**[Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features](https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures)**
+
+A new signature scheme would allow Bitcoin users to monitor funds without exposing spending keys and receive payments more privately.
+
+Decrypt • 15h ago
 
 ---
 
@@ -235,7 +231,13 @@ CoinDesk • 10h ago
 
 **[Bitcoin Sheds $350B in Worst Month Since 2022 Crypto Rout](https://news.ycombinator.com/item?id=50700509)**
 
-⬆️ 5 • 💬 2 • 8h ago • [bloomberg.com](https://www.bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout)
+⬆️ 5 • 💬 2 • 23h ago • [bloomberg.com](https://www.bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout)
+
+---
+
+**[Bitcoin not delivering: digital asset veteran questions BTC's value](https://news.ycombinator.com/item?id=50702172)**
+
+⬆️ 3 • 💬 0 • 21h ago • [coindesk.com](https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value)
 
 ---
 
@@ -247,9 +249,11 @@ The all-in cost of buying $1,000 of Bitcoin in 58 countries: exchange fee, sprea
 
 ---
 
-**[Bitcoin not delivering: digital asset veteran questions BTC's value](https://news.ycombinator.com/item?id=50702172)**
+**[Bitcoin Machine Code v0.4.0 – Experimental ASM/C Bitcoin node, daily fuzzing](https://news.ycombinator.com/item?id=50711612)**
 
-⬆️ 2 • 💬 0 • 6h ago • [coindesk.com](https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value)
+v0.4.0 (Core v32.1 parity): HTTP/1.1 keep-alive RPC (14-15k RPS, max <=17ms), live libbitcoinkernel.so verified, default compact undo v2 (17.83% saved), BMCWENC2 AEAD wallet, bit-identical reproducible builds, 491/491 gated tests, 916.93B+ fuzz execs (0 crashes), native Rust bmc-gui.
+
+⬆️ 2 • 💬 0 • 7h ago • [Bitcoin Machine Code (bmc)](https://bobclawblaw.github.io/bitcoinmachinecode/)
 
 ---
 
@@ -279,7 +283,7 @@ Zero-dependency Bitcoin L1 Runestone verifier (<10 MB pruned state) & Stage 1 BI
 
 In November, an attacker rerouted internet traffic to redirect bitcoin miners on unencrypted Stratum V1 connections to an imposter pool. The attack didn’t breach Braiins Pool or the miners’ infrastructure. It didn’t need to. Here is the data, what it means for mining, and how to secure your miners today.
 
-⬆️ 1 • 💬 0 • 4d ago • [braiins.com](https://braiins.com/blog/bitcoin-hashrate-hijacking-unencrypted-stratum-v1)
+⬆️ 1 • 💬 0 • 5d ago • [braiins.com](https://braiins.com/blog/bitcoin-hashrate-hijacking-unencrypted-stratum-v1)
 
 ---
 
@@ -287,21 +291,13 @@ In November, an attacker rerouted internet traffic to redirect bitcoin miners on
 
 Track spot prices, compare metal ratios, explore historical charts and follow market news at GoldPrice.Cafe.
 
-⬆️ 1 • 💬 1 • 10h ago • [GoldPrice.Cafe](https://goldprice.cafe/)
+⬆️ 1 • 💬 1 • 1d ago • [GoldPrice.Cafe](https://goldprice.cafe/)
 
 ---
 
-**[Roku RSG 2.0 SDK: What TypeScript on Roku Means for Your App](https://news.ycombinator.com/item?id=50702820)**
+**[Free pilot: BitSong AI, a music generator studio built on an open-weight model](https://news.ycombinator.com/item?id=50713441)**
 
-⬆️ 2 • 💬 0 • 6h ago • [bitmovin.com](https://bitmovin.com/blog/roku-rsg-2-0-typescript/)
-
----
-
-**[AI's favourite example wallet has $975M of crypto in it](https://news.ycombinator.com/item?id=50706811)**
-
-Ask an AI for an example Ethereum address and you might get Bitfinex's cold wallet. Claude's 4.5 models garble it, and the broken copies are spreading.
-
-⬆️ 1 • 💬 0 • 1h ago • [Peng.ly Blog](https://blog.peng.ly/example-wallet-is-bitfinex/)
+⬆️ 7 • 💬 4 • 3h ago
 
 ---
 
@@ -309,13 +305,33 @@ Ask an AI for an example Ethereum address and you might get Bitfinex's cold wall
 
 ## YouTube Videos: "bitcoin"
 
-**[Bitcoin&#39;s Worst Month Since 2022: Is This the Bottom?](https://www.youtube.com/watch?v=coDR48NLmzA)**
+**[Bitcoin Holds $60K After Horrible News.  My Plan.](https://www.youtube.com/watch?v=9OkkN66D8xM)**
 
-World Liberty Financial sold about $20 million of ether at a loss over the weekend to add collateral to a loan it took out in April, ...
+Welcome back to the channel! ✔️ https://fortisx.fi/kol/aaron ✔️ Deposit from $100: Get a 5% bonus ➡️ Ledn Bitcoin Loans: ...
 
-📺 Yahoo Finance
+📺 Aaron Bennett
 
-👁️ 24K • 👍 440 • 💬 166 • ⏱️ 14:53 • 5h ago
+👁️ 8K • 👍 360 • 💬 72 • ⏱️ 14:49 • 5h ago
+
+---
+
+**[Why Bitcoin Just Had Its Worst Month Since 2022 (And What Happens Next)](https://www.youtube.com/watch?v=cbIcsRvgVhU)**
+
+In this solo episode, Anthony Pompliano breaks down the five reasons bitcoin fell 23% in its worst month since 2022: $5.8 billion ...
+
+📺 Anthony Pompliano
+
+👁️ 73K • 👍 1K • 💬 114 • ⏱️ 17:55 • 16h ago
+
+---
+
+**[Bitcoin Is Nearing a Bottom — Here’s What I’m Buying | Ran Neuner](https://www.youtube.com/watch?v=Pbre8hEFClg)**
+
+In this exclusive interview at Solana Breakpoint in London, Crypto Banter founder Ran Neuner explains why he believes Bitcoin is ...
+
+📺 Cointelegraph
+
+👁️ 783 • 👍 52 • 💬 30 • ⏱️ 6:24 • 2h ago
 
 ---
 
@@ -325,87 +341,67 @@ Bitcoin is closing out its worst month in more than four years, and a token back
 
 📺 Natalie Brunell
 
-👁️ 21K • 👍 504 • 💬 64 • ⏱️ 9:15 • 5h ago
+👁️ 48K • 👍 817 • 💬 128 • ⏱️ 9:15 • 21h ago
 
 ---
 
-**[Bitcoin Breakout After Low Sweep Could Be Near](https://www.youtube.com/watch?v=o0Es2X9hS8o)**
+**[Bitcoin&#39;s Worst Month Since 2022: Is This the Bottom?](https://www.youtube.com/watch?v=coDR48NLmzA)**
 
-AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/ Clashpad.Fun - *Launch a Token. Reward the ...
+World Liberty Financial sold about $20 million of ether at a loss over the weekend to add collateral to a loan it took out in April, ...
 
-📺 CryptosRUs
+📺 Yahoo Finance
 
-👁️ 20K • 👍 646 • 💬 91 • ⏱️ 42:56 • 8h ago
-
----
-
-**[The Dreaded Bitcoin Crash To $50k - Is It Happening Right Now?](https://www.youtube.com/watch?v=GD8hucKjtx4)**
-
-Will the onslaught of ETF outflows cease? Sign up for Market Cipher & Level Up Your Trading!
-
-📺 Crypto Jebb
-
-👁️ 3K • 👍 115 • 💬 27 • ⏱️ 8:05 • 4h ago
+👁️ 45K • 👍 621 • 💬 192 • ⏱️ 14:53 • 20h ago
 
 ---
 
-**[Most People Aren&#39;t Ready for What Crypto Does Next.](https://www.youtube.com/watch?v=sL2Wnb6rBNE)**
+**[The AI &quot;Bitcoin Killer&quot; Paper Just Leaked: Who Wants You To Sell?](https://www.youtube.com/watch?v=5TWM5B8mwfw)**
 
-Unlock $14550 as a new user on Bitbase (sign-up & trading bonuses): ...
-
-📺 Altcoin Daily
-
-👁️ 71K • 👍 2K • 💬 167 • ⏱️ 11:20 • 1d ago
-
----
-
-**[Banks in Danger of Collapse? 📉 Global Crisis vs Bitcoin](https://www.youtube.com/watch?v=qUgf0NSuYXQ)**
-
-Federal regulators shut Indiana's United Fidelity Bank in the biggest U.S. bank failure since 2024, with First Citizens taking over its ...
-
-📺 Paul Barron Network
-
-👁️ 46K • 👍 1K • 💬 55 • ⏱️ 21:54 • 4h ago
-
----
-
-**[Did AI Break Bitcoin? The Longest Bear Market Ever Just Got Worse! ](https://www.youtube.com/watch?v=HzoTGhnX-og)**
-
-Even the most convicted Bitcoiners are questioning everything as bear market exhaustion sets in. Opti, Hurley, and Rustin get ...
+Can AI hack Bitcoin? Elon Musk amplified the rumor, Chamath Palihapitiya asked if Bitcoin could go to zero, and then the title of ...
 
 📺 Simply Bitcoin
 
-👁️ 35K • 👍 1K • 💬 201 • ⏱️ 53:11 • 1d ago
+👁️ 56K • 👍 2K • 💬 282 • ⏱️ 16:08 • 16h ago
 
 ---
 
-**[Who Just Bought $7 Billion in Bitcoin](https://www.youtube.com/watch?v=xudKVRjiihE)**
+**[BlackRock&#39;s head of digital assets discusses 2027 outlook for crypto](https://www.youtube.com/watch?v=VVEdHsacFdY)**
 
-In this update from The News Block, Natalie Brunell breaks down why major accounts holding 1000 to 10000 Bitcoin actually ...
+Robert Mitchnick, BlackRock's head of digital assets, joins CNBC's Dominic Chu on 'Halftime Report' to discuss catalysts that can ...
 
-📺 Natalie Brunell
+📺 CNBC Television
 
-👁️ 14K • 👍 334 • 💬 23 • ⏱️ 1:35 • 5h ago
-
----
-
-**[3-Min Recap: Divergence Setting Up on Bitcoin — Bull Trap or Bottom? 🔥⚠️#shorts](https://www.youtube.com/watch?v=cYI_n-JhOos)**
-
-BLACK FRIDAY SPECIAL STOP MISSING BIG TRADES BUY & SELL ALERTS TO YOUR PHONE Get the deal: ...
-
-📺 Crypto Crew University
-
-👁️ 12K • 👍 467 • 💬 14 • ⏱️ 2:58 • 6h ago
+👁️ 48K • 👍 235 • 💬 121 • ⏱️ 3:01 • 20h ago
 
 ---
 
-**[Bitcoin Price Chart Wyckoff Spring Sets Stage for Reversal Like Recent Past Bottoms and Tops](https://www.youtube.com/watch?v=OYUc_HM7vpM)**
+**[I May Have Been Wrong About AI And Bitcoin](https://www.youtube.com/watch?v=eRG_fqFk2k8)**
 
-Blockchain Backer Newsletter - https://blockchainbacker.substack.com Blockchain Backer's Technical Analysis Toolkit for Crypto ...
+Is AI really a threat to Bitcoin and crypto? I break down the Anthropic rumors, why cryptographers are pushing back on the panic, ...
 
-📺 Blockchain Backer
+📺 EllioTrades
 
-👁️ 28K • 👍 2K • 💬 1 • ⏱️ 25:23 • 8h ago
+👁️ 20K • 👍 496 • 💬 39 • ⏱️ 14:04 • 16h ago
+
+---
+
+**[Bitcoin Rally Imminent (With Proof...)](https://www.youtube.com/watch?v=RCsIiwXeouA)**
+
+I think the move we've been waiting for is very close, and the Jensen Huang hearing could be the catalyst. I show the ...
+
+📺 100XClub
+
+👁️ 5K • 👍 455 • 💬 92 • ⏱️ 8:17 • 5h ago
+
+---
+
+**[GOLD Trading LIVE: BTC Live Trading Bitcoin Analysis | 1 DEC #crypto #btc](https://www.youtube.com/watch?v=cJec12Q2N28)**
+
+Telegram- https://t.me/+WkClHbjMOBMwMmI9 ✓BEST CFD BROKER(FOREX+CRYPTO) -PRIMEXBT- ...
+
+📺 Trade For Profit
+
+👁️ 5K • 👍 637 • 1h ago
 
 ---
 

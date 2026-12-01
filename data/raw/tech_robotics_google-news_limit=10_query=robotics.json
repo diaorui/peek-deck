@@ -5,6 +5,16 @@
   "search_query": "robotics",
   "articles": [
     {
+      "headline": "China restricts exports of humanoid robots \u2014 and underlying tech",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93b05sRm4tSjM1TFpkZUVJTThESnNya1NDSEF1VFZjTmhoVmdFS0NydllSSWVkWG9Nc2lfSmNMR2tTRjVPQzVrUXI1LTBreTBRaUx1YXU0MzRhSkljSUVLRktmZjZVN2tET2M1eTV5b3R5SlBjWEJyN3U2MGNPZ9IBgwFBVV95cUxOVUxpdmN4MGxvVmJXUWVMMlBBNlgtVmZaR21VUUNLTHZERE9wWnUwbktqdE5VOF9nNzRkdTdxZ3JxVC1jTXFYaTlzTzNqdUdrNWNMTE1ZcDY5SVRZRGpDM3hwX2ZrOUlfVENKSHJMekZ3WVlkU1lGMHlpVF9IN3dTS08xWQ?oc=5",
+      "pub_date": 1796093760.0,
+      "article_url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108561170-1796089847099-gettyimages-2294914356-AFP_C8D49U8.jpeg?v=1796089895&w=1920&h=1080",
+      "description": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas."
+    },
+    {
       "headline": "China\u2019s new export rules may block US access to robotics hardware",
       "source": "Ars Technica",
       "source_url": "https://arstechnica.com",
@@ -15,34 +25,34 @@
       "description": "US companies like Tesla still depend heavily on China\u2019s robotics supply chain."
     },
     {
-      "headline": "China imposes export controls on certain robots and related technology",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVZIREpLQmpWOXkyU2cyTUhIUVZYOFFVNDQ3a09XaVp3V1ZRUUNtX2dEZFRESHVKVXFhXzNMX3MwZ2hLX2R3Y2ZUQWt3SjBlOWlDS3draTVKV2k1Q0hQVGJrOWtadGJRSW9xT0F3NlZjVFNlcWpZYXplRy1HZ0tXX2hlNjJiNElWdkI2RlNFRHFIS0F6NjYwcDBpeHlRZ3B5TFhDUVBR?oc=5",
-      "pub_date": 1796044544.0,
-      "article_url": "https://www.reuters.com/world/china-impose-export-controls-some-legged-robots-related-items-2026-11-30/",
-      "image": null,
-      "description": null
-    },
-    {
       "headline": "China Curbs Some Humanoid Robot Exports Over Security Concerns",
       "source": "Bloomberg.com",
       "source_url": "https://www.bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeXo5QTQ4S0JJcnNaTW9kZV9oTzkxajZMVFpRWkN5ZWxRZVZBRnl4cGZyaVkycXJIbEVvbXFmVHJhNzZya3dRbUlNVVZmUzZLNXVEcmxnNFVVbjdFSG5VT3hvaWk4bGExaWR2R19ZVGFoQ09hR01rMWpMUmMxSUxJMnhGWU5hNnY2MGxfbHpBam9QQ2lrTXBEU0lZcUtuVmhxWXJQMEhQS2kyMkNYaGNReHYzMA?oc=5",
-      "pub_date": 1796043985.0,
+      "pub_date": 1796094480.0,
       "article_url": "https://www.bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns",
       "image": null,
       "description": null
     },
     {
-      "headline": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORHh2X1Q0cG9MMW91ZHVKRHhIWFV2VGFJYXlnUGVZZGNTSWJJSk8zSXlvdzI3N0JYcTRFOWFENUwtSGpFQk5hZEtsLUd4dWVJZkNxVVU2YjR0c25idXN0S1lwcnJFdmdES1Zzc3h3ajdJRU1KbzdRY1hmOTM2amJxSEVXeTNUbHZ3b2Y4TXZuSEljcnQyR0VMNWpmSDlWWEQ1SU1ReG43ZXZHcWgzd1RFTk11aTctODEyY0RVRS1BZXRwSHl4cEE?oc=5",
-      "pub_date": 1796004420.0,
-      "article_url": null,
+      "headline": "\u2018A lot of red tape\u2019: why China\u2019s new robotics export controls will hurt US tech",
+      "source": "South China Morning Post",
+      "source_url": "https://www.scmp.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUUxTM2dmOC1YLWp1TU5FdlI5VV9EOFJReU1GSWt5T2tEZkFtRkNYZGUydm9DN3ZkLUxVczlpQVoybC1td3pOaFZnUmtXT3dNYVM2VnhMUjlFZFVwZnVQOFFaTHpDYWNSREZmeHNXNkk3U28zNE8wRm5aUTVxcnpHcTViZzk1V1V5X0Y5RXB0N21KMWp1NHpobHh0clJLbXdCQjdPTldpTGYwcVNXSUtGRDFyNWlPd1lwdU1CeWVwVXlxQdIBwgFBVV95cUxQY0hja2VMdGwtT002WVNHSm9oa0YzSW9panZVbS1PREZ0eTZsWGVTVUxDQ3BQdllsbFJZRmRWa0dQWEhiNTlWdC0xNHFpQVRzVnEzMFVhNjA2ZUxaR240U3p6WlowWEdaQlpnWGEyR1l2a21STl9VSlktckNIT3ZpRzRrN2w0V0h4TUc4b3hDQXlsQTlTTTdEZFJvaGlqS3h6WHZDSGJrcmV2cjNzQ1h2RkN0djE2QXB1S0JQcE1HNHZOQQ?oc=5",
+      "pub_date": 1796133618.0,
+      "article_url": "https://www.scmp.com/tech/tech-war/article/3376470/chinas-new-robotics-export-controls-will-harm-us-innovation-analysts-warn",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "What to know as China tightens export controls on advanced robots, citing national security",
+      "source": "Newsday",
+      "source_url": "https://www.newsday.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1eGt5amJKMUJQN0Rocy1HQ0JfVXRMMmFkUTdDNEZ6YmVBYUxGamJSYzduSU8wS3VDU2VFbDVGVF81Qmc5bWY4NUxUYjE5dEU2XzJ4ekRrbl9za09sOTktdnBEdkFvWEZMOGQtdEJZR3hBeTZuVWhCcnhpTQ?oc=5",
+      "pub_date": 1796128706.0,
+      "article_url": "https://www.newsday.com/business/china-robots-military-us-export-t26509",
+      "image": "https://cdn.newsday.com/ace/c:NGU0M2I2MGMtN2M0MS00:MjA4MzdhYWItMjFkZC00/landscape/1280",
+      "description": "China has introduced new export controls for advanced robots with potential military uses, including four-legged robot dogs."
     },
     {
       "headline": "Chemistry raises $500 million second fund to back physical AI, robotics, and drug discovery",
@@ -65,46 +75,36 @@
       "description": "Situational Awareness' leaked memo reveals its Physical Intelligence investment and search for robotics supply chain opportunities."
     },
     {
-      "headline": "Mondo Robotics Beni Review: The Accident-Prone, Posterior-Filming Robot Sidekick",
-      "source": "PetaPixel",
-      "source_url": "https://petapixel.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdGlFR18zVGVDM0ZreFh5LUVQanZXTXdfMWR2OU9UUEgzQU9xTWpKT2d2RzBSd0hFSTYtd0t3U0JUSDVtcVB1eF9DcU5ZamUzbWdlbjBrSUV1QzJiR0dmSWVUbW5iV3FxYlNnRUhEcGszVFhFMWY0Y09VRF9WREM1dHd6bkVDdTFfMGliTU8zOENtcG1NbnNRYmxxd1h6STlweVVncFJqN1Y1NHhiOGhXSzdKRE01SzlLNHp2a1R5Y1c?oc=5",
-      "pub_date": 1796050807.0,
-      "article_url": "https://petapixel.com/2026/11/30/mondo-robotics-beni-review-do-you-need-an-accident-prone-posterior-filming-robot-sidekick/",
-      "image": "https://petapixel.com/assets/uploads/2026/11/Mondo-Robotics-Beni-Review.jpg",
-      "description": "The Mondo Robotics Beni is an adorable two-wheeled robot camera with novel low-angle tracking, but unfinished software and poor obstacle avoidance hold it back from achieving greatness."
+      "headline": "Cygnus XL Cargo Craft Approaching Station for Robotic Capture",
+      "source": "NASA (.gov)",
+      "source_url": "https://www.nasa.gov",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcjFzT2M1VjdETldkdURXYk5LUldJTFUyUVFKWGVCYzJpTS1lNm9JdExsTG1rY2xOaWI3aUZxQkxsbjZyMWQxbFBVUTg3R0pueVFRbnRDQnlvVHlJVTBHUjVXTDM1WUltTi12bzFRNWZDVkRjNjBSRGVzSE9aN3VZQWx0V0ZobkpSVnBybTM1WDRkVmxPZXRZZ2tSNksydTBmOU9KUElBVk5Bc0dYMU9LekJtTkoxdw?oc=5",
+      "pub_date": 1796105650.0,
+      "article_url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-approaching-station-for-robotic-capture-2/",
+      "image": "https://images-assets.nasa.gov/image/iss074e0459132/iss074e0459132~large.jpg",
+      "description": "At approximately 2:35 a.m. EST, NASA astronauts Jessica Watkins and Luke Delaney will capture the Cygnus XL spacecraft using the International Space Station's Canadarm2 robotic arm."
     },
     {
-      "headline": "Nanoscale \u2018Robots\u2019 Deliver Lifesaving Treatments to the Brain \u2013Then Biodegrade Afterward",
-      "source": "Good News Network",
-      "source_url": "https://www.goodnewsnetwork.org",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbjFpNlJQWkF1N3NIaTFFX3dEZERCOVkyb2JqSG5keW1rdDJ4VDNGZktGaUFQSk0yTUhEWmdYdDUwazJFcUhKUnVhY1ZndWZYOVU0TDBlcVhiRDRURUdLclA4UHJjLWJEaUZNMDA4WWZYa1M5Q3RiSWkxb1M0SXBYNGVZbk5DbHl6ZVF2MUpVS3pjQQ?oc=5",
-      "pub_date": 1795883411.0,
-      "article_url": "https://www.goodnewsnetwork.org/nanoscale-robots-deliver-lifesaving-treatments-to-brain/",
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/tiny-robot-for-brain-medicine-by-Wei-Gao-lab-Caltech-SWNS.jpeg",
-      "description": "Tiny \u201crobots\u201d that can deliver lifesaving treatments to the brain have been developed by CalTech scientists."
-    },
-    {
-      "headline": "Ground-based robotic systems may take on more infantry roles, military says",
-      "source": "Ukrinform",
-      "source_url": "https://www.ukrinform.net",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVDREN0szWU1XeFVrV0h0LVRQZFgxUW9NYmVmWlJKSHhjNnh5YWJfRGFsZmJGcEh2N0NwSXhFUW5GWUlaQndwNy1LVkZaZUtVMXFJWVZFWU1ya2FiWmZGZWtIOF83SU1jR3h0Z0tqRW1tbVVwdGtXdTVUb3ZaZ3Zidk5nUy1vT2U5YjJMLWxLZG9zUllKdHFuLXFNQUFEeFBiMEdtMnNseXVyVmJvOFFnM1ZvQkY1N3hkbGNSdXc5N1_SAcYBQVVfeXFMT1FVZ1ZpbWlUNDBmMDg3NDJneDBkenE5aVh1S0VXY2RBcjVzTGlsMmFRQW02ZjFiZkNzNHcwRFF3b0x4aFRnY0stWVh6WnBlYlhmNkE1endBY3pzVVVaV0tmRU9OSGpIMlN3Q2JXZU05bjE3NzN1TmlEdHZBVjVveXhmaXlqdW1Bb1FsZlhGa3VZQVdCaHBtWmVwMmpJZENsdzdseWJqajRHQnJnUzVvMHp1eTNreV9pYVp1MVYzSEMxUDVfVVZR?oc=5",
-      "pub_date": 1795991700.0,
-      "article_url": "https://www.ukrinform.net/rubric-ato/4189681-groundbased-robotic-systems-may-take-on-more-infantry-roles-military-says.html",
-      "image": "https://static.ukrinform.com/photos/2026_05/thumb_files/630_360_1778251459-201.jpg",
-      "description": "Ground-based robotic systems can carry out a wide range of tasks, including defensive, offensive, engineering, demining and mining operations, thereby helping to reduce casualties amongst Ukrainian troops. \u2014 Ukrinform."
-    },
-    {
-      "headline": "Serve Robotics Shares Rise After Company Furthers Autonomous Vehicle Connectivity for Nvidia Drive",
-      "source": "marketscreener.com",
-      "source_url": "https://www.marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTUprc3YxdlBfSTcwX2JQVExMajF0a1VZVFpwdUNtcmNaQXRNak90eDByWWxCbDkwTjBWeFdfQk1MeGNCeG8tUldtS2xsX1RtTFE2VWpWU09HbDNlbUhxNFI3b1VwYlYtdWFsdENxakhraDh3dEQ0c1VaNVFBMl95MUt2RDdzZ2RwZnBqdTlGb2o0ellZYzhvRmZIZkM0bHdqQWZaYkx1cVRYcVJSc28ySEtzcXJocW44NmpJN1k3M2FWX1JsMXRBb2tPV3l3bUNVaVU0QV9VZVJsTEMwejJ3b044aDhGdw?oc=5",
-      "pub_date": 1796045714.0,
-      "article_url": "https://www.marketscreener.com/news/serve-robotics-shares-rise-after-company-furthers-autonomous-vehicle-connectivity-for-nvidia-drive-ce7851dedf8cfe25",
+      "headline": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORHh2X1Q0cG9MMW91ZHVKRHhIWFV2VGFJYXlnUGVZZGNTSWJJSk8zSXlvdzI3N0JYcTRFOWFENUwtSGpFQk5hZEtsLUd4dWVJZkNxVVU2YjR0c25idXN0S1lwcnJFdmdES1Zzc3h3ajdJRU1KbzdRY1hmOTM2amJxSEVXeTNUbHZ3b2Y4TXZuSEljcnQyR0VMNWpmSDlWWEQ1SU1ReG43ZXZHcWgzd1RFTk11aTctODEyY0RVRS1BZXRwSHl4cEE?oc=5",
+      "pub_date": 1796004420.0,
+      "article_url": "https://www.reuters.com/markets/emerging/vietnam-china-jv-launches-automobile-factory-starts-building-chip-robotics-2026-11-30/",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research",
+      "source": "NVIDIA Newsroom",
+      "source_url": "https://nvidianews.nvidia.com",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb182Z3ZoSTk5WnFWeGc3ak9hT2NDaHhiRm9hUXhaNTZTOTB5Y0JYZ3hha2cwOXN4NTkxSXNXc1JZUGVVT1VCR0pzczBOT1hhdGd2ZHhNQVNodTl5a2JpVjZkSWVwTlAybG90NWdBRURxeEUycjNLQkE5UzlKTUxOcWZsT1FMa1ZuMVUzQUpNQ2hfZ3lXV0laOG1mZkVTbjJ2d2xxUFdSbm1DamdWeHpPSmZndXBTMFlzUVF2dUtWM1g0XzJYbjc4R0NsSDJhMXBWdHB3MG1RM1FRUQ?oc=5",
+      "pub_date": 1796119665.0,
+      "article_url": "https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research",
+      "image": "https://iprsoftwaremedia.com/219/files/202612/262fd466b8485e1baa8eeeba2a42a8ff/6b0e5f743d6332d4ffd60cd8_nvidia-infra-across-industries/nvidia-infra-across-industries_ad979ad6-2f5d-42c7-8069-42a7a0628261-prv.jpg?v=ad979ad6-2f5d-42c7-8069-42a7a0628261",
+      "description": "NVIDIA today announced its platforms and software are expanding U.S. productivity and research, driving advances in energy management, robotics, wireless sensing, fusion research, healthcare and quantum computing."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-11-30T23:33:12.386741+00:00"
+  "fetched_at": "2026-12-01T14:41:18.070950+00:00"
 }
