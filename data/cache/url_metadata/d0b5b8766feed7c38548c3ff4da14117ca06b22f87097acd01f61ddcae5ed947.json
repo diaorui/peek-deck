@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-01T14:40:47.861412+00:00",
+  "data": {
+    "url": "https://bobclawblaw.github.io/bitcoinmachinecode/",
+    "title": "Bitcoin Machine Code (bmc) - Full Validating Bitcoin Node in Assembly & C",
+    "description": "v0.4.0 (Core v32.1 parity): HTTP/1.1 keep-alive RPC (14-15k RPS, max <=17ms), live libbitcoinkernel.so verified, default compact undo v2 (17.83% saved), BMCWENC2 AEAD wallet, bit-identical reproducible builds, 491/491 gated tests, 916.93B+ fuzz execs (0 crashes), native Rust bmc-gui.",
+    "image": "https://bobclawblaw.github.io/bitcoinmachinecode/assets/social-card.png",
+    "favicon": "https://bobclawblaw.github.io/bitcoinmachinecode/assets/favicon.svg",
+    "site_name": "Bitcoin Machine Code (bmc)",
+    "author": null,
+    "keywords": null
+  }
+}

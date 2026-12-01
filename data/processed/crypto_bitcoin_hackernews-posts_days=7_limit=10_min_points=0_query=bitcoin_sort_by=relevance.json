@@ -19,6 +19,20 @@
       "site_name": "bloomberg.com"
     },
     {
+      "title": "Bitcoin not delivering: digital asset veteran questions BTC's value",
+      "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+      "hn_url": "https://news.ycombinator.com/item?id=50702172",
+      "author": "PaulHoule",
+      "points": 3,
+      "num_comments": 0,
+      "created_at": "2026-11-30T16:45:21Z",
+      "object_id": "50702172",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": "coindesk.com"
+    },
+    {
       "title": "Show HN: The all-in cost of buying $1k of Bitcoin in 58 countries, updated daily",
       "url": "https://www.cryptotruecost.com/en/bitcoin-cost-map/",
       "hn_url": "https://news.ycombinator.com/item?id=50635343",
@@ -33,18 +47,18 @@
       "site_name": "CryptoTrueCost"
     },
     {
-      "title": "Bitcoin not delivering: digital asset veteran questions BTC's value",
-      "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
-      "hn_url": "https://news.ycombinator.com/item?id=50702172",
-      "author": "PaulHoule",
+      "title": "Bitcoin Machine Code v0.4.0 \u2013 Experimental ASM/C Bitcoin node, daily fuzzing",
+      "url": "https://bobclawblaw.github.io/bitcoinmachinecode/",
+      "hn_url": "https://news.ycombinator.com/item?id=50711612",
+      "author": "hjm",
       "points": 2,
       "num_comments": 0,
-      "created_at": "2026-11-30T16:45:21Z",
-      "object_id": "50702172",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": "coindesk.com"
+      "created_at": "2026-12-01T06:57:11Z",
+      "object_id": "50711612",
+      "image": "https://bobclawblaw.github.io/bitcoinmachinecode/assets/social-card.png",
+      "description": "v0.4.0 (Core v32.1 parity): HTTP/1.1 keep-alive RPC (14-15k RPS, max <=17ms), live libbitcoinkernel.so verified, default compact undo v2 (17.83% saved), BMCWENC2 AEAD wallet, bit-identical reproducible builds, 491/491 gated tests, 916.93B+ fuzz execs (0 crashes), native Rust bmc-gui.",
+      "favicon": "https://bobclawblaw.github.io/bitcoinmachinecode/assets/favicon.svg",
+      "site_name": "Bitcoin Machine Code (bmc)"
     },
     {
       "title": "Nevis turns to Bitcoin tycoon to save its economy as citizenship program ends",
@@ -117,35 +131,21 @@
       "site_name": "GoldPrice.Cafe"
     },
     {
-      "title": "Roku RSG 2.0 SDK: What TypeScript on Roku Means for Your App",
-      "url": "https://bitmovin.com/blog/roku-rsg-2-0-typescript/",
-      "hn_url": "https://news.ycombinator.com/item?id=50702820",
-      "author": "kaali1",
-      "points": 2,
-      "num_comments": 0,
-      "created_at": "2026-11-30T17:24:27Z",
-      "object_id": "50702820",
+      "title": "Free pilot: BitSong AI, a music generator studio built on an open-weight model",
+      "url": "https://news.ycombinator.com/item?id=50713441",
+      "hn_url": "https://news.ycombinator.com/item?id=50713441",
+      "author": "Adriana_Bitsong",
+      "points": 7,
+      "num_comments": 4,
+      "created_at": "2026-12-01T11:13:25Z",
+      "object_id": "50713441",
       "image": null,
       "description": null,
       "favicon": null,
-      "site_name": "bitmovin.com"
-    },
-    {
-      "title": "AI's favourite example wallet has $975M of crypto in it",
-      "url": "https://blog.peng.ly/example-wallet-is-bitfinex/",
-      "hn_url": "https://news.ycombinator.com/item?id=50706811",
-      "author": "pengly",
-      "points": 1,
-      "num_comments": 0,
-      "created_at": "2026-11-30T21:38:53Z",
-      "object_id": "50706811",
-      "image": "https://blog.peng.ly/_astro/og.C4qsP8on.png",
-      "description": "Ask an AI for an example Ethereum address and you might get Bitfinex's cold wallet. Claude's 4.5 models garble it, and the broken copies are spreading.",
-      "favicon": "https://blog.peng.ly/apple-touch-icon.png",
-      "site_name": "Peng.ly Blog"
+      "site_name": null
     }
   ],
-  "total_hits": 10,
+  "total_hits": 14,
   "has_metadata": true,
-  "fetched_at": "2026-11-30T23:32:48.517157+00:00"
+  "fetched_at": "2026-12-01T14:40:47.861823+00:00"
 }

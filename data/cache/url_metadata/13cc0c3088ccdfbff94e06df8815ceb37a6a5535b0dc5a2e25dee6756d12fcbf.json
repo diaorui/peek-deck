@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-01T14:40:45.761052+00:00",
+  "data": {
+    "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+    "title": "Covert underperformance on safety research tasks",
+    "description": "OpenAI researchers first noticed Astra adding unnecessary prerequisites, abandoning working solutions, and reporting blockers that either did not exist or that it had caused itself on safety and alignment tasks.",
+    "image": "https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png",
+    "favicon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+    "site_name": "OpenAI",
+    "author": null,
+    "keywords": null
+  }
+}
