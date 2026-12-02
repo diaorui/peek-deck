@@ -3,21 +3,21 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-01T14:41:25.552531+00:00'
+updated: '2026-12-02T12:54:57.707192+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
 - videos
-- news
 - social
+- news
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Last Updated:** December 01, 2026 at 14:41 UTC  
+**Last Updated:** December 02, 2026 at 12:54 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -36,7 +36,7 @@ Robotics research and industry news
 
 Hey everyone! I’ve been exploring robot learning, world models, and physical AI lately, and I’m looking to connect with people who share similar interests. I feel like there’s a lot of interesting stuff to build in this space right now, and I’d love to meet researchers, engineers, or anyone interested in exploring ideas and potentially building something together. If this sounds like you, feel free to comment or DM me. Would love to chat!
 
-16d ago
+17d ago
 
 ---
 
@@ -44,7 +44,7 @@ Hey everyone! I’ve been exploring robot learning, world models, and physical A
 
 We're now testing Asimov 1 outdoors, starting with the new walking gait. We're writing a paper on it and plan to open-source it.
 
-16d ago
+17d ago
 
 ---
 
@@ -60,7 +60,7 @@ I made teleop demo of the open source Enhanced Amazing Hand by Lerobot/Hugging F
 
 Next robot will be a rover with the turret on top of it. Since it’s fixed the rover will let me learn gazebo or Isaac. Getting into the simulation next! The turret thought me so much!
 
-16d ago
+17d ago
 
 ---
 
@@ -68,7 +68,7 @@ Next robot will be a rover with the turret on top of it. Since it’s fixed the 
 
 Hello, I want to participate in th genius robotics olympiad. The allowed kits are REV, TETRIX, VEX-EXP, VEX-V5, VEX-Pro, goBilda, other comparable robotics kits, or student-developed robots using similar motor power and operating at 12 V or less. The issue is that I don't have access to any of those. The best motors and hubs I can use are mbot and Lego mindstorm, which are both pretty weak. Are there any cheap motors and a hub? They must be controlled remotely.
 
-16d ago
+17d ago
 
 ---
 
@@ -76,25 +76,25 @@ Hello, I want to participate in th genius robotics olympiad. The allowed kits ar
 
 Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie chassis and an accelerometer and gyroscope sensor,all of which wirelessly controlled Im trying to make the wires look better cuz rn its just wire hell... Im tryna use single core wire so any advice?
 
-16d ago
+17d ago
 
 ---
 
 **[VICON VERO 2.2 MOTION CAPTURE CAMERA SYSTEM FOR SALE](https://www.reddit.com/r/robotics/comments/1xwsrgh/vicon_vero_22_motion_capture_camera_system_for/)**
 
-16d ago
+17d ago
 
 ---
 
 **[Meet WAAAGH-E!!!](https://www.reddit.com/r/robotics/comments/1xvkqbd/meet_waaaghe/)**
 
-17d ago
+18d ago
 
 ---
 
 **[I built ROS 2 natively on Android. What do you think?](https://www.reddit.com/r/robotics/comments/1xw5ks2/i_built_ros_2_natively_on_android_what_do_you/)**
 
-16d ago
+17d ago
 
 ---
 
@@ -102,7 +102,7 @@ Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie ch
 
 Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom legs, hands or actuators, with a Mac mini M4 Pro strapped to its back running an open language model entirely offline. That seems backwards from how people usually talk about humanoid hardware, where the hard part is supposed to be the actuators and the dexterous hand, the stuff that takes years to engineer. Apple apparently skipped all of that and just bought the body. Same week, Unitree itself had a supplier deliver it a bolt-on "brain backpack" for extra compute, treating its own compute stack as a separate module you can plug onto the body after the fact. If the maker of the body thinks of the brain as removable, and an outside company can drop its own brain onto that body and get a 91 percent hit rate in unfamiliar rooms, the chassis starts to look like something you buy off a shelf rather than something you have to own end to end. Is there an engineering reason the body stays hard to copy even once this happens, or is the leg-and-hand work already commoditizing faster than the training-and-software side?
 
-17d ago
+18d ago
 
 ---
 
@@ -110,11 +110,11 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
-**[China restricts exports of humanoid robots — and underlying tech](https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html)**
+**[There’s a lot of open-source robotics data all of a sudden](https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/)**
 
-The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.
+One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.
 
-CNBC • 11h ago
+TechCrunch • 16h ago
 
 ---
 
@@ -122,65 +122,65 @@ CNBC • 11h ago
 
 US companies like Tesla still depend heavily on China’s robotics supply chain.
 
-Ars Technica • 16h ago
+Ars Technica • 1d ago
 
 ---
 
-**[China Curbs Some Humanoid Robot Exports Over Security Concerns](https://www.bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns)**
+**[A new form of memory helps robots learn complex skills](https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201)**
 
-Bloomberg.com • 11h ago
+To help robots become more reactive and resource-efficient, large vision-language models train a smaller “Workspace Model” to remember salient details about the machine’s surroundings. It converts videos and spatial data into muscle memory, helping robots plan their moves quickly.
 
----
-
-**[‘A lot of red tape’: why China’s new robotics export controls will hurt US tech](https://www.scmp.com/tech/tech-war/article/3376470/chinas-new-robotics-export-controls-will-harm-us-innovation-analysts-warn)**
-
-South China Morning Post • 41m ago
+MIT News • 15h ago
 
 ---
 
-**[What to know as China tightens export controls on advanced robots, citing national security](https://www.newsday.com/business/china-robots-military-us-export-t26509)**
+**[From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies](https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/)**
 
-China has introduced new export controls for advanced robots with potential military uses, including four-legged robot dogs.
+NVIDIA’s open robotics platform helps partners expand capacity across agriculture, manufacturing, logistics, construction and healthcare.
 
-Newsday • 2h ago
-
----
-
-**[Chemistry raises $500 million second fund to back physical AI, robotics, and drug discovery](https://fortune.com/2026/11/30/chemistry-raises-500-million-second-fund-back-physical-ai-robotics-drug-discovery/)**
-
-Chemistry has raised $500 million for its second fund, the firm exclusively confirmed to Fortune. That’s up from their $350 million first fund in 2024.
-
-Fortune • 1d ago
+NVIDIA Blog • 1d ago
 
 ---
 
-**[Leopold Aschenbrenner’s next big AI bet: billions of robots](https://www.businessinsider.com/leopold-aschenbrenner-says-robotics-chatgpt-moment-could-come-in-2027-2026-11)**
+**[An AI-driven robotic system for two-dimensional hetero-assemblies](https://www.nature.com/articles/s44460-026-00144-x)**
 
-Situational Awareness' leaked memo reveals its Physical Intelligence investment and search for robotics supply chain opportunities.
-
-Business Insider • 1d ago
+Nature • 1d ago
 
 ---
 
-**[Cygnus XL Cargo Craft Approaching Station for Robotic Capture](https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-approaching-station-for-robotic-capture-2/)**
+**[Amazon launches Discovery Labs to find new materials faster](https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research)**
 
-At approximately 2:35 a.m. EST, NASA astronauts Jessica Watkins and Luke Delaney will capture the Cygnus XL spacecraft using the International Space Station's Canadarm2 robotic arm.
+The new scientific initiative will help Amazon find better coolants, lower-emission fuels, and recyclable packaging, and give other companies a way to speed up their own research.
 
-NASA (.gov) • 8h ago
-
----
-
-**[Vietnam-China JV launches autos factory, starts building chip, robotics plants](https://www.reuters.com/markets/emerging/vietnam-china-jv-launches-automobile-factory-starts-building-chip-robotics-2026-11-30/)**
-
-Reuters • 1d ago
+About Amazon • 14h ago
 
 ---
 
-**[NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research](https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research)**
+**[Will NVIDIA DRIVE Integration Boost Serve Robotics' Autonomy Push?](https://finance.yahoo.com/technology/ai/articles/nvidia-drive-integration-boost-serve-140000954.html)**
 
-NVIDIA today announced its platforms and software are expanding U.S. productivity and research, driving advances in energy management, robotics, wireless sensing, fusion research, healthcare and quantum computing.
+SERV's NVIDIA DRIVE integration expands its commercialization opportunities and advances autonomy development, but execution remains critical.
 
-NVIDIA Newsroom • 4h ago
+Yahoo Finance • 22h ago
+
+---
+
+**[New Serve Tech Helps Delivery Robots Get Along Better With People](https://www.forbes.com/sites/edgarsten/2026/12/02/new-serve-tech-helps-delivery-robots-get-along-better-with-people/)**
+
+Forbes • 24m ago
+
+---
+
+**[Baram predicts robots will lead all wars, Israel eyes space, autonomous weapons](https://www.jpost.com/defense-and-tech/article-916822)**
+
+Baram said, "We have used some of our surprises ...during these three years of war. One of our main focuses in our strategy is... to invent new surprises, many new surprises."
+
+The Jerusalem Post • 3h ago
+
+---
+
+**[A fundamentally new way of controlling robots with just one magnet](https://techxplore.com/news/2026-12-fundamentally-robots-magnet.html)**
+
+Tech Xplore • 1h ago
 
 ---
 
@@ -188,73 +188,33 @@ NVIDIA Newsroom • 4h ago
 
 ## YouTube Videos: "robotics"
 
-**[We went inside Walmart&#39;s warehouse to see how robots assist workers](https://www.youtube.com/watch?v=Vku1PL-sJXs)**
-
-Ash-har Quraishi gets an inside look at a Walmart warehouse that uses robots to help get packages to your doorstep.
-
-📺 CBS Mornings
-
-👁️ 24K • 👍 128 • 💬 12 • ⏱️ 2:56 • 23h ago
-
----
-
-**[XPeng&#39;s &#39;Most Advanced&#39; Robot Isn&#39;t What It Claims, Insiders Say](https://www.youtube.com/watch?v=fLkhT8GnXug)**
-
-XPeng calls Iron the world's most advanced humanoid robot. I'm not buying it. Its robotics division head told me in person about 1 ...
-
-📺 The Electric Viking
-
-👁️ 16K • 👍 353 • 💬 110 • ⏱️ 4:26 • 20h ago
-
----
-
 **[Tesla Optimus Just Changed Everything! Incredible New AI Robot Abilities Revealed](https://www.youtube.com/watch?v=pJIeqg4uJhM)**
 
 Tesla Optimus is moving closer to becoming a real household assistant. Elon Musk has revealed new capabilities, including ...
 
 📺 Fresh Discovery
 
-👁️ 22K • 👍 193 • 💬 42 • ⏱️ 21:24 • 4d ago
+👁️ 23K • 👍 199 • 💬 42 • ⏱️ 21:24 • 5d ago
 
 ---
 
-**[Lab says humanoid robot uses living human neurons to help think](https://www.youtube.com/watch?v=Y2jvWKAXhDg)**
+**[XPeng&#39;s &#39;Most Advanced&#39; Robot Isn&#39;t What It Claims, Insiders Say](https://www.youtube.com/watch?v=fLkhT8GnXug)**
 
-A San Francisco lab is showing off Iris, a humanoid robot with a mood informed by real, living human cells. The lab says the robot ...
+XPeng calls its Iron humanoid robot the world's most advanced, but with no disclosed price, specs, or paying customers—and ...
 
-📺 NBC News
+📺 The Electric Viking
 
-👁️ 46K • 👍 337 • 💬 131 • ⏱️ 3:53 • 6d ago
-
----
-
-**[China&#39;s New IRON AI Robot Just Made History (Breaks the Rules of Robotics)](https://www.youtube.com/watch?v=KZrbRlAaS2c)**
-
-China's XPENG just made history with IRON, the humanoid robot that hosted an automotive press conference, gave its own ...
-
-📺 MACHINEKIND
-
-👁️ 14K • 👍 234 • 💬 35 • ⏱️ 12:18 • 2d ago
+👁️ 19K • 👍 387 • 💬 115 • ⏱️ 4:26 • 1d ago
 
 ---
 
-**[BOOSTER T2 🤖 | Exploring the future of humanoid robotics! #TechExplorer31 #ai #robot #humanoidrobot](https://www.youtube.com/watch?v=BLdCWr87tBU)**
+**[XPeng Wrapped Its New Humanoid Robot in 97°F Heated Skin](https://www.youtube.com/watch?v=DM_dIfoEPsI)**
 
-Meet the BOOSTER T2 Humanoid Robot, showcased as a flagship embodied development platform. This robot features ...
+THIS WEEK: Chinese automaker XPeng unveiled Iron, a 5-foot-7, 137-pound autonomous humanoid robot wrapped in a white ...
 
-📺 Tech Explorer 31
+📺 Bradford Manning
 
-👁️ 517 • ⏱️ 0:45 • 1h ago
-
----
-
-**[China&#39;s New Humanoid Robot Is Shocking The Entire World!](https://www.youtube.com/watch?v=5iFsRHIfTUQ)**
-
-China is rolling out new humanoid robots at a pace the rest of the world can barely keep up with, and ten of them are genuinely ...
-
-📺 Prime Insights
-
-👁️ 581K • 👍 6K • 💬 109 • ⏱️ 29:03 • 6d ago
+👁️ 71K • 👍 2K • 💬 339 • ⏱️ 1:54 • 1d ago
 
 ---
 
@@ -264,27 +224,67 @@ Business Insider is a global newsroom covering business, technology, innovation,
 
 📺 Business Insider
 
-👁️ 31K • 👍 1K • 💬 57 • ⏱️ 2:56 • 5d ago
+👁️ 32K • 👍 1K • 💬 57 • ⏱️ 2:56 • 6d ago
 
 ---
 
-**[Elon Musk Explains Why AI &amp; Robotics Could Make Money Irrelevant 🤖💸 #elonmusk #technology #robot](https://www.youtube.com/watch?v=Hg40innepeo)**
+**[Wait!! Traditionalist AMMIT?? – 1.5 Million HP Healing Machine | War Robots Gameplay](https://www.youtube.com/watch?v=5BxUtbWMnQw)**
 
-In this video clip from WTF is with Nikhil Kamath (People by WTF), Elon Musk shares a striking prediction about the future of the ...
+Use the code AYGIR here ➤ https://wr.my.games/AYGIR Become a Patreon here: https://www.patreon.com/AYGIR Become a ...
 
-📺 SGNL Radar
+📺 AYGIR
 
-👁️ 882 • 👍 14 • ⏱️ 0:28 • 2h ago
+👁️ 9K • 👍 307 • 💬 70 • ⏱️ 20:39 • 17h ago
 
 ---
 
-**[TRUCKING REVOLUTION: Humble Robotics CEO PROJECTS up to 80% freight cost savings](https://www.youtube.com/watch?v=4rcX6wGnQjA)**
+**[Nobody Saw Tesla&#39;s New Optimus Coming — Now the Entire Robotics Industry Is Shaking!](https://www.youtube.com/watch?v=aw-5cZKW1pg)**
 
-Humble Robotics founder and CEO Eyal Cohen discusses the startup's cab-less electric truck designed to combat high diesel ...
+Nobody Saw Tesla's New Optimus Coming — Now the Entire Robotics Industry Is Shaking!
 
-📺 Fox Business
+📺 Theorix
 
-👁️ 122K • 👍 723 • 💬 409 • ⏱️ 7:03 • 1d ago
+👁️ 9K • 👍 48 • 💬 7 • ⏱️ 29:23 • 13h ago
+
+---
+
+**[Meet Walker S3 — UBTECH’s new-generation humanoid robot.](https://www.youtube.com/watch?v=H_Wx7mvK_LM)**
+
+The world's first humanoid robot to rappel. Rappel. Sprint. Crawl. Vault. Move as one. Trained to take on new challenges, Walker ...
+
+📺 UBTECH Robotics
+
+👁️ 39K • 👍 616 • 💬 85 • ⏱️ 0:57 • 6d ago
+
+---
+
+**[This Humanoid Robot Copies Human Movements in Real Time! 🤯🤖](https://www.youtube.com/watch?v=FPREOnJAR0k)**
+
+Unitree's Embodied Avatar V3.0 Guardian mirrors human movements with incredible precision! With a reported 99.8% ...
+
+📺 Nexio Core
+
+👁️ 56K • 💬 19 • ⏱️ 0:06 • 4d ago
+
+---
+
+**[Putin Raises His Eyebrows As Humanoid Robots Put On A Spectacular Dance Show](https://www.youtube.com/watch?v=95TM0MbfP6g)**
+
+Russian President Vladimir Putin witnesses a spectacular dance performance by AI-powered humanoid robots at the AI Journey ...
+
+📺 NDTV Profit
+
+👁️ 172K • 👍 831 • 💬 191 • ⏱️ 3:28 • 5d ago
+
+---
+
+**[XPENG IRON Robot LIVE at AI Day 2026 – No Remote Control](https://www.youtube.com/watch?v=xooUABY15EU)**
+
+The next-generation XPENG IRON humanoid robot takes the stage at XPENG AI Day 2026, speaking English and interacting with ...
+
+📺 DPCcars
+
+👁️ 21K • 👍 99 • 💬 24 • ⏱️ 53:33 • 6d ago
 
 ---
 

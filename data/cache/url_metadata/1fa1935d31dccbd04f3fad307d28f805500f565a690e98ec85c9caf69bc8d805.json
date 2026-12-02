@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-02T12:54:34.419037+00:00",
+  "data": {
+    "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+    "title": "A new form of memory helps robots learn complex skills",
+    "description": "To help robots become more reactive and resource-efficient, large vision-language models train a smaller \u201cWorkspace Model\u201d to remember salient details about the machine\u2019s surroundings. It converts videos and spatial data into muscle memory, helping robots plan their moves quickly.",
+    "image": "https://news.mit.edu/sites/default/files/images/202611/mit-csail-vlm-learning.jpg",
+    "favicon": "https://news.mit.edu/themes/mit/assets/img/favicon/apple-touch-icon.png",
+    "site_name": "MIT News | Massachusetts Institute of Technology",
+    "author": null,
+    "keywords": "MIT CSAIL, MIT EECS, Improbable AI Laboratory, Vision-language models (VLMs), Workspace Models, Foundation models, Robotic manipulation tasks, robot learning, long-horizon tasks, Latent memory, Saliency-driven supervision, Knowledge distillation, Workspace tokens, Reactive control policies, Memory-efficient deployment, Nitish Dashora, Pulkit Agrawal, Idan Shenfeld Amit, John Marangola"
+  }
+}

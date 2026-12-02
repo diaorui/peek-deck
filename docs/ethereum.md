@@ -3,22 +3,22 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-01T14:41:25.550356+00:00'
+updated: '2026-12-02T12:54:57.703932+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
 - cryptocurrency
-- news
-- social
 - videos
+- social
+- news
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Last Updated:** December 01, 2026 at 14:41 UTC  
+**Last Updated:** December 02, 2026 at 12:54 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -36,33 +36,33 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Price
 
-### $1,701.69
+### $1,660.67
 
 ---
 
 ## Ethereum Chart
 
-**24h:** +3.6%  
-**7d:** +0.0%  
-**30d:** -24.9%  
-**90d:** -32.5%  
-**1y:** -43.4%  
+**24h:** -1.1%  
+**7d:** -0.2%  
+**30d:** -25.9%  
+**90d:** -31.3%  
+**1y:** -47.1%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $206.43B
+**Market Cap:** $205.95B
 Rank #2
 
-**Circulating Supply:** 122,268,512 ETH
+**Circulating Supply:** 122,271,470 ETH
 No max supply
 
 **All-Time High:** $4,946.05
 -65.9%
 
 **All-Time Low:** $0.43
-+389791.9%
++388911.9%
 
 ---
 
@@ -72,7 +72,7 @@ No max supply
 
 Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP Bookmarking this link will always bring you to the current daily: https://old.reddit.com/r/ethereum/about/sticky/?num=2 Please use this thread to discuss Ethereum topics, news, events, and even price! Price discussion posted elsewhere in the subreddit will continue to be removed. As always, be constructive. - Subreddit Rules Want to stake? Learn more at r/ethstaker Community Links Ethereum Jobs, Twitter EVMavericks YouTube, Discord, Doots Podcast Calendar: https://dailydoots.com/events/
 
-15d ago
+16d ago
 
 ---
 
@@ -80,7 +80,7 @@ Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP 
 
 Does anybody know of any good decentralized email services?
 
-14d ago
+15d ago
 
 ---
 
@@ -88,7 +88,7 @@ Does anybody know of any good decentralized email services?
 
 Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP Bookmarking this link will always bring you to the current daily: https://old.reddit.com/r/ethereum/about/sticky/?num=2 Please use this thread to discuss Ethereum topics, news, events, and even price! Price discussion posted elsewhere in the subreddit will continue to be removed. As always, be constructive. - Subreddit Rules Want to stake? Learn more at r/ethstaker Community Links Ethereum Jobs, Twitter EVMavericks YouTube, Discord, Doots Podcast Calendar: https://dailydoots.com/events/
 
-16d ago
+17d ago
 
 ---
 
@@ -96,7 +96,7 @@ Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP 
 
 Ethereum's Lean Ethereum and post-quantum roadmap targeting 2029 has a clear technical direction for consensus and execution: replacing BLS attestations with hash-based leanXMSS aggregated via leanVM, and giving user accounts flexible post-quantum authentication paths. While active EOA users and smart accounts can gradually migrate to post-quantum signature verification once native account abstraction and precompiles ship, two legacy state bottlenecks on mainnet are much harder to untangle cleanly: First, 0x01 and 0x02 validator withdrawal credentials. Setting a withdrawal credential is a one-time, irreversible operation tied to a 20-byte execution-layer address. If that execution-layer withdrawal address is a standard EOA whose public key has already been exposed on-chain by a prior transaction, a validator operator cannot simply rotate the withdrawal credential to a new post-quantum smart account in place without fully exiting the validator and re-depositing. Second, immutable vesting contracts, multi-sigs, and cross-chain bridges with hardcoded 20-byte beneficiary addresses. Thousands of deployed contracts store recipient addresses in immutable storage slots with no admin setter. Even if Ethereum introduces protocol-level EOA deactivation or forced migration rules later this decade, funds locked inside immutable contracts pointing to legacy elliptic curve addresses cannot be redirected without custom wrapper standards or social-layer recovery rules. For stakers and protocol developers following the Lean Ethereum and Glamsterdam/Hegota milestones, how do you see validator operators handling existing 0x01/0x02 withdrawal credentials when execution-layer PQ migration opens up?
 
-16d ago
+17d ago
 
 ---
 
@@ -104,7 +104,7 @@ Ethereum's Lean Ethereum and post-quantum roadmap targeting 2029 has a clear tec
 
 Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP Bookmarking this link will always bring you to the current daily: https://old.reddit.com/r/ethereum/about/sticky/?num=2 Please use this thread to discuss Ethereum topics, news, events, and even price! Price discussion posted elsewhere in the subreddit will continue to be removed. As always, be constructive. - Subreddit Rules Want to stake? Learn more at r/ethstaker Community Links Ethereum Jobs, Twitter EVMavericks YouTube, Discord, Doots Podcast Calendar: https://dailydoots.com/events/
 
-17d ago
+18d ago
 
 ---
 
@@ -112,7 +112,7 @@ Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP 
 
 Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP Bookmarking this link will always bring you to the current daily: https://old.reddit.com/r/ethereum/about/sticky/?num=2 Please use this thread to discuss Ethereum topics, news, events, and even price! Price discussion posted elsewhere in the subreddit will continue to be removed. As always, be constructive. - Subreddit Rules Want to stake? Learn more at r/ethstaker Community Links Ethereum Jobs, Twitter EVMavericks YouTube, Discord, Doots Podcast Calendar: https://dailydoots.com/events/
 
-18d ago
+19d ago
 
 ---
 
@@ -120,7 +120,7 @@ Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP 
 
 Post quantum & post AI urgency at DEFCON 2-3, Ethlabs proposed pqai27 & withdrew quick slots from Hegotá upgrade, Glamsterdam gas repricing findings due November 16
 
-🔗 [Ethereal news](https://ethereal.news/ethereal-news-weekly-47/) • 18d ago
+🔗 [Ethereal news](https://ethereal.news/ethereal-news-weekly-47/) • 19d ago
 
 ---
 
@@ -128,7 +128,7 @@ Post quantum & post AI urgency at DEFCON 2-3, Ethlabs proposed pqai27 & withdrew
 
 Hi all, I’ve been using Ledger for years but lately I’ve started rethinking about keeping my funds there. Between all the data leaks, security incidents and stories about wallets getting compromised and even regulated sellers selling compromised Ledgers. I'm honestly becoming more paranoid about where I store my crypto and I've also never been particularly happy with the Ledger experience. As ZachXBT recommended I am thinking to store my crypto into a blank laptop or something, so for you, what's the current best wallet to store crypto? Thanks
 
-19d ago
+20d ago
 
 ---
 
@@ -136,7 +136,7 @@ Hi all, I’ve been using Ledger for years but lately I’ve started rethinking 
 
 Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP Bookmarking this link will always bring you to the current daily: https://old.reddit.com/r/ethereum/about/sticky/?num=2 Please use this thread to discuss Ethereum topics, news, events, and even price! Price discussion posted elsewhere in the subreddit will continue to be removed. As always, be constructive. - Subreddit Rules Want to stake? Learn more at r/ethstaker Community Links Ethereum Jobs, Twitter EVMavericks YouTube, Discord, Doots Podcast Calendar: https://dailydoots.com/events/
 
-19d ago
+20d ago
 
 ---
 
@@ -144,7 +144,7 @@ Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP 
 
 Why Ethereum should become post-quantum and post-AI in 2027, and what that means for Hegotá and quick slots
 
-🔗 [Ethlabs](https://ethlabs.org/writings/pqai27.html) • 19d ago
+🔗 [Ethlabs](https://ethlabs.org/writings/pqai27.html) • 20d ago
 
 ---
 
@@ -154,75 +154,73 @@ Why Ethereum should become post-quantum and post-AI in 2027, and what that means
 
 **[Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe](https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe)**
 
-CoinDesk • 17h ago
+CoinDesk • 1d ago
 
 ---
 
-**[Current price of Ethereum for December 1, 2026](https://fortune.com/article/price-of-ethereum-12-01-2026/)**
+**[Coinbase says Anthropic's quantum research doesn't break bitcoin or ethereum (COIN:NASDAQ)](https://seekingalpha.com/news/4678015-coinbase-says-anthropics-quantum-research-doesnt-break-bitcoin-or-ethereum)**
+
+Seeking Alpha • 20h ago
+
+---
+
+**[Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes](https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes)**
+
+CoinDesk • 23h ago
+
+---
+
+**[Current price of Ethereum for December 2, 2026](https://fortune.com/article/price-of-ethereum-12-02-2026/)**
 
 Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
 
-Fortune • 2h ago
+Fortune • 45m ago
 
 ---
 
-**[Ethereum vs Bitcoin: Which Could Recover Faster in 2027?](https://finance.yahoo.com/markets/crypto/articles/ethereum-vs-bitcoin-could-recover-191353081.html)**
+**[Grayscale’s Bitcoin and Ethereum staking ETFs a...](https://pluang.com/en/news-feed/etf-bitcoin-ethereum-grayscale-melantai-di-abu-dhabi)**
 
-Both coins just hit 30-day lows, but one faces a far steeper climb back to where 2026 began. ETF flows, corporate buyers, and a delayed upgrade could decide which rebound arrives first.
+Grayscale Bitcoin Trust ETF and Grayscale Ethereum Staking ETF are scheduled to begin trading on the Abu Dhabi Securities Exchange on Dec. 9, 2026, becoming the exchange’s first crypto ETFs. The cross-listing will add to their existing U.S. listings on NYSE Arca; both funds will remain available there. The Bitcoin fund provides exposure to Bitcoin, while the Ethereum fund provides exposure to Ether and includes staking. Abu Dhabi trading currency, fees and share-class size have not been disclosed.
 
-Yahoo Finance • 1d ago
-
----
-
-**[Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum](https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079)**
-
-Anthropic should release the research within 24 hours, according to applied cryptographer Nadim Kobeissi, who said it does not involve RSA.
-
-The Block • 1d ago
+Pluang • 29m ago
 
 ---
 
-**[Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked](https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked)**
+**[Anthropic’s quantum research does not show a pr...](https://pluang.com/en/news-feed/riset-kuantum-anthropic-tidak-ancam-bitcoin-ethereum)**
 
-Bitmine Chairman Tom Lee pointed to fears that AI may be breaking encryption to argue institutions will flock to blockchain settlement.
+Anthropic published four papers on November 30, including a quantum algorithm for structured lattice problems underlying NIST post-quantum standards. Coinbase said on December 1 that the research does not show a practical way to break Bitcoin or Ethereum, and customers and developers need to make no changes. The algorithm is not a working attack, would require a large quantum computer that does not exist yet, and its advantage appears only at problem sizes larger than those used in practice. An outside review panel recommended continuing the move to NIST standards, while Bitcoin and Ethereum's planned quantum-resistant upgrades rely on hash-based signatures not addressed by the research.
 
-Decrypt • 20h ago
-
----
-
-**[Bitcoin, XRP Slip, While Ethereum, Dogecoin Gain Amid 'Extremely Bearish' Institutional Sentiment: Analys](https://www.benzinga.com/crypto/cryptocurrency/26/11/63732346/bitcoin-ethereum-xrp-dogecoin-crypto-market-6)**
-
-Benzinga • 12h ago
+Pluang • 2h ago
 
 ---
 
-**[Ethereum passes 215 million non-empty wallets as ETH price lags](https://cryptobriefing.com/ethereum-215-million-non-empty-wallets/)**
+**[Moscow and SPB Exchanges Go Live With Spot Bitcoin and Ethereum on Traditional Brokerage Infrastructure](https://www.financemagnates.com/cryptocurrency/moscow-and-spb-exchanges-go-live-with-spot-bitcoin-and-ethereum-on-traditional-brokerage-infrastructure/)**
 
-Ethereum topped 215 million non-empty wallets on November 27, a record set while ETH trades 64% below its 2026 peak. Here is what the data shows.
+Spot cryptocurrency trading went live on Russia’s two flagship exchanges. Moscow Exchange and SPB Exchange opened their spot crypto markets on December 1, letting traders buy Bitcoin, Ether and USD...
 
-Crypto Briefing • 22h ago
-
----
-
-**[SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing](https://www.tradingview.com/news/stocktwits:0e1aefd72094b:0-sharplink-ceo-expects-ethereum-bitcoin-rally-after-anthropic-ipo-points-to-40-eth-jump-that-followed-spacex-listing/)**
-
-SharpLink (SBET) CEO Joseph Chalom said that he expects Ethereum (ETH) and Bitcoin (BTC) to rally after the Anthropic (ANT) IPO, pointing to a 40% jump in Ethereum that followed SpaceX's (SPCX) listing.Investors sold liquid and risky assets like Bitcoin and Ethereum to generate cash for the Anthrop…
-
-TradingView • 2d ago
+Finance Magnates • 20h ago
 
 ---
 
-**[Ethereum Price Near $1,700 as ETF Outflows Streak Persist](https://financefeeds.com/ethereum-price-1700-ether-etf-outflow-streak/)**
+**[Crypto Market Today, Dec. 1: Bitcoin, Ethereum, and Solana Rally to Start December. Is Crypto Finally Turning a Corner?](https://www.fool.com/coverage/stock-market-today/2026/12/01/crypto-market-today-dec-1-bitcoin-ethereum-and-solana-rally-to-start-december-is-crypto-finally-turning-a-corner/)**
 
-Ethereum price trades near $1,700 as US spot ether ETFs log 10 straight days of outflows and BitMine's August ether sits about $10.1 billion below cost.
+Bitcoin reclaimed $60,000 as cryptocurrencies rebounded from November's steep sell-off.
 
-FinanceFeeds • 2h ago
+The Motley Fool • 14h ago
 
 ---
 
-**[Ethereum races 2029 deadline to protect your wallet](https://www.thestreet.com/crypto/technology/ethereum-races-2029-deadline-to-protect-your-wallet)**
+**[Bitcoin, Ethereum, XRP Tick Up, Dogecoin Slides: Analyst Says BTC's Bearish Retesting 'Cannot Go on Forev](https://www.benzinga.com/crypto/cryptocurrency/26/12/63778311/bitcoin-ethereum-xrp-tick-up-dogecoin-slides)**
 
-TheStreet • 16h ago
+Benzinga • 11h ago
+
+---
+
+**[Ethereum’s Glamsterdam upgrade set for Hoodi testnet on December 15, 2026](https://cryptobriefing.com/ethereum-glamsterdam-hoodi-testnet-december-15-2/)**
+
+Ethereum's Glamsterdam upgrade hits the Hoodi testnet on December 15, 2026, raising the gas limit to 200 million after a security-driven delay.
+
+Crypto Briefing • 20h ago
 
 ---
 
@@ -230,13 +228,13 @@ TheStreet • 16h ago
 
 ## YouTube Videos: "ethereum"
 
-**[Crypto Crash Is NOT What You Think... Ethereum Has Only Done This 4 Times (All 4 Were BOTTOMS)](https://www.youtube.com/watch?v=Bwb6LTEI9vI)**
+**[BITCOIN BREAKOUT LOADING: Price Targets Revealed!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=2ZhQK9zs1Jo)**
 
-Thanks Coinbase for sponsoring this crypto video. Coinbase: 80% off spot trading fees for the CCV community, plus up to $250 ...
+BITCOIN BREAKOUT LOADING: Price Targets Revealed!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
 
-📺 Crypto Capital Venture
+📺 Crypto World
 
-👁️ 15K • 👍 504 • 💬 70 • ⏱️ 16:18 • 23h ago
+👁️ 3K • 👍 161 • 💬 46 • ⏱️ 19:58 • 3h ago
 
 ---
 
@@ -246,7 +244,27 @@ My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe 
 
 📺 Crypto Nutshell
 
-👁️ 37K • 👍 419 • 💬 83 • ⏱️ 27:55 • 22h ago
+👁️ 47K • 👍 480 • 💬 53 • ⏱️ 27:55 • 1d ago
+
+---
+
+**[A MASSIVE Ethereum Buy Signal Is Flashing RIGHT NOW!](https://www.youtube.com/watch?v=EXGsEdV4faE)**
+
+The stars appear to be aligning for an incredible Ethereum Buy Signal! Sign up for Market Cipher & Level Up Your Trading With ...
+
+📺 Crypto Jebb
+
+👁️ 6K • 👍 171 • 💬 36 • ⏱️ 10:36 • 17h ago
+
+---
+
+**[Crypto Crash Is NOT What You Think... Ethereum Has Only Done This 4 Times (All 4 Were BOTTOMS)](https://www.youtube.com/watch?v=Bwb6LTEI9vI)**
+
+Thanks Coinbase for sponsoring this crypto video. Coinbase: 80% off spot trading fees for the CCV community, plus up to $250 ...
+
+📺 Crypto Capital Venture
+
+👁️ 17K • 👍 523 • 💬 76 • ⏱️ 16:18 • 1d ago
 
 ---
 
@@ -256,77 +274,57 @@ My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe 
 
 📺 Crypto Nutshell
 
-👁️ 12K • 👍 220 • 💬 69 • ⏱️ 24:32 • 9h ago
+👁️ 24K • 👍 320 • 💬 25 • ⏱️ 24:32 • 1d ago
 
 ---
 
-**[🚀 Ethereum Sets A Test Date - ETH Crypto Analysis](https://www.youtube.com/watch?v=dJit8UdMl68)**
+**[Gareth Soloway Just Said The UNTHINKABLE About Bitcoin &amp; Ethereum!](https://www.youtube.com/watch?v=4xSToMInAtw)**
 
-Try Premium for 7 days: https://the-bitcoin-strategy.com/r/eySqJoT8 My Chart Software: https://the-bitcoin-strategy.com/tradingview ...
+The market just flushed out retail investors, and Gareth Soloway says that was the setup for the next move higher. After the biggest ...
 
-📺 Bitcoin Strategy
+📺 Re Ta
 
-👁️ 3K • 👍 42 • 💬 7 • ⏱️ 9:14 • 1d ago
-
----
-
-**[BITCOIN HOLDERS MUST WATCH (BlackRock Exposed)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=0SyaEJSAQO8)**
-
-BITCOIN HOLDERS MUST WATCH (BlackRock Exposed)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
-
-📺 Crypto World
-
-👁️ 5K • 👍 228 • 💬 54 • ⏱️ 20:14 • 5h ago
+👁️ 11K • 👍 127 • 💬 18 • ⏱️ 21:50 • 1d ago
 
 ---
 
-**[Ethereum: Dubious Speculation](https://www.youtube.com/watch?v=MNuNpDbFXjI)**
+**[Most People Aren&#39;t Ready for What Crypto Does Next.](https://www.youtube.com/watch?v=sL2Wnb6rBNE)**
 
-Into The Cryptoverse Premium BLACK Friday Sale (use discount code blackfriday for 50% off your 1st invoice): ...
+Unlock $14550 as a new user on Bitbase (sign-up & trading bonuses): ...
 
-📺 Benjamin Cowen
+📺 Altcoin Daily
 
-👁️ 152K • 👍 4K • 💬 172 • ⏱️ 15:16 • 2d ago
-
----
-
-**[Raoul Pal :&quot;All Hell is About To Break Loose in Crypto&quot; | New Ethereum December Prediction](https://www.youtube.com/watch?v=BoWwPoRGm1o)**
-
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
-
-📺 Crypto Nutshell
-
-👁️ 77K • 👍 879 • 💬 93 • ⏱️ 25:40 • 2d ago
+👁️ 80K • 👍 2K • 💬 158 • ⏱️ 11:20 • 2d ago
 
 ---
 
-**[Bitcoin &amp; Ethereum. Breakout or Fakeout? DAS ist jetzt wichtig zu beachten! KEINE Fomo jetzt!](https://www.youtube.com/watch?v=6InSA3j_hJM)**
+**[Bitcoin &amp; Ethereum. Perfekt antizipiert, jetzt warten auf den Breakout! WENN er kommt!](https://www.youtube.com/watch?v=g_X2rIy0lIY)**
 
 DIE BESTE EXCHANGE AUF DEM KRYPTOMARKT!! OKX!! Bei mir bekommt ihr 400€ +8% Bonus auf eure Einzahlung + ...
 
 📺 Krypto Trading & Investing
 
-👁️ 5K • 👍 426 • 💬 168 • ⏱️ 8:52 • 8h ago
+👁️ 4K • 👍 434 • 💬 109 • ⏱️ 8:24 • 7h ago
 
 ---
 
-**[Bitcoin Head and Shoulders Points to $37K! Ethereum, XRP, Solana Support Levels](https://www.youtube.com/watch?v=MLMiECYSUZM)**
+**[The Real Reason They Fear Crypto. (PulseChain Bitcoin Ethereum HEX)](https://www.youtube.com/watch?v=DDgQ4sAKt8Q)**
 
-Verified Investing's Drew Dosek breaks down Bitcoin, Ethereum, XRP, and Solana as the crypto charts stay under pressure.
+website in video: https://pulsechaincash.com PROTECT YOUR CRYPTO → Limited-edition PulseChain metal seed phrase ...
 
-📺 Verified Investing
+📺 Crypto Coffee
 
-👁️ 24K • 👍 583 • 💬 53 • ⏱️ 9:04 • 15h ago
+👁️ 3K • 👍 143 • 💬 15 • ⏱️ 16:03 • 1d ago
 
 ---
 
-**[🚨 BTC &amp; Crypto: More BAD News! + New $5,000,000 Trade!](https://www.youtube.com/watch?v=Kzb8PFA3_1I)**
+**[Tom Lee Is $10 Billion Down on Ethereum](https://www.youtube.com/watch?v=3B8cFVtgRgE)**
 
-Bitcoin and the rest of crypto just got more bad news. Here is everything you need to know! ---------- Join Copy Trading Or Trade ...
+Tom Lee's company owns about 5% of all the Ether in the world. It paid about $3350 a coin. This month, Ether fell to about $1750, ...
 
-📺 Thomas Kralow
+📺 Black Card Files
 
-👁️ 20K • 👍 1K • 💬 19 • ⏱️ 17:25 • 1d ago
+👁️ 16K • 👍 52 • 💬 18 • ⏱️ 5:07 • 2d ago
 
 ---
 
