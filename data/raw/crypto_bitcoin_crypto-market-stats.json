@@ -2,22 +2,22 @@
   "coin_id": "bitcoin",
   "name": "Bitcoin",
   "symbol": "BTC",
-  "current_price": 60229,
-  "market_cap": 1210823939354,
-  "total_supply": 20119731.0,
-  "circulating_supply": 20119731.0,
+  "current_price": 59986,
+  "market_cap": 1206920103994,
+  "total_supply": 20119925.0,
+  "circulating_supply": 20119925.0,
   "max_supply": 21000000.0,
   "ath": {
     "price": 126080,
     "date": "2025-10-06T10:57:42.000Z",
-    "change_percent": -52.22953680203045
+    "change_percent": -52.422271573604064
   },
   "atl": {
     "price": 67.81,
     "date": "2013-07-05T16:00:00.000Z",
-    "change_percent": 88720.23300398172
+    "change_percent": 88361.87877894116
   },
-  "price_change_24h_percent": 1.77703,
+  "price_change_24h_percent": -2.08913,
   "market_cap_rank": 1,
-  "fetched_at": "2026-12-01T14:40:42.996200+00:00"
+  "fetched_at": "2026-12-02T12:54:10.778713+00:00"
 }

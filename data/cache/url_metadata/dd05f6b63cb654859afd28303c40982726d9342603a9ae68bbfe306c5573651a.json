@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-02T12:54:12.180743+00:00",
+  "data": {
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "description": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \u201cdesign\u201d than their predecessors. \u2026",
+    "image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
+    "favicon": "https://simonwillison.net/favicon.ico",
+    "site_name": "Simon Willison\u2019s Weblog",
+    "author": "Simon Willison",
+    "keywords": null
+  }
+}

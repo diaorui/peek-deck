@@ -3,22 +3,22 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-01T14:41:25.546247+00:00'
+updated: '2026-12-02T12:54:57.697894+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
 - cryptocurrency
-- news
-- social
 - videos
+- social
+- news
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Last Updated:** December 01, 2026 at 14:41 UTC  
+**Last Updated:** December 02, 2026 at 12:54 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -38,33 +38,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $60,391.87
+### $59,972.92
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** +2.6%  
-**7d:** -0.0%  
-**30d:** -21.3%  
-**90d:** -25.6%  
-**1y:** -34.0%  
+**24h:** -1.0%  
+**7d:** -0.9%  
+**30d:** -22.5%  
+**90d:** -24.6%  
+**1y:** -35.9%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $1210.82B
+**Market Cap:** $1206.92B
 Rank #1
 
-**Circulating Supply:** 20,119,731 BTC
+**Circulating Supply:** 20,119,925 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--52.2%
+-52.4%
 
 **All-Time Low:** $67.81
-+88720.2%
++88361.9%
 
 ---
 
@@ -81,7 +81,7 @@ Rank #1
 
 Hit my goal of a quarter of a bitcoin, feels good
 
-15d ago
+16d ago
 
 ---
 
@@ -97,13 +97,13 @@ We’re so back! /s
 
 Congrats everyone.
 
-16d ago
+17d ago
 
 ---
 
 **[bitcoin will be 170k-200k in sep 2029](https://www.reddit.com/r/Bitcoin/comments/1xx3wds/bitcoin_will_be_170k200k_in_sep_2029/)**
 
-15d ago
+16d ago
 
 ---
 
@@ -111,13 +111,13 @@ Congrats everyone.
 
 Trezor confirmed three Safe 5 hardware wallets sold through Southeast Asian reseller CryptoBilis contained unauthorized circuit boards designed to capture recovery phrases and transmit them through cellular networks. The affected purchases occurred between August 20 and September 23. Trezor released firmware 2.13.1 on November 11 to block the identified implant behavior. No affected customers had reported losing funds at the time of the disclosure. Hardware wallets are not automatically trustworthy if their physical supply chain is compromised. Firmware updates cannot undo recovery phrases already stolen.
 
-🔗 [BleepingComputer](https://www.bleepingcomputer.com/news/cryptocurrency/trezor-confirms-crypto-stealing-implants-in-three-wallets-releases-fix/) • 15d ago
+🔗 [BleepingComputer](https://www.bleepingcomputer.com/news/cryptocurrency/trezor-confirms-crypto-stealing-implants-in-three-wallets-releases-fix/) • 16d ago
 
 ---
 
 **[It's so over guys!!!](https://www.reddit.com/r/Bitcoin/comments/1xwnz3q/its_so_over_guys/)**
 
-16d ago
+17d ago
 
 ---
 
@@ -125,7 +125,7 @@ Trezor confirmed three Safe 5 hardware wallets sold through Southeast Asian rese
 
 62 > 64.5
 
-16d ago
+17d ago
 
 ---
 
@@ -133,13 +133,13 @@ Trezor confirmed three Safe 5 hardware wallets sold through Southeast Asian rese
 
 I really have no words of hope. But I am holding on.
 
-16d ago
+17d ago
 
 ---
 
 **[HODL](https://www.reddit.com/r/Bitcoin/comments/1xwizma/hodl/)**
 
-16d ago
+17d ago
 
 ---
 
@@ -147,7 +147,7 @@ I really have no words of hope. But I am holding on.
 
 What is going on with Bitcoin today?
 
-16d ago
+17d ago
 
 ---
 
@@ -155,73 +155,71 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
-**[Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows](https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656)**
+**[Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC](https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc)**
 
-Analysts attributed macroeconomic conditions and expectations of a December Fed rate hike as core reasons.
-
-The Block • 9h ago
-
----
-
-**[Live updates: Bitcoin bounces after disastrous November](https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november)**
-
-CoinDesk • 1h ago
-
----
-
-**[Bitcoin Sheds $350 Billion in Worst Month Since 2022 Crypto Rout](https://www.bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout)**
-
-Bloomberg.com • 17h ago
+CoinDesk • 23h ago
 
 ---
 
 **[Tiny Caribbean island turns to Belgian Bitcoin tycoon to help save its economy as citizenship program ends](https://www.pbs.org/newshour/world/tiny-caribbean-island-turns-to-belgian-bitcoin-tycoon-to-help-save-its-economy-as-citizenship-program-ends)**
 
-PBS • 18h ago
+PBS • 1d ago
 
 ---
 
-**[Analyst Weighs $0.50 XRP Drop as Coinbase CEO Says Bitcoin Has ‘Probably’ Bottomed](https://finance.yahoo.com/markets/crypto/articles/analyst-weighs-0-50-xrp-133215630.html)**
+**[Bitcoin Swings Around $60,000 as AI Trade Falters](https://www.bloomberg.com/news/articles/2026-12-02/bitcoin-swings-around-60-000-as-ai-trade-falters)**
 
-Ripple released 1 billion XRP from escrow on Dec. 1 as the token traded near $0.95. ChartNerd sees room for a rally toward $1.10–$1.20 if…
+Bloomberg.com • 1h ago
+
+---
+
+**[Bitcoin Falls Below $60,000 as Robert Kiyosaki Revives 2008 Lehman Warning](https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-60-000-112904954.html)**
+
+Bitcoin slipped back below $60,000 as Robert Kiyosaki called a crash worse than 1929. Here is why he says now.
 
 Yahoo Finance • 1h ago
 
 ---
 
-**[Hut 8 Sparks Rally, Swaps American Bitcoin For $7.2 Bil AI Lease](https://www.investors.com/news/hut-8-ai-data-center-lease-american-bitcoin-deal-miner-ai-stocks-hut/)**
+**[Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize](https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize)**
 
-Bitcoin miners rally as Hut 8 announces $7.2 billion AI lease. Strikes deal with American Bitcoin to remove mining rigs.
-
-Investor's Business Daily • 15m ago
+CoinDesk • 21m ago
 
 ---
 
-**[Bitcoin reclaims $61,000 and ZEC jumps 10% after Anthropic's encryption findings](https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical)**
+**[Trump Media Pays Off Nearly $900 Million In Debt With Bitcoin Financing And Cash Ahead Of Merger](https://www.forbes.com/sites/antoniopequenoiv/2026/11/30/trump-media-pays-off-nearly-900-million-in-debt-with-bitcoin-financing-and-cash-ahead-of-merger/)**
 
-CoinDesk • 4h ago
-
----
-
-**[Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe](https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe)**
-
-CoinDesk • 17h ago
+Forbes • 1d ago
 
 ---
 
-**[Anthropic’s Quantum Research Raises Long-Term Questions, but Today’s Bitcoin Encryption Remains Secure](https://finance.yahoo.com/technology/ai/articles/anthropic-quantum-research-raises-long-031745776.html)**
+**[What's More Likely for Bitcoin in 2027: Falling to $20,000 or Rising Back Up to $100,000?](https://www.fool.com/investing/2026/12/01/what-s-more-likely-for-bitcoin-in-2027-falling-to-20-000-or-rising-back-up-to-100-000/)**
 
-Anthropic PBC (NASDAQ:ANT) announced new research on Monday outlining an algorithm that could potentially bypass mainstream post-quantum encryption. Fresh Quantum Threat? The key finding was a new algorithm that solves certain math problems underlying post-quantum standards, ML-KEM and ML-DSA, “asymptotically faster” than prior methods. The National Institute of Standards and Technology finalized ML-KEM and ML-DSA in August 2024 as post-quantum cryptography standards to protect data and identity
+The digital currency is proving to be highly volatile and difficult to predict.
 
-Yahoo Finance • 11h ago
+The Motley Fool • 16h ago
 
 ---
 
-**[Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features](https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures)**
+**[Current price of Bitcoin for Dec. 1, 2026](https://fortune.com/article/price-of-bitcoin-12-01-2026/)**
 
-A new signature scheme would allow Bitcoin users to monitor funds without exposing spending keys and receive payments more privately.
+Bitcoin runs on a P2P network instead of being controlled by the government, a bank, etc. It lets you send value directly to someone else without a middleman.
 
-Decrypt • 15h ago
+Fortune • 1d ago
+
+---
+
+**[Warren Buffett Called Bitcoin ‘Rat Poison Squared’ — Here’s What the Late Investing Legend Thought of Crypto](https://www.benzinga.com/crypto/cryptocurrency/26/12/63780479/warren-buffett-bitcoin-crypto-skepticism)**
+
+Benzinga • 3h ago
+
+---
+
+**[Chris Kline: Bitcoin Inflow from Retirement Accounts Could Be “Unlike Anything We’ve Ever Seen”](https://bitcoinmagazine.com/videos/chris-kline-bitcoin-inflow-from-retirement-accounts-could-be-unlike-anything-weve-ever-seen)**
+
+Alternative assets in 401(k)s are now under White House review, and Bitcoin IRA co-founder Chris Kline says it could change everything for Bitcoin demand.
+
+Bitcoin Magazine • 15h ago
 
 ---
 
@@ -231,21 +229,13 @@ Decrypt • 15h ago
 
 **[Bitcoin Sheds $350B in Worst Month Since 2022 Crypto Rout](https://news.ycombinator.com/item?id=50700509)**
 
-⬆️ 5 • 💬 2 • 23h ago • [bloomberg.com](https://www.bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout)
+⬆️ 5 • 💬 2 • 1d ago • [bloomberg.com](https://www.bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout)
 
 ---
 
 **[Bitcoin not delivering: digital asset veteran questions BTC's value](https://news.ycombinator.com/item?id=50702172)**
 
-⬆️ 3 • 💬 0 • 21h ago • [coindesk.com](https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value)
-
----
-
-**[Show HN: The all-in cost of buying $1k of Bitcoin in 58 countries, updated daily](https://news.ycombinator.com/item?id=50635343)**
-
-The all-in cost of buying $1,000 of Bitcoin in 58 countries: exchange fee, spread, deposit, currency conversion and withdrawal, at the cheapest exchange in each.
-
-⬆️ 2 • 💬 1 • 6d ago • [CryptoTrueCost](https://www.cryptotruecost.com/en/bitcoin-cost-map/)
+⬆️ 3 • 💬 0 • 1d ago • [coindesk.com](https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value)
 
 ---
 
@@ -253,21 +243,13 @@ The all-in cost of buying $1,000 of Bitcoin in 58 countries: exchange fee, sprea
 
 v0.4.0 (Core v32.1 parity): HTTP/1.1 keep-alive RPC (14-15k RPS, max <=17ms), live libbitcoinkernel.so verified, default compact undo v2 (17.83% saved), BMCWENC2 AEAD wallet, bit-identical reproducible builds, 491/491 gated tests, 916.93B+ fuzz execs (0 crashes), native Rust bmc-gui.
 
-⬆️ 2 • 💬 0 • 7h ago • [Bitcoin Machine Code (bmc)](https://bobclawblaw.github.io/bitcoinmachinecode/)
+⬆️ 2 • 💬 0 • 1d ago • [Bitcoin Machine Code (bmc)](https://bobclawblaw.github.io/bitcoinmachinecode/)
 
 ---
 
 **[Nevis turns to Bitcoin tycoon to save its economy as citizenship program ends](https://news.ycombinator.com/item?id=50693227)**
 
-⬆️ 2 • 💬 0 • 1d ago • [apnews.com](https://apnews.com/article/nevis-destiny-development-brantley-olivier-cbi-626eecbe2fae34762127b19aebdbd436)
-
----
-
-**[Bitcoin mining is costing more than it's price](https://news.ycombinator.com/item?id=50632603)**
-
-bitcoin is currently trading at less than $60,000 JPMorgan estimates it costs about $86,000 to mine one
-
-⬆️ 2 • 💬 0 • 6d ago • [Molly White](https://www.mollywhite.net/micro/entry/202611212317)
+⬆️ 2 • 💬 0 • 2d ago • [apnews.com](https://apnews.com/article/nevis-destiny-development-brantley-olivier-cbi-626eecbe2fae34762127b19aebdbd436)
 
 ---
 
@@ -275,7 +257,7 @@ bitcoin is currently trading at less than $60,000 JPMorgan estimates it costs ab
 
 Zero-dependency Bitcoin L1 Runestone verifier (<10 MB pruned state) & Stage 1 BIP-340/341/342 Taproot channel PoC (Rune 946855:118) - geminibrc9999/nah-core
 
-⬆️ 1 • 💬 0 • 1d ago • [GitHub](https://github.com/geminibrc9999/nah-core)
+⬆️ 1 • 💬 0 • 2d ago • [GitHub](https://github.com/geminibrc9999/nah-core)
 
 ---
 
@@ -291,13 +273,7 @@ In November, an attacker rerouted internet traffic to redirect bitcoin miners on
 
 Track spot prices, compare metal ratios, explore historical charts and follow market news at GoldPrice.Cafe.
 
-⬆️ 1 • 💬 1 • 1d ago • [GoldPrice.Cafe](https://goldprice.cafe/)
-
----
-
-**[Free pilot: BitSong AI, a music generator studio built on an open-weight model](https://news.ycombinator.com/item?id=50713441)**
-
-⬆️ 7 • 💬 4 • 3h ago
+⬆️ 2 • 💬 1 • 2d ago • [GoldPrice.Cafe](https://goldprice.cafe/)
 
 ---
 
@@ -311,47 +287,17 @@ Welcome back to the channel! ✔️ https://fortisx.fi/kol/aaron ✔️ Deposit 
 
 📺 Aaron Bennett
 
-👁️ 8K • 👍 360 • 💬 72 • ⏱️ 14:49 • 5h ago
+👁️ 28K • 👍 625 • 💬 113 • ⏱️ 14:49 • 1d ago
 
 ---
 
-**[Why Bitcoin Just Had Its Worst Month Since 2022 (And What Happens Next)](https://www.youtube.com/watch?v=cbIcsRvgVhU)**
+**[Bitcoin&#39;s Next Leg Up Has Started! (How High Will It Go?)](https://www.youtube.com/watch?v=KSnVowQDV2E)**
 
-In this solo episode, Anthony Pompliano breaks down the five reasons bitcoin fell 23% in its worst month since 2022: $5.8 billion ...
+Bitcoin has closed November with one of its most brutal sell-offs, driven by miner capitulation, record ETF outflows and extreme ...
 
-📺 Anthony Pompliano
+📺 Crypto Banter
 
-👁️ 73K • 👍 1K • 💬 114 • ⏱️ 17:55 • 16h ago
-
----
-
-**[Bitcoin Is Nearing a Bottom — Here’s What I’m Buying | Ran Neuner](https://www.youtube.com/watch?v=Pbre8hEFClg)**
-
-In this exclusive interview at Solana Breakpoint in London, Crypto Banter founder Ran Neuner explains why he believes Bitcoin is ...
-
-📺 Cointelegraph
-
-👁️ 783 • 👍 52 • 💬 30 • ⏱️ 6:24 • 2h ago
-
----
-
-**[Why This Billionaire Just Said Bitcoin Could Go to Zero | The News Block](https://www.youtube.com/watch?v=pPBDKrigEo0)**
-
-Bitcoin is closing out its worst month in more than four years, and a token backed by President Trump and his sons lost about half ...
-
-📺 Natalie Brunell
-
-👁️ 48K • 👍 817 • 💬 128 • ⏱️ 9:15 • 21h ago
-
----
-
-**[Bitcoin&#39;s Worst Month Since 2022: Is This the Bottom?](https://www.youtube.com/watch?v=coDR48NLmzA)**
-
-World Liberty Financial sold about $20 million of ether at a loss over the weekend to add collateral to a loan it took out in April, ...
-
-📺 Yahoo Finance
-
-👁️ 45K • 👍 621 • 💬 192 • ⏱️ 14:53 • 20h ago
+👁️ 35K • 👍 916 • 💬 36 • ⏱️ 26:49 • 21h ago
 
 ---
 
@@ -361,47 +307,77 @@ Can AI hack Bitcoin? Elon Musk amplified the rumor, Chamath Palihapitiya asked i
 
 📺 Simply Bitcoin
 
-👁️ 56K • 👍 2K • 💬 282 • ⏱️ 16:08 • 16h ago
+👁️ 78K • 👍 2K • 💬 273 • ⏱️ 16:08 • 1d ago
 
 ---
 
-**[BlackRock&#39;s head of digital assets discusses 2027 outlook for crypto](https://www.youtube.com/watch?v=VVEdHsacFdY)**
+**[Chris Kline: Bitcoin Inflow from Retirement Accounts Could Be “Unlike Anything We’ve Ever Seen”](https://www.youtube.com/watch?v=kurhOJcbB28)**
 
-Robert Mitchnick, BlackRock's head of digital assets, joins CNBC's Dominic Chu on 'Halftime Report' to discuss catalysts that can ...
+Alternative assets in 401(k)s are now under White House review, and Bitcoin IRA co-founder Chris Kline says it could change ...
 
-📺 CNBC Television
+📺 Bitcoin Magazine
 
-👁️ 48K • 👍 235 • 💬 121 • ⏱️ 3:01 • 20h ago
-
----
-
-**[I May Have Been Wrong About AI And Bitcoin](https://www.youtube.com/watch?v=eRG_fqFk2k8)**
-
-Is AI really a threat to Bitcoin and crypto? I break down the Anthropic rumors, why cryptographers are pushing back on the panic, ...
-
-📺 EllioTrades
-
-👁️ 20K • 👍 496 • 💬 39 • ⏱️ 14:04 • 16h ago
+👁️ 17K • 👍 148 • 💬 17 • ⏱️ 17:04 • 15h ago
 
 ---
 
-**[Bitcoin Rally Imminent (With Proof...)](https://www.youtube.com/watch?v=RCsIiwXeouA)**
+**[BITCOIN: CALM BEFORE THE STORM!!!!](https://www.youtube.com/watch?v=6BsrEHPJKxU)**
 
-I think the move we've been waiting for is very close, and the Jensen Huang hearing could be the catalyst. I show the ...
+BLACK FRIDAY DEAL: https://aitrader2027.com Copy my indicators: https://bullmania.com/u/ivan SUBSCRIBE TO ...
 
-📺 100XClub
+📺 Ivan on Tech
 
-👁️ 5K • 👍 455 • 💬 92 • ⏱️ 8:17 • 5h ago
+👁️ 8K • 👍 579 • 💬 10 • ⏱️ 30:15 • 2h ago
 
 ---
 
-**[GOLD Trading LIVE: BTC Live Trading Bitcoin Analysis | 1 DEC #crypto #btc](https://www.youtube.com/watch?v=cJec12Q2N28)**
+**[Why This Billionaire Just Said Bitcoin Could Go to Zero | The News Block](https://www.youtube.com/watch?v=pPBDKrigEo0)**
 
-Telegram- https://t.me/+WkClHbjMOBMwMmI9 ✓BEST CFD BROKER(FOREX+CRYPTO) -PRIMEXBT- ...
+Bitcoin is closing out its worst month in more than four years, and a token backed by President Trump and his sons lost about half ...
 
-📺 Trade For Profit
+📺 Natalie Brunell
 
-👁️ 5K • 👍 637 • 1h ago
+👁️ 68K • 👍 989 • 💬 199 • ⏱️ 9:15 • 1d ago
+
+---
+
+**[Most People Aren&#39;t Ready for What Crypto Does Next.](https://www.youtube.com/watch?v=sL2Wnb6rBNE)**
+
+Unlock $14550 as a new user on Bitbase (sign-up & trading bonuses): ...
+
+📺 Altcoin Daily
+
+👁️ 80K • 👍 2K • 💬 158 • ⏱️ 11:20 • 2d ago
+
+---
+
+**[BITCOIN BREAK IS EXTREMELY IMMINENT!!!!!!!](https://www.youtube.com/watch?v=Pyqp2wmwjVQ)**
+
+Bitcoin what now.
+
+📺 MMCrypto
+
+👁️ 52K • 👍 2K • 💬 345 • ⏱️ 4:57 • 1d ago
+
+---
+
+**[Why Bitcoin Just Had Its Worst Month Since 2022 (And What Happens Next)](https://www.youtube.com/watch?v=cbIcsRvgVhU)**
+
+In this solo episode, Anthony Pompliano breaks down the five reasons bitcoin fell 23% in its worst month since 2022: $5.8 billion ...
+
+📺 Anthony Pompliano
+
+👁️ 103K • 👍 2K • 💬 156 • ⏱️ 17:55 • 1d ago
+
+---
+
+**[CAUTION: Will BITCOIN Avoid Capitulation? [Here&#39;s The Facts]](https://www.youtube.com/watch?v=pPISNpDzyno)**
+
+We've seen the Bitcoin monthly close, price held onto a knifes edge about to capitulate. But bulls barely saved it. In today's video ...
+
+📺 Crypto Banter
+
+👁️ 18K • 👍 866 • 💬 18 • ⏱️ 29:51 • 1d ago
 
 ---
 
