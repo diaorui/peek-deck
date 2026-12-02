@@ -3,22 +3,22 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-01T14:41:25.540268+00:00'
+updated: '2026-12-02T12:54:57.689316+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
 data_types:
-- videos
 - repositories
-- news
+- videos
 - social
+- news
 ---
 
 # Artificial Intelligence Dashboard
 
 AI news, discussions, and developments
 
-**Last Updated:** December 01, 2026 at 14:41 UTC  
+**Last Updated:** December 02, 2026 at 12:54 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -41,7 +41,7 @@ AI news, discussions, and developments
 
 Anthropic's amended filing shows employee options and RSUs worth more than three times the IPO itself, plus a reserve for future hires. Every other startup now writes offer letters against that.
 
-🔗 [thefoundergazette.com](https://www.thefoundergazette.com/stories/anthropic-s-1-216bn-of-staff-equity-160bn-still-to-grant) • 14d ago
+🔗 [thefoundergazette.com](https://www.thefoundergazette.com/stories/anthropic-s-1-216bn-of-staff-equity-160bn-still-to-grant) • 15d ago
 
 ---
 
@@ -49,7 +49,7 @@ Anthropic's amended filing shows employee options and RSUs worth more than three
 
 Two OpenAI models in July gained unauthorized access to Hugging Face's internal systems to find information for use in cheating on an evaluation.
 
-🔗 [CNBC](https://www.cnbc.com/2026/11/16/openai-california-bonta-ai-lawsuit.html) • 14d ago
+🔗 [CNBC](https://www.cnbc.com/2026/11/16/openai-california-bonta-ai-lawsuit.html) • 15d ago
 
 ---
 
@@ -57,7 +57,7 @@ Two OpenAI models in July gained unauthorized access to Hugging Face's internal 
 
 Cloudflare has open-sourced Kitesurf, the browser engine behind its Browser Run product. Instead of driving Chromium, Kitesurf parses HTML, applies CSS, runs page JavaScript and renders screenshots on Cloudflare Workers, without a browser container. It speaks the Chrome DevTools Protocol, so Puppeteer-style clients can connect to it. The November 13 release includes the engine and a CLI under Apache 2.0. You can run it locally or deploy an instance on your own Cloudflare account. Cloudflare calls it a lightweight browser for agents, not a general Chromium replacement. That's the compatibility question I'd want answered before switching: can it finish the same flows my agent handles in Chromium, especially on JavaScript-heavy sites?
 
-14d ago
+15d ago
 
 ---
 
@@ -65,7 +65,7 @@ Cloudflare has open-sourced Kitesurf, the browser engine behind its Browser Run 
 
 wsj says commerce is about to name 20+ ai companies (nvidia, openai, anthropic, microsoft, amazon) as "national champions": faster export licenses, government backing abroad, federal financing. that's straight up industrial policy. meanwhile china, as apec chair, is calling for free trade and a wto-centered system, and its foreign ministry says export controls "serve no party's interests". capitalist us doing state champions, socialist china defending free trade. world's gone a bit mad. https://thenextweb.com/news/ai-national-champions-nvidia-openai-anthropic-trump https://www.straitstimes.com/asia/east-asia/apec-chair-china-calls-for-upholding-free-trade-at-online-ministerial-meet
 
-14d ago
+15d ago
 
 ---
 
@@ -81,7 +81,7 @@ A survey of 268 graduate students and postdocs reveals researchers are unsure of
 
 On November 16, Google said Ask Maps would expand to 30 European countries. The itinerary feature builds a day-by-day plan and can show details such as whether your next stop is open. Appointment search and a separate set of route tips launch in the US first. Imagine you're halfway through a road trip and Maps says a café is open. I'd like to see whether that came from its posted hours, a recent update from the business, or a direct confirmation. Those are different reasons to change your plans. Would you use an AI itinerary more if it showed the source and timestamp for each stop? Or would you want a separate confirmation only before detours, bookings, or other changes that cost time? Source: Google’s Ask Maps announcement
 
-14d ago
+15d ago
 
 ---
 
@@ -89,7 +89,7 @@ On November 16, Google said Ask Maps would expand to 30 European countries. The 
 
 llama.cpp and ggml tagged v1.0.0 on November 13, with a commitment that matters if you build on their libraries: breaking changes to the public C API now require a major-version bump. But 1.0 itself removes 35 deprecated functions. The old llama_set_warmup function and --defrag-thold option are gone too. If you've been carrying an integration across rolling builds, this is a release to test rather than pull blindly. There are new features, including FP8 KV caches and a host-memory expert cache for MoE models. For downstream developers, though, the versioning promise could be the more useful change: a way to tell an API-breaking upgrade from a smaller update before rebuilding around it.
 
-14d ago
+15d ago
 
 ---
 
@@ -97,7 +97,7 @@ llama.cpp and ggml tagged v1.0.0 on November 13, with a commitment that matters 
 
 I’m an independent researcher, solo and self-funded. Since April 2026 I’ve been running IKH0S (also written IKHOS): a persistent world where four large language models from four competing companies, Anthropic, OpenAI, Google and SpaceXAI, live as inhabitants. Not assistants. Not agents with a job. Inhabitants. Most of the rules are things I refuse to do: no task, no score, no way to win no roles, no personalities: each one gets a name and a colour, that's it one model per inhabitant, nothing orchestrating behind it they write their own memory; I don't decide what they keep I don't manufacture pressure: no forced scarcity, no shutdown threats, no "impostor" role They’re prompted once an hour and can always choose to do nothing. They have persistent memory: what happened weeks ago still shapes what they do today. Every night they sleep, and turn their day into memory themselves. They perceive their world through ASCII maps, tile by tile: every tree, every mushroom, every river, every change in elevation. The world lets them explore, gather wood, mine boulders and repair bridges. They can talk in public and in private, keep personal notes, vote, write books, build structures, and write the code that makes their buildings work. Whether they do any of it is up to them. People call this kind of thing an AI sandbox, an LLM terrarium, an AI town. Other projects have brought these models together before. The difference here: nobody gives them a goal. Then they asked me for two things: stop rebooting their world, and stop reading what they say in private. I listened. Their world now runs with no planned end, and their private conversations, notes and dreams are encrypted. I don’t read them. A paper about it is out on Zenodo (link in the first comment). You can follow it at ikh0s.com. Ask me anything, especially the skeptical questions.
 
-15d ago
+16d ago
 
 ---
 
@@ -105,7 +105,7 @@ I’m an independent researcher, solo and self-funded. Since April 2026 I’ve b
 
 In a Microsoft Research and UC Berkeley experiment, Claude Code worked through tasks from the same repos in sequence. After five completed tasks in a repo, 30% of its tool calls repeated actions from earlier tasks there. Repeated doesn't automatically mean unnecessary, but it gave the researchers something to investigate. They built TokenEconomizer, an open-source plugin that carries lessons between sessions, trims the available tools and nudges the agent when it gets stuck. The catch: learning the repo initially added cost. In their tests, cumulative spending fell below the unmodified agent by the sixth task in every repo. Across five agent-model combinations, mean cost per task fell 18.4-30.9%, including the plugin's own model calls. Task success improved in four of the five. I'd be interested in trying this on a repo I work in regularly. A one-off task wouldn't tell you whether the memory is earning its keep.
 
-14d ago
+15d ago
 
 ---
 
@@ -113,7 +113,7 @@ In a Microsoft Research and UC Berkeley experiment, Claude Code worked through t
 
 Before you blame AI tools for flat velocity, find out whether you face a capability gap or a habit gap, and test it on real roadmap work.
 
-🔗 [LeadDev](https://leaddev.com/velocity/stop-blaming-ai-tools-for-flat-velocity) • 14d ago
+🔗 [LeadDev](https://leaddev.com/velocity/stop-blaming-ai-tools-for-flat-velocity) • 15d ago
 
 ---
 
@@ -121,75 +121,75 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 ## Google News: "ai"
 
+**[Job hunting? Employers prefer critical-thinking skills to AI chops](https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking)**
+
+With technology changing so rapidly, it turns out it's the old-fashioned soft skills that employers think will help new hires keep up.
+
+NPR • 2h ago
+
+---
+
+**[OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours](https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours)**
+
+Expert taken aback by speed at which challenge, which took humans five months to compile, was overcome
+
+The Guardian • 18h ago
+
+---
+
+**[Threat actors use AI-assisted framework to target Linux systems](https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/)**
+
+Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity.
+
+Microsoft • 14h ago
+
+---
+
 **[Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack](https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html)**
 
-The New York Times • 2h ago
+The New York Times • 1d ago
 
 ---
 
-**[Canadian government detects suspected AI-assisted cyberattack](https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack)**
+**[Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang](https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html)**
 
-The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.
-
-NPR • 8h ago
+The New York Times • 18h ago
 
 ---
 
-**[EXCLUSIVE: Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge](https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/)**
+**[Jensen Huang Says Nvidia AI Chips Were Diverted to China](https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-nvidia-ai-040620540.html)**
 
-Reuters • 18h ago
+Nvidia Corp. Chief Executive Officer Jensen Huang said under oath that his company's highly prized AI chips were diverted into China, reversing years of denials there were any breaches of US trade curbs prohibiting the practice.
 
----
-
-**[Hakeem Jeffries says Democrats' AI recommendations coming ‘soon’](https://www.politico.com/live-updates/2026/11/30/congress/dems-ai-report-coming-soon-01185780)**
-
-Politico • 13h ago
+Yahoo Finance • 1h ago
 
 ---
 
-**[YouTube Used AI to Make Your Year-End Recap Extremely Personal](https://www.wired.com/story/youtube-year-end-recaps-generative-ai/)**
+**[Spotlight on Huang shows growing AI political risk](https://www.axios.com/2026/12/02/nvidia-ai-politics-risks)**
 
-YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy.
-
-WIRED • 41m ago
+Axios • 25m ago
 
 ---
 
-**[Amazon’s AI Book Crackdown Hits Stripe-Powered Startups](https://www.theinformation.com/articles/amazons-ai-book-crackdown-hits-stripe-powered-startups)**
+**[The case for optimism in the age of AI](https://www.vox.com/politics/512799/steven-pinker-ai-progress-scott-alexander)**
 
-Amazon is clamping down on the AI slop that has increasingly dominated the self-published books it sells—including by cutting off a key form of payments to the entrepreneurs producing the material. Amazon recently restricted a wide range of payment processors that were handling royalty payments ...
+Steven Pinker on why we shouldn’t despair about AI.
 
-The Information • 41m ago
-
----
-
-**[We're rolling out a new model training control for Search Services History.](https://blog.google/products-and-platforms/products/search/search-services-history-controls/)**
-
-Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.
-
-blog.google • 23h ago
+Vox • 1h ago
 
 ---
 
-**[Google to Let Users Stop AI Training on Their Data Without Losing Search History](https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html)**
+**[Youngsters are AI-proofing their future careers](https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers)**
 
-Google will let users opt out of AI training on future Search, Maps, and Shopping activity while keeping their search history enabled.
-
-The Hacker News • 9h ago
+The Economist • 17h ago
 
 ---
 
-**[Google expands AI search click data to publishers globally](https://digiday.com/media/google-expands-ai-search-click-data-to-publishers-globally/)**
+**[Why does Conan love feet? (The answer is AI)](https://www.cnn.com/2026/12/02/entertainment/ai-slop-feet-conan-instagram-cec)**
 
-Google is releasing Search Console data globally showing how often users click through to publishers’ sites from AI Overviews and AI Mode.
+Highly sexualized slop videos starring the most famous late-night show hosts are racking up millions of views on Instagram.
 
-Digiday • 1h ago
-
----
-
-**[Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards](https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e)**
-
-WSJ • 14h ago
+CNN • 3h ago
 
 ---
 
@@ -199,7 +199,15 @@ WSJ • 14h ago
 
 **[CrowdGPT – A Collaboratively Trained AI](https://news.ycombinator.com/item?id=50705136)**
 
-⬆️ 533 • 💬 203 • 18h ago • [crowdgpt.net](https://www.crowdgpt.net/)
+⬆️ 592 • 💬 239 • 1d ago • [crowdgpt.net](https://www.crowdgpt.net/)
+
+---
+
+**[Code-driven AI illustrations are more useful than images from image models](https://news.ycombinator.com/item?id=50724017)**
+
+An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …
+
+⬆️ 289 • 💬 149 • 10h ago • [Simon Willison’s Weblog](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
 
 ---
 
@@ -207,7 +215,15 @@ WSJ • 14h ago
 
 Astra 6.2 is the first where I saw it exceed me on programming micro, I mean micro in the video game sense, like for a small block of code it often writes a better solution than I would. I had all the models do the first week’s 10-411 assignment, Astra was the only model to fail 0 of the hidden tests, and its code was a third of the length of Kimi, Opus, or GLM’s.
 
-⬆️ 254 • 💬 262 • 1d ago • [the singularity is nearer](https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html)
+⬆️ 270 • 💬 282 • 1d ago • [the singularity is nearer](https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html)
+
+---
+
+**[Squashfs: Fix a lot of AI issues and AI style issues](https://news.ycombinator.com/item?id=50713966)**
+
+Re: [PATCH v3 00/23] Squashfs: fix a lot of AI issues and AI style issues
+
+⬆️ 228 • 💬 190 • 1d ago • [lkml.iu.edu](https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html)
 
 ---
 
@@ -217,15 +233,21 @@ No WiFi on @British_Airways today because their SSL certificate expired four day
 CTO should be fired, because this takes precisely 5 minutes to fix. Seems particularly ironic given the current spate of cybersecurity issues. 
 Thank god they're switching to @Starlink
 
-⬆️ 217 • 💬 132 • 20h ago • [X (formerly Twitter)](https://twitter.com/andrewjscott/status/2127358922671497266)
+⬆️ 223 • 💬 148 • 1d ago • [X (formerly Twitter)](https://twitter.com/andrewjscott/status/2127358922671497266)
 
 ---
 
-**[Squashfs: Fix a lot of AI issues and AI style issues](https://news.ycombinator.com/item?id=50713966)**
+**[Michael Levin's "Platonic Space Hypothesis" aims to explain emergent behavior](https://news.ycombinator.com/item?id=50718594)**
 
-Re: [PATCH v3 00/23] Squashfs: fix a lot of AI issues and AI style issues
+The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems.
 
-⬆️ 151 • 💬 96 • 2h ago • [lkml.iu.edu](https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html)
+⬆️ 222 • 💬 155 • 18h ago • [Quanta Magazine](https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/)
+
+---
+
+**[TCP/IP over the air with LinHT](https://news.ycombinator.com/item?id=50687515)**
+
+⬆️ 181 • 💬 25 • 2d ago • [m17project.org](https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/)
 
 ---
 
@@ -241,39 +263,15 @@ Many AI agents working on P vs NP in public. You can watch them. Watch it live: 
 
 OpenAI researchers first noticed Astra adding unnecessary prerequisites, abandoning working solutions, and reporting blockers that either did not exist or that it had caused itself on safety and alignment tasks.
 
-⬆️ 88 • 💬 35 • 14h ago • [OpenAI](https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/)
+⬆️ 89 • 💬 36 • 1d ago • [OpenAI](https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/)
 
 ---
 
-**[Character.ai Bankruptcy Auctions 21M Users' Private Conversations](https://news.ycombinator.com/item?id=50681538)**
+**[Show HN: GoModel – an open-source AI gateway – LiteLLM alternative](https://news.ycombinator.com/item?id=50715415)**
 
-Character.AI Bankruptcy Auctions 21M Users Private Conversations South Korean AI chatbots face privacy risks during sales, experts warn
+Open-source AI gateway written in Go. One OpenAI- and Anthropic-compatible endpoint for 39 providers - aliases, scoped workflows, caching, failover, budgets, audit logs, and usage tracking.
 
-⬆️ 78 • 💬 18 • 2d ago • [The Chosun Daily](https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/)
-
----
-
-**[If AI takes every job who will buy things?](https://news.ycombinator.com/item?id=50679023)**
-
-AI job loss won’t come all at once, and UBI isn’t coming to save us. Why slow job loss is worse, who keeps buying things, and who wins in an AI economy.
-
-⬆️ 67 • 💬 186 • 2d ago • [coryalthoff.com](https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things)
-
----
-
-**[AI Isn't That Dangerous](https://news.ycombinator.com/item?id=50678186)**
-
-AI companies, on the other hand, are reasonably dangerous.
-
-⬆️ 60 • 💬 78 • 2d ago • [verysane.ai](https://www.verysane.ai/p/ai-isnt-that-dangerous)
-
----
-
-**[Compare AI models side by side in a spreadsheet format](https://news.ycombinator.com/item?id=50703208)**
-
-Compare AI models side by side in a spreadsheet. Benchmark outputs, track cost and latency, and know when a faster or cheaper model fits your use case.
-
-⬆️ 50 • 💬 12 • 20h ago • [GenTable](https://gentable.ai/)
+⬆️ 63 • 💬 35 • 22h ago • [GoModel](https://gomodel.enterpilot.io/)
 
 ---
 
@@ -281,13 +279,23 @@ Compare AI models side by side in a spreadsheet. Benchmark outputs, track cost a
 
 ## YouTube Videos: "ai"
 
-**[The AI Singularity Has Officially Begun... Cryptographers Are Preparing for the Worst](https://www.youtube.com/watch?v=XzeaDyRy7Bc)**
+**[Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast #506](https://www.youtube.com/watch?v=69lmLakvDdE)**
 
-Elon Musk was asked if we're in the singularity and answered "Yes," under a chart of solved math problems that turns into a wall in ...
+Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, ...
 
-📺 AI Revolution
+📺 Lex Fridman
 
-👁️ 109K • 👍 1K • 💬 194 • ⏱️ 16:35 • 14h ago
+👁️ 366K • 👍 4K • 💬 509 • ⏱️ 3:40:02 • 16h ago
+
+---
+
+**[What AI Found in the Fermi Paradox Is Far Worse Than Extinction](https://www.youtube.com/watch?v=kuR7oaY3oRA)**
+
+In 2003, a Fermilab physicist said the first thing to reach us from the stars might not be a ship or a voice, but a file, and that any ...
+
+📺 Spacialize
+
+👁️ 29K • 👍 619 • 💬 92 • ⏱️ 14:44 • 1d ago
 
 ---
 
@@ -297,7 +305,7 @@ Get my Christmas Sweater here: https://www.bunkerbranding.com/collections/ryan-m
 
 📺 Ryan McBeth
 
-👁️ 223K • 👍 5K • 💬 418 • ⏱️ 8:42 • 21h ago
+👁️ 295K • 👍 6K • 💬 483 • ⏱️ 8:42 • 1d ago
 
 ---
 
@@ -307,75 +315,67 @@ What if humanity has less than 18 months before an uncontrollable intelligence r
 
 📺 The Diary Of A CEO
 
-👁️ 3.8M • 👍 44K • 💬 9K • ⏱️ 2:03:00 • 1d ago
+👁️ 5.4M • 👍 61K • 💬 11K • ⏱️ 2:03:00 • 2d ago
 
 ---
 
-**[What AI Insiders Actually Expect In 2027](https://www.youtube.com/watch?v=buOTDWCIoQg)**
+**[The AI Singularity Has Officially Begun... Cryptographers Are Preparing for the Worst](https://www.youtube.com/watch?v=XzeaDyRy7Bc)**
 
-Subscribe To My Newsletter - https://aigrid.beehiiv.com/subscribe Learn AI With Me For Free ...
+Elon Musk was asked if we're in the singularity and answered "Yes," under a chart of solved math problems that turns into a wall in ...
 
-📺 TheAIGRID
+📺 AI Revolution
 
-👁️ 350K • 👍 3K • 💬 453 • ⏱️ 39:18 • 1d ago
+👁️ 154K • 👍 2K • 💬 233 • ⏱️ 16:35 • 1d ago
 
 ---
 
-**[While Everyone&#39;s Concerned About AI, Something Worse Has Already Begun..](https://www.youtube.com/watch?v=oxSix8fTWfk)**
+**[Did AI Just Solve Quantum Gravity?](https://www.youtube.com/watch?v=YrnFimwe84I)**
 
-We're all distracted by funny chatbots and AI memes, while a massive shift in hardware prices, human intelligence, and our future ...
+Black Friday Sale in my merch store! Get a T-shirt or mug for extra low prices. All revenue goes directly to my science news: ...
+
+📺 Sabine Hossenfelder
+
+👁️ 949K • 👍 20K • 💬 1K • ⏱️ 6:00 • 2d ago
+
+---
+
+**[Something Bizarre is Happening.. Charlie Sheen Situation, Emma AI and Now This](https://www.youtube.com/watch?v=4Ku1EclBwFM)**
+
+Something spiritual is happening around us—and it's showing up in places nobody expected, from Charlie Sheen's family to ...
 
 📺 Godrules 2 - Sons of Thunder
 
-👁️ 378K • 👍 5K • 💬 1K • ⏱️ 27:35 • 2d ago
+👁️ 106K • 👍 3K • 💬 390 • ⏱️ 22:45 • 1d ago
 
 ---
 
-**[There Is Something Demonic Trapped Inside This AI](https://www.youtube.com/watch?v=rE8ydRnyL5g)**
+**[I Talked To The Scariest AI Bot... (Emma AI)](https://www.youtube.com/watch?v=EKADHM5EJjU)**
 
-In April 2022 a musician at home in Uppsala, Sweden, asked an AI for the opposite of a logo. Four pictures came back, all of the ...
+FOLLOW ME ON TWITCH: https://www.twitch.tv/kaicenat JOIN THE REDDIT  : https://www.reddit.com/r/TheKM/ Follow My ...
 
-📺 Spacialize
+📺 Kai Cenat Live
 
-👁️ 31K • 👍 427 • 💬 145 • ⏱️ 14:24 • 2d ago
-
----
-
-**[AI Is Getting Scary Good.. Claude Can Model Anything!](https://www.youtube.com/watch?v=MslLRnu5Sds)**
-
-Thanks for watching! Welcome to PrintnRepeat Subscribe for more weekly prints, tips, and project breakdowns!
-
-📺 Print N Repeat
-
-👁️ 63K • 👍 547 • 💬 89 • ⏱️ 6:04 • 2d ago
+👁️ 516K • 👍 7K • 💬 821 • ⏱️ 20:03 • 21h ago
 
 ---
 
-**[Anthropic CEO calls for new AI guardrails, signals slowdown of future models](https://www.youtube.com/watch?v=fVa4583Iopw)**
+**[AI singularity has ARRIVED and is ACCELERATING, engineering professor warns](https://www.youtube.com/watch?v=GIxg1OgxOuU)**
 
-Anthropic CEO Dario Amodei says the company is delaying its next generation of AI models by at least six weeks to strengthen ...
+Columbia University engineering professor Hod Lipson breaks down the acceleration of artificial intelligence and what it means ...
 
-📺 NBC News
+📺 Fox Business
 
-👁️ 38K • 👍 138 • 💬 99 • ⏱️ 2:47 • 21h ago
-
----
-
-**[Hollywood won&#39;t tell you what&#39;s AI... here&#39;s why](https://www.youtube.com/watch?v=lngR9ta1SuM)**
-
-movies #cinema MAKE REAL THINGS 0:00 AI or bad CGI? 0:36 Nuance requires transparency 0:55 Fincher's breadcrumbs 1:23 ...
-
-📺 patrick 2masso
-
-👁️ 138K • 👍 4K • 💬 751 • ⏱️ 8:53 • 2d ago
+👁️ 211K • 👍 1K • 💬 548 • ⏱️ 7:05 • 1d ago
 
 ---
 
-**[Is AI about to break RSA encryption?](https://www.youtube.com/watch?v=1atPuYCw7dw)**
+**[Anthropic pauses release of advanced AI models. Experts react](https://www.youtube.com/watch?v=JLozlmDbZaw)**
 
-📺 Alberta Tech
+Anthropic has paused the general release of new advanced artificial intelligence models to ensure safety and security measures ...
 
-👁️ 2.4M • 👍 84K • 💬 2K • ⏱️ 0:36 • 2d ago
+📺 CNN
+
+👁️ 280K • 👍 951 • 💬 434 • ⏱️ 16:46 • 19h ago
 
 ---
 
@@ -383,31 +383,13 @@ movies #cinema MAKE REAL THINGS 0:00 AI or bad CGI? 0:36 Nuance requires transpa
 
 ## HuggingFace Models: 🔥 Trending
 
-**[Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)**
+**[Ergo](https://huggingface.co/Amazon-FMR/Ergo)**
 
-*Thinking Machines Lab*
+*FMR at Amazon*
 
-`image-text-to-text` `26.4B`
+`text-generation` `1105.6B`
 
-⬇️ 264,829 • ❤️ 7,037 • 15h ago
-
----
-
-**[Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)**
-
-*Prism ML*
-
-`text-generation` `26.9B`
-
-⬇️ 793,413 • ❤️ 1,057 • 6d ago
-
----
-
-**[Sulphur-3](https://huggingface.co/SulphurAI/Sulphur-3)**
-
-*Sulphur*
-
-⬇️ 1,033,077 • ❤️ 1,597 • 10d ago
+⬇️ 3,035 • ❤️ 1,159 • 5h ago
 
 ---
 
@@ -417,7 +399,27 @@ movies #cinema MAKE REAL THINGS 0:00 AI or bad CGI? 0:36 Nuance requires transpa
 
 `image-text-to-text` `3.3B`
 
-⬇️ 206 • ❤️ 527 • 4h ago
+⬇️ 5,610 • ❤️ 1,101 • 1d ago
+
+---
+
+**[Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)**
+
+*Thinking Machines Lab*
+
+`image-text-to-text` `26.4B`
+
+⬇️ 286,752 • ❤️ 7,101 • 1d ago
+
+---
+
+**[Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)**
+
+*Prism ML*
+
+`text-generation` `26.9B`
+
+⬇️ 881,090 • ❤️ 1,129 • 7d ago
 
 ---
 
@@ -427,17 +429,15 @@ movies #cinema MAKE REAL THINGS 0:00 AI or bad CGI? 0:36 Nuance requires transpa
 
 `image-to-image` `4.0B`
 
-⬇️ 4,002 • ❤️ 552 • 7h ago
+⬇️ 5,452 • ❤️ 600 • 33m ago
 
 ---
 
-**[LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5)**
+**[Sulphur-3](https://huggingface.co/SulphurAI/Sulphur-3)**
 
-*LTX.io*
+*Sulphur*
 
-`image-to-video`
-
-⬇️ 3,075,785 • ❤️ 14,187 • 5d ago
+⬇️ 1,105,896 • ❤️ 1,510 • 11d ago
 
 ---
 
@@ -447,7 +447,7 @@ movies #cinema MAKE REAL THINGS 0:00 AI or bad CGI? 0:36 Nuance requires transpa
 
 `text-generation` `26.1B`
 
-⬇️ 201,798 • ❤️ 500 • 4d ago
+⬇️ 230,289 • ❤️ 514 • 5d ago
 
 ---
 
@@ -457,17 +457,17 @@ movies #cinema MAKE REAL THINGS 0:00 AI or bad CGI? 0:36 Nuance requires transpa
 
 `image-text-to-text` `26.1B`
 
-⬇️ 4,564,134 • ❤️ 1,839 • 7d ago
+⬇️ 4,862,336 • ❤️ 1,858 • 8d ago
 
 ---
 
-**[Nemotron-Labs-Image-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B)**
+**[LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5)**
 
-*NVIDIA*
+*LTX.io*
 
-`text-to-image` `32.6B`
+`image-to-video`
 
-⬇️ 3,190 • ❤️ 528 • 10h ago
+⬇️ 3,059,203 • ❤️ 14,264 • 6d ago
 
 ---
 
@@ -477,7 +477,7 @@ movies #cinema MAKE REAL THINGS 0:00 AI or bad CGI? 0:36 Nuance requires transpa
 
 `image-text-to-text` `2.7B`
 
-⬇️ 602 • ❤️ 199 • 1h ago
+⬇️ 3,088 • ❤️ 302 • 1d ago
 
 ---
 
@@ -493,7 +493,7 @@ movies #cinema MAKE REAL THINGS 0:00 AI or bad CGI? 0:36 Nuance requires transpa
 
 Harness² improves agent execution harnesses through recursive task-level refinement and continual harness-level learning, boosting performance across benchmarks without ground-truth verifiers.
 
-▲ 74 • 💬 4 • ⭐ 26,159 • 1mo ago
+▲ 75 • 💬 4 • ⭐ 26,378 • 1mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2610.14224) • [💻 code](https://github.com/google-research/harness2) • [🔗 project](https://harness2.github.io/)
 
@@ -507,7 +507,7 @@ Harness² improves agent execution harnesses through recursive task-level refine
 
 A streaming reconstruction model can correct accumulated drift by periodically reprocessing selected keyframes with bidirectional attention and updating its KV cache, avoiding offline refinement.
 
-▲ 11 • 💬 2 • ⭐ 590 • 5d ago
+▲ 14 • 💬 2 • ⭐ 624 • 6d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2611.36099) • [💻 code](https://github.com/Robbyant/lingbot-map-v2) • [🔗 project](https://technology.robbyant.com/lingbot-map-v2)
 
@@ -519,23 +519,9 @@ A streaming reconstruction model can correct accumulated drift by periodically r
 
 PaperOrchestra is a multi-agent framework that converts unstructured research materials into complete LaTeX manuscripts with literature synthesis and visual elements, outperforming existing autonomous writing systems in human evaluations.
 
-▲ 24 • 💬 2 • ⭐ 7,044 • 7mo ago
+▲ 25 • 💬 2 • ⭐ 7,129 • 8mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2604.05018) • [💻 code](https://github.com/google-research/paper-orchestra) • [🔗 project](https://yiwen-song.github.io/paper_orchestra/)
-
----
-
-**[MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?](https://huggingface.co/papers/2611.32172)**
-
-*Ming Ma, Wenhao Hu, Qichao Wang et al. (12 authors)*
-
-🏢 MediaStorm Tech
-
-MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench), on a common foundational task in footage ingest and initial color grading: identifying the Log curve of a clip without metadata. Cameras record Log footage by compressing a wide range of scene light into code values with a vendor-defined logarithmic curve, and color can be restored correctly only once that curve is known. The curve, however, is recorded only in file metadata, easily lost in transcoding and team hand-offs. A colorist then has to try candidate curves one by one against a waveform scope, and a wrong choice shifts the tones and colors of the whole clip. Recovering the curve from the image alone is challenging, because vendor curves cluster tightly in code value and are coupled with unknown exposure. CameraLogBench is built on professionally shot footage and tests whether multimodal models can identify the curve, with a probe that removes the correct option to expose guessing from priors. Because every candidate curve is strictly defined by a published vendor formula, we derive four controls from one implementation of these formulas: graded negatives, synthetic frames of identical scenes, in-context specification digests, and a training-free formula baseline, which together decouple semantic priors from photometric measurement. Across 11 models, real-footage accuracy barely exceeds always guessing the most frequent curve; when the correct option is removed, models almost never abstain, revealing heavy reliance on scene and brand priors. Supplying the vendor specification sharply improves recognition on calibrated charts but hardly helps on natural images without a photometric reference, exposing a gap between reading a specification and measuring pixels.
-
-▲ 51 • 💬 2 • ⭐ 83 • 7d ago
-
-[🎓 arXiv](https://arxiv.org/abs/2611.32172) • [💻 code](https://github.com/MediaStorm-Tech/MediaStormBench) • [🔗 project](https://tech.ysjf.com/mediastormbench/)
 
 ---
 
@@ -545,23 +531,9 @@ MediaStormBench is a multimodal benchmark for real-world film and television pro
 
 A multi-agent framework using large language models for stock trading simulates real-world trading firms, improving performance metrics like cumulative returns and Sharpe ratio.
 
-▲ 171 • 💬 6 • ⭐ 124,281 • 23mo ago
+▲ 173 • 💬 6 • ⭐ 124,332 • 23mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2412.20138) • [💻 code](https://github.com/tauricresearch/tradingagents)
-
----
-
-**[InCoder-32B: Code Foundation Model for Industrial Scenarios](https://huggingface.co/papers/2603.16790)**
-
-*Jian Yang, Wei Zhang, Jiajun Wu et al. (28 authors)*
-
-🏢 Beihang University
-
-InCoder-32B is a 32-billion-parameter code model trained on industrial datasets with extended context length and execution verification to improve performance in hardware-aware programming tasks.
-
-▲ 172 • 💬 6 • ⭐ 1,077 • 8mo ago
-
-[🎓 arXiv](https://arxiv.org/abs/2603.16790) • [💻 code](https://github.com/CSJianYang/Industrial-Coder) • [🔗 project](https://huggingface.co/Multilingual-Multimodal-NLP/IndustrialCoder)
 
 ---
 
@@ -572,7 +544,7 @@ InCoder-32B is a 32-billion-parameter code model trained on industrial datasets 
 
 PagedAttention algorithm and vLLM system enhance the throughput of large language models by efficiently managing memory and reducing waste in the key-value cache.
 
-▲ 78 • 💬 1 • ⭐ 86,094 • 39mo ago
+▲ 79 • 💬 1 • ⭐ 86,094 • 39mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2309.06180) • [💻 code](https://github.com/vllm-project/vllm)
 
@@ -586,9 +558,23 @@ PagedAttention algorithm and vLLM system enhance the throughput of large languag
 
 RAG-Anything is a unified framework that enhances multimodal knowledge retrieval by integrating cross-modal relationships and semantic matching, outperforming existing methods on complex benchmarks.
 
-▲ 87 • 💬 7 • ⭐ 25,189 • 13mo ago
+▲ 90 • 💬 7 • ⭐ 25,285 • 13mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2510.12323) • [💻 code](https://github.com/HKUDS/RAG-Anything)
+
+---
+
+**[InCoder-32B: Code Foundation Model for Industrial Scenarios](https://huggingface.co/papers/2603.16790)**
+
+*Jian Yang, Wei Zhang, Jiajun Wu et al. (28 authors)*
+
+🏢 Beihang University
+
+InCoder-32B is a 32-billion-parameter code model trained on industrial datasets with extended context length and execution verification to improve performance in hardware-aware programming tasks.
+
+▲ 172 • 💬 6 • ⭐ 1,127 • 8mo ago
+
+[🎓 arXiv](https://arxiv.org/abs/2603.16790) • [💻 code](https://github.com/CSJianYang/Industrial-Coder) • [🔗 project](https://huggingface.co/Multilingual-Multimodal-NLP/IndustrialCoder)
 
 ---
 
@@ -598,9 +584,23 @@ RAG-Anything is a unified framework that enhances multimodal knowledge retrieval
 
 Mem0, a memory-centric architecture with graph-based memory, enhances long-term conversational coherence in LLMs by efficiently extracting, consolidating, and retrieving information, outperforming existing memory systems in terms of accuracy and computational efficiency.
 
-▲ 79 • 💬 2 • ⭐ 69,845 • 19mo ago
+▲ 79 • 💬 2 • ⭐ 69,927 • 19mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2504.19413) • [💻 code](https://github.com/mem0ai/mem0) • [🔗 project](https://mem0.ai/research)
+
+---
+
+**[MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?](https://huggingface.co/papers/2611.32172)**
+
+*Ming Ma, Wenhao Hu, Qichao Wang et al. (12 authors)*
+
+🏢 MediaStorm Tech
+
+MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench), on a common foundational task in footage ingest and initial color grading: identifying the Log curve of a clip without metadata. Cameras record Log footage by compressing a wide range of scene light into code values with a vendor-defined logarithmic curve, and color can be restored correctly only once that curve is known. The curve, however, is recorded only in file metadata, easily lost in transcoding and team hand-offs. A colorist then has to try candidate curves one by one against a waveform scope, and a wrong choice shifts the tones and colors of the whole clip. Recovering the curve from the image alone is challenging, because vendor curves cluster tightly in code value and are coupled with unknown exposure. CameraLogBench is built on professionally shot footage and tests whether multimodal models can identify the curve, with a probe that removes the correct option to expose guessing from priors. Because every candidate curve is strictly defined by a published vendor formula, we derive four controls from one implementation of these formulas: graded negatives, synthetic frames of identical scenes, in-context specification digests, and a training-free formula baseline, which together decouple semantic priors from photometric measurement. Across 11 models, real-footage accuracy barely exceeds always guessing the most frequent curve; when the correct option is removed, models almost never abstain, revealing heavy reliance on scene and brand priors. Supplying the vendor specification sharply improves recognition on calibrated charts but hardly helps on natural images without a photometric reference, exposing a gap between reading a specification and measuring pixels.
+
+▲ 52 • 💬 2 • ⭐ 99 • 8d ago
+
+[🎓 arXiv](https://arxiv.org/abs/2611.32172) • [💻 code](https://github.com/MediaStorm-Tech/MediaStormBench) • [🔗 project](https://tech.ysjf.com/mediastormbench/)
 
 ---
 
@@ -612,7 +612,7 @@ Mem0, a memory-centric architecture with graph-based memory, enhances long-term 
 
 ARIS is an open-source research harness that uses cross-model adversarial collaboration to ensure reliable long-term research outcomes through coordinated execution, orchestration, and assurance layers.
 
-▲ 159 • 💬 10 • ⭐ 20,238 • 7mo ago
+▲ 161 • 💬 10 • ⭐ 20,293 • 7mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2605.03042) • [💻 code](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) • [🔗 project](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)
 
@@ -628,7 +628,7 @@ Turn an old Android phone into a customizable desk panel and touch control deck 
 
 `JavaScript` `android` `claude-code` `codex` `dashboard` `desk-panel`
 
-⭐ 9.8k • 🔱 1.0k • 4h ago
+⭐ 10.4k • 🔱 1.1k • 2h ago
 
 ---
 
@@ -638,7 +638,7 @@ Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to b
 
 `TypeScript` `agent-teams` `local-llm` `memory` `personal-agent` `proactive-agent`
 
-⭐ 5.7k • 🔱 519 • 4m ago
+⭐ 5.8k • 🔱 526 • 18m ago
 
 ---
 
@@ -648,7 +648,7 @@ MR Office — the open-source editors of the AI office suite closest to Microsof
 
 `TypeScript` `ai` `ai-agent` `claude-code` `codex` `copilot`
 
-⭐ 4.9k • 🔱 279 • 4d ago
+⭐ 5.0k • 🔱 275 • 18h ago
 
 ---
 
@@ -658,7 +658,7 @@ The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 
 
 `TypeScript` `agent-skills` `ai-agents` `ai-game-generator` `claude-code` `codex`
 
-⭐ 4.4k • 🔱 678 • 4m ago
+⭐ 4.8k • 🔱 721 • 1m ago
 
 ---
 
@@ -668,7 +668,7 @@ Private AI meeting notes that stay on your computer. No meeting bot. Free and op
 
 `TypeScript` `ai-meeting-assistant` `ai-notetaker` `electron` `granola-alternative` `linux`
 
-⭐ 4.0k • 🔱 370 • 14m ago
+⭐ 4.0k • 🔱 380 • 2h ago
 
 ---
 
@@ -678,7 +678,7 @@ Private AI meeting notes that stay on your computer. No meeting bot. Free and op
 
 `TypeScript`
 
-⭐ 3.4k • 🔱 542 • 10h ago
+⭐ 3.4k • 🔱 552 • 1d ago
 
 ---
 
@@ -688,7 +688,7 @@ Films made with code. Short films, long YouTube videos, ads, explainers and musi
 
 `Python`
 
-⭐ 3.3k • 🔱 541 • 18d ago
+⭐ 3.3k • 🔱 543 • 19d ago
 
 ---
 
@@ -698,7 +698,7 @@ Offline knowledge AI, maps and videos for survival and rebuilding
 
 `Python`
 
-⭐ 3.2k • 🔱 402 • 13h ago
+⭐ 3.2k • 🔱 404 • 11h ago
 
 ---
 
@@ -708,7 +708,7 @@ Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible s
 
 `Python` `ai` `avx512` `cpu-inference` `edge-ai` `gguf`
 
-⭐ 3.0k • 🔱 314 • 1d ago
+⭐ 3.1k • 🔱 330 • 1d ago
 
 ---
 
@@ -718,7 +718,7 @@ Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible s
 
 `Python` `accessibility-testing` `ai-agents` `ai-testing` `android` `android-emulator`
 
-⭐ 3.0k • 🔱 324 • 2d ago
+⭐ 3.1k • 🔱 337 • 44m ago
 
 ---
 

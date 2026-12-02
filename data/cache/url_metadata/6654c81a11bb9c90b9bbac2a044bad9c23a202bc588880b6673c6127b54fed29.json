@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-02T12:54:17.675110+00:00",
+  "data": {
+    "url": "https://gomodel.enterpilot.io/",
+    "title": "GoModel - AI Gateway in Go and MCP proxy",
+    "description": "Open-source AI gateway written in Go. One OpenAI- and Anthropic-compatible endpoint for 39 providers - aliases, scoped workflows, caching, failover, budgets, audit logs, and usage tracking.",
+    "image": "https://gomodel.enterpilot.io/og-image.png",
+    "favicon": "https://gomodel.enterpilot.io/favicon.svg",
+    "site_name": "GoModel",
+    "author": null,
+    "keywords": null
+  }
+}

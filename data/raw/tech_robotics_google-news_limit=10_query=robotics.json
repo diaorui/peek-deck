@@ -5,14 +5,14 @@
   "search_query": "robotics",
   "articles": [
     {
-      "headline": "China restricts exports of humanoid robots \u2014 and underlying tech",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93b05sRm4tSjM1TFpkZUVJTThESnNya1NDSEF1VFZjTmhoVmdFS0NydllSSWVkWG9Nc2lfSmNMR2tTRjVPQzVrUXI1LTBreTBRaUx1YXU0MzRhSkljSUVLRktmZjZVN2tET2M1eTV5b3R5SlBjWEJyN3U2MGNPZ9IBgwFBVV95cUxOVUxpdmN4MGxvVmJXUWVMMlBBNlgtVmZaR21VUUNLTHZERE9wWnUwbktqdE5VOF9nNzRkdTdxZ3JxVC1jTXFYaTlzTzNqdUdrNWNMTE1ZcDY5SVRZRGpDM3hwX2ZrOUlfVENKSHJMekZ3WVlkU1lGMHlpVF9IN3dTS08xWQ?oc=5",
-      "pub_date": 1796093760.0,
-      "article_url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108561170-1796089847099-gettyimages-2294914356-AFP_C8D49U8.jpeg?v=1796089895&w=1920&h=1080",
-      "description": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas."
+      "headline": "There\u2019s a lot of open-source robotics data all of a sudden",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWEVkRWd0bnE5bVNYSWlQR01xUXhJMlEwUXFXb2g4ZEI3dmRXX2xWOUlfWUsyV2hXQ2xoeE8yeEtDNGhpekZxamJxNTQtVU9kQjQtM2h1UUM5NmNMXzlTblhuV1pEUGxSQVlPY2F1end0SG9ZR1RwMkp5VElKemJ2b3RWMkFvOUV0bExSOG1GMXhUTDYxZnVZ?oc=5",
+      "pub_date": 1796158204.0,
+      "article_url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/IMG_1827-rotated.jpg?resize=900,1200",
+      "description": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots."
     },
     {
       "headline": "China\u2019s new export rules may block US access to robotics hardware",
@@ -25,86 +25,86 @@
       "description": "US companies like Tesla still depend heavily on China\u2019s robotics supply chain."
     },
     {
-      "headline": "China Curbs Some Humanoid Robot Exports Over Security Concerns",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeXo5QTQ4S0JJcnNaTW9kZV9oTzkxajZMVFpRWkN5ZWxRZVZBRnl4cGZyaVkycXJIbEVvbXFmVHJhNzZya3dRbUlNVVZmUzZLNXVEcmxnNFVVbjdFSG5VT3hvaWk4bGExaWR2R19ZVGFoQ09hR01rMWpMUmMxSUxJMnhGWU5hNnY2MGxfbHpBam9QQ2lrTXBEU0lZcUtuVmhxWXJQMEhQS2kyMkNYaGNReHYzMA?oc=5",
-      "pub_date": 1796094480.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns",
-      "image": null,
-      "description": null
+      "headline": "A new form of memory helps robots learn complex skills",
+      "source": "MIT News",
+      "source_url": "https://news.mit.edu",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU1hPVW9NNUhRVFNlMWN1S2ZuV3k5RnRpSnNYOGpNM1d0RXRSV19UbENwRHlqUjk3Skxlek5tZ3FIa3pYVmVfallMN2RGaVVZUWhGdG0wcHk5VVBnMlg4MkVqcXEwZTBjX1RNc1FFajE5UEJqbU1sWHZSUEdFQlVjVjFtU1IwQ00?oc=5",
+      "pub_date": 1796160900.0,
+      "article_url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "image": "https://news.mit.edu/sites/default/files/images/202611/mit-csail-vlm-learning.jpg",
+      "description": "To help robots become more reactive and resource-efficient, large vision-language models train a smaller \u201cWorkspace Model\u201d to remember salient details about the machine\u2019s surroundings. It converts videos and spatial data into muscle memory, helping robots plan their moves quickly."
     },
     {
-      "headline": "\u2018A lot of red tape\u2019: why China\u2019s new robotics export controls will hurt US tech",
-      "source": "South China Morning Post",
-      "source_url": "https://www.scmp.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUUxTM2dmOC1YLWp1TU5FdlI5VV9EOFJReU1GSWt5T2tEZkFtRkNYZGUydm9DN3ZkLUxVczlpQVoybC1td3pOaFZnUmtXT3dNYVM2VnhMUjlFZFVwZnVQOFFaTHpDYWNSREZmeHNXNkk3U28zNE8wRm5aUTVxcnpHcTViZzk1V1V5X0Y5RXB0N21KMWp1NHpobHh0clJLbXdCQjdPTldpTGYwcVNXSUtGRDFyNWlPd1lwdU1CeWVwVXlxQdIBwgFBVV95cUxQY0hja2VMdGwtT002WVNHSm9oa0YzSW9panZVbS1PREZ0eTZsWGVTVUxDQ3BQdllsbFJZRmRWa0dQWEhiNTlWdC0xNHFpQVRzVnEzMFVhNjA2ZUxaR240U3p6WlowWEdaQlpnWGEyR1l2a21STl9VSlktckNIT3ZpRzRrN2w0V0h4TUc4b3hDQXlsQTlTTTdEZFJvaGlqS3h6WHZDSGJrcmV2cjNzQ1h2RkN0djE2QXB1S0JQcE1HNHZOQQ?oc=5",
-      "pub_date": 1796133618.0,
-      "article_url": "https://www.scmp.com/tech/tech-war/article/3376470/chinas-new-robotics-export-controls-will-harm-us-innovation-analysts-warn",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "What to know as China tightens export controls on advanced robots, citing national security",
-      "source": "Newsday",
-      "source_url": "https://www.newsday.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1eGt5amJKMUJQN0Rocy1HQ0JfVXRMMmFkUTdDNEZ6YmVBYUxGamJSYzduSU8wS3VDU2VFbDVGVF81Qmc5bWY4NUxUYjE5dEU2XzJ4ekRrbl9za09sOTktdnBEdkFvWEZMOGQtdEJZR3hBeTZuVWhCcnhpTQ?oc=5",
-      "pub_date": 1796128706.0,
-      "article_url": "https://www.newsday.com/business/china-robots-military-us-export-t26509",
-      "image": "https://cdn.newsday.com/ace/c:NGU0M2I2MGMtN2M0MS00:MjA4MzdhYWItMjFkZC00/landscape/1280",
-      "description": "China has introduced new export controls for advanced robots with potential military uses, including four-legged robot dogs."
-    },
-    {
-      "headline": "Chemistry raises $500 million second fund to back physical AI, robotics, and drug discovery",
-      "source": "Fortune",
-      "source_url": "https://fortune.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSWU0cTRJRUNsZWc1TUpUUWNIR3dEOEhnVUduSkNzMnVhd1dtY0Iya2YzTWc4N20xcjdxVmdHNnJ1RTkydzRlWmVkMEtCNHNSRmRjTk1QWGRxbGZhQkd0OXpTYy15aXYxc2xJNVgtRmk5VHpuaDlJNVotTEJqdW82OHNnd2plSnRrYktEYS1IOUFQbUJtT1lMcHB4RFNUTXJUMEF3eDdHRm5aUDNTUzdfalVkNA?oc=5",
-      "pub_date": 1796039580.0,
-      "article_url": "https://fortune.com/2026/11/30/chemistry-raises-500-million-second-fund-back-physical-ai-robotics-drug-discovery/",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/11/Screenshot-2026-11-24-at-55255-PM-1.png?resize=1200,600",
-      "description": "Chemistry has raised $500 million for its second fund, the firm exclusively confirmed to Fortune. That\u2019s up from their $350 million first fund in 2024."
-    },
-    {
-      "headline": "Leopold Aschenbrenner\u2019s next big AI bet: billions of robots",
-      "source": "Business Insider",
-      "source_url": "https://www.businessinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVGZUZTljenN0aFhhMXRDemJTNGpnVDhHYTFwOEtvZ1FxemFoWFU4bTA1VThIZDhxTm4tZTA5SlVkU2J6dWduaVpQcFVXUGowMHpEWnNuSUJILTE2R1hXbHo1TkpjQVpxaWVKRS1tajRFTngxWE5vMU9sdUU0U0o2U014Y1cyc1N3MjVyVUQzdzJWZ2xoMVB0TjIyZlZkN3JaMlRPTUNST1NRV01iYXc?oc=5",
-      "pub_date": 1795983120.0,
-      "article_url": "https://www.businessinsider.com/leopold-aschenbrenner-says-robotics-chatgpt-moment-could-come-in-2027-2026-11",
-      "image": "https://i.insider.com/6b0c821273f126f9eccbb79c?width=1200&format=jpeg",
-      "description": "Situational Awareness' leaked memo reveals its Physical Intelligence investment and search for robotics supply chain opportunities."
-    },
-    {
-      "headline": "Cygnus XL Cargo Craft Approaching Station for Robotic Capture",
-      "source": "NASA (.gov)",
-      "source_url": "https://www.nasa.gov",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcjFzT2M1VjdETldkdURXYk5LUldJTFUyUVFKWGVCYzJpTS1lNm9JdExsTG1rY2xOaWI3aUZxQkxsbjZyMWQxbFBVUTg3R0pueVFRbnRDQnlvVHlJVTBHUjVXTDM1WUltTi12bzFRNWZDVkRjNjBSRGVzSE9aN3VZQWx0V0ZobkpSVnBybTM1WDRkVmxPZXRZZ2tSNksydTBmOU9KUElBVk5Bc0dYMU9LekJtTkoxdw?oc=5",
-      "pub_date": 1796105650.0,
-      "article_url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-approaching-station-for-robotic-capture-2/",
-      "image": "https://images-assets.nasa.gov/image/iss074e0459132/iss074e0459132~large.jpg",
-      "description": "At approximately 2:35 a.m. EST, NASA astronauts Jessica Watkins and Luke Delaney will capture the Cygnus XL spacecraft using the International Space Station's Canadarm2 robotic arm."
-    },
-    {
-      "headline": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORHh2X1Q0cG9MMW91ZHVKRHhIWFV2VGFJYXlnUGVZZGNTSWJJSk8zSXlvdzI3N0JYcTRFOWFENUwtSGpFQk5hZEtsLUd4dWVJZkNxVVU2YjR0c25idXN0S1lwcnJFdmdES1Zzc3h3ajdJRU1KbzdRY1hmOTM2amJxSEVXeTNUbHZ3b2Y4TXZuSEljcnQyR0VMNWpmSDlWWEQ1SU1ReG43ZXZHcWgzd1RFTk11aTctODEyY0RVRS1BZXRwSHl4cEE?oc=5",
-      "pub_date": 1796004420.0,
-      "article_url": "https://www.reuters.com/markets/emerging/vietnam-china-jv-launches-automobile-factory-starts-building-chip-robotics-2026-11-30/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research",
-      "source": "NVIDIA Newsroom",
-      "source_url": "https://nvidianews.nvidia.com",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb182Z3ZoSTk5WnFWeGc3ak9hT2NDaHhiRm9hUXhaNTZTOTB5Y0JYZ3hha2cwOXN4NTkxSXNXc1JZUGVVT1VCR0pzczBOT1hhdGd2ZHhNQVNodTl5a2JpVjZkSWVwTlAybG90NWdBRURxeEUycjNLQkE5UzlKTUxOcWZsT1FMa1ZuMVUzQUpNQ2hfZ3lXV0laOG1mZkVTbjJ2d2xxUFdSbm1DamdWeHpPSmZndXBTMFlzUVF2dUtWM1g0XzJYbjc4R0NsSDJhMXBWdHB3MG1RM1FRUQ?oc=5",
+      "headline": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "source": "NVIDIA Blog",
+      "source_url": "https://blogs.nvidia.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ObjhNVmlvTXdka2E2dFAtdkxDWDhHSklveVdDcTBKRVZNeENuV2Z0ZWRMbkFvcGYyaHpGbGc0eXV3QWw2RUJQZFBEWHR0dFE0b3cwcjgwcDBZZWUweUJPdmhLeG9JOWNRUURPQWRQYUZNeUZfZjVOenl3?oc=5",
       "pub_date": 1796119665.0,
-      "article_url": "https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research",
-      "image": "https://iprsoftwaremedia.com/219/files/202612/262fd466b8485e1baa8eeeba2a42a8ff/6b0e5f743d6332d4ffd60cd8_nvidia-infra-across-industries/nvidia-infra-across-industries_ad979ad6-2f5d-42c7-8069-42a7a0628261-prv.jpg?v=ad979ad6-2f5d-42c7-8069-42a7a0628261",
-      "description": "NVIDIA today announced its platforms and software are expanding U.S. productivity and research, driving advances in energy management, robotics, wireless sensing, fusion research, healthcare and quantum computing."
+      "article_url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtcdc-robotics-corp-blog-1920x1080-1-1680x945.jpg",
+      "description": "NVIDIA\u2019s open robotics platform helps partners expand capacity across agriculture, manufacturing, logistics, construction and healthcare."
+    },
+    {
+      "headline": "An AI-driven robotic system for two-dimensional hetero-assemblies",
+      "source": "Nature",
+      "source_url": "https://www.nature.com",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81WjhQLUM2Nk9ScTJpYzAzLVZJZExEa2hibEF5RTh6TEN0MVhKNmFhaW12M0RPLWNqQ1lZOWptNHNDelFwOXNfbk5Odi1kRTl5YmZ0emdpd1BhWFN6a0M4?oc=5",
+      "pub_date": 1796124807.0,
+      "article_url": "https://www.nature.com/articles/s44460-026-00144-x",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Amazon launches Discovery Labs to find new materials faster",
+      "source": "About Amazon",
+      "source_url": "https://www.aboutamazon.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc1g1WHE0cUJQemNwX051LW5rcFBBTHZYdGJLd3N2bE1jdEFpMTN1MzZsRWtMWElMTTFLdThlaC1jS3FYRDNScUdzdTg4RWwzVUtEclJFRkJIVGx1c2xxazl3UWxQS2xIT1QxelIzUm9yMFFkb1VNVEVNcVAzNjBrdlcyYVl1VlY4ZGwwejh3S3ItbGs?oc=5",
+      "pub_date": 1796164181.0,
+      "article_url": "https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research",
+      "image": "https://assets.aboutamazon.com/dims4/default/b99c436/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F54%2Fd5%2F256afb89468085a1a9873f1a0735%2Famazon-lila-hero-1-amazon-news.jpeg",
+      "description": "The new scientific initiative will help Amazon find better coolants, lower-emission fuels, and recyclable packaging, and give other companies a way to speed up their own research."
+    },
+    {
+      "headline": "Will NVIDIA DRIVE Integration Boost Serve Robotics' Autonomy Push?",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY21nWWZFM2pOVmNpOWd5YTlnMlJQQmxSTTZDSEhMaS1BcEhxaXh4cVJSSTVCVGViTVpBZG5Iajl3Zi1xUmNhZ0lMdXF0aHdlUWhLZnN2a1dkVUxBTGRndkoyWkVuVWM3SlhlZl94X0pnZUNRTHk4bXhWQURJR285VkZaWXMtNzVvZ2t5eVlYOHE0R181WjZITzdCanVROFV0UlE?oc=5",
+      "pub_date": 1796133600.0,
+      "article_url": "https://finance.yahoo.com/technology/ai/articles/nvidia-drive-integration-boost-serve-140000954.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/1eec367b34eddf468951d73b3c379fe93c53101cdbc09595043933bebfddc4f7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2Fea5c4a7c6b8d9ab8a6bd75ec7048391c.jpg_up.jpg",
+      "description": "SERV's NVIDIA DRIVE integration expands its commercialization opportunities and advances autonomy development, but execution remains critical."
+    },
+    {
+      "headline": "New Serve Tech Helps Delivery Robots Get Along Better With People",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYndSN3pjZHZlWWtWR29YNDU5a2xXSWYwZ1NOYWpKbEc3VmtpaktWalNqcW5ZNmQyNlUxcS1GYTRpRkhSYUc2N2hBNVNWVndHT0JBM1RadlBUd0g0M0V6RWppa1RYWWVpZDBqdXJoY3U2ZzZXZGpxN0tOWDBjdXNKQmMtenlpUEwtX0FGdWJkOFZYQ2ZUZXk2M1h6ZUlKS0lmc3hiNmJ3NE92YmxsTzhjdGpmbjEySUU?oc=5",
+      "pub_date": 1796214600.0,
+      "article_url": "https://www.forbes.com/sites/edgarsten/2026/12/02/new-serve-tech-helps-delivery-robots-get-along-better-with-people/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Baram predicts robots will lead all wars, Israel eyes space, autonomous weapons",
+      "source": "The Jerusalem Post",
+      "source_url": "https://www.jpost.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Oazk4cHNxN3lJWldWRGtRTEZaME4xQnNxZG9mR05qSkR3S0FfS3d5RUlYUlNBVjFJSDZJZWRNcVFFYy1YaGE4cTBDM2ZjTkdLWVVtWHRVa0Uwa3R2dlNJUnhTcw?oc=5",
+      "pub_date": 1796201958.0,
+      "article_url": "https://www.jpost.com/defense-and-tech/article-916822",
+      "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/729980",
+      "description": "Baram said, \"We have used some of our surprises ...during these three years of war. One of our main focuses in our strategy is... to invent new surprises, many new surprises.\""
+    },
+    {
+      "headline": "A fundamentally new way of controlling robots with just one magnet",
+      "source": "Tech Xplore",
+      "source_url": "https://techxplore.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCMnNzSDJfbjA4SHdmMWduVjJuVFVUY2dFc0RIdXE3YzRKa252OFFubEpNMHhSbE51TllTX0swZ0F3QzJOQXZhQzdCc0lZVzRqUHpGUUF3ZURqV0F5a3lndzNOOVdXVUZ6UEJCamhya3V1alRzRGRr?oc=5",
+      "pub_date": 1796211602.0,
+      "article_url": "https://techxplore.com/news/2026-12-fundamentally-robots-magnet.html",
+      "image": null,
+      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-01T14:41:18.070950+00:00"
+  "fetched_at": "2026-12-02T12:54:48.648616+00:00"
 }
