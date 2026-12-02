@@ -33,20 +33,6 @@
       "site_name": "coindesk.com"
     },
     {
-      "title": "Show HN: The all-in cost of buying $1k of Bitcoin in 58 countries, updated daily",
-      "url": "https://www.cryptotruecost.com/en/bitcoin-cost-map/",
-      "hn_url": "https://news.ycombinator.com/item?id=50635343",
-      "author": "erez_leviim",
-      "points": 2,
-      "num_comments": 1,
-      "created_at": "2026-11-24T21:56:37Z",
-      "object_id": "50635343",
-      "image": "https://www.cryptotruecost.com/bitcoin-cost-map-share.png",
-      "description": "The all-in cost of buying $1,000 of Bitcoin in 58 countries: exchange fee, spread, deposit, currency conversion and withdrawal, at the cheapest exchange in each.",
-      "favicon": "https://www.cryptotruecost.com/apple-touch-icon.png",
-      "site_name": "CryptoTrueCost"
-    },
-    {
       "title": "Bitcoin Machine Code v0.4.0 \u2013 Experimental ASM/C Bitcoin node, daily fuzzing",
       "url": "https://bobclawblaw.github.io/bitcoinmachinecode/",
       "hn_url": "https://news.ycombinator.com/item?id=50711612",
@@ -73,20 +59,6 @@
       "description": null,
       "favicon": null,
       "site_name": "apnews.com"
-    },
-    {
-      "title": "Bitcoin mining is costing more than it's price",
-      "url": "https://www.mollywhite.net/micro/entry/202611212317",
-      "hn_url": "https://news.ycombinator.com/item?id=50632603",
-      "author": "DeepLogin",
-      "points": 2,
-      "num_comments": 0,
-      "created_at": "2026-11-24T18:45:39Z",
-      "object_id": "50632603",
-      "image": "https://www.mollywhite.net/assets/images/molly_illustration.png",
-      "description": "bitcoin is currently trading at less than $60,000 JPMorgan estimates it costs about $86,000 to mine one",
-      "favicon": "https://www.mollywhite.net/assets/images/icons/apple-touch-icon.png",
-      "site_name": "Molly White"
     },
     {
       "title": "Nah-core: Zero-dependency Python Bitcoin Taproot channel and <10MB verifier",
@@ -121,7 +93,7 @@
       "url": "https://goldprice.cafe/",
       "hn_url": "https://news.ycombinator.com/item?id=50699079",
       "author": "mrPaul658",
-      "points": 1,
+      "points": 2,
       "num_comments": 1,
       "created_at": "2026-11-30T12:45:32Z",
       "object_id": "50699079",
@@ -129,23 +101,9 @@
       "description": "Track spot prices, compare metal ratios, explore historical charts and follow market news at GoldPrice.Cafe.",
       "favicon": "https://goldprice.cafe/gold-valuation-apple-touch-icon.png?v=20260426",
       "site_name": "GoldPrice.Cafe"
-    },
-    {
-      "title": "Free pilot: BitSong AI, a music generator studio built on an open-weight model",
-      "url": "https://news.ycombinator.com/item?id=50713441",
-      "hn_url": "https://news.ycombinator.com/item?id=50713441",
-      "author": "Adriana_Bitsong",
-      "points": 7,
-      "num_comments": 4,
-      "created_at": "2026-12-01T11:13:25Z",
-      "object_id": "50713441",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": null
     }
   ],
-  "total_hits": 14,
+  "total_hits": 7,
   "has_metadata": true,
-  "fetched_at": "2026-12-01T14:40:47.861823+00:00"
+  "fetched_at": "2026-12-02T12:54:13.183241+00:00"
 }

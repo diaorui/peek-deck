@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-02T12:54:42.864548+00:00",
+  "data": {
+    "url": "https://pluang.com/en/news-feed/riset-kuantum-anthropic-tidak-ancam-bitcoin-ethereum",
+    "title": "Anthropic\u2019s quantum research does not show a pr... | Pluang",
+    "description": "Anthropic published four papers on November 30, including a quantum algorithm for structured lattice problems underlying NIST post-quantum standards. Coinbase said on December 1 that the research does not show a practical way to break Bitcoin or Ethereum, and customers and developers need to make no changes. The algorithm is not a working attack, would require a large quantum computer that does not exist yet, and its advantage appears only at problem sizes larger than those used in practice. An outside review panel recommended continuing the move to NIST standards, while Bitcoin and Ethereum's planned quantum-resistant upgrades rely on hash-based signatures not addressed by the research.",
+    "image": "https://image-cdn.pluang.com/web/news-cards/v2/CRYPTO/e7b42b64e90142dcf4c8a337230e83701e91be8ac0a1178db428b02f5215ff30-en.webp",
+    "favicon": "https://image-cdn.pluang.com/web/icons/180.png",
+    "site_name": null,
+    "author": "Blockonomi",
+    "keywords": null
+  }
+}

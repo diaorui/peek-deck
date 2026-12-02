@@ -8,10 +8,10 @@
       "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
       "url": "https://github.com/ersinkoc/phonebox",
       "preview_image": "https://opengraph.githubassets.com/8293c03a897c0b972e3ba3238895d6adceaece41e3cd8b5e6b53d228df8ff124/ersinkoc/phonebox",
-      "stars": 9800,
-      "stars_display": "9.8k",
-      "forks": 1022,
-      "forks_display": "1.0k",
+      "stars": 10402,
+      "stars_display": "10.4k",
+      "forks": 1074,
+      "forks_display": "1.1k",
       "language": "JavaScript",
       "topics": [
         "android",
@@ -20,7 +20,7 @@
         "dashboard",
         "desk-panel"
       ],
-      "updated_at": "2026-12-01T10:09:01Z"
+      "updated_at": "2026-12-02T10:50:05Z"
     },
     {
       "full_name": "simplexai-labs/linger",
@@ -30,10 +30,10 @@
       "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech\u2019s grip on AI by bringing powerful local AI to everyday computers through efficient model\u2013harness co-design, so everyone can run their own.",
       "url": "https://github.com/simplexai-labs/linger",
       "preview_image": "https://repository-images.githubusercontent.com/1452175380/82670003-b765-410c-8566-9c1675720087",
-      "stars": 5687,
-      "stars_display": "5.7k",
-      "forks": 519,
-      "forks_display": "519",
+      "stars": 5821,
+      "stars_display": "5.8k",
+      "forks": 526,
+      "forks_display": "526",
       "language": "TypeScript",
       "topics": [
         "agent-teams",
@@ -42,7 +42,7 @@
         "personal-agent",
         "proactive-agent"
       ],
-      "updated_at": "2026-12-01T14:36:52Z"
+      "updated_at": "2026-12-02T12:36:08Z"
     },
     {
       "full_name": "XinaTian/MROffice",
@@ -52,10 +52,10 @@
       "description": "MR Office \u2014 the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.",
       "url": "https://github.com/XinaTian/MROffice",
       "preview_image": "https://repository-images.githubusercontent.com/1453006141/75f31f17-76f4-4edb-90b9-240933a16c0b",
-      "stars": 4882,
-      "stars_display": "4.9k",
-      "forks": 279,
-      "forks_display": "279",
+      "stars": 4955,
+      "stars_display": "5.0k",
+      "forks": 275,
+      "forks_display": "275",
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -64,7 +64,7 @@
         "codex",
         "copilot"
       ],
-      "updated_at": "2026-11-26T23:12:00Z"
+      "updated_at": "2026-12-01T18:05:03Z"
     },
     {
       "full_name": "nexu-io/opengame",
@@ -74,10 +74,10 @@
       "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
       "url": "https://github.com/nexu-io/opengame",
       "preview_image": "https://repository-images.githubusercontent.com/1471624301/e913bd79-c296-47cb-a727-ff4124bedcf2",
-      "stars": 4430,
-      "stars_display": "4.4k",
-      "forks": 678,
-      "forks_display": "678",
+      "stars": 4791,
+      "stars_display": "4.8k",
+      "forks": 721,
+      "forks_display": "721",
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -86,7 +86,7 @@
         "claude-code",
         "codex"
       ],
-      "updated_at": "2026-12-01T14:37:06Z"
+      "updated_at": "2026-12-02T12:53:38Z"
     },
     {
       "full_name": "FrigadeHQ/yogurt",
@@ -96,10 +96,10 @@
       "description": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
       "url": "https://github.com/FrigadeHQ/yogurt",
       "preview_image": "https://repository-images.githubusercontent.com/1453132706/97e29410-2cc5-4b5b-9223-bcec6ec9ca4a",
-      "stars": 3989,
+      "stars": 4042,
       "stars_display": "4.0k",
-      "forks": 370,
-      "forks_display": "370",
+      "forks": 380,
+      "forks_display": "380",
       "language": "TypeScript",
       "topics": [
         "ai-meeting-assistant",
@@ -108,7 +108,7 @@
         "granola-alternative",
         "linux"
       ],
-      "updated_at": "2026-12-01T14:27:16Z"
+      "updated_at": "2026-12-02T10:01:52Z"
     },
     {
       "full_name": "ZiChuanLan/freebie-radar",
@@ -118,10 +118,10 @@
       "description": "\u767d\u5ad6\u4e0e\u8d44\u8baf\u8d44\u6e90\u805a\u5408\u96f7\u8fbe\uff1a100+\u4e2a\u6e90\u5b9a\u65f6\u91c7\u96c6 + AI \u4e8c\u5ba1\u8fc7\u6ee4\u5047\u798f\u5229 + \u83b7\u53d6\u65b9\u5f0f\u5206\u7ea7\u9694\u79bb\u62bd\u5956/\u8bd5\u7528/\u63a8\u5e7f + Telegram \u5373\u65f6\u63a8\u9001",
       "url": "https://github.com/ZiChuanLan/freebie-radar",
       "preview_image": "https://opengraph.githubassets.com/527c8708a369e0bb0acba34ac9c975886dc6786e632d479693b440511e570cc9/ZiChuanLan/freebie-radar",
-      "stars": 3388,
+      "stars": 3444,
       "stars_display": "3.4k",
-      "forks": 542,
-      "forks_display": "542",
+      "forks": 552,
+      "forks_display": "552",
       "language": "TypeScript",
       "topics": [],
       "updated_at": "2026-12-01T03:58:48Z"
@@ -134,10 +134,10 @@
       "description": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.",
       "url": "https://github.com/sarpstar/cinecode",
       "preview_image": "https://opengraph.githubassets.com/c36fa3040a67b6bfae051c53f7a45d2e25bedcf3b33a3728b5683041a3af8ba9/sarpstar/cinecode",
-      "stars": 3295,
+      "stars": 3319,
       "stars_display": "3.3k",
-      "forks": 541,
-      "forks_display": "541",
+      "forks": 543,
+      "forks_display": "543",
       "language": "Python",
       "topics": [],
       "updated_at": "2026-11-12T21:40:34Z"
@@ -150,13 +150,13 @@
       "description": "Offline knowledge AI, maps and videos for survival and rebuilding",
       "url": "https://github.com/Immortal-Protocols/lastbook",
       "preview_image": "https://opengraph.githubassets.com/a30dee072ac4b882aa650314832bef97fbd4b8dceebefb6136f2e9b8a06ff9a0/Immortal-Protocols/lastbook",
-      "stars": 3161,
+      "stars": 3176,
       "stars_display": "3.2k",
-      "forks": 402,
-      "forks_display": "402",
+      "forks": 404,
+      "forks_display": "404",
       "language": "Python",
       "topics": [],
-      "updated_at": "2026-12-01T01:15:11Z"
+      "updated_at": "2026-12-02T01:18:36Z"
     },
     {
       "full_name": "opensetlabs/openset-llm",
@@ -166,10 +166,10 @@
       "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
       "url": "https://github.com/opensetlabs/openset-llm",
       "preview_image": "https://opengraph.githubassets.com/7e7bd7ef6247e889e77f9c1a252c82538fc4293cd081eb1d336440e3c1093b38/opensetlabs/openset-llm",
-      "stars": 3020,
-      "stars_display": "3.0k",
-      "forks": 314,
-      "forks_display": "314",
+      "stars": 3132,
+      "stars_display": "3.1k",
+      "forks": 330,
+      "forks_display": "330",
       "language": "Python",
       "topics": [
         "ai",
@@ -188,10 +188,10 @@
       "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
       "url": "https://github.com/pierridotite/mobile-agent-testers",
       "preview_image": "https://repository-images.githubusercontent.com/1460452633/e9e71cf3-4c59-4b76-bd47-c15c7010b355",
-      "stars": 2986,
-      "stars_display": "3.0k",
-      "forks": 324,
-      "forks_display": "324",
+      "stars": 3126,
+      "stars_display": "3.1k",
+      "forks": 337,
+      "forks_display": "337",
       "language": "Python",
       "topics": [
         "accessibility-testing",
@@ -200,13 +200,13 @@
         "android",
         "android-emulator"
       ],
-      "updated_at": "2026-11-29T06:04:44Z"
+      "updated_at": "2026-12-02T12:09:58Z"
     }
   ],
   "query": "ai",
-  "search_query": "ai created:>2026-11-01",
+  "search_query": "ai created:>2026-11-02",
   "days": 30,
   "limit": 10,
-  "total_count": 636931,
-  "fetched_at": "2026-12-01T14:41:01.127490+00:00"
+  "total_count": 644703,
+  "fetched_at": "2026-12-02T12:54:11.396873+00:00"
 }
