@@ -3,14 +3,14 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-02T12:54:57.697894+00:00'
+updated: '2026-12-03T15:39:42.314213+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
 - cryptocurrency
-- videos
 - social
+- videos
 - news
 ---
 
@@ -18,7 +18,7 @@ data_types:
 
 Live Bitcoin monitoring dashboard
 
-**Last Updated:** December 02, 2026 at 12:54 UTC  
+**Last Updated:** December 03, 2026 at 15:39 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -38,39 +38,39 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $59,972.92
+### $53,937.81
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** -1.0%  
-**7d:** -0.9%  
-**30d:** -22.5%  
-**90d:** -24.6%  
-**1y:** -35.9%  
+**24h:** -9.7%  
+**7d:** -10.0%  
+**30d:** -33.0%  
+**90d:** -32.4%  
+**1y:** -41.5%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $1206.92B
+**Market Cap:** $1090.83B
 Rank #1
 
 **Circulating Supply:** 20,119,925 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--52.4%
+-57.0%
 
 **All-Time Low:** $67.81
-+88361.9%
++79807.1%
 
 ---
 
 ## Fear & Greed Index
 
-### 12
+### 13
 **EXTREME FEAR**
 
 ---
@@ -81,7 +81,7 @@ Rank #1
 
 Hit my goal of a quarter of a bitcoin, feels good
 
-16d ago
+18d ago
 
 ---
 
@@ -89,7 +89,7 @@ Hit my goal of a quarter of a bitcoin, feels good
 
 We’re so back! /s
 
-16d ago
+18d ago
 
 ---
 
@@ -97,13 +97,13 @@ We’re so back! /s
 
 Congrats everyone.
 
-17d ago
+18d ago
 
 ---
 
 **[bitcoin will be 170k-200k in sep 2029](https://www.reddit.com/r/Bitcoin/comments/1xx3wds/bitcoin_will_be_170k200k_in_sep_2029/)**
 
-16d ago
+17d ago
 
 ---
 
@@ -111,13 +111,13 @@ Congrats everyone.
 
 Trezor confirmed three Safe 5 hardware wallets sold through Southeast Asian reseller CryptoBilis contained unauthorized circuit boards designed to capture recovery phrases and transmit them through cellular networks. The affected purchases occurred between August 20 and September 23. Trezor released firmware 2.13.1 on November 11 to block the identified implant behavior. No affected customers had reported losing funds at the time of the disclosure. Hardware wallets are not automatically trustworthy if their physical supply chain is compromised. Firmware updates cannot undo recovery phrases already stolen.
 
-🔗 [BleepingComputer](https://www.bleepingcomputer.com/news/cryptocurrency/trezor-confirms-crypto-stealing-implants-in-three-wallets-releases-fix/) • 16d ago
+🔗 [BleepingComputer](https://www.bleepingcomputer.com/news/cryptocurrency/trezor-confirms-crypto-stealing-implants-in-three-wallets-releases-fix/) • 17d ago
 
 ---
 
 **[It's so over guys!!!](https://www.reddit.com/r/Bitcoin/comments/1xwnz3q/its_so_over_guys/)**
 
-17d ago
+18d ago
 
 ---
 
@@ -125,7 +125,7 @@ Trezor confirmed three Safe 5 hardware wallets sold through Southeast Asian rese
 
 62 > 64.5
 
-17d ago
+18d ago
 
 ---
 
@@ -133,13 +133,13 @@ Trezor confirmed three Safe 5 hardware wallets sold through Southeast Asian rese
 
 I really have no words of hope. But I am holding on.
 
-17d ago
+18d ago
 
 ---
 
 **[HODL](https://www.reddit.com/r/Bitcoin/comments/1xwizma/hodl/)**
 
-17d ago
+18d ago
 
 ---
 
@@ -147,7 +147,7 @@ I really have no words of hope. But I am holding on.
 
 What is going on with Bitcoin today?
 
-17d ago
+18d ago
 
 ---
 
@@ -155,71 +155,69 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
-**[Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC](https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc)**
+**[AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday](https://www.wsj.com/finance/currencies/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609)**
 
-CoinDesk • 23h ago
-
----
-
-**[Tiny Caribbean island turns to Belgian Bitcoin tycoon to help save its economy as citizenship program ends](https://www.pbs.org/newshour/world/tiny-caribbean-island-turns-to-belgian-bitcoin-tycoon-to-help-save-its-economy-as-citizenship-program-ends)**
-
-PBS • 1d ago
+WSJ • 2h ago
 
 ---
 
-**[Bitcoin Swings Around $60,000 as AI Trade Falters](https://www.bloomberg.com/news/articles/2026-12-02/bitcoin-swings-around-60-000-as-ai-trade-falters)**
+**[Bitcoin Has Lost 58 Percent of Its Value. One Expert Predicts a Far Bigger Reversal in 2027](https://www.inc.com/yael-bizouati-kennedy/bitcoin-value-expert-predictions-cryptocurrency-performance/91445062)**
 
-Bloomberg.com • 1h ago
+Here are seven predictions that could shape the cryptocurrency's next chapter.
 
----
-
-**[Bitcoin Falls Below $60,000 as Robert Kiyosaki Revives 2008 Lehman Warning](https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-60-000-112904954.html)**
-
-Bitcoin slipped back below $60,000 as Robert Kiyosaki called a crash worse than 1929. Here is why he says now.
-
-Yahoo Finance • 1h ago
+Inc.com • 5m ago
 
 ---
 
-**[Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize](https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize)**
+**[Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp](https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says)**
 
-CoinDesk • 21m ago
-
----
-
-**[Trump Media Pays Off Nearly $900 Million In Debt With Bitcoin Financing And Cash Ahead Of Merger](https://www.forbes.com/sites/antoniopequenoiv/2026/11/30/trump-media-pays-off-nearly-900-million-in-debt-with-bitcoin-financing-and-cash-ahead-of-merger/)**
-
-Forbes • 1d ago
+CoinDesk • 13m ago
 
 ---
 
-**[What's More Likely for Bitcoin in 2027: Falling to $20,000 or Rising Back Up to $100,000?](https://www.fool.com/investing/2026/12/01/what-s-more-likely-for-bitcoin-in-2027-falling-to-20-000-or-rising-back-up-to-100-000/)**
+**[Stock Market Today: Dow Falls As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)](https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-bitcoin-dives-cybersecurity-nvidia-jensen-huang-senate-hearing/)**
 
-The digital currency is proving to be highly volatile and difficult to predict.
+Nvidia CEO Jensen Huang faces a public Senate hearing.
 
-The Motley Fool • 16h ago
-
----
-
-**[Current price of Bitcoin for Dec. 1, 2026](https://fortune.com/article/price-of-bitcoin-12-01-2026/)**
-
-Bitcoin runs on a P2P network instead of being controlled by the government, a bank, etc. It lets you send value directly to someone else without a middleman.
-
-Fortune • 1d ago
+Investor's Business Daily • 53m ago
 
 ---
 
-**[Warren Buffett Called Bitcoin ‘Rat Poison Squared’ — Here’s What the Late Investing Legend Thought of Crypto](https://www.benzinga.com/crypto/cryptocurrency/26/12/63780479/warren-buffett-bitcoin-crypto-skepticism)**
+**[Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto, Dow Drops 400 Points — Live Updates](https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026)**
 
-Benzinga • 3h ago
+WSJ • 1h ago
 
 ---
 
-**[Chris Kline: Bitcoin Inflow from Retirement Accounts Could Be “Unlike Anything We’ve Ever Seen”](https://bitcoinmagazine.com/videos/chris-kline-bitcoin-inflow-from-retirement-accounts-could-be-unlike-anything-weve-ever-seen)**
+**[Bitcoin sinks toward lowest level since early 2024](https://www.marketwatch.com/livecoverage/stock-market-today-dow-nasdaq-s-p-500-cybersecruity-encryption-warning-jensen-huang-public-hearing/card/bitcoin-sinks-toward-lowest-level-since-early-2024-0YsTrnVpCN51yD9QXiPO?mod=mw_robin)**
 
-Alternative assets in 401(k)s are now under White House review, and Bitcoin IRA co-founder Chris Kline says it could change everything for Bitcoin demand.
+MarketWatch • 1h ago
 
-Bitcoin Magazine • 15h ago
+---
+
+**[Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning](https://news.google.com/rss/articles/CBMijgFBVV95cUxPMWhUbzFkbVRjZUNLZTNWRTV3Z051ZXJxMzQtVWlBZXVZeF94UGpjTEM5Zmc4QVJ1eU9ENVgxSnZCckZsRndLVzZpcW9MSEhobkMwVlY1UWZzTFpSeThIN3EwR3VNbkFuWmNkb2ZwQXF2Tjg5SzlSQU1mUVhZY2xNUmlEdVlUWVJyVW5QSkdn?oc=5)**
+
+Barron's • 1h ago
+
+---
+
+**[Bitcoin Fear Gauge Hits Post-FTX High as Traders Eye $40,000](https://www.bloomberg.com/news/articles/2026-12-03/bitcoin-fear-gauge-hits-post-ftx-high-as-traders-eye-40-000)**
+
+Bloomberg.com • 2h ago
+
+---
+
+**[Trump Media Reveals Terms Of $450 Million In Bitcoin-Backed Loans From Coinbase And Blockchain.com](https://www.forbes.com/sites/siladityaray/2026/12/03/trump-media-reveals-terms-of-450-million-in-bitcoin-backed-loans/)**
+
+Forbes • 2h ago
+
+---
+
+**[Trump Media's Nuclear Fusion Deal Suffers Bitcoin Meltdown](https://www.investors.com/news/trump-media-djt-stock-tae-nuclear-fusion-merger-bitcoin-meltdown/)**
+
+Trump Media brought around $3 billion into its merger with nuclear fusion play TAE, but it's scrambling for cash as bitcoin crashes.
+
+Investor's Business Daily • 53m ago
 
 ---
 
@@ -227,15 +225,51 @@ Bitcoin Magazine • 15h ago
 
 ## HackerNews: "bitcoin"
 
+**[Binance serves North Korean hackers court order via 23,444 tiny Bitcoin payments](https://news.ycombinator.com/item?id=50733234)**
+
+⬆️ 19 • 💬 5 • 21h ago • [coindesk.com](https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments)
+
+---
+
+**[Bitcoin plunges 13% as quantum security worries grow](https://news.ycombinator.com/item?id=50744679)**
+
+Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.
+
+⬆️ 6 • 💬 3 • 3h ago • [CNBC](https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html)
+
+---
+
+**[AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday](https://news.ycombinator.com/item?id=50743906)**
+
+⬆️ 6 • 💬 0 • 4h ago • [wsj.com](https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609)
+
+---
+
+**[Bitcoin wallets move $50M+ after 16yrs dormant](https://news.ycombinator.com/item?id=50741833)**
+
+Monitor crypto market trends and large transactions with Whale Alert. Set personalized alerts, view live price updates and analyze crypto data through powerful visualizations. Trusted by blockchain enthusiasts to make informed decisions.
+
+⬆️ 5 • 💬 2 • 8h ago • [whale-alert.io](https://whale-alert.io/alerts.html)
+
+---
+
 **[Bitcoin Sheds $350B in Worst Month Since 2022 Crypto Rout](https://news.ycombinator.com/item?id=50700509)**
 
-⬆️ 5 • 💬 2 • 1d ago • [bloomberg.com](https://www.bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout)
+⬆️ 5 • 💬 2 • 3d ago • [bloomberg.com](https://www.bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout)
 
 ---
 
 **[Bitcoin not delivering: digital asset veteran questions BTC's value](https://news.ycombinator.com/item?id=50702172)**
 
-⬆️ 3 • 💬 0 • 1d ago • [coindesk.com](https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value)
+⬆️ 3 • 💬 0 • 2d ago • [coindesk.com](https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value)
+
+---
+
+**[Four dormant Bitcoin wallets move 200 BTC after nearly 17 years](https://news.ycombinator.com/item?id=50743778)**
+
+Four Satoshi-era Bitcoin wallets moved 200 BTC after nearly 17 years, with three leaving legacy addresses that expose public keys on-chain.
+
+⬆️ 2 • 💬 0 • 4h ago • [Crypto Briefing](https://cryptobriefing.com/four-dormant-bitcoin-wallets-move-200-btc/)
 
 ---
 
@@ -243,13 +277,13 @@ Bitcoin Magazine • 15h ago
 
 v0.4.0 (Core v32.1 parity): HTTP/1.1 keep-alive RPC (14-15k RPS, max <=17ms), live libbitcoinkernel.so verified, default compact undo v2 (17.83% saved), BMCWENC2 AEAD wallet, bit-identical reproducible builds, 491/491 gated tests, 916.93B+ fuzz execs (0 crashes), native Rust bmc-gui.
 
-⬆️ 2 • 💬 0 • 1d ago • [Bitcoin Machine Code (bmc)](https://bobclawblaw.github.io/bitcoinmachinecode/)
+⬆️ 2 • 💬 0 • 2d ago • [Bitcoin Machine Code (bmc)](https://bobclawblaw.github.io/bitcoinmachinecode/)
 
 ---
 
 **[Nevis turns to Bitcoin tycoon to save its economy as citizenship program ends](https://news.ycombinator.com/item?id=50693227)**
 
-⬆️ 2 • 💬 0 • 2d ago • [apnews.com](https://apnews.com/article/nevis-destiny-development-brantley-olivier-cbi-626eecbe2fae34762127b19aebdbd436)
+⬆️ 2 • 💬 0 • 3d ago • [apnews.com](https://apnews.com/article/nevis-destiny-development-brantley-olivier-cbi-626eecbe2fae34762127b19aebdbd436)
 
 ---
 
@@ -257,23 +291,7 @@ v0.4.0 (Core v32.1 parity): HTTP/1.1 keep-alive RPC (14-15k RPS, max <=17ms), li
 
 Zero-dependency Bitcoin L1 Runestone verifier (<10 MB pruned state) & Stage 1 BIP-340/341/342 Taproot channel PoC (Rune 946855:118) - geminibrc9999/nah-core
 
-⬆️ 1 • 💬 0 • 2d ago • [GitHub](https://github.com/geminibrc9999/nah-core)
-
----
-
-**[Bitcoin Hashrate Hijacking Detected on Stratum V1](https://news.ycombinator.com/item?id=50655352)**
-
-In November, an attacker rerouted internet traffic to redirect bitcoin miners on unencrypted Stratum V1 connections to an imposter pool. The attack didn’t breach Braiins Pool or the miners’ infrastructure. It didn’t need to. Here is the data, what it means for mining, and how to secure your miners today.
-
-⬆️ 1 • 💬 0 • 5d ago • [braiins.com](https://braiins.com/blog/bitcoin-hashrate-hijacking-unencrypted-stratum-v1)
-
----
-
-**[Show HN: The S&P 500 hasn't gained since 1961](https://news.ycombinator.com/item?id=50699079)**
-
-Track spot prices, compare metal ratios, explore historical charts and follow market news at GoldPrice.Cafe.
-
-⬆️ 2 • 💬 1 • 2d ago • [GoldPrice.Cafe](https://goldprice.cafe/)
+⬆️ 1 • 💬 0 • 3d ago • [GitHub](https://github.com/geminibrc9999/nah-core)
 
 ---
 
@@ -281,103 +299,103 @@ Track spot prices, compare metal ratios, explore historical charts and follow ma
 
 ## YouTube Videos: "bitcoin"
 
-**[Bitcoin Holds $60K After Horrible News.  My Plan.](https://www.youtube.com/watch?v=9OkkN66D8xM)**
+**[Crypto plunges on security fears: VanEck&#39;s Matthew Sigel on encryption risks](https://www.youtube.com/watch?v=Sdwtz6RMoao)**
 
-Welcome back to the channel! ✔️ https://fortisx.fi/kol/aaron ✔️ Deposit from $100: Get a 5% bonus ➡️ Ledn Bitcoin Loans: ...
+Mattew Sigel, VanEck head of digital asset research, joins 'Squawk Box' to discuss the latest bitcoin price trends over encryption ...
 
-📺 Aaron Bennett
+📺 CNBC Television
 
-👁️ 28K • 👍 625 • 💬 113 • ⏱️ 14:49 • 1d ago
+👁️ 5K • 👍 247 • 💬 120 • ⏱️ 7:22 • 1h ago
 
 ---
 
-**[Bitcoin&#39;s Next Leg Up Has Started! (How High Will It Go?)](https://www.youtube.com/watch?v=KSnVowQDV2E)**
+**[URGENT! Quantum Emergency for Crypto!](https://www.youtube.com/watch?v=lk3ghvY4Bu0)**
 
-Bitcoin has closed November with one of its most brutal sell-offs, driven by miner capitulation, record ETF outflows and extreme ...
+The NSA and eight of the world's biggest tech companies are calling for an immediate move to quantum-resistant encryption, and ...
 
 📺 Crypto Banter
 
-👁️ 35K • 👍 916 • 💬 36 • ⏱️ 26:49 • 21h ago
+👁️ 31K • 👍 2K • 💬 135 • ⏱️ 32:21 • 5h ago
 
 ---
 
-**[The AI &quot;Bitcoin Killer&quot; Paper Just Leaked: Who Wants You To Sell?](https://www.youtube.com/watch?v=5TWM5B8mwfw)**
+**[EMERGENCY LIVE: Bitcoin Is Crashing. Why, and What Happens Next?](https://www.youtube.com/watch?v=GYk8FOC9qgE)**
 
-Can AI hack Bitcoin? Elon Musk amplified the rumor, Chamath Palihapitiya asked if Bitcoin could go to zero, and then the title of ...
+Bitcoin is crashing below $54K, wiping out November lows as the S&P 500, Nasdaq and VIX stay calm — so what's really driving ...
 
-📺 Simply Bitcoin
+📺 The Trading Parrot
 
-👁️ 78K • 👍 2K • 💬 273 • ⏱️ 16:08 • 1d ago
-
----
-
-**[Chris Kline: Bitcoin Inflow from Retirement Accounts Could Be “Unlike Anything We’ve Ever Seen”](https://www.youtube.com/watch?v=kurhOJcbB28)**
-
-Alternative assets in 401(k)s are now under White House review, and Bitcoin IRA co-founder Chris Kline says it could change ...
-
-📺 Bitcoin Magazine
-
-👁️ 17K • 👍 148 • 💬 17 • ⏱️ 17:04 • 15h ago
+👁️ 6K • 👍 223 • 💬 42 • ⏱️ 43:39 • 5h ago
 
 ---
 
-**[BITCOIN: CALM BEFORE THE STORM!!!!](https://www.youtube.com/watch?v=6BsrEHPJKxU)**
+**[Crypto Market Panic As Quantum Fears Explode](https://www.youtube.com/watch?v=MoHJno_CFEY)**
 
-BLACK FRIDAY DEAL: https://aitrader2027.com Copy my indicators: https://bullmania.com/u/ivan SUBSCRIBE TO ...
+Brutal market crash for crypto, here's what you need to know AMERICANS LONG AND SHORT CRYPTO ON KALSHI - $25 ...
 
-📺 Ivan on Tech
+📺 Lark Davis
 
-👁️ 8K • 👍 579 • 💬 10 • ⏱️ 30:15 • 2h ago
+👁️ 7K • 👍 616 • 💬 128 • ⏱️ 58:25 • 3h ago
 
 ---
 
-**[Why This Billionaire Just Said Bitcoin Could Go to Zero | The News Block](https://www.youtube.com/watch?v=pPBDKrigEo0)**
+**[Emergency Bitcoin VIDEO!!!! Move fast!! ](https://www.youtube.com/watch?v=iSc75Nl470Y)**
 
-Bitcoin is closing out its worst month in more than four years, and a token backed by President Trump and his sons lost about half ...
+YUBIT https://ckenny.com/YBN 0% Fees + 300 USDT NVIDA Position!!! MY FREE TRADE ALERTS https://ckenny.com/YBTM ...
+
+📺 Conor Kenny
+
+👁️ 5K • 👍 794 • 💬 136 • ⏱️ 8:55 • 4h ago
+
+---
+
+**[BITCOIN EMERGENCY: FLASH CRASH NOW (Urgent Update)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=yyz_UIk_NJQ)**
+
+BITCOIN EMERGENCY: FLASH CRASH NOW (Urgent Update)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+
+📺 Crypto World
+
+👁️ 5K • 👍 296 • 💬 72 • ⏱️ 21:52 • 5h ago
+
+---
+
+**[Bitcoin Hits Two-Year Low on AI Security Fears; Huang Faces Public Senate Hearing](https://www.youtube.com/watch?v=0Bo1yKjbGpc)**
+
+Bitcoin falls to its lowest since 2024 amid growing concerns that AI could threaten the security of cryptocurrencies, sending US ...
+
+📺 Bloomberg Television
+
+👁️ 2K • 👍 68 • 💬 13 • ⏱️ 43:28 • 3h ago
+
+---
+
+**[Michael Saylor Destroys the Argument That AI Will Kill Bitcoin](https://www.youtube.com/watch?v=7Eqk_maP_Rg)**
+
+Early Bitcoin investor Chamath Palihapitiya just published an essay arguing that artificial intelligence will eventually crack ...
 
 📺 Natalie Brunell
 
-👁️ 68K • 👍 989 • 💬 199 • ⏱️ 9:15 • 1d ago
+👁️ 2K • 👍 109 • 💬 34 • ⏱️ 1:58 • 1h ago
 
 ---
 
-**[Most People Aren&#39;t Ready for What Crypto Does Next.](https://www.youtube.com/watch?v=sL2Wnb6rBNE)**
+**[Bitcoin&#39;s Oldest Holders Did This at Every Bottom](https://www.youtube.com/watch?v=ep8vHkzR1FY)**
 
-Unlock $14550 as a new user on Bitbase (sign-up & trading bonuses): ...
+Join Learning Crypto: ...
 
-📺 Altcoin Daily
+📺 Crypto Tips
 
-👁️ 80K • 👍 2K • 💬 158 • ⏱️ 11:20 • 2d ago
-
----
-
-**[BITCOIN BREAK IS EXTREMELY IMMINENT!!!!!!!](https://www.youtube.com/watch?v=Pyqp2wmwjVQ)**
-
-Bitcoin what now.
-
-📺 MMCrypto
-
-👁️ 52K • 👍 2K • 💬 345 • ⏱️ 4:57 • 1d ago
+👁️ 27K • 👍 717 • 💬 67 • ⏱️ 4:25 • 2d ago
 
 ---
 
-**[Why Bitcoin Just Had Its Worst Month Since 2022 (And What Happens Next)](https://www.youtube.com/watch?v=cbIcsRvgVhU)**
+**[BITCOIN UNDER ATTACK... THIS IS SERIOUS](https://www.youtube.com/watch?v=FUw0J6TlkvI)**
 
-In this solo episode, Anthony Pompliano breaks down the five reasons bitcoin fell 23% in its worst month since 2022: $5.8 billion ...
+My Private Group: (closed for now) New challenge coming late 2026 ~~~~~ IMPORTANT VIDEOS: ✖️Follow me on ...
 
-📺 Anthony Pompliano
+📺 Satoshi Stacker
 
-👁️ 103K • 👍 2K • 💬 156 • ⏱️ 17:55 • 1d ago
-
----
-
-**[CAUTION: Will BITCOIN Avoid Capitulation? [Here&#39;s The Facts]](https://www.youtube.com/watch?v=pPISNpDzyno)**
-
-We've seen the Bitcoin monthly close, price held onto a knifes edge about to capitulate. But bulls barely saved it. In today's video ...
-
-📺 Crypto Banter
-
-👁️ 18K • 👍 866 • 💬 18 • ⏱️ 29:51 • 1d ago
+👁️ 14K • 👍 596 • 💬 134 • ⏱️ 17:10 • 7h ago
 
 ---
 
