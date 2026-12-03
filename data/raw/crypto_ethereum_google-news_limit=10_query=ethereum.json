@@ -5,32 +5,32 @@
   "search_query": "ethereum",
   "articles": [
     {
-      "headline": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVjRKOVo2Vi02ajFkbGY3U0M5XzJRckhNQ1Y2OVlqYlhoeGd6cG1vQkRoVjJTNVBHcnpiZncyTkY1Z0ozMVFoMFJMMlJFWG44ekV3bTZOV0lIbWp1VDNVc21xOFFqSnQySEU2WDdmRm1pa2hCQUlhYXdhX2lkTm5CZDJIaE9odVF5cmdBTDRWcTVFaWZHeHVXSTFHLTBXRXNEdnNSWnd6eHZHOWRMUjV5WjBReXN1bk44OUFmTUo3T012RDExMzdPaWd4NWpQeEp5ME1VcEVfTVB4eVpQVWo5eGdWNVJydw?oc=5",
-      "pub_date": 1796072824.0,
-      "article_url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+      "headline": "Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning",
+      "source": "Barron's",
+      "source_url": "https://www.barrons.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMWhUbzFkbVRjZUNLZTNWRTV3Z051ZXJxMzQtVWlBZXVZeF94UGpjTEM5Zmc4QVJ1eU9ENVgxSnZCckZsRndLVzZpcW9MSEhobkMwVlY1UWZzTFpSeThIN3EwR3VNbkFuWmNkb2ZwQXF2Tjg5SzlSQU1mUVhZY2xNUmlEdVlUWVJyVW5QSkdn?oc=5",
+      "pub_date": 1796308740.0,
+      "article_url": "https://www.barrons.com/articles/bitcoin-crash-xrp-ethereum-price-mstr-stock-02ebe520",
       "image": null,
       "description": null
     },
     {
-      "headline": "Coinbase says Anthropic's quantum research doesn't break bitcoin or ethereum (COIN:NASDAQ)",
-      "source": "Seeking Alpha",
-      "source_url": "https://seekingalpha.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLW80STJvQjRQNW1XWDVweE02NXBVV3ZSeUdKUUlOTGotbldpeHA1dzdid0ROUkVsQUM0d09XODR0dTRQdkpVME1WSjdqa0ZaZThobnM5ME9vcG5iOWszRW9zcFZhdTBQVVdfQUVBaEIxM3QwRExxZ2twbktaOXA5Zi1XRkFUb1AtQjZiMUZyTEpNR0dkWVV0bUZvOFpMcjJiOE9zUHd5WWhhQ0R5SzBHVWRR?oc=5",
-      "pub_date": 1796141669.0,
-      "article_url": "https://seekingalpha.com/news/4678015-coinbase-says-anthropics-quantum-research-doesnt-break-bitcoin-or-ethereum",
-      "image": null,
-      "description": null
+      "headline": "Where Will Ethereum Be in 3 Years?",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdFNuMEVnSnpYSlg5Qnc3Z3JpM19hYmV0MXJ6bmlUc1c5T0w3NXRJRDRZS1V1QWI0VkJwZXZNdmdIZEhZcWVLYzFyZ2kxeVJyRXd6c3pGZWttLXdVaVdWMFZWdl9NY25jYThiVEpENXJ3TkNWMUJJOUFnWjhNUm0xM3J1THBIcWJFMG1xcXRFYzU?oc=5",
+      "pub_date": 1796227501.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/where-ethereum-3-years-160501992.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/4a8aa70271f785fb4bce9c0824ee48c46ef4d2e99579e69db7d9b1f4500b0c20/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F05320cc2c3fa83ae4ecde64c52ef8f9c.jpg",
+      "description": "Down 44% for the year, Ethereum continues to search for a catalyst to propel it higher."
     },
     {
-      "headline": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcFBrWVVqQU9Wc1M3TXgydi1tanZ0dndyRXJzQUUtLWtyUHdMQUdMeTZMM3Vaa21VNnMtd3pSQU9IUnBybWpLQ2ROekphQWt1M3NkT3R6S09ISlZzUWhVSUtuSnEyYnk5Vk80dHNVWUVZeUZLRmZuQkpuUjlfcllfcnUyQWt2aVZPM08wdjFPT2tocmpuOXRtemVDZVM2d1huOHdpVmlfWlllbEpBSlRVdmljaUJHUGpZeEtuS0p2TlA?oc=5",
-      "pub_date": 1796129742.0,
-      "article_url": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
+      "headline": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming?",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOaGZCMEFKbTBadG9YZUNVMklZU0xuMjJVVDYwaFBXUWt1eE1TdVZzQnBrYVVqWXJuZXVVcUc2M083VFQ1ckJOTDR6MHU5ZXlqR1RCdU8waXp2Qmd4bUUyaGs5RXlqMXlQOHo3bm9jU0xFVHh3N0pWeU9hdUZPNzZqekJuVXduczFha3hsZFhwWVN3Qi1YMFloQ1B4dTdKejhqN0Q5TnNyaExzb0VTSU1SajFxSmp6dS10OWl2cktZS3BOdUFxYkJMcVJiQ2Jrci1JVGl2WlZzZnFIN1pIcGplekdMWHJ0dDlDSC1IYUZsVXBCSUZWQXllSUdWMUxnMGs?oc=5",
+      "pub_date": 1796249604.0,
+      "article_url": null,
       "image": null,
       "description": null
     },
@@ -39,72 +39,72 @@
       "source": "Fortune",
       "source_url": "https://fortune.com",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TOW1BS3BoLVYwQ2tSLXlwU21tbi1RRU5YUE5uSGE0WUpnVHdfaExtcVBaVTRBVE90c2xINm9Id0l0QU44U3FybkgzU09wWi1yMV8zZDZfcWd3RFBkc0dBdGlONUtLUnNM?oc=5",
-      "pub_date": 1796213345.0,
+      "pub_date": 1796212800.0,
       "article_url": "https://fortune.com/article/price-of-ethereum-12-02-2026/",
       "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-2.jpg?resize=1200,600",
       "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
     },
     {
-      "headline": "Grayscale\u2019s Bitcoin and Ethereum staking ETFs a...",
-      "source": "Pluang",
-      "source_url": "https://pluang.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdXc5UkZmOTRVVTduUzJlNWhBdXZic1RvMU02V3Z6OHVRY29pYmx4ZEFJNnZzTThQTnU0TXJSTVl5ZURJOUJJZXVDd2czTHJKd3ZKUXNWTGN2djRlOEVIU2JzclhGeGpXOF9QdDAzZkVoME93ZTdORXRUVVdIdnRkTlAtWGtTeUlZVWw3Yw?oc=5",
-      "pub_date": 1796214324.0,
-      "article_url": "https://pluang.com/en/news-feed/etf-bitcoin-ethereum-grayscale-melantai-di-abu-dhabi",
-      "image": "https://image-cdn.pluang.com/web/news-cards/v2/CRYPTO/3b70de880e2b5db03be66ffc65cd95e6ef2466c879f2a92c4c350c8353e90425-en.webp",
-      "description": "Grayscale Bitcoin Trust ETF and Grayscale Ethereum Staking ETF are scheduled to begin trading on the Abu Dhabi Securities Exchange on Dec. 9, 2026, becoming the exchange\u2019s first crypto ETFs. The cross-listing will add to their existing U.S. listings on NYSE Arca; both funds will remain available there. The Bitcoin fund provides exposure to Bitcoin, while the Ethereum fund provides exposure to Ether and includes staking. Abu Dhabi trading currency, fees and share-class size have not been disclosed."
-    },
-    {
-      "headline": "Anthropic\u2019s quantum research does not show a pr...",
-      "source": "Pluang",
-      "source_url": "https://pluang.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeDFWOHlDbzNCamNpVzlxVERrWC1fcTF3dUtVZTNqMy11SVhVSXBvdjNlQU5vTkJyeUE2S2pDcXQ4V0NtUmxEcndPLXdkWlY2SXFDV2ZXUmNxNm51LU12VUhvTDRtR0FZVjllMnVoc2pTOXFxQkxxSkV5WEsyZGJDVEFjdXhCOXNhVnJ1YQ?oc=5",
-      "pub_date": 1796208198.0,
-      "article_url": "https://pluang.com/en/news-feed/riset-kuantum-anthropic-tidak-ancam-bitcoin-ethereum",
-      "image": "https://image-cdn.pluang.com/web/news-cards/v2/CRYPTO/e7b42b64e90142dcf4c8a337230e83701e91be8ac0a1178db428b02f5215ff30-en.webp",
-      "description": "Anthropic published four papers on November 30, including a quantum algorithm for structured lattice problems underlying NIST post-quantum standards. Coinbase said on December 1 that the research does not show a practical way to break Bitcoin or Ethereum, and customers and developers need to make no changes. The algorithm is not a working attack, would require a large quantum computer that does not exist yet, and its advantage appears only at problem sizes larger than those used in practice. An outside review panel recommended continuing the move to NIST standards, while Bitcoin and Ethereum's planned quantum-resistant upgrades rely on hash-based signatures not addressed by the research."
-    },
-    {
-      "headline": "Moscow and SPB Exchanges Go Live With Spot Bitcoin and Ethereum on Traditional Brokerage Infrastructure",
-      "source": "Finance Magnates",
-      "source_url": "https://www.financemagnates.com",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV2tweEZUT2padVgxcVV1ZElFN2dCdDRqSUVwUkdOSEJVc092LTd0Q0ZlMVpKallIUDFzcXh5VjQzN3B2akhuY3lOWDd3MndCZ08tbTJnRUJMN2ItRTlhcXdtMkd2dHBsaEpIa1J6bVhINE9hTjF3eDRXa0EydGNBZDlRRmJrd19oakpyeDRRU0IzSDg3bG5tY0dPMEt4NUltRk1wSnpNMnM4TFAwUjBVdDZYYU9leXZHZkxfbjNrZ2lXOTRMWk9TQm5XVGxhX0JPZlRGLTNnR1lMNzFVZF9iWW5yS0dGZw?oc=5",
-      "pub_date": 1796141160.0,
-      "article_url": "https://www.financemagnates.com/cryptocurrency/moscow-and-spb-exchanges-go-live-with-spot-bitcoin-and-ethereum-on-traditional-brokerage-infrastructure/",
-      "image": "https://images.financemagnates.com/images/Russia%2C%20Moscow%20Exchange%20%28MOEX%29%2C%20Shutterstock_id_8273d01a-2389-43ac-bae1-7d30b91e292e_size900.jpg",
-      "description": "Spot cryptocurrency trading went live on Russia\u2019s two flagship exchanges. Moscow Exchange and SPB Exchange opened their spot crypto markets on December 1, letting traders buy Bitcoin, Ether and USD..."
-    },
-    {
-      "headline": "Crypto Market Today, Dec. 1: Bitcoin, Ethereum, and Solana Rally to Start December. Is Crypto Finally Turning a Corner?",
-      "source": "The Motley Fool",
-      "source_url": "https://www.fool.com",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQc3p2OHg4d0Z4d200UTBWU254cEM1T3FUS1NjNnZZWGFZdEs5aVlpRnVjOERoUXljSHBLeWs2MGFRelA4MHBoWE1fVTFFeXZMcjNNVGdnS0gxVW94TFNGOUpSS1VTaDVZdFBIWkdCdzJlRldNZnB5U2Zsd2xRT1JCeFJMU1BoVXhYSDE2YTE2czVOdW5rZHpaOUlEMWxpMlpSQk40T3o1TzVFZU9hN2ludU5LVUllczFSa0ZMT3loRl9vZ0hGS2FMVHdKSVBXRlExTy1sc3ZpVEUxOHhka0ZEV3JTTnpSME5PbnFHWVFuN1dkWUpzbmo3MXpXQTVtYUhZREFv?oc=5",
-      "pub_date": 1796162965.0,
-      "article_url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/crypto-market-today-dec-1-bitcoin-ethereum-and-solana-rally-to-start-december-is-crypto-finally-turning-a-corner/",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fae749905c37a6124c1fd3b7437281116f44b08dd-2121x1414.jpg&w=1200&op=resize",
-      "description": "Bitcoin reclaimed $60,000 as cryptocurrencies rebounded from November's steep sell-off."
-    },
-    {
-      "headline": "Bitcoin, Ethereum, XRP Tick Up, Dogecoin Slides: Analyst Says BTC's Bearish Retesting 'Cannot Go on Forev",
-      "source": "Benzinga",
-      "source_url": "https://www.benzinga.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYWY0SFczaHRfM1pxc3ZQYk9VVHJJVjRMWkpNMUxyN3FobjFiRFFPb0RSS19RUlB3MlpIWUItWjdiT3k4bkRYMFVKSFNBWDVNMUhiZ2Q4N3ZyNHVkUlphWjRKVmJXMk5MUDl4TUl5S2NQZGxhV05rdlB5ODFmRnlRSk9wTzB1Z2Y1eEJDNXJZMUVJcUVNaWN0UTAzX3Eydl9nOFdNano1Vm8wQQ?oc=5",
-      "pub_date": 1796176148.0,
-      "article_url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/63778311/bitcoin-ethereum-xrp-tick-up-dogecoin-slides",
+      "headline": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
+      "source": "Decrypt",
+      "source_url": "https://decrypt.co",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR014RFNzTVF4R0pESVhuYWphZkctTnRmbURKY0hBSU5OdGxEWG5zeFhtNUhmc0xjeUthTm9qRGJ4aV81V1lBeVpSWG9ia2MwbjBVYlJWNlpMcHZKaXRDUnFOQU9ocnlVdXF3cllER29kbklmQ2ZTQXhmbTlIejZDaXRycHZBQnNqWlFvRVdTbUdjY2pJMGdDYWludm5KUQ?oc=5",
+      "pub_date": 1796297300.0,
+      "article_url": null,
       "image": null,
       "description": null
     },
     {
-      "headline": "Ethereum\u2019s Glamsterdam upgrade set for Hoodi testnet on December 15, 2026",
-      "source": "Crypto Briefing",
-      "source_url": "https://cryptobriefing.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUnlkbjc3YUxKS0hUa0RneXZZNnJEZmFNOS1CQ0QwNjFVeGprdzlJTWJtUmhFS1hoeHhqWGVEV3RiUUZJQjI1ZHpENDZtUEVSV0NTRVd0aUJqTmZRLUIyaGo1MTdBemY0Rmw4enVnS1dyT1VnRUhXRWtzd3l0UlpTSER3?oc=5",
-      "pub_date": 1796142256.0,
-      "article_url": "https://cryptobriefing.com/ethereum-glamsterdam-hoodi-testnet-december-15-2/",
-      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/01112409/library-ethereum-s-glamsterdam-upgrade-set-for-hoodi-testnet-on--800x450.jpg",
-      "description": "Ethereum's Glamsterdam upgrade hits the Hoodi testnet on December 15, 2026, raising the gas limit to 200 million after a security-driven delay."
+      "headline": "Glamsterdam Hoodi Testnet Reschedule",
+      "source": "ethereum.org",
+      "source_url": "https://blog.ethereum.org",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SaUdWV0RGU2JHakloY1ZpZVlTVXB4Z0Z2WC1kMVV6amFaSzhGUjZWQ1dDelU5NGxFaGgzUnRfcFF5NUVJQWlEcnlCczJBTTE4akkxMVAzSktVcS1tdHhhS1VuRGhTQTdjS3haaU5uTlgwTFE?oc=5",
+      "pub_date": 1796138368.0,
+      "article_url": "https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule",
+      "image": "https://blog.ethereum.org/images/eth-org.jpeg",
+      "description": "Following its activation on Sepolia on October 6, the Glamsterdam network upgrade is now scheduled for the Hoodi testnet. Glamsterdam advances Ethereum's L1..."
+    },
+    {
+      "headline": "Exploit Pulls 138 Million APE From ApeCoin\u2019s LayerZero Bridge",
+      "source": "The Defiant",
+      "source_url": "https://thedefiant.io",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlBVMThrNi12TFNha2xhcXF3aUJYS1kzRzFsWS12dkhEUVplT0thMFJETDByd2xKVFVLR21DRDMyU3kzOGRXZV8zRGhwMlhjQ3Ryb2RTc1lOc1RfVTdfaEQ5NTRQSFNldFVzSzY4T2xXTUh3Rk5MWEgwa2dLMFZOc0dFTU8xQ0g4LWtHbnc3NVA2cVNyaGs4ODdB?oc=5",
+      "pub_date": 1796274506.0,
+      "article_url": "https://thedefiant.io/news/hacks/exploit-pulls-138-million-ape-from-apecoin-s-layerzero-bridge",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Bitcoin, Ethereum crash up to 7%: Here's why",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXVackh4SWpDQ3FHR2tYdUJJT3VHSG9OT1FMcV9tWTVSSXVyOUYzellleUVuMF83STlyY1hUeW1scmNFUFhneFdtUUpPS1ZxOGZlazZjMFZHd3VIY2dnekM1c1RCaDZvYnBEYVlDNENFQVNRSVZrNjlJQ2RoNTBQZk9Dek15dnhhUU5DTk5DeG9yU1JmazBWNW5Udkl0V1A3aGlXWFZlVQ?oc=5",
+      "pub_date": 1796288721.0,
+      "article_url": "https://www.tradingview.com/news/moneycontrol:c3bc158d0094b:0-bitcoin-ethereum-crash-up-to-7-here-s-why/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "Bitcoin fell to its lowest level in more than two years on December 3, after statements about the impact of artificial intelligence on next-generation cryptography fueled concerns over the future security of digital assets.The original cryptocurrency dropped more than 11.6% to below $52,300 in morn\u2026"
+    },
+    {
+      "headline": "Bitcoin, Ethereum, XRP, Dogecoin Slip Amid Elevated Rate Hike Bets: Why One Analyst Sees Little Chance of",
+      "source": "Benzinga",
+      "source_url": "https://www.benzinga.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORW8ydnJYb05QWlhLbnp2NGlKbkxwcDNmLW9fX2RGX1dsMjJQSHI3czFmWmR5WmNtNnlCMGtxbjVYT2pDYXFwVGZoUDkxWHpOdmNtZUdFNFUxWHdOcDNReWZQTXJPRVdNcHNFbVo3bEVVemVwWlJuWWgtN000TTNNcGEta1d3a0YyTTR6ZkswYWlNMW9HMmVaSWhUcHIxbFQ0S3ZxVkhjdw?oc=5",
+      "pub_date": 1796262881.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Bitcoin Is Well Below Its Record. Crypto to Buy in December 2026: Bitcoin, Ethereum, XRP and Solana",
+      "source": "24/7 Wall St.",
+      "source_url": "https://247wallst.com",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQnNmcVo5eTFuanZzOUsyNFROUS1wanRWZExvUnNvSlMwWExxSVZvX2s4NDQwWDRMclEzaXBNeWpxUDVOQzRvdWUwWHBxMmNIZDZMWTkwaWdxNWllQUtEV0E2NmVOZ19UdnZyUTdvZlFBRzB2LXBRZG1iNjhQeVdWYWZUT3hMamJnMTJKSW1EVUVaUG9MTGZab2szQ2hNSjFzeXNyaTQwWW9ZamxMbzFjTWEtNWMzX244dTBQU2tHU1JoSk1DZlV0WmhfTDBSUS04SjdpMVRn?oc=5",
+      "pub_date": 1796302980.0,
+      "article_url": null,
+      "image": null,
+      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-02T12:54:54.876541+00:00"
+  "fetched_at": "2026-12-03T15:39:29.842832+00:00"
 }
