@@ -5,6 +5,62 @@
   "days": 7,
   "posts": [
     {
+      "title": "Binance serves North Korean hackers court order via 23,444 tiny Bitcoin payments",
+      "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
+      "hn_url": "https://news.ycombinator.com/item?id=50733234",
+      "author": "Anon84",
+      "points": 19,
+      "num_comments": 5,
+      "created_at": "2026-12-02T18:24:13Z",
+      "object_id": "50733234",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": "coindesk.com"
+    },
+    {
+      "title": "Bitcoin plunges 13% as quantum security worries grow",
+      "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50744679",
+      "author": "koolba",
+      "points": 6,
+      "num_comments": 3,
+      "created_at": "2026-12-03T12:32:49Z",
+      "object_id": "50744679",
+      "image": "https://image.cnbcfm.com/api/v1/image/108235234-1764690993224-gettyimages-2247341381-AFP_84UC93G.jpeg?v=1780424463&w=1920&h=1080",
+      "description": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
+      "favicon": "https://fm.cnbc.com/applications/cnbc.com/resources/img/CNBC_LOGO_FAVICON_1C_KO_RGB.ico",
+      "site_name": "CNBC"
+    },
+    {
+      "title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
+      "url": "https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609",
+      "hn_url": "https://news.ycombinator.com/item?id=50743906",
+      "author": "thiagomonteiro",
+      "points": 6,
+      "num_comments": 0,
+      "created_at": "2026-12-03T11:06:53Z",
+      "object_id": "50743906",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": "wsj.com"
+    },
+    {
+      "title": "Bitcoin wallets move $50M+ after 16yrs dormant",
+      "url": "https://whale-alert.io/alerts.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50741833",
+      "author": "Aeroi",
+      "points": 5,
+      "num_comments": 2,
+      "created_at": "2026-12-03T07:03:51Z",
+      "object_id": "50741833",
+      "image": null,
+      "description": "Monitor crypto market trends and large transactions with Whale Alert. Set personalized alerts, view live price updates and analyze crypto data through powerful visualizations. Trusted by blockchain enthusiasts to make informed decisions.",
+      "favicon": "https://whale-alert.io/assets/images/web-app-manifest-192x192.png",
+      "site_name": "whale-alert.io"
+    },
+    {
       "title": "Bitcoin Sheds $350B in Worst Month Since 2022 Crypto Rout",
       "url": "https://www.bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout",
       "hn_url": "https://news.ycombinator.com/item?id=50700509",
@@ -31,6 +87,20 @@
       "description": null,
       "favicon": null,
       "site_name": "coindesk.com"
+    },
+    {
+      "title": "Four dormant Bitcoin wallets move 200 BTC after nearly 17 years",
+      "url": "https://cryptobriefing.com/four-dormant-bitcoin-wallets-move-200-btc/",
+      "hn_url": "https://news.ycombinator.com/item?id=50743778",
+      "author": "frays",
+      "points": 2,
+      "num_comments": 0,
+      "created_at": "2026-12-03T10:52:02Z",
+      "object_id": "50743778",
+      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/03053925/library-four-dormant-bitcoin-wallets-move-200-btc-after-nearly-1.png",
+      "description": "Four Satoshi-era Bitcoin wallets moved 200 BTC after nearly 17 years, with three leaving legacy addresses that expose public keys on-chain.",
+      "favicon": "https://cryptobriefing.com/wp-content/themes/cryptobriefing-lovable/assets/img/brand/apple-touch-icon.png",
+      "site_name": "Crypto Briefing"
     },
     {
       "title": "Bitcoin Machine Code v0.4.0 \u2013 Experimental ASM/C Bitcoin node, daily fuzzing",
@@ -73,37 +143,9 @@
       "description": "Zero-dependency Bitcoin L1 Runestone verifier (<10 MB pruned state) & Stage 1 BIP-340/341/342 Taproot channel PoC (Rune 946855:118) - geminibrc9999/nah-core",
       "favicon": "https://github.githubassets.com/favicons/favicon.png",
       "site_name": "GitHub"
-    },
-    {
-      "title": "Bitcoin Hashrate Hijacking Detected on Stratum V1",
-      "url": "https://braiins.com/blog/bitcoin-hashrate-hijacking-unencrypted-stratum-v1",
-      "hn_url": "https://news.ycombinator.com/item?id=50655352",
-      "author": "torutofu",
-      "points": 1,
-      "num_comments": 0,
-      "created_at": "2026-11-26T13:57:01Z",
-      "object_id": "50655352",
-      "image": "https://cdn.prod.website-files.com/5e5fcd39a7ed2643c8f70a6a/6b06d2583e4ad7bec18af292_v1-farm-top.png",
-      "description": "In November, an attacker rerouted internet traffic to redirect bitcoin miners on unencrypted Stratum V1 connections to an imposter pool. The attack didn\u2019t breach Braiins Pool or the miners\u2019 infrastructure. It didn\u2019t need to. Here is the data, what it means for mining, and how to secure your miners today.",
-      "favicon": "https://cdn.prod.website-files.com/5e5ee6f9b325a6509259421f/5f8438e2c6be0ee267da273e_II%20logo%402x.png",
-      "site_name": "braiins.com"
-    },
-    {
-      "title": "Show HN: The S&P 500 hasn't gained since 1961",
-      "url": "https://goldprice.cafe/",
-      "hn_url": "https://news.ycombinator.com/item?id=50699079",
-      "author": "mrPaul658",
-      "points": 2,
-      "num_comments": 1,
-      "created_at": "2026-11-30T12:45:32Z",
-      "object_id": "50699079",
-      "image": "https://goldprice.cafe/og-image.png",
-      "description": "Track spot prices, compare metal ratios, explore historical charts and follow market news at GoldPrice.Cafe.",
-      "favicon": "https://goldprice.cafe/gold-valuation-apple-touch-icon.png?v=20260426",
-      "site_name": "GoldPrice.Cafe"
     }
   ],
-  "total_hits": 7,
+  "total_hits": 16,
   "has_metadata": true,
-  "fetched_at": "2026-12-02T12:54:13.183241+00:00"
+  "fetched_at": "2026-12-03T15:39:08.985736+00:00"
 }
