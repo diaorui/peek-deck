@@ -5,6 +5,96 @@
   "search_query": "robotics",
   "articles": [
     {
+      "headline": "China seeks to regulate relationships between humans and robots",
+      "source": "BBC",
+      "source_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92Yk1tdlJXTF84Wmw4MGw3bjZobEdFYnZXZUVINDJPajNGYnVTenlyUTFoVnZyZ3gzY1hGeS1RMFV3dktkOGVOaGdqZHNwQVBJc3I4VldMQXktUVU?oc=5",
+      "pub_date": 1796323983.0,
+      "article_url": "https://www.bbc.com/news/articles/ckpdwyxg0nn7o",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg",
+      "description": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\"."
+    },
+    {
+      "headline": "Let\u2019s Get Physical (AI) with Humanoid Robotics",
+      "source": "EE Times",
+      "source_url": "https://www.eetimes.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QY0xLQmRrb3E0MTBpY2NQUEFRSksxRkx2MGZnWDJDNE5CdHpPdFdFOTFScFNkUEVrcFpFaXBFQkJYSVFUemh1SUVGdnlZOVdoZk9oZ0JnV0FDVWtodzhtS3UwUHZGZmFUVm9oU0E2NTE3czZKcjc4?oc=5",
+      "pub_date": 1796333326.0,
+      "article_url": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo | NVIDIA Technical Blog",
+      "source": "NVIDIA Developer",
+      "source_url": "https://developer.nvidia.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcURDSk5EVDZtOVY3NnlodU5pbkQwUkozTDJwSzBIbE1CSndGSnFmTDYxMDY0dzNsUEZzaVJSbVNsSFhLcEFuc1RQUUxVcmhOQTRqb2RDOU9YczB1Q1FKR09Rd0YyMzZJWXpQZUZ5NTdKaDIzcncxdzdpdEgtSk5oMWxUd1BJQnMta1pJT09PV3laVkVldlNaRkRpUEhNUQ?oc=5",
+      "pub_date": 1796300737.0,
+      "article_url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
+      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/image9-4.webp",
+      "description": "As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and scene context. This post introduces an\u2026"
+    },
+    {
+      "headline": "China proposes \u2018emotions kill switch\u2019 for robot companions",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYm9hWm04WmpVQV93dFZ2X3ctX0NmdUJDQUtKMi1XRkJHcjd1LWptUzJFa1dULXZSZWxNYkxCOHduajJVOGpmV0FxOGJmYUstMDFFdktxWmQ0MDRzdW9NMGFpc2xrZUhoMGs1dWxEZ3hFNzVydWtIalFFNHNyR19fNE1fU2hIcmhQc2FUSlRBQnVwQkt3UzQtU25LWEJSekV1bXh0WEwwTFNEdjg?oc=5",
+      "pub_date": 1796309940.0,
+      "article_url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+      "image": "https://i.guim.co.uk/img/media/7f3e75cd85a3afe0543d7eba1a4dad13a607c590/303_0_4962_3970/master/4962.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d4115719ab5e28405e4b7d561487c549",
+      "description": "Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent"
+    },
+    {
+      "headline": "China unveils humanoid robotic soldier, showcases human-machine combat integration",
+      "source": "Global Times",
+      "source_url": "https://www.globaltimes.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zcG9SaGVoUmVHQ0dFbktLdzYyM1lCNGVRdVlnQ1R6Q1BycC1DNUkxQmh3RlJGWE1UR0ZoMGN3d1A3RTVZMVczeEtmTWdRcU04WGwxbVRkaGhEcllzOWJNbVd3?oc=5",
+      "pub_date": 1796280240.0,
+      "article_url": "https://www.globaltimes.cn/page/202612/1375547.shtml",
+      "image": "https://www.globaltimes.cn/Portals/0/attachment/2026/2026-12-03/1cbc5b80-b972-412a-b00e-39c7ab1b52eb.jpeg",
+      "description": "China has unveiled a lifelike humanoid robot soldier, with CCTV's military channel releasing footage of the machine carrying out a wide range of combat tasks alongside quadruped"
+    },
+    {
+      "headline": "Why people in an experiment followed flawed robots into mortal danger",
+      "source": "Tech Xplore",
+      "source_url": "https://techxplore.com",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd1dxRVltZ2ktN0NLUU96MXFqNmplZXc1Q2lfc1dJUUNBdjdxNHNmNktfWFhGOVViZ3pwV193NWlKUnVwcnRYM1lBUjhVR1BIM2JBRGZDT0g5SlFlRjFkN2IxajZwWk1GdGZaNG43RFVpTWJyYTBOaDRucUhGQmRwcg?oc=5",
+      "pub_date": 1796251206.0,
+      "article_url": "https://techxplore.com/news/2026-12-people-flawed-robots-mortal-danger.html",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "China proposes rules to stop people falling in love with humanoid robots",
+      "source": "The Independent",
+      "source_url": "https://www.independent.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNckYtd3ZrX1BzU05PUGZvYnU4cWhnRGpDWVpTTUhmNl9DX2xBMmFnTWNCekc1dHlTUkZoSVZ2ZkdQRjllNFJqOTFWSFRZWlg2dG4za0Y2ek1qU19raGxMUnJ1cGdMMjc2WDVseVFvMktKejFmMlRLVXVoYlFJS0pNV2d6TjcxUGhxV0NNRlN2bGZZN1JyTFk0Rjd3?oc=5",
+      "pub_date": 1796297700.0,
+      "article_url": "https://www.independent.co.uk/asia/china/china-rules-people-love-humanoid-robots-b3096103.html",
+      "image": "https://static.independent.co.uk/2026/10/16/14/48/iStock-2221698903.jpg?trim=0,180,0,180&width=1200&height=800&crop=1200:800",
+      "description": "Proposals come as Chinese companies race to develop robots for homes, workplaces, and elderly care"
+    },
+    {
+      "headline": "Killer robots are coming. Could they be a good thing?",
+      "source": "The Telegraph",
+      "source_url": "https://www.telegraph.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xS1dxZVczUWI2d2hGZGdMMkt4WFZDVU1FVWFEczdEM2piamZkX1ZaQjVRMnF3TE9qTnZ4b0htUzBQQ1ZwelpBbUNKeDVBZ1ZUUERHZmJRZDFvQ1VZNXR4MUc5LVBtMFlrVnpzTEJNY3AyYzNyc25XQw?oc=5",
+      "pub_date": 1796302800.0,
+      "article_url": "https://www.telegraph.co.uk/news/2026/12/03/killer-robots-are-coming/",
+      "image": "https://www.telegraph.co.uk/content/dam/news/2026/12/02/TELEMMGLPICT000512281109_17962193606200_trans_NvBQzQNjv4BqSgcHj4B8sN3fXHv-jLrg79m5vOxUK1R0NgVoFiF8oUE.jpeg?impolicy=OG-Standard",
+      "description": "As war zones brace for a new weapon, experts clash over whether humanoid soldiers will make conflict more humane \u2013 or cross an ethical line"
+    },
+    {
+      "headline": "China Proposes Rules to Limit Human-Robot Romance",
+      "source": "Gizmodo",
+      "source_url": "https://gizmodo.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNamhrLXNWM3ZWVTdPdUI5R1BPcEk3cUNDazVuM2NsZXhHS2xfbnJDOXZwZElYT1ZaVUxCREc4dkZKbW1pX24xV1UzdUQyS2FFUHN6eWF2X3pHS1p0Yno4bVJKcVNGeThqVFpfS195RmdIS2lpaEItLU56RnZDRXUtUGREczB3NzQtVUhTMEZDaXRJaDByV3VZSllYNUtHWTJo?oc=5",
+      "pub_date": 1796314208.0,
+      "article_url": "https://gizmodo.com/china-really-doesnt-want-people-to-fall-in-love-with-humanoid-robots-2000848559",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "A fundamentally new way of controlling robots with just one magnet",
       "source": "Tech Xplore",
       "source_url": "https://techxplore.com",
@@ -13,98 +103,8 @@
       "article_url": "https://techxplore.com/news/2026-12-fundamentally-robots-magnet.html",
       "image": null,
       "description": null
-    },
-    {
-      "headline": "China restricts exports of humanoid robots \u2014 and underlying tech",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93b05sRm4tSjM1TFpkZUVJTThESnNya1NDSEF1VFZjTmhoVmdFS0NydllSSWVkWG9Nc2lfSmNMR2tTRjVPQzVrUXI1LTBreTBRaUx1YXU0MzRhSkljSUVLRktmZjZVN2tET2M1eTV5b3R5SlBjWEJyN3U2MGNPZ9IBgwFBVV95cUxOVUxpdmN4MGxvVmJXUWVMMlBBNlgtVmZaR21VUUNLTHZERE9wWnUwbktqdE5VOF9nNzRkdTdxZ3JxVC1jTXFYaTlzTzNqdUdrNWNMTE1ZcDY5SVRZRGpDM3hwX2ZrOUlfVENKSHJMekZ3WVlkU1lGMHlpVF9IN3dTS08xWQ?oc=5",
-      "pub_date": 1796093760.0,
-      "article_url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108561170-1796089847099-gettyimages-2294914356-AFP_C8D49U8.jpeg?v=1796089895&w=1920&h=1080",
-      "description": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas."
-    },
-    {
-      "headline": "China imposes export controls on certain robots, Unitree shares plunge",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVZIREpLQmpWOXkyU2cyTUhIUVZYOFFVNDQ3a09XaVp3V1ZRUUNtX2dEZFRESHVKVXFhXzNMX3MwZ2hLX2R3Y2ZUQWt3SjBlOWlDS3draTVKV2k1Q0hQVGJrOWtadGJRSW9xT0F3NlZjVFNlcWpZYXplRy1HZ0tXX2hlNjJiNElWdkI2RlNFRHFIS0F6NjYwcDBpeHlRZ3B5TFhDUVBR?oc=5",
-      "pub_date": 1796040660.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "China imposes export controls on robotics",
-      "source": "The Robot Report",
-      "source_url": "https://www.therobotreport.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Rb1QtZG9TYU8wQmtWVnpFY3RRVFZXbzlYRmtrS1l1anFRRGRSOHJkLUZFUE52YlZQUEhrSWVmQVNLelZ2U21qSEJkazNSc0txQms2YUFFb29FZV9GdWU0LVNXTFYwQUZ3MXo5cnM3NDdGNmd1QWVEcEdURHVOUQ?oc=5",
-      "pub_date": 1796072947.0,
-      "article_url": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
-      "image": "https://www.therobotreport.com/wp-content/uploads/2026/11/agibot-featured.jpg",
-      "description": "China's new export controls on certain robots, components, software, and development technologies could disrupt global supply chains and complicate international robotics relations."
-    },
-    {
-      "headline": "China proposes \u2018emotions kill switch\u2019 for robot companions",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYm9hWm04WmpVQV93dFZ2X3ctX0NmdUJDQUtKMi1XRkJHcjd1LWptUzJFa1dULXZSZWxNYkxCOHduajJVOGpmV0FxOGJmYUstMDFFdktxWmQ0MDRzdW9NMGFpc2xrZUhoMGs1dWxEZ3hFNzVydWtIalFFNHNyR19fNE1fU2hIcmhQc2FUSlRBQnVwQkt3UzQtU25LWEJSekV1bXh0WEwwTFNEdjg?oc=5",
-      "pub_date": 1796311740.0,
-      "article_url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
-      "image": "https://i.guim.co.uk/img/media/7f3e75cd85a3afe0543d7eba1a4dad13a607c590/303_0_4962_3970/master/4962.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d4115719ab5e28405e4b7d561487c549",
-      "description": "Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent"
-    },
-    {
-      "headline": "The $2.9 Billion Construction Robotics Company That Doesn't Sell Robots",
-      "source": "A3 Association for Advancing Automation",
-      "source_url": "https://www.automate.org",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbHg0dHdoQlQwaVlWODUwTW92M0pNY3NHaUlBckgwV2piNl9Eelp6NUdLTXhOYWFJdDluOW1PcDRzZFIzaFdQejdXRWNSSlhfczl6X1RKa0NVOVQwck5Id3VMLWI0U3FuWnE1aW5LRlpCamlPWHBJQnk3OFVYMzFMTHZ4S19haW9vbE5RRmpLTWRmUFl2TGZqdWNlM05OY1pxVEJQVkY4Y0hFWDBhRnQ4Q3V3eV83LS1jUjlJalNR?oc=5",
-      "pub_date": 1796161648.0,
-      "article_url": "https://www.automate.org/robotics/industry-insights/the-2-9-billion-construction-robotics-company-that-doesnt-sell-robots",
-      "image": "https://www.automate.org/images/ogImages/TerraFirma.png",
-      "description": "TerraFirma just raised $290 million to expand its robotic construction operations. But its biggest innovation may be its business model: instead of selling robots, it uses them to complete construction projects. Could selling results rather than machines be the next big shift in robotics?"
-    },
-    {
-      "headline": "A new form of memory helps robots learn complex skills",
-      "source": "MIT News",
-      "source_url": "https://news.mit.edu",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU1hPVW9NNUhRVFNlMWN1S2ZuV3k5RnRpSnNYOGpNM1d0RXRSV19UbENwRHlqUjk3Skxlek5tZ3FIa3pYVmVfallMN2RGaVVZUWhGdG0wcHk5VVBnMlg4MkVqcXEwZTBjX1RNc1FFajE5UEJqbU1sWHZSUEdFQlVjVjFtU1IwQ00?oc=5",
-      "pub_date": 1796160900.0,
-      "article_url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
-      "image": "https://news.mit.edu/sites/default/files/images/202611/mit-csail-vlm-learning.jpg",
-      "description": "To help robots become more reactive and resource-efficient, large vision-language models train a smaller \u201cWorkspace Model\u201d to remember salient details about the machine\u2019s surroundings. It converts videos and spatial data into muscle memory, helping robots plan their moves quickly."
-    },
-    {
-      "headline": "Enchanted Tools enters liquidation, seeks buyer",
-      "source": "The Robot Report",
-      "source_url": "https://www.therobotreport.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMU03RXFIeU0ybTRidDJYWEpoSTl1ekFqbWdSZVo1MkhYOGJmQXlldmZpbWJDWldmRl95c1pXT1NoamJwSmhpdVZGZk4xTEhXdFJzMUktU0gtcXNJakpmTDBzUG82aHhlMEVCUUZia0d1YUI5SVpCS19OMm80NUhKNXAwaFo?oc=5",
-      "pub_date": 1796233454.0,
-      "article_url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
-      "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/1181176-mirokai-experience.jpg",
-      "description": "Enchanted Tools said it will continue operating through mid-December after failing to close a funding round. Bids are due Dec. 11."
-    },
-    {
-      "headline": "An AI-driven robotic system for two-dimensional hetero-assemblies",
-      "source": "Nature",
-      "source_url": "https://www.nature.com",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81WjhQLUM2Nk9ScTJpYzAzLVZJZExEa2hibEF5RTh6TEN0MVhKNmFhaW12M0RPLWNqQ1lZOWptNHNDelFwOXNfbk5Odi1kRTl5YmZ0emdpd1BhWFN6a0M4?oc=5",
-      "pub_date": 1796124807.0,
-      "article_url": "https://www.nature.com/articles/s44460-026-00144-x",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Dyna Robotics, the startup behind Din Tai Fung's napkin-folding robots, eyes $3 billion valuation",
-      "source": "Business Insider",
-      "source_url": "https://www.businessinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnRUZjVOVXd6WUx0cTdzTmhPM18tU3FrV1NmampPemFnRE00X1NTVkpjeEJhdTMwdkZTMDVibWVfSy12RkR5VzExemczcGpaQk9FSkdMRWpzSXdHT3lYT3c4MmlpNUtwaGkzZ1ZCVkF6cFVLZTJwQTlON2NGTnk1ckZWc2FHWC1EUkN2cm9Ydw?oc=5",
-      "pub_date": 1796242080.0,
-      "article_url": "https://www.businessinsider.com/dyna-robotics-in-talks-for-3-billion-valuation-2026-12",
-      "image": "https://i.insider.com/6b106ea25b0cf39c646b99a7?width=1200&format=jpeg",
-      "description": "Bay Area-based Dyna Robotics expects to have hundreds of robots deployed by the first half of 2027."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-03T15:39:26.607673+00:00"
+  "fetched_at": "2026-12-04T08:53:18.246319+00:00"
 }

@@ -5,92 +5,82 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "Nvidia\u2019s chips helped train a Chinese satellite\u2019s AI. Then Iran used it to attack the U.S.",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LQllLSk90SnJxYzQ1akQ2NDBEaExrX1daRHA1VmlLVlo5c29telgyd2NHVFdoOFg5RWZheEktMDlZMU56UDBYNjdKd0FGa0pUTDlMWlNVZFRwcERJVnBPamRubXBRNWRmemU2bkU1ZFpkUmlxd29YWkdlUdIBgAFBVV95cUxQdzBCbGlCRmRPa0hORVFXNWZ1OEJ2dFNaWHY3dXZfWEdZWEdpdUhXQ2Y4YjBLMzJ4LUpVcHFUMmQ3V2dUeWI4c00tVnVzWDdjUmdSekFmeVRUY2FCaXZTQ0hfaUhady0zZGR2dmpDZVlhUkxoTFQzQUxlSkZQWWVJXw?oc=5",
-      "pub_date": 1796295601.0,
-      "article_url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108563033-1796253531135-gettyimages-2149356945-ChineseTodayCHINA-JILIN-CHANGCHUN-SATELLITE-OPTICAL_DEVICE-RD_CN.jpeg?v=1796253630&w=1920&h=1080",
-      "description": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases."
-    },
-    {
-      "headline": "How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QVWpRUTF1Yk5rSk9Md2FhRmR4d2g3QVBpRnZMb05ycnR6TFMzOFhHOWhHVk55SmdiQ1l2MzlkV2U4Y2FXWHNWalZuZHFlVzIwNXQ0TFA4VkY1bnJidGpKRDhDS3d3MTRwVHVDZFp3NV9sTFFhMTBkUGZhbkpmQQ?oc=5",
-      "pub_date": 1796292247.0,
-      "article_url": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Nvidia-Backed Baseten Raises $3 Billion to Help Firms Run AI",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbUpnS0dVZ3NlR3pnZ2J4WDEyT0dXTi12VG1lMVNqX3BQWDV6LWRScW42dDRnOTNTbThRX2pnX0JmSXJ1NDBxcGpUVUZaOHptMGlWZHBKbS1WU05nSGY5YlVXb0dJMkNtRXJtaVVsb2JGSjJUQTEzYXZnbEtxelBWNDM1X3RDREZjLTJleGFMZkNGS1dHb0EyVEozRnp4TWMyR0VWMEZNRzFIdW1NLXNJ?oc=5",
-      "pub_date": 1796310023.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "U.S. Agencies and Tech Giants Urge Cybersecurity Upgrades as A.I. Concerns Grow",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVE9rT2o0YXNja2FLdUdBSnJPTlJ4N09pMFZvM010TVY4VDJUdm5OU2tKVTlxeXRhT21mRjZwOEhGRkhuTjZPVWNHZFo0bXA2SVE0TkhWREVkVVk0N1o2MUxuYURSN01UMzJoMjNXVjdzNlBIc2luZGdENjc0dUw3SHpSNmsyVUU?oc=5",
-      "pub_date": 1796300618.0,
-      "article_url": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "November layoffs highest in years: Report",
-      "source": "The Hill",
-      "source_url": "https://thehill.com",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM19fM2ZQOGJmcnpDaXl6ektQUXE0TEtwNlBIVlpndnVoYVV5VGlwTnJNX0JWMVBzSWRLWldUU0Rpb2tDUWZTYVl3YWR0NjB6VDhkdks5bEhzbVVZeEFVc1R1X3lzQTZ6eXFRLUxtdXFPaWRMRVAzbnd2Q0FzaFV5SnVZRHp2RGw2anEyZ0930gGTAUFVX3lxTE5yZ1gweS11VXhleHNXVFpzT0tPZ2tidGNoNzdpYmdJX2NXWkc4NGpaNGxxQi1ieE1mMWV5ZUZvMzVHenBtQXd2SlVKbEhuc0tJcFE3WDNuZkVkV0V1aW9Va2Q0ODY5cWFqcEFvYVh2cUtMckVnbXYtOWwzY3NaN0dESU1ZdGhubXMwMnh4b2JjS2ExYw?oc=5",
-      "pub_date": 1796309280.0,
-      "article_url": "https://thehill.com/business/6256191-november-layoffs-71-percent-increase-data-shows/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Wealth Management Dives Into The Debate At The Core Of The AI Economy",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUnVVdWs5VndrSWxKcVhLdnB2Zmk4czhXdWJzV3REeVh3YXdKRmlCRHV3NWdWMmF6LWZMVHNHRl9CMG8yek5pbGFQVWVFeWttUml0dGVRVk5fZWpza2tTd0FKem1fRENWVnRtRi01d1FlMUZLb1VvVkNkbjJVTl9GWllGQnRKWVpRdVpjdlEwQ010UUpGbGFKamdvaTZmc0NISE93N3MwOXF5R2l4Ty10R0cyeUNSaTZNbVhwOC1ZMUtwODJvUnplSFcxb0tBUkZxc3lQQzk4TWpPeWt0REdRTkkxQ25yTExYLWF6dkd4NVBRdWpR?oc=5",
-      "pub_date": 1796310631.0,
-      "article_url": "https://www.forbes.com/sites/chris-perry/2026/12/03/how-the-intersection-of-fintech-and-ai-in-wealth-management-explains-a-debate-at-the-center-of-the-ai-economy/",
-      "image": null,
-      "description": null
+      "headline": "Bitcoin hits two-year low over AI encryption fears",
+      "source": "BBC",
+      "source_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11cHUyTVNrUjJLQ1N2c241LXZIZmFMSDBnR0NQd1lhc2s0UXZkanJ5Y0gzR1BDNHYteGdxVl9SMEtpemN1MFY2UkFybVotbUdsS2dNY1h1Z2l0aXc?oc=5",
+      "pub_date": 1796370317.0,
+      "article_url": "https://www.bbc.com/news/articles/cw5y12262y5no",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg",
+      "description": "Some of the world's biggest tech firms have urged organisations to update their encryption systems."
     },
     {
       "headline": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
       "source": "WSJ",
       "source_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMUI4aWM3ejN0cC02TmQ5NTRLYUVFUi1kM1dNQWtwRHhLSk1vWS1Ncnd3d1U0UVRYWm52M3daSnhCUlFXQ3lSTV9Sa2ZscTFzT1BtNTF6X2VFaFg0Qm1wMkpKX0MzSExuNTNhNUZVNzNWZ19EN3RBeGdOS3gtZ19QSkhfSTM3ZkpzNGo4MF9zajdLZUM4VzlCMWM3SkdEVnU5aXpJcTE0cw?oc=5",
-      "pub_date": 1796291220.0,
-      "article_url": "https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSE54SDUwMkN1VXVIX0hMRS0wNmpuYS0wb09pRGlqQmdPYnF0UkYzbXNHSElmbmdXdjlwMW1rYXk2RlF2YVl0d0l3ZDhPOXgxc25xUlEyZklJMWtXWjNSUjd4ZUVqSkZZX1N6bFRfX21Mb1QzS0pzN1hUcllhYVU3Z0xlSmI2RVVsamVJamx1ZGV1bFZidDRrT2I3cGE3MXFHVWJ5MDZQaHlHLV9IYjZzUQ?oc=5",
+      "pub_date": 1796259649.0,
+      "article_url": "https://www.wsj.com/finance/currencies/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609",
       "image": null,
       "description": null
     },
     {
-      "headline": "Goldman Sachs is seeing the first signs of AI taking American jobs",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVkJUdWxiYVRHdnBJd1RsRGVJZDZ2ZlV0aEw5Y0FITzNxU2xYakdIZGZvaEVPS1lHTV9PZnRHQ3RGRGVZampsaDBLNVVRcUtTN1ZmR2prQ2Rzc1pzVGZaTkNUaWU1V1JuSFNkUS1jVVRZS0wzaGplbEViNFNhcU5ycHZ2czVZeE5YMFZsdnlXWUhQbUd2MmhlT2Q1b1hhQktVU2ZHRkRvM0c5RW1vMlJKZUM4TFNCNzAzZm5QcWk1cDA?oc=5",
-      "pub_date": 1796238878.0,
-      "article_url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/bd22ce00c6a6c4040798007ff6b9cdd7bd78771842d96ad1243c8c5ef6f1bb2a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2026-02%2F5a1de930-028d-11f1-af1f-146963aafdc6",
-      "description": "AI is starting to have a real impact on the labor market."
+      "headline": "Bitcoin Falls on Mounting Encryption Security Concerns",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmhpcjRTVHdwRlJyLVNLaHR6M0JaZlpMSUxCWVRuZUh3Slp3X1hXR1owbDRzRWtfUGNDQjk4Ty0yZEx6MkVCTUFFMG5IdnlPbFNxbHRkS0kwZFlEemYxQmR4d3JSQ3Z1WEFBQ1M4MXlJQUxOS0REM3ZNeWx6c3JydXlENzEtNVVYbm9tRGplRF9xV0VmMzkwN0RZWDlCam9sMHRSSA?oc=5",
+      "pub_date": 1796371080.0,
+      "article_url": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "\u2018A gold mine, literally\u2019: Trial lawyers take aim at AI companies",
+      "headline": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5",
+      "pub_date": 1796349480.0,
+      "article_url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Stocks hit as OpenAI \u2018missing revenue targets\u2019, and encryption fears hurt bitcoin \u2013 business live",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYjhhUE9YUXIyeEc4TkFGUlZrN3FQT0I0QmVlWnNIT01VRWlmQVdVR19qZnd5SWxwaWNZaHdfcWhvVG5HVlV0bjdVcVhHREh1TmFFTE9FSjFuOTluWlNsTnpKZ1F1YTVsNTlxZ1h0WkxNdGxHV2E2LXBYakFscEZIU1dJaEZHZnBBenJoemFIWXE4Yk9jbnByOEdFMnBvc3dieWZmT2RJQ0lFRnRXdWhoWnFUM2xCbGowVEU5S0RneTZkNGgzMGlGclFSal8?oc=5",
+      "pub_date": 1796369580.0,
+      "article_url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
+      "image": "https://i.guim.co.uk/img/media/901d94b2f16ff25018ebd1b369c0d44e0937ded1/370_0_2760_2209/master/2760.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=472cfd9dbef3b8173e38bbd22850ccd9",
+      "description": "Rolling coverage of the latest economic and financial news"
+    },
+    {
+      "headline": "Stocks Slump on AI Revenue Concerns, Bonds Rise: Markets Wrap",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5",
+      "pub_date": 1796367600.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Bill Gates wants new Congress to make AI a top priority, pass sweeping AI laws",
+      "source": "Axios",
+      "source_url": "https://www.axios.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN2JTVi1MTjlhR0VQTlV6eDJEYUN5ZWFvdzNKNGxEUV9tdlF1N09kXzg5dmN0bVhHSlEyNmFxeWVaTHVKcGtNUDcwUHZzVl9LQ3hpY19xSzl1MGdFcDZLLWJzM2R1aUtrOXNseWpPb0htSXdScnBjSWhaMjNKNVN0WEpjaFpBZw?oc=5",
+      "pub_date": 1796371402.0,
+      "article_url": "https://www.axios.com/2026/12/04/bill-gates-ai-safety-jobs-children-legislation",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Bill Gates says AI should be next Congress\u2019 \u2018highest priority\u2019",
       "source": "Politico",
       "source_url": "https://www.politico.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU1JaS3NMTEt1aEVocHR4STBtTWJVMjNPWFY0QVdJMGwtT0VSYnlMM3gtUFJJbVlQOFJzQUczNzM2bGlXalRMVC00VmdYMkdtMEtPcWQ5ajRtakxsS3JJNGYwdkQwT3V4UXRuMXBGSm9VTEd2NndMRVY1V2p4S0JMbzZIZVpZVVVEY2Z3ZTBRSE9aUEktalZYTThsV3hEeTFnc1Q4?oc=5",
-      "pub_date": 1796298900.0,
-      "article_url": "https://www.politico.com/news/2026/12/03/a-gold-mine-literally-trial-lawyers-take-aim-at-ai-companies",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPNGJtMWwzcU1GUW5rU3NGRWR4YW5OTkhnRzhubDIzYW9tNGIxRGZZcWpHcE1FVENGZzNESjJxNU1ZX0c0SFNwOWxuMnNKQTRiclkyRTZKbFBzS3FpRElGa3pRZnRIMWhaM2VqRjBwT0g5ZTJFc3RHOWVnb3c?oc=5",
+      "pub_date": 1796371260.0,
+      "article_url": "https://www.politico.com/news/2026/12/04/bill-gates-ai-congress-01192495",
       "image": null,
       "description": null
     },
@@ -103,8 +93,18 @@
       "article_url": "https://www.economist.com/business/2026/12/03/what-bill-gates-expects-from-ai",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Jefferies\u2019 Wood Calls Year-End Stock Rally After AI Chip Rout",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONFNETlBaRjZqMUdEb1I1TWNzRWF4dnNBaEhGdjVydWcwUzY2WDlycjRuTGFORFRwNHpYbWJaeHlCV2dTdUtFSzNwWmdVbHVnVU13bVpic1ZmQTZiZEJJelBPU3p4aFhLdEc1QVR4X29MUU1xMjFPLXFZdUZFZWw3NWxaaXQ0bGxpNlNJeFpzcjBueml0OFRDVXVSOTlkNnNiT2xHMUNLY2cxalRURTZMaw?oc=5",
+      "pub_date": 1796372933.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-04/jefferies-wood-calls-year-end-stock-rally-after-ai-chip-rout",
+      "image": null,
+      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-03T15:39:39.989382+00:00"
+  "fetched_at": "2026-12-04T08:53:14.981102+00:00"
 }
