@@ -3,14 +3,14 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-04T08:53:20.434096+00:00'
+updated: '2026-12-04T17:45:29.126634+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
+- videos
 - cryptocurrency
 - social
-- videos
 - news
 ---
 
@@ -18,7 +18,7 @@ data_types:
 
 Live Ethereum monitoring dashboard
 
-**Last Updated:** December 04, 2026 at 08:53 UTC  
+**Last Updated:** December 04, 2026 at 17:45 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -36,33 +36,33 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Price
 
-### $1,559.26
+### $1,563.99
 
 ---
 
 ## Ethereum Chart
 
-**24h:** +0.6%  
-**7d:** -6.5%  
-**30d:** -31.2%  
-**90d:** -38.7%  
-**1y:** -49.0%  
+**24h:** -1.8%  
+**7d:** -5.8%  
+**30d:** -30.7%  
+**90d:** -38.3%  
+**1y:** -48.6%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $188.42B
+**Market Cap:** $189.59B
 Rank #2
 
-**Circulating Supply:** 122,276,675 ETH
+**Circulating Supply:** 122,276,674 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--68.8%
+-68.7%
 
 **All-Time Low:** $0.43
-+355787.9%
++358002.8%
 
 ---
 
@@ -120,7 +120,7 @@ Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP 
 
 Post quantum & post AI urgency at DEFCON 2-3, Ethlabs proposed pqai27 & withdrew quick slots from Hegotá upgrade, Glamsterdam gas repricing findings due November 16
 
-🔗 [Ethereal news](https://ethereal.news/ethereal-news-weekly-47/) • 20d ago
+🔗 [Ethereal news](https://ethereal.news/ethereal-news-weekly-47/) • 21d ago
 
 ---
 
@@ -128,7 +128,7 @@ Post quantum & post AI urgency at DEFCON 2-3, Ethlabs proposed pqai27 & withdrew
 
 Hi all, I’ve been using Ledger for years but lately I’ve started rethinking about keeping my funds there. Between all the data leaks, security incidents and stories about wallets getting compromised and even regulated sellers selling compromised Ledgers. I'm honestly becoming more paranoid about where I store my crypto and I've also never been particularly happy with the Ledger experience. As ZachXBT recommended I am thinking to store my crypto into a blank laptop or something, so for you, what's the current best wallet to store crypto? Thanks
 
-21d ago
+22d ago
 
 ---
 
@@ -154,7 +154,7 @@ Why Ethereum should become post-quantum and post-AI in 2027, and what that means
 
 **[Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning](https://www.barrons.com/articles/bitcoin-crash-xrp-ethereum-price-mstr-stock-02ebe520)**
 
-Barron's • 13h ago
+Barron's • 22h ago
 
 ---
 
@@ -162,35 +162,21 @@ Barron's • 13h ago
 
 XRP, Ethereum and Solana have each lost more than half their value in a year, and one of them faces a checkpoint it already sits below. Which $1,000 bet could actually claw back the most by 2031?
 
-Yahoo Finance • 14h ago
+Yahoo Finance • 23h ago
 
 ---
 
-**[Bitcoin Drowns Below $52,000, Ethereum, XRP, Dogecoin Also Crumble as Quantum Fears Trigger Bloodbath: Co](https://www.benzinga.com/crypto/cryptocurrency/26/12/63860928/bitcoin-ethereum-xrp-dogecoin-crypto-quantum-fears)**
+**[Where Will Ethereum Be in 3 Years?](https://www.fool.com/investing/2026/12/02/where-will-ethereum-be-in-3-years/)**
 
-Benzinga • 6h ago
+Down 44% for the year, Ethereum continues to search for a catalyst to propel it higher.
 
----
-
-**[Bitcoin Is Well Below Its Record. Crypto to Buy in December 2026: Bitcoin, Ethereum, XRP and Solana](https://247wallst.com/investing/2026/12/03/bitcoin-is-well-below-its-record-crypto-to-buy-in-december-2026-bitcoin-ethereum-xrp-and-solana/)**
-
-The whole large-cap crypto market goes into December deep in a drawdown, and for long-term investors, these discounts rank among the deepest of this cycle.
-
-24/7 Wall St. • 19h ago
+The Motley Fool • 2d ago
 
 ---
 
-**[Why Ethereum price fell 8.4% as Bitcoin plunged 12% to $52,865 amid Big Tech's quantum warning: Could XRP](https://m.economictimes.com/world/us/why-ethereum-price-fell-8-4-as-bitcoin-plunged-12-to-52865-amid-big-techs-quantum-warning-could-xrp-and-solana-face-similar-risks/articleshow/136415970.cms)**
+**[ETH news: Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade](https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade)**
 
-Bitcoin price plunges 12% today as Ethereum, XRP and Solana also face heavy selling: Bitcoin's 12% crash to $52,865 and Ethereum's 8.7% decline to $1,521 have put cryptocurrency security under fresh scrutiny. XRP fell 6.5% and Solana lost 10% as advances in quantum computing raised new concerns about blockchain encryption. Big Tech's push for post-quantum cryptography has added pressure on crypto developers to address a future threat that could reshape digital asset security and investor confidence.
-
-The Economic Times • 20h ago
-
----
-
-**[Ethereum, Solana, XRP Price Gains Aren't Guaranteed by Blockchain Adoption, BlackRock Warns](https://www.benzinga.com/crypto/cryptocurrency/26/12/63849959/ethereum-solana-xrp-price-gains-arent-guaranteed-by-blockchain-adoption-blackrock-warns)**
-
-Benzinga • 13h ago
+CoinDesk • 2h ago
 
 ---
 
@@ -198,21 +184,29 @@ Benzinga • 13h ago
 
 Developers are outlining migration timelines and testing quantum-resistant signatures while security agencies warn of new cryptographic breakthroughs.
 
-The Block • 12h ago
+The Block • 21h ago
 
 ---
 
-**[Ethereum Foundation Backs 2027 Post-Quantum Security Goal](https://thedefiant.io/news/blockchains/ethereum-foundation-backs-2027-post-quantum-security-goal)**
+**[Coinbase Says Bitcoin And Ethereum Are Preparing For Quantum Threat, But One Network Is Further Ahead](https://finance.yahoo.com/markets/crypto/articles/coinbase-says-bitcoin-ethereum-preparing-072318192.html)**
+
+Bitcoin's leading proposal, SHRINCS, was first published as a draft in August and would need further proposals before it could be used.
+
+Yahoo Finance • 2d ago
+
+---
+
+**[Ethereum Targets Jan. 26 for Glamsterdam Mainnet Upgrade](https://thedefiant.io/news/blockchains/ethereum-targets-jan-26-for-glamsterdam-mainnet-upgrade)**
 
 The Defiant • 1d ago
 
 ---
 
-**[Current price of Ethereum for December 2, 2026](https://fortune.com/article/price-of-ethereum-12-02-2026/)**
+**[Current price of Ethereum for December 4, 2026](https://fortune.com/article/price-of-ethereum-12-04-2026/)**
 
 Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
 
-Fortune • 1d ago
+Fortune • 6h ago
 
 ---
 
@@ -220,7 +214,13 @@ Fortune • 1d ago
 
 The Ethereum co-founder said researchers should publish their findings openly, or at least say which algorithms are affected.
 
-Decrypt • 21h ago
+Decrypt • 1d ago
+
+---
+
+**[Tom Lee Sees Ethereum Opportunity in Musk's Encryption Warning - BitMine Immersion (NYSE:BMNR)](https://www.benzinga.com/crypto/cryptocurrency/26/12/63826686/tom-lee-ethereum-encryption)**
+
+Benzinga • 1d ago
 
 ---
 
@@ -228,13 +228,33 @@ Decrypt • 21h ago
 
 ## YouTube Videos: "ethereum"
 
-**[Joseph Chalom: Ethereum Is Becoming The Trust Layer Quantum Can&#39;t Replace (Digital Trust)](https://www.youtube.com/watch?v=Lonej7-7g7U)**
+**[🔥 Ethereum Is Ready For This - ETH Crypto Analysis](https://www.youtube.com/watch?v=lFgtS8gUD5A)**
 
-Joseph Chalom says he is bullish on Ethereum right now and that the best is still in front of us. In this excerpt from his full ...
+Try Premium for 7 days: https://the-bitcoin-strategy.com/r/dr8MYHuE My Chart Software: ...
 
-📺 The Rollup
+📺 Bitcoin Strategy
 
-👁️ 15K • 👍 159 • 💬 26 • ⏱️ 10:56 • 1d ago
+👁️ 976 • 👍 42 • 💬 4 • ⏱️ 8:03 • 7h ago
+
+---
+
+**[🚨 BTC &amp; ETH: SELL ALL NOW AND RUN?!?!?!](https://www.youtube.com/watch?v=8bnafH2ldMI)**
+
+Bitcoin, Ethereum and the rest of crypto are dying. What happened? Is it a real threat? What to do now? ---------- Join Copy ...
+
+📺 Thomas Kralow
+
+👁️ 2K • 👍 1K • 💬 55 • ⏱️ 6:06 • 3h ago
+
+---
+
+**[BITCOIN CRASH GETTING WORSE (Emergency Update)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=8z_z-cSTWI8)**
+
+BITCOIN CRASH GETTING WORSE (Emergency Update)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+
+📺 Crypto World
+
+👁️ 4K • 👍 246 • 💬 161 • ⏱️ 25:10 • 6h ago
 
 ---
 
@@ -244,17 +264,7 @@ My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe 
 
 📺 Crypto Nutshell
 
-👁️ 489 • 👍 41 • 💬 29 • ⏱️ 28:07 • 4h ago
-
----
-
-**[Bitcoin Just CRASHED… But Ethereum Didn&#39;t! ETH Price Prediction Into 2027](https://www.youtube.com/watch?v=-0PUt0C1_Us)**
-
-CoinGPT - today's sponsor, the AI Trade Agent I run every trade through before I take it, free to start https://marzell.org/cg-v129 ...
-
-📺 Marzell Crypto
-
-👁️ 909 • 👍 23 • 💬 3 • ⏱️ 4:58 • 12h ago
+👁️ 4K • 👍 98 • 💬 44 • ⏱️ 28:07 • 13h ago
 
 ---
 
@@ -264,7 +274,27 @@ Coin Bureau Telegram https://t.me/+VIoklpxjMsBhNWFh Get The Hottest Crypto Deals
 
 📺 Coin Bureau
 
-👁️ 30K • 👍 501 • 💬 36 • ⏱️ 24:52 • 18h ago
+👁️ 37K • 👍 558 • 💬 38 • ⏱️ 24:52 • 1d ago
+
+---
+
+**[Joseph Chalom: Ethereum Is Becoming The Trust Layer Quantum Can&#39;t Replace (Digital Trust)](https://www.youtube.com/watch?v=Lonej7-7g7U)**
+
+Joseph Chalom says he is bullish on Ethereum right now and that the best is still in front of us. In this excerpt from his full ...
+
+📺 The Rollup
+
+👁️ 18K • 👍 181 • 💬 25 • ⏱️ 10:56 • 1d ago
+
+---
+
+**[Bitcoin Just CRASHED… But Ethereum Didn&#39;t! ETH Price Prediction Into 2027](https://www.youtube.com/watch?v=-0PUt0C1_Us)**
+
+CoinGPT - today's sponsor, the AI Trade Agent I run every trade through before I take it, free to start https://marzell.org/cg-v129 ...
+
+📺 Marzell Crypto
+
+👁️ 2K • 👍 29 • 💬 4 • ⏱️ 4:58 • 21h ago
 
 ---
 
@@ -274,27 +304,17 @@ The NSA is warning that AI companies have made private discoveries affecting tod
 
 📺 Paul Barron Network
 
-👁️ 29K • 👍 729 • 💬 38 • ⏱️ 35:57 • 17h ago
+👁️ 32K • 👍 769 • 💬 42 • ⏱️ 35:57 • 1d ago
 
 ---
 
-**[ETH &amp; BTC: The Quantum Panic - Real Threat or HOAX? (BMNR &amp; MSTR)](https://www.youtube.com/watch?v=kJ29EczVC_U)**
+**[Live Crypto Trading Today | Bitcoin &amp; Altcoin Market Analysis | Live Trading Session](https://www.youtube.com/watch?v=DmDtzTaDLoQ)**
 
-Bitcoin (BTC) and Ethereum (ETH) just suffered a massive crypto market crash as quantum computing and AI cryptography fears ...
+Open Crypto/Gold Trading Account: https://india.delta.exchange/?code=stockburner Explore Deeepr AI: https://deeepr.ai/ Join ...
 
-📺 Big Time Trades
+📺 Stock Burner
 
-👁️ 497 • 👍 35 • 💬 8 • ⏱️ 32:32 • 6h ago
-
----
-
-**[🚀 One Whale Leaves Ethereum - ETH Crypto Analysis](https://www.youtube.com/watch?v=IicgzYelPjE)**
-
-Automatic Copy Trading: https://the-bitcoin-strategy.com/r/lxYb08GV My Chart Software: ...
-
-📺 Bitcoin Strategy
-
-👁️ 3K • 👍 27 • 💬 6 • ⏱️ 12:19 • 22h ago
+👁️ 20K • 👍 4K • 2h ago
 
 ---
 
@@ -304,27 +324,7 @@ The stars appear to be aligning for an incredible Ethereum Buy Signal! Sign up f
 
 📺 Crypto Jebb
 
-👁️ 12K • 👍 246 • 💬 36 • ⏱️ 10:36 • 2d ago
-
----
-
-**[Ethereum Bounces Hard: Is the Low In?](https://www.youtube.com/watch?v=nOSCSdFUZFc)**
-
-Ethereum has likely completed its fifth wave down today with a marginally lower low, and it is already back above the November ...
-
-📺 More Crypto Online
-
-👁️ 6K • 👍 149 • 💬 7 • ⏱️ 8:31 • 16h ago
-
----
-
-**[Is the Bitcoin Bottom In? Crypto Expert REVEALS Top 5 Coins (Ethereum Solana Sui)](https://www.youtube.com/watch?v=-RKgdxUU23g)**
-
-Leon Waidmann Crypto OnChain Researcher Is the Bottom Bitcoin In? Top 5 Crypto Coins Follow Leon on X: ...
-
-📺 Altcoin Daily
-
-👁️ 36K • 👍 812 • 💬 82 • ⏱️ 24:13 • 1d ago
+👁️ 12K • 👍 246 • 💬 33 • ⏱️ 10:36 • 2d ago
 
 ---
 

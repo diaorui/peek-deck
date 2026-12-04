@@ -3,13 +3,13 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-04T08:53:20.436713+00:00'
+updated: '2026-12-04T17:45:29.128349+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- social
 - videos
+- social
 - news
 ---
 
@@ -17,7 +17,7 @@ data_types:
 
 Robotics research and industry news
 
-**Last Updated:** December 04, 2026 at 08:53 UTC  
+**Last Updated:** December 04, 2026 at 17:45 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -36,7 +36,7 @@ Robotics research and industry news
 
 Hey everyone! I’ve been exploring robot learning, world models, and physical AI lately, and I’m looking to connect with people who share similar interests. I feel like there’s a lot of interesting stuff to build in this space right now, and I’d love to meet researchers, engineers, or anyone interested in exploring ideas and potentially building something together. If this sounds like you, feel free to comment or DM me. Would love to chat!
 
-18d ago
+19d ago
 
 ---
 
@@ -52,7 +52,7 @@ We're now testing Asimov 1 outdoors, starting with the new walking gait. We're w
 
 I made teleop demo of the open source Enhanced Amazing Hand by Lerobot/Hugging Face/Pollen. I already made video on how to build one if you are interested: https://youtu.be/J6ybTv8J3jY The cost is around 200-300$ if you use more expensive servos and 100$ if you use cheaper ones. Next step is to integrate it with SO101 arms and do "full body" teleop. Here's this video on YT: https://youtu.be/z-As3tA0Qe4 Amazing Hand repo: https://github.com/pollen-robotics/AmazingHand
 
-18d ago
+19d ago
 
 ---
 
@@ -60,7 +60,7 @@ I made teleop demo of the open source Enhanced Amazing Hand by Lerobot/Hugging F
 
 Next robot will be a rover with the turret on top of it. Since it’s fixed the rover will let me learn gazebo or Isaac. Getting into the simulation next! The turret thought me so much!
 
-19d ago
+20d ago
 
 ---
 
@@ -82,7 +82,7 @@ Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie ch
 
 **[VICON VERO 2.2 MOTION CAPTURE CAMERA SYSTEM FOR SALE](https://www.reddit.com/r/robotics/comments/1xwsrgh/vicon_vero_22_motion_capture_camera_system_for/)**
 
-18d ago
+19d ago
 
 ---
 
@@ -94,7 +94,7 @@ Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie ch
 
 **[I built ROS 2 natively on Android. What do you think?](https://www.reddit.com/r/robotics/comments/1xw5ks2/i_built_ros_2_natively_on_android_what_do_you/)**
 
-19d ago
+20d ago
 
 ---
 
@@ -114,13 +114,21 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 The proposed rules aim to stop people falling in love with robots and curb "excessive emotional companionship".
 
-BBC • 14h ago
+BBC • 22h ago
 
 ---
 
 **[Let’s Get Physical (AI) with Humanoid Robotics](https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/)**
 
-EE Times • 11h ago
+EE Times • 20h ago
+
+---
+
+**[Meet Ardan: The Robot You'll Want to Hug](https://spectrum.ieee.org/video-friday-general-purpose-robot)**
+
+Your weekly selection of awesome robot videos
+
+IEEE Spectrum • 44m ago
 
 ---
 
@@ -128,7 +136,7 @@ EE Times • 11h ago
 
 As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and scene context. This post introduces an…
 
-NVIDIA Developer • 20h ago
+NVIDIA Developer • 1d ago
 
 ---
 
@@ -136,7 +144,19 @@ NVIDIA Developer • 20h ago
 
 Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent
 
-The Guardian • 17h ago
+The Guardian • 1d ago
+
+---
+
+**[Macau hosts major AI, robotics expo in bid to rival Las Vegas CES](https://www.scmp.com/tech/tech-trends/article/3376749/macau-hosts-major-ai-robotics-expo-bid-rival-las-vegas-ces-amid-us-china-tech-curbs)**
+
+South China Morning Post • 15h ago
+
+---
+
+**[Humanoid AI robot seeks to win over skeptical New Yorkers](https://techxplore.com/news/2026-12-humanoid-ai-robot-skeptical-yorkers.html)**
+
+Tech Xplore • 6h ago
 
 ---
 
@@ -148,37 +168,17 @@ Global Times • 1d ago
 
 ---
 
-**[Why people in an experiment followed flawed robots into mortal danger](https://techxplore.com/news/2026-12-people-flawed-robots-mortal-danger.html)**
+**[CES 2027: The race for humanoid robots begins](https://cybernews.com/events/ces-2027-the-race-for-humanoid-robots-begins/)**
 
-Tech Xplore • 1d ago
-
----
-
-**[China proposes rules to stop people falling in love with humanoid robots](https://www.independent.co.uk/asia/china/china-rules-people-love-humanoid-robots-b3096103.html)**
-
-Proposals come as Chinese companies race to develop robots for homes, workplaces, and elderly care
-
-The Independent • 21h ago
+Cybernews • 3h ago
 
 ---
 
-**[Killer robots are coming. Could they be a good thing?](https://www.telegraph.co.uk/news/2026/12/03/killer-robots-are-coming/)**
+**[Billionaire family offices bet on robotics startups outside the U.S.](https://www.cnbc.com/2026/12/03/billionaire-family-offices-bet-on-robotics-startups-outside-the-us.html)**
 
-As war zones brace for a new weapon, experts clash over whether humanoid soldiers will make conflict more humane – or cross an ethical line
+Despite a Wall Street slump, the maker of a glove-wearing robot raised $500 million from three billionaire family offices.
 
-The Telegraph • 19h ago
-
----
-
-**[China Proposes Rules to Limit Human-Robot Romance](https://gizmodo.com/china-really-doesnt-want-people-to-fall-in-love-with-humanoid-robots-2000848559)**
-
-Gizmodo • 16h ago
-
----
-
-**[A fundamentally new way of controlling robots with just one magnet](https://techxplore.com/news/2026-12-fundamentally-robots-magnet.html)**
-
-Tech Xplore • 1d ago
+CNBC • 1d ago
 
 ---
 
@@ -186,23 +186,43 @@ Tech Xplore • 1d ago
 
 ## YouTube Videos: "robotics"
 
+**[XPeng Wrapped Its New Humanoid Robot in 97°F Heated Skin](https://www.youtube.com/watch?v=DM_dIfoEPsI)**
+
+THIS WEEK: Chinese automaker XPeng unveiled Iron, a 5-foot-7, 137-pound autonomous humanoid robot wrapped in a white ...
+
+📺 Bradford Manning
+
+👁️ 96K • 👍 2K • 💬 437 • ⏱️ 1:54 • 4d ago
+
+---
+
 **[XPeng&#39;s &#39;Most Advanced&#39; Robot Isn&#39;t What It Claims, Insiders Say](https://www.youtube.com/watch?v=fLkhT8GnXug)**
 
 XPeng calls its Iron humanoid robot the world's most advanced, but with no disclosed price, specs, or paying customers—and ...
 
 📺 The Electric Viking
 
-👁️ 21K • 👍 401 • 💬 130 • ⏱️ 4:26 • 3d ago
+👁️ 21K • 👍 403 • 💬 130 • ⏱️ 4:26 • 3d ago
 
 ---
 
-**[Elon Musk Announces Massive Tesla Optimus Robot Update](https://www.youtube.com/watch?v=rrkvaBC-JtM)**
+**[Tesla Optimus Robot Production Update at 2026 Shareholder Meeting](https://www.youtube.com/watch?v=rrkvaBC-JtM)**
 
 Elon Musk has revealed major Tesla Optimus robot production updates at the 2026 Annual Shareholder Meeting. Tesla is ...
 
 📺 DPCcars
 
-👁️ 4K • 👍 64 • 💬 21 • ⏱️ 3:43 • 10h ago
+👁️ 12K • 👍 103 • 💬 30 • ⏱️ 3:43 • 19h ago
+
+---
+
+**[The World&#39;s Most Realistic Robots Are Getting Even Crazier…](https://www.youtube.com/watch?v=SEm4iwPNrD8)**
+
+The world's most realistic robots are becoming incredibly humanlike, pushing the boundaries of artificial intelligence, humanoid ...
+
+📺 NextGen Humanoids
+
+👁️ 36K • 👍 217 • 💬 19 • ⏱️ 12:03 • 6d ago
 
 ---
 
@@ -212,27 +232,25 @@ China's XPENG just made history with IRON, the humanoid robot that hosted an aut
 
 📺 MACHINEKIND
 
-👁️ 16K • 👍 253 • 💬 39 • ⏱️ 12:18 • 5d ago
+👁️ 17K • 👍 253 • 💬 39 • ⏱️ 12:18 • 5d ago
 
 ---
 
-**[China&#39;s Humanoid Robot Struggles to Cut a Cucumber! 🤯](https://www.youtube.com/watch?v=hEBG2-PsMGQ)**
+**[Watch China&#39;s new humanoid robot soldier lead four-legged robot wolves in drill ahead of airshow](https://www.youtube.com/watch?v=rX9ygTVoa2w)**
 
-Meet China's humanoid robot carefully slicing a cucumber with a kitchen knife, showing just how challenging everyday human ...
+China unveiled a humanoid robot soldier ahead of Airshow China 2026, set to be held from December 7 to 13, showing how ...
 
-📺 Techie Sapien
+📺 ShanghaiEye魔都眼
 
-👁️ 8K • 💬 15 • ⏱️ 0:07 • 6h ago
+👁️ 42K • 👍 451 • 💬 179 • ⏱️ 1:31 • 1d ago
 
 ---
 
-**[Unitree Embodied Avatar V3.0 Guardian](https://www.youtube.com/watch?v=QfGNLCojRvM)**
+**[THEY WILL REMEMBER #robot #robotics #techtok #humanoid](https://www.youtube.com/watch?v=4TzDlixTANs)**
 
-Maximum synchronization rate 99.8%, minimum end-to-end latency 80 ms. In addition to fully autonomous mode, real-time ...
+📺 Oba News Now
 
-📺 Unitree Robotics
-
-👁️ 3.1M • 👍 3K • 💬 400 • ⏱️ 0:59 • 6d ago
+👁️ 78K • 👍 895 • 💬 44 • ⏱️ 0:23 • 3d ago
 
 ---
 
@@ -246,43 +264,23 @@ Unitree's Embodied Avatar V3.0 Guardian mirrors human movements with incredible 
 
 ---
 
+**[China&#39;s Humanoid Robot Struggles to Cut a Cucumber! 🤯](https://www.youtube.com/watch?v=hEBG2-PsMGQ)**
+
+Meet China's humanoid robot carefully slicing a cucumber with a kitchen knife, showing just how challenging everyday human ...
+
+📺 Techie Sapien
+
+👁️ 80K • 💬 37 • ⏱️ 0:07 • 14h ago
+
+---
+
 **[XPENG’s New IRON 2.0 Robot Just Got a MASSIVE Upgrade…](https://www.youtube.com/watch?v=RNuceOMbUuo)**
 
 XPENG IRON 2.0 is taking humanoid robotics to another level, with major upgrades in artificial intelligence, humanlike movement, ...
 
 📺 NextGen Humanoids
 
-👁️ 12K • 👍 60 • 💬 18 • ⏱️ 9:44 • 4d ago
-
----
-
-**[Nature Built It First. Now Robots Are Copying It 🤖🦟](https://www.youtube.com/watch?v=MiJn9BjyKBg)**
-
-This isn't an insect. Nature spent millions of years perfecting tiny flyers. Humans copied them with circuit boards and wings, and ...
-
-📺 Myclass24live
-
-👁️ 2K • 👍 98 • 💬 3 • ⏱️ 0:28 • 5h ago
-
----
-
-**[This robot was built with an Ikea cart.](https://www.youtube.com/watch?v=3D6DACUV7rw)**
-
-This robot was built around an IKEA cart, and its creator published the designs so other people could build one too. XLeRobot is ...
-
-📺 The Rundown AI
-
-👁️ 5K • 👍 238 • 💬 2 • ⏱️ 1:08 • 14h ago
-
----
-
-**[🤖 Futuristic Service Robot Delivers Comfort Mustafa Naat](https://www.youtube.com/watch?v=ob1ZABKa8LU)**
-
-Witness a seamless blend of tradition and future technology as a sleek service robot assists a visitor in a quiet, illuminated ...
-
-📺 Rooh e Mohabbat Madine shareef 
-
-👁️ 7K • 👍 396 • 💬 1 • ⏱️ 0:11 • 1d ago
+👁️ 12K • 👍 60 • 💬 18 • ⏱️ 9:44 • 5d ago
 
 ---
 

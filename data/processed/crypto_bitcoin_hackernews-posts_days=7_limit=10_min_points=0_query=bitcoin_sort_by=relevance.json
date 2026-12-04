@@ -5,12 +5,26 @@
   "days": 7,
   "posts": [
     {
+      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+      "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+      "hn_url": "https://news.ycombinator.com/item?id=50763308",
+      "author": "futurecat",
+      "points": 46,
+      "num_comments": 7,
+      "created_at": "2026-12-04T16:47:29Z",
+      "object_id": "50763308",
+      "image": "https://harmonique.one/rails/active_storage/blobs/eyJfcmFpbHMiOnsiZGF0YSI6MTA2NiwicHVyIjoiYmxvYl9pZCJ9fQ==--04c87b09b51daf60f177de64172df83fe210f9a5/secp256k1-og.jpg",
+      "description": "Bitcoin's elliptic curve, secp256k1, drawn in ink by a pen plotter as a god, a sci-fi world, a manga hero and a prehistoric statue. Plots for sale.",
+      "favicon": "https://harmonique.one/apple-touch-icon.png",
+      "site_name": "Harmonique"
+    },
+    {
       "title": "Binance serves North Korean hackers court order via 23,444 tiny Bitcoin payments",
       "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
       "hn_url": "https://news.ycombinator.com/item?id=50733234",
       "author": "Anon84",
       "points": 19,
-      "num_comments": 5,
+      "num_comments": 6,
       "created_at": "2026-12-02T18:24:13Z",
       "object_id": "50733234",
       "image": null,
@@ -23,8 +37,8 @@
       "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
       "hn_url": "https://news.ycombinator.com/item?id=50744679",
       "author": "koolba",
-      "points": 12,
-      "num_comments": 10,
+      "points": 14,
+      "num_comments": 11,
       "created_at": "2026-12-03T12:32:49Z",
       "object_id": "50744679",
       "image": "https://image.cnbcfm.com/api/v1/image/108235234-1764690993224-gettyimages-2247341381-AFP_84UC93G.jpeg?v=1780424463&w=1920&h=1080",
@@ -37,7 +51,7 @@
       "url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography",
       "hn_url": "https://news.ycombinator.com/item?id=50749931",
       "author": "devonnull",
-      "points": 11,
+      "points": 12,
       "num_comments": 1,
       "created_at": "2026-12-03T18:06:46Z",
       "object_id": "50749931",
@@ -129,23 +143,9 @@
       "description": "\"Bitcoin is an inflation hedge\"",
       "favicon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png",
       "site_name": "X (formerly Twitter)"
-    },
-    {
-      "title": "Bitcoin not delivering: digital asset veteran questions BTC's value",
-      "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
-      "hn_url": "https://news.ycombinator.com/item?id=50702172",
-      "author": "PaulHoule",
-      "points": 3,
-      "num_comments": 0,
-      "created_at": "2026-11-30T16:45:21Z",
-      "object_id": "50702172",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": "coindesk.com"
     }
   ],
-  "total_hits": 23,
+  "total_hits": 20,
   "has_metadata": true,
-  "fetched_at": "2026-12-04T08:52:49.174019+00:00"
+  "fetched_at": "2026-12-04T17:44:50.839233+00:00"
 }
