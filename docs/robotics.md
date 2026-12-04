@@ -3,7 +3,7 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-03T15:39:42.320731+00:00'
+updated: '2026-12-04T08:53:20.436713+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
@@ -17,7 +17,7 @@ data_types:
 
 Robotics research and industry news
 
-**Last Updated:** December 03, 2026 at 15:39 UTC  
+**Last Updated:** December 04, 2026 at 08:53 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -44,7 +44,7 @@ Hey everyone! I’ve been exploring robot learning, world models, and physical A
 
 We're now testing Asimov 1 outdoors, starting with the new walking gait. We're writing a paper on it and plan to open-source it.
 
-18d ago
+19d ago
 
 ---
 
@@ -60,7 +60,7 @@ I made teleop demo of the open source Enhanced Amazing Hand by Lerobot/Hugging F
 
 Next robot will be a rover with the turret on top of it. Since it’s fixed the rover will let me learn gazebo or Isaac. Getting into the simulation next! The turret thought me so much!
 
-18d ago
+19d ago
 
 ---
 
@@ -68,7 +68,7 @@ Next robot will be a rover with the turret on top of it. Since it’s fixed the 
 
 Hello, I want to participate in th genius robotics olympiad. The allowed kits are REV, TETRIX, VEX-EXP, VEX-V5, VEX-Pro, goBilda, other comparable robotics kits, or student-developed robots using similar motor power and operating at 12 V or less. The issue is that I don't have access to any of those. The best motors and hubs I can use are mbot and Lego mindstorm, which are both pretty weak. Are there any cheap motors and a hub? They must be controlled remotely.
 
-18d ago
+19d ago
 
 ---
 
@@ -76,7 +76,7 @@ Hello, I want to participate in th genius robotics olympiad. The allowed kits ar
 
 Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie chassis and an accelerometer and gyroscope sensor,all of which wirelessly controlled Im trying to make the wires look better cuz rn its just wire hell... Im tryna use single core wire so any advice?
 
-18d ago
+19d ago
 
 ---
 
@@ -88,13 +88,13 @@ Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie ch
 
 **[Meet WAAAGH-E!!!](https://www.reddit.com/r/robotics/comments/1xvkqbd/meet_waaaghe/)**
 
-19d ago
+20d ago
 
 ---
 
 **[I built ROS 2 natively on Android. What do you think?](https://www.reddit.com/r/robotics/comments/1xw5ks2/i_built_ros_2_natively_on_android_what_do_you/)**
 
-18d ago
+19d ago
 
 ---
 
@@ -102,7 +102,7 @@ Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie ch
 
 Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom legs, hands or actuators, with a Mac mini M4 Pro strapped to its back running an open language model entirely offline. That seems backwards from how people usually talk about humanoid hardware, where the hard part is supposed to be the actuators and the dexterous hand, the stuff that takes years to engineer. Apple apparently skipped all of that and just bought the body. Same week, Unitree itself had a supplier deliver it a bolt-on "brain backpack" for extra compute, treating its own compute stack as a separate module you can plug onto the body after the fact. If the maker of the body thinks of the brain as removable, and an outside company can drop its own brain onto that body and get a 91 percent hit rate in unfamiliar rooms, the chassis starts to look like something you buy off a shelf rather than something you have to own end to end. Is there an engineering reason the body stays hard to copy even once this happens, or is the leg-and-hand work already commoditizing faster than the training-and-software side?
 
-19d ago
+20d ago
 
 ---
 
@@ -110,31 +110,25 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
-**[A fundamentally new way of controlling robots with just one magnet](https://techxplore.com/news/2026-12-fundamentally-robots-magnet.html)**
+**[China seeks to regulate relationships between humans and robots](https://www.bbc.com/news/articles/ckpdwyxg0nn7o)**
 
-Tech Xplore • 1d ago
+The proposed rules aim to stop people falling in love with robots and curb "excessive emotional companionship".
 
----
-
-**[China restricts exports of humanoid robots — and underlying tech](https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html)**
-
-The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.
-
-CNBC • 2d ago
+BBC • 14h ago
 
 ---
 
-**[China imposes export controls on certain robots, Unitree shares plunge](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVZIREpLQmpWOXkyU2cyTUhIUVZYOFFVNDQ3a09XaVp3V1ZRUUNtX2dEZFRESHVKVXFhXzNMX3MwZ2hLX2R3Y2ZUQWt3SjBlOWlDS3draTVKV2k1Q0hQVGJrOWtadGJRSW9xT0F3NlZjVFNlcWpZYXplRy1HZ0tXX2hlNjJiNElWdkI2RlNFRHFIS0F6NjYwcDBpeHlRZ3B5TFhDUVBR?oc=5)**
+**[Let’s Get Physical (AI) with Humanoid Robotics](https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/)**
 
-Reuters • 3d ago
+EE Times • 11h ago
 
 ---
 
-**[China imposes export controls on robotics](https://www.therobotreport.com/china-imposes-export-controls-on-robotics/)**
+**[Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo | NVIDIA Technical Blog](https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/)**
 
-China's new export controls on certain robots, components, software, and development technologies could disrupt global supply chains and complicate international robotics relations.
+As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and scene context. This post introduces an…
 
-The Robot Report • 2d ago
+NVIDIA Developer • 20h ago
 
 ---
 
@@ -142,45 +136,49 @@ The Robot Report • 2d ago
 
 Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent
 
-The Guardian • 10m ago
+The Guardian • 17h ago
 
 ---
 
-**[The $2.9 Billion Construction Robotics Company That Doesn't Sell Robots](https://www.automate.org/robotics/industry-insights/the-2-9-billion-construction-robotics-company-that-doesnt-sell-robots)**
+**[China unveils humanoid robotic soldier, showcases human-machine combat integration](https://www.globaltimes.cn/page/202612/1375547.shtml)**
 
-TerraFirma just raised $290 million to expand its robotic construction operations. But its biggest innovation may be its business model: instead of selling robots, it uses them to complete construction projects. Could selling results rather than machines be the next big shift in robotics?
+China has unveiled a lifelike humanoid robot soldier, with CCTV's military channel releasing footage of the machine carrying out a wide range of combat tasks alongside quadruped
 
-A3 Association for Advancing Automation • 1d ago
-
----
-
-**[A new form of memory helps robots learn complex skills](https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201)**
-
-To help robots become more reactive and resource-efficient, large vision-language models train a smaller “Workspace Model” to remember salient details about the machine’s surroundings. It converts videos and spatial data into muscle memory, helping robots plan their moves quickly.
-
-MIT News • 1d ago
+Global Times • 1d ago
 
 ---
 
-**[Enchanted Tools enters liquidation, seeks buyer](https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/)**
+**[Why people in an experiment followed flawed robots into mortal danger](https://techxplore.com/news/2026-12-people-flawed-robots-mortal-danger.html)**
 
-Enchanted Tools said it will continue operating through mid-December after failing to close a funding round. Bids are due Dec. 11.
-
-The Robot Report • 21h ago
+Tech Xplore • 1d ago
 
 ---
 
-**[An AI-driven robotic system for two-dimensional hetero-assemblies](https://www.nature.com/articles/s44460-026-00144-x)**
+**[China proposes rules to stop people falling in love with humanoid robots](https://www.independent.co.uk/asia/china/china-rules-people-love-humanoid-robots-b3096103.html)**
 
-Nature • 2d ago
+Proposals come as Chinese companies race to develop robots for homes, workplaces, and elderly care
+
+The Independent • 21h ago
 
 ---
 
-**[Dyna Robotics, the startup behind Din Tai Fung's napkin-folding robots, eyes $3 billion valuation](https://www.businessinsider.com/dyna-robotics-in-talks-for-3-billion-valuation-2026-12)**
+**[Killer robots are coming. Could they be a good thing?](https://www.telegraph.co.uk/news/2026/12/03/killer-robots-are-coming/)**
 
-Bay Area-based Dyna Robotics expects to have hundreds of robots deployed by the first half of 2027.
+As war zones brace for a new weapon, experts clash over whether humanoid soldiers will make conflict more humane – or cross an ethical line
 
-Business Insider • 19h ago
+The Telegraph • 19h ago
+
+---
+
+**[China Proposes Rules to Limit Human-Robot Romance](https://gizmodo.com/china-really-doesnt-want-people-to-fall-in-love-with-humanoid-robots-2000848559)**
+
+Gizmodo • 16h ago
+
+---
+
+**[A fundamentally new way of controlling robots with just one magnet](https://techxplore.com/news/2026-12-fundamentally-robots-magnet.html)**
+
+Tech Xplore • 1d ago
 
 ---
 
@@ -188,71 +186,23 @@ Business Insider • 19h ago
 
 ## YouTube Videos: "robotics"
 
-**[7 New Chinese Humanoid Robot Women for 2027 Are INSANE The World Is SHOCKED](https://www.youtube.com/watch?v=4Ha-lT6GHIk)**
-
-This is a countdown of seven real Chinese female robots heading into 2027. Every one of them is real and on camera. Inside this ...
-
-📺 Robot Uncut
-
-👁️ 355K • 👍 2K • 💬 83 • ⏱️ 15:26 • 2d ago
-
----
-
 **[XPeng&#39;s &#39;Most Advanced&#39; Robot Isn&#39;t What It Claims, Insiders Say](https://www.youtube.com/watch?v=fLkhT8GnXug)**
 
 XPeng calls its Iron humanoid robot the world's most advanced, but with no disclosed price, specs, or paying customers—and ...
 
 📺 The Electric Viking
 
-👁️ 21K • 👍 400 • 💬 128 • ⏱️ 4:26 • 2d ago
+👁️ 21K • 👍 401 • 💬 130 • ⏱️ 4:26 • 3d ago
 
 ---
 
-**[Tesla Optimus Just Changed Everything! Incredible New AI Robot Abilities Revealed](https://www.youtube.com/watch?v=pJIeqg4uJhM)**
+**[Elon Musk Announces Massive Tesla Optimus Robot Update](https://www.youtube.com/watch?v=rrkvaBC-JtM)**
 
-Tesla Optimus is moving closer to becoming a real household assistant. Elon Musk has revealed new capabilities, including ...
+Elon Musk has revealed major Tesla Optimus robot production updates at the 2026 Annual Shareholder Meeting. Tesla is ...
 
-📺 Fresh Discovery
+📺 DPCcars
 
-👁️ 23K • 👍 206 • 💬 43 • ⏱️ 21:24 • 6d ago
-
----
-
-**[These robots aren&#39;t real.](https://www.youtube.com/watch?v=M-oILglsWVY)**
-
-This AI video trend replaces real people with robots to make it look like humanoid robots are doing tons of tasks in the world.
-
-📺 Jeremy Carrasco
-
-👁️ 585K • 👍 22K • 💬 216 • ⏱️ 1:03 • 2d ago
-
----
-
-**[THEY WILL REMEMBER #robot #robotics #techtok #humanoid](https://www.youtube.com/watch?v=4TzDlixTANs)**
-
-📺 Oba News Now
-
-👁️ 63K • 👍 807 • 💬 41 • ⏱️ 0:23 • 2d ago
-
----
-
-**[The World&#39;s Most Realistic Robots Are Getting Even Crazier…](https://www.youtube.com/watch?v=SEm4iwPNrD8)**
-
-The world's most realistic robots are becoming incredibly humanlike, pushing the boundaries of artificial intelligence, humanoid ...
-
-📺 NextGen Humanoids
-
-👁️ 36K • 👍 214 • 💬 19 • ⏱️ 12:03 • 5d ago
-
----
-
-**[Unitree Embodied Avatar V3.0 Guardian](https://www.youtube.com/watch?v=QfGNLCojRvM)**
-
-Maximum synchronization rate 99.8%, minimum end-to-end latency 80 ms. In addition to fully autonomous mode, real-time ...
-
-📺 Unitree Robotics
-
-👁️ 2.4M • 👍 3K • 💬 388 • ⏱️ 0:59 • 6d ago
+👁️ 4K • 👍 64 • 💬 21 • ⏱️ 3:43 • 10h ago
 
 ---
 
@@ -262,27 +212,77 @@ China's XPENG just made history with IRON, the humanoid robot that hosted an aut
 
 📺 MACHINEKIND
 
-👁️ 16K • 👍 251 • 💬 39 • ⏱️ 12:18 • 4d ago
+👁️ 16K • 👍 253 • 💬 39 • ⏱️ 12:18 • 5d ago
 
 ---
 
-**[Is This the Future of War? China’s New Humanoid #futuretech #robotics #warfare](https://www.youtube.com/watch?v=xzz8FTxu1VQ)**
+**[China&#39;s Humanoid Robot Struggles to Cut a Cucumber! 🤯](https://www.youtube.com/watch?v=hEBG2-PsMGQ)**
 
-So, China has a new robot soldier. Beijing based Norinco Group, one of the world's largest defense manufacturers, designed the ...
+Meet China's humanoid robot carefully slicing a cucumber with a kitchen knife, showing just how challenging everyday human ...
 
-📺 Kalil 4.0
+📺 Techie Sapien
 
-👁️ 9K • 👍 444 • 💬 55 • ⏱️ 0:33 • 15h ago
+👁️ 8K • 💬 15 • ⏱️ 0:07 • 6h ago
 
 ---
 
-**[Nobody Saw Tesla&#39;s New Optimus Coming — Now the Entire Robotics Industry Is Shaking!](https://www.youtube.com/watch?v=aw-5cZKW1pg)**
+**[Unitree Embodied Avatar V3.0 Guardian](https://www.youtube.com/watch?v=QfGNLCojRvM)**
 
-Nobody Saw Tesla's New Optimus Coming — Now the Entire Robotics Industry Is Shaking!
+Maximum synchronization rate 99.8%, minimum end-to-end latency 80 ms. In addition to fully autonomous mode, real-time ...
 
-📺 Theorix
+📺 Unitree Robotics
 
-👁️ 11K • 👍 60 • 💬 8 • ⏱️ 29:23 • 1d ago
+👁️ 3.1M • 👍 3K • 💬 400 • ⏱️ 0:59 • 6d ago
+
+---
+
+**[This Humanoid Robot Copies Human Movements in Real Time! 🤯🤖](https://www.youtube.com/watch?v=FPREOnJAR0k)**
+
+Unitree's Embodied Avatar V3.0 Guardian mirrors human movements with incredible precision! With a reported 99.8% ...
+
+📺 Nexio Core
+
+👁️ 57K • 💬 19 • ⏱️ 0:06 • 6d ago
+
+---
+
+**[XPENG’s New IRON 2.0 Robot Just Got a MASSIVE Upgrade…](https://www.youtube.com/watch?v=RNuceOMbUuo)**
+
+XPENG IRON 2.0 is taking humanoid robotics to another level, with major upgrades in artificial intelligence, humanlike movement, ...
+
+📺 NextGen Humanoids
+
+👁️ 12K • 👍 60 • 💬 18 • ⏱️ 9:44 • 4d ago
+
+---
+
+**[Nature Built It First. Now Robots Are Copying It 🤖🦟](https://www.youtube.com/watch?v=MiJn9BjyKBg)**
+
+This isn't an insect. Nature spent millions of years perfecting tiny flyers. Humans copied them with circuit boards and wings, and ...
+
+📺 Myclass24live
+
+👁️ 2K • 👍 98 • 💬 3 • ⏱️ 0:28 • 5h ago
+
+---
+
+**[This robot was built with an Ikea cart.](https://www.youtube.com/watch?v=3D6DACUV7rw)**
+
+This robot was built around an IKEA cart, and its creator published the designs so other people could build one too. XLeRobot is ...
+
+📺 The Rundown AI
+
+👁️ 5K • 👍 238 • 💬 2 • ⏱️ 1:08 • 14h ago
+
+---
+
+**[🤖 Futuristic Service Robot Delivers Comfort Mustafa Naat](https://www.youtube.com/watch?v=ob1ZABKa8LU)**
+
+Witness a seamless blend of tradition and future technology as a sleek service robot assists a visitor in a quiet, illuminated ...
+
+📺 Rooh e Mohabbat Madine shareef 
+
+👁️ 7K • 👍 396 • 💬 1 • ⏱️ 0:11 • 1d ago
 
 ---
 
