@@ -5,36 +5,6 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "Bitcoin hits two-year low over AI encryption fears",
-      "source": "BBC",
-      "source_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11cHUyTVNrUjJLQ1N2c241LXZIZmFMSDBnR0NQd1lhc2s0UXZkanJ5Y0gzR1BDNHYteGdxVl9SMEtpemN1MFY2UkFybVotbUdsS2dNY1h1Z2l0aXc?oc=5",
-      "pub_date": 1796370317.0,
-      "article_url": "https://www.bbc.com/news/articles/cw5y12262y5no",
-      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg",
-      "description": "Some of the world's biggest tech firms have urged organisations to update their encryption systems."
-    },
-    {
-      "headline": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
-      "source": "WSJ",
-      "source_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSE54SDUwMkN1VXVIX0hMRS0wNmpuYS0wb09pRGlqQmdPYnF0UkYzbXNHSElmbmdXdjlwMW1rYXk2RlF2YVl0d0l3ZDhPOXgxc25xUlEyZklJMWtXWjNSUjd4ZUVqSkZZX1N6bFRfX21Mb1QzS0pzN1hUcllhYVU3Z0xlSmI2RVVsamVJamx1ZGV1bFZidDRrT2I3cGE3MXFHVWJ5MDZQaHlHLV9IYjZzUQ?oc=5",
-      "pub_date": 1796259649.0,
-      "article_url": "https://www.wsj.com/finance/currencies/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Bitcoin Falls on Mounting Encryption Security Concerns",
-      "source": "WSJ",
-      "source_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmhpcjRTVHdwRlJyLVNLaHR6M0JaZlpMSUxCWVRuZUh3Slp3X1hXR1owbDRzRWtfUGNDQjk4Ty0yZEx6MkVCTUFFMG5IdnlPbFNxbHRkS0kwZFlEemYxQmR4d3JSQ3Z1WEFBQ1M4MXlJQUxOS0REM3ZNeWx6c3JydXlENzEtNVVYbm9tRGplRF9xV0VmMzkwN0RZWDlCam9sMHRSSA?oc=5",
-      "pub_date": 1796371080.0,
-      "article_url": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3",
-      "image": null,
-      "description": null
-    },
-    {
       "headline": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
       "source": "WSJ",
       "source_url": "https://www.wsj.com",
@@ -45,66 +15,96 @@
       "description": null
     },
     {
-      "headline": "Stocks hit as OpenAI \u2018missing revenue targets\u2019, and encryption fears hurt bitcoin \u2013 business live",
+      "headline": "Opinion | The Real Way A.I. Is Going to Ruin Our Lives",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYjdHbVhEUGsyd3g1c1RLQjdxOWJjckJSZG9INExJaEpROXp5aVkzd2JGWkVVeTdEQm11MGh4MXgwemJDR3A1NGctWGk1LUliTG5jV3FwUjRCLVUtQWtNTTZIdDZKYXI0RlJJYWlmbC1WSkRTTzZIR2UyY0FuUVo4a1duUGQwZFQwb0pLS0pxZlgtTG95azdSbXp3?oc=5",
+      "pub_date": 1796378513.0,
+      "article_url": "https://www.nytimes.com/2026/12/04/opinion/technology/ai-scams-cyberattacks-destroy-trust.html",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "2027 Emmy Rule Changes: Guest Acting, Generative AI in Doc Submissions",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVUZMOWd0VUhYTDU3QWV4UmRzVjJLYUZ4T2o1d3pHVExGNjV5TkZiNG5HZHUwalNPRHBkM0lSeVAxTTFaWjJvbTFXb2M2V2lDeFJLRWxGaXRyZ21ma1daVk1UWVVfcDBCb0M5NmIwakhpX253U054TFRBQnNSOVBOWEduUzBlcXdLb1c1T3QzZkk1NzV0ekJqWktWMW9KSDg2U3ZmSlBZN2ppQjdWUndKZA?oc=5",
+      "pub_date": 1796404873.0,
+      "article_url": "https://www.hollywoodreporter.com/tv/tv-news/2027-emmy-rule-changes-guest-acting-generative-ai-docs-1236769551/",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2022/07/Emmy-Statues-Atmosphere-2-GettyImages-579387328-H-2022.jpg?w=1296&h=730&crop=1",
+      "description": "The TV Academy has also further unified the variety series category and adjusted the maximum number of entrants for reality programming categories."
+    },
+    {
+      "headline": "Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them",
       "source": "The Guardian",
       "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYjhhUE9YUXIyeEc4TkFGUlZrN3FQT0I0QmVlWnNIT01VRWlmQVdVR19qZnd5SWxwaWNZaHdfcWhvVG5HVlV0bjdVcVhHREh1TmFFTE9FSjFuOTluWlNsTnpKZ1F1YTVsNTlxZ1h0WkxNdGxHV2E2LXBYakFscEZIU1dJaEZHZnBBenJoemFIWXE4Yk9jbnByOEdFMnBvc3dieWZmT2RJQ0lFRnRXdWhoWnFUM2xCbGowVEU5S0RneTZkNGgzMGlGclFSal8?oc=5",
-      "pub_date": 1796369580.0,
-      "article_url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
-      "image": "https://i.guim.co.uk/img/media/901d94b2f16ff25018ebd1b369c0d44e0937ded1/370_0_2760_2209/master/2760.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=472cfd9dbef3b8173e38bbd22850ccd9",
-      "description": "Rolling coverage of the latest economic and financial news"
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcTJ0OUN2YjJnUGplUXliUXc1R2UzejBwYXlGbzB5UXM2OW1YZlZmNVBYR3pxTmJVMS1HcERQYnctSkZlb09kTUwwS1lDeDVab2haS0lJLW9wdzg0bk9QaWlyeWc1TjBXSS1VY1JwOFJCRldrTS12MWVITHdoWVRmd2dUdkg4b1hFSzRVSXlsaWVrSGhicXIwb3JuU3F3TWZZNXZxbzNpVmxXbDdmU25TY1VQN1ptYUI5XzJ5Sm1BcFg?oc=5",
+      "pub_date": 1796403420.0,
+      "article_url": "https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai",
+      "image": "https://i.guim.co.uk/img/media/860c93dd8990b1664b009a85f905582f6a677106/126_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=b38fa895a8aa9d8329fba04883eec189",
+      "description": "Clear rules protect society from nuclear risks, bad medicine and dangerous airlines. That AI receives less oversight is a perilous absurdity, says Guardian columnist Jonathan Freedland"
     },
     {
-      "headline": "Stocks Slump on AI Revenue Concerns, Bonds Rise: Markets Wrap",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5",
-      "pub_date": 1796367600.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
+      "headline": "Mike Rowe: America's AI boom may not have enough people to actually build it",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObER5QXBiVmpEenh4RXVNeHBSNTBsQWZPMkFMY1BWUUZpVnhsOWRlY2hyRGZ5TldKYzNuNWNCMmtuR1JOUWdCbVFhSDVTbWJZSHZLR2QwWWgtMTRXczhfcnpubnQteTRKa3NXb09GVjBQaUdRWDN6ZkgtRkNTWWVBRENLVUVqWkhITGFZUTYwT2FfVUwybUdncTF1VFF1emJ0Tlp1STI4RVFReG9Yem5lbDZrcWM4aVR1VXFxUWN3b1RtWExUUVJsWUJ1bw?oc=5",
+      "pub_date": 1796402685.0,
+      "article_url": "https://finance.yahoo.com/economy/article/mike-rowe-americas-ai-boom-may-not-have-enough-people-to-actually-build-it-164445194.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/b790432df5706a203e164c428a12d2bea7e03b653282136ec1c4cc1f9ecf3550/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Ff9357669-f9b6-47c8-bbe9-a63afae66e5f",
+      "description": "Mike Rowe with a blunt take on the state of the US labor market."
+    },
+    {
+      "headline": "What has an AI company done now?! The quiz has the answer",
+      "source": "NPR",
+      "source_url": "https://www.npr.org",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTDU2WnludGE5bjAySlJGZVdud2ptQ3FVdnUzQkpTV2RNUThwM1RSajRIMjJhdmM2TUFzNTRSNzJ3V2REa1BNQmJQM1VUbGFsVTlvQnBsRXhsWlhLdC1janlQaEpGNVQweThXVjhaS2xuYXg0YUF1ZmVienMxOEJqUnp0OVRoWjRnYS1sRGY2OGV2dVpDLVJzQncyaUVoZi1IM3hYdEFSYkJ1QQ?oc=5",
+      "pub_date": 1796378400.0,
+      "article_url": "https://www.npr.org/2026/12/04/g-s1-156673/pedro-pascal-pantone-anthropic-baseball-caine-buffett-news-quiz",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5654x3180+0+1/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2e%2Fbe%2F00f048e14614ad76a62d6fc6be53%2Ftaylor-pedro-micheal.jpg",
+      "description": "Plus: deaths, airports, baseball and more!"
+    },
+    {
+      "headline": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5",
+      "pub_date": 1796397347.0,
+      "article_url": "https://www.reuters.com/legal/government/fear-ai-could-break-encryption-sends-investors-chasing-quantum-safe-assets-2026-12-04/",
       "image": null,
       "description": null
     },
     {
-      "headline": "Bill Gates wants new Congress to make AI a top priority, pass sweeping AI laws",
-      "source": "Axios",
-      "source_url": "https://www.axios.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN2JTVi1MTjlhR0VQTlV6eDJEYUN5ZWFvdzNKNGxEUV9tdlF1N09kXzg5dmN0bVhHSlEyNmFxeWVaTHVKcGtNUDcwUHZzVl9LQ3hpY19xSzl1MGdFcDZLLWJzM2R1aUtrOXNseWpPb0htSXdScnBjSWhaMjNKNVN0WEpjaFpBZw?oc=5",
-      "pub_date": 1796371402.0,
-      "article_url": "https://www.axios.com/2026/12/04/bill-gates-ai-safety-jobs-children-legislation",
-      "image": null,
-      "description": null
+      "headline": "Bitcoin hits two-year low over AI encryption fears",
+      "source": "BBC",
+      "source_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11cHUyTVNrUjJLQ1N2c241LXZIZmFMSDBnR0NQd1lhc2s0UXZkanJ5Y0gzR1BDNHYteGdxVl9SMEtpemN1MFY2UkFybVotbUdsS2dNY1h1Z2l0aXc?oc=5",
+      "pub_date": 1796378972.0,
+      "article_url": "https://www.bbc.com/news/articles/cw5y12262y5no",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg",
+      "description": "Some of the world's biggest tech firms have urged organisations to update their encryption systems."
     },
     {
-      "headline": "Bill Gates says AI should be next Congress\u2019 \u2018highest priority\u2019",
-      "source": "Politico",
-      "source_url": "https://www.politico.com",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPNGJtMWwzcU1GUW5rU3NGRWR4YW5OTkhnRzhubDIzYW9tNGIxRGZZcWpHcE1FVENGZzNESjJxNU1ZX0c0SFNwOWxuMnNKQTRiclkyRTZKbFBzS3FpRElGa3pRZnRIMWhaM2VqRjBwT0g5ZTJFc3RHOWVnb3c?oc=5",
-      "pub_date": 1796371260.0,
-      "article_url": "https://www.politico.com/news/2026/12/04/bill-gates-ai-congress-01192495",
-      "image": null,
-      "description": null
+      "headline": "Crypto Industry Cybersecurity Challenges Put Pavan Agarwal\u2019s Case for AI Cyberdefense in Focus",
+      "source": "IndyStar",
+      "source_url": "https://www.indystar.com",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNNkF5S1NJdWp6ZElmNkw0U3VENlZCOUNIdm5WbDhkWExIaF9jSWtYZlpRaG5HRHoxWmxnQVhCRWoxRWJYUWdoS1JoNDhvWG1oZnJTRUl2ZFBoSHZfbkdHU2kzN3FyN1VCaXdRMmpvZEoyZ2NGMWRkRjNDdkdHQmtkOEtTbG40a0NLS25EYWI4UzItVFVYSWd4enFqOXBtWkR5TnBqU1lRZXFNUFZjVllvTmktcFVwYnJjMzdyX0YxZ05zN1pqNFg3UnFoWXAzZWdiMXFHOWJkWDEwc1dlS3RIUWZKSDJwUXF3TGRqOUwweC1tSHdjZFR4aEpRQTJ3Q2s3ckQwY09lVQ?oc=5",
+      "pub_date": 1796403960.0,
+      "article_url": "https://www.indystar.com/story/special/contributor-content/2026/12/04/crypto-industry-cybersecurity-challenges-put-pavan-agarwals-case-for-ai-cyberdefense-in-focus/93086750007/",
+      "image": "https://www.indystar.com/gcdn/authoring/authoring-images/2026/12/04/USAT/93086768007-image-2.png?crop=1919,1079,x0,y0&width=1919&height=1079&format=pjpg&auto=webp",
+      "description": "Two weeks earlier, Pavan Agarwal, creator of AngelAi and CEO of Sun West Mortgage Company, Inc. (NMLS 3277), had addressed the growing accessibility of cyberattack tools during a Newsmax appearance"
     },
     {
-      "headline": "What Bill Gates expects from AI",
-      "source": "The Economist",
-      "source_url": "https://www.economist.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORzNnWlBRcXkzcF9XdzJZdlppOXZhWmRkZkRKa2lpb3hiVGRRS29BRjZlbm9ZdDRaZVdRSHVmekNEZk5hTDlXbVVvc2hSalVZRldteVlZLUtEdjkybU5rYXMtYXlQT2ZfbWxwM0ZrU2taNzFDX05qSzNKV0tOeFo1RUVxOA?oc=5",
-      "pub_date": 1796306274.0,
-      "article_url": "https://www.economist.com/business/2026/12/03/what-bill-gates-expects-from-ai",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Jefferies\u2019 Wood Calls Year-End Stock Rally After AI Chip Rout",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONFNETlBaRjZqMUdEb1I1TWNzRWF4dnNBaEhGdjVydWcwUzY2WDlycjRuTGFORFRwNHpYbWJaeHlCV2dTdUtFSzNwWmdVbHVnVU13bVpic1ZmQTZiZEJJelBPU3p4aFhLdEc1QVR4X29MUU1xMjFPLXFZdUZFZWw3NWxaaXQ0bGxpNlNJeFpzcjBueml0OFRDVXVSOTlkNnNiT2xHMUNLY2cxalRURTZMaw?oc=5",
-      "pub_date": 1796372933.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-04/jefferies-wood-calls-year-end-stock-rally-after-ai-chip-rout",
+      "headline": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pM1ZjU1A4NVU5ZTdzalVqMjREWFp3SGxIdktLZ3VLYjRrQWFjVjdZYnF2M2h5eHY3VnI5M3JYZ0xrcUwzRE5lQnpSV3NKbVhYSWVhY0ZXMnJfc0d5Q005QXpNMmE0SDZCYjgwV3g2a2R1TVR3aXpYazM5RGtBTVE?oc=5",
+      "pub_date": 1796300618.0,
+      "article_url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
       "image": null,
       "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-04T08:53:14.981102+00:00"
+  "fetched_at": "2026-12-04T17:45:17.088959+00:00"
 }

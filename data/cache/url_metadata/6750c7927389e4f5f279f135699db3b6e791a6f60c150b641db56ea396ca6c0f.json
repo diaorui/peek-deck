@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-04T17:44:50.838734+00:00",
+  "data": {
+    "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+    "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+    "description": "Bitcoin's elliptic curve, secp256k1, drawn in ink by a pen plotter as a god, a sci-fi world, a manga hero and a prehistoric statue. Plots for sale.",
+    "image": "https://harmonique.one/rails/active_storage/blobs/eyJfcmFpbHMiOnsiZGF0YSI6MTA2NiwicHVyIjoiYmxvYl9pZCJ9fQ==--04c87b09b51daf60f177de64172df83fe210f9a5/secp256k1-og.jpg",
+    "favicon": "https://harmonique.one/apple-touch-icon.png",
+    "site_name": "Harmonique",
+    "author": null,
+    "keywords": "generative art, pen plotter, bitcoin, cryptography, math, elliptic curves"
+  }
+}
