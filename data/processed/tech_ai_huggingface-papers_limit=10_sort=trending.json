@@ -12,11 +12,11 @@
       "hf_url": "https://huggingface.co/papers/2612.02442",
       "arxiv_url": "https://arxiv.org/abs/2612.02442",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02442.png",
-      "upvotes": 170,
+      "upvotes": 176,
       "num_comments": 4,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/microsoft/FreeHand",
-      "github_stars": 1253,
+      "github_stars": 1603,
       "project_page": "https://microsoft.github.io/FreeHand/"
     },
     {
@@ -31,11 +31,11 @@
       "hf_url": "https://huggingface.co/papers/2610.14224",
       "arxiv_url": "https://arxiv.org/abs/2610.14224",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2610.14224.png",
-      "upvotes": 80,
+      "upvotes": 82,
       "num_comments": 5,
       "published_at": "2026-10-08T20:00:00.000Z",
       "github_repo": "https://github.com/google-research/harness2",
-      "github_stars": 26800,
+      "github_stars": 26927,
       "project_page": "https://harness2.github.io/"
     },
     {
@@ -50,11 +50,11 @@
       "hf_url": "https://huggingface.co/papers/2412.20138",
       "arxiv_url": "https://arxiv.org/abs/2412.20138",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2412.20138.png",
-      "upvotes": 173,
+      "upvotes": 174,
       "num_comments": 6,
       "published_at": "2024-12-28T07:54:06.000Z",
       "github_repo": "https://github.com/tauricresearch/tradingagents",
-      "github_stars": 124655,
+      "github_stars": 124883,
       "project_page": null
     },
     {
@@ -69,31 +69,12 @@
       "hf_url": "https://huggingface.co/papers/2612.02557",
       "arxiv_url": "https://arxiv.org/abs/2612.02557",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02557.png",
-      "upvotes": 45,
+      "upvotes": 47,
       "num_comments": 3,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/molinx-ai/Neso",
-      "github_stars": 94,
+      "github_stars": 115,
       "project_page": "https://molinx.com/research/neso/"
-    },
-    {
-      "id": "2604.05018",
-      "title": "PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing",
-      "authors": "Yiwen Song, Yale Song, Tomas Pfister et al. (4 authors)",
-      "organization_name": null,
-      "organization_fullname": null,
-      "organization_avatar": null,
-      "summary": "Synthesizing unstructured research materials into manuscripts is an essential yet under-explored challenge in AI-driven scientific discovery. Existing autonomous writers are rigidly coupled to specific experimental pipelines, and produce superficial literature reviews. We introduce PaperOrchestra, a multi-agent framework for automated AI research paper writing. It flexibly transforms unconstrained pre-writing materials into submission-ready LaTeX manuscripts, including comprehensive literature synthesis and generated visuals, such as plots and conceptual diagrams. To evaluate performance, we present PaperWritingBench, the first standardized benchmark of reverse-engineered raw materials from 200 top-tier AI conference papers, alongside a comprehensive suite of automated evaluators. In side-by-side human evaluations, PaperOrchestra significantly outperforms autonomous baselines, achieving an absolute win rate margin of 50%-68% in literature review quality, and 14%-38% in overall manuscript quality.",
-      "ai_summary": "PaperOrchestra is a multi-agent framework that converts unstructured research materials into complete LaTeX manuscripts with literature synthesis and visual elements, outperforming existing autonomous writing systems in human evaluations.",
-      "hf_url": "https://huggingface.co/papers/2604.05018",
-      "arxiv_url": "https://arxiv.org/abs/2604.05018",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2604.05018.png",
-      "upvotes": 26,
-      "num_comments": 2,
-      "published_at": "2026-04-05T20:00:00.000Z",
-      "github_repo": "https://github.com/google-research/paper-orchestra",
-      "github_stars": 7232,
-      "project_page": "https://yiwen-song.github.io/paper_orchestra/"
     },
     {
       "id": "2612.04209",
@@ -107,12 +88,31 @@
       "hf_url": "https://huggingface.co/papers/2612.04209",
       "arxiv_url": "https://arxiv.org/abs/2612.04209",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04209.png",
-      "upvotes": 13,
+      "upvotes": 15,
       "num_comments": 5,
       "published_at": "2026-12-01T19:00:00.000Z",
       "github_repo": "https://github.com/PaddlePaddle/PaddleOCR",
-      "github_stars": 93722,
+      "github_stars": 93779,
       "project_page": "https://www.paddleocr.com"
+    },
+    {
+      "id": "2604.05018",
+      "title": "PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing",
+      "authors": "Yiwen Song, Yale Song, Tomas Pfister et al. (4 authors)",
+      "organization_name": null,
+      "organization_fullname": null,
+      "organization_avatar": null,
+      "summary": "Synthesizing unstructured research materials into manuscripts is an essential yet under-explored challenge in AI-driven scientific discovery. Existing autonomous writers are rigidly coupled to specific experimental pipelines, and produce superficial literature reviews. We introduce PaperOrchestra, a multi-agent framework for automated AI research paper writing. It flexibly transforms unconstrained pre-writing materials into submission-ready LaTeX manuscripts, including comprehensive literature synthesis and generated visuals, such as plots and conceptual diagrams. To evaluate performance, we present PaperWritingBench, the first standardized benchmark of reverse-engineered raw materials from 200 top-tier AI conference papers, alongside a comprehensive suite of automated evaluators. In side-by-side human evaluations, PaperOrchestra significantly outperforms autonomous baselines, achieving an absolute win rate margin of 50%-68% in literature review quality, and 14%-38% in overall manuscript quality.",
+      "ai_summary": "PaperOrchestra is a multi-agent framework that converts unstructured research materials into complete LaTeX manuscripts with literature synthesis and visual elements, outperforming existing autonomous writing systems in human evaluations.",
+      "hf_url": "https://huggingface.co/papers/2604.05018",
+      "arxiv_url": "https://arxiv.org/abs/2604.05018",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2604.05018.png",
+      "upvotes": 27,
+      "num_comments": 2,
+      "published_at": "2026-04-05T20:00:00.000Z",
+      "github_repo": "https://github.com/google-research/paper-orchestra",
+      "github_stars": 7251,
+      "project_page": "https://yiwen-song.github.io/paper_orchestra/"
     },
     {
       "id": "2611.36099",
@@ -130,7 +130,7 @@
       "num_comments": 2,
       "published_at": "2026-11-25T19:00:00.000Z",
       "github_repo": "https://github.com/Robbyant/lingbot-map-v2",
-      "github_stars": 663,
+      "github_stars": 674,
       "project_page": "https://technology.robbyant.com/lingbot-map-v2"
     },
     {
@@ -145,7 +145,7 @@
       "hf_url": "https://huggingface.co/papers/2612.02428",
       "arxiv_url": "https://arxiv.org/abs/2612.02428",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02428.png",
-      "upvotes": 130,
+      "upvotes": 123,
       "num_comments": 4,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/GenRender-Hub/Awesome-Generative-Renderers",
@@ -183,15 +183,15 @@
       "hf_url": "https://huggingface.co/papers/2612.02018",
       "arxiv_url": "https://arxiv.org/abs/2612.02018",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02018.png",
-      "upvotes": 40,
+      "upvotes": 42,
       "num_comments": 3,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/PrevisWorld/PrevisWorld",
-      "github_stars": 53,
+      "github_stars": 86,
       "project_page": "https://previsworld.github.io/"
     }
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-04T08:52:47.300464+00:00"
+  "fetched_at": "2026-12-04T17:44:59.103626+00:00"
 }
