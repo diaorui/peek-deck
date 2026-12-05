@@ -12,7 +12,7 @@
       "hf_url": "https://huggingface.co/papers/2612.02442",
       "arxiv_url": "https://arxiv.org/abs/2612.02442",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02442.png",
-      "upvotes": 182,
+      "upvotes": 183,
       "num_comments": 4,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/microsoft/FreeHand",
@@ -168,7 +168,7 @@
       "num_comments": 3,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/PrevisWorld/PrevisWorld",
-      "github_stars": 140,
+      "github_stars": 170,
       "project_page": "https://previsworld.github.io/"
     },
     {
@@ -187,11 +187,11 @@
       "num_comments": 2,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/LumineResearch/Lumine2",
-      "github_stars": 629,
+      "github_stars": 653,
       "project_page": "https://www.lumine2-ai.org/"
     }
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-05T17:47:01.994452+00:00"
+  "fetched_at": "2026-12-05T23:52:27.913594+00:00"
 }
