@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-05T00:41:05.635908+00:00",
+  "data": {
+    "url": "https://an.dywa.ng/ecc.html",
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "description": "The NSA announced \u201crecent discoveries that impact the security of some cryptographic systems currently in use\u201d1, namely elliptic curve cryptography (ECC)23. This discovery is separate from the galactic quantum attack4 on module lattice post-quantum cryptography (PQC) on Monday, and it does not affect RSA5. https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\u00a0\u21a9 https://words.filippo.io/nsa-advisory/\u00a0\u21a9 https://blog.google/security/keeping-https-connections-safe-in-chrome/\u00a0\u21a9 https://cirg.org/statements/1/\u00a0\u21a9 https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39\u00a0\u21a9",
+    "image": null,
+    "favicon": "https://an.dywa.ng/favicon.png",
+    "site_name": "an.dy wa.ng",
+    "author": "Andy Wang",
+    "keywords": null
+  }
+}
