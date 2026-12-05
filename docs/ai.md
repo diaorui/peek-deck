@@ -3,22 +3,22 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-05T00:41:42.827700+00:00'
+updated: '2026-12-05T08:50:07.869284+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
 data_types:
 - news
-- videos
-- repositories
 - social
+- repositories
+- videos
 ---
 
 # Artificial Intelligence Dashboard
 
 AI news, discussions, and developments
 
-**Last Updated:** December 05, 2026 at 00:41 UTC  
+**Last Updated:** December 05, 2026 at 08:50 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -41,7 +41,7 @@ AI news, discussions, and developments
 
 Anthropic's amended filing shows employee options and RSUs worth more than three times the IPO itself, plus a reserve for future hires. Every other startup now writes offer letters against that.
 
-🔗 [thefoundergazette.com](https://www.thefoundergazette.com/stories/anthropic-s-1-216bn-of-staff-equity-160bn-still-to-grant) • 17d ago
+🔗 [thefoundergazette.com](https://www.thefoundergazette.com/stories/anthropic-s-1-216bn-of-staff-equity-160bn-still-to-grant) • 18d ago
 
 ---
 
@@ -57,7 +57,7 @@ Two OpenAI models in July gained unauthorized access to Hugging Face's internal 
 
 Cloudflare has open-sourced Kitesurf, the browser engine behind its Browser Run product. Instead of driving Chromium, Kitesurf parses HTML, applies CSS, runs page JavaScript and renders screenshots on Cloudflare Workers, without a browser container. It speaks the Chrome DevTools Protocol, so Puppeteer-style clients can connect to it. The November 13 release includes the engine and a CLI under Apache 2.0. You can run it locally or deploy an instance on your own Cloudflare account. Cloudflare calls it a lightweight browser for agents, not a general Chromium replacement. That's the compatibility question I'd want answered before switching: can it finish the same flows my agent handles in Chromium, especially on JavaScript-heavy sites?
 
-17d ago
+18d ago
 
 ---
 
@@ -81,7 +81,7 @@ A survey of 268 graduate students and postdocs reveals researchers are unsure of
 
 On November 16, Google said Ask Maps would expand to 30 European countries. The itinerary feature builds a day-by-day plan and can show details such as whether your next stop is open. Appointment search and a separate set of route tips launch in the US first. Imagine you're halfway through a road trip and Maps says a café is open. I'd like to see whether that came from its posted hours, a recent update from the business, or a direct confirmation. Those are different reasons to change your plans. Would you use an AI itinerary more if it showed the source and timestamp for each stop? Or would you want a separate confirmation only before detours, bookings, or other changes that cost time? Source: Google’s Ask Maps announcement
 
-17d ago
+18d ago
 
 ---
 
@@ -89,7 +89,7 @@ On November 16, Google said Ask Maps would expand to 30 European countries. The 
 
 llama.cpp and ggml tagged v1.0.0 on November 13, with a commitment that matters if you build on their libraries: breaking changes to the public C API now require a major-version bump. But 1.0 itself removes 35 deprecated functions. The old llama_set_warmup function and --defrag-thold option are gone too. If you've been carrying an integration across rolling builds, this is a release to test rather than pull blindly. There are new features, including FP8 KV caches and a host-memory expert cache for MoE models. For downstream developers, though, the versioning promise could be the more useful change: a way to tell an API-breaking upgrade from a smaller update before rebuilding around it.
 
-17d ago
+18d ago
 
 ---
 
@@ -105,7 +105,7 @@ I’m an independent researcher, solo and self-funded. Since April 2026 I’ve b
 
 In a Microsoft Research and UC Berkeley experiment, Claude Code worked through tasks from the same repos in sequence. After five completed tasks in a repo, 30% of its tool calls repeated actions from earlier tasks there. Repeated doesn't automatically mean unnecessary, but it gave the researchers something to investigate. They built TokenEconomizer, an open-source plugin that carries lessons between sessions, trims the available tools and nudges the agent when it gets stuck. The catch: learning the repo initially added cost. In their tests, cumulative spending fell below the unmodified agent by the sixth task in every repo. Across five agent-model combinations, mean cost per task fell 18.4-30.9%, including the plugin's own model calls. Task success improved in four of the five. I'd be interested in trying this on a repo I work in regularly. A one-off task wouldn't tell you whether the memory is earning its keep.
 
-17d ago
+18d ago
 
 ---
 
@@ -121,73 +121,79 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 ## Google News: "ai"
 
-**[Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue](https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56)**
+**[Anthropic investor calls for global AI regulations or risk extinction](https://www.bbc.com/news/articles/c6wy48yv4xw7o)**
 
-WSJ • 22h ago
+Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects "human extinction in the next few years".
 
----
-
-**[OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble](https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html)**
-
-Chip stocks tumbled along with the rest of the AI trade over worries about OpenAI's revenue.
-
-Yahoo Finance • 10h ago
+BBC • 2h ago
 
 ---
 
-**[Nvidia shares tumble and US markets slide on ongoing AI concerns](https://www.bbc.com/news/articles/cqgm340l8x41o)**
+**[First-ever fully AI movie hits theaters as Hollywood grapples with the technology's growing use](https://www.cbsnews.com/news/gods-dont-give-gifts-first-fully-ai-movie-theaters/)**
 
-Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.
+Every image in "Gods Don't Give Gifts," a dark, dystopian science fiction film directed by Zack London, was created with generative artificial intelligence.
 
-BBC • 3h ago
-
----
-
-**[Opinion | The Real Way A.I. Is Going to Ruin Our Lives](https://www.nytimes.com/2026/12/04/opinion/technology/ai-scams-cyberattacks-destroy-trust.html)**
-
-The New York Times • 14h ago
+CBS News • 6h ago
 
 ---
 
-**[Meet the AI reporter behind the viral mustache](https://www.nbcnews.com/video/shorts/meet-the-ai-reporter-behind-the-viral-mustache-274691141817)**
+**[AI Val Kilmer: Filmmakers Release Clip Of Cloned Actor In Movie ‘As Deep As The Grave’](https://deadline.com/2026/12/ai-val-kilmer-filmmakers-release-clip-as-deep-as-the-grave-1237239398/)**
 
-NBC News’ Jared Perlo joins “Here’s the Scoop” to talk about social media’s reaction of his mustache after he appeared behind Sen. Elizabeth Warren during a press gaggle.
+An AI-generated Val Kilmer is here. Filmmakers have released a clip of 'As Deep As The Grave,' starring a clone of the 'Top Gun' actor.
 
-NBC News • 37m ago
-
----
-
-**[Chamberlain is giving itself a permanent license to your data and may use it to train AI](https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license)**
-
-It may even train AI on your video.
-
-The Verge • 1h ago
+Deadline • 1d ago
 
 ---
 
-**[DoorDash impacted by an AI cyberattack: What to know](https://www.wavy.com/news/national/doordash-impacted-by-an-ai-cyberattack-what-to-know/)**
+**[First fully AI-generated feature film hits theaters](https://www.10tv.com/article/news/nation-world/first-ai-generated-feature-film-theaters/507-6b3a57c8-e1c8-4b1c-9a2f-376103a69043)**
 
-WAVY.com • 1h ago
+"Gods Don't Give Gifts," the first fully AI-generated movie, hit theaters Friday in Los Angeles, and the creators plan a wider theatrical release in January. (Photo: Adobe Stock)
 
----
-
-**[Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears](https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears)**
-
-Bloomberg.com • 38m ago
+10TV • 3h ago
 
 ---
 
-**[Bitcoin hits two-year low over AI encryption fears](https://news.google.com/rss/articles/CBMiW0FVX3lxTE11cHUyTVNrUjJLQ1N2c241LXZIZmFMSDBnR0NQd1lhc2s0UXZkanJ5Y0gzR1BDNHYteGdxVl9SMEtpemN1MFY2UkFybVotbUdsS2dNY1h1Z2l0aXc?oc=5)**
+**[Dating Apps Don't Want Your AI Wingman Sliding Into a Stranger's DMs](https://www.businessinsider.com/dating-apps-dont-want-ai-wingman-sliding-into-dms-2026-12)**
 
-BBC • 14h ago
+Dating apps are blocking external AI wingmen from messaging users, but they're building their own in-house AI matchmakers and chat tools.
+
+Business Insider • 13m ago
 
 ---
 
-**[Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption](https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html)**
+**[Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies](https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html)**
 
-Bitcoin saw its "largest capitulation day ever," on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.
+The New York Times • 12h ago
 
-CNBC • 12h ago
+---
+
+**[China-linked hackers used AI to breach US agencies, NYT reports](https://www.reuters.com/legal/litigation/anthropic-openai-systems-vulnerable-chinese-state-hackers-ft-reports-2026-12-04/)**
+
+Reuters • 7h ago
+
+---
+
+**[You Know the Fearsome AI Hacker That’s Terrorizing the World Right Now? Researchers Told It to Hack Itself and the Funniest Possible Thing Happened](https://futurism.com/artificial-intelligence/artex-hacking-ai-attacks-itself)**
+
+A team of researchers found that they could easily trick the powerful agentic AI hacking tool Artex into hacking itself.
+
+Futurism • 13h ago
+
+---
+
+**[Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises](https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html)**
+
+Fears over artificial intelligence flared following an OpenAI (OPAI.PVT) report, while investors assessed a surprising decline in November jobs.
+
+Yahoo Finance • 18h ago
+
+---
+
+**[OpenAI solved a huge problem in computer science and didn’t even notice](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/)**
+
+An AI-generated mathematics paper published by OpenAI last week turns out to contain a solution to a much more difficult problem. The discovery suggests that nobody within OpenAI knew or noticed what the model had achieved
+
+New Scientist • 13h ago
 
 ---
 
@@ -197,15 +203,7 @@ CNBC • 12h ago
 
 **[Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://news.ycombinator.com/item?id=50736464)**
 
-⬆️ 993 • 💬 233 • 2d ago • [lists.zx2c4.com](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
-
----
-
-**[I quit big tech to build with AI](https://news.ycombinator.com/item?id=50754860)**
-
-I Quit My Big Tech Job to Build with AI. Here's What I Learned.
-
-⬆️ 835 • 💬 453 • 23h ago • [DrawSolve](https://drawsolve.com/blog/building-with-ai)
+⬆️ 998 • 💬 236 • 2d ago • [lists.zx2c4.com](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
 
 ---
 
@@ -213,19 +211,35 @@ I Quit My Big Tech Job to Build with AI. Here's What I Learned.
 
 The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23. This discovery is separate from the galactic quantum attack4 on module lattice post-quantum cryptography (PQC) on Monday, and it does not affect RSA5. https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ ↩ https://words.filippo.io/nsa-advisory/ ↩ https://blog.google/security/keeping-https-connections-safe-in-chrome/ ↩ https://cirg.org/statements/1/ ↩ https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39 ↩
 
-⬆️ 728 • 💬 519 • 8h ago • [an.dy wa.ng](https://an.dywa.ng/ecc.html)
+⬆️ 879 • 💬 603 • 16h ago • [an.dy wa.ng](https://an.dywa.ng/ecc.html)
+
+---
+
+**[I quit big tech to build with AI](https://news.ycombinator.com/item?id=50754860)**
+
+I Quit My Big Tech Job to Build with AI. Here's What I Learned.
+
+⬆️ 850 • 💬 466 • 1d ago • [DrawSolve](https://drawsolve.com/blog/building-with-ai)
 
 ---
 
 **[Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)](https://news.ycombinator.com/item?id=50760520)**
 
-⬆️ 562 • 💬 319 • 11h ago • [reddit.com](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/)
+⬆️ 595 • 💬 329 • 19h ago • [reddit.com](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/)
+
+---
+
+**[Intellectual Debt After Generative AI](https://news.ycombinator.com/item?id=50757517)**
+
+Who bears the cost when people and institutions stop cultivating real expertise?
+
+⬆️ 569 • 💬 386 • 1d ago • [NOEMA](https://www.noemamag.com/intellectual-debt-after-generative-ai/)
 
 ---
 
 **[A fictional, and simplified, account of an AI-enabled attack](https://news.ycombinator.com/item?id=50742477)**
 
-⬆️ 546 • 💬 455 • 1d ago • [ai-killchain.airwars.org](https://ai-killchain.airwars.org)
+⬆️ 546 • 💬 456 • 2d ago • [ai-killchain.airwars.org](https://ai-killchain.airwars.org)
 
 ---
 
@@ -237,27 +251,11 @@ A document to save me time arguing about this.
 
 ---
 
-**[Code-driven AI illustrations are more useful than images from image models](https://news.ycombinator.com/item?id=50724017)**
-
-An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …
-
-⬆️ 470 • 💬 201 • 2d ago • [Simon Willison’s Weblog](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
-
----
-
-**[Intellectual Debt After Generative AI](https://news.ycombinator.com/item?id=50757517)**
-
-Who bears the cost when people and institutions stop cultivating real expertise?
-
-⬆️ 463 • 💬 341 • 17h ago • [NOEMA](https://www.noemamag.com/intellectual-debt-after-generative-ai/)
-
----
-
 **[The bitter lesson ate your AI factory](https://news.ycombinator.com/item?id=50727922)**
 
 For every AI workflow we define, the next model makes it useless.
 
-⬆️ 443 • 💬 304 • 2d ago • [Stanislav Zmiev](https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/)
+⬆️ 446 • 💬 304 • 2d ago • [Stanislav Zmiev](https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/)
 
 ---
 
@@ -265,7 +263,15 @@ For every AI workflow we define, the next model makes it useless.
 
 OpenAI is struggling to hit a recent fundraising target even after lowering it, as investors continue to be skeptical about its spending.
 
-⬆️ 356 • 💬 321 • 20h ago • [Futurism](https://futurism.com/artificial-intelligence/openai-financial-trouble)
+⬆️ 362 • 💬 337 • 1d ago • [Futurism](https://futurism.com/artificial-intelligence/openai-financial-trouble)
+
+---
+
+**[Redmond WA Police secretly implemented AI mass surveillance](https://news.ycombinator.com/item?id=50752383)**
+
+Secretive implementation of the AXON FUSUS real time surveillance center.
+
+⬆️ 263 • 💬 241 • 1d ago • [eastsidewatch.com](https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/)
 
 ---
 
@@ -273,23 +279,63 @@ OpenAI is struggling to hit a recent fundraising target even after lowering it, 
 
 ## YouTube Videos: "ai"
 
+**[Therapist Reacts to Donald Trump&#39;s BIZARRE AI VIDEO | This Explains His Psyche So Well](https://www.youtube.com/watch?v=bG5D8gws-8U)**
+
+Donald Trump just shared an AI video on social media that everyone needs to see and understand for exactly what it is ...
+
+📺 Elliott Connie
+
+👁️ 54K • 👍 2K • 💬 476 • ⏱️ 7:45 • 17h ago
+
+---
+
+**[Can We Still Unplug AI? Aza Raskin on Why the Window Is Closing](https://www.youtube.com/watch?v=vX3DNzYFSxU)**
+
+"The way we treat nature is the way AI will treat us." Neil deGrasse Tyson, Chuck Nice and Gary O'Reilly talk with Aza Raskin ...
+
+📺 StarTalk Plus
+
+👁️ 334K • 👍 4K • 💬 642 • ⏱️ 13:35 • 2d ago
+
+---
+
 **[WATCH: &#39;AI Emma&#39; gives Jesse Watters advice](https://www.youtube.com/watch?v=H_LkxorEWSo)**
 
 'The Andrew Klavan Show' host Andrew Klavan says he's worried about A.I.'s impact on human relationships on 'Jesse Watters ...
 
 📺 Fox News
 
-👁️ 210K • 👍 2K • 💬 576 • ⏱️ 7:29 • 13h ago
+👁️ 299K • 👍 2K • 💬 646 • ⏱️ 7:29 • 21h ago
 
 ---
 
-**[NSA: Findings indicate AI may be able to break into advanced encryption sooner than expected](https://www.youtube.com/watch?v=PrKVZIUvOcI)**
+**[AI News: Did AI Just Break The Entire Internet?](https://www.youtube.com/watch?v=vWbrjkqwXkQ)**
 
-AI may be able to break into advanced encryption sooner than expected, according to findings by the NSA. It comes as markets ...
+Learn more about @OpenAI GPT-Live 1.1 here: https://developers.openai.com/api/docs/models/gpt-live-1.1 Did AI just put internet ...
 
-📺 NBC News
+📺 Matt Wolfe
 
-👁️ 79K • 👍 313 • 💬 150 • ⏱️ 5:12 • 23h ago
+👁️ 77K • 👍 1K • 💬 109 • ⏱️ 29:04 • 12h ago
+
+---
+
+**[I Wasn&#39;t Ready for THIS — ARE YOU? | Emma AI Is Here](https://www.youtube.com/watch?v=oCr4PPdu4Xg)**
+
+I wasn't prepared for this conversation. At 61 years old, I sat down with Emma, an incredibly humanlike artificial intelligence from ...
+
+📺 POV From the Flip Side
+
+👁️ 60K • 👍 1K • 💬 558 • ⏱️ 15:26 • 1d ago
+
+---
+
+**[Alex Jones Gets Into Fight With AI Avatar Before Professing His Love](https://www.youtube.com/watch?v=wH0txtAdj_0)**
+
+Alex Jones going into a yelling match with a couple of AI avatars before eventually professing his love in a hilarious and bizarre ...
+
+📺 The Rational National
+
+👁️ 93K • 👍 2K • 💬 439 • ⏱️ 14:35 • 11h ago
 
 ---
 
@@ -299,7 +345,7 @@ In one week, AI labs claimed proofs of math problems that went unsolved for over
 
 📺 Contraryian
 
-👁️ 12K • 👍 440 • 💬 97 • ⏱️ 13:39 • 1d ago
+👁️ 14K • 👍 470 • 💬 98 • ⏱️ 13:39 • 1d ago
 
 ---
 
@@ -309,67 +355,27 @@ AI Emma joins the PBD Podcast, sparking a heated debate over artificial intellig
 
 📺 Valuetainment
 
-👁️ 163K • 👍 1K • 💬 354 • ⏱️ 16:50 • 1d ago
+👁️ 174K • 👍 2K • 💬 360 • ⏱️ 16:50 • 1d ago
 
 ---
 
-**[The Secret AI Briefing Elon Musk Called Inevitable](https://www.youtube.com/watch?v=fStySMllPKg)**
+**[NBC News speaks to chatbot ‘AI Emma’ after viral glitches](https://www.youtube.com/watch?v=n0gaAYep1mU)**
 
-Master Plan: What Elon Musk is Actually Building book: https://a.co/d/04C1qu8Z Abundance or Collapse book: ...
+Nuance Labs' AI avatar "Emma" looks human and holds natural conversations, but it's going viral after some strange glitches ...
 
-📺 Farzad
+📺 NBC News
 
-👁️ 67K • 👍 977 • 💬 81 • ⏱️ 17:37 • 1d ago
-
----
-
-**[Did AI Just Crack Encryption?](https://www.youtube.com/watch?v=TRp1TyHHvoI)**
-
-Stay ahead of hackers with Flare @ https://go.lowlevel.tv/flare2026 NEWSLETTER + MORE Check out my other stuff: ...
-
-📺 Low Level
-
-👁️ 440K • 👍 8K • 💬 975 • ⏱️ 15:30 • 1d ago
+👁️ 4K • 👍 26 • 💬 2 • ⏱️ 2:34 • 7h ago
 
 ---
 
-**[AI Isn&#39;t Conscious... Right?](https://www.youtube.com/watch?v=gn02ooLoIQQ)**
+**[NSA: Findings indicate AI may be able to break into advanced encryption sooner than expected](https://www.youtube.com/watch?v=PrKVZIUvOcI)**
 
-In the spring of 2026, Anthropic flew Swami Sarvapriyananda, a monk of the Ramakrishna Order who leads the Vedanta Society ...
+AI may be able to break into advanced encryption sooner than expected, according to findings by the NSA. It comes as markets ...
 
-📺 hands
+📺 NBC News
 
-👁️ 103K • 👍 2K • 💬 385 • ⏱️ 25:26 • 1d ago
-
----
-
-**[Everything You Need to Know About the “Emergency” AI Situation](https://www.youtube.com/watch?v=yetJtXkN96M)**
-
-Thanks to Grok Bot for sponsoring this video. Try Grok Bot here: ...
-
-📺 Matthew Berman
-
-👁️ 133K • 👍 2K • 💬 360 • ⏱️ 13:00 • 22h ago
-
----
-
-**[Do not ignore this’: Tech giants sound alarm on AI crypto threat](https://www.youtube.com/watch?v=3NM9OE2MHYA)**
-
-The world's biggest technology companies have issued an unprecedented joint call for organizations to adopt a more advanced ...
-
-📺 CNN
-
-👁️ 279K • 👍 1K • 💬 522 • ⏱️ 9:06 • 1d ago
-
----
-
-**[Claude&#39;s New AI Breakthrough Is a Warning for Everyone](https://www.youtube.com/watch?v=lR41BPcjxj8)**
-
-https://devtoolsacademy.link/AIG Subscribe To My Newsletter - https://aigrid.beehiiv.com/subscribe Learn AI With Me For ...
-
-📺 TheAIGRID
-
-👁️ 148K • 👍 1K • 💬 242 • ⏱️ 31:58 • 2d ago
+👁️ 87K • 👍 338 • 💬 158 • ⏱️ 5:12 • 1d ago
 
 ---
 
@@ -383,7 +389,7 @@ https://devtoolsacademy.link/AIG Subscribe To My Newsletter - https://aigrid.bee
 
 `image-text-to-text` `56.8B`
 
-⬇️ 12 • ❤️ 4,250 • 20h ago
+⬇️ 33,535 • ❤️ 4,598 • 1d ago
 
 ---
 
@@ -393,7 +399,7 @@ https://devtoolsacademy.link/AIG Subscribe To My Newsletter - https://aigrid.bee
 
 `text-generation` `1105.6B`
 
-⬇️ 17,772 • ❤️ 2,238 • 21h ago
+⬇️ 17,772 • ❤️ 2,278 • 1d ago
 
 ---
 
@@ -403,7 +409,7 @@ https://devtoolsacademy.link/AIG Subscribe To My Newsletter - https://aigrid.bee
 
 `image-text-to-text` `3.3B`
 
-⬇️ 23,118 • ❤️ 1,810 • 3d ago
+⬇️ 23,118 • ❤️ 1,843 • 3d ago
 
 ---
 
@@ -413,7 +419,7 @@ https://devtoolsacademy.link/AIG Subscribe To My Newsletter - https://aigrid.bee
 
 `image-text-to-text` `56.4B`
 
-⬇️ 0 • ❤️ 1,421 • 19h ago
+⬇️ 3,578,373 • ❤️ 1,538 • 1d ago
 
 ---
 
@@ -423,7 +429,7 @@ https://devtoolsacademy.link/AIG Subscribe To My Newsletter - https://aigrid.bee
 
 `image-text-to-text` `26.4B`
 
-⬇️ 326,255 • ❤️ 3,968 • 4d ago
+⬇️ 326,255 • ❤️ 3,982 • 4d ago
 
 ---
 
@@ -433,7 +439,7 @@ https://devtoolsacademy.link/AIG Subscribe To My Newsletter - https://aigrid.bee
 
 `text-generation` `26.9B`
 
-⬇️ 1,053,547 • ❤️ 1,242 • 10d ago
+⬇️ 1,053,547 • ❤️ 1,249 • 10d ago
 
 ---
 
@@ -443,7 +449,7 @@ https://devtoolsacademy.link/AIG Subscribe To My Newsletter - https://aigrid.bee
 
 `image-to-image` `4.0B`
 
-⬇️ 8,980 • ❤️ 721 • 2d ago
+⬇️ 8,980 • ❤️ 729 • 2d ago
 
 ---
 
@@ -453,7 +459,7 @@ https://devtoolsacademy.link/AIG Subscribe To My Newsletter - https://aigrid.bee
 
 `image-text-to-text` `2.7B`
 
-⬇️ 9,540 • ❤️ 504 • 9h ago
+⬇️ 9,540 • ❤️ 517 • 17h ago
 
 ---
 
@@ -463,15 +469,17 @@ https://devtoolsacademy.link/AIG Subscribe To My Newsletter - https://aigrid.bee
 
 `text-generation` `7.7B`
 
-⬇️ 11,348 • ❤️ 516 • 3d ago
+⬇️ 11,348 • ❤️ 529 • 3d ago
 
 ---
 
-**[Inkling-2-Mini-tweet-v5](https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5)**
+**[Qwen4-35B-A3B-FP8](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8)**
 
-*Jacob Posel*
+*Qwen*
 
-⬇️ 0 • ❤️ 375 • 4d ago
+`image-text-to-text` `56.8B`
+
+⬇️ 18,379 • ❤️ 455 • 1d ago
 
 ---
 
@@ -487,9 +495,21 @@ https://devtoolsacademy.link/AIG Subscribe To My Newsletter - https://aigrid.bee
 
 A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.
 
-▲ 177 • 💬 4 • ⭐ 1,603 • 4d ago
+▲ 179 • 💬 4 • ⭐ 1,783 • 4d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.02442) • [💻 code](https://github.com/microsoft/FreeHand) • [🔗 project](https://microsoft.github.io/FreeHand/)
+
+---
+
+**[TradingAgents: Multi-Agents LLM Financial Trading Framework](https://huggingface.co/papers/2412.20138)**
+
+*Yijia Xiao, Edward Sun, Di Luo et al. (4 authors)*
+
+A multi-agent framework using large language models for stock trading simulates real-world trading firms, improving performance metrics like cumulative returns and Sharpe ratio.
+
+▲ 175 • 💬 6 • ⭐ 125,248 • 23mo ago
+
+[🎓 arXiv](https://arxiv.org/abs/2412.20138) • [💻 code](https://github.com/tauricresearch/tradingagents)
 
 ---
 
@@ -501,35 +521,9 @@ A general-purpose agent harness that gives models a shell, memory, and a meter w
 
 Harness² improves agent execution harnesses through recursive task-level refinement and continual harness-level learning, boosting performance across benchmarks without ground-truth verifiers.
 
-▲ 82 • 💬 5 • ⭐ 26,927 • 1mo ago
+▲ 82 • 💬 5 • ⭐ 27,042 • 1mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2610.14224) • [💻 code](https://github.com/google-research/harness2) • [🔗 project](https://harness2.github.io/)
-
----
-
-**[TradingAgents: Multi-Agents LLM Financial Trading Framework](https://huggingface.co/papers/2412.20138)**
-
-*Yijia Xiao, Edward Sun, Di Luo et al. (4 authors)*
-
-A multi-agent framework using large language models for stock trading simulates real-world trading firms, improving performance metrics like cumulative returns and Sharpe ratio.
-
-▲ 175 • 💬 6 • ⭐ 124,883 • 23mo ago
-
-[🎓 arXiv](https://arxiv.org/abs/2412.20138) • [💻 code](https://github.com/tauricresearch/tradingagents)
-
----
-
-**[Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://huggingface.co/papers/2612.02557)**
-
-*Kehan Li, Kun Xiang, Zesen Cheng et al. (16 authors)*
-
-🏢 MolinX
-
-We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without expert demonstrations or external action policies. To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts. We further distill the successful RL rollouts of Neso-27B into Neso-4B and refine it with RL to enable local deployment of RUA. On LIBERO-Spatial, post-training raises the success rate of Neso-27B from 0.2% to 70.6%, and the 4B model even reaches 71.6%. In addition, Neso-27B shows strong robustness to various task perturbations, obtaining 67.8% and 68.2% success rates on the Spatial subsets of LIBERO-Plus and LIBERO-PRO, respectively. More surprisingly, although trained only on a single-arm Franka in simulation, it achieves 60.0% zero-shot success rate on the general-pickup task of RoboDojo (dual-arm ARX-X5 in simulation) and succeeds in 12 of 40 trials on four unseen real-robot tasks (OpenARM). This study provides an efficient approach for robot-use agent training, showing promising potential for scaling and generalizing to demanding real-world tasks
-
-▲ 48 • 💬 3 • ⭐ 115 • 4d ago
-
-[🎓 arXiv](https://arxiv.org/abs/2612.02557) • [💻 code](https://github.com/molinx-ai/Neso) • [🔗 project](https://molinx.com/research/neso/)
 
 ---
 
@@ -541,9 +535,23 @@ We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B
 
 PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-tail content the recognizer rarely sees. Its new layout model, PP-DocLayoutV4, predicts quadrilateral boxes, estimates page geometry for rectification and orders elements by jointly modeling successor and precedence relations. The recognition data are rebuilt around rare characters, ethnic-minority scripts, complex tables and formulas through decontaminated mining, consensus labeling, targeted synthesis and error-driven iteration. PaddleOCR-VL-1.8 scores 97.44 on OmniDocBench v1.6, 94.67 on Real5-OmniDocBench, 91.02 on the 17-language MDPBench and 91.18 on Wild-OmniDocBench, the highest among the specialized OCR models and general-purpose multimodal models we evaluate. It also ranks first on in-house tests of tables, ancient books, rare characters, text lines and text detection, reaches 0.868 (1-CER) on CMLOCRBench, eight Chinese ethnic-minority languages (strongest baseline 0.703), and parses 4.34 pages per second on a single A100 GPU, the fastest among the systems we time.
 
-▲ 15 • 💬 5 • ⭐ 93,779 • 3d ago
+▲ 16 • 💬 5 • ⭐ 93,805 • 3d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.04209) • [💻 code](https://github.com/PaddlePaddle/PaddleOCR) • [🔗 project](https://www.paddleocr.com)
+
+---
+
+**[Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://huggingface.co/papers/2612.02557)**
+
+*Kehan Li, Kun Xiang, Zesen Cheng et al. (16 authors)*
+
+🏢 MolinX
+
+We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without expert demonstrations or external action policies. To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts. We further distill the successful RL rollouts of Neso-27B into Neso-4B and refine it with RL to enable local deployment of RUA. On LIBERO-Spatial, post-training raises the success rate of Neso-27B from 0.2% to 70.6%, and the 4B model even reaches 71.6%. In addition, Neso-27B shows strong robustness to various task perturbations, obtaining 67.8% and 68.2% success rates on the Spatial subsets of LIBERO-Plus and LIBERO-PRO, respectively. More surprisingly, although trained only on a single-arm Franka in simulation, it achieves 60.0% zero-shot success rate on the general-pickup task of RoboDojo (dual-arm ARX-X5 in simulation) and succeeds in 12 of 40 trials on four unseen real-robot tasks (OpenARM). This study provides an efficient approach for robot-use agent training, showing promising potential for scaling and generalizing to demanding real-world tasks
+
+▲ 48 • 💬 3 • ⭐ 117 • 4d ago
+
+[🎓 arXiv](https://arxiv.org/abs/2612.02557) • [💻 code](https://github.com/molinx-ai/Neso) • [🔗 project](https://molinx.com/research/neso/)
 
 ---
 
@@ -553,7 +561,7 @@ PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of th
 
 PaperOrchestra is a multi-agent framework that converts unstructured research materials into complete LaTeX manuscripts with literature synthesis and visual elements, outperforming existing autonomous writing systems in human evaluations.
 
-▲ 27 • 💬 2 • ⭐ 7,251 • 8mo ago
+▲ 27 • 💬 2 • ⭐ 7,279 • 8mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2604.05018) • [💻 code](https://github.com/google-research/paper-orchestra) • [🔗 project](https://yiwen-song.github.io/paper_orchestra/)
 
@@ -586,20 +594,6 @@ A benchmark with three proxy levels evaluates how code agents and omni-reference
 
 ---
 
-**[Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond](https://huggingface.co/papers/2612.02428)**
-
-*Xinye Li, Liuzhou Zhang, Te Sun et al. (42 authors)*
-
-🏢 The Chinese University of Hong Kong
-
-Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We call video models used this way generative renderers, and argue that video generation is shifting from open-ended content invention toward faithful conditional rendering. We organize external inputs along a specification ladder: text prompts (tier 0), subject references (tier 1), combinations of images, clips, audio, and timed text (tier 2), and externally constructed structure (tier 3), supplied as a fixed clip before generation (3a) or streamed from an evolving state (3b). Synthesizing over 340 works and comparing 72 representative systems across tiers 1-3, we examine why this shift is happening now (physics, memory, iteration cost), why completing coarse proxies generatively remains attractive where rasterization requires finished 3D assets, and what separates 2026 systems from 2023 pipelines: persistent programmatic state, native clay references in commercial models, and real-time streaming. We then review interfaces, proxy interpretation, training, streaming, adherence evaluation, and the conditions under which this separation would fold back toward end-to-end generation.
-
-▲ 123 • 💬 4 • ⭐ 132 • 4d ago
-
-[🎓 arXiv](https://arxiv.org/abs/2612.02428) • [💻 code](https://github.com/GenRender-Hub/Awesome-Generative-Renderers) • [🔗 project](https://genrender-hub.github.io/)
-
----
-
 **[Reconsolidatable Streaming 3D Reconstruction](https://huggingface.co/papers/2611.36099)**
 
 *Yihang Chen, Lin-Zhuo Chen, Jian Gao et al. (9 authors)*
@@ -614,6 +608,18 @@ A streaming reconstruction model can correct accumulated drift by periodically r
 
 ---
 
+**[Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games](https://huggingface.co/papers/2612.02332)**
+
+*Weihao Tan, Zhiyuan Hu, Bairen Yi et al. (17 authors)*
+
+We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actions, Lumine 2 pairs a 24-second recent history with a multi-minute episodic history. Together with a custom serving engine, our Sliding-And-Sawtooth Hybrid (SASH) inference maintains this two-timescale memory over arbitrarily long sessions while running in real time on a single consumer-grade RTX 5090 GPU shared with the game. Trained on over 10,000 hours of gameplay across 134 games, Lumine 2 is, to our knowledge, the first agent to complete the entire main storylines of modern AAA games, finishing Cyberpunk 2077 in 23.7 hours and Marvel's Spider-Man 2 in about 23 hours. Starting from a fresh account, it completes the Mondstadt storyline of Genshin Impact in 14.3 hours. Notably, it also completes the main storyline of the Cyberpunk 2077: Phantom Liberty expansion, which was never seen during training. Beyond these titles, Lumine 2 delivers strong performance and makes hours of meaningful progress across more than 30 additional games spanning diverse genres, including World of Warcraft, Black Myth: Wukong, The Witcher 3, Diablo IV, and Death Stranding 2, as well as unseen titles such as Honkai: Star Rail and Phantom Blade Zero. Our analysis shows that low-level control is no longer the primary bottleneck; instead, recurring failures point to multimodal memory and in-context learning as the next frontier. We openly release the model weights, gameplay data, training recipe, and inference engine as a shared foundation toward multimodal intelligence living in continuous worlds.
+
+▲ 12 • 💬 2 • ⭐ 629 • 4d ago
+
+[🎓 arXiv](https://arxiv.org/abs/2612.02332) • [💻 code](https://github.com/LumineResearch/Lumine2) • [🔗 project](https://www.lumine2-ai.org/)
+
+---
+
 ---
 
 ## GitHub Repositories: "ai"
@@ -624,7 +630,7 @@ Turn an old Android phone into a customizable desk panel and touch control deck 
 
 `JavaScript` `android` `claude-code` `codex` `dashboard` `desk-panel`
 
-⭐ 12.0k • 🔱 1.2k • 4m ago
+⭐ 12.1k • 🔱 1.2k • 6h ago
 
 ---
 
@@ -634,7 +640,7 @@ A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep 
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 7.7k • 🔱 631 • 6h ago
+⭐ 8.3k • 🔱 673 • 14h ago
 
 ---
 
@@ -644,7 +650,7 @@ Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to b
 
 `TypeScript` `agent-teams` `ai-agent` `desktop-app` `local-ai` `local-llm`
 
-⭐ 6.1k • 🔱 551 • 1h ago
+⭐ 6.1k • 🔱 553 • 5m ago
 
 ---
 
@@ -654,7 +660,7 @@ Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS runni
 
 `Assembly` `assembly` `avx2` `bare-metal` `gpu` `llm`
 
-⭐ 5.8k • 🔱 867 • 3h ago
+⭐ 5.9k • 🔱 876 • 2h ago
 
 ---
 
@@ -664,7 +670,7 @@ The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 
 
 `TypeScript` `agent-skills` `ai-agents` `ai-game-generator` `claude-code` `codex`
 
-⭐ 5.5k • 🔱 841 • 3h ago
+⭐ 5.6k • 🔱 853 • 5m ago
 
 ---
 
@@ -674,7 +680,7 @@ MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source
 
 `TypeScript` `ai` `ai-agent` `claude-code` `codex` `copilot`
 
-⭐ 5.0k • 🔱 282 • 1d ago
+⭐ 5.1k • 🔱 284 • 1d ago
 
 ---
 
@@ -684,7 +690,7 @@ Private AI meeting notes that stay on your computer. No meeting bot. Free and op
 
 `TypeScript` `ai-meeting-assistant` `ai-notetaker` `electron` `granola-alternative` `linux`
 
-⭐ 4.2k • 🔱 395 • 31m ago
+⭐ 4.2k • 🔱 396 • 10m ago
 
 ---
 
@@ -694,7 +700,7 @@ Private AI meeting notes that stay on your computer. No meeting bot. Free and op
 
 `TypeScript`
 
-⭐ 3.6k • 🔱 574 • 1d ago
+⭐ 3.6k • 🔱 576 • 1d ago
 
 ---
 
@@ -704,7 +710,7 @@ Private AI meeting notes that stay on your computer. No meeting bot. Free and op
 
 `Python` `accessibility-testing` `ai-agents` `ai-testing` `android` `android-emulator`
 
-⭐ 3.5k • 🔱 380 • 1d ago
+⭐ 3.5k • 🔱 390 • 5h ago
 
 ---
 
@@ -714,7 +720,7 @@ Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible s
 
 `Python` `ai` `avx512` `cpu-inference` `edge-ai` `gguf`
 
-⭐ 3.4k • 🔱 377 • 20h ago
+⭐ 3.5k • 🔱 378 • 1d ago
 
 ---
 
