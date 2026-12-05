@@ -3,21 +3,21 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-05T17:47:26.191175+00:00'
+updated: '2026-12-05T23:52:47.453826+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- videos
 - news
 - social
+- videos
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Last Updated:** December 05, 2026 at 17:47 UTC  
+**Last Updated:** December 05, 2026 at 23:52 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -88,7 +88,7 @@ Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie ch
 
 **[Meet WAAAGH-E!!!](https://www.reddit.com/r/robotics/comments/1xvkqbd/meet_waaaghe/)**
 
-21d ago
+22d ago
 
 ---
 
@@ -114,15 +114,57 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 The proposed rules aim to stop people falling in love with robots and curb "excessive emotional companionship".
 
-BBC • 1d ago
+BBC • 2d ago
 
 ---
 
-**[China proposes ‘emotions kill switch’ for robot companions](https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions)**
+**[Robins Depot to Add Humanoid Robots for Faster Aircraft Inspections](https://www.airandspaceforces.com/robins-air-force-depot-humanoid-robots-faster-aircraft-inspections/)**
 
-Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent
+Aircraft inspectors at the Warner Robins Air Logistics Complex in Georgia will soon get humanoid robots to go with ground and aerial drones.
 
-The Guardian • 2d ago
+Air & Space Forces Magazine • 1d ago
+
+---
+
+**[Delivery robots are learning sidewalk manners](https://www.foxnews.com/tech/delivery-robots-learning-sidewalk-manners)**
+
+Serve Robotics' Shared-Space Foundation Model helps delivery robots learn sidewalk etiquette, with CEO Ali Kashani reporting 20% faster moves in crowds.
+
+Fox News • 1d ago
+
+---
+
+**[Agility Robotics Rockets Higher, But Is This Move Overdone? Here’s What Investors Are Watching Right Now.](https://www.barchart.com/story/news/9156581/agility-robotics-rockets-higher-but-is-this-move-overdone-heres-what-investors-are-watching-right-now)**
+
+Barchart.com • 8h ago
+
+---
+
+**[Chinese robot soldier emerges as US-China tech war expands to humanoids](https://www.abc.net.au/news/2026-12-06/chinese-humanoid-robot-soldier-revealed-china-us-export-rules/107446938)**
+
+China leads the humanoid robots industry, but new trade restrictions on exports reveal growing tensions between superpowers.
+
+ABC News & Headlines – Australian Broadcasting Corporation • 5h ago
+
+---
+
+**[OpenMind Teaches Robots to Read Human Behavior](https://www.eetimes.com/teaching-robots-to-read-the-room/)**
+
+EE Times • 1d ago
+
+---
+
+**[Macau hosts major AI, robotics expo in bid to rival Las Vegas CES](https://www.scmp.com/tech/tech-trends/article/3376749/macau-hosts-major-ai-robotics-expo-bid-rival-las-vegas-ces-amid-us-china-tech-curbs)**
+
+South China Morning Post • 1d ago
+
+---
+
+**[China unveils humanoid robotic soldier, showcases human-machine combat integration](https://www.globaltimes.cn/page/202612/1375547.shtml)**
+
+China has unveiled a lifelike humanoid robot soldier, with CCTV's military channel releasing footage of the machine carrying out a wide range of combat tasks alongside quadruped
+
+Global Times • 2d ago
 
 ---
 
@@ -140,46 +182,6 @@ NVIDIA Developer • 2d ago
 
 ---
 
-**[Helpful, Honest, and Harmless Robots](https://alignment.anthropic.com/2026/hhh-robots/)**
-
-Anthropic Alignment Science Blog • 19h ago
-
----
-
-**[A Robotics Startup Loaned Its CEO $4.6 Million for a House. The Co-Founder Who Questioned It Got Fired](https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246)**
-
-Inc.com • 19h ago
-
----
-
-**[Machina plans new AI-powered robotics factory in Huntsville, with two more to follow](https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow/)**
-
-Breaking Defense • 21h ago
-
----
-
-**[Video Friday: The Robot You’ll Want to Hug](https://spectrum.ieee.org/video-friday-general-purpose-robot)**
-
-Your weekly selection of awesome robot videos
-
-IEEE Spectrum • 1d ago
-
----
-
-**[OpenMind Teaches Robots to Read Human Behavior](https://www.eetimes.com/teaching-robots-to-read-the-room/)**
-
-EE Times • 18h ago
-
----
-
-**[Billionaire family offices bet on robotics startups outside the U.S.](https://www.cnbc.com/2026/12/03/billionaire-family-offices-bet-on-robotics-startups-outside-the-us.html)**
-
-Despite a Wall Street slump, the maker of a glove-wearing robot raised $500 million from three billionaire family offices.
-
-CNBC • 2d ago
-
----
-
 ---
 
 ## YouTube Videos: "robotics"
@@ -190,7 +192,7 @@ THIS WEEK: Chinese automaker XPeng unveiled Iron, a 5-foot-7, 137-pound autonomo
 
 📺 Bradford Manning
 
-👁️ 105K • 👍 3K • 💬 479 • ⏱️ 1:54 • 5d ago
+👁️ 108K • 👍 3K • 💬 484 • ⏱️ 1:54 • 5d ago
 
 ---
 
@@ -200,7 +202,7 @@ Chinese state media released video of a new humanoid robot soldier ahead of its 
 
 📺 NBC News
 
-👁️ 1.1M • 👍 5K • 💬 3K • ⏱️ 3:25 • 16h ago
+👁️ 1.4M • 👍 5K • 💬 3K • ⏱️ 3:25 • 22h ago
 
 ---
 
@@ -210,7 +212,7 @@ This is a countdown of seven real Chinese female robots heading into 2027. Every
 
 📺 Robot Uncut
 
-👁️ 452K • 👍 3K • 💬 129 • ⏱️ 15:26 • 4d ago
+👁️ 460K • 👍 3K • 💬 135 • ⏱️ 15:26 • 4d ago
 
 ---
 
@@ -224,33 +226,39 @@ XPeng calls its Iron humanoid robot the world's most advanced, but with no discl
 
 ---
 
-**[US: Humanoid robot dances and takes selfies with New Yorkers](https://www.youtube.com/watch?v=44DywVnw9xU)**
-
-US: Humanoid robot dances and takes selfies with New Yorkers An AI-powered humanoid robot caused a stir on New York's Fifth ...
-
-📺 No Comment TV
-
-👁️ 8K • 👍 23 • 💬 33 • ⏱️ 1:00 • 1d ago
-
----
-
-**[Watch China&#39;s new humanoid robot soldier lead four-legged robot wolves in drill ahead of airshow](https://www.youtube.com/watch?v=rX9ygTVoa2w)**
-
-China unveiled a humanoid robot soldier ahead of Airshow China 2026, set to be held from December 7 to 13, showing how ...
-
-📺 ShanghaiEye魔都眼
-
-👁️ 89K • 👍 594 • 💬 276 • ⏱️ 1:31 • 2d ago
-
----
-
 **[Tesla Optimus Robot Production Update at 2026 Shareholder Meeting](https://www.youtube.com/watch?v=rrkvaBC-JtM)**
 
 Elon Musk has revealed major Tesla Optimus robot production updates at the 2026 Annual Shareholder Meeting. Tesla is ...
 
 📺 DPCcars
 
-👁️ 60K • 👍 246 • 💬 60 • ⏱️ 3:43 • 1d ago
+👁️ 75K • 👍 287 • 💬 66 • ⏱️ 3:43 • 2d ago
+
+---
+
+**[THEY WILL REMEMBER #robot #robotics #techtok #humanoid](https://www.youtube.com/watch?v=4TzDlixTANs)**
+
+📺 Oba News Now
+
+👁️ 101K • 👍 962 • 💬 45 • ⏱️ 0:23 • 5d ago
+
+---
+
+**[The Big Lie About Tesla&#39;s Optimus Robots](https://www.youtube.com/watch?v=fsbjfqxGvS0)**
+
+Matic, the AI Vacuum that actually survived our house: https://maticrobots.com/product?utm_term=FRIEND-FARZADMESBAHI Get ...
+
+📺 Farzad
+
+👁️ 108K • 👍 2K • 💬 145 • ⏱️ 20:10 • 1d ago
+
+---
+
+**[Robot Dinosaur Unboxed and Taking Aim🎯 #robot #robotics #dinosaur #unboxing #rc #ruko #foryou](https://www.youtube.com/watch?v=3I_onTmgRc8)**
+
+📺 Smarttoy Ruko
+
+👁️ 12K • 👍 128 • ⏱️ 0:23 • 13h ago
 
 ---
 
@@ -260,25 +268,17 @@ This Humanoid Robot is Tough, You can't take it down, No matter what you do #hum
 
 📺 TechPrezz
 
-👁️ 302K • 👍 2K • 💬 99 • ⏱️ 0:22 • 5d ago
+👁️ 352K • 👍 2K • 💬 102 • ⏱️ 0:22 • 5d ago
 
 ---
 
-**[THEY WILL REMEMBER #robot #robotics #techtok #humanoid](https://www.youtube.com/watch?v=4TzDlixTANs)**
+**[XPENG’s New IRON 2.0 Robot Just Got a MASSIVE Upgrade…](https://www.youtube.com/watch?v=RNuceOMbUuo)**
 
-📺 Oba News Now
+XPENG IRON 2.0 is taking humanoid robotics to another level, with major upgrades in artificial intelligence, humanlike movement, ...
 
-👁️ 94K • 👍 952 • 💬 45 • ⏱️ 0:23 • 4d ago
+📺 NextGen Humanoids
 
----
-
-**[China&#39;s New IRON AI Robot Just Made History (Breaks the Rules of Robotics)](https://www.youtube.com/watch?v=KZrbRlAaS2c)**
-
-China's XPENG just made history with IRON, the humanoid robot that hosted an automotive press conference, gave its own ...
-
-📺 MACHINEKIND
-
-👁️ 17K • 👍 255 • 💬 39 • ⏱️ 12:18 • 6d ago
+👁️ 13K • 👍 62 • 💬 19 • ⏱️ 9:44 • 6d ago
 
 ---
 

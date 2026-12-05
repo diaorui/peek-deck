@@ -5,42 +5,22 @@
   "search_query": "bitcoin",
   "articles": [
     {
-      "headline": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UdWFqbmFPVkRVOEtpcmhjX3pQNFB4Vy1CdkpqX3JzSW9adVhLSVNPR1p5MUpnZzFpYVgxUjh6UkhKQjF2d0p5OXJRbG1WSmJrbVdMVVZmN2FJYVhrTFVqaVU5NW8tVVBMdnNFdGFNUGNmQkxDVVhfQUhaRdIBgAFBVV95cUxNdm5vanVHSHNJZmJoWTdBZXdqZllTdDF0Qy11V0VYN0prTDdCQ090MXk0RkVaWEU2cThLNTdhQ2U5VHQ1Qzllelkyb2JndW9RV0tBTTJ4WTRKNkRaVzBXbThEUnBjQXJONDBIQzRkRXRIazZ0SlpUQnJpc041MDVCcA?oc=5",
-      "pub_date": 1796484215.0,
-      "article_url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108098120-1738791949909-gettyimages-2162970675-BITCOIN_2024.jpeg?v=1770044287&w=1920&h=1080",
-      "description": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend."
-    },
-    {
-      "headline": "Bitcoin keeps crashing after OpenAI denies Martin Shkreli's quantum rumor",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaWZaN3Y4ZTlnZ09jUFdRdGNja1JRMWliSFplQ2FxQmZsVHpFTi04ZE54RlE3SzQwSzBGTUtsR1VSNUVLQW5qYThXUlpzMnR4akFPVGY5ZGlBXzlkYjcxLUdRZXJDMjN0UnJwbktfYmYtNlE5VVNMYUZZUU41UDhJYWc3RkFuQVRQeW12aHRnLUo0Y1FmZEQwTVNRMHpjYlI0cnAxcVhHMm1FMTBEZnRhWDY2c2dhbmRRZEo3enNiWFpxbzhpQ2p2SDhGM3Rkb0FXYkNYbnBDaw?oc=5",
-      "pub_date": 1796478347.0,
-      "article_url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/a433352b9ebf3b833d3c27aeda44cd08ed12479d03137adaefad2647f5d9b197/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fdabd3bf0-f61b-11f0-bfa7-b640c5e35c46_c6bd063cb741c92972bf7c78418298535a508a792f065af807df9a59a81cdd1f.jpg",
-      "description": "Bitcoin kept sliding after OpenAI shot down a quantum rumor, and the rest of crypto went down with it."
-    },
-    {
-      "headline": "Bitcoin Plunge Puts Trump Media\u2019s $200 Million Loan in Focus",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUmE2SFRPU2lXLTRJX3Q3Q3dJSFh3dTZtUkExb1FMOV91RjRPelhzem9TYVJjRzBzaS1yLTg0X3JFZXZWemJYa1ZVQWNMRGhyeWpTc1VwMTktWjJHeTRPdXRid3lGN0ljejAxdnRrLWN5R0loMDE1OXVIdHMwUkM5LV9Ebzg1U1ZmeXctRGNMRUVTaFVZR2hyMkVCSDlXUTBfekRRdW5pLWFjNHBlWklJ?oc=5",
-      "pub_date": 1796421214.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-plunge-puts-trump-media-s-200-million-loan-in-focus",
+      "headline": "Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmhpcjRTVHdwRlJyLVNLaHR6M0JaZlpMSUxCWVRuZUh3Slp3X1hXR1owbDRzRWtfUGNDQjk4Ty0yZEx6MkVCTUFFMG5IdnlPbFNxbHRkS0kwZFlEemYxQmR4d3JSQ3Z1WEFBQ1M4MXlJQUxOS0REM3ZNeWx6c3JydXlENzEtNVVYbm9tRGplRF9xV0VmMzkwN0RZWDlCam9sMHRSSA?oc=5",
+      "pub_date": 1796410320.0,
+      "article_url": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3",
       "image": null,
       "description": null
     },
     {
-      "headline": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTmJYR1JmRUkxQVoxOGxkVmNrV0J1UDBfejY1Nm9heUI3cUp5WmZWQzZTZmRIVXNEa2FqNlljR1NQcU00V2tUR2g3YUQtZU9XSjFmVEJHNk9lb21SYlJTWTlLOF9iUW44OVgxQmJMMlQ2ZDY2Qml5NS1RanBNZk1ZUDlPcjRHRUVyMEM0UlY3UmYta3MyTnpkZ2NzVnJxVjlFd1FIYVhfb25pb2tLZGtMTTYyOEZOSzJNenpsdkE3LUw3SmxXWWgtTGQ3TDlUdTZMYWc?oc=5",
-      "pub_date": 1796428774.0,
-      "article_url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+      "headline": "Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkxsWFBGV3dTNDdDQXI4YTZDZ293ZnlEOFp0TTBnenc1Qkx5SlZwZ2VFc21LSkxpbV85YU4yaVFIN0VqSkRGbjY5QXFQdVlvWWNITWc0RDJ4X182VVpBeUVUajdkczFkNWJIWEs1YjlhWk1USWtmdTd4cWNmdGI5ZGZFLUNMazFLc2VldFFhVmxIUm1mRlFpblZGTVQ1SWNXd0FlN1hfdnNJVU1uYW1j?oc=5",
+      "pub_date": 1796486406.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market",
       "image": null,
       "description": null
     },
@@ -53,6 +33,26 @@
       "article_url": "https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc0x3U2Qwa25hdkFHSV81NmxRWWxjcUs0LVdLZTBpdThHQl9vMTJMUlRXbE5nbDlCUnBWVHdlN21CeGRSclFLajJNR3VoM05CUDRReHVfTl9rUHlLUlFXRlBuMHBEUklDNWZFUXkyRl8tME5PLUkyNTZjNVRSbGd2UWk3SkZHNUk1UnNOS3hMNkxYbndHOVJwUUtlU2VpWEtKSEZiZXpuMVBWY29RRG1PTTJpXzQwUTZpbzI4RnJYVnhVWVdrTFE?oc=5",
+      "pub_date": 1796428360.0,
+      "article_url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Bitcoin sell-off tests Trump Media\u2019s new $200 million loan",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdW1Ua0FSM1pNMVo1eUNMc05RTWEtQUo0OTl4OFRQdjRCXzBmUWtuQ3pyZHpYZWZWZlJTT3dFenkyTDc2MlpJWGpsSDNndUNmU1NVWEx0c01ENWNxckExUGlQTjVVVEJWZG1fWlg1aEl1QjRjTHFqRmJwcjNPMXlMYVNQa2tkSmpxQ1hEdklXcUFzS1RMVmdJ0gGcAUFVX3lxTE5fSmhMcFBHYnpKZ1ozVDd0YmRzNzE2bmZBempsWFRQdXJRZUhMc1ExMmJqT3pXSGtqck1MZnA2WnBFck1LVHN3TFBwSHF1M1FkRE5qY3N5RHRNMngzbFEtMlE5elBTZXhuN3haVUJjZ1BGUDhOT2RNY19vNjRZUkNyNDlWXzlwdmRWZERwVVM5WDRYa191Q3Z3ZzVFTA?oc=5",
+      "pub_date": 1796385179.0,
+      "article_url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108347551-1786393828358-gettyimages-2252067098-TFSPI_19122025-3390.jpeg?v=1786393911&w=1920&h=1080",
+      "description": "Bitcoin's plunge exposed a risk in Trump Media's newly refinanced debt, where one of the lenders could liquidate the bitcoin backing a $200 million loan."
     },
     {
       "headline": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
@@ -75,14 +75,14 @@
       "description": null
     },
     {
-      "headline": "Twenty One (XXI) Becomes No. 2 Public Bitcoin Holder",
-      "source": "Bitcoin Magazine",
-      "source_url": "https://bitcoinmagazine.com",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5RmpETVZMS2pXWFp4aTlDYWwtUE9EbTdoZXpHVGR1aGRZUVpKemZWbUZuNTkxUDFyRHZPMHd6VV9QbGR1SVU3Nzh5dFJxT3NyVzN2clVCTUhFZ1BWVldia0QxSEJjaVprVnBNNWl5cVQxVzJQTk1RY1NB?oc=5",
-      "pub_date": 1796438037.0,
-      "article_url": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-second-bitcoin",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Twenty-One-Capital-XXI-Buys-154-Bitcoin-Its-First-Purchase-of-2026.jpg",
-      "description": "Twenty One Capital (XXI) bought 100.98 BTC for $5 million Friday, lifting holdings to 44,035 BTC and passing Metaplanet as the No. 2 public holder."
+      "headline": "Bitcoin tumbles as AI breakthroughs intensify fears about security of crypto",
+      "source": "CNN",
+      "source_url": "https://edition.cnn.com",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORXlwZ082V3JySXZseDd1Zk9CNmZFSzJGVkxmNi1xLV9ISUpyX3FYd09PejBIbHlqZkwtLWc4eXBvZEJfZTVBUi1LX3lSajhpT21fcHJDOEtUTWktY0VuSzVVejNzeW1sT1V2ZkwzSGExU21sVDR3Nm54a1BERV82Xw?oc=5",
+      "pub_date": 1796315622.0,
+      "article_url": "https://edition.cnn.com/2026/12/03/investing/bitcoin-crypto-ai-cryptography",
+      "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2304199269.jpg?c=16x9&q=w_800,c_fill",
+      "description": "Bitcoin dropped sharply on Thursday and hit its lowest level in more than two years after warnings about artificial intelligence\u2019s advances in cryptography rattled confidence in the security of digital assets."
     },
     {
       "headline": "Michael Saylor brushes off bitcoin quantum panic as Strategy's 852,500-token portfolio sinks $23 billion underwater",
@@ -106,5 +106,5 @@
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-05T17:47:14.372902+00:00"
+  "fetched_at": "2026-12-05T23:52:34.981066+00:00"
 }
