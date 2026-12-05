@@ -3,21 +3,21 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-05T08:50:07.880431+00:00'
+updated: '2026-12-05T17:47:26.191175+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
+- videos
 - news
 - social
-- videos
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Last Updated:** December 05, 2026 at 08:50 UTC  
+**Last Updated:** December 05, 2026 at 17:47 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -36,7 +36,7 @@ Robotics research and industry news
 
 Hey everyone! I’ve been exploring robot learning, world models, and physical AI lately, and I’m looking to connect with people who share similar interests. I feel like there’s a lot of interesting stuff to build in this space right now, and I’d love to meet researchers, engineers, or anyone interested in exploring ideas and potentially building something together. If this sounds like you, feel free to comment or DM me. Would love to chat!
 
-19d ago
+20d ago
 
 ---
 
@@ -52,7 +52,7 @@ We're now testing Asimov 1 outdoors, starting with the new walking gait. We're w
 
 I made teleop demo of the open source Enhanced Amazing Hand by Lerobot/Hugging Face/Pollen. I already made video on how to build one if you are interested: https://youtu.be/J6ybTv8J3jY The cost is around 200-300$ if you use more expensive servos and 100$ if you use cheaper ones. Next step is to integrate it with SO101 arms and do "full body" teleop. Here's this video on YT: https://youtu.be/z-As3tA0Qe4 Amazing Hand repo: https://github.com/pollen-robotics/AmazingHand
 
-19d ago
+20d ago
 
 ---
 
@@ -60,7 +60,7 @@ I made teleop demo of the open source Enhanced Amazing Hand by Lerobot/Hugging F
 
 Next robot will be a rover with the turret on top of it. Since it’s fixed the rover will let me learn gazebo or Isaac. Getting into the simulation next! The turret thought me so much!
 
-20d ago
+21d ago
 
 ---
 
@@ -82,7 +82,7 @@ Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie ch
 
 **[VICON VERO 2.2 MOTION CAPTURE CAMERA SYSTEM FOR SALE](https://www.reddit.com/r/robotics/comments/1xwsrgh/vicon_vero_22_motion_capture_camera_system_for/)**
 
-19d ago
+20d ago
 
 ---
 
@@ -94,7 +94,7 @@ Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie ch
 
 **[I built ROS 2 natively on Android. What do you think?](https://www.reddit.com/r/robotics/comments/1xw5ks2/i_built_ros_2_natively_on_android_what_do_you/)**
 
-20d ago
+21d ago
 
 ---
 
@@ -122,13 +122,13 @@ BBC • 1d ago
 
 Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent
 
-The Guardian • 1d ago
+The Guardian • 2d ago
 
 ---
 
 **[China Proposes Rules to Limit Human-Robot Romance](https://gizmodo.com/china-really-doesnt-want-people-to-fall-in-love-with-humanoid-robots-2000848559)**
 
-Gizmodo • 1d ago
+Gizmodo • 2d ago
 
 ---
 
@@ -136,13 +136,25 @@ Gizmodo • 1d ago
 
 As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and scene context. This post introduces an…
 
-NVIDIA Developer • 1d ago
+NVIDIA Developer • 2d ago
 
 ---
 
-**[OpenMind Teaches Robots to Read Human Behavior](https://www.eetimes.com/teaching-robots-to-read-the-room/)**
+**[Helpful, Honest, and Harmless Robots](https://alignment.anthropic.com/2026/hhh-robots/)**
 
-EE Times • 9h ago
+Anthropic Alignment Science Blog • 19h ago
+
+---
+
+**[A Robotics Startup Loaned Its CEO $4.6 Million for a House. The Co-Founder Who Questioned It Got Fired](https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246)**
+
+Inc.com • 19h ago
+
+---
+
+**[Machina plans new AI-powered robotics factory in Huntsville, with two more to follow](https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow/)**
+
+Breaking Defense • 21h ago
 
 ---
 
@@ -150,19 +162,13 @@ EE Times • 9h ago
 
 Your weekly selection of awesome robot videos
 
-IEEE Spectrum • 15h ago
+IEEE Spectrum • 1d ago
 
 ---
 
-**[A Robotics Startup Loaned Its CEO $4.6 Million for a House. The Co-Founder Who Questioned It Got Fired](https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246)**
+**[OpenMind Teaches Robots to Read Human Behavior](https://www.eetimes.com/teaching-robots-to-read-the-room/)**
 
-Inc.com • 10h ago
-
----
-
-**[Helpful, Honest, and Harmless Robots](https://alignment.anthropic.com/2026/hhh-robots/)**
-
-Anthropic Alignment Science Blog • 10h ago
+EE Times • 18h ago
 
 ---
 
@@ -170,15 +176,7 @@ Anthropic Alignment Science Blog • 10h ago
 
 Despite a Wall Street slump, the maker of a glove-wearing robot raised $500 million from three billionaire family offices.
 
-CNBC • 1d ago
-
----
-
-**[This $600 Robotic Hand Can Pick Up a Raspberry Without Crushing It and Pour You a Glass of Wine Without Spilling](https://www.zmescience.com/science/news-science/600-usd-robo-hand-pours-wine-without-spilling/)**
-
-Soft joints and artificial tendons give an inexpensive, 3D-printed robotic hand remarkably human-like dexterity
-
-ZME Science • 17h ago
+CNBC • 2d ago
 
 ---
 
@@ -186,23 +184,23 @@ ZME Science • 17h ago
 
 ## YouTube Videos: "robotics"
 
-**[China announces new humanoid robot soldier as arms race with U.S. expands](https://www.youtube.com/watch?v=9GuQpwsdQU0)**
-
-Chinese state media released video of a new humanoid robot soldier ahead of its annual international aviation and aerospace ...
-
-📺 NBC News
-
-👁️ 765K • 👍 3K • 💬 2K • ⏱️ 3:25 • 7h ago
-
----
-
 **[XPeng Wrapped Its New Humanoid Robot in 97°F Heated Skin](https://www.youtube.com/watch?v=DM_dIfoEPsI)**
 
 THIS WEEK: Chinese automaker XPeng unveiled Iron, a 5-foot-7, 137-pound autonomous humanoid robot wrapped in a white ...
 
 📺 Bradford Manning
 
-👁️ 103K • 👍 3K • 💬 458 • ⏱️ 1:54 • 4d ago
+👁️ 105K • 👍 3K • 💬 479 • ⏱️ 1:54 • 5d ago
+
+---
+
+**[China announces new humanoid robot soldier as arms race with U.S. expands](https://www.youtube.com/watch?v=9GuQpwsdQU0)**
+
+Chinese state media released video of a new humanoid robot soldier ahead of its annual international aviation and aerospace ...
+
+📺 NBC News
+
+👁️ 1.1M • 👍 5K • 💬 3K • ⏱️ 3:25 • 16h ago
 
 ---
 
@@ -212,17 +210,7 @@ This is a countdown of seven real Chinese female robots heading into 2027. Every
 
 📺 Robot Uncut
 
-👁️ 445K • 👍 3K • 💬 125 • ⏱️ 15:26 • 4d ago
-
----
-
-**[The Big Lie About Tesla&#39;s Optimus Robots](https://www.youtube.com/watch?v=fsbjfqxGvS0)**
-
-Matic, the AI Vacuum that actually survived our house: https://maticrobots.com/product?utm_term=FRIEND-FARZADMESBAHI Get ...
-
-📺 Farzad
-
-👁️ 84K • 👍 2K • 💬 109 • ⏱️ 20:10 • 13h ago
+👁️ 452K • 👍 3K • 💬 129 • ⏱️ 15:26 • 4d ago
 
 ---
 
@@ -232,17 +220,27 @@ XPeng calls its Iron humanoid robot the world's most advanced, but with no discl
 
 📺 The Electric Viking
 
-👁️ 21K • 👍 405 • 💬 130 • ⏱️ 4:26 • 4d ago
+👁️ 21K • 👍 405 • 💬 130 • ⏱️ 4:26 • 5d ago
 
 ---
 
-**[China unveils a humanoid robot soldier](https://www.youtube.com/watch?v=RjPcC9uIS6U)**
+**[US: Humanoid robot dances and takes selfies with New Yorkers](https://www.youtube.com/watch?v=44DywVnw9xU)**
 
-China unveils a new humanoid robot soldier and attack drones. For more context and news coverage of the most important stories ...
+US: Humanoid robot dances and takes selfies with New Yorkers An AI-powered humanoid robot caused a stir on New York's Fifth ...
 
-📺 NBC News
+📺 No Comment TV
 
-👁️ 125K • 👍 1K • 💬 385 • ⏱️ 0:27 • 21h ago
+👁️ 8K • 👍 23 • 💬 33 • ⏱️ 1:00 • 1d ago
+
+---
+
+**[Watch China&#39;s new humanoid robot soldier lead four-legged robot wolves in drill ahead of airshow](https://www.youtube.com/watch?v=rX9ygTVoa2w)**
+
+China unveiled a humanoid robot soldier ahead of Airshow China 2026, set to be held from December 7 to 13, showing how ...
+
+📺 ShanghaiEye魔都眼
+
+👁️ 89K • 👍 594 • 💬 276 • ⏱️ 1:31 • 2d ago
 
 ---
 
@@ -252,17 +250,25 @@ Elon Musk has revealed major Tesla Optimus robot production updates at the 2026 
 
 📺 DPCcars
 
-👁️ 47K • 👍 191 • 💬 51 • ⏱️ 3:43 • 1d ago
+👁️ 60K • 👍 246 • 💬 60 • ⏱️ 3:43 • 1d ago
 
 ---
 
-**[XPENG’s New IRON 2.0 Robot Just Got a MASSIVE Upgrade…](https://www.youtube.com/watch?v=RNuceOMbUuo)**
+**[This Humanoid Robot is Tough,  No Matter What You Do, It just won&#39;t Fall over 🤖😮](https://www.youtube.com/watch?v=N_-OVJ3HyxA)**
 
-XPENG IRON 2.0 is taking humanoid robotics to another level, with major upgrades in artificial intelligence, humanlike movement, ...
+This Humanoid Robot is Tough, You can't take it down, No matter what you do #humanoid #robots #ai ▶️ Drop a Like ...
 
-📺 NextGen Humanoids
+📺 TechPrezz
 
-👁️ 13K • 👍 62 • 💬 19 • ⏱️ 9:44 • 5d ago
+👁️ 302K • 👍 2K • 💬 99 • ⏱️ 0:22 • 5d ago
+
+---
+
+**[THEY WILL REMEMBER #robot #robotics #techtok #humanoid](https://www.youtube.com/watch?v=4TzDlixTANs)**
+
+📺 Oba News Now
+
+👁️ 94K • 👍 952 • 💬 45 • ⏱️ 0:23 • 4d ago
 
 ---
 
@@ -272,15 +278,7 @@ China's XPENG just made history with IRON, the humanoid robot that hosted an aut
 
 📺 MACHINEKIND
 
-👁️ 17K • 👍 254 • 💬 39 • ⏱️ 12:18 • 6d ago
-
----
-
-**[China Robot Soldier](https://www.youtube.com/watch?v=lGy8fZ5Nc3g)**
-
-📺 Omar Agamy
-
-👁️ 154K • 👍 9K • 💬 750 • ⏱️ 0:51 • 1d ago
+👁️ 17K • 👍 255 • 💬 39 • ⏱️ 12:18 • 6d ago
 
 ---
 
