@@ -45,12 +45,32 @@
       "description": "As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and scene context. This post introduces an\u2026"
     },
     {
-      "headline": "OpenMind Teaches Robots to Read Human Behavior",
-      "source": "EE Times",
-      "source_url": "https://www.eetimes.com",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LQ0hXazNuQlRPNzJwVDdlUGpDNVVCWWpqcEJNandtT01VUTBPNzRsTDhVZ2ZWbXkzNmRoNDZJcXljZTVRMDEzMERwcG8tdTNnQkdpN2FKb2hNRGloNk04UlhTSERRU0Yt?oc=5",
-      "pub_date": 1796425259.0,
-      "article_url": "https://www.eetimes.com/teaching-robots-to-read-the-room/",
+      "headline": "Helpful, Honest, and Harmless Robots",
+      "source": "Anthropic Alignment Science Blog",
+      "source_url": "https://alignment.anthropic.com",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5",
+      "pub_date": 1796422166.0,
+      "article_url": "https://alignment.anthropic.com/2026/hhh-robots/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "A Robotics Startup Loaned Its CEO $4.6 Million for a House. The Co-Founder Who Questioned It Got Fired",
+      "source": "Inc.com",
+      "source_url": "https://www.inc.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT3FVbkRUaHFmbms5dnpqZWplZVkzT1FDSG5KQVlBM3lja2ZIbTZGdUpyODRoWVdWdENyWWFaYkRRWVk4Z1ZKRHYta2ZGeXRiZUNyWHpmaV9FVHVOd2VfdXNOek56NHYzR1p0VjFHWHZRU1VhdFVlbFI3UW5fSEpSOTcweVVjekc4b1diQzF1Vl9WcEZOZkphc2Z0Q2RQRW16M3UzODMydU5Rd1lpd2JyZE5OYV8yZmtIN0Z4cGJVaFRSSHN5UUhr?oc=5",
+      "pub_date": 1796421113.0,
+      "article_url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Machina plans new AI-powered robotics factory in Huntsville, with two more to follow",
+      "source": "Breaking Defense",
+      "source_url": "https://breakingdefense.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUVl0UTNBd0xZNEJBejJLNkFwUlA1dzF3WEJkaGVCTUx0UDVIOEtBbUdnVTk4TEVtdi1KcXNnSzRRZE5RbEdRMzF6TDEwTDZad3pPWFNLUlVySWtWMHBrb0tOMXhTRmlGaVk3S3FfUEprTDB6TW1mQV83bmxiYkd6S3cwR3lJTTloNXhzUEUyOVlLR2NPRVdlYS1wUjA2ZGVGZVhwQk16TGFobGxudEtLd09yNFFjZkp1b0dSOQ?oc=5",
+      "pub_date": 1796417123.0,
+      "article_url": "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow/",
       "image": null,
       "description": null
     },
@@ -65,22 +85,12 @@
       "description": "Your weekly selection of awesome robot videos"
     },
     {
-      "headline": "A Robotics Startup Loaned Its CEO $4.6 Million for a House. The Co-Founder Who Questioned It Got Fired",
-      "source": "Inc.com",
-      "source_url": "https://www.inc.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT3FVbkRUaHFmbms5dnpqZWplZVkzT1FDSG5KQVlBM3lja2ZIbTZGdUpyODRoWVdWdENyWWFaYkRRWVk4Z1ZKRHYta2ZGeXRiZUNyWHpmaV9FVHVOd2VfdXNOek56NHYzR1p0VjFHWHZRU1VhdFVlbFI3UW5fSEpSOTcweVVjekc4b1diQzF1Vl9WcEZOZkphc2Z0Q2RQRW16M3UzODMydU5Rd1lpd2JyZE5OYV8yZmtIN0Z4cGJVaFRSSHN5UUhr?oc=5",
-      "pub_date": 1796421113.0,
-      "article_url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Helpful, Honest, and Harmless Robots",
-      "source": "Anthropic Alignment Science Blog",
-      "source_url": "https://alignment.anthropic.com",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5",
-      "pub_date": 1796422166.0,
-      "article_url": "https://alignment.anthropic.com/2026/hhh-robots/",
+      "headline": "OpenMind Teaches Robots to Read Human Behavior",
+      "source": "EE Times",
+      "source_url": "https://www.eetimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LQ0hXazNuQlRPNzJwVDdlUGpDNVVCWWpqcEJNandtT01VUTBPNzRsTDhVZ2ZWbXkzNmRoNDZJcXljZTVRMDEzMERwcG8tdTNnQkdpN2FKb2hNRGloNk04UlhTSERRU0Yt?oc=5",
+      "pub_date": 1796425259.0,
+      "article_url": "https://www.eetimes.com/teaching-robots-to-read-the-room/",
       "image": null,
       "description": null
     },
@@ -93,18 +103,8 @@
       "article_url": "https://www.cnbc.com/2026/12/03/billionaire-family-offices-bet-on-robotics-startups-outside-the-us.html",
       "image": "https://image.cnbcfm.com/api/v1/image/108562510-1796224305957-gettyimages-2306005567-20261014-a7401226.jpeg?v=1796224313&w=1920&h=1080",
       "description": "Despite a Wall Street slump, the maker of a glove-wearing robot raised $500 million from three billionaire family offices."
-    },
-    {
-      "headline": "This $600 Robotic Hand Can Pick Up a Raspberry Without Crushing It and Pour You a Glass of Wine Without Spilling",
-      "source": "ZME Science",
-      "source_url": "https://www.zmescience.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNDNQNWJhUDRERUY2cGtDaFVRdGVpeGxWeEtNTlhaQW9MZVk5cGhQdnAzMWF4dlNsRXp3Ul9Od0oyOHkxY29VczgtRVUzX2hvOXlCUHVzYmREOHkxZlZEWDRjQXJNUGhhVFJRdFd3NXBfWXZJMTZ0Y2lZV3JucnhDa0tFM1lwWnJkenp4Nlo4TVJ2UVliWEV4c093?oc=5",
-      "pub_date": 1796395962.0,
-      "article_url": "https://www.zmescience.com/science/news-science/600-usd-robo-hand-pours-wine-without-spilling/",
-      "image": "https://cdn.zmescience.com/wp-content/uploads/2026/12/a-more-human-touch-1.jpg",
-      "description": "Soft joints and artificial tendons give an inexpensive, 3D-printed robotic hand remarkably human-like dexterity"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-05T08:50:06.085617+00:00"
+  "fetched_at": "2026-12-05T17:47:15.074249+00:00"
 }
