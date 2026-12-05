@@ -5,6 +5,26 @@
   "search_query": "ethereum",
   "articles": [
     {
+      "headline": "Can Ethereum Reach $22,000 if Bitcoin Falls Short of Tom Lee\u2019s Forecast?",
+      "source": "24/7 Wall St.",
+      "source_url": "https://247wallst.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVXZVUFliRGt2U1ltMFJCRzJyYng4UzhaZ0Zsd1YwX04tUUk4cXdJUVVMN3gydHdUZzc0VTd2VnVaV3JpS3ZvTk9NUVNBWi1nN1ZEM1dYemhnbS10d0RYOEdEelNOaHd2Wk1hSUFHSG5GOElOdUVvWGZoUE1uVlYzcFdKbmllMkh5d1ZMREZiZHdGU09CeFZRb2pqUF9KallUVHQ2ZjB3b0pNTUE1ZEdubjhIUjJldWo0NzhHaTcxeGYyV2hfNEE?oc=5",
+      "pub_date": 1796422740.0,
+      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/12/04/can-ethereum-reach-22000-if-bitcoin-falls-short-of-tom-lees-forecast/",
+      "image": "https://247wallst.com/wp-content/uploads/2026/11/shutterstock_2121512924-scaled.jpg",
+      "description": "Tom Lee's $22,000 Ethereum target assumes Bitcoin at $250,000. Here is the ETH/BTC ratio Ethereum would need if Bitcoin stops short."
+    },
+    {
+      "headline": "How Far Are Bitcoin, XRP, Ethereum and Solana From Being Quantum-Ready by 2028?",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlZLN0FwTjJXWmJOS3BFbURyRVExNkl4cV9hUS1FbWhxRVhYUlBPOTR0N2RDLVN4M0dYQm5HTkpVYzByalhNWmRuYXBWLUNYOVZhQWNfWXl1bU96dHlrS1M1aUNSNGJCZ0JhWTlJTG95NmhPNGVCQXB6ZWk0RUdZWHBVSkVVTnNRNEFZTkJKdlhmRTR2T3lVemk3XzU?oc=5",
+      "pub_date": 1796414253.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/far-bitcoin-xrp-ethereum-solana-195733844.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/7fd81a6175e42cc635b80c67d7f69df663fa5e7695518bd84847b981d55cb388/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F610a7afb9f9f62afa87c5f532fe26422.jpg",
+      "description": "The NSA says the clock is ticking, and four major blockchains have set very different quantum deadlines. Only some of them can protect holders' coins in time, and one faces a hurdle no company can fix."
+    },
+    {
       "headline": "Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning",
       "source": "Barron's",
       "source_url": "https://www.barrons.com",
@@ -15,34 +35,14 @@
       "description": null
     },
     {
-      "headline": "ETH news: Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMWlacWpNd2lsb2tPTUtkTXA2WUFSUEdhT1UwaWVyUXRaM3ZrcWxkM3JlODdCbm1FLUxhTDZCam1MX2hNUWF3WTRpMkMwcTlpVDRfVnNjaVJDaTB5ck9yOVdiczVZODNMYUV4cDJOWnJ1Qllpa3YtRkQ5bHllQ0NIbnR3TFU4OE90ZF9vdXd4RlkzQUZiYmVxcU00TUY3YWE0MVdQQS10a1lKcFhSSVdWMG12aVhnUGt0?oc=5",
-      "pub_date": 1796397031.0,
-      "article_url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "What Could $1,000 Each in XRP, Ethereum and Solana Be Worth by 2031?",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV3B4WElUdjAwNkhDT1R1TG9SWEZ6M210cXhrbnFOYkRxb1kzNjgtZGdKX1hJb2dXWURqa3d3MUVCd2tKWTd4anROU3NxWmFCYVBiUlNyUXlpcGhfcEt2dXpTOUYyRmI0WVFNTzVWdnNPVXN0bDJ6WVN0RjgtVVFUbGRKYTFyaVg4TFN6enRJY2NQLXM?oc=5",
-      "pub_date": 1796323405.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/could-1-000-xrp-ethereum-184325208.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/8e06373b9b93cacf445c4fe66673cc5e293adbc98ed408831b09e28da634f69a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F423e7a4f8e100100f7172151750bcca1.jpg",
-      "description": "XRP, Ethereum and Solana have each lost more than half their value in a year, and one of them faces a checkpoint it already sits below. Which $1,000 bet could actually claw back the most by 2031?"
-    },
-    {
-      "headline": "\u2018Big comms failure\u2019: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
-      "source": "The Block",
-      "source_url": "https://www.theblock.co",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMU5qOUVaTXRlY21pLVlFeEpXZVpOYkJ1RWdYdkRkVkpkQU04VC11bk14d1VnVTdmZ3FGYUN6cGcwbVkzdmlUS2hGVDNiVWNyT3R2TXk4YlVvUGRLZ3drbXNsRTdjWVcyS0k0UGFxWjRSdGE1Nm5FUFBGcmVLcjZVUVM3d2FtWDBmMWJtMTduUy0wQVlBSjdta2Jqd1hqbkVpRGpQWVBn?oc=5",
-      "pub_date": 1796400960.0,
-      "article_url": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/ethlabs-interview-2.png",
-      "description": "EthLabs researchers said Ethereum has been preparing for post-quantum readiness for years and described the current period as its moment."
+      "headline": "What\u2019s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash?",
+      "source": "Coinpedia",
+      "source_url": "https://coinpedia.org",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTkRWamhjTS0zc0wwRU04NFJPWDgxTVJJTHl6ZVpjSDJlRXNxMFlwNWd2OWVhdjdkaTNuSWJZZFN2S2llc3BuaU9QVXJNaEtpdnU4RkZBQkVhUzFMTmE5MDJaSjlnbnBFTjI4TnFCejVybE9PZVh5dkY3UEh5LTl3X0JSY2ZXTm9sODhQckhxYkduVHVDempES25Rb09yU1XSAaQBQVVfeXFMTVB1Y2tJV1lkamlrQThRNUM0emZ4ZmJuNkNqNnVHSjl6Tmp3Y0hEOXRwMXBPdU12Ul9rcDlHQXd2WTRfajVKWENiMWFnbXdzV3FwY2dLZmpWVS1XNkpGV2hjZ2oxbVdYYVI4UHJ0ZGFpUFlNSjZHdVJFbFJpZUM1N1JWbXRqMERlXzRIQjYteXVEZXd5TVp5emhlQkp3Zl9xTUtOOGw?oc=5",
+      "pub_date": 1796433987.0,
+      "article_url": "https://coinpedia.org/news/whats-next-for-bitcoin-ethereum-and-xrp-prices-after-the-massive-crash/",
+      "image": "https://image.coinpedia.org/wp-content/uploads/2026/11/07164054/How-Low-Could-Bitcoin-Ethereum-and-XRP-Go-If-Crypto-Keeps-Dumping_-1.jpg",
+      "description": "Bitcoin's slide turned into a Friday evening flash crash, dragging the price toward $44,000 as thin weekend trading sped up the fall. Ethereum is clinging"
     },
     {
       "headline": "Bitcoin slides below $45,000 as Ethereum breaks under $1,400",
@@ -55,6 +55,26 @@
       "description": "Bitcoin has fallen below $45,000, and Ethereum has dropped under $1,400.The rout picked up speed starting December 3, 2026. The trigger was unusual: a warning from US government agencies, including the NSA and CISA, urging a faster shift to post-quantum cryptography.The agencies linked that urgency\u2026"
     },
     {
+      "headline": "ETH news: Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMWlacWpNd2lsb2tPTUtkTXA2WUFSUEdhT1UwaWVyUXRaM3ZrcWxkM3JlODdCbm1FLUxhTDZCam1MX2hNUWF3WTRpMkMwcTlpVDRfVnNjaVJDaTB5ck9yOVdiczVZODNMYUV4cDJOWnJ1Qllpa3YtRkQ5bHllQ0NIbnR3TFU4OE90ZF9vdXd4RlkzQUZiYmVxcU00TUY3YWE0MVdQQS10a1lKcFhSSVdWMG12aVhnUGt0?oc=5",
+      "pub_date": 1796397031.0,
+      "article_url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "BlackRock says blockchain adoption alone does not guarantee value for native crypto assets",
+      "source": "The Block",
+      "source_url": "https://www.theblock.co",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLW9kOWUxN1VzZ2JNWEktVU9nZk5KeXZkTlB3UE5LMnlqWTRueVZHaVNnZmpHSVZPRVZITnAxRUJmUG9PWWZ2UUdqTHI0SkdERzhRZkFYUEE3MVVJV0RnZDI3MlgyQnZIZXhqZGVoZTJkVTVqdkI5Wk1zbU1sN0RYLTBOUnV4MXZLYmdYNHRuT04xU0Vma3RKXzhNQ1ZabDJrdkEzMHo4RHBOYnBYSUVoTXN6SnhDbk1CNzNPTjNYdzNCdEo1TXBtd1d4alFUVHJ2aEtvREdfSkFWWjlPblNIQTR3?oc=5",
+      "pub_date": 1796311020.0,
+      "article_url": "https://www.theblock.co/news/ecosystems/2026-12-03-blackrock-says-blockchain-adoption-alone-does-not-guarantee-value-for-native-crypto-assets-449667",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2209746458-scaled.jpg",
+      "description": "BlackRock said expanding Ethereum's blob capacity can keep fees paid by Layer 2 networks to the mainnet low and limit additional ETH burning."
+    },
+    {
       "headline": "Ethereum Targets Jan. 26 for Glamsterdam Mainnet Upgrade",
       "source": "The Defiant",
       "source_url": "https://thedefiant.io",
@@ -65,36 +85,6 @@
       "description": null
     },
     {
-      "headline": "Where Will Ethereum Be in 3 Years?",
-      "source": "The Motley Fool",
-      "source_url": "https://www.fool.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbDMzYjNDa1dMUUN1SHExQThrRG43d0FYTlFmNnNCNWRHX25qUjBCM01jRmc0cGxmNS1BY1ZoR0laU3RRRDc1Z044SG8td1V1SFF3WThBVFNFLXRaYWRkRmhlcllWaUlXdi04blRHNzVSQUh5c1A0dWtSNEYwUGFPT0V3?oc=5",
-      "pub_date": 1796226301.0,
-      "article_url": "https://www.fool.com/investing/2026/12/02/where-will-ethereum-be-in-3-years/",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ff9f7a2c980b50173aece5edf3c8dcd00bf488619-1290x860.jpg&w=1200&op=resize",
-      "description": "Down 44% for the year, Ethereum continues to search for a catalyst to propel it higher."
-    },
-    {
-      "headline": "Why Are Bitcoin, Ethereum and XRP Prices Still Crashing Today?",
-      "source": "Coinpedia",
-      "source_url": "https://coinpedia.org",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOGY4dEhaczUyRkZJdmxVcWxvOUcwOUgyWkFqUEtDNnBvMzlWLUQ4TDBoZ0Q1LXNBM2VvcXBneXlRUnRRY1lLeGRzNkJYRXNBaTNWbTBJb2p2QW5DcXNIZ3ZiRTY2NmJ6dmtpRFV6T29tX1dPdW1QX243ZWI4RmR6OUR0NVBuRnpZVWV6Rlc2SWFmOTVN0gGaAUFVX3lxTFBtSmxHd0ViY2RQTnZ2R0hHWW9EZ1VsNF9CeExfbkpTazY5Tm9kOExaSlRjWkM4QkU5cFFxQWNoUkF4OE02WGVNMkNudnlTTGliVGxlQUJRVjA1b19XRF82TkxPcVFScHhHMkJIWWlMRUU2b3BpX2JwdUNTWHlYNlhEMk5pb0gwQWhyZktwODBob3NlalVxd3NZVGc?oc=5",
-      "pub_date": 1796323181.0,
-      "article_url": "https://coinpedia.org/news/why-are-bitcoin-ethereum-and-xrp-prices-still-crashing-today-2/",
-      "image": "https://image.coinpedia.org/wp-content/uploads/2026/09/10140127/Bitcoin-Ethereum-and-XRP-Price-Predictions-Today-Why-Is-Crypto-Falling.jpg",
-      "description": "Bitcoin crashed to $52,006.71, down 11.5% in 24 hours and 12.6% over the past week. XRP price fell 8.2% to $0.8407, BNB dropped 8.6% to $506.85 and"
-    },
-    {
-      "headline": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
-      "source": "Decrypt",
-      "source_url": "https://decrypt.co",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR014RFNzTVF4R0pESVhuYWphZkctTnRmbURKY0hBSU5OdGxEWG5zeFhtNUhmc0xjeUthTm9qRGJ4aV81V1lBeVpSWG9ia2MwbjBVYlJWNlpMcHZKaXRDUnFOQU9ocnlVdXF3cllER29kbklmQ2ZTQXhmbTlIejZDaXRycHZBQnNqWlFvRVdTbUdjY2pJMGdDYWludm5KUQ?oc=5",
-      "pub_date": 1796297300.0,
-      "article_url": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
-      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Ethereum-Vitalik-Buterin-decrypt-style-decrypt-source-01-gID_7.png",
-      "description": "The Ethereum co-founder said researchers should publish their findings openly, or at least say which algorithms are affected."
-    },
-    {
       "headline": "Tom Lee Sees Ethereum Opportunity in Musk's Encryption Warning - BitMine Immersion (NYSE:BMNR)",
       "source": "Benzinga",
       "source_url": "https://www.benzinga.com",
@@ -103,8 +93,18 @@
       "article_url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/63826686/tom-lee-ethereum-encryption",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Ethereum Falls 11% In Rout",
+      "source": "Investing.com",
+      "source_url": "https://www.investing.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY3JMWmRCLU9LdS1jZ2tHYkFzdGxrWmRZakowdWptUUt0a25zZzI0TnFJSDY0T2E2clM4QkJQWE12S0tvVWNGMUxham85VUpFTWh1emVvZ3NNaFVubUlOOXVYbnFwblRzcU9ack5DZUFXRlpKUlFHTE1wSlJPQkJJbkhTTGVlcjJuaHRjag?oc=5",
+      "pub_date": 1796430537.0,
+      "article_url": "https://www.investing.com/news/cryptocurrency-news/ethereum-falls-11-in-rout-5068257",
+      "image": null,
+      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-05T00:41:26.220075+00:00"
+  "fetched_at": "2026-12-05T08:50:03.873160+00:00"
 }
