@@ -15,6 +15,26 @@
       "description": null
     },
     {
+      "headline": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc19mTUlibmUwZ3h4ekxtT0ZqVkx3VnJwWk9ZU0xmVi1lTHhOd1lKX1hlNE9yUzVNZVhSZGpabXhvSGVRaWVTYVBycWxqVEdnUVIwZVk5R0VOYlB0b1NjaXVmWnJUenIwa2J0S2lqRzFaUVZicmpmM2pjd215djRVcmM1RnVJQ2d0Q1B4WHc4SGctT2JYa3BCRkhpcE1Ic0lnclR6TjM4ZFBCOUM0YkU5N1NJbFltQjZRNm1qaTBaZW1ZcHB6aUFoYQ?oc=5",
+      "pub_date": 1796394688.0,
+      "article_url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/465ad72d2f667966d580ad28102659782c16e45b0afe8b6c3fcc94fd5bb2b7cf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F3b370ea6-ba43-4a3c-97e5-4fad5cdd8a64",
+      "description": "Chip stocks tumbled along with the rest of the AI trade over worries about OpenAI's revenue."
+    },
+    {
+      "headline": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "source": "BBC",
+      "source_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6S0h5TkF2WHhrbUdzb0RrVFdpYm9MLXRDbWtIS1pzLVBkeThLV0NJRVU4UVVvVlIzVlRsTXROaU03STkyaUphZ000ODFmcWI4QkNVQkFKVXBYYkU?oc=5",
+      "pub_date": 1796418882.0,
+      "article_url": "https://www.bbc.com/news/articles/cqgm340l8x41o",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
+      "description": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
+    },
+    {
       "headline": "Opinion | The Real Way A.I. Is Going to Ruin Our Lives",
       "source": "The New York Times",
       "source_url": "https://www.nytimes.com",
@@ -25,52 +45,42 @@
       "description": null
     },
     {
-      "headline": "2027 Emmy Rule Changes: Guest Acting, Generative AI in Doc Submissions",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVUZMOWd0VUhYTDU3QWV4UmRzVjJLYUZ4T2o1d3pHVExGNjV5TkZiNG5HZHUwalNPRHBkM0lSeVAxTTFaWjJvbTFXb2M2V2lDeFJLRWxGaXRyZ21ma1daVk1UWVVfcDBCb0M5NmIwakhpX253U054TFRBQnNSOVBOWEduUzBlcXdLb1c1T3QzZkk1NzV0ekJqWktWMW9KSDg2U3ZmSlBZN2ppQjdWUndKZA?oc=5",
-      "pub_date": 1796404873.0,
-      "article_url": "https://www.hollywoodreporter.com/tv/tv-news/2027-emmy-rule-changes-guest-acting-generative-ai-docs-1236769551/",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2022/07/Emmy-Statues-Atmosphere-2-GettyImages-579387328-H-2022.jpg?w=1296&h=730&crop=1",
-      "description": "The TV Academy has also further unified the variety series category and adjusted the maximum number of entrants for reality programming categories."
+      "headline": "Meet the AI reporter behind the viral mustache",
+      "source": "NBC News",
+      "source_url": "https://www.nbcnews.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaHhRRTUtZjY4b1o4akdDRE4wbmNZMER0bXVPbE5oNHF5NWJOaDVYM2ZTMVdWUVlYWlh3cVB6ZEhJSEgzRl9ZQ1hnZ2NXTEpuQlZVdXB4Uy1oanY1QjQyVFFjQUZkcEtHRWpJY2UyZzh0VFdRQmY5RVppTHNFWFpWSEhJUlhodmVZSEd1N1RCd0NHV3pVRTJYekdxTzM?oc=5",
+      "pub_date": 1796429037.0,
+      "article_url": "https://www.nbcnews.com/video/shorts/meet-the-ai-reporter-behind-the-viral-mustache-274691141817",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/vert_thumb.00_00_03_25.Still002-t8jdjh.jpg",
+      "description": "NBC News\u2019 Jared Perlo joins \u201cHere\u2019s the Scoop\u201d to talk about social media\u2019s reaction of his mustache after he appeared behind Sen. Elizabeth Warren during a press gaggle."
     },
     {
-      "headline": "Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcTJ0OUN2YjJnUGplUXliUXc1R2UzejBwYXlGbzB5UXM2OW1YZlZmNVBYR3pxTmJVMS1HcERQYnctSkZlb09kTUwwS1lDeDVab2haS0lJLW9wdzg0bk9QaWlyeWc1TjBXSS1VY1JwOFJCRldrTS12MWVITHdoWVRmd2dUdkg4b1hFSzRVSXlsaWVrSGhicXIwb3JuU3F3TWZZNXZxbzNpVmxXbDdmU25TY1VQN1ptYUI5XzJ5Sm1BcFg?oc=5",
-      "pub_date": 1796403420.0,
-      "article_url": "https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai",
-      "image": "https://i.guim.co.uk/img/media/860c93dd8990b1664b009a85f905582f6a677106/126_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=b38fa895a8aa9d8329fba04883eec189",
-      "description": "Clear rules protect society from nuclear risks, bad medicine and dangerous airlines. That AI receives less oversight is a perilous absurdity, says Guardian columnist Jonathan Freedland"
+      "headline": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "source": "The Verge",
+      "source_url": "https://www.theverge.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlVOaEs5eTZITFBJRklqTmtYcW5kbWtHdFA1S3F1Y0U0Q3I2WjdyaVctQUhBbmVsdWp3U2R6ZE51bUx1VGhKbTJjN0lVcy1LUVVtb2FkZGRWZWI5SlJGZDdFUG1JUkFneXpGWVVZd3kzNDJlemg5aUlGYTNoV05LTFpUa2l1Q2laNnYxbW1FOVYxelVZNWRwQUdqRncxem0tYzlzejljRWlxaVI2YkVwVnRzdFY?oc=5",
+      "pub_date": 1796427155.0,
+      "article_url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,23.821989528796,100,52.356020942408",
+      "description": "It may even train AI on your video."
     },
     {
-      "headline": "Mike Rowe: America's AI boom may not have enough people to actually build it",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObER5QXBiVmpEenh4RXVNeHBSNTBsQWZPMkFMY1BWUUZpVnhsOWRlY2hyRGZ5TldKYzNuNWNCMmtuR1JOUWdCbVFhSDVTbWJZSHZLR2QwWWgtMTRXczhfcnpubnQteTRKa3NXb09GVjBQaUdRWDN6ZkgtRkNTWWVBRENLVUVqWkhITGFZUTYwT2FfVUwybUdncTF1VFF1emJ0Tlp1STI4RVFReG9Yem5lbDZrcWM4aVR1VXFxUWN3b1RtWExUUVJsWUJ1bw?oc=5",
-      "pub_date": 1796402685.0,
-      "article_url": "https://finance.yahoo.com/economy/article/mike-rowe-americas-ai-boom-may-not-have-enough-people-to-actually-build-it-164445194.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/b790432df5706a203e164c428a12d2bea7e03b653282136ec1c4cc1f9ecf3550/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Ff9357669-f9b6-47c8-bbe9-a63afae66e5f",
-      "description": "Mike Rowe with a blunt take on the state of the US labor market."
+      "headline": "DoorDash impacted by an AI cyberattack: What to know",
+      "source": "WAVY.com",
+      "source_url": "https://www.wavy.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVjlJNlhjbHAxUGJtYWlIU1J0d1dpa1RTVzVqcF9OdUszTjlOdUFNc0M0SXRBYjlaUjFiYlBXWUNjRzY4aFpFRHJrNUFqN2NIZ0wzZ1hqWmFvSW1rWW80MnZ4NWplZ1dUNmhmTm9NTl9oSzJXeHRFTW1aU2VuYWJlRG1Vc0tDME1Pak16LS0zalXSAZYBQVVfeXFMTkFXX1BxQ2EwNENKTkhVLURTem01SEZQc19heUNaMTdrOGllUUJWOExfbUtwNG9OOTJOQjVXSHNSajRyZ216RTNCbFJ0S3U1c2tuY0Q3N1ptT0NxRzRtWnZVTnhpdGZ4RmdtT0szUi1DNERzYkRjU2FHR2hyZElGY3E3elNSYVpCWF9JQjVmNnF0N3pRT0dB?oc=5",
+      "pub_date": 1796425665.0,
+      "article_url": "https://www.wavy.com/news/national/doordash-impacted-by-an-ai-cyberattack-what-to-know/",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "What has an AI company done now?! The quiz has the answer",
-      "source": "NPR",
-      "source_url": "https://www.npr.org",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTDU2WnludGE5bjAySlJGZVdud2ptQ3FVdnUzQkpTV2RNUThwM1RSajRIMjJhdmM2TUFzNTRSNzJ3V2REa1BNQmJQM1VUbGFsVTlvQnBsRXhsWlhLdC1janlQaEpGNVQweThXVjhaS2xuYXg0YUF1ZmVienMxOEJqUnp0OVRoWjRnYS1sRGY2OGV2dVpDLVJzQncyaUVoZi1IM3hYdEFSYkJ1QQ?oc=5",
-      "pub_date": 1796378400.0,
-      "article_url": "https://www.npr.org/2026/12/04/g-s1-156673/pedro-pascal-pantone-anthropic-baseball-caine-buffett-news-quiz",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5654x3180+0+1/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2e%2Fbe%2F00f048e14614ad76a62d6fc6be53%2Ftaylor-pedro-micheal.jpg",
-      "description": "Plus: deaths, airports, baseball and more!"
-    },
-    {
-      "headline": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5",
-      "pub_date": 1796397347.0,
-      "article_url": "https://www.reuters.com/legal/government/fear-ai-could-break-encryption-sends-investors-chasing-quantum-safe-assets-2026-12-04/",
+      "headline": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYk40TUFRb1lQNTF6LXJjalh5QU9ETmxsM082am92SkdXd2Fmcm1idWpVTlZnbHFMd1JHSW82UWtZeWVQTWxlSFVvZmFuc2duYTdnNkpZSUV6cVlKRV9nSno2ZlBsSXZLR0oxeGhDSG0yNmtUUnNBVnRrNHgxVGFqS2JNWmZLNXhoN3FsUWE3eWJFS2ppTVR4QXpBVTFHRndBM3NvOW9YeUhBS093?oc=5",
+      "pub_date": 1796428980.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
       "image": null,
       "description": null
     },
@@ -80,31 +90,21 @@
       "source_url": "https://www.bbc.com",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11cHUyTVNrUjJLQ1N2c241LXZIZmFMSDBnR0NQd1lhc2s0UXZkanJ5Y0gzR1BDNHYteGdxVl9SMEtpemN1MFY2UkFybVotbUdsS2dNY1h1Z2l0aXc?oc=5",
       "pub_date": 1796378972.0,
-      "article_url": "https://www.bbc.com/news/articles/cw5y12262y5no",
-      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg",
-      "description": "Some of the world's biggest tech firms have urged organisations to update their encryption systems."
-    },
-    {
-      "headline": "Crypto Industry Cybersecurity Challenges Put Pavan Agarwal\u2019s Case for AI Cyberdefense in Focus",
-      "source": "IndyStar",
-      "source_url": "https://www.indystar.com",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNNkF5S1NJdWp6ZElmNkw0U3VENlZCOUNIdm5WbDhkWExIaF9jSWtYZlpRaG5HRHoxWmxnQVhCRWoxRWJYUWdoS1JoNDhvWG1oZnJTRUl2ZFBoSHZfbkdHU2kzN3FyN1VCaXdRMmpvZEoyZ2NGMWRkRjNDdkdHQmtkOEtTbG40a0NLS25EYWI4UzItVFVYSWd4enFqOXBtWkR5TnBqU1lRZXFNUFZjVllvTmktcFVwYnJjMzdyX0YxZ05zN1pqNFg3UnFoWXAzZWdiMXFHOWJkWDEwc1dlS3RIUWZKSDJwUXF3TGRqOUwweC1tSHdjZFR4aEpRQTJ3Q2s3ckQwY09lVQ?oc=5",
-      "pub_date": 1796403960.0,
-      "article_url": "https://www.indystar.com/story/special/contributor-content/2026/12/04/crypto-industry-cybersecurity-challenges-put-pavan-agarwals-case-for-ai-cyberdefense-in-focus/93086750007/",
-      "image": "https://www.indystar.com/gcdn/authoring/authoring-images/2026/12/04/USAT/93086768007-image-2.png?crop=1919,1079,x0,y0&width=1919&height=1079&format=pjpg&auto=webp",
-      "description": "Two weeks earlier, Pavan Agarwal, creator of AngelAi and CEO of Sun West Mortgage Company, Inc. (NMLS 3277), had addressed the growing accessibility of cyberattack tools during a Newsmax appearance"
-    },
-    {
-      "headline": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pM1ZjU1A4NVU5ZTdzalVqMjREWFp3SGxIdktLZ3VLYjRrQWFjVjdZYnF2M2h5eHY3VnI5M3JYZ0xrcUwzRE5lQnpSV3NKbVhYSWVhY0ZXMnJfc0d5Q005QXpNMmE0SDZCYjgwV3g2a2R1TVR3aXpYazM5RGtBTVE?oc=5",
-      "pub_date": 1796300618.0,
-      "article_url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+      "article_url": null,
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMTTZweUVEMGVlUGdJd0JyRmxBbE01cF83VU55OGlwV0lxWkFwYWcxVFVuN0pCNFRXbVZrR3dGV1dROTQycmtoNHg3Nk4tUXpvOWN2VTRaTXJHY2ZPVHFiUHNMLWl2MFZEbTg5cUhLUmliSFZaSkVuNjVn0gF_QVVfeXFMTmtrSXhlMjAyODZQdzFvbHJuNXM4WjVaRU1Qb2ZfcUotN0ZoU1dWcWRLMzU3XzdQT2Ewc2YzS0drUnBlb3dQQ1VJMlJvb1NGczN3R0Z3OGNNU01TcXNRamFPWkZKLVNvVnowa3NOc05EM2dkZGJwVnBaUDZXczdGbw?oc=5",
+      "pub_date": 1796385869.0,
+      "article_url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108268515-1771860022960-gettyimages-2260000027-raa-trumpmem260208_npy20.jpeg?v=1771860130&w=1920&h=1080",
+      "description": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-04T17:45:17.088959+00:00"
+  "fetched_at": "2026-12-05T00:41:32.537135+00:00"
 }
