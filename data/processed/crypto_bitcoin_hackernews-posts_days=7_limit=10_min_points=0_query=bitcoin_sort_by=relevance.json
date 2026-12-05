@@ -9,8 +9,8 @@
       "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
       "hn_url": "https://news.ycombinator.com/item?id=50763308",
       "author": "futurecat",
-      "points": 212,
-      "num_comments": 51,
+      "points": 216,
+      "num_comments": 52,
       "created_at": "2026-12-04T16:47:29Z",
       "object_id": "50763308",
       "image": "https://harmonique.one/rails/active_storage/blobs/eyJfcmFpbHMiOnsiZGF0YSI6MTA2NiwicHVyIjoiYmxvYl9pZCJ9fQ==--04c87b09b51daf60f177de64172df83fe210f9a5/secp256k1-og.jpg",
@@ -121,8 +121,8 @@
       "url": "https://news.ycombinator.com/item?id=50773466",
       "hn_url": "https://news.ycombinator.com/item?id=50773466",
       "author": "AbstractH24",
-      "points": 8,
-      "num_comments": 11,
+      "points": 11,
+      "num_comments": 17,
       "created_at": "2026-12-05T13:44:51Z",
       "object_id": "50773466",
       "image": null,
@@ -131,21 +131,21 @@
       "site_name": null
     },
     {
-      "title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
-      "url": "https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609",
-      "hn_url": "https://news.ycombinator.com/item?id=50743906",
-      "author": "thiagomonteiro",
-      "points": 7,
-      "num_comments": 1,
-      "created_at": "2026-12-03T11:06:53Z",
-      "object_id": "50743906",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": "wsj.com"
+      "title": "No new Bitcoin puzzle cracked since July 2026",
+      "url": "https://btcpuzzle.info/puzzles",
+      "hn_url": "https://news.ycombinator.com/item?id=50774828",
+      "author": "jwpapi",
+      "points": 11,
+      "num_comments": 4,
+      "created_at": "2026-12-05T16:02:33Z",
+      "object_id": "50774828",
+      "image": "https://btcpuzzle.info/icons/og-image.png?v=y193VQrotaO8_8v_Er9CJt1aseaiaa-DGEe2hDDmqx0",
+      "description": "The list of all 160 Bitcoin puzzle wallets: addresses, rewards, found private keys and the puzzles the pool is scanning.",
+      "favicon": "https://btcpuzzle.info/icons/apple-touch-icon.png?v=vXuHRPKqbgheEytfVuoTsQ_X9e2Uu5Hu037VfCDaVRU",
+      "site_name": "BTC Puzzle"
     }
   ],
-  "total_hits": 29,
+  "total_hits": 33,
   "has_metadata": true,
-  "fetched_at": "2026-12-05T17:46:52.052829+00:00"
+  "fetched_at": "2026-12-05T23:52:20.320725+00:00"
 }
