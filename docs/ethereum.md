@@ -3,22 +3,22 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-05T00:41:42.837711+00:00'
+updated: '2026-12-05T08:50:07.878487+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
 - news
-- videos
 - social
 - cryptocurrency
+- videos
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Last Updated:** December 05, 2026 at 00:41 UTC  
+**Last Updated:** December 05, 2026 at 08:50 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -36,33 +36,33 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Price
 
-### $1,430.49
+### $1,397.66
 
 ---
 
 ## Ethereum Chart
 
-**24h:** -12.0%  
-**7d:** -14.9%  
-**30d:** -37.0%  
-**90d:** -43.4%  
-**1y:** -53.6%  
+**24h:** -8.8%  
+**7d:** -14.8%  
+**30d:** -36.9%  
+**90d:** -43.3%  
+**1y:** -53.5%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $172.60B
+**Market Cap:** $172.49B
 Rank #2
 
-**Circulating Supply:** 122,276,674 ETH
+**Circulating Supply:** 122,277,560 ETH
 No max supply
 
 **All-Time High:** $4,946.05
 -71.5%
 
 **All-Time Low:** $0.43
-+325707.9%
++325664.1%
 
 ---
 
@@ -72,7 +72,7 @@ No max supply
 
 Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP Bookmarking this link will always bring you to the current daily: https://old.reddit.com/r/ethereum/about/sticky/?num=2 Please use this thread to discuss Ethereum topics, news, events, and even price! Price discussion posted elsewhere in the subreddit will continue to be removed. As always, be constructive. - Subreddit Rules Want to stake? Learn more at r/ethstaker Community Links Ethereum Jobs, Twitter EVMavericks YouTube, Discord, Doots Podcast Calendar: https://dailydoots.com/events/
 
-18d ago
+19d ago
 
 ---
 
@@ -88,7 +88,7 @@ Does anybody know of any good decentralized email services?
 
 Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP Bookmarking this link will always bring you to the current daily: https://old.reddit.com/r/ethereum/about/sticky/?num=2 Please use this thread to discuss Ethereum topics, news, events, and even price! Price discussion posted elsewhere in the subreddit will continue to be removed. As always, be constructive. - Subreddit Rules Want to stake? Learn more at r/ethstaker Community Links Ethereum Jobs, Twitter EVMavericks YouTube, Discord, Doots Podcast Calendar: https://dailydoots.com/events/
 
-19d ago
+20d ago
 
 ---
 
@@ -104,7 +104,7 @@ Ethereum's Lean Ethereum and post-quantum roadmap targeting 2029 has a clear tec
 
 Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP Bookmarking this link will always bring you to the current daily: https://old.reddit.com/r/ethereum/about/sticky/?num=2 Please use this thread to discuss Ethereum topics, news, events, and even price! Price discussion posted elsewhere in the subreddit will continue to be removed. As always, be constructive. - Subreddit Rules Want to stake? Learn more at r/ethstaker Community Links Ethereum Jobs, Twitter EVMavericks YouTube, Discord, Doots Podcast Calendar: https://dailydoots.com/events/
 
-20d ago
+21d ago
 
 ---
 
@@ -112,7 +112,7 @@ Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP 
 
 Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP Bookmarking this link will always bring you to the current daily: https://old.reddit.com/r/ethereum/about/sticky/?num=2 Please use this thread to discuss Ethereum topics, news, events, and even price! Price discussion posted elsewhere in the subreddit will continue to be removed. As always, be constructive. - Subreddit Rules Want to stake? Learn more at r/ethstaker Community Links Ethereum Jobs, Twitter EVMavericks YouTube, Discord, Doots Podcast Calendar: https://dailydoots.com/events/
 
-21d ago
+22d ago
 
 ---
 
@@ -136,7 +136,7 @@ Hi all, I’ve been using Ledger for years but lately I’ve started rethinking 
 
 Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP Bookmarking this link will always bring you to the current daily: https://old.reddit.com/r/ethereum/about/sticky/?num=2 Please use this thread to discuss Ethereum topics, news, events, and even price! Price discussion posted elsewhere in the subreddit will continue to be removed. As always, be constructive. - Subreddit Rules Want to stake? Learn more at r/ethstaker Community Links Ethereum Jobs, Twitter EVMavericks YouTube, Discord, Doots Podcast Calendar: https://dailydoots.com/events/
 
-22d ago
+23d ago
 
 ---
 
@@ -152,31 +152,33 @@ Why Ethereum should become post-quantum and post-AI in 2027, and what that means
 
 ## Google News: "ethereum"
 
+**[Can Ethereum Reach $22,000 if Bitcoin Falls Short of Tom Lee’s Forecast?](https://247wallst.com/investing/cryptocurrency/2026/12/04/can-ethereum-reach-22000-if-bitcoin-falls-short-of-tom-lees-forecast/)**
+
+Tom Lee's $22,000 Ethereum target assumes Bitcoin at $250,000. Here is the ETH/BTC ratio Ethereum would need if Bitcoin stops short.
+
+24/7 Wall St. • 10h ago
+
+---
+
+**[How Far Are Bitcoin, XRP, Ethereum and Solana From Being Quantum-Ready by 2028?](https://finance.yahoo.com/markets/crypto/articles/far-bitcoin-xrp-ethereum-solana-195733844.html)**
+
+The NSA says the clock is ticking, and four major blockchains have set very different quantum deadlines. Only some of them can protect holders' coins in time, and one faces a hurdle no company can fix.
+
+Yahoo Finance • 12h ago
+
+---
+
 **[Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning](https://www.barrons.com/articles/bitcoin-crash-xrp-ethereum-price-mstr-stock-02ebe520)**
 
 Barron's • 1d ago
 
 ---
 
-**[ETH news: Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade](https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade)**
+**[What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash?](https://coinpedia.org/news/whats-next-for-bitcoin-ethereum-and-xrp-prices-after-the-massive-crash/)**
 
-CoinDesk • 9h ago
+Bitcoin's slide turned into a Friday evening flash crash, dragging the price toward $44,000 as thin weekend trading sped up the fall. Ethereum is clinging
 
----
-
-**[What Could $1,000 Each in XRP, Ethereum and Solana Be Worth by 2031?](https://finance.yahoo.com/markets/crypto/articles/could-1-000-xrp-ethereum-184325208.html)**
-
-XRP, Ethereum and Solana have each lost more than half their value in a year, and one of them faces a checkpoint it already sits below. Which $1,000 bet could actually claw back the most by 2031?
-
-Yahoo Finance • 1d ago
-
----
-
-**[‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum](https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629)**
-
-EthLabs researchers said Ethereum has been preparing for post-quantum readiness for years and described the current period as its moment.
-
-The Block • 8h ago
+Coinpedia • 7h ago
 
 ---
 
@@ -184,7 +186,21 @@ The Block • 8h ago
 
 Bitcoin has fallen below $45,000, and Ethereum has dropped under $1,400.The rout picked up speed starting December 3, 2026. The trigger was unusual: a warning from US government agencies, including the NSA and CISA, urging a faster shift to post-quantum cryptography.The agencies linked that urgency…
 
-TradingView • 1h ago
+TradingView • 9h ago
+
+---
+
+**[ETH news: Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade](https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade)**
+
+CoinDesk • 17h ago
+
+---
+
+**[BlackRock says blockchain adoption alone does not guarantee value for native crypto assets](https://www.theblock.co/news/ecosystems/2026-12-03-blackrock-says-blockchain-adoption-alone-does-not-guarantee-value-for-native-crypto-assets-449667)**
+
+BlackRock said expanding Ethereum's blob capacity can keep fees paid by Layer 2 networks to the mainnet low and limit additional ETH burning.
+
+The Block • 1d ago
 
 ---
 
@@ -194,33 +210,15 @@ The Defiant • 1d ago
 
 ---
 
-**[Where Will Ethereum Be in 3 Years?](https://www.fool.com/investing/2026/12/02/where-will-ethereum-be-in-3-years/)**
-
-Down 44% for the year, Ethereum continues to search for a catalyst to propel it higher.
-
-The Motley Fool • 2d ago
-
----
-
-**[Why Are Bitcoin, Ethereum and XRP Prices Still Crashing Today?](https://coinpedia.org/news/why-are-bitcoin-ethereum-and-xrp-prices-still-crashing-today-2/)**
-
-Bitcoin crashed to $52,006.71, down 11.5% in 24 hours and 12.6% over the past week. XRP price fell 8.2% to $0.8407, BNB dropped 8.6% to $506.85 and
-
-Coinpedia • 1d ago
-
----
-
-**[Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography](https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography)**
-
-The Ethereum co-founder said researchers should publish their findings openly, or at least say which algorithms are affected.
-
-Decrypt • 1d ago
-
----
-
 **[Tom Lee Sees Ethereum Opportunity in Musk's Encryption Warning - BitMine Immersion (NYSE:BMNR)](https://www.benzinga.com/crypto/cryptocurrency/26/12/63826686/tom-lee-ethereum-encryption)**
 
 Benzinga • 1d ago
+
+---
+
+**[Ethereum Falls 11% In Rout](https://www.investing.com/news/cryptocurrency-news/ethereum-falls-11-in-rout-5068257)**
+
+Investing.com • 8h ago
 
 ---
 
@@ -228,13 +226,13 @@ Benzinga • 1d ago
 
 ## YouTube Videos: "ethereum"
 
-**[Ethereum: We Rarely See This](https://www.youtube.com/watch?v=1brETyk9-gc)**
+**[Cathie Wood Just Said The UNTHINKABLE About Bitcoin &amp; Ethereum! [2026 New Prediction]](https://www.youtube.com/watch?v=KOtNbAyoxwU)**
 
-Bitcoin is crashing again, but Ethereum has barely moved since yesterday. ETH/BTC turned exactly at our support zone and has ...
+My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
 
-📺 More Crypto Online
+📺 Crypto Nutshell
 
-👁️ 3K • 👍 141 • 💬 18 • ⏱️ 7:21 • 3h ago
+👁️ 2K • 👍 58 • 💬 11 • ⏱️ 27:09 • 4h ago
 
 ---
 
@@ -244,47 +242,27 @@ Bitcoin, Ethereum and the rest of crypto are dying. What happened? Is it a real 
 
 📺 Thomas Kralow
 
-👁️ 12K • 👍 1K • 💬 29 • ⏱️ 6:06 • 10h ago
+👁️ 21K • 👍 2K • 💬 34 • ⏱️ 6:06 • 18h ago
 
 ---
 
-**[🔥 Ethereum Is Ready For This - ETH Crypto Analysis](https://www.youtube.com/watch?v=lFgtS8gUD5A)**
+**[Ethereum: We Rarely See This](https://www.youtube.com/watch?v=1brETyk9-gc)**
 
-Try Premium for 7 days: https://the-bitcoin-strategy.com/r/dr8MYHuE My Chart Software: ...
+Bitcoin is crashing again, but Ethereum has barely moved since yesterday. ETH/BTC turned exactly at our support zone and has ...
 
-📺 Bitcoin Strategy
+📺 More Crypto Online
 
-👁️ 2K • 👍 47 • 💬 5 • ⏱️ 8:03 • 14h ago
-
----
-
-**[BlackRock Report On Ripple XRP, Stellar XLM, Solana Sol, Ethereum ETH, HYPE And More....!!!!!](https://www.youtube.com/watch?v=18C5KobngGs)**
-
-Welcome back ladies and gentlemen for another epic ripple XRP, Solana SOL, Stellar lumen XLM, Ethereum ETH, Hyperliquid ...
-
-📺 AllinCrypto
-
-👁️ 10K • 👍 435 • 💬 60 • ⏱️ 10:54 • 6h ago
+👁️ 8K • 👍 179 • 💬 27 • ⏱️ 7:21 • 11h ago
 
 ---
 
-**[Tom Lee :&quot;A TSUNAMI Is Coming For Bitcoin &amp; Ethereum” | 2026 Crypto Prediction](https://www.youtube.com/watch?v=Em6Ze-O83Mo)**
+**[Who You Actually Support When You Hold Bitcoin Ethereum and Cardano](https://www.youtube.com/watch?v=GE1eM_CxOhs)**
 
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
+Who You Actually Support When You Hold Bitcoin Ethereum and Cardano #jerrybanfield #bitcoin #ethereum ...
 
-📺 Crypto Nutshell
+📺 Jerry Banfield Money
 
-👁️ 7K • 👍 106 • 💬 30 • ⏱️ 28:07 • 20h ago
-
----
-
-**[Joseph Chalom: Ethereum Is Becoming The Trust Layer Quantum Can&#39;t Replace (Digital Trust)](https://www.youtube.com/watch?v=Lonej7-7g7U)**
-
-Joseph Chalom says he is bullish on Ethereum right now and that the best is still in front of us. In this excerpt from his full ...
-
-📺 The Rollup
-
-👁️ 22K • 👍 200 • 💬 25 • ⏱️ 10:56 • 1d ago
+👁️ 229 • 👍 2 • ⏱️ 0:48 • 1h ago
 
 ---
 
@@ -294,27 +272,27 @@ Coin Bureau Telegram https://t.me/+VIoklpxjMsBhNWFh Get The Hottest Crypto Deals
 
 📺 Coin Bureau
 
-👁️ 42K • 👍 577 • 💬 40 • ⏱️ 24:52 • 1d ago
+👁️ 44K • 👍 589 • 💬 40 • ⏱️ 24:52 • 1d ago
 
 ---
 
-**[Ethereum vs A.I. Panic🔥William Mougayar INTERVIEW](https://www.youtube.com/watch?v=I9Yz2OJNJJM)**
+**[🔥 Ethereum Is Ready For This - ETH Crypto Analysis](https://www.youtube.com/watch?v=lFgtS8gUD5A)**
 
-The NSA is warning that AI companies have made private discoveries affecting today's encryption, and big tech is urging ...
+Try Premium for 7 days: https://the-bitcoin-strategy.com/r/dr8MYHuE My Chart Software: ...
 
-📺 Paul Barron Network
+📺 Bitcoin Strategy
 
-👁️ 33K • 👍 780 • 💬 43 • ⏱️ 35:57 • 1d ago
+👁️ 4K • 👍 49 • 💬 6 • ⏱️ 8:03 • 22h ago
 
 ---
 
-**[BITCOIN CRASH GETTING WORSE ($47K COMING SOON)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=8z_z-cSTWI8)**
+**[Tom Lee :&quot;A TSUNAMI Is Coming For Bitcoin &amp; Ethereum” | 2026 Crypto Prediction](https://www.youtube.com/watch?v=Em6Ze-O83Mo)**
 
-BITCOIN CRASH GETTING WORSE ($47K COMING SOON)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
 
-📺 Crypto World
+📺 Crypto Nutshell
 
-👁️ 17K • 👍 308 • 💬 113 • ⏱️ 25:10 • 13h ago
+👁️ 10K • 👍 114 • 💬 37 • ⏱️ 28:07 • 1d ago
 
 ---
 
@@ -324,7 +302,27 @@ On December 3 a quantum scare hit crypto. Bitcoin fell about 9 %, while Ethereum
 
 📺 Bitcoin Strategy
 
-👁️ 200 • 👍 5 • 💬 1 • ⏱️ 0:59 • 12h ago
+👁️ 364 • 👍 5 • 💬 1 • ⏱️ 0:59 • 20h ago
+
+---
+
+**[Ethereum vs A.I. Panic🔥William Mougayar INTERVIEW](https://www.youtube.com/watch?v=I9Yz2OJNJJM)**
+
+The NSA is warning that AI companies have made private discoveries affecting today's encryption, and big tech is urging ...
+
+📺 Paul Barron Network
+
+👁️ 34K • 👍 788 • 💬 43 • ⏱️ 35:57 • 1d ago
+
+---
+
+**[Crypto Market Crash or Correction | BTC &amp; ETH Price Prediction Today | क्या होगा आगे?](https://www.youtube.com/watch?v=pI8LllYEgSc)**
+
+BTC & ETH Price Prediction Today | Will Crypto Market Go Up or Down? | Hindi Analysis Premium on Telegram ...
+
+📺 Profit First
+
+👁️ 2K • 👍 104 • ⏱️ 7:46 • 5h ago
 
 ---
 

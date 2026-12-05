@@ -5,106 +5,106 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
-      "source": "WSJ",
-      "source_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5",
-      "pub_date": 1796349480.0,
-      "article_url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc19mTUlibmUwZ3h4ekxtT0ZqVkx3VnJwWk9ZU0xmVi1lTHhOd1lKX1hlNE9yUzVNZVhSZGpabXhvSGVRaWVTYVBycWxqVEdnUVIwZVk5R0VOYlB0b1NjaXVmWnJUenIwa2J0S2lqRzFaUVZicmpmM2pjd215djRVcmM1RnVJQ2d0Q1B4WHc4SGctT2JYa3BCRkhpcE1Ic0lnclR6TjM4ZFBCOUM0YkU5N1NJbFltQjZRNm1qaTBaZW1ZcHB6aUFoYQ?oc=5",
-      "pub_date": 1796394688.0,
-      "article_url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/465ad72d2f667966d580ad28102659782c16e45b0afe8b6c3fcc94fd5bb2b7cf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F3b370ea6-ba43-4a3c-97e5-4fad5cdd8a64",
-      "description": "Chip stocks tumbled along with the rest of the AI trade over worries about OpenAI's revenue."
-    },
-    {
-      "headline": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "headline": "Anthropic investor calls for global AI regulations or risk extinction",
       "source": "BBC",
       "source_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6S0h5TkF2WHhrbUdzb0RrVFdpYm9MLXRDbWtIS1pzLVBkeThLV0NJRVU4UVVvVlIzVlRsTXROaU03STkyaUphZ000ODFmcWI4QkNVQkFKVXBYYkU?oc=5",
-      "pub_date": 1796418882.0,
-      "article_url": "https://www.bbc.com/news/articles/cqgm340l8x41o",
-      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
-      "description": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqVmxRbUxBWVBWRFRDbnNIV3hlSUNVOXpIVDAwcFdEVkg5aUZUbWlhSzE0OVpTc0ZzRjl5ZkZEX1lTaUVuOWROWkFqTjVDMTM5RkRHbHo4cHlvZWs?oc=5",
+      "pub_date": 1796450477.0,
+      "article_url": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
+      "description": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
     },
     {
-      "headline": "Opinion | The Real Way A.I. Is Going to Ruin Our Lives",
+      "headline": "First-ever fully AI movie hits theaters as Hollywood grapples with the technology's growing use",
+      "source": "CBS News",
+      "source_url": "https://www.cbsnews.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOFlTVDhxSHJHLTRKX20xWmZxMFRQRm1VMG9oQ1RQS1A5OVplWVJTMGlheGd4aXZHcWNFMkMwN05rajN5QzhRcmdwRlJDTFZnSzRrZUNJekd5b1J4Qk1tN3lqT0VXUm00UWE2QTlzcjNrWjR4N19lX2lQaEhBSlBpbmRGT3NJaDQ?oc=5",
+      "pub_date": 1796436306.0,
+      "article_url": "https://www.cbsnews.com/news/gods-dont-give-gifts-first-fully-ai-movie-theaters/",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/05/dbcf95b6-ced7-4276-ac11-431a9658978f/thumbnail/1200x630/849c569e34624262e2fd5bfa7573659d/1796436018209.png",
+      "description": "Every image in \"Gods Don't Give Gifts,\" a dark, dystopian science fiction film directed by Zack London, was created with generative artificial intelligence."
+    },
+    {
+      "headline": "AI Val Kilmer: Filmmakers Release Clip Of Cloned Actor In Movie \u2018As Deep As The Grave\u2019",
+      "source": "Deadline",
+      "source_url": "https://deadline.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM1RBSXQ5NzJsY0RWLVNtV0prVlExQkhyRXRQbkUxd2poOFZUM2VSTnFEQXFsUVM1ZXNZeTBtUEpDNzlzWFp4eHZfemlkLXFGX2hVdVFFQUxTeC0wTzNicE93bzR3RVI0UWNSTmk1aHFhREJQSGh6dFpqNnYxRDZLWWttdmcwWUFObU9iLU9EUm96cUl4bzY1MXRUX0VBRkto?oc=5",
+      "pub_date": 1796299740.0,
+      "article_url": "https://deadline.com/2026/12/ai-val-kilmer-filmmakers-release-clip-as-deep-as-the-grave-1237239398/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-11.35.00.png?w=1024",
+      "description": "An AI-generated Val Kilmer is here. Filmmakers have released a clip of 'As Deep As The Grave,' starring a clone of the 'Top Gun' actor."
+    },
+    {
+      "headline": "First fully AI-generated feature film hits theaters",
+      "source": "10TV",
+      "source_url": "https://www.10tv.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdng5WDRUYkZTTklmNlZYX0xnRmZ6dkhmSk9Ya1FIZnFDRE1JX0tfSmZjZC1tcVpLSXpqdVA5RDROT3lVdkNKSEwtaVNFZUlUYU5TMWpnZ1ZpUTNCY2NrRERjMXlCTU56TDB0aUFuS3Vodlp2UjR6M0o0ZUNmWHhqcERzSU9KTU4weHBxUHUxMXFGYU9qWUZRSzhQaTZPM1RUclIzYlIwUEc1VjhsbzFYVkw5bjJqc1B1UEQzQWF3dkJCSmROblZF?oc=5",
+      "pub_date": 1796449500.0,
+      "article_url": "https://www.10tv.com/article/news/nation-world/first-ai-generated-feature-film-theaters/507-6b3a57c8-e1c8-4b1c-9a2f-376103a69043",
+      "image": "https://media.tegna-media.com/assets/CCT/images/b9e75d84-34cb-4c2c-ab18-c31896dc06c5/20261205T052432/b9e75d84-34cb-4c2c-ab18-c31896dc06c5_1920x1080.jpg",
+      "description": "\"Gods Don't Give Gifts,\" the first fully AI-generated movie, hit theaters Friday in Los Angeles, and the creators plan a wider theatrical release in January. (Photo: Adobe Stock)"
+    },
+    {
+      "headline": "Dating Apps Don't Want Your AI Wingman Sliding Into a Stranger's DMs",
+      "source": "Business Insider",
+      "source_url": "https://www.businessinsider.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMWJ4eHM5RUd0bXJPSno3MHhOaktrMDRrNDVDRHNKYkZLRDNoZzhkVk1KbVFqNTJJQkV5QjhFdGxNQjNYQlo2cW9RVXNsejNWYXdtdjJtcGMxWUpPSWJLRUY0SlRCbUIwUTNXSUFKNC1xYXJ3VVpVN0pqMFo1S2xIcno5NFI3czU1UHY2MktiRFNVWGs?oc=5",
+      "pub_date": 1796459820.0,
+      "article_url": "https://www.businessinsider.com/dating-apps-dont-want-ai-wingman-sliding-into-dms-2026-12",
+      "image": "https://i.insider.com/6b0edd620b69407d788a8349?width=1200&format=jpeg",
+      "description": "Dating apps are blocking external AI wingmen from messaging users, but they're building their own in-house AI matchmakers and chat tools."
+    },
+    {
+      "headline": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
       "source": "The New York Times",
       "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYjdHbVhEUGsyd3g1c1RLQjdxOWJjckJSZG9INExJaEpROXp5aVkzd2JGWkVVeTdEQm11MGh4MXgwemJDR3A1NGctWGk1LUliTG5jV3FwUjRCLVUtQWtNTTZIdDZKYXI0RlJJYWlmbC1WSkRTTzZIR2UyY0FuUVo4a1duUGQwZFQwb0pLS0pxZlgtTG95azdSbXp3?oc=5",
-      "pub_date": 1796378513.0,
-      "article_url": "https://www.nytimes.com/2026/12/04/opinion/technology/ai-scams-cyberattacks-destroy-trust.html",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYVhFc3pYa2VIbFBTbEZDcm14dzBjZC1haDBGMGZpLWZnWkN3dFBDc21Vb1p4aEJnUlZ2T19LUnVXd2JCVm92N1FIdFFGMS10S1RkVmxzdHZycHNSY1VqdDVwT1l4T2V3SXpLa1RuZWJaOU9ZRm5aaUxmNjRVaG1aZzdHTWU?oc=5",
+      "pub_date": 1796415745.0,
+      "article_url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
       "image": null,
       "description": null
     },
     {
-      "headline": "Meet the AI reporter behind the viral mustache",
-      "source": "NBC News",
-      "source_url": "https://www.nbcnews.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaHhRRTUtZjY4b1o4akdDRE4wbmNZMER0bXVPbE5oNHF5NWJOaDVYM2ZTMVdWUVlYWlh3cVB6ZEhJSEgzRl9ZQ1hnZ2NXTEpuQlZVdXB4Uy1oanY1QjQyVFFjQUZkcEtHRWpJY2UyZzh0VFdRQmY5RVppTHNFWFpWSEhJUlhodmVZSEd1N1RCd0NHV3pVRTJYekdxTzM?oc=5",
-      "pub_date": 1796429037.0,
-      "article_url": "https://www.nbcnews.com/video/shorts/meet-the-ai-reporter-behind-the-viral-mustache-274691141817",
-      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/vert_thumb.00_00_03_25.Still002-t8jdjh.jpg",
-      "description": "NBC News\u2019 Jared Perlo joins \u201cHere\u2019s the Scoop\u201d to talk about social media\u2019s reaction of his mustache after he appeared behind Sen. Elizabeth Warren during a press gaggle."
-    },
-    {
-      "headline": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlVOaEs5eTZITFBJRklqTmtYcW5kbWtHdFA1S3F1Y0U0Q3I2WjdyaVctQUhBbmVsdWp3U2R6ZE51bUx1VGhKbTJjN0lVcy1LUVVtb2FkZGRWZWI5SlJGZDdFUG1JUkFneXpGWVVZd3kzNDJlemg5aUlGYTNoV05LTFpUa2l1Q2laNnYxbW1FOVYxelVZNWRwQUdqRncxem0tYzlzejljRWlxaVI2YkVwVnRzdFY?oc=5",
-      "pub_date": 1796427155.0,
-      "article_url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,23.821989528796,100,52.356020942408",
-      "description": "It may even train AI on your video."
-    },
-    {
-      "headline": "DoorDash impacted by an AI cyberattack: What to know",
-      "source": "WAVY.com",
-      "source_url": "https://www.wavy.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVjlJNlhjbHAxUGJtYWlIU1J0d1dpa1RTVzVqcF9OdUszTjlOdUFNc0M0SXRBYjlaUjFiYlBXWUNjRzY4aFpFRHJrNUFqN2NIZ0wzZ1hqWmFvSW1rWW80MnZ4NWplZ1dUNmhmTm9NTl9oSzJXeHRFTW1aU2VuYWJlRG1Vc0tDME1Pak16LS0zalXSAZYBQVVfeXFMTkFXX1BxQ2EwNENKTkhVLURTem01SEZQc19heUNaMTdrOGllUUJWOExfbUtwNG9OOTJOQjVXSHNSajRyZ216RTNCbFJ0S3U1c2tuY0Q3N1ptT0NxRzRtWnZVTnhpdGZ4RmdtT0szUi1DNERzYkRjU2FHR2hyZElGY3E3elNSYVpCWF9JQjVmNnF0N3pRT0dB?oc=5",
-      "pub_date": 1796425665.0,
-      "article_url": "https://www.wavy.com/news/national/doordash-impacted-by-an-ai-cyberattack-what-to-know/",
+      "headline": "China-linked hackers used AI to breach US agencies, NYT reports",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
+      "pub_date": 1796432813.0,
+      "article_url": "https://www.reuters.com/legal/litigation/anthropic-openai-systems-vulnerable-chinese-state-hackers-ft-reports-2026-12-04/",
       "image": null,
       "description": null
     },
     {
-      "headline": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYk40TUFRb1lQNTF6LXJjalh5QU9ETmxsM082am92SkdXd2Fmcm1idWpVTlZnbHFMd1JHSW82UWtZeWVQTWxlSFVvZmFuc2duYTdnNkpZSUV6cVlKRV9nSno2ZlBsSXZLR0oxeGhDSG0yNmtUUnNBVnRrNHgxVGFqS2JNWmZLNXhoN3FsUWE3eWJFS2ppTVR4QXpBVTFHRndBM3NvOW9YeUhBS093?oc=5",
-      "pub_date": 1796428980.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
-      "image": null,
-      "description": null
+      "headline": "You Know the Fearsome AI Hacker That\u2019s Terrorizing the World Right Now? Researchers Told It to Hack Itself and the Funniest Possible Thing Happened",
+      "source": "Futurism",
+      "source_url": "https://futurism.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbW1uUURmUDJ1UlpSZE1fa0N3QjZSdlFPc0tRTTR4T3M5SXJZa002MTZYZGdIblNnRWNVa3c2d0owaXJ1QkxrODdZOGZNd2lyNEthbWJoMURWaUtvWXhQanVNajZabzJBMzJBbzVMMWZWUnZKQmo4VExmcUFUZU9LSy1n?oc=5",
+      "pub_date": 1796413084.0,
+      "article_url": "https://futurism.com/artificial-intelligence/artex-hacking-ai-attacks-itself",
+      "image": "https://futurism.com/wp-content/uploads/2026/12/fearsome-ai-hacker-hack-itself.jpg?w=1200",
+      "description": "A team of researchers found that they could easily trick the powerful agentic AI hacking tool Artex into hacking itself."
     },
     {
-      "headline": "Bitcoin hits two-year low over AI encryption fears",
-      "source": "BBC",
-      "source_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11cHUyTVNrUjJLQ1N2c241LXZIZmFMSDBnR0NQd1lhc2s0UXZkanJ5Y0gzR1BDNHYteGdxVl9SMEtpemN1MFY2UkFybVotbUdsS2dNY1h1Z2l0aXc?oc=5",
-      "pub_date": 1796378972.0,
-      "article_url": null,
-      "image": null,
-      "description": null
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMnE4UkVNYnJUb2NiT1c1VnI3NGduVk9QeHk1U2RlempuYzhlMFNCOWJqOEhKeGFObmNHSEdLTHdqN1gzZENmZzB2QXVFRzBaVC1YVWR0Z1EtOHMyR0JsaURvWTlCYWRVRVpkNXU1dkZaTTRfbzVObzlzcFhKZF9qRWpETHpYWHVRRFRMajdGNUlpd0ZIR2hNSkRwNWZaQl9VRW1lLVE3eXE4S0wzakQtYlU5Tm1UaWtjVnpBRQ?oc=5",
+      "pub_date": 1796393183.0,
+      "article_url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/dca50f534fdb400f2684bd24fb04682a5d543b4e8d030bbe256fe004ad50af49/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2Fce6abe1f-80c7-499d-aa85-c5da3234376e",
+      "description": "Fears over artificial intelligence flared following an OpenAI (OPAI.PVT) report, while investors assessed a surprising decline in November jobs."
     },
     {
-      "headline": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMTTZweUVEMGVlUGdJd0JyRmxBbE01cF83VU55OGlwV0lxWkFwYWcxVFVuN0pCNFRXbVZrR3dGV1dROTQycmtoNHg3Nk4tUXpvOWN2VTRaTXJHY2ZPVHFiUHNMLWl2MFZEbTg5cUhLUmliSFZaSkVuNjVn0gF_QVVfeXFMTmtrSXhlMjAyODZQdzFvbHJuNXM4WjVaRU1Qb2ZfcUotN0ZoU1dWcWRLMzU3XzdQT2Ewc2YzS0drUnBlb3dQQ1VJMlJvb1NGczN3R0Z3OGNNU01TcXNRamFPWkZKLVNvVnowa3NOc05EM2dkZGJwVnBaUDZXczdGbw?oc=5",
-      "pub_date": 1796385869.0,
-      "article_url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108268515-1771860022960-gettyimages-2260000027-raa-trumpmem260208_npy20.jpeg?v=1771860130&w=1920&h=1080",
-      "description": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses."
+      "headline": "OpenAI solved a huge problem in computer science and didn\u2019t even notice",
+      "source": "New Scientist",
+      "source_url": "https://www.newscientist.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNVdnOE9xbWctUXgtU09sckVvVGtOa1RaMk5BN2J2aXFVWlRMY0xiYVJDN2pDNENlYUFLd1RFODJReW9laXI0bDJhMWFVbVlRV3k1LWdmQ1o1MjdBY3VsMTNJbVFLbXVRdFJaeE9tZjdzV3BsSGZVa2o2dkRhRjZvUXgydVZvY0dJLWpBU0pjbERqb3I0M1V4WmZVcVN1RTQyRk01NTVlcG16TW5FZFZEUHFwYkFmV1E?oc=5",
+      "pub_date": 1796412592.0,
+      "article_url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322939128.jpg",
+      "description": "An AI-generated mathematics paper published by OpenAI last week turns out to contain a solution to a much more difficult problem. The discovery suggests that nobody within OpenAI knew or noticed what the model had achieved"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-05T00:41:32.537135+00:00"
+  "fetched_at": "2026-12-05T08:50:06.085412+00:00"
 }

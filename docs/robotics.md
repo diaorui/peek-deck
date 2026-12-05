@@ -3,21 +3,21 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-05T00:41:42.839902+00:00'
+updated: '2026-12-05T08:50:07.880431+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
 - news
-- videos
 - social
+- videos
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Last Updated:** December 05, 2026 at 00:41 UTC  
+**Last Updated:** December 05, 2026 at 08:50 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -44,7 +44,7 @@ Hey everyone! I’ve been exploring robot learning, world models, and physical A
 
 We're now testing Asimov 1 outdoors, starting with the new walking gait. We're writing a paper on it and plan to open-source it.
 
-19d ago
+20d ago
 
 ---
 
@@ -68,7 +68,7 @@ Next robot will be a rover with the turret on top of it. Since it’s fixed the 
 
 Hello, I want to participate in th genius robotics olympiad. The allowed kits are REV, TETRIX, VEX-EXP, VEX-V5, VEX-Pro, goBilda, other comparable robotics kits, or student-developed robots using similar motor power and operating at 12 V or less. The issue is that I don't have access to any of those. The best motors and hubs I can use are mbot and Lego mindstorm, which are both pretty weak. Are there any cheap motors and a hub? They must be controlled remotely.
 
-19d ago
+20d ago
 
 ---
 
@@ -76,7 +76,7 @@ Hello, I want to participate in th genius robotics olympiad. The allowed kits ar
 
 Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie chassis and an accelerometer and gyroscope sensor,all of which wirelessly controlled Im trying to make the wires look better cuz rn its just wire hell... Im tryna use single core wire so any advice?
 
-19d ago
+20d ago
 
 ---
 
@@ -102,27 +102,13 @@ Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie ch
 
 Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom legs, hands or actuators, with a Mac mini M4 Pro strapped to its back running an open language model entirely offline. That seems backwards from how people usually talk about humanoid hardware, where the hard part is supposed to be the actuators and the dexterous hand, the stuff that takes years to engineer. Apple apparently skipped all of that and just bought the body. Same week, Unitree itself had a supplier deliver it a bolt-on "brain backpack" for extra compute, treating its own compute stack as a separate module you can plug onto the body after the fact. If the maker of the body thinks of the brain as removable, and an outside company can drop its own brain onto that body and get a 91 percent hit rate in unfamiliar rooms, the chassis starts to look like something you buy off a shelf rather than something you have to own end to end. Is there an engineering reason the body stays hard to copy even once this happens, or is the leg-and-hand work already commoditizing faster than the training-and-software side?
 
-20d ago
+21d ago
 
 ---
 
 ---
 
 ## Google News: "robotics"
-
-**[Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo | NVIDIA Technical Blog](https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/)**
-
-As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and scene context. This post introduces an…
-
-NVIDIA Developer • 1d ago
-
----
-
-**[A fundamentally new way of controlling robots with just one magnet](https://techxplore.com/news/2026-12-fundamentally-robots-magnet.html)**
-
-Tech Xplore • 2d ago
-
----
 
 **[China seeks to regulate relationships between humans and robots](https://www.bbc.com/news/articles/ckpdwyxg0nn7o)**
 
@@ -132,17 +118,51 @@ BBC • 1d ago
 
 ---
 
-**[Asylon Robotics Wins Multi-Million-Dollar U.S. Air Force Contract to Bring Agility's Humanoid to Aircraft Inspections](https://www.prnewswire.com/news-releases/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections-302957365.html)**
+**[China proposes ‘emotions kill switch’ for robot companions](https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions)**
 
-/PRNewswire/ -- Asylon Robotics, a U.S.-based leader in autonomous robotic platforms for physical operations, and Agility™ (Nasdaq: AGLT), a leading humanoid...
+Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent
 
-PR Newswire • 1d ago
+The Guardian • 1d ago
 
 ---
 
-**[Let’s Get Physical (AI) with Humanoid Robotics](https://news.google.com/rss/articles/CBMid0FVX3lxTE5QY0xLQmRrb3E0MTBpY2NQUEFRSksxRkx2MGZnWDJDNE5CdHpPdFdFOTFScFNkUEVrcFpFaXBFQkJYSVFUemh1SUVGdnlZOVdoZk9oZ0JnV0FDVWtodzhtS3UwUHZGZmFUVm9oU0E2NTE3czZKcjc4?oc=5)**
+**[China Proposes Rules to Limit Human-Robot Romance](https://gizmodo.com/china-really-doesnt-want-people-to-fall-in-love-with-humanoid-robots-2000848559)**
 
-EE Times • 1d ago
+Gizmodo • 1d ago
+
+---
+
+**[Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo | NVIDIA Technical Blog](https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/)**
+
+As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and scene context. This post introduces an…
+
+NVIDIA Developer • 1d ago
+
+---
+
+**[OpenMind Teaches Robots to Read Human Behavior](https://www.eetimes.com/teaching-robots-to-read-the-room/)**
+
+EE Times • 9h ago
+
+---
+
+**[Video Friday: The Robot You’ll Want to Hug](https://spectrum.ieee.org/video-friday-general-purpose-robot)**
+
+Your weekly selection of awesome robot videos
+
+IEEE Spectrum • 15h ago
+
+---
+
+**[A Robotics Startup Loaned Its CEO $4.6 Million for a House. The Co-Founder Who Questioned It Got Fired](https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246)**
+
+Inc.com • 10h ago
+
+---
+
+**[Helpful, Honest, and Harmless Robots](https://alignment.anthropic.com/2026/hhh-robots/)**
+
+Anthropic Alignment Science Blog • 10h ago
 
 ---
 
@@ -158,29 +178,7 @@ CNBC • 1d ago
 
 Soft joints and artificial tendons give an inexpensive, 3D-printed robotic hand remarkably human-like dexterity
 
-ZME Science • 9h ago
-
----
-
-**[Robotics startup backed by Eric Trump plunged into ugly legal fight with fired cofounder](https://www.businessinsider.com/cofounder-sues-eric-trump-backed-robotics-startup-over-firing-2026-12)**
-
-Foundation cofounder Mike LeBlanc says he was fired after questioning a $4.6 million loan to CEO Sankaet Pathak.
-
-Business Insider • 1d ago
-
----
-
-**[Delivery robots are learning sidewalk manners](https://news.google.com/rss/articles/CBMiekFVX3lxTFByTnNsb2RybGZqVlBYQzZteF8xZy16ZFV4U1RjelV0QmRYTjNKaEx5WDIyMVFQQWxDYzJ3dU5iNWViYXBzU3ZTV3hqcVhYcXBPcVRjSDU0R3lnUUlod0tQWHhrV0pTUzRSRVdtSGNPYy1xNzZFbjdlNjVn0gF_QVVfeXFMUEh2RlQ0RFJKUUx6T01tbDRaZVBySHRCTVVnZDlnTGZCYTlGSmF0NG0xN3p1cGh1cnVSc2JEanVzUkM2TjBUdXY2cVA4NEl3c2VrTWNncnhLZld2N3Y4ZjdhcmlsRkNxN21wamlnRENuZTZ0NUM4dFBZX1J4Z0FIUQ?oc=5)**
-
-Fox News • 3h ago
-
----
-
-**[AI battlefield robots make British Army's targeting cycle 10x faster](https://newatlas.com/military/ground-robots-accelerate-british-army-targeting/)**
-
-During Exercise Haraka Storm in Kenya, two ARX Robotics Gereon uncrewed ground vehicles (UGVs) linked directly into the British Army’s digital targeting network for the first time, acting as forward reconnaissance scouts rather than standalone battlefield tools.
-
-New Atlas • 1d ago
+ZME Science • 17h ago
 
 ---
 
@@ -188,13 +186,13 @@ New Atlas • 1d ago
 
 ## YouTube Videos: "robotics"
 
-**[The Big Lie About Tesla&#39;s Optimus Robots](https://www.youtube.com/watch?v=fsbjfqxGvS0)**
+**[China announces new humanoid robot soldier as arms race with U.S. expands](https://www.youtube.com/watch?v=9GuQpwsdQU0)**
 
-Matic, the AI Vacuum that actually survived our house: https://maticrobots.com/product?utm_term=FRIEND-FARZADMESBAHI Get ...
+Chinese state media released video of a new humanoid robot soldier ahead of its annual international aviation and aerospace ...
 
-📺 Farzad
+📺 NBC News
 
-👁️ 28K • 👍 938 • 💬 83 • ⏱️ 20:10 • 5h ago
+👁️ 765K • 👍 3K • 💬 2K • ⏱️ 3:25 • 7h ago
 
 ---
 
@@ -204,7 +202,27 @@ THIS WEEK: Chinese automaker XPeng unveiled Iron, a 5-foot-7, 137-pound autonomo
 
 📺 Bradford Manning
 
-👁️ 99K • 👍 2K • 💬 446 • ⏱️ 1:54 • 4d ago
+👁️ 103K • 👍 3K • 💬 458 • ⏱️ 1:54 • 4d ago
+
+---
+
+**[7 New Chinese Humanoid Robot Women for 2027 Are INSANE The World Is SHOCKED](https://www.youtube.com/watch?v=4Ha-lT6GHIk)**
+
+This is a countdown of seven real Chinese female robots heading into 2027. Every one of them is real and on camera. Inside this ...
+
+📺 Robot Uncut
+
+👁️ 445K • 👍 3K • 💬 125 • ⏱️ 15:26 • 4d ago
+
+---
+
+**[The Big Lie About Tesla&#39;s Optimus Robots](https://www.youtube.com/watch?v=fsbjfqxGvS0)**
+
+Matic, the AI Vacuum that actually survived our house: https://maticrobots.com/product?utm_term=FRIEND-FARZADMESBAHI Get ...
+
+📺 Farzad
+
+👁️ 84K • 👍 2K • 💬 109 • ⏱️ 20:10 • 13h ago
 
 ---
 
@@ -214,7 +232,17 @@ XPeng calls its Iron humanoid robot the world's most advanced, but with no discl
 
 📺 The Electric Viking
 
-👁️ 21K • 👍 403 • 💬 130 • ⏱️ 4:26 • 4d ago
+👁️ 21K • 👍 405 • 💬 130 • ⏱️ 4:26 • 4d ago
+
+---
+
+**[China unveils a humanoid robot soldier](https://www.youtube.com/watch?v=RjPcC9uIS6U)**
+
+China unveils a new humanoid robot soldier and attack drones. For more context and news coverage of the most important stories ...
+
+📺 NBC News
+
+👁️ 125K • 👍 1K • 💬 385 • ⏱️ 0:27 • 21h ago
 
 ---
 
@@ -224,17 +252,7 @@ Elon Musk has revealed major Tesla Optimus robot production updates at the 2026 
 
 📺 DPCcars
 
-👁️ 32K • 👍 147 • 💬 44 • ⏱️ 3:43 • 1d ago
-
----
-
-**[China&#39;s New IRON AI Robot Just Made History (Breaks the Rules of Robotics)](https://www.youtube.com/watch?v=KZrbRlAaS2c)**
-
-China's XPENG just made history with IRON, the humanoid robot that hosted an automotive press conference, gave its own ...
-
-📺 MACHINEKIND
-
-👁️ 17K • 👍 253 • 💬 39 • ⏱️ 12:18 • 6d ago
+👁️ 47K • 👍 191 • 💬 51 • ⏱️ 3:43 • 1d ago
 
 ---
 
@@ -244,7 +262,17 @@ XPENG IRON 2.0 is taking humanoid robotics to another level, with major upgrades
 
 📺 NextGen Humanoids
 
-👁️ 12K • 👍 62 • 💬 19 • ⏱️ 9:44 • 5d ago
+👁️ 13K • 👍 62 • 💬 19 • ⏱️ 9:44 • 5d ago
+
+---
+
+**[China&#39;s New IRON AI Robot Just Made History (Breaks the Rules of Robotics)](https://www.youtube.com/watch?v=KZrbRlAaS2c)**
+
+China's XPENG just made history with IRON, the humanoid robot that hosted an automotive press conference, gave its own ...
+
+📺 MACHINEKIND
+
+👁️ 17K • 👍 254 • 💬 39 • ⏱️ 12:18 • 6d ago
 
 ---
 
@@ -252,35 +280,7 @@ XPENG IRON 2.0 is taking humanoid robotics to another level, with major upgrades
 
 📺 Omar Agamy
 
-👁️ 128K • 👍 8K • 💬 678 • ⏱️ 0:51 • 17h ago
-
----
-
-**[China&#39;s Robot Boats Do This Every Day 😳](https://www.youtube.com/watch?v=FXX8RBYvepI)**
-
-Driverless robot boats in China scoop trash from rivers and lakes using AI and solar power. Would you want these in your city ...
-
-📺 HypeNest
-
-👁️ 40K • 💬 1 • ⏱️ 0:19 • 1d ago
-
----
-
-**[This Humanoid Robot Copies Human Movements in Real Time! 🤯🤖](https://www.youtube.com/watch?v=FPREOnJAR0k)**
-
-Unitree's Embodied Avatar V3.0 Guardian mirrors human movements with incredible precision! With a reported 99.8% ...
-
-📺 Nexio Core
-
-👁️ 57K • 💬 18 • ⏱️ 0:06 • 6d ago
-
----
-
-**[THEY WILL REMEMBER #robot #robotics #techtok #humanoid](https://www.youtube.com/watch?v=4TzDlixTANs)**
-
-📺 Oba News Now
-
-👁️ 87K • 👍 913 • 💬 44 • ⏱️ 0:23 • 4d ago
+👁️ 154K • 👍 9K • 💬 750 • ⏱️ 0:51 • 1d ago
 
 ---
 
