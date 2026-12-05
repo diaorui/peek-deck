@@ -8,9 +8,9 @@
       "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
       "url": "https://github.com/ersinkoc/phonebox",
       "preview_image": "https://opengraph.githubassets.com/8293c03a897c0b972e3ba3238895d6adceaece41e3cd8b5e6b53d228df8ff124/ersinkoc/phonebox",
-      "stars": 12123,
-      "stars_display": "12.1k",
-      "forks": 1214,
+      "stars": 12323,
+      "stars_display": "12.3k",
+      "forks": 1245,
       "forks_display": "1.2k",
       "language": "JavaScript",
       "topics": [
@@ -20,7 +20,7 @@
         "dashboard",
         "desk-panel"
       ],
-      "updated_at": "2026-12-05T02:05:19Z"
+      "updated_at": "2026-12-05T17:28:08Z"
     },
     {
       "full_name": "wrong-nebula/forma",
@@ -30,10 +30,10 @@
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/forma",
       "preview_image": "https://opengraph.githubassets.com/3c0c1b92c96ce4b14df4374e6a4ae4a1990b4f6d46e2009227cdf3238ba0726d/wrong-nebula/forma",
-      "stars": 8282,
-      "stars_display": "8.3k",
-      "forks": 673,
-      "forks_display": "673",
+      "stars": 9242,
+      "stars_display": "9.2k",
+      "forks": 733,
+      "forks_display": "733",
       "language": "Rust",
       "topics": [
         "3d",
@@ -42,7 +42,7 @@
         "cad",
         "gltf"
       ],
-      "updated_at": "2026-12-04T18:39:30Z"
+      "updated_at": "2026-12-05T16:52:26Z"
     },
     {
       "full_name": "simplexai-labs/linger",
@@ -52,10 +52,10 @@
       "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech\u2019s grip on AI by bringing powerful local AI to everyday computers through efficient model\u2013harness co-design, so everyone can run their own.",
       "url": "https://github.com/simplexai-labs/linger",
       "preview_image": "https://repository-images.githubusercontent.com/1452175380/82670003-b765-410c-8566-9c1675720087",
-      "stars": 6137,
-      "stars_display": "6.1k",
-      "forks": 553,
-      "forks_display": "553",
+      "stars": 6175,
+      "stars_display": "6.2k",
+      "forks": 555,
+      "forks_display": "555",
       "language": "TypeScript",
       "topics": [
         "agent-teams",
@@ -64,7 +64,7 @@
         "local-ai",
         "local-llm"
       ],
-      "updated_at": "2026-12-05T08:44:29Z"
+      "updated_at": "2026-12-05T17:26:29Z"
     },
     {
       "full_name": "alesha-pro/llm.asm",
@@ -74,10 +74,10 @@
       "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "url": "https://github.com/alesha-pro/llm.asm",
       "preview_image": "https://opengraph.githubassets.com/6acae72ec815118e404735729a0b77908c961cb3420b225fc243456ae2eeef06/alesha-pro/llm.asm",
-      "stars": 5912,
-      "stars_display": "5.9k",
-      "forks": 876,
-      "forks_display": "876",
+      "stars": 6009,
+      "stars_display": "6.0k",
+      "forks": 884,
+      "forks_display": "884",
       "language": "Assembly",
       "topics": [
         "assembly",
@@ -96,10 +96,10 @@
       "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
       "url": "https://github.com/nexu-io/opengame",
       "preview_image": "https://repository-images.githubusercontent.com/1471624301/e913bd79-c296-47cb-a727-ff4124bedcf2",
-      "stars": 5561,
+      "stars": 5622,
       "stars_display": "5.6k",
-      "forks": 853,
-      "forks_display": "853",
+      "forks": 864,
+      "forks_display": "864",
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -108,7 +108,7 @@
         "claude-code",
         "codex"
       ],
-      "updated_at": "2026-12-05T08:44:51Z"
+      "updated_at": "2026-12-05T16:52:39Z"
     },
     {
       "full_name": "XinaTian/MROffice",
@@ -118,10 +118,10 @@
       "description": "MR Office is now part of MRNote \u2192 github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases, calendar. Copilot edits real Word, Excel and PowerPoint files; MCP for Claude, ChatGPT, Codex.",
       "url": "https://github.com/XinaTian/MROffice",
       "preview_image": "https://repository-images.githubusercontent.com/1453006141/75f31f17-76f4-4edb-90b9-240933a16c0b",
-      "stars": 5053,
+      "stars": 5067,
       "stars_display": "5.1k",
-      "forks": 284,
-      "forks_display": "284",
+      "forks": 286,
+      "forks_display": "286",
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -140,10 +140,10 @@
       "description": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
       "url": "https://github.com/FrigadeHQ/yogurt",
       "preview_image": "https://repository-images.githubusercontent.com/1453132706/97e29410-2cc5-4b5b-9223-bcec6ec9ca4a",
-      "stars": 4213,
+      "stars": 4229,
       "stars_display": "4.2k",
-      "forks": 396,
-      "forks_display": "396",
+      "forks": 401,
+      "forks_display": "401",
       "language": "TypeScript",
       "topics": [
         "ai-meeting-assistant",
@@ -152,7 +152,7 @@
         "granola-alternative",
         "linux"
       ],
-      "updated_at": "2026-12-05T08:39:35Z"
+      "updated_at": "2026-12-05T17:33:34Z"
     },
     {
       "full_name": "ZiChuanLan/freebie-radar",
@@ -162,13 +162,13 @@
       "description": "\u767d\u5ad6\u4e0e\u8d44\u8baf\u8d44\u6e90\u805a\u5408\u96f7\u8fbe\uff1a100+\u4e2a\u6e90\u5b9a\u65f6\u91c7\u96c6 + AI \u4e8c\u5ba1\u8fc7\u6ee4\u5047\u798f\u5229 + \u83b7\u53d6\u65b9\u5f0f\u5206\u7ea7\u9694\u79bb\u62bd\u5956/\u8bd5\u7528/\u63a8\u5e7f + Telegram \u5373\u65f6\u63a8\u9001",
       "url": "https://github.com/ZiChuanLan/freebie-radar",
       "preview_image": "https://opengraph.githubassets.com/527c8708a369e0bb0acba34ac9c975886dc6786e632d479693b440511e570cc9/ZiChuanLan/freebie-radar",
-      "stars": 3600,
-      "stars_display": "3.6k",
-      "forks": 576,
-      "forks_display": "576",
+      "stars": 4125,
+      "stars_display": "4.1k",
+      "forks": 590,
+      "forks_display": "590",
       "language": "TypeScript",
       "topics": [],
-      "updated_at": "2026-12-03T17:57:16Z"
+      "updated_at": "2026-12-05T11:28:34Z"
     },
     {
       "full_name": "pierridotite/mobile-agent-testers",
@@ -178,10 +178,10 @@
       "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
       "url": "https://github.com/pierridotite/mobile-agent-testers",
       "preview_image": "https://repository-images.githubusercontent.com/1460452633/e9e71cf3-4c59-4b76-bd47-c15c7010b355",
-      "stars": 3544,
-      "stars_display": "3.5k",
-      "forks": 390,
-      "forks_display": "390",
+      "stars": 3623,
+      "stars_display": "3.6k",
+      "forks": 403,
+      "forks_display": "403",
       "language": "Python",
       "topics": [
         "accessibility-testing",
@@ -200,10 +200,10 @@
       "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
       "url": "https://github.com/opensetlabs/openset-llm",
       "preview_image": "https://opengraph.githubassets.com/7e7bd7ef6247e889e77f9c1a252c82538fc4293cd081eb1d336440e3c1093b38/opensetlabs/openset-llm",
-      "stars": 3450,
+      "stars": 3476,
       "stars_display": "3.5k",
-      "forks": 378,
-      "forks_display": "378",
+      "forks": 384,
+      "forks_display": "384",
       "language": "Python",
       "topics": [
         "ai",
@@ -219,6 +219,6 @@
   "search_query": "ai created:>2026-11-05",
   "days": 30,
   "limit": 10,
-  "total_count": 670101,
-  "fetched_at": "2026-12-05T08:49:36.099386+00:00"
+  "total_count": 680463,
+  "fetched_at": "2026-12-05T17:46:49.987240+00:00"
 }

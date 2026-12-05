@@ -5,54 +5,74 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "Anthropic investor calls for global AI regulations or risk extinction",
-      "source": "BBC",
-      "source_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqVmxRbUxBWVBWRFRDbnNIV3hlSUNVOXpIVDAwcFdEVkg5aUZUbWlhSzE0OVpTc0ZzRjl5ZkZEX1lTaUVuOWROWkFqTjVDMTM5RkRHbHo4cHlvZWs?oc=5",
-      "pub_date": 1796450477.0,
-      "article_url": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
-      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
-      "description": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
+      "headline": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UdWFqbmFPVkRVOEtpcmhjX3pQNFB4Vy1CdkpqX3JzSW9adVhLSVNPR1p5MUpnZzFpYVgxUjh6UkhKQjF2d0p5OXJRbG1WSmJrbVdMVVZmN2FJYVhrTFVqaVU5NW8tVVBMdnNFdGFNUGNmQkxDVVhfQUhaRdIBgAFBVV95cUxNdm5vanVHSHNJZmJoWTdBZXdqZllTdDF0Qy11V0VYN0prTDdCQ090MXk0RkVaWEU2cThLNTdhQ2U5VHQ1Qzllelkyb2JndW9RV0tBTTJ4WTRKNkRaVzBXbThEUnBjQXJONDBIQzRkRXRIazZ0SlpUQnJpc041MDVCcA?oc=5",
+      "pub_date": 1796484215.0,
+      "article_url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108098120-1738791949909-gettyimages-2162970675-BITCOIN_2024.jpeg?v=1770044287&w=1920&h=1080",
+      "description": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend."
     },
     {
-      "headline": "First-ever fully AI movie hits theaters as Hollywood grapples with the technology's growing use",
-      "source": "CBS News",
-      "source_url": "https://www.cbsnews.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOFlTVDhxSHJHLTRKX20xWmZxMFRQRm1VMG9oQ1RQS1A5OVplWVJTMGlheGd4aXZHcWNFMkMwN05rajN5QzhRcmdwRlJDTFZnSzRrZUNJekd5b1J4Qk1tN3lqT0VXUm00UWE2QTlzcjNrWjR4N19lX2lQaEhBSlBpbmRGT3NJaDQ?oc=5",
-      "pub_date": 1796436306.0,
-      "article_url": "https://www.cbsnews.com/news/gods-dont-give-gifts-first-fully-ai-movie-theaters/",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/05/dbcf95b6-ced7-4276-ac11-431a9658978f/thumbnail/1200x630/849c569e34624262e2fd5bfa7573659d/1796436018209.png",
-      "description": "Every image in \"Gods Don't Give Gifts,\" a dark, dystopian science fiction film directed by Zack London, was created with generative artificial intelligence."
+      "headline": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLTdwcDJiNUNpYTk4VTMyLURob2pDS1BhT0RlUkFiRENvNFNpQU5mN2RXQTUtbk9vN2x1YVJWZ1dqTEd5NkhPUW9LUzNCMVpfanZJQlNjd3FlbmhOMGhVc2F2dmhuUDVlVUdWd3pIRndDNkFRR2FEeTJ4WEdHT1FJOW9DV09MWUVhYzFGQ1hVbGZ5Qy1XVXo2RVBFbnZYOTFMMm44T3hFOHBTdWhJeEZPTWpOcUxmc2o4Q3FIS1RWdWdYaTE4WUNfUA?oc=5",
+      "pub_date": 1796463343.0,
+      "article_url": "https://www.reuters.com/business/finance/binance-launches-10-million-program-help-crypto-prepare-ai-driven-encryption-2026-12-05/",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "AI Val Kilmer: Filmmakers Release Clip Of Cloned Actor In Movie \u2018As Deep As The Grave\u2019",
-      "source": "Deadline",
-      "source_url": "https://deadline.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM1RBSXQ5NzJsY0RWLVNtV0prVlExQkhyRXRQbkUxd2poOFZUM2VSTnFEQXFsUVM1ZXNZeTBtUEpDNzlzWFp4eHZfemlkLXFGX2hVdVFFQUxTeC0wTzNicE93bzR3RVI0UWNSTmk1aHFhREJQSGh6dFpqNnYxRDZLWWttdmcwWUFObU9iLU9EUm96cUl4bzY1MXRUX0VBRkto?oc=5",
-      "pub_date": 1796299740.0,
-      "article_url": "https://deadline.com/2026/12/ai-val-kilmer-filmmakers-release-clip-as-deep-as-the-grave-1237239398/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-11.35.00.png?w=1024",
-      "description": "An AI-generated Val Kilmer is here. Filmmakers have released a clip of 'As Deep As The Grave,' starring a clone of the 'Top Gun' actor."
+      "headline": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTm12dWRSV3JVQjVmeF9hZEdueXozYV95MXI3X2pscW1ZdkJEQUVwSjdHR3F0MmZmSlBiWW1HendtZFowS0wxUmFPR2Q3Q1JGYjJNVldSOHRUaFVtSWpBRV95MXFTZDlRU19QVVJKT0NPQ25ZYlNWYzNGTmJjMXlWNXZKTEFSRzVpOEE?oc=5",
+      "pub_date": 1796376840.0,
+      "article_url": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "First fully AI-generated feature film hits theaters",
-      "source": "10TV",
-      "source_url": "https://www.10tv.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdng5WDRUYkZTTklmNlZYX0xnRmZ6dkhmSk9Ya1FIZnFDRE1JX0tfSmZjZC1tcVpLSXpqdVA5RDROT3lVdkNKSEwtaVNFZUlUYU5TMWpnZ1ZpUTNCY2NrRERjMXlCTU56TDB0aUFuS3Vodlp2UjR6M0o0ZUNmWHhqcERzSU9KTU4weHBxUHUxMXFGYU9qWUZRSzhQaTZPM1RUclIzYlIwUEc1VjhsbzFYVkw5bjJqc1B1UEQzQWF3dkJCSmROblZF?oc=5",
-      "pub_date": 1796449500.0,
-      "article_url": "https://www.10tv.com/article/news/nation-world/first-ai-generated-feature-film-theaters/507-6b3a57c8-e1c8-4b1c-9a2f-376103a69043",
-      "image": "https://media.tegna-media.com/assets/CCT/images/b9e75d84-34cb-4c2c-ab18-c31896dc06c5/20261205T052432/b9e75d84-34cb-4c2c-ab18-c31896dc06c5_1920x1080.jpg",
-      "description": "\"Gods Don't Give Gifts,\" the first fully AI-generated movie, hit theaters Friday in Los Angeles, and the creators plan a wider theatrical release in January. (Photo: Adobe Stock)"
+      "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+      "pub_date": 1796479428.0,
+      "article_url": "https://www.reuters.com/world/uk/uk-mi6-spy-chief-warns-ai-peril-says-conflict-with-russia-not-inexorable-2026-12-05/",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "Dating Apps Don't Want Your AI Wingman Sliding Into a Stranger's DMs",
-      "source": "Business Insider",
-      "source_url": "https://www.businessinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMWJ4eHM5RUd0bXJPSno3MHhOaktrMDRrNDVDRHNKYkZLRDNoZzhkVk1KbVFqNTJJQkV5QjhFdGxNQjNYQlo2cW9RVXNsejNWYXdtdjJtcGMxWUpPSWJLRUY0SlRCbUIwUTNXSUFKNC1xYXJ3VVpVN0pqMFo1S2xIcno5NFI3czU1UHY2MktiRFNVWGs?oc=5",
-      "pub_date": 1796459820.0,
-      "article_url": "https://www.businessinsider.com/dating-apps-dont-want-ai-wingman-sliding-into-dms-2026-12",
-      "image": "https://i.insider.com/6b0edd620b69407d788a8349?width=1200&format=jpeg",
-      "description": "Dating apps are blocking external AI wingmen from messaging users, but they're building their own in-house AI matchmakers and chat tools."
+      "headline": "MI6 chief warns of \u2018catastrophic risks\u2019 of AI and Russian use of cognitive warfare",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdDNjcHFqQTZMRW5BM2ZpZ01yby01aXdGTmZaelhrSV9IZzVyOHpYVGZxV1RCTlV3U1dwM3hlX19pX3FpRlB5OTdFLXpjZlAybXhHc1hyaDFXbWoweHdNQ2QxVUpYZWM0QjlyRzd0V1BrTmtSVmh4eEs2TnhhV3pJbC1tRVpFbGpUNWtxVEl3V1RIdWxfS3FIa3lvQlE?oc=5",
+      "pub_date": 1796470080.0,
+      "article_url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+      "image": "https://i.guim.co.uk/img/media/dddb780d086f8ced458540dae4da4ea28cda19bb/2113_142_5278_4224/master/5278.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9b61d89fd8f5420b87d8ec1b58ab3626",
+      "description": "Blaise Metreweli says use of artificial intelligence is bringing frontline \u2018ever closer to home\u2019 and calls for humans to retain agency"
+    },
+    {
+      "headline": "MI6 Chief Urges AI Crisis Hotlines for \u2018Unprecedented Danger\u2019",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbzVtaGNuVVE1Y1Z2NUJKTjc4Z3RoQ1B4Y2FtM2xWdm5qZHA4TlhIWE14R0ttNzNyMWRjYlItNktHZTFNTTl2T1J5YVBjT0Y2R3l1MHFva3Jpejdaclh6MzhVTm94ZU1mVnJwa0RjSnNKSkEteDdDa1B4N0dKSXBFdk0xVXhoNks0R1ZyWDlKNVNJcncyendkTTlSb2ctQ3JPcUVOV3JzRlVuTXVCWHdj?oc=5",
+      "pub_date": 1796462705.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "What does winning the AI race actually mean?",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRlVDdzdIRnE4djFOd3IxaHFqSkZ6RzJuc1d3dXl1SGxqcGw3aXdLTXdFYXZ5c0lyT0VtR2JIV2tDU29QUXlFcC1ONHpGdUpDSDFaY0pNMXhpOG9tQk5PRy12cndvSHFHbmRXdVd0TVd0YU5RaWR1Q0lNanE1TFpvYUxGUEJnb3M5bjNR?oc=5",
+      "pub_date": 1796491055.0,
+      "article_url": "https://www.cnn.com/2026/12/05/us/video/what-does-winning-the-ai-race-actually-mean",
+      "image": "https://media.cnn.com/api/v1/images/stellar/prod/screenshot-2026-12-05-at-12-15-46-pm.png?c=16x9&q=w_800,c_fill",
+      "description": "Smerconish examines America\u2019s push to win the global AI race against China, questioning whether technological competition has a finish line at all."
     },
     {
       "headline": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
@@ -65,46 +85,26 @@
       "description": null
     },
     {
-      "headline": "China-linked hackers used AI to breach US agencies, NYT reports",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
-      "pub_date": 1796432813.0,
-      "article_url": "https://www.reuters.com/legal/litigation/anthropic-openai-systems-vulnerable-chinese-state-hackers-ft-reports-2026-12-04/",
+      "headline": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
+      "source": "Axios",
+      "source_url": "https://www.axios.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0RTk1SE9oS09UMHpLQnJsc2FyZ185cmdGREZDTWxoNFp3UUY2eTlrTlFnc1FPYXpmSThrQzhlaE1rS0RPX0V2UGhLX3RZTG1HYjBkWHZiYnJkM0dHREZWSTV1RGh6VFJCZUc2OXZMOUptbmNaYkZJSkFBV3pILWs?oc=5",
+      "pub_date": 1796492024.0,
+      "article_url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
       "image": null,
       "description": null
     },
     {
-      "headline": "You Know the Fearsome AI Hacker That\u2019s Terrorizing the World Right Now? Researchers Told It to Hack Itself and the Funniest Possible Thing Happened",
-      "source": "Futurism",
-      "source_url": "https://futurism.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbW1uUURmUDJ1UlpSZE1fa0N3QjZSdlFPc0tRTTR4T3M5SXJZa002MTZYZGdIblNnRWNVa3c2d0owaXJ1QkxrODdZOGZNd2lyNEthbWJoMURWaUtvWXhQanVNajZabzJBMzJBbzVMMWZWUnZKQmo4VExmcUFUZU9LSy1n?oc=5",
-      "pub_date": 1796413084.0,
-      "article_url": "https://futurism.com/artificial-intelligence/artex-hacking-ai-attacks-itself",
-      "image": "https://futurism.com/wp-content/uploads/2026/12/fearsome-ai-hacker-hack-itself.jpg?w=1200",
-      "description": "A team of researchers found that they could easily trick the powerful agentic AI hacking tool Artex into hacking itself."
-    },
-    {
-      "headline": "Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMnE4UkVNYnJUb2NiT1c1VnI3NGduVk9QeHk1U2RlempuYzhlMFNCOWJqOEhKeGFObmNHSEdLTHdqN1gzZENmZzB2QXVFRzBaVC1YVWR0Z1EtOHMyR0JsaURvWTlCYWRVRVpkNXU1dkZaTTRfbzVObzlzcFhKZF9qRWpETHpYWHVRRFRMajdGNUlpd0ZIR2hNSkRwNWZaQl9VRW1lLVE3eXE4S0wzakQtYlU5Tm1UaWtjVnpBRQ?oc=5",
-      "pub_date": 1796393183.0,
-      "article_url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/dca50f534fdb400f2684bd24fb04682a5d543b4e8d030bbe256fe004ad50af49/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2Fce6abe1f-80c7-499d-aa85-c5da3234376e",
-      "description": "Fears over artificial intelligence flared following an OpenAI (OPAI.PVT) report, while investors assessed a surprising decline in November jobs."
-    },
-    {
-      "headline": "OpenAI solved a huge problem in computer science and didn\u2019t even notice",
-      "source": "New Scientist",
-      "source_url": "https://www.newscientist.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNVdnOE9xbWctUXgtU09sckVvVGtOa1RaMk5BN2J2aXFVWlRMY0xiYVJDN2pDNENlYUFLd1RFODJReW9laXI0bDJhMWFVbVlRV3k1LWdmQ1o1MjdBY3VsMTNJbVFLbXVRdFJaeE9tZjdzV3BsSGZVa2o2dkRhRjZvUXgydVZvY0dJLWpBU0pjbERqb3I0M1V4WmZVcVN1RTQyRk01NTVlcG16TW5FZFZEUHFwYkFmV1E?oc=5",
-      "pub_date": 1796412592.0,
-      "article_url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322939128.jpg",
-      "description": "An AI-generated mathematics paper published by OpenAI last week turns out to contain a solution to a much more difficult problem. The discovery suggests that nobody within OpenAI knew or noticed what the model had achieved"
+      "headline": "Inside the \u2018horrible game of telephone\u2019 that set off panic on AI and encryption",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNXN4eHRDTFMtYm01Y2pSdElDc3VEOGdpRDNVMWtwMjNDOE9HN2VzMV9aRmNsOEwzNjNMMmxTTEN6eWx1WnZuSnpTOWs3SDVKMTllLS1DWExqNW9sTVN6a1Q1MmVPd3FlSnJUWmJucmVqcEF3Q2xBUU0xdW1pdTNOQzAxSFBzSDdSR3c?oc=5",
+      "pub_date": 1796468416.0,
+      "article_url": "https://www.cnn.com/2026/12/05/business/ai-companies-doomsday-forecasts-blind-spot",
+      "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-1445262412.jpg?c=16x9&q=w_800,c_fill",
+      "description": "Last month, as 20 or so of the world\u2019s leading cryptography experts prepared to gather at MIT for a two-day workshop, a bombshell landed in the group\u2019s Slack channel."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-05T08:50:06.085412+00:00"
+  "fetched_at": "2026-12-05T17:47:23.858286+00:00"
 }
