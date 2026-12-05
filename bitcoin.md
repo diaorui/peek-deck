@@ -3,22 +3,22 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-05T08:50:07.874761+00:00'
+updated: '2026-12-05T17:47:26.182034+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
+- videos
 - news
 - social
 - cryptocurrency
-- videos
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Last Updated:** December 05, 2026 at 08:50 UTC  
+**Last Updated:** December 05, 2026 at 17:47 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -38,33 +38,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $45,143.35
+### $42,850.00
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** -10.4%  
-**7d:** -24.6%  
-**30d:** -40.4%  
-**90d:** -42.8%  
-**1y:** -49.4%  
+**24h:** -8.4%  
+**7d:** -25.2%  
+**30d:** -40.8%  
+**90d:** -43.1%  
+**1y:** -49.7%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $910.13B
+**Market Cap:** $900.79B
 Rank #1
 
 **Circulating Supply:** 20,119,925 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--64.1%
+-64.5%
 
 **All-Time Low:** $67.81
-+66579.0%
++65924.2%
 
 ---
 
@@ -81,7 +81,7 @@ Rank #1
 
 Hit my goal of a quarter of a bitcoin, feels good
 
-19d ago
+20d ago
 
 ---
 
@@ -89,7 +89,7 @@ Hit my goal of a quarter of a bitcoin, feels good
 
 We’re so back! /s
 
-19d ago
+20d ago
 
 ---
 
@@ -111,7 +111,7 @@ Congrats everyone.
 
 Trezor confirmed three Safe 5 hardware wallets sold through Southeast Asian reseller CryptoBilis contained unauthorized circuit boards designed to capture recovery phrases and transmit them through cellular networks. The affected purchases occurred between August 20 and September 23. Trezor released firmware 2.13.1 on November 11 to block the identified implant behavior. No affected customers had reported losing funds at the time of the disclosure. Hardware wallets are not automatically trustworthy if their physical supply chain is compromised. Firmware updates cannot undo recovery phrases already stolen.
 
-🔗 [BleepingComputer](https://www.bleepingcomputer.com/news/cryptocurrency/trezor-confirms-crypto-stealing-implants-in-three-wallets-releases-fix/) • 19d ago
+🔗 [BleepingComputer](https://www.bleepingcomputer.com/news/cryptocurrency/trezor-confirms-crypto-stealing-implants-in-three-wallets-releases-fix/) • 20d ago
 
 ---
 
@@ -155,55 +155,65 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
-**[Bitcoin plunges below $43,000 as quantum computing fears mount](https://finance.yahoo.com/markets/crypto/article/bitcoin-plunges-below-43000-as-quantum-computing-fears-mount-235705075.html)**
+**[Bitcoin trades below $41,000, cut in half in one month from AI encryption fears](https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html)**
 
-Bitcoin is facing a "crisis of confidence" as quantum computing fears sink its price.
+Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.
 
-Yahoo Finance • 8h ago
-
----
-
-**[Bitcoin ETFs Wipe Out All Their Gains Since Launch](https://finance.yahoo.com/markets/crypto/articles/bitcoin-etfs-wipe-gains-since-072343985.html)**
-
-<p>Bitcoin plunged to $42,000 on Friday, leaving nearly every investor in the U.S. spot bitcoin ETFs underwater, even those who bought on day one.</p>
-
-Yahoo Finance • 1h ago
+CNBC • 2h ago
 
 ---
 
-**[Bitcoin sell-off tests Trump Media’s new $200 million loan](https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html)**
+**[Bitcoin keeps crashing after OpenAI denies Martin Shkreli's quantum rumor](https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html)**
 
-Bitcoin's plunge exposed a risk in Trump Media's newly refinanced debt, where one of the lenders could liquidate the bitcoin backing a $200 million loan.
+Bitcoin kept sliding after OpenAI shot down a quantum rumor, and the rest of crypto went down with it.
 
-CNBC • 20h ago
+Yahoo Finance • 4h ago
 
 ---
 
-**[Trump Media Reportedly Hit With Margin Call On $200 Million Loan As Bitcoin Price Plummets](https://finance.yahoo.com/markets/crypto/articles/trump-media-reportedly-hit-margin-005301183.html)**
+**[Bitcoin Plunge Puts Trump Media’s $200 Million Loan in Focus](https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-plunge-puts-trump-media-s-200-million-loan-in-focus)**
 
-A single anonymous source says Trump Media wired cash to a crypto lender as bitcoin cratered, yet the company has said nothing and its stock barely moved. What does the market know that the headlines miss?
+Bloomberg.com • 19h ago
 
-Yahoo Finance • 7h ago
+---
+
+**[Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings](https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings)**
+
+CoinDesk • 17h ago
 
 ---
 
 **[Trump Media transfers $25 million to cover Blockchain.com margin call, source says](https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/)**
 
-Reuters • 9h ago
+Reuters • 6h ago
+
+---
+
+**[Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says](https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says)**
+
+CoinDesk • 16h ago
 
 ---
 
 **[Mark Cuban speaks out amid cryptocurrency, Bitcoin price crash: ‘I was wrong’](https://www.fastcompany.com/91653337/mark-cuban-speaks-out-amid-crypto-cryptocurrency-bitcoin-btc-price-crash-i-was-wrong)**
 
-Fast Company • 12h ago
+Fast Company • 21h ago
 
 ---
 
-**[Bitcoin's Perfect Storm Jolts Strategy Out Of Digital Credit Fantasy](https://www.investors.com/news/mstr-stock-bitcoin-crash-jolts-strategy-digital-credit-fantasy/)**
+**[Twenty One (XXI) Becomes No. 2 Public Bitcoin Holder](https://bitcoinmagazine.com/news/twenty-one-capital-xxi-second-bitcoin)**
 
-Strategy's $64 billion bitcoin bet is down 40%.
+Twenty One Capital (XXI) bought 100.98 BTC for $5 million Friday, lifting holdings to 44,035 BTC and passing Metaplanet as the No. 2 public holder.
 
-Investor's Business Daily • 8h ago
+Bitcoin Magazine • 15h ago
+
+---
+
+**[Michael Saylor brushes off bitcoin quantum panic as Strategy's 852,500-token portfolio sinks $23 billion underwater](https://finance.yahoo.com/markets/crypto/articles/michael-saylor-brushes-off-bitcoin-000000669.html)**
+
+Strategy paid over $75K per bitcoin. With the token now trading under $50K, the company's' unrealized losses are massive.
+
+Yahoo Finance • 17h ago
 
 ---
 
@@ -211,23 +221,7 @@ Investor's Business Daily • 8h ago
 
 The latest bitcoin rout has investors on high alert that Strategy's financing cycle could soon enter a danger zone.
 
-CNBC • 1d ago
-
----
-
-**[Strategy’s Saylor Calls Bitcoin Quantum Fears a Marketing Campaign for Anthropic](https://finance.yahoo.com/markets/crypto/articles/strategy-saylor-calls-bitcoin-quantum-161600434.html)**
-
-Strategy (NASDAQ: $MSTR) founder and executive chairman Michael Saylor has dismissed growing concerns about quantum...
-
-Yahoo Finance • 16h ago
-
----
-
-**[Adrian Grenier To Star In Bitcoin Thriller Series 'Self Custody'](https://deadline.com/2026/12/adrian-grenier-cast-bitcoin-thriller-series-self-custody-1237239449/)**
-
-Adrian Grenier Attached To Star In Bitcoin Thriller Series 'Self Custody' With 'House Of Lies' Creator Matthew Carnahan As Showrunner.
-
-Deadline • 1d ago
+CNBC • 2d ago
 
 ---
 
@@ -239,7 +233,7 @@ Deadline • 1d ago
 
 Bitcoin's elliptic curve, secp256k1, drawn in ink by a pen plotter as a god, a sci-fi world, a manga hero and a prehistoric statue. Plots for sale.
 
-⬆️ 205 • 💬 48 • 16h ago • [Harmonique](https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve)
+⬆️ 212 • 💬 51 • 1d ago • [Harmonique](https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve)
 
 ---
 
@@ -247,7 +241,7 @@ Bitcoin's elliptic curve, secp256k1, drawn in ink by a pen plotter as a god, a s
 
 Bitcoin saw its "largest capitulation day ever," on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.
 
-⬆️ 50 • 💬 30 • 14h ago • [CNBC](https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html)
+⬆️ 52 • 💬 33 • 23h ago • [CNBC](https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html)
 
 ---
 
@@ -257,11 +251,31 @@ Bitcoin saw its "largest capitulation day ever," on Thursday, according to data 
 
 ---
 
+**[Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption](https://news.ycombinator.com/item?id=50770557)**
+
+⬆️ 17 • 💬 0 • 12h ago • [nytimes.com](https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html)
+
+---
+
 **[Bitcoin plunges 13% as quantum security worries grow](https://news.ycombinator.com/item?id=50744679)**
 
 Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.
 
-⬆️ 15 • 💬 12 • 1d ago • [CNBC](https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html)
+⬆️ 15 • 💬 12 • 2d ago • [CNBC](https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html)
+
+---
+
+**[Bitcoin addresses dating back to the Satoshi era have moved 4,750 BTC](https://news.ycombinator.com/item?id=50770145)**
+
+BREAKING: 95 dormant Bitcoin addresses dating back to the Satoshi era have moved 4,750 BTC over the past 2 days.
+
+⬆️ 13 • 💬 3 • 13h ago • [X (formerly Twitter)](https://twitter.com/Polymarket/status/2128903743504629762)
+
+---
+
+**[Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears](https://news.ycombinator.com/item?id=50770129)**
+
+⬆️ 12 • 💬 2 • 13h ago • [bloomberg.com](https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears)
 
 ---
 
@@ -273,37 +287,15 @@ Bitcoin and Ether tumbled on Thursday after the NSA warned that AI discoveries a
 
 ---
 
-**[Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears](https://news.ycombinator.com/item?id=50770129)**
+**[What if Bitcoin got cracked and nothing replaced it? It just went away.](https://news.ycombinator.com/item?id=50773466)**
 
-⬆️ 11 • 💬 2 • 4h ago • [bloomberg.com](https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears)
-
----
-
-**[Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption](https://news.ycombinator.com/item?id=50770557)**
-
-⬆️ 11 • 💬 0 • 3h ago • [nytimes.com](https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html)
-
----
-
-**[Bitcoin addresses dating back to the Satoshi era have moved 4,750 BTC](https://news.ycombinator.com/item?id=50770145)**
-
-BREAKING: 95 dormant Bitcoin addresses dating back to the Satoshi era have moved 4,750 BTC over the past 2 days.
-
-⬆️ 10 • 💬 3 • 4h ago • [X (formerly Twitter)](https://twitter.com/Polymarket/status/2128903743504629762)
+⬆️ 8 • 💬 11 • 4h ago
 
 ---
 
 **[AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday](https://news.ycombinator.com/item?id=50743906)**
 
-⬆️ 7 • 💬 1 • 1d ago • [wsj.com](https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609)
-
----
-
-**[Bitcoin wallets move $50M+ after 16yrs dormant](https://news.ycombinator.com/item?id=50741833)**
-
-Monitor crypto market trends and large transactions with Whale Alert. Set personalized alerts, view live price updates and analyze crypto data through powerful visualizations. Trusted by blockchain enthusiasts to make informed decisions.
-
-⬆️ 6 • 💬 2 • 2d ago • [whale-alert.io](https://whale-alert.io/alerts.html)
+⬆️ 7 • 💬 1 • 2d ago • [wsj.com](https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609)
 
 ---
 
@@ -317,47 +309,7 @@ Bitcoin just crashed below $50000 and the panic is real.In this video I break do
 
 📺 Yak Motley
 
-👁️ 12K • 👍 338 • 💬 58 • ⏱️ 10:34 • 6h ago
-
----
-
-**[Bitcoin’s Rout Rattles Crypto’s Pioneers, Wall Street Buyers](https://www.youtube.com/watch?v=eJR9_noBmDQ)**
-
-Bitcoin's rout is leaving a mark on two very different constituencies that helped turn the cryptocurrency into a trillion-dollar asset: ...
-
-📺 Bloomberg Podcasts
-
-👁️ 17K • 👍 79 • 💬 59 • ⏱️ 8:14 • 8h ago
-
----
-
-**[Could Quantum Computing Be the End of Bitcoin?](https://www.youtube.com/watch?v=DZiNSa-d0XM)**
-
-Privacy Isn't Paranoia, It's Protection. Download the Glacier app today: https://srs.site/glacierapp Support the Shawn Ryan Show ...
-
-📺 Shawn Ryan Clips
-
-👁️ 71K • 👍 781 • 💬 149 • ⏱️ 20:03 • 11h ago
-
----
-
-**[The NSA Just Crashed Crypto, Michael Saylor Responds](https://www.youtube.com/watch?v=GWN0cw-WK2Q)**
-
-Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as a new user on BTCC: ...
-
-📺 Altcoin Daily
-
-👁️ 139K • 👍 3K • 💬 344 • ⏱️ 13:58 • 1d ago
-
----
-
-**[My reaction to the crypto sell-off…](https://www.youtube.com/watch?v=1vAj9SiCYcE)**
-
-Listen to From the Desk of Anthony Pompliano on: Apple Podcasts: ...
-
-📺 From The Desk Of Anthony Pompliano
-
-👁️ 155K • 👍 2K • 💬 720 • ⏱️ 5:00 • 1d ago
+👁️ 27K • 👍 503 • 💬 111 • ⏱️ 10:34 • 15h ago
 
 ---
 
@@ -367,27 +319,47 @@ TRADE ON BYDFI, YUBIT, ETC! THE LINKTREE HAS ALL THE LINKS YOU NEED! https://lin
 
 📺 My Financial Friend
 
-👁️ 29K • 👍 598 • 💬 148 • ⏱️ 11:09 • 8h ago
+👁️ 43K • 👍 693 • 💬 210 • ⏱️ 11:09 • 17h ago
 
 ---
 
-**[Mark Moss: “All Signs Point to a Bottom” with Bitcoin Post-Quantum Fix Underway](https://www.youtube.com/watch?v=gxcP7Dt2Lfk)**
+**[Bitcoin: Guess Who Just Woke Up](https://www.youtube.com/watch?v=RXdyoj1V_mA)**
 
-Mark Moss, Founder of Market Disruptors, joins BMTV to separate perception from reality after the NSA's quantum warning ...
+For research reports (free), consulting, scheduling me to speak at a conference, check out: https://www.benjamincowen.com/ For ...
 
-📺 Bitcoin Magazine
+📺 Benjamin Cowen
 
-👁️ 29K • 👍 383 • 💬 112 • ⏱️ 20:06 • 12h ago
+👁️ 375K • 👍 11K • 💬 786 • ⏱️ 17:40 • 18h ago
 
 ---
 
-**[Bitcoin CRASHES To $50,000 - How Low Can It Go?](https://www.youtube.com/watch?v=TlM1Bzl2HxM)**
+**[BITCOIN EMERGENCY: $42,000 HIT, BUT BE WARNED (Urgent)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=4ZeWQ0e3IY4)**
 
-Bitcoin crashed overnight as more than $1.4 billion in leverage was wiped out on quantum computing fears. We break down what ...
+BITCOIN EMERGENCY: $42000 HIT, BUT BE WARNED (Urgent)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
 
-📺 The Wolf Of All Streets
+📺 Crypto World
 
-👁️ 59K • 👍 1K • 💬 284 • ⏱️ 39:29 • 1d ago
+👁️ 15K • 👍 413 • 💬 111 • ⏱️ 31:06 • 6h ago
+
+---
+
+**[BTC Price Collapse ($41,000)](https://www.youtube.com/watch?v=0svbTXJcHCc)**
+
+Join Bitcoin University Premium: https://www.bitcoinuniversity.com/join In this video, I discuss the ongoing price collapse and ...
+
+📺 Bitcoin University
+
+👁️ 6K • 👍 840 • 💬 419 • ⏱️ 6:57 • 3h ago
+
+---
+
+**[Bitcoin Just Sold Off. Here’s What Grant Cardone Is Doing](https://www.youtube.com/watch?v=-s4wgRLBqRw)**
+
+Grant Cardone shares his take on the Bitcoin sell-off, why he's watching the reaction to quantum-security headlines, and how he ...
+
+📺 Grant Cardone
+
+👁️ 911 • 👍 74 • 💬 31 • ⏱️ 2:41 • 1h ago
 
 ---
 
@@ -397,17 +369,37 @@ Nine Bitcoin developers published a joint statement on Thursday making post-quan
 
 📺 Yahoo Finance
 
-👁️ 47K • 👍 512 • 💬 220 • ⏱️ 14:52 • 14h ago
+👁️ 51K • 👍 565 • 💬 238 • ⏱️ 14:52 • 23h ago
 
 ---
 
-**[Crypto plunges on security fears: VanEck&#39;s Matthew Sigel on encryption risks](https://www.youtube.com/watch?v=Sdwtz6RMoao)**
+**[Could Quantum Computing Be the End of Bitcoin?](https://www.youtube.com/watch?v=DZiNSa-d0XM)**
 
-Mattew Sigel, VanEck head of digital asset research, joins 'Squawk Box' to discuss the latest bitcoin price trends over encryption ...
+Privacy Isn't Paranoia, It's Protection. Download the Glacier app today: https://srs.site/glacierapp Support the Shawn Ryan Show ...
 
-📺 CNBC Television
+📺 Shawn Ryan Clips
 
-👁️ 329K • 👍 1K • 💬 675 • ⏱️ 7:22 • 1d ago
+👁️ 112K • 👍 1K • 💬 289 • ⏱️ 20:03 • 20h ago
+
+---
+
+**[My reaction to the crypto sell-off…](https://www.youtube.com/watch?v=1vAj9SiCYcE)**
+
+Listen to From the Desk of Anthony Pompliano on: Apple Podcasts: ...
+
+📺 From The Desk Of Anthony Pompliano
+
+👁️ 166K • 👍 2K • 💬 789 • ⏱️ 5:00 • 1d ago
+
+---
+
+**[Mark Moss: The Quantum Warning Is Bullish for Bitcoin](https://www.youtube.com/watch?v=s4H2ryI3r3M)**
+
+Mark Moss says the NSA's #Quantum warning is "bullish for #Bitcoin in the long run." It concerns the key layer, which can be ...
+
+📺 Bitcoin Magazine
+
+👁️ 9K • 👍 148 • 💬 15 • ⏱️ 1:08 • 21h ago
 
 ---
 
