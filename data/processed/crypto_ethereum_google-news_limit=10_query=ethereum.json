@@ -15,6 +15,16 @@
       "description": "This is a security warning about BN254, a curve relied upon by Tornado Cash and other SNARK-based systems across Ethereum and other networks. BN254 should now..."
     },
     {
+      "headline": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+      "source": "The Block",
+      "source_url": "https://www.theblock.co",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdW15Z2ZSQmtwbWxXMVhqZGtndXpfUmhTb0dxeG9uVGFvSl9aR29OZDB0Z09tVFZEdTQwci1MZWoxeTFTMUYteDVjMmI3MTd5OEZVNUJyMlE4eVRCVTcxenU2clVJX2JaZlNiZjAzbFhKMENyMGZNdG9Ic0RTRkZJZkpKTXhjYzBvNi05M2k0eUdDWGR2MjdVWndwYVRTN2k5aFF0ZEFQVmhkX3I2YjB3NjIwbGhfRFlWRUNuRXJJWjA4MWhqaHBCT1FDeE5xckcwU2g4ZXpHVC0zU3NDX3czZC1SczJ2ZEVIeUkxZlpRZw?oc=5",
+      "pub_date": 1796577240.0,
+      "article_url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1193481773.jpg",
+      "description": "The foundation said a cryptographic system used by privacy apps like Tornado Cash is vulnerable to attacks from today's computers, but that the Ethereum blockchain and ordinary wallets are safe."
+    },
+    {
       "headline": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat?",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com",
@@ -25,14 +35,14 @@
       "description": "Fears about quantum computing are pushing blockchains to rethink the digital locks that protect their coins. Ethereum started early, but its biggest test is still ahead."
     },
     {
-      "headline": "ETH news: Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMWlacWpNd2lsb2tPTUtkTXA2WUFSUEdhT1UwaWVyUXRaM3ZrcWxkM3JlODdCbm1FLUxhTDZCam1MX2hNUWF3WTRpMkMwcTlpVDRfVnNjaVJDaTB5ck9yOVdiczVZODNMYUV4cDJOWnJ1Qllpa3YtRkQ5bHllQ0NIbnR3TFU4OE90ZF9vdXd4RlkzQUZiYmVxcU00TUY3YWE0MVdQQS10a1lKcFhSSVdWMG12aVhnUGt0?oc=5",
-      "pub_date": 1796397031.0,
-      "article_url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-      "image": null,
-      "description": null
+      "headline": "How Far Are Bitcoin, XRP, Ethereum and Solana From Being Quantum-Ready by 2028?",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlZLN0FwTjJXWmJOS3BFbURyRVExNkl4cV9hUS1FbWhxRVhYUlBPOTR0N2RDLVN4M0dYQm5HTkpVYzByalhNWmRuYXBWLUNYOVZhQWNfWXl1bU96dHlrS1M1aUNSNGJCZ0JhWTlJTG95NmhPNGVCQXB6ZWk0RUdZWHBVSkVVTnNRNEFZTkJKdlhmRTR2T3lVemk3XzU?oc=5",
+      "pub_date": 1796414253.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/far-bitcoin-xrp-ethereum-solana-195733844.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/7fd81a6175e42cc635b80c67d7f69df663fa5e7695518bd84847b981d55cb388/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F610a7afb9f9f62afa87c5f532fe26422.jpg",
+      "description": "The NSA says the clock is ticking, and four major blockchains have set very different quantum deadlines. Only some of them can protect holders' coins in time, and one faces a hurdle no company can fix."
     },
     {
       "headline": "Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning",
@@ -45,24 +55,24 @@
       "description": null
     },
     {
-      "headline": "Ethereum Teams Back Dropping Hegot\u00e1\u2019s Anti-Censorship Feature",
-      "source": "The Defiant",
-      "source_url": "https://thedefiant.io",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTDBSUjVOYXA5S0dmb3U5a2hvd3lYM0NOdDhhN1ZuQlc1VGE1X2lEZEdaNmZTcDNfNXdrcGhzbW9Jakw0RjFEMmd6aE1HY284WVRiODdiRXgxREdFNEJIa3JhZVhFYm94TGplRFhKN3otZThfeGNRc1BDckwxLVF1RTZvVnNLdWoyU1EwRlVhLXhTd0Nqa29mbEVQQjFUWDAy?oc=5",
-      "pub_date": 1796412523.0,
-      "article_url": "https://thedefiant.io/news/blockchains/ethereum-teams-back-dropping-hegot-s-anti-censorship-feature",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Bitcoin slides below $45,000 as Ethereum breaks under $1,400",
+      "headline": "Bitcoin\u2019s $51,000 Slide, Trump-Linked WLFI\u2019s Ethereum Sale and Tom Lee\u2019s $10.9 Billion Crypto Bet: This Week in Crypto",
       "source": "TradingView",
       "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZVVSZ1lfNURnMThqQkEzQ19IVDNjMzVmVTVBNnpFTi11bHVVQW1qaVNfek9FRWtEdXE1TnBMV3RKc251QnRsUWdmelZTM2VlNGFLbXFjYnpSdklqX2lPTm5Pb3dENGVRTlJpV3VEbXFWN1VndFQzNEduNDM5NTktenMzemxISG5ERUZqUEQ1UzdUTDVqczZ2aUpKQU95dFpHbjBFVUZsdnNUYTBKSGw3MVFycXBPaE9Ed0FXS0hzOWE?oc=5",
-      "pub_date": 1796424836.0,
-      "article_url": "https://www.tradingview.com/news/cryptobriefing:816da3f51094b:0-bitcoin-slides-below-45-000-as-ethereum-breaks-under-1-400/",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxObGZ0UlcwSTlGd2ZvZS1XOW1NbFV1R3JKdHFMOWlFVU5TdVJqX0djV0lWRGF2cHkxZGFUdHlqMF9VblJaZHprQVpILTVqcXFJTlRtbkl2Zml0SmpnOTB6dkZSdDhKT1doSmZaQ1lyNDRUcmpuR3g2ZDRBbndvRUNmRmFndU1RRTZOWmdjSUd0MkRYVksyaEZqeEgtbmdtTzdyazZpVWRZMzNwdEZTTkNibHpvWG9Yd0Y0RzR6a280R0ZHeUNBZW1SM0FuMm4tSjZZMGZxRUk5NWdpX1JmOGNyNW9wUFVTRFUxOVgtRHoxcG5NTEZwc0xnLUMwOWtQcUpndkFr?oc=5",
+      "pub_date": 1796565609.0,
+      "article_url": "https://www.tradingview.com/news/benzinga:a3768da15094b:0-bitcoin-s-51-000-slide-trump-linked-wlfi-s-ethereum-sale-and-tom-lee-s-10-9-billion-crypto-bet-this-week-in-crypto/",
       "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "description": "Bitcoin has fallen below $45,000, and Ethereum has dropped under $1,400.The rout picked up speed starting December 3, 2026. The trigger was unusual: a warning from US government agencies, including the NSA and CISA, urging a faster shift to post-quantum cryptography.The agencies linked that urgency\u2026"
+      "description": "Bitcoin endured another difficult week, falling to $51,000 and extending its year-to-date decline to 40%. The selloff unfolded alongside growing debate about the cryptocurrency\u2019s long-term security.Recent advances in AI and quantum computing have not created an immediate threat to public blockchain\u2026"
+    },
+    {
+      "headline": "This Stablecoin Is Now Worth More Than Ethereum Following the Crypto Crash",
+      "source": "24/7 Wall St.",
+      "source_url": "https://247wallst.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaG1USDNQTXdOYjNHdGNPQUNZMldVUXluWWtNYWhJYjRkRGVwVHdMa0lqaWpEZEdLTHp5TUp2bnZZV3VEUVcwc1ZpbDV1T2NKYjlWODQ2MTd2Qm9ZdF9PaTgtVURJNFdpWjQyVUNzVDBVVVZIX3REU3dmX2FydFFoSkxKWDNrVmkwVWxRaXp6R1h3eDdEOWJHczNMT2hiQVpUaXZvQTZUZmNaRkNnNHlVQXktamYtblo5cFNLZnQwV19ONzdkT0VsTUoyOFZ1dw?oc=5",
+      "pub_date": 1796482860.0,
+      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/12/05/this-stablecoin-is-now-worth-more-than-ethereum-following-the-crypto-crash/",
+      "image": "https://247wallst.com/wp-content/uploads/2025/09/Ethereum-Crypto-Keyboard-scaled.jpg",
+      "description": "Ethereum's crash pushed it below Tether in market value. Here is why a dollar-pegged stablecoin now ranks second in crypto."
     },
     {
       "headline": "Why could Bitcoin struggle more than Ethereum with quantum-security upgrades?",
@@ -85,26 +95,16 @@
       "description": "GameSquare's investment in Ethereum has failed to generate the incremental returns the company hoped for."
     },
     {
-      "headline": "\u2018Big comms failure\u2019: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
-      "source": "The Block",
-      "source_url": "https://www.theblock.co",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMU5qOUVaTXRlY21pLVlFeEpXZVpOYkJ1RWdYdkRkVkpkQU04VC11bk14d1VnVTdmZ3FGYUN6cGcwbVkzdmlUS2hGVDNiVWNyT3R2TXk4YlVvUGRLZ3drbXNsRTdjWVcyS0k0UGFxWjRSdGE1Nm5FUFBGcmVLcjZVUVM3d2FtWDBmMWJtMTduUy0wQVlBSjdta2Jqd1hqbkVpRGpQWVBn?oc=5",
-      "pub_date": 1796402700.0,
-      "article_url": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/ethlabs-interview-2.png",
-      "description": "EthLabs researchers said Ethereum has been preparing for post-quantum readiness for years and described the current period as its moment."
-    },
-    {
-      "headline": "This Stablecoin Is Now Worth More Than Ethereum Following the Crypto Crash",
-      "source": "24/7 Wall St.",
-      "source_url": "https://247wallst.com",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaG1USDNQTXdOYjNHdGNPQUNZMldVUXluWWtNYWhJYjRkRGVwVHdMa0lqaWpEZEdLTHp5TUp2bnZZV3VEUVcwc1ZpbDV1T2NKYjlWODQ2MTd2Qm9ZdF9PaTgtVURJNFdpWjQyVUNzVDBVVVZIX3REU3dmX2FydFFoSkxKWDNrVmkwVWxRaXp6R1h3eDdEOWJHczNMT2hiQVpUaXZvQTZUZmNaRkNnNHlVQXktamYtblo5cFNLZnQwV19ONzdkT0VsTUoyOFZ1dw?oc=5",
-      "pub_date": 1796482860.0,
-      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/12/05/this-stablecoin-is-now-worth-more-than-ethereum-following-the-crypto-crash/",
-      "image": "https://247wallst.com/wp-content/uploads/2025/09/Ethereum-Crypto-Keyboard-scaled.jpg",
-      "description": "Ethereum's crash pushed it below Tether in market value. Here is why a dollar-pegged stablecoin now ranks second in crypto."
+      "headline": "Current price of Ethereum for Dec. 4, 2026",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5dkE0ckNMX01LaUZvR0gzejdIcjRTQUNCajd5THl4bjE1STl1MERHaWdlbUJLNjNyZmFmWlN0UzZpa2pFS1FOWTlOT0xnSXZoSS1Vd0ZFYTFETnRHMGZwaExCcGJSRTRE?oc=5",
+      "pub_date": 1796382900.0,
+      "article_url": "https://fortune.com/article/price-of-ethereum-12-04-2026/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-4.jpg?resize=1200,600",
+      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-06T15:53:23.035299+00:00"
+  "fetched_at": "2026-12-06T22:39:32.189969+00:00"
 }
