@@ -5,14 +5,14 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "After Jensen Huang\u2019s Testimony, Can Washington Stop AI Chip Smuggling?",
-      "source": "Council on Foreign Relations",
-      "source_url": "https://www.cfr.org",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1p1d3FFRm5uUS1tOE45MU11TmU5VjliTUV3a1hEZlNlM3VsN3Jpb0NIWGgxd0c2YXVURjEwS0h0bFhrcmJBOG9Dc0syNWM2em53Y3F1a0tfTlZvVzQzbkpkSktRLWVrRVIxeVR0SGFKRjRLM0pqZ1Z4OEFrclVTdi1OV2NycEdBSXZuYVFHSlh4UEVDVGI3bUJBdEE?oc=5",
-      "pub_date": 1796508777.0,
-      "article_url": "https://www.cfr.org/articles/after-jensen-huangs-testimony-can-washington-stop-ai-chip-smuggling",
-      "image": "https://assets.cfr.org/images/t_og_image_landscape/v1796417773/2026-12-03T182036Z_1134176996_RC2I0PA4ZXLF_RTRMADP_3_NVIDIA-CEO-CONGRESS/2026-12-03T182036Z_1134176996_RC2I0PA4ZXLF_RTRMADP_3_NVIDIA-CEO-CONGRESS.jpg",
-      "description": "Senators pressed Nvidia\u2019s CEO for answers on how\u2014and in what numbers\u2014his company\u2019s advanced chips may have been diverted to China. CFR\u2019s Chris McGuire examines what remains unanswered and why preserving a U.S. lead in AI is critical."
+      "headline": "New York renters feel 'duped' by 'AI housefishing'",
+      "source": "BBC",
+      "source_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mZml0NTFjNUg0cGN3VlBnSXNFNTVCcDloc3FuSHE3Nm1Od0lMTkpxbm5jYzZBV1dMaEhyZmt2cTNwYy03cnZ3VUFqUnlsaWllODFxbzJWbkRyZXM?oc=5",
+      "pub_date": 1796537297.0,
+      "article_url": "https://www.bbc.com/news/articles/cw62p0vv2g62o",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/a933/live/529a6440-f017-11f1-99a1-253766e7ad8b.jpg",
+      "description": "BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or generation."
     },
     {
       "headline": "Jensen Huang\u2019s drubbing in Washington has open-source AI developers on edge",
@@ -25,86 +25,86 @@
       "description": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future."
     },
     {
-      "headline": "Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say",
-      "source": "CNN",
-      "source_url": "https://www.cnn.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUXk0VDQwNU13dTl5Yzcya1lXczE2UDE2dGh2TEx0TGs4NmVVZmJpSnA0aGQ0aHBTNi1PRlZaOTNqbUVudzhsWFVNb2J6NzljVl91MlJPYk1KcVgyV3o0ZnVudzFPT3BYZk44VnpCWXZYNjJiY29xNldjSFN5VkNwY1dGcmtXQXc?oc=5",
-      "pub_date": 1796432580.0,
-      "article_url": "https://www.cnn.com/2026/12/04/politics/nvidia-chips-blacklisted-chinese-ai-firm",
-      "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2254541921.jpg?c=16x9&q=w_800,c_fill",
-      "description": "A Chinese AI firm blacklisted by the Commerce Department trains its AI models using computing power that appears to draw heavily on Nvidia chips, according to new research shared exclusively with CNN."
+      "headline": "People ask AI chatbots for diet advice. It could be making their eating disorders worse",
+      "source": "NPR",
+      "source_url": "https://www.npr.org",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWWwwR2hCNE9DdjM0SVhRYkV0M1U0TTVlXzBPNndxOHJiLWlldjF6Qm9hNnJxYTFaeUVaNkxMTzZSXzlJSU4xU1R6MHZHVWdEUzNHOHUwRkhDdWV3RkdJakIxUUllSXA1dk1PWERDcEEyNk9wUG44aXhwYnA2NkRuazZvRkoxekNteUk5eWtBbWxnZldzLUhkX21qRkRidTBYRlNUQ0hxQ1lDeXdKa21WT0dFV1JTQks3WlhPLTdvWm4wVXAweDZqRlo1TQ?oc=5",
+      "pub_date": 1796564580.0,
+      "article_url": "https://www.npr.org/2026/12/06/nx-s1-5985251/people-ask-ai-chatbots-for-diet-advice-it-could-be-making-their-eating-disorders-worse",
+      "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "description": "The advice people with eating disorders may get from AI chatbots could make their conditions worse."
     },
     {
-      "headline": "Containing AI agents with honeytokens",
-      "source": "Anthropic",
-      "source_url": "https://www.anthropic.com",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMGRTd0hTMFhiVGZ6bXZQaV9qdlhwTTF6WnNZbndLRWlpY3VZMkZ5MGVNM0JnbDBhVlFkZU1hUDZUZmJYRmNWemtiS0JldnFuWWhaM0E0U0NfQQ?oc=5",
-      "pub_date": 1796314151.0,
-      "article_url": "https://www.anthropic.com/research/honeytokens",
-      "image": "https://assets.claude.com/bbd42fcb9ac2bb3428c9f9a0d5c23085c81d32b5.jpg",
-      "description": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes."
-    },
-    {
-      "headline": "The State of Cybersecurity in the Age of AI",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX1BiTjlwdWREU2JFcXVqSmR2Y0FSeGd1bm1oZ1ZxUkt1eG1KODZCVkowUkxRZGFXQkNZSWFody1JVHpwNzdNTGg4aXRwVjRwNUtkdHlfb3ZUV0txWU5jVkNfSDdWbHVwOWRnenRVaWdMZm15NFAzeVltVDFXOERNX3dMcDY?oc=5",
-      "pub_date": 1796469360.0,
-      "article_url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-ovHwdm6pycOsuXaXYHEIedr7ffICfD8k_EhlFZ8kCLsBcGk8LMIrDzyRvSnU5av_lNNrBVqRmkUK41sc2qKEWT0MhvhZOjcyMcof6bQmEXU1fpBeacWYvJFtiKEje1YRWoDdtEpJxZJa6_PozfDkvKBOHyfz70zoNpKJ34qpcvRsaEfspt1l3UtDXjU/s1700/state.png",
-      "description": "A report featuring 10 cybersecurity companies examines AI agent governance, digital trust, threat detection, and evolving enterprise defenses."
-    },
-    {
-      "headline": "I let an AI agent organise my life and it became weirdly protective of me",
-      "source": "BBC",
-      "source_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zdWh2RTkzYXhyblp1N21fVnZfQlRaaEswNjFIVUpWRjZLeGFkdGlrZnB4UXpVUDBHbmFodkNOeGR6Mklucy1JdXVYRkZBRGFtUndaVl81aEVRMmM?oc=5",
-      "pub_date": 1796516898.0,
-      "article_url": "https://www.bbc.com/news/articles/cxvg21mzypyyo",
-      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/76ad/live/45b1abd0-efef-11f1-94e8-f5fc2bd6120d.jpg",
-      "description": "Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen."
-    },
-    {
-      "headline": "World in Brief: AI giants restrict access to cryptographic research; US Army completes execution by firing squad",
-      "source": "The Economist",
-      "source_url": "https://www.economist.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRTZnVjRXdzRtT1c5c0RySmhQSmdXcUNuYU44VktOOHctQmNVY2RzbDY2bUUxMWczcFVTTXBjemtEUkZ5LVlBa0JhTjQzUm50d2N4LThkNlNNZXRSa25ycHNZeXItUmhzbW5Eb1BCUzFVbld6NmFiTHlSOXNwTDhZakY5cllRY2hWS2hybHBKQXRnYm1Td0xj?oc=5",
-      "pub_date": 1796535158.0,
-      "article_url": "https://www.economist.com/the-world-in-brief/2026/12/06/98434807-4198-4ead-bc88-dd251b95f42e",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
+      "headline": "Exclusive: The NSA's secret scramble to slow down AI",
       "source": "Axios",
       "source_url": "https://www.axios.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0RTk1SE9oS09UMHpLQnJsc2FyZ185cmdGREZDTWxoNFp3UUY2eTlrTlFnc1FPYXpmSThrQzhlaE1rS0RPX0V2UGhLX3RZTG1HYjBkWHZiYnJkM0dHREZWSTV1RGh6VFJCZUc2OXZMOUptbmNaYkZJSkFBV3pILWs?oc=5",
-      "pub_date": 1796498979.0,
-      "article_url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtZ1lxN3EtTTBwVjRiN0FFRWNyT0w4R3NaYmdONXJ4My1QMzZGT3lHWUVmQUZQU3dSVWk4QlB4SmIzZjNuc1RzWXAtTi0tb3N0NVFLX0xjQmJqSFpuNmpaTHV6cmZtRTYtWC1ndWp6eVRnSGhwOFE?oc=5",
+      "pub_date": 1796566351.0,
+      "article_url": null,
       "image": null,
       "description": null
     },
     {
-      "headline": "First-ever fully AI movie hits theaters as Hollywood grapples with the technology's growing use",
-      "source": "CBS News",
-      "source_url": "https://www.cbsnews.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOFlTVDhxSHJHLTRKX20xWmZxMFRQRm1VMG9oQ1RQS1A5OVplWVJTMGlheGd4aXZHcWNFMkMwN05rajN5QzhRcmdwRlJDTFZnSzRrZUNJekd5b1J4Qk1tN3lqT0VXUm00UWE2QTlzcjNrWjR4N19lX2lQaEhBSlBpbmRGT3NJaDQ?oc=5",
-      "pub_date": 1796436306.0,
-      "article_url": "https://www.cbsnews.com/news/gods-dont-give-gifts-first-fully-ai-movie-theaters/",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/05/dbcf95b6-ced7-4276-ac11-431a9658978f/thumbnail/1200x630/849c569e34624262e2fd5bfa7573659d/1796436018209.png",
-      "description": "Every image in \"Gods Don't Give Gifts,\" a dark, dystopian science fiction film directed by Zack London, was created with generative artificial intelligence."
-    },
-    {
-      "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
-      "pub_date": 1796520137.0,
-      "article_url": "https://www.reuters.com/world/uk/uk-mi6-spy-chief-warns-ai-peril-says-conflict-with-russia-not-inexorable-2026-12-05/",
+      "headline": "AI Chatbots Have a Knack for Making Investors More Like Bogleheads",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS2pKbjFHUTRxNHdNNUVZUWNWRU45eHFIMHBUQ2RzZEVSVjJDWTJFMXphV05JbWw2Sm9ycDlUOUVXSFMyNjk3ejlGTGtWUnp6eHlpZlpJMWFmYWJUbkNXWTBPYlVIQ3JnSGw5SXlkRnIxT1U0QVZtY0tzeTNfSTVzcWtDWEpYUjRXSlhLTTg1bXBnR0UzUVpkY2V4dnktdjBIZ3BfbDZmck5CS3cwaVRHeWQwUmhUaUdCWTBBQUFn?oc=5",
+      "pub_date": 1796567400.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-06/ai-chatbots-steer-retail-investors-to-vanguard-s-vti-other-index-funds",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Fact-Checking Trump\u2019s Statements on A.I.",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lalhvdGNxTkhSMTJzUlVDX3BMc0ZFRG44UkFIVTdHSG9hc3ZGWGRIaGtlYVJ1X09GNTRiT1dZUGl0OXF3SFUwY0lld211WExLTHQzTDNEYlcxTDJrOHlJbmZhQ2ZQQUxyTE9OWGg1by1XVUp2ZHQ1RWY3OA?oc=5",
+      "pub_date": 1796464950.0,
+      "article_url": "https://www.nytimes.com/2026/12/05/us/politics/trump-fact-check-ai.html",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "source": "BBC",
+      "source_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuSGVaOVdMQ1JabnRLU2xWUmNUWnprb0ZXV1E5XzBsSjktTHgxZ0MxRjhFZEpPUTl3QklUS25rNXhFMXF1MjZLNldUMTF0cXpzRGtKMjNRTlhWVlE?oc=5",
+      "pub_date": 1796504186.0,
+      "article_url": "https://www.bbc.com/news/articles/ckreg03197ygo",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+      "description": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency."
+    },
+    {
+      "headline": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRy0zcXBybEZORUE3UFFxVEtYOEhtM0JnYk5PWmE1RFdLQ2d2aC1HOFBIaWd3LVhVMEEyOGEtenM2YVZyVlVzYTdrZnczRjFFbzRfYkhjN09mM01NRU9ObEpqcm5hSEFKVGM0QTJSRFRHdDJlQUhWUUxsVWdSbHl4UGRmQTVBbnVyVVhUeGZuNA?oc=5",
+      "pub_date": 1796498100.0,
+      "article_url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+      "image": "https://i.guim.co.uk/img/media/835735b9461d2b7effcd304dc24b0fb9eb65d8ea/301_0_2501_2001/master/2501.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6f65cecd1d49a67f055dcb66ccd79d0d",
+      "description": "The move comes after testing revealed weaknesses \u2060in the encoding that keeps data secure"
+    },
+    {
+      "headline": "OpenAI, Anthropic accelerate encryption overhaul to 2027 after AI models uncover security flaws",
+      "source": "Fox Business",
+      "source_url": "https://www.foxbusiness.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSnQ1ZEcwVGZCakRvcl83bGVVcUhLNDB0RUtSUTFad0RIQ0pRUjJZU2k4dDBIUDV2dC15VzlMTVVmNnFMUG0xbXlxLVU5Ul9jeHpqTXJBTDFEbURtVmZYYTEtaVNacHdjeXNMc3I4ZlJkX094Rml6NHFGaUxIUUcySmR0NHpUb1FKem5OMHFvNHRIcjFCVERLNkdPT0dIa3o0NWxzTXJudk5kaTA5NVZEMG1pN2pDdmlzdzF6eno2Qk1Ya2VtTGfSAcsBQVVfeXFMTUZJRXJNbHlja2JwVURsY19rNDZRN0hIM2dSSFVTVzBmZm5aVmhLSUM4UTJ0Sk5uNC1uc3RiXy1kbFczVm1fU2RvUTU0bndNNVdkMjloX3JyRWVxcy1EVEFHclBfQTJkcEkzazhEWnlMUGxscl9ORFR3d1R4Y3ZEQkZqSHphN09WQW5oeVZBMUMwX2pTWjJnbFFJU09jSVBKTXBvTDdOTHhRU1M5bTJJLTQwb1FxNVRaSmpxa1hBb0hveUFLczgzMzFPbHc?oc=5",
+      "pub_date": 1796567340.0,
+      "article_url": "https://www.foxbusiness.com/fox-news-tech/openai-anthropic-accelerate-encryption-overhaul-2027-ai-models-uncover-security-flaws",
+      "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/09/0/0/sam-altman-un-speech-2026.jpg?ve=1&tl=1",
+      "description": "OpenAI and Anthropic are accelerating their transition to post-quantum encryption to early 2027 after unreleased AI models exposed mathematical flaws in internet security."
+    },
+    {
+      "headline": "\u2018Stab in the back\u2019: Sellers close shops on Etsy in key Christmas period over new AI policy",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZUZaZXF1ZjFNVjZpSXRDOVlNcmNDN2d2UTFULTNxa0V6U1AtWWdhUHZvaURSSVIzVjU4d1MtNTZrMGdDeVprcEM1V2V4RUdHUEptMXlacW5DX1g4QmVEQjhrQUtEN3hiYlljX2l1U3F4d1YtZFFZRWlaSW1GU3NIa0ZSa3pCWnd2NHhPRkNCbGdyTlRkSzJaTVI2d3llcE1lZVlIUDYzT0cyX3ZKZGprMGRtX2UtVGZZWEdiR19uQ0w3aEZreloycHlaN21IUQ?oc=5",
+      "pub_date": 1796544000.0,
+      "article_url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+      "image": "https://i.guim.co.uk/img/media/c717b22b295c8cd9ac9f414fe76eeead52245385/36_26_4024_3221/master/4024.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=19ca0ec56e708a841607aae6e4f66824",
+      "description": "Move just before Christmas means losing festive sales but small businesses are angry their content could be used to train AI models"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-06T06:09:06.194394+00:00"
+  "fetched_at": "2026-12-06T15:53:27.041913+00:00"
 }

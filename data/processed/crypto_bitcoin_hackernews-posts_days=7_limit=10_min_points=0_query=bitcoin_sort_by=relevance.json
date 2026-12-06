@@ -9,7 +9,7 @@
       "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
       "hn_url": "https://news.ycombinator.com/item?id=50763308",
       "author": "futurecat",
-      "points": 216,
+      "points": 218,
       "num_comments": 52,
       "created_at": "2026-12-04T16:47:29Z",
       "object_id": "50763308",
@@ -37,8 +37,8 @@
       "url": "https://github.com/EspressoSystems/PQSB",
       "hn_url": "https://news.ycombinator.com/item?id=50780464",
       "author": "jv22222",
-      "points": 22,
-      "num_comments": 15,
+      "points": 47,
+      "num_comments": 42,
       "created_at": "2026-12-06T03:01:19Z",
       "object_id": "50780464",
       "image": "https://opengraph.githubassets.com/6387f811c189fcff092f534efca506fb380a242fe3575e85b154140d7c4e6bd4/EspressoSystems/PQSB",
@@ -89,11 +89,25 @@
       "site_name": "CNBC"
     },
     {
+      "title": "What if Bitcoin got cracked and nothing replaced it? It just went away.",
+      "url": "https://news.ycombinator.com/item?id=50773466",
+      "hn_url": "https://news.ycombinator.com/item?id=50773466",
+      "author": "AbstractH24",
+      "points": 14,
+      "num_comments": 23,
+      "created_at": "2026-12-05T13:44:51Z",
+      "object_id": "50773466",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": null
+    },
+    {
       "title": "No new Bitcoin puzzle cracked since July 2026",
       "url": "https://btcpuzzle.info/puzzles",
       "hn_url": "https://news.ycombinator.com/item?id=50774828",
       "author": "jwpapi",
-      "points": 13,
+      "points": 14,
       "num_comments": 4,
       "created_at": "2026-12-05T16:02:33Z",
       "object_id": "50774828",
@@ -107,7 +121,7 @@
       "url": "https://twitter.com/Polymarket/status/2128903743504629762",
       "hn_url": "https://news.ycombinator.com/item?id=50770145",
       "author": "JDDunn9",
-      "points": 13,
+      "points": 14,
       "num_comments": 4,
       "created_at": "2026-12-05T04:05:50Z",
       "object_id": "50770145",
@@ -115,20 +129,6 @@
       "description": "BREAKING: 95 dormant Bitcoin addresses dating back to the Satoshi era have moved 4,750 BTC over the past 2 days.",
       "favicon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png",
       "site_name": "X (formerly Twitter)"
-    },
-    {
-      "title": "What if Bitcoin got cracked and nothing replaced it? It just went away.",
-      "url": "https://news.ycombinator.com/item?id=50773466",
-      "hn_url": "https://news.ycombinator.com/item?id=50773466",
-      "author": "AbstractH24",
-      "points": 12,
-      "num_comments": 21,
-      "created_at": "2026-12-05T13:44:51Z",
-      "object_id": "50773466",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": null
     },
     {
       "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
@@ -145,7 +145,7 @@
       "site_name": "bloomberg.com"
     }
   ],
-  "total_hits": 34,
+  "total_hits": 37,
   "has_metadata": true,
-  "fetched_at": "2026-12-06T06:08:47.328536+00:00"
+  "fetched_at": "2026-12-06T15:52:58.252815+00:00"
 }
