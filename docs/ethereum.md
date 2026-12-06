@@ -3,7 +3,7 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-06T06:09:15.635342+00:00'
+updated: '2026-12-06T15:53:28.980668+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
@@ -18,7 +18,7 @@ data_types:
 
 Live Ethereum monitoring dashboard
 
-**Last Updated:** December 06, 2026 at 06:09 UTC  
+**Last Updated:** December 06, 2026 at 15:53 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -42,27 +42,27 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Chart
 
-**24h:** -1.2%  
-**7d:** -16.4%  
-**30d:** -37.8%  
-**90d:** -43.9%  
-**1y:** -54.5%  
+**24h:** +9.4%  
+**7d:** -13.7%  
+**30d:** -35.8%  
+**90d:** -42.1%  
+**1y:** -53.1%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $170.16B
-Rank #3
+**Market Cap:** $175.68B
+Rank #2
 
-**Circulating Supply:** 122,279,249 ETH
+**Circulating Supply:** 122,279,247 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--71.9%
+-71.0%
 
 **All-Time Low:** $0.43
-+321141.9%
++331694.4%
 
 ---
 
@@ -120,7 +120,7 @@ Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP 
 
 Post quantum & post AI urgency at DEFCON 2-3, Ethlabs proposed pqai27 & withdrew quick slots from Hegotá upgrade, Glamsterdam gas repricing findings due November 16
 
-🔗 [Ethereal news](https://ethereal.news/ethereal-news-weekly-47/) • 22d ago
+🔗 [Ethereal news](https://ethereal.news/ethereal-news-weekly-47/) • 23d ago
 
 ---
 
@@ -128,7 +128,7 @@ Post quantum & post AI urgency at DEFCON 2-3, Ethlabs proposed pqai27 & withdrew
 
 Hi all, I’ve been using Ledger for years but lately I’ve started rethinking about keeping my funds there. Between all the data leaks, security incidents and stories about wallets getting compromised and even regulated sellers selling compromised Ledgers. I'm honestly becoming more paranoid about where I store my crypto and I've also never been particularly happy with the Ledger experience. As ZachXBT recommended I am thinking to store my crypto into a blank laptop or something, so for you, what's the current best wallet to store crypto? Thanks
 
-23d ago
+24d ago
 
 ---
 
@@ -152,15 +152,31 @@ Why Ethereum should become post-quantum and post-AI in 2027, and what that means
 
 ## Google News: "ethereum"
 
-**[Could Ethereum Be Among the Best Bets to Survive the Quantum Threat?](https://www.nasdaq.com/articles/could-ethereum-be-among-best-bets-survive-quantum-threat)**
+**[A security warning about the BN254 curve](https://blog.ethereum.org/2026/12/06/bn254-security-warning)**
 
-Nasdaq • 2h ago
+This is a security warning about BN254, a curve relied upon by Tornado Cash and other SNARK-based systems across Ethereum and other networks. BN254 should now...
+
+ethereum.org • 1h ago
+
+---
+
+**[Could Ethereum Be Among the Best Bets to Survive the Quantum Threat?](https://finance.yahoo.com/markets/crypto/articles/could-ethereum-among-best-bets-034614635.html)**
+
+Fears about quantum computing are pushing blockchains to rethink the digital locks that protect their coins. Ethereum started early, but its biggest test is still ahead.
+
+Yahoo Finance • 12h ago
 
 ---
 
 **[ETH news: Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade](https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade)**
 
-CoinDesk • 1d ago
+CoinDesk • 2d ago
+
+---
+
+**[Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning](https://www.barrons.com/articles/bitcoin-crash-xrp-ethereum-price-mstr-stock-02ebe520)**
+
+Barron's • 2d ago
 
 ---
 
@@ -178,23 +194,9 @@ TradingView • 1d ago
 
 ---
 
-**[Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning](https://www.barrons.com/articles/bitcoin-crash-xrp-ethereum-price-mstr-stock-02ebe520)**
+**[Why could Bitcoin struggle more than Ethereum with quantum-security upgrades?](https://www.investing.com/news/cryptocurrency-news/why-could-bitcoin-struggle-more-than-ethereum-with-quantumsecurity-upgrades-5069528)**
 
-Barron's • 2d ago
-
----
-
-**[Bitcoin Drowns Below $52,000, Ethereum, XRP, Dogecoin Also Crumble as Quantum Fears Trigger Bloodbath: Co](https://www.benzinga.com/crypto/cryptocurrency/26/12/63860928/bitcoin-ethereum-xrp-dogecoin-crypto-quantum-fears)**
-
-Benzinga • 2d ago
-
----
-
-**[Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares](https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707)**
-
-Developers are outlining migration timelines and testing quantum-resistant signatures while security agencies warn of new cryptographic breakthroughs.
-
-The Block • 2d ago
+Investing.com • 8h ago
 
 ---
 
@@ -206,9 +208,11 @@ Dust2.us • 1d ago
 
 ---
 
-**[234 Blog Posts To Learn About Ethereum Blockchain](https://news.google.com/rss/articles/CBMifEFVX3lxTE9JVUFVQ2NJRjZlZmt1YURhUDF2OE5GRjN0bjZLODdMMVRieGxtZHpYMUJFald4RFB1dHNlSTkzSEhtc29WOUdiU0xuQU5WT0xDWWpORG5ySlp5dmprMlZxNmRUcTg0ZzBKamNicGs5b2ltZE54WnJ3c1ZZWDM?oc=5)**
+**[‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum](https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629)**
 
-HackerNoon • 1h ago
+EthLabs researchers said Ethereum has been preparing for post-quantum readiness for years and described the current period as its moment.
+
+The Block • 1d ago
 
 ---
 
@@ -216,7 +220,7 @@ HackerNoon • 1h ago
 
 Ethereum's crash pushed it below Tether in market value. Here is why a dollar-pegged stablecoin now ranks second in crypto.
 
-24/7 Wall St. • 15h ago
+24/7 Wall St. • 1d ago
 
 ---
 
@@ -224,23 +228,33 @@ Ethereum's crash pushed it below Tether in market value. Here is why a dollar-pe
 
 ## YouTube Videos: "ethereum"
 
-**[Ethereum Is Heading to $1,000](https://www.youtube.com/watch?v=qyAK45e5h8c)**
-
-Ethereum broke below its swing lows around $1380 and $1520 and seems to be on its way toward $1000. It is still holding up a ...
-
-📺 More Crypto Online
-
-👁️ 7K • 👍 168 • 💬 9 • ⏱️ 7:05 • 9h ago
-
----
-
 **[🚨 BTC &amp; ETH: SELL ALL NOW AND RUN?!?!?!](https://www.youtube.com/watch?v=8bnafH2ldMI)**
 
 Bitcoin, Ethereum and the rest of crypto are dying. What happened? Is it a real threat? What to do now? ---------- Join Copy ...
 
 📺 Thomas Kralow
 
-👁️ 35K • 👍 2K • 💬 46 • ⏱️ 6:06 • 1d ago
+👁️ 36K • 👍 2K • 💬 48 • ⏱️ 6:06 • 2d ago
+
+---
+
+**[Ethereum Is Heading to $1,000](https://www.youtube.com/watch?v=qyAK45e5h8c)**
+
+Ethereum broke below its swing lows around $1380 and $1520 and seems to be on its way toward $1000. It is still holding up a ...
+
+📺 More Crypto Online
+
+👁️ 9K • 👍 200 • 💬 16 • ⏱️ 7:05 • 19h ago
+
+---
+
+**[BITCOIN CRASH: RARE SIGNAL CONFIRMED (Urgent Update)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=ultLenqCLuY)**
+
+BITCOIN CRASH: RARE SIGNAL CONFIRMED (Urgent Update)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+
+📺 Crypto World
+
+👁️ 17K • 👍 396 • 💬 54 • ⏱️ 21:29 • 6h ago
 
 ---
 
@@ -250,47 +264,7 @@ My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe 
 
 📺 Crypto Nutshell
 
-👁️ 11K • 👍 144 • 💬 26 • ⏱️ 27:09 • 1d ago
-
----
-
-**[BITCOIN EMERGENCY: $42,000 HIT, BUT BE WARNED (Urgent)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=4ZeWQ0e3IY4)**
-
-BITCOIN EMERGENCY: $42000 HIT, BUT BE WARNED (Urgent)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
-
-📺 Crypto World
-
-👁️ 37K • 👍 520 • 💬 146 • ⏱️ 31:06 • 18h ago
-
----
-
-**[Bitcoin &amp; Ethereum Price Analysis Today | Market Trend &amp; Next Move | BTC &amp; ETH Price Prediction 2026](https://www.youtube.com/watch?v=vdGp89qzku8)**
-
-Bitcoin & Ethereum Price Analysis Today | Market Trend & Next Move | BTC & ETH Price Prediction 2026 Premium on Telegram ...
-
-📺 Profit First
-
-👁️ 601 • 👍 80 • ⏱️ 7:41 • 2h ago
-
----
-
-**[The Crash That Nearly BROKE Ethereum](https://www.youtube.com/watch?v=kNdpVGxBgP4)**
-
-Coin Bureau Telegram https://t.me/+VIoklpxjMsBhNWFh Get The Hottest Crypto Deals https://www.coinbureau.com/deals/ ...
-
-📺 Coin Bureau
-
-👁️ 50K • 👍 620 • 💬 40 • ⏱️ 24:52 • 2d ago
-
----
-
-**[Tom Lee :&quot;A TSUNAMI Is Coming For Bitcoin &amp; Ethereum” | 2026 Crypto Prediction](https://www.youtube.com/watch?v=Em6Ze-O83Mo)**
-
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
-
-📺 Crypto Nutshell
-
-👁️ 13K • 👍 127 • 💬 23 • ⏱️ 28:07 • 2d ago
+👁️ 12K • 👍 147 • 💬 27 • ⏱️ 27:09 • 1d ago
 
 ---
 
@@ -300,27 +274,57 @@ Try Premium for 7 days: https://the-bitcoin-strategy.com/r/dr8MYHuE My Chart Sof
 
 📺 Bitcoin Strategy
 
-👁️ 5K • 👍 57 • 💬 7 • ⏱️ 8:03 • 1d ago
+👁️ 6K • 👍 59 • 💬 7 • ⏱️ 8:03 • 2d ago
 
 ---
 
-**[Tom Lee &amp; Lyn Alden :“This Is EXACTLY How The 2027 Bull Run Starts” [BTC &amp; ETH Prediction 2027]](https://www.youtube.com/watch?v=CnK1Rte7yis)**
+**[BitMine Stock at $14: Is the Ethereum Opportunity Falling Apart? 🚀 #bmnr  #bmnrstock](https://www.youtube.com/watch?v=gyh5oVeTE7w)**
+
+Join this channel to get access to perks: https://www.youtube.com/channel/UCnh2G2rvrQ5fHrPwOIa47Aw/join Disclaimer This is ...
+
+📺 TRADING  NEWS
+
+👁️ 8 • ⏱️ 10:55 • 4h ago
+
+---
+
+**[Bitcoin &amp; Ethereum Price Analysis Today | Market Trend &amp; Next Move | BTC &amp; ETH Price Prediction 2026](https://www.youtube.com/watch?v=vdGp89qzku8)**
+
+Bitcoin & Ethereum Price Analysis Today | Market Trend & Next Move | BTC & ETH Price Prediction 2026 Premium on Telegram ...
+
+📺 Profit First
+
+👁️ 4K • 👍 128 • 💬 7 • ⏱️ 7:41 • 12h ago
+
+---
+
+**[Tom Lee :&quot;A TSUNAMI Is Coming For Bitcoin &amp; Ethereum” | 2026 Crypto Prediction](https://www.youtube.com/watch?v=Em6Ze-O83Mo)**
 
 My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
 
 📺 Crypto Nutshell
 
-👁️ 14K • 👍 258 • 💬 31 • ⏱️ 22:40 • 13h ago
+👁️ 13K • 👍 128 • 💬 23 • ⏱️ 28:07 • 2d ago
 
 ---
 
-**[Ethereum vs A.I. Panic🔥William Mougayar INTERVIEW](https://www.youtube.com/watch?v=I9Yz2OJNJJM)**
+**[BITCOIN EMERGENCY: $42,000 HIT, BUT BE WARNED (Urgent)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=4ZeWQ0e3IY4)**
 
-The NSA is warning that AI companies have made private discoveries affecting today's encryption, and big tech is urging ...
+BITCOIN EMERGENCY: $42000 HIT, BUT BE WARNED (Urgent)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
 
-📺 Paul Barron Network
+📺 Crypto World
 
-👁️ 35K • 👍 797 • 💬 43 • ⏱️ 35:57 • 2d ago
+👁️ 40K • 👍 534 • 💬 199 • ⏱️ 31:06 • 1d ago
+
+---
+
+**[Ethereum CRASHES Below $1,400: 3 Major ETH Updates](https://www.youtube.com/watch?v=JC56tsjE834)**
+
+Ethereum drops below $1400, developers prioritize quantum-resistant security for 2027, and StarkWare proposes a new ...
+
+📺 That crypto show
+
+👁️ 651 • 👍 3 • 💬 1 • ⏱️ 0:36 • 1d ago
 
 ---
 
