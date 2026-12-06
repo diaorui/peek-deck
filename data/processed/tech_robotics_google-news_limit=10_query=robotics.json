@@ -15,34 +15,24 @@
       "description": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\"."
     },
     {
-      "headline": "Robins Depot to Add Humanoid Robots for Faster Aircraft Inspections",
-      "source": "Air & Space Forces Magazine",
-      "source_url": "https://www.airandspaceforces.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMEV3alc4ZzFJaFFqeWVha3BWT3hQUXZMb2VpY0pFU2x0ZzhpSEhsci16cVJQOTJyb1F0QlNkejdsUlktUXRQc28wLXpNb2g1V2hHektQVmpwZjhCVEQ0MF9XSUFrbm1LUV8ycHdCbDZER1Bxb1BSRkdfai1udmFnRU1GZjdJTTRlV1paaTIxbW9xYmtDN1Z6LU9renViVjdnN3k4?oc=5",
-      "pub_date": 1796426054.0,
-      "article_url": "https://www.airandspaceforces.com/robins-air-force-depot-humanoid-robots-faster-aircraft-inspections/",
-      "image": null,
-      "description": "Aircraft inspectors at the Warner Robins Air Logistics Complex in Georgia will soon get humanoid robots to go with ground and aerial drones."
+      "headline": "Swipe right on androids? China proposes rulebook on robot romance",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNXzAzUXVmNlN2RGFnTjVJWVB0T1lVdUpIMDJ4b2xQa2ZFTkMwNHBXRlF4VERDTFlVUEZzNFI5UFN6U0MtcDdsTmszNWlURU1jaVhDcjdpYkhreXd1TnFOV0I1NndXU1NpRndSWHF2cXhCel8zZWZ6ZENjVkZMc2c2bQ?oc=5",
+      "pub_date": 1796372181.0,
+      "article_url": "https://www.cnn.com/2026/12/04/tech/china-robot-relationship-rules-intl-hnk",
+      "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2303264667.jpg?c=16x9&q=w_800,c_fill",
+      "description": "Forget worrying about robots taking over the world. Chinese regulators are worried they might steal your heart instead."
     },
     {
       "headline": "OpenMind Teaches Robots to Read Human Behavior",
       "source": "EE Times",
       "source_url": "https://www.eetimes.com",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LQ0hXazNuQlRPNzJwVDdlUGpDNVVCWWpqcEJNandtT01VUTBPNzRsTDhVZ2ZWbXkzNmRoNDZJcXljZTVRMDEzMERwcG8tdTNnQkdpN2FKb2hNRGloNk04UlhTSERRU0Yt?oc=5",
-      "pub_date": 1796425259.0,
-      "article_url": "https://www.eetimes.com/teaching-robots-to-read-the-room/",
+      "pub_date": 1796425290.0,
+      "article_url": null,
       "image": null,
       "description": null
-    },
-    {
-      "headline": "How Cute Robot Beeps Quietly Boost Trust",
-      "source": "IEEE Spectrum",
-      "source_url": "https://spectrum.ieee.org",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1laktjWEt6NEhzMlYtUS1kNjNaYkpMXzNwa0IxVWIzTE9Dc25qLWhsZnh4UXFlZlpBazloems3RV9ZRmVhMGwxTHFSTi1qaHc?oc=5",
-      "pub_date": 1796371200.0,
-      "article_url": "https://spectrum.ieee.org/robot-sounds",
-      "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68563173&width=1200&height=600&coordinates=0%2C50%2C0%2C50",
-      "description": "Should our robots talk to us, or can we do better?"
     },
     {
       "headline": "Robots are finally folding towels",
@@ -55,24 +45,34 @@
       "description": "Don't let \u2018The Jetsons\u2019 fool you. Folding laundry is a challenge."
     },
     {
-      "headline": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo | NVIDIA Technical Blog",
-      "source": "NVIDIA Developer",
-      "source_url": "https://developer.nvidia.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcURDSk5EVDZtOVY3NnlodU5pbkQwUkozTDJwSzBIbE1CSndGSnFmTDYxMDY0dzNsUEZzaVJSbVNsSFhLcEFuc1RQUUxVcmhOQTRqb2RDOU9YczB1Q1FKR09Rd0YyMzZJWXpQZUZ5NTdKaDIzcncxdzdpdEgtSk5oMWxUd1BJQnMta1pJT09PV3laVkVldlNaRkRpUEhNUQ?oc=5",
-      "pub_date": 1796300737.0,
-      "article_url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
-      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/image9-4.webp",
-      "description": "As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and scene context. This post introduces an\u2026"
+      "headline": "How Cute Robot Beeps Quietly Boost Trust",
+      "source": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1laktjWEt6NEhzMlYtUS1kNjNaYkpMXzNwa0IxVWIzTE9Dc25qLWhsZnh4UXFlZlpBazloems3RV9ZRmVhMGwxTHFSTi1qaHc?oc=5",
+      "pub_date": 1796371200.0,
+      "article_url": "https://spectrum.ieee.org/robot-sounds",
+      "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68563173&width=1200&height=600&coordinates=0%2C50%2C0%2C50",
+      "description": "Should our robots talk to us, or can we do better?"
     },
     {
-      "headline": "\u2018A serial fraudster\u2019: Cofounder sues SoMa robotics company Foundation",
-      "source": "The San Francisco Standard",
-      "source_url": "https://sfstandard.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUTc2TktkWnFhaVhGRlhHQ0NBOUcxWkRXLVdpcEVMTVJITmN1UHdQLVRjTWpMOVQ0ZjRNY0QxcGQyUXFJamdMM2x6WmFoWlFqQVE4aDUwWXJpNU9EZUxITWM4THVyeDZ3Nk9XaXYyaHpGNDhnRnB0UmJZY210QmlsLVptODFtUFZQeV84cmhRSW9STS1iYlJNY3JJUVB5MWNC?oc=5",
-      "pub_date": 1796431445.0,
-      "article_url": "https://sfstandard.com/2026/12/04/serial-fraudster-cofounder-sues-soma-robotics-company-foundation/",
-      "image": "https://assets2.sfstandard.com/image/994911177489/image_thr6q16dft1f3an9i8g2uv4i50/-C100.00%25x39.38%25%2C0.00%25%2C6.64%25-S1200x630-FPNG",
-      "description": "Allegations of unpaid debts and deception rock the startup."
+      "headline": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "source": "The Verge",
+      "source_url": "https://www.theverge.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU2pHWmVMeXJfeVNrWVZweUNpUEJQNGI1ZUd3WlhOMmdZSXd4Szl4SUk3a1RpMDlYOXlYZzVzZ25wcWM1TENBaHl6Q3FZaXVIQ0FCQ0dSUjdtdWV1VU4tajhtU0EwVXpsWGVsM2lnNEJkYTNSaEIyb0J3Rkt2a0JYc1dPNzZtVnl2dFhBR0pQcmExYllSNU9lM0RwM3pCRzdMNFN3cW9qdlJ6LUVzczRyYmlRT2R2ckxjRHR5dWJ3?oc=5",
+      "pub_date": 1796482800.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Robins Depot to Add Humanoid Robots for Faster Aircraft Inspections",
+      "source": "Air & Space Forces Magazine",
+      "source_url": "https://www.airandspaceforces.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMEV3alc4ZzFJaFFqeWVha3BWT3hQUXZMb2VpY0pFU2x0ZzhpSEhsci16cVJQOTJyb1F0QlNkejdsUlktUXRQc28wLXpNb2g1V2hHektQVmpwZjhCVEQ0MF9XSUFrbm1LUV8ycHdCbDZER1Bxb1BSRkdfai1udmFnRU1GZjdJTTRlV1paaTIxbW9xYmtDN1Z6LU9renViVjdnN3k4?oc=5",
+      "pub_date": 1796426054.0,
+      "article_url": "https://www.airandspaceforces.com/robins-air-force-depot-humanoid-robots-faster-aircraft-inspections/",
+      "image": null,
+      "description": "Aircraft inspectors at the Warner Robins Air Logistics Complex in Georgia will soon get humanoid robots to go with ground and aerial drones."
     },
     {
       "headline": "Helpful, Honest, and Harmless Robots",
@@ -85,26 +85,26 @@
       "description": null
     },
     {
-      "headline": "Prosperous Robotics and a vision for the future",
-      "source": "KELOLAND.com",
-      "source_url": "https://www.keloland.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcm5SRWpGS1R0RGhObVpVU1VBYjVxZUNGdTJHenU5TjVUWUp6T0ZmVHF0eW95OWxaeXRKS3hHR08xd1U1eUhFbDhFT05KUWRiT2ZxbS1aMUNERThVZ21BNDRFSGRDM2d0MnRpTDZvbVpDTVplRWdpdGxiQmU4SUJCQXY3Nll1b3Z3Q2xDZ3hlWVAwSUHSAZgBQVVfeXFMTTJSSDlxYjF2Szg2a25udTU5SWR6N3hlTkR0MGFJdTZFX0tVSGhwNUxMbnZEbEVaVkpJU25YYUd3cU9na2xXdkFCM1oydXNLTHVDLUtjdjkyNkxOXzhfd3YyaEgtN3NVcjVKNEY3RVVlWXJiZFBJU2JDTjFVUlE0UTJOODZYblB2MW9LcGpBVDhLZklkd2ItNkc?oc=5",
-      "pub_date": 1796444752.0,
-      "article_url": null,
+      "headline": "Robots Need Touch: New Insights On Physical AI",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeFc2a1dSMXp2ZXc3WU10MTlVRW1sZGYxSS14dHNTaGtXdjBqLV9tV1kyY05DWFgza0hZdmVoNERzNEMtX19jd21RcGxZNDkxT0JPSnVNYW9Db2lDYk55NVFFdnFPYllZcC1ZWmZ3NjRzSDRGa1FWUWpjRm41UW82aThrMjJmS0xQMnZST2NCeDhmSFhHdmFkUXNOM1B1dw?oc=5",
+      "pub_date": 1796567932.0,
+      "article_url": "https://www.forbes.com/sites/johnwerner/2026/12/06/robots-need-touch-new-insights-on-physical-ai/",
       "image": null,
       "description": null
     },
     {
-      "headline": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU2pHWmVMeXJfeVNrWVZweUNpUEJQNGI1ZUd3WlhOMmdZSXd4Szl4SUk3a1RpMDlYOXlYZzVzZ25wcWM1TENBaHl6Q3FZaXVIQ0FCQ0dSUjdtdWV1VU4tajhtU0EwVXpsWGVsM2lnNEJkYTNSaEIyb0J3Rkt2a0JYc1dPNzZtVnl2dFhBR0pQcmExYllSNU9lM0RwM3pCRzdMNFN3cW9qdlJ6LUVzczRyYmlRT2R2ckxjRHR5dWJ3?oc=5",
-      "pub_date": 1796482800.0,
-      "article_url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
-      "description": "The self-driving car industry is doing AI and robotics all wrong, says the cofounder of world model maker Odyssey."
+      "headline": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo | NVIDIA Technical Blog",
+      "source": "NVIDIA Developer",
+      "source_url": "https://developer.nvidia.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcURDSk5EVDZtOVY3NnlodU5pbkQwUkozTDJwSzBIbE1CSndGSnFmTDYxMDY0dzNsUEZzaVJSbVNsSFhLcEFuc1RQUUxVcmhOQTRqb2RDOU9YczB1Q1FKR09Rd0YyMzZJWXpQZUZ5NTdKaDIzcncxdzdpdEgtSk5oMWxUd1BJQnMta1pJT09PV3laVkVldlNaRkRpUEhNUQ?oc=5",
+      "pub_date": 1796300737.0,
+      "article_url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
+      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/image9-4.webp",
+      "description": "As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and scene context. This post introduces an\u2026"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-06T06:09:10.868845+00:00"
+  "fetched_at": "2026-12-06T15:53:25.069299+00:00"
 }
