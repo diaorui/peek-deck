@@ -33,6 +33,20 @@
       "site_name": "CNBC"
     },
     {
+      "title": "Practical Quantum Safe Bitcoin",
+      "url": "https://github.com/EspressoSystems/PQSB",
+      "hn_url": "https://news.ycombinator.com/item?id=50780464",
+      "author": "jv22222",
+      "points": 22,
+      "num_comments": 15,
+      "created_at": "2026-12-06T03:01:19Z",
+      "object_id": "50780464",
+      "image": "https://opengraph.githubassets.com/6387f811c189fcff092f534efca506fb380a242fe3575e85b154140d7c4e6bd4/EspressoSystems/PQSB",
+      "description": "Contribute to EspressoSystems/PQSB development by creating an account on GitHub.",
+      "favicon": "https://github.githubassets.com/favicons/favicon.png",
+      "site_name": "GitHub"
+    },
+    {
       "title": "Binance serves North Korean hackers court order via 23,444 tiny Bitcoin payments",
       "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
       "hn_url": "https://news.ycombinator.com/item?id=50733234",
@@ -75,18 +89,46 @@
       "site_name": "CNBC"
     },
     {
+      "title": "No new Bitcoin puzzle cracked since July 2026",
+      "url": "https://btcpuzzle.info/puzzles",
+      "hn_url": "https://news.ycombinator.com/item?id=50774828",
+      "author": "jwpapi",
+      "points": 13,
+      "num_comments": 4,
+      "created_at": "2026-12-05T16:02:33Z",
+      "object_id": "50774828",
+      "image": "https://btcpuzzle.info/icons/og-image.png?v=y193VQrotaO8_8v_Er9CJt1aseaiaa-DGEe2hDDmqx0",
+      "description": "The list of all 160 Bitcoin puzzle wallets: addresses, rewards, found private keys and the puzzles the pool is scanning.",
+      "favicon": "https://btcpuzzle.info/icons/apple-touch-icon.png?v=vXuHRPKqbgheEytfVuoTsQ_X9e2Uu5Hu037VfCDaVRU",
+      "site_name": "BTC Puzzle"
+    },
+    {
       "title": "Bitcoin addresses dating back to the Satoshi era have moved 4,750 BTC",
       "url": "https://twitter.com/Polymarket/status/2128903743504629762",
       "hn_url": "https://news.ycombinator.com/item?id=50770145",
       "author": "JDDunn9",
       "points": 13,
-      "num_comments": 3,
+      "num_comments": 4,
       "created_at": "2026-12-05T04:05:50Z",
       "object_id": "50770145",
       "image": "https://pbs.twimg.com/profile_images/2005664281002491904/bz2ZO_nU_400x400.jpg",
       "description": "BREAKING: 95 dormant Bitcoin addresses dating back to the Satoshi era have moved 4,750 BTC over the past 2 days.",
       "favicon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png",
       "site_name": "X (formerly Twitter)"
+    },
+    {
+      "title": "What if Bitcoin got cracked and nothing replaced it? It just went away.",
+      "url": "https://news.ycombinator.com/item?id=50773466",
+      "hn_url": "https://news.ycombinator.com/item?id=50773466",
+      "author": "AbstractH24",
+      "points": 12,
+      "num_comments": 21,
+      "created_at": "2026-12-05T13:44:51Z",
+      "object_id": "50773466",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": null
     },
     {
       "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
@@ -101,51 +143,9 @@
       "description": null,
       "favicon": null,
       "site_name": "bloomberg.com"
-    },
-    {
-      "title": "Bitcoin drops to 2 year low after NSA warns AI discoveries threaten cryptography",
-      "url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography",
-      "hn_url": "https://news.ycombinator.com/item?id=50749931",
-      "author": "devonnull",
-      "points": 12,
-      "num_comments": 1,
-      "created_at": "2026-12-03T18:06:46Z",
-      "object_id": "50749931",
-      "image": "https://images.euronews.com/articles/stories/10/01/86/72/1200x675_cmsv2_1c52dd0d-7b33-58ef-b15f-3408d97d4304-10018672.jpg",
-      "description": "Bitcoin and Ether tumbled on Thursday after the NSA warned that AI discoveries and advances in quantum computing threaten cryptography. Cloudflare's CEO said users should assume two common cryptographic methods are affected, including one Bitcoin uses to sign transactions.",
-      "favicon": "https://www.euronews.com/apple-touch-icon.png",
-      "site_name": "euronews"
-    },
-    {
-      "title": "What if Bitcoin got cracked and nothing replaced it? It just went away.",
-      "url": "https://news.ycombinator.com/item?id=50773466",
-      "hn_url": "https://news.ycombinator.com/item?id=50773466",
-      "author": "AbstractH24",
-      "points": 11,
-      "num_comments": 17,
-      "created_at": "2026-12-05T13:44:51Z",
-      "object_id": "50773466",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": null
-    },
-    {
-      "title": "No new Bitcoin puzzle cracked since July 2026",
-      "url": "https://btcpuzzle.info/puzzles",
-      "hn_url": "https://news.ycombinator.com/item?id=50774828",
-      "author": "jwpapi",
-      "points": 11,
-      "num_comments": 4,
-      "created_at": "2026-12-05T16:02:33Z",
-      "object_id": "50774828",
-      "image": "https://btcpuzzle.info/icons/og-image.png?v=y193VQrotaO8_8v_Er9CJt1aseaiaa-DGEe2hDDmqx0",
-      "description": "The list of all 160 Bitcoin puzzle wallets: addresses, rewards, found private keys and the puzzles the pool is scanning.",
-      "favicon": "https://btcpuzzle.info/icons/apple-touch-icon.png?v=vXuHRPKqbgheEytfVuoTsQ_X9e2Uu5Hu037VfCDaVRU",
-      "site_name": "BTC Puzzle"
     }
   ],
-  "total_hits": 33,
+  "total_hits": 34,
   "has_metadata": true,
-  "fetched_at": "2026-12-05T23:52:20.320725+00:00"
+  "fetched_at": "2026-12-06T06:08:47.328536+00:00"
 }
