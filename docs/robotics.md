@@ -3,21 +3,21 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-05T23:52:47.453826+00:00'
+updated: '2026-12-06T06:09:15.637251+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- news
 - social
 - videos
+- news
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Last Updated:** December 05, 2026 at 23:52 UTC  
+**Last Updated:** December 06, 2026 at 06:09 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -44,7 +44,7 @@ Hey everyone! I’ve been exploring robot learning, world models, and physical A
 
 We're now testing Asimov 1 outdoors, starting with the new walking gait. We're writing a paper on it and plan to open-source it.
 
-20d ago
+21d ago
 
 ---
 
@@ -76,7 +76,7 @@ Hello, I want to participate in th genius robotics olympiad. The allowed kits ar
 
 Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie chassis and an accelerometer and gyroscope sensor,all of which wirelessly controlled Im trying to make the wires look better cuz rn its just wire hell... Im tryna use single core wire so any advice?
 
-20d ago
+21d ago
 
 ---
 
@@ -126,51 +126,25 @@ Air & Space Forces Magazine • 1d ago
 
 ---
 
-**[Delivery robots are learning sidewalk manners](https://www.foxnews.com/tech/delivery-robots-learning-sidewalk-manners)**
-
-Serve Robotics' Shared-Space Foundation Model helps delivery robots learn sidewalk etiquette, with CEO Ali Kashani reporting 20% faster moves in crowds.
-
-Fox News • 1d ago
-
----
-
-**[Agility Robotics Rockets Higher, But Is This Move Overdone? Here’s What Investors Are Watching Right Now.](https://www.barchart.com/story/news/9156581/agility-robotics-rockets-higher-but-is-this-move-overdone-heres-what-investors-are-watching-right-now)**
-
-Barchart.com • 8h ago
-
----
-
-**[Chinese robot soldier emerges as US-China tech war expands to humanoids](https://www.abc.net.au/news/2026-12-06/chinese-humanoid-robot-soldier-revealed-china-us-export-rules/107446938)**
-
-China leads the humanoid robots industry, but new trade restrictions on exports reveal growing tensions between superpowers.
-
-ABC News & Headlines – Australian Broadcasting Corporation • 5h ago
-
----
-
 **[OpenMind Teaches Robots to Read Human Behavior](https://www.eetimes.com/teaching-robots-to-read-the-room/)**
 
 EE Times • 1d ago
 
 ---
 
-**[Macau hosts major AI, robotics expo in bid to rival Las Vegas CES](https://www.scmp.com/tech/tech-trends/article/3376749/macau-hosts-major-ai-robotics-expo-bid-rival-las-vegas-ces-amid-us-china-tech-curbs)**
+**[How Cute Robot Beeps Quietly Boost Trust](https://spectrum.ieee.org/robot-sounds)**
 
-South China Morning Post • 1d ago
+Should our robots talk to us, or can we do better?
 
----
-
-**[China unveils humanoid robotic soldier, showcases human-machine combat integration](https://www.globaltimes.cn/page/202612/1375547.shtml)**
-
-China has unveiled a lifelike humanoid robot soldier, with CCTV's military channel releasing footage of the machine carrying out a wide range of combat tasks alongside quadruped
-
-Global Times • 2d ago
+IEEE Spectrum • 1d ago
 
 ---
 
-**[China Proposes Rules to Limit Human-Robot Romance](https://gizmodo.com/china-really-doesnt-want-people-to-fall-in-love-with-humanoid-robots-2000848559)**
+**[Robots are finally folding towels](https://www.popsci.com/technology/robots-folding-towels/)**
 
-Gizmodo • 2d ago
+Don't let ‘The Jetsons’ fool you. Folding laundry is a challenge.
+
+Popular Science • 2d ago
 
 ---
 
@@ -179,6 +153,34 @@ Gizmodo • 2d ago
 As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and scene context. This post introduces an…
 
 NVIDIA Developer • 2d ago
+
+---
+
+**[‘A serial fraudster’: Cofounder sues SoMa robotics company Foundation](https://sfstandard.com/2026/12/04/serial-fraudster-cofounder-sues-soma-robotics-company-foundation/)**
+
+Allegations of unpaid debts and deception rock the startup.
+
+The San Francisco Standard • 1d ago
+
+---
+
+**[Helpful, Honest, and Harmless Robots](https://alignment.anthropic.com/2026/hhh-robots/)**
+
+Anthropic Alignment Science Blog • 1d ago
+
+---
+
+**[Prosperous Robotics and a vision for the future](https://news.google.com/rss/articles/CBMikwFBVV95cUxOcm5SRWpGS1R0RGhObVpVU1VBYjVxZUNGdTJHenU5TjVUWUp6T0ZmVHF0eW95OWxaeXRKS3hHR08xd1U1eUhFbDhFT05KUWRiT2ZxbS1aMUNERThVZ21BNDRFSGRDM2d0MnRpTDZvbVpDTVplRWdpdGxiQmU4SUJCQXY3Nll1b3Z3Q2xDZ3hlWVAwSUHSAZgBQVVfeXFMTTJSSDlxYjF2Szg2a25udTU5SWR6N3hlTkR0MGFJdTZFX0tVSGhwNUxMbnZEbEVaVkpJU25YYUd3cU9na2xXdkFCM1oydXNLTHVDLUtjdjkyNkxOXzhfd3YyaEgtN3NVcjVKNEY3RVVlWXJiZFBJU2JDTjFVUlE0UTJOODZYblB2MW9LcGpBVDhLZklkd2ItNkc?oc=5)**
+
+KELOLAND.com • 1d ago
+
+---
+
+**[How to train your robot, with Odyssey CEO Oliver Cameron](https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation)**
+
+The self-driving car industry is doing AI and robotics all wrong, says the cofounder of world model maker Odyssey.
+
+The Verge • 15h ago
 
 ---
 
@@ -192,17 +194,7 @@ THIS WEEK: Chinese automaker XPeng unveiled Iron, a 5-foot-7, 137-pound autonomo
 
 📺 Bradford Manning
 
-👁️ 108K • 👍 3K • 💬 484 • ⏱️ 1:54 • 5d ago
-
----
-
-**[China announces new humanoid robot soldier as arms race with U.S. expands](https://www.youtube.com/watch?v=9GuQpwsdQU0)**
-
-Chinese state media released video of a new humanoid robot soldier ahead of its annual international aviation and aerospace ...
-
-📺 NBC News
-
-👁️ 1.4M • 👍 5K • 💬 3K • ⏱️ 3:25 • 22h ago
+👁️ 110K • 👍 3K • 💬 491 • ⏱️ 1:54 • 5d ago
 
 ---
 
@@ -212,7 +204,7 @@ This is a countdown of seven real Chinese female robots heading into 2027. Every
 
 📺 Robot Uncut
 
-👁️ 460K • 👍 3K • 💬 135 • ⏱️ 15:26 • 4d ago
+👁️ 466K • 👍 3K • 💬 141 • ⏱️ 15:26 • 5d ago
 
 ---
 
@@ -226,21 +218,13 @@ XPeng calls its Iron humanoid robot the world's most advanced, but with no discl
 
 ---
 
-**[Tesla Optimus Robot Production Update at 2026 Shareholder Meeting](https://www.youtube.com/watch?v=rrkvaBC-JtM)**
+**[Watch China&#39;s new humanoid robot soldier lead four-legged robot wolves in drill ahead of airshow](https://www.youtube.com/watch?v=rX9ygTVoa2w)**
 
-Elon Musk has revealed major Tesla Optimus robot production updates at the 2026 Annual Shareholder Meeting. Tesla is ...
+China unveiled a humanoid robot soldier ahead of Airshow China 2026, set to be held from December 7 to 13, showing how ...
 
-📺 DPCcars
+📺 ShanghaiEye魔都眼
 
-👁️ 75K • 👍 287 • 💬 66 • ⏱️ 3:43 • 2d ago
-
----
-
-**[THEY WILL REMEMBER #robot #robotics #techtok #humanoid](https://www.youtube.com/watch?v=4TzDlixTANs)**
-
-📺 Oba News Now
-
-👁️ 101K • 👍 962 • 💬 45 • ⏱️ 0:23 • 5d ago
+👁️ 97K • 👍 610 • 💬 281 • ⏱️ 1:31 • 2d ago
 
 ---
 
@@ -250,25 +234,45 @@ Matic, the AI Vacuum that actually survived our house: https://maticrobots.com/p
 
 📺 Farzad
 
-👁️ 108K • 👍 2K • 💬 145 • ⏱️ 20:10 • 1d ago
+👁️ 113K • 👍 2K • 💬 149 • ⏱️ 20:10 • 1d ago
 
 ---
 
-**[Robot Dinosaur Unboxed and Taking Aim🎯 #robot #robotics #dinosaur #unboxing #rc #ruko #foryou](https://www.youtube.com/watch?v=3I_onTmgRc8)**
+**[China announces new humanoid robot soldier as arms race with U.S. expands](https://www.youtube.com/watch?v=9GuQpwsdQU0)**
 
-📺 Smarttoy Ruko
+Chinese state media released video of a new humanoid robot soldier ahead of its annual international aviation and aerospace ...
 
-👁️ 12K • 👍 128 • ⏱️ 0:23 • 13h ago
+📺 NBC News
+
+👁️ 1.7M • 👍 6K • 💬 4K • ⏱️ 3:25 • 1d ago
 
 ---
 
-**[This Humanoid Robot is Tough,  No Matter What You Do, It just won&#39;t Fall over 🤖😮](https://www.youtube.com/watch?v=N_-OVJ3HyxA)**
+**[THEY WILL REMEMBER #robot #robotics #techtok #humanoid](https://www.youtube.com/watch?v=4TzDlixTANs)**
 
-This Humanoid Robot is Tough, You can't take it down, No matter what you do #humanoid #robots #ai ▶️ Drop a Like ...
+📺 Oba News Now
 
-📺 TechPrezz
+👁️ 104K • 👍 978 • 💬 45 • ⏱️ 0:23 • 5d ago
 
-👁️ 352K • 👍 2K • 💬 102 • ⏱️ 0:22 • 5d ago
+---
+
+**[Tesla Optimus Robot Production Update at 2026 Shareholder Meeting](https://www.youtube.com/watch?v=rrkvaBC-JtM)**
+
+Elon Musk has revealed major Tesla Optimus robot production updates at the 2026 Annual Shareholder Meeting. Tesla is ...
+
+📺 DPCcars
+
+👁️ 83K • 👍 305 • 💬 69 • ⏱️ 3:43 • 2d ago
+
+---
+
+**[Humanoid Robots That Are Becoming Terrifyingly Real](https://www.youtube.com/watch?v=mibBB3VDFHE)**
+
+Humanoid robots that are becoming terrifyingly real explore advanced machines capable of mimicking human movements, facial ...
+
+📺 MostAmazingTop10
+
+👁️ 95K • 👍 669 • 💬 129 • ⏱️ 9:27 • 3d ago
 
 ---
 

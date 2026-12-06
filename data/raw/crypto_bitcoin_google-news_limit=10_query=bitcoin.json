@@ -5,44 +5,34 @@
   "search_query": "bitcoin",
   "articles": [
     {
-      "headline": "Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns",
-      "source": "WSJ",
-      "source_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmhpcjRTVHdwRlJyLVNLaHR6M0JaZlpMSUxCWVRuZUh3Slp3X1hXR1owbDRzRWtfUGNDQjk4Ty0yZEx6MkVCTUFFMG5IdnlPbFNxbHRkS0kwZFlEemYxQmR4d3JSQ3Z1WEFBQ1M4MXlJQUxOS0REM3ZNeWx6c3JydXlENzEtNVVYbm9tRGplRF9xV0VmMzkwN0RZWDlCam9sMHRSSA?oc=5",
-      "pub_date": 1796410320.0,
-      "article_url": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3",
-      "image": null,
-      "description": null
+      "headline": "Bitcoin breaks key $50,000 level and dips lower as quantum computing fears mount",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNT2o3UThfc0xnMmpNei1HcTM2emptYlAzSUV6QS1idFNob2tTZ0drNUNuWGxnWHprZjFpXzVsUkh6RTF4MGxYNjZpWnZxNmtIdGQ1cUxwd0pQVGg2ZXk0SXlrR05KRElEeGFVX2U2aGF3WXUtanhDRFR5VG1JeXVvYkp2M2VDX2E0Zk5iWkt3dEs3cGliYU5UME01dXFOMjZnSFlzT1lVSjJBT2trUms0WGRfQjNxSWZFcFNZLVBzUEpyZGNGWjVtYjlNWF91aWVVbUEwQ3lrRTUtUQ?oc=5",
+      "pub_date": 1796416754.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/article/bitcoin-breaks-key-50000-level-and-dips-lower-as-quantum-computing-fears-mount-203914033.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/6873d53f1c06f3085467b9a5d7381c0dec1a8f291d9fce0e1c423bb680870a91/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F7ecc236f-e82b-4fc2-885d-445737c905c0",
+      "description": "Bitcoin is facing a \"crisis of confidence\" as quantum computing fears sink its price."
     },
     {
-      "headline": "Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkxsWFBGV3dTNDdDQXI4YTZDZ293ZnlEOFp0TTBnenc1Qkx5SlZwZ2VFc21LSkxpbV85YU4yaVFIN0VqSkRGbjY5QXFQdVlvWWNITWc0RDJ4X182VVpBeUVUajdkczFkNWJIWEs1YjlhWk1USWtmdTd4cWNmdGI5ZGZFLUNMazFLc2VldFFhVmxIUm1mRlFpblZGTVQ1SWNXd0FlN1hfdnNJVU1uYW1j?oc=5",
-      "pub_date": 1796486406.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market",
-      "image": null,
-      "description": null
+      "headline": "Is Bitcoin's Quantum Scare Overblown? What a $100,000 Comeback Would Take.",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN0hxREV3aHBzaEZLSXY5RUVOUmlLSUhZVG9sREcwUzFSTm5QR1FVTGVJdXkxQWQwdXY3ekNuNTlLNlo4dFhjdFBkN3NpSG1oekNwQzFTWlg3ajlSc1RPRjNBbXp4SUdwcFNrTDBpbHVzWE5SN0tZQVMycHJLSVEyU2J0Q1NlYmdFQ1owTUJScjVERld3RlJVT3F2ZWExVnNfUHZV?oc=5",
+      "pub_date": 1796533980.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitcoins-quantum-scare-overblown-100-051302081.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/3213b246a237ae78013d06dc5f8bdae424108e763888c840807321ca0dac7821/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Ff9244dfb18018d452ff692e870e3d877.jpg",
+      "description": "Bitcoin hit its lowest price since December 2023 following a government warning about cryptography."
     },
     {
-      "headline": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3JaU29MMTFiaktTRk5fMVlQZXF4dHVhLS1Mc3BhQ0MwZ2VndlJPVXc3OG9vVGhCNXZJbTRNUHp4T2pMVk8xcnQtcVhtRXpKLWlrWDJfYXZkVHphQWRmY2pZOXF2RDlZSC1ZMUZadHVvYzFiOV96dEV0T0MzR0R3dWRGeUtJcFpENEdqa0ZXNXBpc2kyaF8zMjF5NVRpZFh1NUt1Z19QN1d0ZlROR2pOdHlCVjFkWEhEUEE?oc=5",
-      "pub_date": 1796470893.0,
-      "article_url": "https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc0x3U2Qwa25hdkFHSV81NmxRWWxjcUs0LVdLZTBpdThHQl9vMTJMUlRXbE5nbDlCUnBWVHdlN21CeGRSclFLajJNR3VoM05CUDRReHVfTl9rUHlLUlFXRlBuMHBEUklDNWZFUXkyRl8tME5PLUkyNTZjNVRSbGd2UWk3SkZHNUk1UnNOS3hMNkxYbndHOVJwUUtlU2VpWEtKSEZiZXpuMVBWY29RRG1PTTJpXzQwUTZpbzI4RnJYVnhVWVdrTFE?oc=5",
-      "pub_date": 1796428360.0,
-      "article_url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
-      "image": null,
-      "description": null
+      "headline": "Robert Kiyosaki Dumps All Crypto, Ending Years of Bitcoin Bullishness",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVU9jWHVadG10TDRLRl9jT2ZpcmpNM1UtcnNNeFo4cFNvczVkc1piMjFSVmpvMTMtUXdGTUJNN1BGajF6Z0Q5YXZKVlZBV1duQ2xvWVBMWmY3bDB4THBMRTIyeTZkanhLREZnTk4zTlo3YmZaQ3FXYWVqOTZRcTYxYWw0SjU5RTNyMHdPazRZTVVTZ1NpRDU0ajE1OFRtTkpxUHc?oc=5",
+      "pub_date": 1796532900.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/robert-kiyosaki-dumps-crypto-ending-045519341.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/65651d7a590ba9ddde158159e2be19b873fb4cf62faef62f9a498c8fb9dcc391/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2Fbe42ffbbc1e56241e94a6aa1283215fd.jpg",
+      "description": "Robert Kiyosaki sold all his crypto over AI hacking fears, 16 days after urging fans to buy Bitcoin's crash."
     },
     {
       "headline": "Bitcoin sell-off tests Trump Media\u2019s new $200 million loan",
@@ -55,14 +45,34 @@
       "description": "Bitcoin's plunge exposed a risk in Trump Media's newly refinanced debt, where one of the lenders could liquidate the bitcoin backing a $200 million loan."
     },
     {
-      "headline": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMUY4S3hoLWVMTjNZenU3dEUxaEhmQzl1Mkp2cnpyLURrNnhlSHdjdTZNVEkzT094aGRqa1FQcmlQbml6RkJWLTRWMHFGSnNXQ1JtNlU5UFFoSGFGQzY3NHNkS3E2em1sUTYxeU5KWmJ5ZkJmVl9MTmFsdFYxMFRuMXZkNDFmMXZ1b1ZFYmVvSXJfQXNRMnFlSzZNVkUzZmxNM3p6X1VWNHFqeFhtbVppTGZTcktCVW5Lb185ejFWbnJ0QUpWbEhHSEJaOA?oc=5",
-      "pub_date": 1796434380.0,
-      "article_url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+      "headline": "Trump Media faces $25 million margin call after Bitcoin drop, report says",
+      "source": "Mashable",
+      "source_url": "https://mashable.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zbThkRUhUeEJldnJYc2JSTHQtbmh0VWZMQzlfN05RVlBDLUJ1cjk2OVB2N0pRNU1kUzAxbXBvQWNyY3hfSHdPWE5KN0diVkdmSDJleUc5U0xKOERqTjZZbDlZNEdDODJyUmxIajhJYmZkbENUYW9qeWUzZXp6Zw?oc=5",
+      "pub_date": 1796491548.0,
+      "article_url": "https://mashable.com/tech/trump-media-25-million-margin-call-bitcoin-drop",
+      "image": "https://helios-i.mashable.com/imagery/articles/05ho6UO1RxQlJbbfIA1xLmh/hero-image.fill.size_1200x675.v1796490578.jpg",
+      "description": "A Bitcoin slide forced Trump Media to put up $25 million more in collateral on a Blockchain.com loan."
+    },
+    {
+      "headline": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3JaU29MMTFiaktTRk5fMVlQZXF4dHVhLS1Mc3BhQ0MwZ2VndlJPVXc3OG9vVGhCNXZJbTRNUHp4T2pMVk8xcnQtcVhtRXpKLWlrWDJfYXZkVHphQWRmY2pZOXF2RDlZSC1ZMUZadHVvYzFiOV96dEV0T0MzR0R3dWRGeUtJcFpENEdqa0ZXNXBpc2kyaF8zMjF5NVRpZFh1NUt1Z19QN1d0ZlROR2pOdHlCVjFkWEhEUEE?oc=5",
+      "pub_date": 1796426880.0,
+      "article_url": "https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Coinbase CEO declares Code Red: What you need to know about the NSA warning, Anthropic, and Bitcoin",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uMDVrSUFJRFhDUzh1QVV5aFJEamtMOU5EOWNGQmN2a0RyaGY1dU5IXzJONzZtdDlKeXljWXRHS0JyT3lIaW5TXzBNRkxOWnBwcEVrU0xtN01YVW11MU5tdVJFVjJXTnE4NkJrQjQwT3lDVHMwbGF3UTJaNWo?oc=5",
+      "pub_date": 1796337360.0,
+      "article_url": "https://fortune.com/2026/12/03/bitcoin-anthropic-coinbase-ai-encryption/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2256691353.jpg?resize=1200,600",
+      "description": "Here is a plain English guide to the fears engulfing Bitcoin in the wake of new announcements from Anthropic and other tech giants."
     },
     {
       "headline": "Mark Cuban speaks out amid cryptocurrency, Bitcoin price crash: \u2018I was wrong\u2019",
@@ -75,36 +85,26 @@
       "description": null
     },
     {
-      "headline": "Bitcoin tumbles as AI breakthroughs intensify fears about security of crypto",
-      "source": "CNN",
-      "source_url": "https://edition.cnn.com",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORXlwZ082V3JySXZseDd1Zk9CNmZFSzJGVkxmNi1xLV9ISUpyX3FYd09PejBIbHlqZkwtLWc4eXBvZEJfZTVBUi1LX3lSajhpT21fcHJDOEtUTWktY0VuSzVVejNzeW1sT1V2ZkwzSGExU21sVDR3Nm54a1BERV82Xw?oc=5",
-      "pub_date": 1796315622.0,
-      "article_url": "https://edition.cnn.com/2026/12/03/investing/bitcoin-crypto-ai-cryptography",
-      "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2304199269.jpg?c=16x9&q=w_800,c_fill",
-      "description": "Bitcoin dropped sharply on Thursday and hit its lowest level in more than two years after warnings about artificial intelligence\u2019s advances in cryptography rattled confidence in the security of digital assets."
+      "headline": "Mystery Bitcoin Whale Moves Coins After Nearly 17 Years of Dormancy",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNN1BuSjhCcVVOUnAydTNMb2pnYmdpRXlkU0VwQk5PN2pWeUVFUHd6VlppbXZNOERMRG85eUtrM01SRi1sZzVjZl9mUktESWl3SXlpME44MVlvZFpmTk1rYkthUWNYaWNnSDFCZks3U3R1M2xYUm4zZWE4OC1sZUpfLVM2STlPY3dGVVVUT1drWV9tWGphcDJOVFFocGNzb3VTMkxBeTQzU0Z5U2tHc2dBUXRWcThIYVNqZ1dwQVk2X2VPRnJtcWRCdV95V0tLVGlsbXlmVWExYlRYejl2WmRBdHNjamdPVzU4OE5rV3JOa3BoY0E4eDFrZlRHN3dmUmtxNUVmcw?oc=5",
+      "pub_date": 1796332560.0,
+      "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/mystery-bitcoin-whale-moves-coins-after-nearly-17-years-of-dormancy-gAvXPC8ogXSw1SwmbP4Z",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "Michael Saylor brushes off bitcoin quantum panic as Strategy's 852,500-token portfolio sinks $23 billion underwater",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSkVkak1vUTdPeUVwSG9QSXltU3FPd2R4ckNpSllNRFYyQVVfMnE5SG04aTZWcC1sbHRjU1ZYeXpPZWxrTFBUR05ad1Jhakhwclg3Z0JwMTNhYVdyN3V0ZzFtVUxkX0QzLUpFNXk1LVhLOTh4SXVXbEpLeXdDZkRiREt4WFF4N3ZYZGJicE5YQ2FlUGw0cEFXaW4wYVBLaWh4?oc=5",
-      "pub_date": 1796428800.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/michael-saylor-brushes-off-bitcoin-000000669.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/a1b0b3c408f199fe36e20ce8ecaf5154d52153987eb1e7003c2739baa5f5f977/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmoneywise_327%2Fb6d5a93bbd2b520697372f7209b91571.jpg",
-      "description": "Strategy paid over $75K per bitcoin. With the token now trading under $50K, the company's' unrealized losses are massive."
-    },
-    {
-      "headline": "Michael Saylor\u2019s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kR1ltWUZZcW5tOTFMRGxmcE5sbmNNUExOeVZwTmlmVE9JUkJuelpZWlBoRUUwSlRTX2FZa194d2xqcTgtcTlTcHk0Umc4amtEMmNVREFSN1hJMHJNdV9vSWhRVVpkbWp6Q1lmQ2ViRVVYbzRkVzk4dVVR0gF_QVVfeXFMTXNkRUk4TUtGRkVQNFNMTEtrVTlKVkp6R3lMRVJiQVR6ODBOeWtlbkNzc0hEY0VhNmtJcXFqZHBJYzFrM3VyYnhwVHI3c050V3VyN29qUGUtcUJZa1REaUltZkU1czkzNUwweE5VbHlKc2t0Y1RrZHpfdkd1NkIwVQ?oc=5",
-      "pub_date": 1796314048.0,
-      "article_url": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108098116-17387917892023-05-21t083157z_1189618985_rc2p11a5ypyh_rtrmadp_0_usa-bitcoin.jpeg?v=1796320848&w=1920&h=1080",
-      "description": "The latest bitcoin rout has investors on high alert that Strategy's financing cycle could soon enter a danger zone."
+      "headline": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+      "source": "The Block",
+      "source_url": "https://www.theblock.co",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQVlEazZRY09ZRGlidVRnU3JsX0gxYlVsNFVMczd6ckxGeFFTempoVzNhOEw5dVJQbHBYclZPY3VJSXcxZUFoNDBaMmFPckJnMXVxaHRUWDliZTYwbzZkZjk5aUxMMHNhTUpZM3p0bXdNeFJXUGFXNzlXTmRWeHRBR1RBempXbGsxTWliVGFwSzlsVnBXUXVteWdTdDV6UTlKeTNJSzl5VDctNnEwRUVwZ3NNNHpvZ2RZbUtGLVpiZF9NM29JMHQwLTcyQVNRYW1Xa2FHaFRRbnQ3MTRncHBSZXh3?oc=5",
+      "pub_date": 1796498760.0,
+      "article_url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/valentin-Mg1ITBnXIag-unsplash.jpg",
+      "description": "Onchain data shows 189 untouched 50 BTC mining rewards from 2009 and 2010 started moving late Wednesday through Saturday afternoon, with most of the bitcoin being sent in the same fashion."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-05T23:52:34.981066+00:00"
+  "fetched_at": "2026-12-06T06:09:06.236058+00:00"
 }
