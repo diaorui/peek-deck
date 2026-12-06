@@ -9,7 +9,7 @@
       "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
       "hn_url": "https://news.ycombinator.com/item?id=50763308",
       "author": "futurecat",
-      "points": 218,
+      "points": 219,
       "num_comments": 52,
       "created_at": "2026-12-04T16:47:29Z",
       "object_id": "50763308",
@@ -37,7 +37,7 @@
       "url": "https://github.com/EspressoSystems/PQSB",
       "hn_url": "https://news.ycombinator.com/item?id=50780464",
       "author": "jv22222",
-      "points": 47,
+      "points": 48,
       "num_comments": 42,
       "created_at": "2026-12-06T03:01:19Z",
       "object_id": "50780464",
@@ -89,12 +89,26 @@
       "site_name": "CNBC"
     },
     {
+      "title": "Bitcoin addresses dating back to the Satoshi era have moved 4,750 BTC",
+      "url": "https://twitter.com/Polymarket/status/2128903743504629762",
+      "hn_url": "https://news.ycombinator.com/item?id=50770145",
+      "author": "JDDunn9",
+      "points": 15,
+      "num_comments": 4,
+      "created_at": "2026-12-05T04:05:50Z",
+      "object_id": "50770145",
+      "image": "https://pbs.twimg.com/profile_images/2005664281002491904/bz2ZO_nU_400x400.jpg",
+      "description": "BREAKING: 95 dormant Bitcoin addresses dating back to the Satoshi era have moved 4,750 BTC over the past 2 days.",
+      "favicon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png",
+      "site_name": "X (formerly Twitter)"
+    },
+    {
       "title": "What if Bitcoin got cracked and nothing replaced it? It just went away.",
       "url": "https://news.ycombinator.com/item?id=50773466",
       "hn_url": "https://news.ycombinator.com/item?id=50773466",
       "author": "AbstractH24",
       "points": 14,
-      "num_comments": 23,
+      "num_comments": 25,
       "created_at": "2026-12-05T13:44:51Z",
       "object_id": "50773466",
       "image": null,
@@ -117,20 +131,6 @@
       "site_name": "BTC Puzzle"
     },
     {
-      "title": "Bitcoin addresses dating back to the Satoshi era have moved 4,750 BTC",
-      "url": "https://twitter.com/Polymarket/status/2128903743504629762",
-      "hn_url": "https://news.ycombinator.com/item?id=50770145",
-      "author": "JDDunn9",
-      "points": 14,
-      "num_comments": 4,
-      "created_at": "2026-12-05T04:05:50Z",
-      "object_id": "50770145",
-      "image": "https://pbs.twimg.com/profile_images/2005664281002491904/bz2ZO_nU_400x400.jpg",
-      "description": "BREAKING: 95 dormant Bitcoin addresses dating back to the Satoshi era have moved 4,750 BTC over the past 2 days.",
-      "favicon": "https://abs.twimg.com/responsive-web/client-web/icon-ios.77d25eba.png",
-      "site_name": "X (formerly Twitter)"
-    },
-    {
       "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
       "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
       "hn_url": "https://news.ycombinator.com/item?id=50770129",
@@ -145,7 +145,7 @@
       "site_name": "bloomberg.com"
     }
   ],
-  "total_hits": 37,
+  "total_hits": 41,
   "has_metadata": true,
-  "fetched_at": "2026-12-06T15:52:58.252815+00:00"
+  "fetched_at": "2026-12-06T22:39:13.170432+00:00"
 }
