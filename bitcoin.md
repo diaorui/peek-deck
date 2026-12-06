@@ -3,22 +3,22 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-06T15:53:28.977516+00:00'
+updated: '2026-12-06T22:39:47.572109+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
 - social
-- cryptocurrency
 - videos
 - news
+- cryptocurrency
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Last Updated:** December 06, 2026 at 15:53 UTC  
+**Last Updated:** December 06, 2026 at 22:39 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -38,17 +38,17 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $46,056.84
+### $45,775.00
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** +7.4%  
-**7d:** -21.9%  
-**30d:** -38.6%  
-**90d:** -40.6%  
-**1y:** -48.5%  
+**24h:** +5.8%  
+**7d:** -23.5%  
+**30d:** -39.9%  
+**90d:** -41.8%  
+**1y:** -49.5%  
 
 ---
 
@@ -103,7 +103,7 @@ Congrats everyone.
 
 **[bitcoin will be 170k-200k in sep 2029](https://www.reddit.com/r/Bitcoin/comments/1xx3wds/bitcoin_will_be_170k200k_in_sep_2029/)**
 
-20d ago
+21d ago
 
 ---
 
@@ -163,11 +163,39 @@ Yahoo Finance • 1d ago
 
 ---
 
-**[Bitcoin’s Loss Could Be Gold’s Gain: Peter Schiff Predicts Crypto Collapse Will Send Gold Higher](https://finance.yahoo.com/markets/crypto/articles/bitcoin-loss-could-gold-gain-130005182.html)**
+**[Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market](https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market)**
 
-Schiff argued that Bitcoin's biggest selling point, which is its security, could become its greatest vulnerability as AI capabilities advance.
+Bloomberg • 1d ago
 
-Yahoo Finance • 2h ago
+---
+
+**[Coinbase Global (COIN) Issued A $250 Million Bitcoin Backed Loan That Draws Scrutiny](https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-issued-250-210953982.html)**
+
+Coinbase Global (NasdaqGS:COIN) subsidiary Coinbase Credit issued a large Bitcoin-backed loan to Trump Media & Technology Group in early December 2026. The financing is secured by Bitcoin pledged through Coinbase's platform, tying loan performance directly to cryptocurrency collateral values. President Trump holds an economic interest in Trump Media, and the borrower has been an active political donor in recent election cycles. This Bitcoin-backed loan to Trump Media only captures one slice...
+
+Yahoo Finance • 1h ago
+
+---
+
+**[Crypto Sentiment Just Hit a Record Low. Why That Could Be Good News for Bitcoin Investors.](https://www.nasdaq.com/articles/crypto-sentiment-just-hit-record-low-why-could-be-good-news-bitcoin-investors)**
+
+Nasdaq • 1h ago
+
+---
+
+**[Why Michael Saylor Won't Back a Bitcoin Freeze for Satoshi's Coins](https://finance.yahoo.com/markets/crypto/articles/why-michael-saylor-wont-back-220000437.html)**
+
+Michael Saylor backs no Bitcoin freeze over quantum risk, yet says lost coins like Satoshi's must stay out of circulation.
+
+Yahoo Finance • 39m ago
+
+---
+
+**[Trump Media faces $25 million margin call after Bitcoin drop, report says](https://mashable.com/tech/trump-media-25-million-margin-call-bitcoin-drop)**
+
+A Bitcoin slide forced Trump Media to put up $25 million more in collateral on a Blockchain.com loan.
+
+Mashable • 1d ago
 
 ---
 
@@ -179,55 +207,21 @@ CNBC • 2d ago
 
 ---
 
-**[Trump Media faces $25 million margin call after Bitcoin drop, report says](https://mashable.com/tech/trump-media-25-million-margin-call-bitcoin-drop)**
-
-A Bitcoin slide forced Trump Media to put up $25 million more in collateral on a Blockchain.com loan.
-
-Mashable • 4h ago
-
----
-
 **[Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings](https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings)**
 
 CoinDesk • 1d ago
 
 ---
 
-**[MSTR Stock: Bitcoin Crash Jolts Strategy Out Of Digital Credit Fantasy](https://www.investors.com/news/mstr-stock-bitcoin-crash-jolts-strategy-digital-credit-fantasy/)**
+**[Peak fear: Bitcoin (BTC) VIX, BVIV, hit record high this week](https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week)**
 
-Strategy's $64 billion bitcoin bet is down 40%.
-
-Investor's Business Daily • 1d ago
+CoinDesk • 4h ago
 
 ---
 
-**[$414 million of the earliest bitcoin ever mined started moving for the first time this week](https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781)**
+**[Mark Cuban speaks out amid cryptocurrency, Bitcoin price crash: ‘I was wrong’](https://www.fastcompany.com/91653337/mark-cuban-speaks-out-amid-crypto-cryptocurrency-bitcoin-btc-price-crash-i-was-wrong)**
 
-Onchain data shows 189 untouched 50 BTC mining rewards from 2009 and 2010 started moving late Wednesday through Saturday afternoon, with most of the bitcoin being sent in the same fashion.
-
-The Block • 20h ago
-
----
-
-**[Stock Market News, Dec. 3, 2026: Bitcoin Slides on Worries AI Could Crack Crypto](https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026)**
-
-WSJ • 2d ago
-
----
-
-**[Coinbase CEO declares Code Red: What you need to know about the NSA warning, Anthropic, and Bitcoin](https://fortune.com/2026/12/03/bitcoin-anthropic-coinbase-ai-encryption/)**
-
-Here is a plain English guide to the fears engulfing Bitcoin in the wake of new announcements from Anthropic and other tech giants.
-
-Fortune • 2d ago
-
----
-
-**[Yale and NYU cryptographers send a quantum-resistant Bitcoin transaction from a laptop](https://www.tradingview.com/news/cryptobriefing:5a915a333094b:0-yale-and-nyu-cryptographers-send-a-quantum-resistant-bitcoin-transaction-from-a-laptop/)**
-
-Bitcoin's quantum problem usually gets discussed in the future tense. Two academic cryptographers just dealt with part of it in the present, using a regular laptop.Researchers from Yale University and New York University sent a quantum-resistant Bitcoin transaction in about 20 seconds on standard h…
-
-TradingView • 15h ago
+Fast Company • 2d ago
 
 ---
 
@@ -239,7 +233,7 @@ TradingView • 15h ago
 
 Bitcoin's elliptic curve, secp256k1, drawn in ink by a pen plotter as a god, a sci-fi world, a manga hero and a prehistoric statue. Plots for sale.
 
-⬆️ 218 • 💬 52 • 1d ago • [Harmonique](https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve)
+⬆️ 219 • 💬 52 • 2d ago • [Harmonique](https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve)
 
 ---
 
@@ -247,7 +241,7 @@ Bitcoin's elliptic curve, secp256k1, drawn in ink by a pen plotter as a god, a s
 
 Bitcoin saw its "largest capitulation day ever," on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.
 
-⬆️ 52 • 💬 33 • 1d ago • [CNBC](https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html)
+⬆️ 52 • 💬 33 • 2d ago • [CNBC](https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html)
 
 ---
 
@@ -255,13 +249,13 @@ Bitcoin saw its "largest capitulation day ever," on Thursday, according to data 
 
 Contribute to EspressoSystems/PQSB development by creating an account on GitHub.
 
-⬆️ 47 • 💬 42 • 12h ago • [GitHub](https://github.com/EspressoSystems/PQSB)
+⬆️ 48 • 💬 42 • 19h ago • [GitHub](https://github.com/EspressoSystems/PQSB)
 
 ---
 
 **[Binance serves North Korean hackers court order via 23,444 tiny Bitcoin payments](https://news.ycombinator.com/item?id=50733234)**
 
-⬆️ 20 • 💬 6 • 3d ago • [coindesk.com](https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments)
+⬆️ 20 • 💬 6 • 4d ago • [coindesk.com](https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments)
 
 ---
 
@@ -279,9 +273,17 @@ Cryptocurrencies are built on cryptography. The industry has been concerned abou
 
 ---
 
+**[Bitcoin addresses dating back to the Satoshi era have moved 4,750 BTC](https://news.ycombinator.com/item?id=50770145)**
+
+BREAKING: 95 dormant Bitcoin addresses dating back to the Satoshi era have moved 4,750 BTC over the past 2 days.
+
+⬆️ 15 • 💬 4 • 1d ago • [X (formerly Twitter)](https://twitter.com/Polymarket/status/2128903743504629762)
+
+---
+
 **[What if Bitcoin got cracked and nothing replaced it? It just went away.](https://news.ycombinator.com/item?id=50773466)**
 
-⬆️ 14 • 💬 23 • 1d ago
+⬆️ 14 • 💬 25 • 1d ago
 
 ---
 
@@ -289,15 +291,7 @@ Cryptocurrencies are built on cryptography. The industry has been concerned abou
 
 The list of all 160 Bitcoin puzzle wallets: addresses, rewards, found private keys and the puzzles the pool is scanning.
 
-⬆️ 14 • 💬 4 • 23h ago • [BTC Puzzle](https://btcpuzzle.info/puzzles)
-
----
-
-**[Bitcoin addresses dating back to the Satoshi era have moved 4,750 BTC](https://news.ycombinator.com/item?id=50770145)**
-
-BREAKING: 95 dormant Bitcoin addresses dating back to the Satoshi era have moved 4,750 BTC over the past 2 days.
-
-⬆️ 14 • 💬 4 • 1d ago • [X (formerly Twitter)](https://twitter.com/Polymarket/status/2128903743504629762)
+⬆️ 14 • 💬 4 • 1d ago • [BTC Puzzle](https://btcpuzzle.info/puzzles)
 
 ---
 
@@ -311,13 +305,23 @@ BREAKING: 95 dormant Bitcoin addresses dating back to the Satoshi era have moved
 
 ## YouTube Videos: "bitcoin"
 
+**[EMERGENCY UPLOAD: Bitcoin Going To &quot;Zero&quot;](https://www.youtube.com/watch?v=Z2zbs_j1z_g)**
+
+Take your personal data back with Incogni! Use code GRAHAM at the link below and get 60% off an annual plan: ...
+
+📺 Graham Stephan
+
+👁️ 286K • 👍 5K • 💬 1K • ⏱️ 22:09 • 6h ago
+
+---
+
 **[Bitcoin Selloff Worsens.. WTF Is Happening To Crypto?! (3 experts)](https://www.youtube.com/watch?v=3rlYIzpKbvM)**
 
 Unlock $14550 as a new user on Bitbase (sign-up & trading bonuses): ...
 
 📺 Altcoin Daily
 
-👁️ 83K • 👍 2K • 💬 212 • ⏱️ 10:20 • 15h ago
+👁️ 99K • 👍 2K • 💬 191 • ⏱️ 10:20 • 21h ago
 
 ---
 
@@ -327,7 +331,17 @@ Welcome back to the channel! ✔️ https://fortisx.fi/kol/aaron ✔️ Deposit 
 
 📺 Aaron Bennett
 
-👁️ 26K • 👍 591 • 💬 158 • ⏱️ 14:14 • 10h ago
+👁️ 33K • 👍 669 • 💬 247 • ⏱️ 14:14 • 17h ago
+
+---
+
+**[Is Bitcoin Finally Over?](https://www.youtube.com/watch?v=8tfMvZtcKwU)**
+
+Jordi Visser is a veteran macro investor with 30+ years of experience and the author of the VisserLabs Substack. In this ...
+
+📺 Anthony Pompliano
+
+👁️ 309K • 👍 5K • 💬 343 • ⏱️ 1:00:42 • 1d ago
 
 ---
 
@@ -337,17 +351,7 @@ The Bitcoin crash has taken the world's largest cryptocurrency down about 50 per
 
 📺 Gareth Soloway
 
-👁️ 217K • 👍 6K • 💬 1K • ⏱️ 19:30 • 16h ago
-
----
-
-**[Is Bitcoin Finally Over?](https://www.youtube.com/watch?v=8tfMvZtcKwU)**
-
-Jordi Visser is a veteran macro investor with 30+ years of experience and the author of the VisserLabs Substack.
-
-📺 Anthony Pompliano
-
-👁️ 292K • 👍 4K • 💬 337 • ⏱️ 1:00:42 • 1d ago
+👁️ 254K • 👍 6K • 💬 1K • ⏱️ 19:30 • 22h ago
 
 ---
 
@@ -357,17 +361,17 @@ Into The Cryptoverse Premium BLACK Friday Sale (use discount code blackfriday fo
 
 📺 Benjamin Cowen
 
-👁️ 177K • 👍 7K • 💬 262 • ⏱️ 7:16 • 12h ago
+👁️ 224K • 👍 8K • 💬 288 • ⏱️ 7:16 • 19h ago
 
 ---
 
-**[Bitcoin Just Sold Off. Here’s What Grant Cardone Is Doing](https://www.youtube.com/watch?v=-s4wgRLBqRw)**
+**[The NSA Just Crashed Bitcoin](https://www.youtube.com/watch?v=xYVWnjkid_E)**
 
-Grant Cardone shares his take on the Bitcoin sell-off, why he's watching the reaction to quantum-security headlines, and how he ...
+Bitcoin dropped 14% in a single day, its worst crash since FTX. The trigger was a warning from the NSA, which told the ...
 
-📺 Grant Cardone
+📺 Contraryian
 
-👁️ 32K • 👍 794 • 💬 118 • ⏱️ 2:41 • 23h ago
+👁️ 82K • 👍 790 • 💬 407 • ⏱️ 12:00 • 9h ago
 
 ---
 
@@ -377,37 +381,27 @@ Into The Cryptoverse Premium BLACK Friday Sale (use discount code blackfriday fo
 
 📺 Benjamin Cowen
 
-👁️ 224K • 👍 9K • 💬 452 • ⏱️ 12:35 • 19h ago
+👁️ 237K • 👍 9K • 💬 456 • ⏱️ 12:35 • 1d ago
 
 ---
 
-**[HOLY F*CK THIS BITCOIN NEWS IS BAD](https://www.youtube.com/watch?v=dPQG4Igo21A)**
+**[Bitcoin Is Collapsing And Everyone Is Panicking](https://www.youtube.com/watch?v=c76gydlIcO4)**
 
-TRADE ON BYDFI, YUBIT, ETC! THE LINKTREE HAS ALL THE LINKS YOU NEED! https://linktr.ee/Myfinancialfriend If you want to ...
+Bitcoin CRASH Sale: 65% off The Bitcoin Terminal → https://monitor.joeconsorti.com/ Sign up for my free newsletter ...
 
-📺 My Financial Friend
+📺 Joe Consorti
 
-👁️ 53K • 👍 727 • 💬 230 • ⏱️ 11:09 • 1d ago
-
----
-
-**[Warren Buffett on Bitcoin: &quot;You&#39;re Just Speculating&quot; 📉 #WarrenBuffett #Bitcoin #Crypto #Shorts](https://www.youtube.com/watch?v=5Gxhi6JTQC0)**
-
-Bitcoin is falling, and Warren Buffett's take on crypto is going viral again. Buffett explains the difference between investing and ...
-
-📺 Aagna
-
-👁️ 44K • 👍 577 • 💬 54 • ⏱️ 0:57 • 21h ago
+👁️ 28K • 👍 1K • 💬 357 • ⏱️ 26:11 • 1d ago
 
 ---
 
-**[Bitcoin to $37,000? Here&#39;s the Worst-Case Scenario 🪙 #BTC #Bitcoin](https://www.youtube.com/watch?v=0MkKl_UEzCg)**
+**[The End of Bitcoin? Experts Are Panicking Over This](https://www.youtube.com/watch?v=sZ0l-aoleJI)**
 
-Could Bitcoin fall to $37000–$38000 before finding a bottom? In this clip from Market on Close, we examine Bitcoin's historical ...
+Bitcoin just crashed below $50000 and the panic is real.In this video I break down the clips from experts saying this could be the ...
 
-📺 Barchart
+📺 Yak Motley
 
-👁️ 5K • 👍 19 • 💬 5 • ⏱️ 1:51 • 15h ago
+👁️ 43K • 👍 601 • 💬 152 • ⏱️ 10:34 • 1d ago
 
 ---
 

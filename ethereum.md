@@ -3,22 +3,22 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-06T15:53:28.980668+00:00'
+updated: '2026-12-06T22:39:47.575689+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
 - social
-- cryptocurrency
 - videos
 - news
+- cryptocurrency
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Last Updated:** December 06, 2026 at 15:53 UTC  
+**Last Updated:** December 06, 2026 at 22:39 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -42,11 +42,11 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Chart
 
-**24h:** +9.4%  
-**7d:** -13.7%  
-**30d:** -35.8%  
-**90d:** -42.1%  
-**1y:** -53.1%  
+**24h:** +7.1%  
+**7d:** -14.5%  
+**30d:** -36.4%  
+**90d:** -42.7%  
+**1y:** -53.5%  
 
 ---
 
@@ -80,7 +80,7 @@ Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP 
 
 Does anybody know of any good decentralized email services?
 
-19d ago
+20d ago
 
 ---
 
@@ -156,7 +156,15 @@ Why Ethereum should become post-quantum and post-AI in 2027, and what that means
 
 This is a security warning about BN254, a curve relied upon by Tornado Cash and other SNARK-based systems across Ethereum and other networks. BN254 should now...
 
-ethereum.org • 1h ago
+ethereum.org • 8h ago
+
+---
+
+**[Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds](https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811)**
+
+The foundation said a cryptographic system used by privacy apps like Tornado Cash is vulnerable to attacks from today's computers, but that the Ethereum blockchain and ordinary wallets are safe.
+
+The Block • 5h ago
 
 ---
 
@@ -164,55 +172,29 @@ ethereum.org • 1h ago
 
 Fears about quantum computing are pushing blockchains to rethink the digital locks that protect their coins. Ethereum started early, but its biggest test is still ahead.
 
-Yahoo Finance • 12h ago
+Yahoo Finance • 18h ago
 
 ---
 
-**[ETH news: Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade](https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade)**
+**[How Far Are Bitcoin, XRP, Ethereum and Solana From Being Quantum-Ready by 2028?](https://finance.yahoo.com/markets/crypto/articles/far-bitcoin-xrp-ethereum-solana-195733844.html)**
 
-CoinDesk • 2d ago
+The NSA says the clock is ticking, and four major blockchains have set very different quantum deadlines. Only some of them can protect holders' coins in time, and one faces a hurdle no company can fix.
+
+Yahoo Finance • 2d ago
 
 ---
 
 **[Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning](https://www.barrons.com/articles/bitcoin-crash-xrp-ethereum-price-mstr-stock-02ebe520)**
 
-Barron's • 2d ago
+Barron's • 3d ago
 
 ---
 
-**[Ethereum Teams Back Dropping Hegotá’s Anti-Censorship Feature](https://thedefiant.io/news/blockchains/ethereum-teams-back-dropping-hegot-s-anti-censorship-feature)**
+**[Bitcoin’s $51,000 Slide, Trump-Linked WLFI’s Ethereum Sale and Tom Lee’s $10.9 Billion Crypto Bet: This Week in Crypto](https://www.tradingview.com/news/benzinga:a3768da15094b:0-bitcoin-s-51-000-slide-trump-linked-wlfi-s-ethereum-sale-and-tom-lee-s-10-9-billion-crypto-bet-this-week-in-crypto/)**
 
-The Defiant • 1d ago
+Bitcoin endured another difficult week, falling to $51,000 and extending its year-to-date decline to 40%. The selloff unfolded alongside growing debate about the cryptocurrency’s long-term security.Recent advances in AI and quantum computing have not created an immediate threat to public blockchain…
 
----
-
-**[Bitcoin slides below $45,000 as Ethereum breaks under $1,400](https://www.tradingview.com/news/cryptobriefing:816da3f51094b:0-bitcoin-slides-below-45-000-as-ethereum-breaks-under-1-400/)**
-
-Bitcoin has fallen below $45,000, and Ethereum has dropped under $1,400.The rout picked up speed starting December 3, 2026. The trigger was unusual: a warning from US government agencies, including the NSA and CISA, urging a faster shift to post-quantum cryptography.The agencies linked that urgency…
-
-TradingView • 1d ago
-
----
-
-**[Why could Bitcoin struggle more than Ethereum with quantum-security upgrades?](https://www.investing.com/news/cryptocurrency-news/why-could-bitcoin-struggle-more-than-ethereum-with-quantumsecurity-upgrades-5069528)**
-
-Investing.com • 8h ago
-
----
-
-**[FaZe owner GameSquare sells off 97% of Ethereum holdings in $19.3 million sale as crypto continues poor year](https://www.dust2.us/news/80684/faze-owner-gamesquare-sells-off-97-of-ethereum-holdings-in-193-million-sale-as-crypto-continues-poor-year)**
-
-GameSquare's investment in Ethereum has failed to generate the incremental returns the company hoped for.
-
-Dust2.us • 1d ago
-
----
-
-**[‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum](https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629)**
-
-EthLabs researchers said Ethereum has been preparing for post-quantum readiness for years and described the current period as its moment.
-
-The Block • 1d ago
+TradingView • 8h ago
 
 ---
 
@@ -224,17 +206,49 @@ Ethereum's crash pushed it below Tether in market value. Here is why a dollar-pe
 
 ---
 
+**[Why could Bitcoin struggle more than Ethereum with quantum-security upgrades?](https://www.investing.com/news/cryptocurrency-news/why-could-bitcoin-struggle-more-than-ethereum-with-quantumsecurity-upgrades-5069528)**
+
+Investing.com • 14h ago
+
+---
+
+**[FaZe owner GameSquare sells off 97% of Ethereum holdings in $19.3 million sale as crypto continues poor year](https://www.dust2.us/news/80684/faze-owner-gamesquare-sells-off-97-of-ethereum-holdings-in-193-million-sale-as-crypto-continues-poor-year)**
+
+GameSquare's investment in Ethereum has failed to generate the incremental returns the company hoped for.
+
+Dust2.us • 1d ago
+
+---
+
+**[Current price of Ethereum for Dec. 4, 2026](https://fortune.com/article/price-of-ethereum-12-04-2026/)**
+
+Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
+
+Fortune • 2d ago
+
+---
+
 ---
 
 ## YouTube Videos: "ethereum"
 
-**[🚨 BTC &amp; ETH: SELL ALL NOW AND RUN?!?!?!](https://www.youtube.com/watch?v=8bnafH2ldMI)**
+**[Ethereum Is Solving Wall Street&#39;s Problems - But Who Is Looking Out for ETH?](https://www.youtube.com/watch?v=KWUV4i6d3lg)**
 
-Bitcoin, Ethereum and the rest of crypto are dying. What happened? Is it a real threat? What to do now? ---------- Join Copy ...
+Want to see what John's actually buying? He just deployed a big chunk of his portfolio into alts, and Milk Road PRO members can ...
 
-📺 Thomas Kralow
+📺 Milk Road
 
-👁️ 36K • 👍 2K • 💬 48 • ⏱️ 6:06 • 2d ago
+👁️ 2K • 👍 42 • 💬 3 • ⏱️ 14:24 • 8h ago
+
+---
+
+**[⚠️ Ethereum Funds Keep Selling - ETH Crypto Analysis](https://www.youtube.com/watch?v=ad_o9g7KkIg)**
+
+Try Premium for 7 days: https://the-bitcoin-strategy.com/r/EAvaENGr My Chart Software: ...
+
+📺 Bitcoin Strategy
+
+👁️ 1K • 👍 22 • 💬 10 • ⏱️ 8:07 • 6h ago
 
 ---
 
@@ -244,7 +258,7 @@ Ethereum broke below its swing lows around $1380 and $1520 and seems to be on it
 
 📺 More Crypto Online
 
-👁️ 9K • 👍 200 • 💬 16 • ⏱️ 7:05 • 19h ago
+👁️ 10K • 👍 216 • 💬 17 • ⏱️ 7:05 • 1d ago
 
 ---
 
@@ -254,7 +268,7 @@ BITCOIN CRASH: RARE SIGNAL CONFIRMED (Urgent Update)!!! - Bitcoin News Today, Et
 
 📺 Crypto World
 
-👁️ 17K • 👍 396 • 💬 54 • ⏱️ 21:29 • 6h ago
+👁️ 28K • 👍 484 • 💬 78 • ⏱️ 21:29 • 13h ago
 
 ---
 
@@ -264,57 +278,27 @@ My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe 
 
 📺 Crypto Nutshell
 
-👁️ 12K • 👍 147 • 💬 27 • ⏱️ 27:09 • 1d ago
+👁️ 13K • 👍 148 • 💬 20 • ⏱️ 27:09 • 1d ago
 
 ---
 
-**[🔥 Ethereum Is Ready For This - ETH Crypto Analysis](https://www.youtube.com/watch?v=lFgtS8gUD5A)**
+**[🚨 BTC &amp; ETH: SELL ALL NOW AND RUN?!?!?!](https://www.youtube.com/watch?v=8bnafH2ldMI)**
 
-Try Premium for 7 days: https://the-bitcoin-strategy.com/r/dr8MYHuE My Chart Software: ...
+Bitcoin, Ethereum and the rest of crypto are dying. What happened? Is it a real threat? What to do now? ---------- Join Copy ...
 
-📺 Bitcoin Strategy
+📺 Thomas Kralow
 
-👁️ 6K • 👍 59 • 💬 7 • ⏱️ 8:03 • 2d ago
-
----
-
-**[BitMine Stock at $14: Is the Ethereum Opportunity Falling Apart? 🚀 #bmnr  #bmnrstock](https://www.youtube.com/watch?v=gyh5oVeTE7w)**
-
-Join this channel to get access to perks: https://www.youtube.com/channel/UCnh2G2rvrQ5fHrPwOIa47Aw/join Disclaimer This is ...
-
-📺 TRADING  NEWS
-
-👁️ 8 • ⏱️ 10:55 • 4h ago
+👁️ 37K • 👍 2K • 💬 48 • ⏱️ 6:06 • 2d ago
 
 ---
 
-**[Bitcoin &amp; Ethereum Price Analysis Today | Market Trend &amp; Next Move | BTC &amp; ETH Price Prediction 2026](https://www.youtube.com/watch?v=vdGp89qzku8)**
+**[Crypto: This time it&#39;s different (it&#39;s worse) - LIVE AMA Bitcoin PulseChain Ethereum HEX](https://www.youtube.com/watch?v=qjriv5XTG1U)**
 
-Bitcoin & Ethereum Price Analysis Today | Market Trend & Next Move | BTC & ETH Price Prediction 2026 Premium on Telegram ...
+PROTECT YOUR CRYPTO → Limited-edition PulseChain metal seed phrase card: https://pulsechaincards.com Store your ...
 
-📺 Profit First
+📺 Crypto Coffee
 
-👁️ 4K • 👍 128 • 💬 7 • ⏱️ 7:41 • 12h ago
-
----
-
-**[Tom Lee :&quot;A TSUNAMI Is Coming For Bitcoin &amp; Ethereum” | 2026 Crypto Prediction](https://www.youtube.com/watch?v=Em6Ze-O83Mo)**
-
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
-
-📺 Crypto Nutshell
-
-👁️ 13K • 👍 128 • 💬 23 • ⏱️ 28:07 • 2d ago
-
----
-
-**[BITCOIN EMERGENCY: $42,000 HIT, BUT BE WARNED (Urgent)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=4ZeWQ0e3IY4)**
-
-BITCOIN EMERGENCY: $42000 HIT, BUT BE WARNED (Urgent)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
-
-📺 Crypto World
-
-👁️ 40K • 👍 534 • 💬 199 • ⏱️ 31:06 • 1d ago
+👁️ 2K • 👍 122 • 💬 11 • ⏱️ 1:23:06 • 11h ago
 
 ---
 
@@ -324,7 +308,27 @@ Ethereum drops below $1400, developers prioritize quantum-resistant security for
 
 📺 That crypto show
 
-👁️ 651 • 👍 3 • 💬 1 • ⏱️ 0:36 • 1d ago
+👁️ 672 • 👍 3 • 💬 1 • ⏱️ 0:36 • 1d ago
+
+---
+
+**[ETHEREUM Tiene un Grave Problema que NO es Tecnológico](https://www.youtube.com/watch?v=TzqduNgwjdg)**
+
+Escucha el Episodio Completo: https://www.youtube.com/watch?v=Gz4_UrUYoqc Jesús Pérez explica por qué Ethereum es uno ...
+
+📺 Inversión Racional Podcast
+
+👁️ 2K • 👍 29 • 💬 1 • ⏱️ 12:53 • 3h ago
+
+---
+
+**[Bitcoin &amp; Ethereum Price Analysis Today | Market Trend &amp; Next Move | BTC &amp; ETH Price Prediction 2026](https://www.youtube.com/watch?v=zK_9ad7AZv0)**
+
+Bitcoin & Ethereum Price Analysis Today | Market Trend & Next Move | BTC & ETH Price Prediction 2026 Premium on Telegram ...
+
+📺 Crypto Gyan
+
+👁️ 3K • 👍 116 • ⏱️ 6:59 • 8h ago
 
 ---
 
