@@ -3,22 +3,22 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-05T23:52:47.444725+00:00'
+updated: '2026-12-06T06:09:15.631778+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- cryptocurrency
-- news
 - social
+- cryptocurrency
 - videos
+- news
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Last Updated:** December 05, 2026 at 23:52 UTC  
+**Last Updated:** December 06, 2026 at 06:09 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -38,39 +38,39 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $43,186.83
+### $44,429.48
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** -2.2%  
-**7d:** -28.3%  
-**30d:** -43.3%  
-**90d:** -45.6%  
-**1y:** -51.9%  
+**24h:** -1.8%  
+**7d:** -26.1%  
+**30d:** -41.9%  
+**90d:** -43.8%  
+**1y:** -51.2%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $862.84B
+**Market Cap:** $884.09B
 Rank #1
 
 **Circulating Supply:** 20,119,925 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--66.0%
+-65.1%
 
 **All-Time Low:** $67.81
-+63122.2%
++64734.1%
 
 ---
 
 ## Fear & Greed Index
 
-### 9
+### 8
 **EXTREME FEAR**
 
 ---
@@ -97,7 +97,7 @@ We’re so back! /s
 
 Congrats everyone.
 
-20d ago
+21d ago
 
 ---
 
@@ -117,7 +117,7 @@ Trezor confirmed three Safe 5 hardware wallets sold through Southeast Asian rese
 
 **[It's so over guys!!!](https://www.reddit.com/r/Bitcoin/comments/1xwnz3q/its_so_over_guys/)**
 
-20d ago
+21d ago
 
 ---
 
@@ -125,7 +125,7 @@ Trezor confirmed three Safe 5 hardware wallets sold through Southeast Asian rese
 
 62 > 64.5
 
-20d ago
+21d ago
 
 ---
 
@@ -139,7 +139,7 @@ I really have no words of hope. But I am holding on.
 
 **[HODL](https://www.reddit.com/r/Bitcoin/comments/1xwizma/hodl/)**
 
-20d ago
+21d ago
 
 ---
 
@@ -147,7 +147,7 @@ I really have no words of hope. But I am holding on.
 
 What is going on with Bitcoin today?
 
-20d ago
+21d ago
 
 ---
 
@@ -155,27 +155,27 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
-**[Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns](https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3)**
+**[Bitcoin breaks key $50,000 level and dips lower as quantum computing fears mount](https://finance.yahoo.com/markets/crypto/article/bitcoin-breaks-key-50000-level-and-dips-lower-as-quantum-computing-fears-mount-203914033.html)**
 
-WSJ • 1d ago
+Bitcoin is facing a "crisis of confidence" as quantum computing fears sink its price.
 
----
-
-**[Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market](https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market)**
-
-Bloomberg.com • 7h ago
+Yahoo Finance • 1d ago
 
 ---
 
-**[Trump Media transfers $25 million to cover Blockchain.com margin call, source says](https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/)**
+**[Is Bitcoin's Quantum Scare Overblown? What a $100,000 Comeback Would Take.](https://finance.yahoo.com/markets/crypto/articles/bitcoins-quantum-scare-overblown-100-051302081.html)**
 
-Reuters • 12h ago
+Bitcoin hit its lowest price since December 2023 following a government warning about cryptography.
+
+Yahoo Finance • 56m ago
 
 ---
 
-**[Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan](https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan)**
+**[Robert Kiyosaki Dumps All Crypto, Ending Years of Bitcoin Bullishness](https://finance.yahoo.com/markets/crypto/articles/robert-kiyosaki-dumps-crypto-ending-045519341.html)**
 
-CoinDesk • 1d ago
+Robert Kiyosaki sold all his crypto over AI hacking fears, 16 days after urging fans to buy Bitcoin's crash.
+
+Yahoo Finance • 1h ago
 
 ---
 
@@ -187,9 +187,25 @@ CNBC • 1d ago
 
 ---
 
-**[Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says](https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says)**
+**[Trump Media faces $25 million margin call after Bitcoin drop, report says](https://mashable.com/tech/trump-media-25-million-margin-call-bitcoin-drop)**
 
-CoinDesk • 22h ago
+A Bitcoin slide forced Trump Media to put up $25 million more in collateral on a Blockchain.com loan.
+
+Mashable • 12h ago
+
+---
+
+**[Trump Media transfers $25 million to cover Blockchain.com margin call, source says](https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/)**
+
+Reuters • 1d ago
+
+---
+
+**[Coinbase CEO declares Code Red: What you need to know about the NSA warning, Anthropic, and Bitcoin](https://fortune.com/2026/12/03/bitcoin-anthropic-coinbase-ai-encryption/)**
+
+Here is a plain English guide to the fears engulfing Bitcoin in the wake of new announcements from Anthropic and other tech giants.
+
+Fortune • 2d ago
 
 ---
 
@@ -199,27 +215,17 @@ Fast Company • 1d ago
 
 ---
 
-**[Bitcoin tumbles as AI breakthroughs intensify fears about security of crypto](https://edition.cnn.com/2026/12/03/investing/bitcoin-crypto-ai-cryptography)**
+**[Mystery Bitcoin Whale Moves Coins After Nearly 17 Years of Dormancy](https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/mystery-bitcoin-whale-moves-coins-after-nearly-17-years-of-dormancy-gAvXPC8ogXSw1SwmbP4Z)**
 
-Bitcoin dropped sharply on Thursday and hit its lowest level in more than two years after warnings about artificial intelligence’s advances in cryptography rattled confidence in the security of digital assets.
-
-CNN • 2d ago
+WSJ • 2d ago
 
 ---
 
-**[Michael Saylor brushes off bitcoin quantum panic as Strategy's 852,500-token portfolio sinks $23 billion underwater](https://finance.yahoo.com/markets/crypto/articles/michael-saylor-brushes-off-bitcoin-000000669.html)**
+**[$414 million of the earliest bitcoin ever mined started moving for the first time this week](https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781)**
 
-Strategy paid over $75K per bitcoin. With the token now trading under $50K, the company's' unrealized losses are massive.
+Onchain data shows 189 untouched 50 BTC mining rewards from 2009 and 2010 started moving late Wednesday through Saturday afternoon, with most of the bitcoin being sent in the same fashion.
 
-Yahoo Finance • 23h ago
-
----
-
-**[Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels](https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html)**
-
-The latest bitcoin rout has investors on high alert that Strategy's financing cycle could soon enter a danger zone.
-
-CNBC • 2d ago
+The Block • 10h ago
 
 ---
 
@@ -243,6 +249,14 @@ Bitcoin saw its "largest capitulation day ever," on Thursday, according to data 
 
 ---
 
+**[Practical Quantum Safe Bitcoin](https://news.ycombinator.com/item?id=50780464)**
+
+Contribute to EspressoSystems/PQSB development by creating an account on GitHub.
+
+⬆️ 22 • 💬 15 • 3h ago • [GitHub](https://github.com/EspressoSystems/PQSB)
+
+---
+
 **[Binance serves North Korean hackers court order via 23,444 tiny Bitcoin payments](https://news.ycombinator.com/item?id=50733234)**
 
 ⬆️ 20 • 💬 6 • 3d ago • [coindesk.com](https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments)
@@ -251,7 +265,7 @@ Bitcoin saw its "largest capitulation day ever," on Thursday, according to data 
 
 **[Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption](https://news.ycombinator.com/item?id=50770557)**
 
-⬆️ 17 • 💬 0 • 18h ago • [nytimes.com](https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html)
+⬆️ 17 • 💬 0 • 1d ago • [nytimes.com](https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html)
 
 ---
 
@@ -263,39 +277,31 @@ Cryptocurrencies are built on cryptography. The industry has been concerned abou
 
 ---
 
+**[No new Bitcoin puzzle cracked since July 2026](https://news.ycombinator.com/item?id=50774828)**
+
+The list of all 160 Bitcoin puzzle wallets: addresses, rewards, found private keys and the puzzles the pool is scanning.
+
+⬆️ 13 • 💬 4 • 14h ago • [BTC Puzzle](https://btcpuzzle.info/puzzles)
+
+---
+
 **[Bitcoin addresses dating back to the Satoshi era have moved 4,750 BTC](https://news.ycombinator.com/item?id=50770145)**
 
 BREAKING: 95 dormant Bitcoin addresses dating back to the Satoshi era have moved 4,750 BTC over the past 2 days.
 
-⬆️ 13 • 💬 3 • 19h ago • [X (formerly Twitter)](https://twitter.com/Polymarket/status/2128903743504629762)
-
----
-
-**[Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears](https://news.ycombinator.com/item?id=50770129)**
-
-⬆️ 12 • 💬 2 • 19h ago • [bloomberg.com](https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears)
-
----
-
-**[Bitcoin drops to 2 year low after NSA warns AI discoveries threaten cryptography](https://news.ycombinator.com/item?id=50749931)**
-
-Bitcoin and Ether tumbled on Thursday after the NSA warned that AI discoveries and advances in quantum computing threaten cryptography. Cloudflare's CEO said users should assume two common cryptographic methods are affected, including one Bitcoin uses to sign transactions.
-
-⬆️ 12 • 💬 1 • 2d ago • [euronews](https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography)
+⬆️ 13 • 💬 4 • 1d ago • [X (formerly Twitter)](https://twitter.com/Polymarket/status/2128903743504629762)
 
 ---
 
 **[What if Bitcoin got cracked and nothing replaced it? It just went away.](https://news.ycombinator.com/item?id=50773466)**
 
-⬆️ 11 • 💬 17 • 10h ago
+⬆️ 12 • 💬 21 • 16h ago
 
 ---
 
-**[No new Bitcoin puzzle cracked since July 2026](https://news.ycombinator.com/item?id=50774828)**
+**[Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears](https://news.ycombinator.com/item?id=50770129)**
 
-The list of all 160 Bitcoin puzzle wallets: addresses, rewards, found private keys and the puzzles the pool is scanning.
-
-⬆️ 11 • 💬 4 • 7h ago • [BTC Puzzle](https://btcpuzzle.info/puzzles)
+⬆️ 12 • 💬 2 • 1d ago • [bloomberg.com](https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears)
 
 ---
 
@@ -309,7 +315,27 @@ Jordi Visser is a veteran macro investor with 30+ years of experience and the au
 
 📺 Anthony Pompliano
 
-👁️ 204K • 👍 4K • 💬 267 • ⏱️ 1:00:42 • 9h ago
+👁️ 255K • 👍 4K • 💬 311 • ⏱️ 1:00:42 • 16h ago
+
+---
+
+**[Bitcoin Selloff Worsens.. WTF Is Happening To Crypto?! (3 experts)](https://www.youtube.com/watch?v=3rlYIzpKbvM)**
+
+Unlock $14550 as a new user on Bitbase (sign-up & trading bonuses): ...
+
+📺 Altcoin Daily
+
+👁️ 39K • 👍 1K • 💬 172 • ⏱️ 10:20 • 5h ago
+
+---
+
+**[Bitcoin Crashes To $41K: Is $33K Next? My BTC Buys Down 10%, Here Are My Next Ones (Live Account)](https://www.youtube.com/watch?v=HhDBsT6JZ0E)**
+
+The Bitcoin crash has taken the world's largest cryptocurrency down about 50 percent in two months and roughly 33 percent in a ...
+
+📺 Gareth Soloway
+
+👁️ 119K • 👍 4K • 💬 623 • ⏱️ 19:30 • 6h ago
 
 ---
 
@@ -319,7 +345,47 @@ Grant Cardone shares his take on the Bitcoin sell-off, why he's watching the rea
 
 📺 Grant Cardone
 
-👁️ 11K • 👍 407 • 💬 66 • ⏱️ 2:41 • 7h ago
+👁️ 22K • 👍 592 • 💬 101 • ⏱️ 2:41 • 14h ago
+
+---
+
+**[The NSA Never Named Bitcoin. So Why Did It Get Hit First?](https://www.youtube.com/watch?v=aYvMStYi5MY)**
+
+Turn assets like Bitcoin into a wealth engine that keeps growing for your kids and grandkids. Build yours live with me, January 6–8 ...
+
+📺 Mark Moss
+
+👁️ 331K • 👍 5K • 💬 1K • ⏱️ 25:23 • 2d ago
+
+---
+
+**[Bitcoin wallets untouched for 17 years just moved](https://www.youtube.com/watch?v=V_pwiOjmGg0)**
+
+Whale alerts show dormant Bitcoin addresses activating after 16 to 17 years. Rob cites Grok's count of 61 of the oldest wallets ...
+
+📺 Digital Asset News
+
+👁️ 5K • 👍 80 • 💬 25 • ⏱️ 0:40 • 6h ago
+
+---
+
+**[BTC Price Collapse ($41,000)](https://www.youtube.com/watch?v=0svbTXJcHCc)**
+
+Join Bitcoin University Premium: https://www.bitcoinuniversity.com/join In this video, I discuss the ongoing price collapse and ...
+
+📺 Bitcoin University
+
+👁️ 59K • 👍 2K • 💬 838 • ⏱️ 6:57 • 15h ago
+
+---
+
+**[Bitcoin Crash: Michael Saylor’s Biggest Copycat Just Blinked. Metaplanet Could Sell 6,600 BTC](https://www.youtube.com/watch?v=DpnudDDUAMU)**
+
+Bitcoin crash news: Metaplanet, the Michael Saylor copycat and second-largest bitcoin treasury company, just blinked.
+
+📺 Dana Love, PhD
+
+👁️ 57K • 👍 753 • 💬 153 • ⏱️ 20:40 • 15h ago
 
 ---
 
@@ -329,17 +395,7 @@ Bitcoin just crashed below $50000 and the panic is real.In this video I break do
 
 📺 Yak Motley
 
-👁️ 37K • 👍 538 • 💬 122 • ⏱️ 10:34 • 21h ago
-
----
-
-**[Is This The End of Bitcoin? (NEW Anthropic Announcement)](https://www.youtube.com/watch?v=2VzQ8Gm3pkc)**
-
-Bitcoin just crashed to $42K as quantum fears ripped through crypto, and even Trump Media got caught in the fallout, reportedly ...
-
-📺 Crypto Banter
-
-👁️ 50K • 👍 1K • 💬 70 • ⏱️ 35:03 • 4h ago
+👁️ 41K • 👍 566 • 💬 137 • ⏱️ 10:34 • 1d ago
 
 ---
 
@@ -349,57 +405,7 @@ TRADE ON BYDFI, YUBIT, ETC! THE LINKTREE HAS ALL THE LINKS YOU NEED! https://lin
 
 📺 My Financial Friend
 
-👁️ 51K • 👍 712 • 💬 209 • ⏱️ 11:09 • 23h ago
-
----
-
-**[Bitcoin Keeps Crashing! Where Is the Bottom?](https://www.youtube.com/watch?v=HzCMPkHJCMk)**
-
-TRADE WHERE I TRADE Phemex: https://phemex.com/en/affiliate/H3XTK3 BloFin: https://partner.blofin.com/d/FrankieCandles ...
-
-📺 Frankie Candles 
-
-👁️ 32K • 👍 592 • 💬 16 • ⏱️ 2:18:20 • 22h ago
-
----
-
-**[Is Bitcoin dead?](https://www.youtube.com/watch?v=fIfn6lTkpas)**
-
-Bitcoin lost almost half its value in a month: from $80428 on November 4 to about $42000 on December 5 (Coinbase prices).
-
-📺 Money Answered
-
-👁️ 2K • 👍 13 • 💬 2 • ⏱️ 1:25 • 5h ago
-
----
-
-**[The NSA Just Crashed Crypto, Michael Saylor Responds](https://www.youtube.com/watch?v=GWN0cw-WK2Q)**
-
-Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as a new user on BTCC: ...
-
-📺 Altcoin Daily
-
-👁️ 166K • 👍 3K • 💬 409 • ⏱️ 13:58 • 1d ago
-
----
-
-**[Bitcoin: Guess Who Just Woke Up](https://www.youtube.com/watch?v=RXdyoj1V_mA)**
-
-For research reports (free), consulting, scheduling me to speak at a conference, check out: https://www.benjamincowen.com/ For ...
-
-📺 Benjamin Cowen
-
-👁️ 407K • 👍 11K • 💬 805 • ⏱️ 17:40 • 1d ago
-
----
-
-**[Bitcoin Capitulation Volume Crescendo](https://www.youtube.com/watch?v=2dQr6DTwdho)**
-
-Into The Cryptoverse Premium BLACK Friday Sale (use discount code blackfriday for 50% off your 1st invoice - extending offer a ...
-
-📺 Benjamin Cowen
-
-👁️ 87K • 👍 5K • 💬 301 • ⏱️ 12:35 • 3h ago
+👁️ 52K • 👍 723 • 💬 225 • ⏱️ 11:09 • 1d ago
 
 ---
 
