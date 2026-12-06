@@ -5,34 +5,14 @@
   "search_query": "ethereum",
   "articles": [
     {
-      "headline": "Starkware Eyes Quantum-Resistant Chain to Replace Ethereum Settlement",
-      "source": "Bitcoin News",
-      "source_url": "https://news.bitcoin.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR2NXeFhUWEx5alYyMGZ0RE51V0Q2NVAyM2pxV2NvQzZ5M28yck5wTlJ4M0NzeGUtUWRqZGN3bXZyb25heTZTZVpkSUhPZDdkWHR2Zk1mdUVjLWp6SUlUSDNteXRDU3VvemJxdDJzcC0xQ2x1eGxmd21FWnpjS2JTeTNjeWxsVXhjbUdMZWpXZGRTR1V6dkFTMTZiTk5fdGZUYTkxY1FDUQ?oc=5",
-      "pub_date": 1796442300.0,
-      "article_url": "https://news.bitcoin.com/crypto-news/starkware-eyes-quantum-resistant-chain-replace-ethereum-settlement/",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/starkware-eyes-quantum-resistant-chain-to-replace-ethereum-settlement.png",
-      "description": "Starkware is targeting early 2027 for a new blockchain that could take over Starknet\u2019s settlement from Ethereum."
-    },
-    {
-      "headline": "Can Ethereum Reach $22,000 if Bitcoin Falls Short of Tom Lee\u2019s Forecast?",
-      "source": "24/7 Wall St.",
-      "source_url": "https://247wallst.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVXZVUFliRGt2U1ltMFJCRzJyYng4UzhaZ0Zsd1YwX04tUUk4cXdJUVVMN3gydHdUZzc0VTd2VnVaV3JpS3ZvTk9NUVNBWi1nN1ZEM1dYemhnbS10d0RYOEdEelNOaHd2Wk1hSUFHSG5GOElOdUVvWGZoUE1uVlYzcFdKbmllMkh5d1ZMREZiZHdGU09CeFZRb2pqUF9KallUVHQ2ZjB3b0pNTUE1ZEdubjhIUjJldWo0NzhHaTcxeGYyV2hfNEE?oc=5",
-      "pub_date": 1796422740.0,
-      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/12/04/can-ethereum-reach-22000-if-bitcoin-falls-short-of-tom-lees-forecast/",
-      "image": "https://247wallst.com/wp-content/uploads/2026/11/shutterstock_2121512924-scaled.jpg",
-      "description": "Tom Lee's $22,000 Ethereum target assumes Bitcoin at $250,000. Here is the ETH/BTC ratio Ethereum would need if Bitcoin stops short."
-    },
-    {
-      "headline": "How Far Are Bitcoin, XRP, Ethereum and Solana From Being Quantum-Ready by 2028?",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlZLN0FwTjJXWmJOS3BFbURyRVExNkl4cV9hUS1FbWhxRVhYUlBPOTR0N2RDLVN4M0dYQm5HTkpVYzByalhNWmRuYXBWLUNYOVZhQWNfWXl1bU96dHlrS1M1aUNSNGJCZ0JhWTlJTG95NmhPNGVCQXB6ZWk0RUdZWHBVSkVVTnNRNEFZTkJKdlhmRTR2T3lVemk3XzU?oc=5",
-      "pub_date": 1796414253.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/far-bitcoin-xrp-ethereum-solana-195733844.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/7fd81a6175e42cc635b80c67d7f69df663fa5e7695518bd84847b981d55cb388/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F610a7afb9f9f62afa87c5f532fe26422.jpg",
-      "description": "The NSA says the clock is ticking, and four major blockchains have set very different quantum deadlines. Only some of them can protect holders' coins in time, and one faces a hurdle no company can fix."
+      "headline": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat?",
+      "source": "Nasdaq",
+      "source_url": "https://www.nasdaq.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMDVuMTFiT3RKSmNVV2ZUaEl3ZlVCdVNqem45MzVkY0JFcFVmMllZLUdCMThIYnJwa0JTZE5qZ1BhRThHWGxWNk1nb1puNk44OXU1QTRRWkdOci1hOGVWeXo2enEyZ19kSWNQbmlGbkVXWEtmYVhWalRkU09KbE9ncnZHcFFZZWFsZE5FWXhmMU0tUQ?oc=5",
+      "pub_date": 1796528760.0,
+      "article_url": "https://www.nasdaq.com/articles/could-ethereum-be-among-best-bets-survive-quantum-threat",
+      "image": null,
+      "description": null
     },
     {
       "headline": "ETH news: Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
@@ -45,24 +25,54 @@
       "description": null
     },
     {
-      "headline": "What\u2019s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash?",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUHhHckRCRS16R2x6bGlXU19ZcWp0cHVMdkNBTVA4WmV4cXV4SDNVbjRNRnBYa1lQaHZFclFzUk51d2JSVVVnWHlTS3NqU3FheFBnTDJOTmhjeko3R2NnUUFMUnFQZThiakJ0M3d2MmhHMXlPelFZWEpWYnQzcEszWUJ2Mm9RTDRkNnBVR21aaTZWUzhOWE9YTUtaTTg1QnJqdXVsQjlTVmtydjBEMnlDcE4yRnZEbF9HVFVrbFhCZEdTZXFvcFRlMm9iMA?oc=5",
-      "pub_date": 1796444760.0,
-      "article_url": "https://www.tradingview.com/news/coinpedia:ce366c6f1094b:0-what-s-next-for-bitcoin-ethereum-and-xrp-prices-after-the-massive-crash/",
-      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "description": "Bitcoin\u2019s slide turned into a Friday evening flash crash, dragging the price toward $44,000 as thin weekend trading sped up the fall. Ethereum is clinging to its last major support near $1,500, while XRP is heading toward the 70 to 75 cent zone. The charts show no clear sign of a bottom yet, but sh\u2026"
+      "headline": "Ethereum Teams Back Dropping Hegot\u00e1\u2019s Anti-Censorship Feature",
+      "source": "The Defiant",
+      "source_url": "https://thedefiant.io",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTDBSUjVOYXA5S0dmb3U5a2hvd3lYM0NOdDhhN1ZuQlc1VGE1X2lEZEdaNmZTcDNfNXdrcGhzbW9Jakw0RjFEMmd6aE1HY284WVRiODdiRXgxREdFNEJIa3JhZVhFYm94TGplRFhKN3otZThfeGNRc1BDckwxLVF1RTZvVnNLdWoyU1EwRlVhLXhTd0Nqa29mbEVQQjFUWDAy?oc=5",
+      "pub_date": 1796412523.0,
+      "article_url": "https://thedefiant.io/news/blockchains/ethereum-teams-back-dropping-hegot-s-anti-censorship-feature",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "\u2018Big comms failure\u2019: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
+      "headline": "Bitcoin slides below $45,000 as Ethereum breaks under $1,400",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZVVSZ1lfNURnMThqQkEzQ19IVDNjMzVmVTVBNnpFTi11bHVVQW1qaVNfek9FRWtEdXE1TnBMV3RKc251QnRsUWdmelZTM2VlNGFLbXFjYnpSdklqX2lPTm5Pb3dENGVRTlJpV3VEbXFWN1VndFQzNEduNDM5NTktenMzemxISG5ERUZqUEQ1UzdUTDVqczZ2aUpKQU95dFpHbjBFVUZsdnNUYTBKSGw3MVFycXBPaE9Ed0FXS0hzOWE?oc=5",
+      "pub_date": 1796424836.0,
+      "article_url": "https://www.tradingview.com/news/cryptobriefing:816da3f51094b:0-bitcoin-slides-below-45-000-as-ethereum-breaks-under-1-400/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "Bitcoin has fallen below $45,000, and Ethereum has dropped under $1,400.The rout picked up speed starting December 3, 2026. The trigger was unusual: a warning from US government agencies, including the NSA and CISA, urging a faster shift to post-quantum cryptography.The agencies linked that urgency\u2026"
+    },
+    {
+      "headline": "Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning",
+      "source": "Barron's",
+      "source_url": "https://www.barrons.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMWhUbzFkbVRjZUNLZTNWRTV3Z051ZXJxMzQtVWlBZXVZeF94UGpjTEM5Zmc4QVJ1eU9ENVgxSnZCckZsRndLVzZpcW9MSEhobkMwVlY1UWZzTFpSeThIN3EwR3VNbkFuWmNkb2ZwQXF2Tjg5SzlSQU1mUVhZY2xNUmlEdVlUWVJyVW5QSkdn?oc=5",
+      "pub_date": 1796325000.0,
+      "article_url": "https://www.barrons.com/articles/bitcoin-crash-xrp-ethereum-price-mstr-stock-02ebe520",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Bitcoin Drowns Below $52,000, Ethereum, XRP, Dogecoin Also Crumble as Quantum Fears Trigger Bloodbath: Co",
+      "source": "Benzinga",
+      "source_url": "https://www.benzinga.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONWRiUjFOS3ZuQ3NvR1FBUS1pUzM4U1N6UjRsX2xsUW5OMkFBQ2wzU2tOVkpkdk9XSWE0TmR6dnZBcUVpLVgxLWpyT1J4OTQtMXJucUxJTUpORzB5OVlfZEdTZHlDeXFGZzdpcHFJNVNqS2JPQm9oX3NJOWhuRnZzQzRyQ1dfSG8yLURrQ3NPX000bW9FV1BhMzJGa3lLNEhSWHVSUmtObEN4QkdpZlV4LXBB?oc=5",
+      "pub_date": 1796349807.0,
+      "article_url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/63860928/bitcoin-ethereum-xrp-dogecoin-crypto-quantum-fears",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares",
       "source": "The Block",
       "source_url": "https://www.theblock.co",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMU5qOUVaTXRlY21pLVlFeEpXZVpOYkJ1RWdYdkRkVkpkQU04VC11bk14d1VnVTdmZ3FGYUN6cGcwbVkzdmlUS2hGVDNiVWNyT3R2TXk4YlVvUGRLZ3drbXNsRTdjWVcyS0k0UGFxWjRSdGE1Nm5FUFBGcmVLcjZVUVM3d2FtWDBmMWJtMTduUy0wQVlBSjdta2Jqd1hqbkVpRGpQWVBn?oc=5",
-      "pub_date": 1796402700.0,
-      "article_url": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/ethlabs-interview-2.png",
-      "description": "EthLabs researchers said Ethereum has been preparing for post-quantum readiness for years and described the current period as its moment."
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPak9QaHFOcm1JbmlCZm5tZEQ3eXM3TDJHbjlrWnh0VkV3YWNjX0tiMmxiM0dLUzFFZWp6MlFCMTREQmpFeVZlRzV6NUFVODU3Vzg3LXFxTDlYNWc2NF9NdVdVTDVRMzFQOGU4MGxWSy1fV2RlUU1EZTlSa3A5TEFZa3JQUUt1bFM4cGNBNmMxYXJuTHhYYVRMaFk2bHFPQWhxZ1NUZzc5d3BJMVg5WTIxd0RJSTJrbk5RUzlQeXhTd3pqX3ktRWZGVkgyempJTm44MWE3RGVST051aGEzSmxCVQ?oc=5",
+      "pub_date": 1796329500.0,
+      "article_url": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2287888150-1.jpg",
+      "description": "Developers are outlining migration timelines and testing quantum-resistant signatures while security agencies warn of new cryptographic breakthroughs."
     },
     {
       "headline": "FaZe owner GameSquare sells off 97% of Ethereum holdings in $19.3 million sale as crypto continues poor year",
@@ -75,36 +85,26 @@
       "description": "GameSquare's investment in Ethereum has failed to generate the incremental returns the company hoped for."
     },
     {
-      "headline": "0x5fFc...833c37 (EVM)",
-      "source": "Arkham",
-      "source_url": "https://arkm.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVjhlSm84Y3A3UEFmdzZIQXhwODJoRzFuTENYeVhpZHA1czljTjAyU2w4V2NiaG83ZWpXc0RIU05XUTcyZ2RpWnc5SWRVLUVDekZhYUF1eElNeEJvOTJLRVlEOTVqTWl1Z1ZXazVhWUFWUS1HWWlsNUFnTHN3ZE9ZcUhR?oc=5",
-      "pub_date": 1796301966.0,
-      "article_url": "https://arkm.com/explorer/address/0x5ffcdb28b8cc958afe052947d43cb6af04833c37",
+      "headline": "234 Blog Posts To Learn About Ethereum Blockchain",
+      "source": "HackerNoon",
+      "source_url": "https://hackernoon.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JVUFVQ2NJRjZlZmt1YURhUDF2OE5GRjN0bjZLODdMMVRieGxtZHpYMUJFald4RFB1dHNlSTkzSEhtc29WOUdiU0xuQU5WT0xDWWpORG5ySlp5dmprMlZxNmRUcTg0ZzBKamNicGs5b2ltZE54WnJ3c1ZZWDM?oc=5",
+      "pub_date": 1796531162.0,
+      "article_url": null,
       "image": null,
       "description": null
     },
     {
-      "headline": "Ethereum Targets Jan. 26 for Glamsterdam Mainnet Upgrade",
-      "source": "The Defiant",
-      "source_url": "https://thedefiant.io",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOXdPNmFMd1ZSMmUxenpmWkdHaUdHUXpZc3U3b2szZzMwQllXSnk5endNUy15VlZPS0FfZW43NzQ4S3p6bjlQVXpXQ2s4YUxNYTJldEcyai1VSjFZWjBvaWViU1Z5YTZ6NDhnUzZDV0VfXzBJNjdCSnBGUjB0SHFielZ2NTlnQUtYcV92SzFrTC1pdmRGcGxCQVh3?oc=5",
-      "pub_date": 1796318628.0,
-      "article_url": "https://thedefiant.io/news/blockchains/ethereum-targets-jan-26-for-glamsterdam-mainnet-upgrade",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Bitcoin slides below $45,000 as Ethereum breaks under $1,400",
-      "source": "Crypto Briefing",
-      "source_url": "https://cryptobriefing.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VcFZ2NTQyTXlBNVU0RnNRenlaaVBNeEk4M09hZllwa2ZISTQ1NHNtZjJHdVh4U2JIVHRYRjFIYlo2S2JNMDJuQVJpT1VoRHh4OFlIZTA5LUtmUHpyUG9sb3lEWjZaYjR4bGljbE5BWDVza1ZxVHc?oc=5",
-      "pub_date": 1796424836.0,
-      "article_url": "https://cryptobriefing.com/bitcoin-below-45000-ethereum-below-1400/",
-      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/04175346/library-bitcoin-slides-below-45-000-as-ethereum-breaks-under-1-4.png",
-      "description": "Bitcoin falls below $45,000 and Ethereum drops under $1,400 after a quantum security warning, heavy liquidations and $715.6M in ETF outflows."
+      "headline": "This Stablecoin Is Now Worth More Than Ethereum Following the Crypto Crash",
+      "source": "24/7 Wall St.",
+      "source_url": "https://247wallst.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaG1USDNQTXdOYjNHdGNPQUNZMldVUXluWWtNYWhJYjRkRGVwVHdMa0lqaWpEZEdLTHp5TUp2bnZZV3VEUVcwc1ZpbDV1T2NKYjlWODQ2MTd2Qm9ZdF9PaTgtVURJNFdpWjQyVUNzVDBVVVZIX3REU3dmX2FydFFoSkxKWDNrVmkwVWxRaXp6R1h3eDdEOWJHczNMT2hiQVpUaXZvQTZUZmNaRkNnNHlVQXktamYtblo5cFNLZnQwV19ONzdkT0VsTUoyOFZ1dw?oc=5",
+      "pub_date": 1796482860.0,
+      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/12/05/this-stablecoin-is-now-worth-more-than-ethereum-following-the-crypto-crash/",
+      "image": "https://247wallst.com/wp-content/uploads/2025/09/Ethereum-Crypto-Keyboard-scaled.jpg",
+      "description": "Ethereum's crash pushed it below Tether in market value. Here is why a dollar-pegged stablecoin now ranks second in crypto."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-05T23:52:42.456234+00:00"
+  "fetched_at": "2026-12-06T06:09:13.635623+00:00"
 }
