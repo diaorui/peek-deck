@@ -12,11 +12,11 @@
       "hf_url": "https://huggingface.co/papers/2612.02442",
       "arxiv_url": "https://arxiv.org/abs/2612.02442",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02442.png",
-      "upvotes": 184,
+      "upvotes": 185,
       "num_comments": 4,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/microsoft/FreeHand",
-      "github_stars": 2670,
+      "github_stars": 3195,
       "project_page": "https://microsoft.github.io/FreeHand/"
     },
     {
@@ -35,7 +35,7 @@
       "num_comments": 6,
       "published_at": "2024-12-28T07:54:06.000Z",
       "github_repo": "https://github.com/tauricresearch/tradingagents",
-      "github_stars": 125483,
+      "github_stars": 125591,
       "project_page": null
     },
     {
@@ -73,8 +73,27 @@
       "num_comments": 9,
       "published_at": "2026-09-15T20:00:00.000Z",
       "github_repo": "https://github.com/Edge0-AI/edge0",
-      "github_stars": 11095,
+      "github_stars": 11294,
       "project_page": null
+    },
+    {
+      "id": "2612.02332",
+      "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+      "authors": "Weihao Tan, Zhiyuan Hu, Bairen Yi et al. (17 authors)",
+      "organization_name": null,
+      "organization_fullname": null,
+      "organization_avatar": null,
+      "summary": "We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actions, Lumine 2 pairs a 24-second recent history with a multi-minute episodic history. Together with a custom serving engine, our Sliding-And-Sawtooth Hybrid (SASH) inference maintains this two-timescale memory over arbitrarily long sessions while running in real time on a single consumer-grade RTX 5090 GPU shared with the game. Trained on over 10,000 hours of gameplay across 134 games, Lumine 2 is, to our knowledge, the first agent to complete the entire main storylines of modern AAA games, finishing Cyberpunk 2077 in 23.7 hours and Marvel's Spider-Man 2 in about 23 hours. Starting from a fresh account, it completes the Mondstadt storyline of Genshin Impact in 14.3 hours. Notably, it also completes the main storyline of the Cyberpunk 2077: Phantom Liberty expansion, which was never seen during training. Beyond these titles, Lumine 2 delivers strong performance and makes hours of meaningful progress across more than 30 additional games spanning diverse genres, including World of Warcraft, Black Myth: Wukong, The Witcher 3, Diablo IV, and Death Stranding 2, as well as unseen titles such as Honkai: Star Rail and Phantom Blade Zero. Our analysis shows that low-level control is no longer the primary bottleneck; instead, recurring failures point to multimodal memory and in-context learning as the next frontier. We openly release the model weights, gameplay data, training recipe, and inference engine as a shared foundation toward multimodal intelligence living in continuous worlds.",
+      "ai_summary": "",
+      "hf_url": "https://huggingface.co/papers/2612.02332",
+      "arxiv_url": "https://arxiv.org/abs/2612.02332",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02332.png",
+      "upvotes": 12,
+      "num_comments": 2,
+      "published_at": "2026-11-30T19:00:00.000Z",
+      "github_repo": "https://github.com/LumineResearch/Lumine2",
+      "github_stars": 891,
+      "project_page": "https://www.lumine2-ai.org/"
     },
     {
       "id": "2309.06180",
@@ -111,7 +130,7 @@
       "num_comments": 7,
       "published_at": "2026-12-01T19:00:00.000Z",
       "github_repo": "https://github.com/PaddlePaddle/PaddleOCR",
-      "github_stars": 93854,
+      "github_stars": 93869,
       "project_page": "https://www.paddleocr.com"
     },
     {
@@ -134,23 +153,23 @@
       "project_page": "https://yiwen-song.github.io/paper_orchestra/"
     },
     {
-      "id": "2612.02557",
-      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
-      "authors": "Kehan Li, Kun Xiang, Zesen Cheng et al. (16 authors)",
-      "organization_name": "molinx-ai",
-      "organization_fullname": "MolinX",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6ad9df6592dc8a0a3c39a8e8/xwa7WioRXPhfx2gAKmp1o.png",
-      "summary": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without expert demonstrations or external action policies. To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts. We further distill the successful RL rollouts of Neso-27B into Neso-4B and refine it with RL to enable local deployment of RUA. On LIBERO-Spatial, post-training raises the success rate of Neso-27B from 0.2% to 70.6%, and the 4B model even reaches 71.6%. In addition, Neso-27B shows strong robustness to various task perturbations, obtaining 67.8% and 68.2% success rates on the Spatial subsets of LIBERO-Plus and LIBERO-PRO, respectively. More surprisingly, although trained only on a single-arm Franka in simulation, it achieves 60.0% zero-shot success rate on the general-pickup task of RoboDojo (dual-arm ARX-X5 in simulation) and succeeds in 12 of 40 trials on four unseen real-robot tasks (OpenARM). This study provides an efficient approach for robot-use agent training, showing promising potential for scaling and generalizing to demanding real-world tasks",
-      "ai_summary": "",
-      "hf_url": "https://huggingface.co/papers/2612.02557",
-      "arxiv_url": "https://arxiv.org/abs/2612.02557",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02557.png",
-      "upvotes": 49,
-      "num_comments": 3,
-      "published_at": "2026-11-30T19:00:00.000Z",
-      "github_repo": "https://github.com/molinx-ai/Neso",
-      "github_stars": 122,
-      "project_page": "https://molinx.com/research/neso/"
+      "id": "2407.16741",
+      "title": "OpenDevin: An Open Platform for AI Software Developers as Generalist\n  Agents",
+      "authors": "Xingyao Wang, Boxuan Li, Yufan Song et al. (24 authors)",
+      "organization_name": null,
+      "organization_fullname": null,
+      "organization_avatar": null,
+      "summary": "Software is one of the most powerful tools that we humans have at our\ndisposal; it allows a skilled programmer to interact with the world in complex\nand profound ways. At the same time, thanks to improvements in large language\nmodels (LLMs), there has also been a rapid development in AI agents that\ninteract with and affect change in their surrounding environments. In this\npaper, we introduce OpenDevin, a platform for the development of powerful and\nflexible AI agents that interact with the world in similar ways to those of a\nhuman developer: by writing code, interacting with a command line, and browsing\nthe web. We describe how the platform allows for the implementation of new\nagents, safe interaction with sandboxed environments for code execution,\ncoordination between multiple agents, and incorporation of evaluation\nbenchmarks. Based on our currently incorporated benchmarks, we perform an\nevaluation of agents over 15 challenging tasks, including software engineering\n(e.g., SWE-Bench) and web browsing (e.g., WebArena), among others. Released\nunder the permissive MIT license, OpenDevin is a community project spanning\nacademia and industry with more than 1.3K contributions from over 160\ncontributors and will improve going forward.",
+      "ai_summary": "OpenDevin is a platform for developing AI agents that interact with the world by writing code, using command lines, and browsing the web, with support for multiple agents and evaluation benchmarks.",
+      "hf_url": "https://huggingface.co/papers/2407.16741",
+      "arxiv_url": "https://arxiv.org/abs/2407.16741",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2407.16741.png",
+      "upvotes": 88,
+      "num_comments": 7,
+      "published_at": "2024-07-23T13:50:43.000Z",
+      "github_repo": "https://github.com/opendevin/opendevin",
+      "github_stars": 95020,
+      "project_page": null
     },
     {
       "id": "2612.02018",
@@ -170,28 +189,9 @@
       "github_repo": "https://github.com/PrevisWorld/PrevisWorld",
       "github_stars": 187,
       "project_page": "https://previsworld.github.io/"
-    },
-    {
-      "id": "2612.02332",
-      "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
-      "authors": "Weihao Tan, Zhiyuan Hu, Bairen Yi et al. (17 authors)",
-      "organization_name": null,
-      "organization_fullname": null,
-      "organization_avatar": null,
-      "summary": "We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actions, Lumine 2 pairs a 24-second recent history with a multi-minute episodic history. Together with a custom serving engine, our Sliding-And-Sawtooth Hybrid (SASH) inference maintains this two-timescale memory over arbitrarily long sessions while running in real time on a single consumer-grade RTX 5090 GPU shared with the game. Trained on over 10,000 hours of gameplay across 134 games, Lumine 2 is, to our knowledge, the first agent to complete the entire main storylines of modern AAA games, finishing Cyberpunk 2077 in 23.7 hours and Marvel's Spider-Man 2 in about 23 hours. Starting from a fresh account, it completes the Mondstadt storyline of Genshin Impact in 14.3 hours. Notably, it also completes the main storyline of the Cyberpunk 2077: Phantom Liberty expansion, which was never seen during training. Beyond these titles, Lumine 2 delivers strong performance and makes hours of meaningful progress across more than 30 additional games spanning diverse genres, including World of Warcraft, Black Myth: Wukong, The Witcher 3, Diablo IV, and Death Stranding 2, as well as unseen titles such as Honkai: Star Rail and Phantom Blade Zero. Our analysis shows that low-level control is no longer the primary bottleneck; instead, recurring failures point to multimodal memory and in-context learning as the next frontier. We openly release the model weights, gameplay data, training recipe, and inference engine as a shared foundation toward multimodal intelligence living in continuous worlds.",
-      "ai_summary": "",
-      "hf_url": "https://huggingface.co/papers/2612.02332",
-      "arxiv_url": "https://arxiv.org/abs/2612.02332",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02332.png",
-      "upvotes": 12,
-      "num_comments": 2,
-      "published_at": "2026-11-30T19:00:00.000Z",
-      "github_repo": "https://github.com/LumineResearch/Lumine2",
-      "github_stars": 673,
-      "project_page": "https://www.lumine2-ai.org/"
     }
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-06T15:53:08.328088+00:00"
+  "fetched_at": "2026-12-06T22:39:21.868223+00:00"
 }
