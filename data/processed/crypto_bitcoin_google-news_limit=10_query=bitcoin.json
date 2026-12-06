@@ -1,0 +1,110 @@
+{
+  "title": "Google News",
+  "query": "bitcoin",
+  "site": null,
+  "search_query": "bitcoin",
+  "articles": [
+    {
+      "headline": "Bitcoin Suisse CEO: Switzerland has lost interest in cryptocurrencies",
+      "source": "SWI swissinfo.ch",
+      "source_url": "https://www.swissinfo.ch",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaFJDaEpnR3pRZG1vVDQtWlZSOGx4a2dPQWNxLUo2eEpMYklsdG90c2FZLVY5cEtYSG05aE4ydUk3Tml5ODZoRWJSOVF0WjZ6Vmx0OWlDMENSaE91cXkxWExmOWhXa3NYd1ZqalRpaFlWdzdwV2xDU1hvTzJkSVdHYVNWMGlvdHlha3lRVzNUeXg4WjlnRm9yNUNQUTFMdW03QkxfT3V2Z191M0VHbXJZdkp2VGtFSlNzM2VOV3BnQQ?oc=5",
+      "pub_date": 1793623191.0,
+      "article_url": "https://www.swissinfo.ch/eng/swiss-economy/cryptocurrencies-switzerland-has-lost-interest-says-bitcoin-suisse-ceo/92314545",
+      "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/11/f915e254cd47423edb17f5452558219ed0c78700-92313700.jpg?ver=b061450f&fit=1200,900",
+      "description": "Bitcoin Suisse cuts Swiss jobs and shifts operations abroad as CEO Andrej Majcen says crypto momentum has moved elsewhere."
+    },
+    {
+      "headline": "Bitcoin Slips as Democratic Sweep Bets Threaten Crypto Agenda",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNWg3aW5QeW04R2pKaV9WdFp4XzJZdkJnaEw1UEdLNGZINHJBZk5UYldBX1FsY1Z3eUxubmphN1hvQnJJNFdERkJOcjZPMXppclBsN2hOZGZxVUhMZGRydHYwSlVpTXcxekxDZzQ5OFVFS1h3czZwVzQ2VW94VDNLdWdsbm5heHIteUhDZ2RjaC1SWlFycGNJSklZZkVWbThkQjRJQlF5QjJfMEFNWVVLa19n?oc=5",
+      "pub_date": 1793766540.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-11-04/bitcoin-slips-as-democratic-sweep-bets-threaten-crypto-agenda",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Strategy (MSTR) Q3 Earnings Ride Bitcoin Windfall As Funding Risks Linger",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONmVsSkRRTHQzNl9jY3ItMkZZVXpvWXdsZ2tiWEd1UGtVdzVHVlhwbldaQ0RwSkpFZEVlZlNaNVVKRkZKWWtVLXRLTFByd0RyeUhKWG1oYnpfT2w0MTF3LVVrWTMwWDhQVnZYRlVOUVFUVjlMT0g1LUlXTF9xN290NHJFQ1BrX3lOdnBvTEgxT0NHUjI0T1dYZTJIdw?oc=5",
+      "pub_date": 1793773140.0,
+      "article_url": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-q3-earnings-ride-061936805.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/92b869571ca5b7ab086f3ea98c1d96ba3f25cf704f8d08d3e44d25e323a8f1b6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Ff9563a7ba9d7550a7453b52641b98e31.jpg",
+      "description": "Strategy entered this Q3 2026 release with a bruised share chart over the past month, yet the stock jumped 3.7% today to US$135.63. That reaction sits against a quarter defined by one thing above all else: a huge profit swing powered by Bitcoin fair value gains that pushed net income to about US$19.1b and basic earnings per share to roughly US$47.78. For a business long treated as a leveraged Bitcoin vehicle, the expectation was volatility. What investors actually got was a headline earnings..."
+    },
+    {
+      "headline": "U.S.-sanctioned Moscow Exchange to list bitcoin and Tether\u2019s USDT in December",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZHMtOGFFdnZjeGR3U28tUjZwSkpNVVNwRXZNNmVsRkFvUXF0aDlYcEh0SGNKd2tzWXJkcXhYcjVWanBqNTA2U0tkcE9ab0luZHFWU01JU2IwWThGc3pUWFdkQ0NLcHBrdHZvTGxZVk1zcTBwVHJBTDNJNTdvNDltdEZadmhxTVdHSDF3eV9MT1ZLZmxCdGhuLVhBSDZZcjZzOGNRdjdSNHkwZkREd3E0M2hfZUxyNEpPQmNvNA?oc=5",
+      "pub_date": 1793769252.0,
+      "article_url": "https://www.coindesk.com/markets/2026/11/04/u-s-sanctioned-moscow-exchange-to-list-bitcoin-and-tether-s-usdt-in-december",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Tristan Thompson Boards Jason Zada\u2019s Bitcoin Creator Movie \u2018Satoshi\u2019 as Producer (EXCLUSIVE)",
+      "source": "Variety",
+      "source_url": "https://variety.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNGo2X3RBdWluekREWjJfVzRQZ0lPWWwzODFzMTZBX2VJSXIzNXNLWXFoNHBlRDRtT0NDS29aY0dJSmxuS0pzX19CT2x3SGcxcEdyRDVTUlhBWnRodEFnRHhtdVM2M0xtT0wyUlBhS0tBdVZPa0x3ZzFOeGhSSnBoWTlsaGNZei1DZ0owc2dOSlRsTUxsOHk4cXJDSEgzQm5oOVZ3NGtzVQ?oc=5",
+      "pub_date": 1793719440.0,
+      "article_url": "https://variety.com/2026/film/global/tristan-thompson-bitcoin-creator-movie-satoshi-producer-1236938246/",
+      "image": "https://variety.com/wp-content/uploads/2026/11/Charity-Day-2025-Hosted-by-Cantor-Fitzgerald-Relief-Fund-at-BGC-Group-1000.jpg?w=1000&h=563&crop=1",
+      "description": "Tristan Thompson has boarded 'Satoshi,' a new film about bitcoin\u2019s pseudonymous creator, to be directed by Jason Zada and shot in Saudi Arabia."
+    },
+    {
+      "headline": "Hackers Exploit BTCPay Server Flaw to Steal Bitcoin and Litecoin From Hot Wallets",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaFpnR3ptSEotYm9CQkl0OXlFQjhTaHFRMl9hWUQ2U0VtOVZsWUVHSFFxLVBMZFhzTWRiNjZGTGFidVg3a1VsdDZxWlFJQnJURXU1V0xMRmFCb19Wd3FKdVU0T3pSRmYwcDMycGR4M1dPdXc2Z0l3TUw3elBaN0t6ZVlR?oc=5",
+      "pub_date": 1793694660.0,
+      "article_url": "https://thehackernews.com/2026/11/hackers-exploit-btcpay-server-flaw-to.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrr1rJlr2nztz8jEunAWtVXHyOHkJY2_KdeweNWBqwF18rmhPiFItEQ-yCex1vVsps856ArIDl7unaWJNiribZ9DgkmQ3o4pLa1BKQrjKEeFR63z4csXnBHah5wIp7H5xuUB7b1UIp06nk6BzLuxFW5aWh2g-PoLoZ74RjMOEUX7XdrDsHM1yFbjGHBzK8/s1700-nu-rw-lo-l85-e365/btcpay.jpg",
+      "description": "Hackers exploited a BTCPay Server vulnerability to steal Bitcoin and Litecoin from hot wallets on versions 2.4.1 and earlier."
+    },
+    {
+      "headline": "Andrew Hohns: Why Bitcoin Can Fix America\u2019s Debt Spiral",
+      "source": "Bitcoin Magazine",
+      "source_url": "https://bitcoinmagazine.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRXdoQzBOSnBLSEdzTERaeGZiZ2RuRXVOTmJIMW12b2UzQ0otdXBDd3FzSXNJZkVnVERfeW01ZXNxU2pjZ1k4LXJDX1Z0X29XdjlXRmp2QV9RTTB4RzhDdWV6UTF1MFhiZWczSjhLQkc0RGg5VnZVX3FncFg3SS11S1JlZklsaTVxalVFcWJ1b1c4QQ?oc=5",
+      "pub_date": 1793719031.0,
+      "article_url": "https://bitcoinmagazine.com/videos/andrew-hohns-why-bitcoin-can-fix-americas-debt-spiral",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Andrew-Hohns-Why-Bitcoin-Can-Fix-Americas-Debt-Spiral-.jpg",
+      "description": "Battery Finance\u2019s Andrew Hohns explains why taxes won\u2019t fix the $40T debt, how a Bitcoin reserve defeases it, and why Treasury should pilot BitBonds."
+    },
+    {
+      "headline": "Tether Holds 150,000 Bitcoin, CEO Says\u2014About 50,000 More Than Its Reserve Report Shows",
+      "source": "Decrypt",
+      "source_url": "https://decrypt.co",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CSm1EejBpNTVzcGRaREFiRkJsQklNRVJ5OGdjMUUxSXlKM0MwbEF1U2IwVUFHU1E2cHFZRm9jQjcwVXlDY01ndVdHcTVKOXN0dktubmlBME9KNUdtNGloX0wySXg4UDdpbFdVaGRvdw?oc=5",
+      "pub_date": 1793745962.0,
+      "article_url": "https://decrypt.co/382474/tether-holds-150000-bitcoin-ceo-says",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/bitcoin-conf-paolo-ardonio-tether-decrypt-style-gID_7.png",
+      "description": "Tether CEO Paolo Ardoino said the stablecoin giant now holds around 150,000 Bitcoin, worth roughly $11.5 billion at current prices."
+    },
+    {
+      "headline": "Bitcoin vs Nvidia: $10,000 Invested 5 Years Ago, Which Is Worth More Now?",
+      "source": "24/7 Wall St.",
+      "source_url": "https://247wallst.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVmJSWTRJTWdOdl9TRFlKcy04VENxUTJoLUl0dzdkVk9TakdGZ1ctVnlVSUdhY0JocFA3UnNsdjdFdG1GN0hMbkdjRzZWMmU0TVFSaFZQLWUyZnh5dW1Canc2cWRnSml4UURFY1RZeXlCVGdqUXgzcnBPcS1UXzMxdU1fbmM5X0I5OUhMcWJ4Tlg3bzhkQlpwNUJpRl95VUNvYlUxbzN4UE56bUlrS3VuV041c1phNmFfQ0JfeTBIQjRodzZkWEE?oc=5",
+      "pub_date": 1793746020.0,
+      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/11/03/bitcoin-vs-nvidia-10000-invested-5-years-ago-which-is-worth-more-now/",
+      "image": "https://247wallst.com/wp-content/uploads/2019/04/imageforentry20-nft.jpg",
+      "description": "$10,000 in Nvidia five years ago grew to about $76,300, while the same money in Bitcoin grew to about $12,200. Here is why."
+    },
+    {
+      "headline": "Liquid Network restores full bitcoin backing following $320 million exploit",
+      "source": "The Block",
+      "source_url": "https://www.theblock.co",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVm9FdVJEb3RBaTJpa3lNbXIzTjh4MVpfUlltMDhXTlpDNTNXcGl2TWlFZlJFejZIVFJmZG1pOWxQeWZXdDc0V0JSUXRLb21fQWxWSE81UVlnX2ZUcWlKTXlMaTYxeW91bUtUaXQ0am5yT09qdXczQ3RrVjh3VkZjRkVwakNaYlllUVB1b2ZGR0U2NE1wMUpRSDJ4NEtNV0p0dDJiUzdBNG05OG93SWlnazV6MmtFTkZ3UzYzRA?oc=5",
+      "pub_date": 1793706540.0,
+      "article_url": "https://www.theblock.co/news/ecosystems/2026-11-03-liquid-network-restores-full-bitcoin-backing-following-exploit-432387",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/Screenshot-2026-11-03-at-10.31.29.png",
+      "description": "Samson Mow, a Liquid Federation board member, said Blockstream provided the missing bitcoin after the September exploit left nearly 600 BTC unreturned."
+    }
+  ],
+  "has_metadata": true,
+  "fetched_at": "2026-11-04T06:52:27.614670+00:00"
+}

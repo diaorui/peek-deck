@@ -1,0 +1,110 @@
+{
+  "title": "Google News",
+  "query": "ethereum",
+  "site": null,
+  "search_query": "ethereum",
+  "articles": [
+    {
+      "headline": "Why Bitmine Immersion Technologies Stock Is In Focus After Its Ethereum Buying Spree",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlh2TXQteC1kdS1DdFFGbldOSGxDQV9BZzlLMzZOeUhtbjdtV1I2bndPX1FpdVhaX2FDU3VZUEd1Y2YybXBTbkdzMDN2VVB6VUwzVHJ1TnFhajEtU0lkdS1Oa1VLWUtIczBwR09lenFZdi1PTk9HcmU2c1JyNlhrUm1zUndLWHk4aEpJRG8xZXNBQ0ZkVnYzYUhNZTdqVDJnME1rdTExTFI?oc=5",
+      "pub_date": 1793766780.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/why-bitmine-immersion-technologies-stock-043344012.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/92b869571ca5b7ab086f3ea98c1d96ba3f25cf704f8d08d3e44d25e323a8f1b6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Ff9563a7ba9d7550a7453b52641b98e31.jpg",
+      "description": "Bitmine Immersion Technologies recently acquired nearly US$20 million of Ethereum, bringing its ETH holdings to 6.06 million tokens, equal to 4.9% of the 122.2 million total supply, alongside US$14.5b in combined crypto, cash and marketable securities. This sizeable Ethereum position, together with Tom Lee\u2019s comments on the market\u2019s resilience after the Binance hack, places Bitmine\u2019s operating focus squarely on digital asset exposure and AI infrastructure demand rather than near term..."
+    },
+    {
+      "headline": "Bitcoin, Ethereum, XRP, Dogecoin Surrender Early Gains as Midterm Polls Close\u2014Analyst Sees \u2018Sell the Rumor, Buy the News\u2019 Play",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQVWFFNm51ZS05SmRKVU9ybFRWdWxjNjhTR1c4bmxkeng3aVV4Y2k3UWVGUF9tRzBGeG55UUZla2dsbUEzZjY4THY0SktjOV9Oa0xpUkZnMkc4NUNFMVJab0lNMjNnSHpCUm5fc0M5b1hUUnZKZnN3dlpTaU5oQ0g2OVZsbGQ0RktiWDhxNDJId1BETXc5S29VRWNGZ2ZudnhxeWwtSzd0MjNoTkd2S1NFLTJPa1I2NnJxNUpzYU50a1gzZUhrRDdtbjdfa1pNY1lsZ19yLVB3ZEcwdENUOTJUYU5DSnpxUXhlWU15Vk01QklNdjFobWs1WGNhTWlOdVJDZlRDS3BULVpRMU0?oc=5",
+      "pub_date": 1793755860.0,
+      "article_url": "https://www.tradingview.com/news/benzinga:f1a5c7082094b:0-bitcoin-ethereum-xrp-dogecoin-surrender-early-gains-as-midterm-polls-close-analyst-sees-sell-the-rumor-buy-the-news-play/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "Leading cryptocurrencies retreated late Tuesday evening as investors awaited the outcome of the midterm elections.Crypto Market on Election DayBitcoin climbed to an intraday high of $77,965.50 before pulling back later in the evening. Ethereum also gave up earlier gains with a sharp overnight decli\u2026"
+    },
+    {
+      "headline": "ETHGas wants to bring Wall Street to public Ethereum by selling advance block reservations",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcFVGem1udEs1SHh0SnFQQ1ZOZS1yLU42eXhtWUc1amtEdUg0YTBsOFN6eUtHV1pzM1ItQnZ6MlVjeW1tNG1heDY2a25faE9oVi1PQ29feGhLZVJCeTZlSUtIc2hmVHQ2U3owRjZyS1gwLUNPWkFURjJ0TnJBWGlwSk1HVTVSU0s4eHVCNUYyaC1JN0tTQVhCRHRtaXRQaEFERG5PbjJIMWM1bl93V1VDV0Z4azJnb1V3ekQ5QjNsdUFpNnYwZlZxb3VDT0lhZHljeURmNg?oc=5",
+      "pub_date": 1793707265.0,
+      "article_url": "https://www.coindesk.com/business/2026/11/03/ethgas-courts-wall-street-with-ethereum-blockspace-but-compensation-for-missed-trades-is-zero",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "XRP or Ethereum: Which Is the Smarter Buy for the Next 5 Years?",
+      "source": "24/7 Wall St.",
+      "source_url": "https://247wallst.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMXBybDBtY2tCbnJtQ1piV1Z1TXNESkR1bjBNTUhkeENHZ3k2SjE1bzFraGp3bEtLZURQdnNjTzZrRGVxN1Nzdm9tQWxzVUJNNVdmRGNoN2VGNXlBRUJoR1RjRkdWQVdlNFg5TXUwaHdWYWZLVVYxSFdUZWRCVGQwQzQxdnBFWm1HOXhqUEVMalhHVEhBRG1EVW9adjZNY2l4ZnBId1pBa1RuWC12YW1CWGJoV0FnVkh4c3RSUg?oc=5",
+      "pub_date": 1793580060.0,
+      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/11/01/xrp-or-ethereum-which-is-the-smarter-buy-for-the-next-5-years/",
+      "image": "https://247wallst.com/wp-content/uploads/2026/03/shutterstock-1205679067-huge-licensed-scaled.jpg",
+      "description": "XRP and Ethereum both trade far below their 2025 peaks. Here's which one has a better chance of rebounding by 2031."
+    },
+    {
+      "headline": "Designing for sovereignty: Ethereum for digital public infrastructure",
+      "source": "ethereum.org",
+      "source_url": "https://blog.ethereum.org",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uam9ZU2xHSlU5SUtKM1E3SnAtU2xueWFmYXdkU2N6emgyeDV3SUYxWnhhOUQwUHRJcTVrNFlCazJCbTMxaVVnMGVwTGM0c3ZPMXp6NXZxa3ZKT0NXMXRSRWVNUWk?oc=5",
+      "pub_date": 1793675735.0,
+      "article_url": "https://blog.ethereum.org/2026/11/03/digital-pub-infra",
+      "image": "https://storage.googleapis.com/ethereum-hackmd/upload_d1805a5e41e5b947df38abbec662b443.jpg",
+      "description": "Public services increasingly rely on digital systems that enable institutions to collaborate across organizational and national boundaries. Such cooperation..."
+    },
+    {
+      "headline": "Current price of Ethereum for November 3, 2026",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wS0hQZmlhSEFxRXBmNjhzV0ZfTndqaHdyZXpuTnNzWmVHa09BWVhYdjlFSTZYbVpfMDJmYk9kdkVmUmt3YWZLSm80dHkyRi00S3ZteDlaMzVyNklxWTRsX2JEUGpJc1Bw?oc=5",
+      "pub_date": 1793707200.0,
+      "article_url": "https://fortune.com/article/price-of-ethereum-11-03-2026/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/11/Price-of-Ethereum-Nov-3.jpg?resize=1200,600",
+      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
+    },
+    {
+      "headline": "Ethereum Privacy Network Aztec Rolls Out Major Security and Speed Upgrade",
+      "source": "Decrypt",
+      "source_url": "https://decrypt.co",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcHBtTFEwQlNMN1d3TEF0dW9ZRTdSZ3M4Q2xxc1N6RUtlSmQ0UmlQN1l2b284MTZZbFlkcGE1NmVGVXVycmVHX3dTOGVXY0tDQW1DUURsMFVMb3oxREwxeFNnMWUwVkVyNEVNYm5NTmNiYjZOUHQwejFsR0lHd05ySjY2MVRWdw?oc=5",
+      "pub_date": 1793714462.0,
+      "article_url": "https://decrypt.co/382387/ethereum-privacy-network-aztec-security-speed-upgrade",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/ethereum-decrypt-style-05-gID_7.png",
+      "description": "Aztec, the privacy-focused Ethereum layer-2 network, has rolled out a major upgrade that fixes a critical vulnerability."
+    },
+    {
+      "headline": "Tom Lee calls Ethereum\u2019s 4% post-hack fall bullish",
+      "source": "CryptoSlate",
+      "source_url": "https://cryptoslate.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQck1WS1lRS2Npa0pUYVB0S0MwRExrd25qZkpfZTNQOEJYa0JGcGdRVnZrSjdRUC00NHZCLTM0aVJSUE52XzBXUWJaZXZ6VkVfR21JNXE0VGRJRzBfOW03ZThQVXRNZ19RNVZDTXBTVTU0M2ZjcDdlS0VoeGJfRlUyTnNfZ1JuUGZBWWVLWXNNci1oZnljR01DeFkxLVE2WHFBZUhxb3lkQURVV0lya3VJ?oc=5",
+      "pub_date": 1793667923.0,
+      "article_url": "https://cryptoslate.com/tom-lee-calls-ethereums-4-post-hack-fall-bullish-but-the-bybit-comparison-has-a-catch/",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/11/tom-lee-bull-projection.webp",
+      "description": "Tom Lee calls Ethereum\u2019s 4% fall after Binance\u2019s hack bullish. His Bybit comparison uses a longer period, while BitMine keeps buying ETH."
+    },
+    {
+      "headline": "Aptos joins Solana and Ethereum in Bullish\u2019s tokenized stock plan",
+      "source": "TheStreet",
+      "source_url": "https://www.thestreet.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRHVMdjhsVHJNS3F3cS1BUzc5RUhLNUdRLVZ6Wi16T29MUk5KNUotQUJHRTdsTmR1T1R2ci02TTJpbW1aV0lZR0RaQnV5TjlXcDZmV1h6QnozeTRzUDJJQ1U3TEw0QmFsSGNnd3diLWV4R0gteHJET2w0YTJveEJSLTExQnp6bG9YbmJ6S3RrSThCM0pSQXp5bHhONzRVRmFJT0xfaldfSG1ZdnBL?oc=5",
+      "pub_date": 1793728627.0,
+      "article_url": "https://www.thestreet.com/crypto/innovation/aptos-joins-solana-and-ethereum-in-bullishs-tokenized-stock-plan",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Ethereum Foundation highlights wallet protocols for enhanced privacy",
+      "source": "Crypto Briefing",
+      "source_url": "https://cryptobriefing.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52c19RUy1QcFB6WXc2TFJhendqR0o3V3dVTS0zTENGcUdjNHdqX2VHZWZOSmxSVGpBZU5Ma0N3M0dhMTRqVEVZVnVfS0E3dlB1Y2hDZ3pZQkNsRXk2VFZQTFhKVVdoV3VELTMxV3R6OEFNWXcyNlUtOA?oc=5",
+      "pub_date": 1793748826.0,
+      "article_url": "https://cryptobriefing.com/ethereum-foundation-kohaku-wallet-privacy/",
+      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/03183339/library-ethereum-foundation-highlights-wallet-protocols-for-enha-800x450.png",
+      "description": "The Ethereum Foundation's Kohaku SDK brings stealth addresses, shielded balances and formally verified privacy tools to Ethereum wallets."
+    }
+  ],
+  "has_metadata": true,
+  "fetched_at": "2026-11-04T06:52:20.181149+00:00"
+}
