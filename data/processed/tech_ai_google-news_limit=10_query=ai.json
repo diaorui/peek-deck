@@ -5,92 +5,32 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "New York renters feel 'duped' by 'AI housefishing'",
-      "source": "BBC",
-      "source_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mZml0NTFjNUg0cGN3VlBnSXNFNTVCcDloc3FuSHE3Nm1Od0lMTkpxbm5jYzZBV1dMaEhyZmt2cTNwYy03cnZ3VUFqUnlsaWllODFxbzJWbkRyZXM?oc=5",
-      "pub_date": 1796537297.0,
-      "article_url": "https://www.bbc.com/news/articles/cw62p0vv2g62o",
-      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/a933/live/529a6440-f017-11f1-99a1-253766e7ad8b.jpg",
-      "description": "BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or generation."
+      "headline": "NSA is weighing restrictions on AI-powered cryptography work",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWN0R1ODhzU0tsOHViY2docFp5OHl4aDZQVXRCakh5Y2xSLTMyQ09qenR6dVA3RC1odFo4V18tV2p2amNzdDNycURVUGhBWlNJTjdXUjlxbGdCNkRQczJPOTV0eU1mR2h3bWNQaGNHV0h6a1Z0MklBNdIBfkFVX3lxTE0xdWVYcUFIMTVhWlJuMnFaQVgzSUlzdFNxUmtRZDlNVzhFOFZ3SXFFTkZ5Y2ViY1dFSHZxNWVudTlobGNGRGNsV003WHJ3SVduVU96Ulc2Tk9JcW9KN2NSU2lLX1M1d05mSUlKODktb3E1d09lRk5RRkxRUFE3UQ?oc=5",
+      "pub_date": 1796596905.0,
+      "article_url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/104949306-GettyImages-525591674.jpg?v=1532563699&w=1920&h=1080",
+      "description": "Alphabet's Google, \u200bOpenAI and Anthropic have already paused AI-powered cryptography research at the request of the NSA, Reuters reported."
     },
     {
       "headline": "Exclusive: The NSA's secret scramble to slow down AI",
       "source": "Axios",
       "source_url": "https://www.axios.com",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtZ1lxN3EtTTBwVjRiN0FFRWNyT0w4R3NaYmdONXJ4My1QMzZGT3lHWUVmQUZQU3dSVWk4QlB4SmIzZjNuc1RzWXAtTi0tb3N0NVFLX0xjQmJqSFpuNmpaTHV6cmZtRTYtWC1ndWp6eVRnSGhwOFE?oc=5",
-      "pub_date": 1796566351.0,
+      "pub_date": 1796574675.0,
       "article_url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
       "image": null,
       "description": null
     },
     {
-      "headline": "Macro Hedge Funds Just Couldn\u2019t Resist the AI Stock Boom",
-      "source": "Bloomberg",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPazloc3VWbnJ6T0ctbVBRRlpjN2lVVjFTbWFaWmdMeGpkV1hDajdZWlNpVWZvcDdadXdXMEQ4NF9KOHhKdXFlYnF0TFVfNFhRYnkxbnZMamNzdFlvcDg0bi1mX0FuaTVRb21Cc1NyNnBEMHQ5YXRYd1JxZ0QwcjJoa1VGYkFJOHktSFIwMDZVZlUyYzFwTmkzZ3NHdUN4emtHa0JvSTMzTEVkOGc0OXhXRjE1WVQxYlpjYzhJ?oc=5",
-      "pub_date": 1796594429.0,
-      "article_url": "https://www.bloomberg.com/news/features/2026-12-06/ai-stock-boom-drives-macro-hedge-funds-equity-exposure-to-35-billion",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbFNkZV9nR3ktRUV3UVpHanNLeGN2NXdWVzRVdzVEVGdFZlVNa1Nuck5GR0RGa181MExHS19iM093bjVic1VaS1RyQnVCaVBDRUc2b25HVXpkbUowZ1NxSEdaNnVxdm1FYTVIbmwtM0lJZUt6Q1ZrVnAycS1PcXg5WnJOTS1ma3Y4M0FYc2ttTWNJWG9FdFRleEJDUkhHZ1FLYXdmaUl1Q0dhU245Y0NVQWNYQWNYUXBOUTBhS3NNMDF5RHY2c25EWnVn?oc=5",
-      "pub_date": 1796593369.0,
-      "article_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
-      "description": "Anything is recommending that its app-building customers migrate to rival Replit."
-    },
-    {
-      "headline": "YouTube Demonetizes Users' AI-Generated Music",
-      "source": "Gizmodo",
-      "source_url": "https://gizmodo.com",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sUmVuWjVtRDNNY2F0X0ZXd0RSbkFVOU9uc01rM1dCSU5XUGhNYVRDTFRfWUx5ZzJDdjZyYTVEblJtYUJZUnpTOXJGOU8xWTFpVnE0TFBwaFdpSEY1V0VqM2RsdFdDOF9kTGN2VnVtdlVxVEhoOEQxeHZCaWQ?oc=5",
-      "pub_date": 1796590634.0,
-      "article_url": "https://gizmodo.com/youtube-cracks-down-on-ai-generated-songs-2000849535",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Fact-Checking Trump\u2019s Statements on A.I.",
+      "headline": "U.S. Agencies and Tech Giants Urge Cybersecurity Upgrades as A.I. Concerns Grow",
       "source": "The New York Times",
       "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lalhvdGNxTkhSMTJzUlVDX3BMc0ZFRG44UkFIVTdHSG9hc3ZGWGRIaGtlYVJ1X09GNTRiT1dZUGl0OXF3SFUwY0lld211WExLTHQzTDNEYlcxTDJrOHlJbmZhQ2ZQQUxyTE9OWGg1by1XVUp2ZHQ1RWY3OA?oc=5",
-      "pub_date": 1796464950.0,
-      "article_url": "https://www.nytimes.com/2026/12/05/us/politics/trump-fact-check-ai.html",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
-      "pub_date": 1796588944.0,
-      "article_url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
-      "source": "Axios",
-      "source_url": "https://www.axios.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0RTk1SE9oS09UMHpLQnJsc2FyZ185cmdGREZDTWxoNFp3UUY2eTlrTlFnc1FPYXpmSThrQzhlaE1rS0RPX0V2UGhLX3RZTG1HYjBkWHZiYnJkM0dHREZWSTV1RGh6VFJCZUc2OXZMOUptbmNaYkZJSkFBV3pILWs?oc=5",
-      "pub_date": 1796562218.0,
-      "article_url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "NSA Mulls Curbs on AI-Backed Cryptography Work, Reuters Says",
-      "source": "Bloomberg",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb2E2ZTdjTFhHZ3N4Z2tPVEU0NzUxazJacERuczVpSVEzU05xNFJlVDlJSHdoTHIxN191MzN2VTBydWlCZllPaVdvU0U5clVWNWhXSDRLaHhlRUl5cHVONHM4V0lHMlpPcjZweU1mbmc0N1hnemhjN3RjRktiQXhrMHV4MHRIUDJVWG9fbDl1UUoxVGZTVUVvUG5WLUkwZVFZV1ZxUkgxdXNWVFBaaXpv?oc=5",
-      "pub_date": 1796592870.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-backed-cryptography-work-reuters-says",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pM1ZjU1A4NVU5ZTdzalVqMjREWFp3SGxIdktLZ3VLYjRrQWFjVjdZYnF2M2h5eHY3VnI5M3JYZ0xrcUwzRE5lQnpSV3NKbVhYSWVhY0ZXMnJfc0d5Q005QXpNMmE0SDZCYjgwV3g2a2R1TVR3aXpYazM5RGtBTVE?oc=5",
+      "pub_date": 1796300618.0,
+      "article_url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
       "image": null,
       "description": null
     },
@@ -103,8 +43,68 @@
       "article_url": "https://finance.yahoo.com/markets/article/the-bubble-is-not-bursting-its-deflating-making-sense-of-a-volatile-ai-trade-190139914.html",
       "image": "https://s.yimg.com/lo/mysterio/api/c796c2fe4d0003a8a8e08373d41dae81c49c26576b8aa6f844d381cd4918e66b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-10%2F1ee7b37b-94c9-48fb-8fd4-029ade7c2275",
       "description": "Investors are trying to make sense of a volatile AI trade as worries of a bursting bubble grow."
+    },
+    {
+      "headline": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wYjZ1d1FtZzg4UGtMb1VUT2dNVERQM0QyeE1JMUlFdW5CY3VBZjBONkg0LVpudHNXN21zTDlROTJmZ0h0TmF2akhBVXp2MHdEY0ZCanY3RzBSN1plUXJxbkFGRXFQcGoyUzFvRHFDX21RVFIwTkHSAXtBVV95cUxPSVhyeFNKZUZ5a19Fbm90RWFkTS1CT04zcDBvTjh5YzZYZmdNNF81MHRnLWlic1M5NHpHVDdyV2JGRHJWSC1BOVFVYlpPQ1FuN0thaXVmSUhnX2ZvQkp2bGhfUDZ4MWtVOFZhbXJjXzRXeGpFLVhIdlQ3OWs?oc=5",
+      "pub_date": 1796610600.0,
+      "article_url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556431-1795182074431-gettyimages-2224450056-HONG_KONG_CRYPTO.jpeg?v=1795182089&w=1920&h=1080",
+      "description": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week."
+    },
+    {
+      "headline": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5",
+      "pub_date": 1796607737.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
+      "source": "Axios",
+      "source_url": "https://www.axios.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44ajg3eXhWRVNBYmNLWlB6Ul85UTNjdHMwMUIwR3hEMTBiSlVvVEVDX1dsRHY5bXA5d2FXYk9aM1g2c0lDdER2R1lvT1VfNkYzR2dvUEZfSnY1bVpLZzB0anJ6dXBUOW9mWDVXNkYxNkl6SG1Lay1EU2tOdDI?oc=5",
+      "pub_date": 1796567112.0,
+      "article_url": "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Opinion | The Real Way A.I. Is Going to Ruin Our Lives",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYjdHbVhEUGsyd3g1c1RLQjdxOWJjckJSZG9INExJaEpROXp5aVkzd2JGWkVVeTdEQm11MGh4MXgwemJDR3A1NGctWGk1LUliTG5jV3FwUjRCLVUtQWtNTTZIdDZKYXI0RlJJYWlmbC1WSkRTTzZIR2UyY0FuUVo4a1duUGQwZFQwb0pLS0pxZlgtTG95azdSbXp3?oc=5",
+      "pub_date": 1796378513.0,
+      "article_url": "https://www.nytimes.com/2026/12/04/opinion/technology/ai-scams-cyberattacks-destroy-trust.html",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Taiwan working with US to investigate transshipment of AI servers to China",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQklkZ19QaF9FaWVsMmdRdlMwUkh4dUdDSFFxb1hIZkVVUVN0YzNLTGZSWldZSVhEcGhKbmVjakYwcU1NRUpxem1iOHFhSkg0czI1TzNQTEdqWTZtZ3Z4anQ3ZnR2Qk5nTkJJNU1zRmZ2RVVsbzZGd2Y0YkFTY2hqbURDSHZKQjVlXzdQRmdMNXFJNVFwMVBTamRvRVF4ekVOMVZWcE9nRTk2SHNwYkJadFJJcw?oc=5",
+      "pub_date": 1796605408.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "source": "OpenAI",
+      "source_url": "https://openai.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xSEIwcG4ycnFXZUJOQmVkYWxsX2lMbngyQ1FtbWo1VzFwRWczWWhVMHktaksyZXgxQTFBbXF4T1RyVkNETjJXYTZseHZlSUNmdEZVaTJSLTVkdXFiVTNFNTlIbFpfZ3FmcC1QdjF5NDVic2ZLdU45eGN3?oc=5",
+      "pub_date": 1796492104.0,
+      "article_url": null,
+      "image": null,
+      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-06T22:39:45.891264+00:00"
+  "fetched_at": "2026-12-07T04:01:49.071031+00:00"
 }

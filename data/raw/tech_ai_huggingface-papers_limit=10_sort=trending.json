@@ -12,7 +12,7 @@
       "hf_url": "https://huggingface.co/papers/2612.02442",
       "arxiv_url": "https://arxiv.org/abs/2612.02442",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02442.png",
-      "upvotes": 185,
+      "upvotes": 186,
       "num_comments": 4,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/microsoft/FreeHand",
@@ -54,7 +54,7 @@
       "num_comments": 5,
       "published_at": "2026-10-08T20:00:00.000Z",
       "github_repo": "https://github.com/google-research/harness2",
-      "github_stars": 27267,
+      "github_stars": 27322,
       "project_page": "https://harness2.github.io/"
     },
     {
@@ -183,15 +183,15 @@
       "hf_url": "https://huggingface.co/papers/2612.02018",
       "arxiv_url": "https://arxiv.org/abs/2612.02018",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02018.png",
-      "upvotes": 44,
+      "upvotes": 46,
       "num_comments": 3,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/PrevisWorld/PrevisWorld",
-      "github_stars": 187,
+      "github_stars": 202,
       "project_page": "https://previsworld.github.io/"
     }
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-06T22:39:21.868223+00:00"
+  "fetched_at": "2026-12-07T04:01:41.967706+00:00"
 }
