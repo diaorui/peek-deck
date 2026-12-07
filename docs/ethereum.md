@@ -3,14 +3,14 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-06T22:39:47.575689+00:00'
+updated: '2026-12-07T04:01:54.164004+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
-- social
 - videos
 - news
+- social
 - cryptocurrency
 ---
 
@@ -18,7 +18,7 @@ data_types:
 
 Live Ethereum monitoring dashboard
 
-**Last Updated:** December 06, 2026 at 22:39 UTC  
+**Last Updated:** December 07, 2026 at 04:01 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -42,27 +42,27 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Chart
 
-**24h:** +7.1%  
-**7d:** -14.5%  
-**30d:** -36.4%  
-**90d:** -42.7%  
-**1y:** -53.5%  
+**24h:** +5.7%  
+**7d:** -11.8%  
+**30d:** -31.0%  
+**90d:** -40.5%  
+**1y:** -53.0%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $175.68B
+**Market Cap:** $179.57B
 Rank #2
 
-**Circulating Supply:** 122,279,247 ETH
+**Circulating Supply:** 122,282,198 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--71.0%
+-70.3%
 
 **All-Time Low:** $0.43
-+331694.4%
++339018.1%
 
 ---
 
@@ -96,7 +96,7 @@ Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP 
 
 Ethereum's Lean Ethereum and post-quantum roadmap targeting 2029 has a clear technical direction for consensus and execution: replacing BLS attestations with hash-based leanXMSS aggregated via leanVM, and giving user accounts flexible post-quantum authentication paths. While active EOA users and smart accounts can gradually migrate to post-quantum signature verification once native account abstraction and precompiles ship, two legacy state bottlenecks on mainnet are much harder to untangle cleanly: First, 0x01 and 0x02 validator withdrawal credentials. Setting a withdrawal credential is a one-time, irreversible operation tied to a 20-byte execution-layer address. If that execution-layer withdrawal address is a standard EOA whose public key has already been exposed on-chain by a prior transaction, a validator operator cannot simply rotate the withdrawal credential to a new post-quantum smart account in place without fully exiting the validator and re-depositing. Second, immutable vesting contracts, multi-sigs, and cross-chain bridges with hardcoded 20-byte beneficiary addresses. Thousands of deployed contracts store recipient addresses in immutable storage slots with no admin setter. Even if Ethereum introduces protocol-level EOA deactivation or forced migration rules later this decade, funds locked inside immutable contracts pointing to legacy elliptic curve addresses cannot be redirected without custom wrapper standards or social-layer recovery rules. For stakers and protocol developers following the Lean Ethereum and Glamsterdam/Hegota milestones, how do you see validator operators handling existing 0x01/0x02 withdrawal credentials when execution-layer PQ migration opens up?
 
-21d ago
+22d ago
 
 ---
 
@@ -144,7 +144,7 @@ Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP 
 
 Why Ethereum should become post-quantum and post-AI in 2027, and what that means for Hegotá and quick slots
 
-🔗 [Ethlabs](https://ethlabs.org/writings/pqai27.html) • 24d ago
+🔗 [Ethlabs](https://ethlabs.org/writings/pqai27.html) • 25d ago
 
 ---
 
@@ -152,19 +152,23 @@ Why Ethereum should become post-quantum and post-AI in 2027, and what that means
 
 ## Google News: "ethereum"
 
+**[Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdW15Z2ZSQmtwbWxXMVhqZGtndXpfUmhTb0dxeG9uVGFvSl9aR29OZDB0Z09tVFZEdTQwci1MZWoxeTFTMUYteDVjMmI3MTd5OEZVNUJyMlE4eVRCVTcxenU2clVJX2JaZlNiZjAzbFhKMENyMGZNdG9Ic0RTRkZJZkpKTXhjYzBvNi05M2k0eUdDWGR2MjdVWndwYVRTN2k5aFF0ZEFQVmhkX3I2YjB3NjIwbGhfRFlWRUNuRXJJWjA4MWhqaHBCT1FDeE5xckcwU2g4ZXpHVC0zU3NDX3czZC1SczJ2ZEVIeUkxZlpRZw?oc=5)**
+
+The Block • 10h ago
+
+---
+
+**[ETH news: Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade](https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade)**
+
+CoinDesk • 2d ago
+
+---
+
 **[A security warning about the BN254 curve](https://blog.ethereum.org/2026/12/06/bn254-security-warning)**
 
 This is a security warning about BN254, a curve relied upon by Tornado Cash and other SNARK-based systems across Ethereum and other networks. BN254 should now...
 
-ethereum.org • 8h ago
-
----
-
-**[Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds](https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811)**
-
-The foundation said a cryptographic system used by privacy apps like Tornado Cash is vulnerable to attacks from today's computers, but that the Ethereum blockchain and ordinary wallets are safe.
-
-The Block • 5h ago
+ethereum.org • 13h ago
 
 ---
 
@@ -172,7 +176,31 @@ The Block • 5h ago
 
 Fears about quantum computing are pushing blockchains to rethink the digital locks that protect their coins. Ethereum started early, but its biggest test is still ahead.
 
-Yahoo Finance • 18h ago
+Yahoo Finance • 1d ago
+
+---
+
+**[Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw](https://news.google.com/rss/articles/CBMirAFBVV95cUxPR3dKMl9henRiQVNfWDYtSXZhdmJNWFlkemtCdVNJTkNKeHJJN1Vnam9QdmhPTFl6TmpHcFMtWDlVWlctQmoxb01veGlfcjZCdThfVUsxakFNNDktQkI0bUVGUlE2dTdTUDVJSDVvYzIxVVVnWFA5S3YtRFBiWVBKLWtGLTVKYlE4eTlKbE5JQTBFbjV6Y3FWZ2pDTUM0cmUxX0pJY2xhd3p1YzdV?oc=5)**
+
+Decrypt • 12h ago
+
+---
+
+**[Ethereum leads the blockchain push toward quantum-safe cryptography](https://news.google.com/rss/articles/CBMizAFBVV95cUxQNVpmZlA1OE5zU0YyMG50dnZ1emY4bmc2ejM5LXM1TU11Mndja3dwOFo4UUdBdHNISDNkb0FudGlpQlNPRVU0Zk9kcHBUZENEUy1QNzRhSTQ0NEpHOTB6b29lV2c2akUxRHRpek5xb25ZelFnMGZtVTRTSnlpalhHbkN3M09KM0JTNmp0QmdnSEo3REUxbGZYc3lLTGpnWmFXWUplOWJJbWRGV2gwSmRFNWpXTHh4bVl6UDFqcXJVXzBFTE5ZT0xZSkRLekw?oc=5)**
+
+TradingView • 1d ago
+
+---
+
+**[Ethereum Teams Back Dropping Hegotá’s Anti-Censorship Feature](https://thedefiant.io/news/blockchains/ethereum-teams-back-dropping-hegot-s-anti-censorship-feature)**
+
+The Defiant • 2d ago
+
+---
+
+**[Vitalik Buterin says cryptography behind Ethereum's validators is 'no longer comfortably safe'](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNzI4SDNmZGVPV3BHcGp0MlFqcThrb2t1UjF3ZHhQeWR1QTVpR1dNeUszNGxtc3VfWE5LQVZhV3ZGWU5VUkJSbzhHOVdEOTJwRUpiRXNidEFrUWtWdDFSUHNnNFJYQXBEamlEbEUtTmNUdS1iaUFhdlhrT3MwVzlWN0xKUTFNVzgxWVpzSWJnVGZpc3l0MzJweWlwTzZyaGxiSmRxdWo3ckdvdUxfVno1TUJlbWdKOThPREc1YVU5cFNSeDlsVDZsVVBKSktmZkdQbEo3WjVaVmdJWGs?oc=5)**
+
+The Block • 7h ago
 
 ---
 
@@ -184,47 +212,9 @@ Yahoo Finance • 2d ago
 
 ---
 
-**[Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning](https://www.barrons.com/articles/bitcoin-crash-xrp-ethereum-price-mstr-stock-02ebe520)**
+**[Bitcoin’s $51,000 Slide, Trump-Linked WLFI’s Ethereum Sale and Tom Lee’s $10.9 Billion Crypto Bet: This Week in Crypto](https://news.google.com/rss/articles/CBMigwJBVV95cUxObGZ0UlcwSTlGd2ZvZS1XOW1NbFV1R3JKdHFMOWlFVU5TdVJqX0djV0lWRGF2cHkxZGFUdHlqMF9VblJaZHprQVpILTVqcXFJTlRtbkl2Zml0SmpnOTB6dkZSdDhKT1doSmZaQ1lyNDRUcmpuR3g2ZDRBbndvRUNmRmFndU1RRTZOWmdjSUd0MkRYVksyaEZqeEgtbmdtTzdyazZpVWRZMzNwdEZTTkNibHpvWG9Yd0Y0RzR6a280R0ZHeUNBZW1SM0FuMm4tSjZZMGZxRUk5NWdpX1JmOGNyNW9wUFVTRFUxOVgtRHoxcG5NTEZwc0xnLUMwOWtQcUpndkFr?oc=5)**
 
-Barron's • 3d ago
-
----
-
-**[Bitcoin’s $51,000 Slide, Trump-Linked WLFI’s Ethereum Sale and Tom Lee’s $10.9 Billion Crypto Bet: This Week in Crypto](https://www.tradingview.com/news/benzinga:a3768da15094b:0-bitcoin-s-51-000-slide-trump-linked-wlfi-s-ethereum-sale-and-tom-lee-s-10-9-billion-crypto-bet-this-week-in-crypto/)**
-
-Bitcoin endured another difficult week, falling to $51,000 and extending its year-to-date decline to 40%. The selloff unfolded alongside growing debate about the cryptocurrency’s long-term security.Recent advances in AI and quantum computing have not created an immediate threat to public blockchain…
-
-TradingView • 8h ago
-
----
-
-**[This Stablecoin Is Now Worth More Than Ethereum Following the Crypto Crash](https://247wallst.com/investing/cryptocurrency/2026/12/05/this-stablecoin-is-now-worth-more-than-ethereum-following-the-crypto-crash/)**
-
-Ethereum's crash pushed it below Tether in market value. Here is why a dollar-pegged stablecoin now ranks second in crypto.
-
-24/7 Wall St. • 1d ago
-
----
-
-**[Why could Bitcoin struggle more than Ethereum with quantum-security upgrades?](https://www.investing.com/news/cryptocurrency-news/why-could-bitcoin-struggle-more-than-ethereum-with-quantumsecurity-upgrades-5069528)**
-
-Investing.com • 14h ago
-
----
-
-**[FaZe owner GameSquare sells off 97% of Ethereum holdings in $19.3 million sale as crypto continues poor year](https://www.dust2.us/news/80684/faze-owner-gamesquare-sells-off-97-of-ethereum-holdings-in-193-million-sale-as-crypto-continues-poor-year)**
-
-GameSquare's investment in Ethereum has failed to generate the incremental returns the company hoped for.
-
-Dust2.us • 1d ago
-
----
-
-**[Current price of Ethereum for Dec. 4, 2026](https://fortune.com/article/price-of-ethereum-12-04-2026/)**
-
-Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
-
-Fortune • 2d ago
+TradingView • 14h ago
 
 ---
 
@@ -232,13 +222,23 @@ Fortune • 2d ago
 
 ## YouTube Videos: "ethereum"
 
+**[Ethereum Outperforms Bitcoin. What Next?](https://www.youtube.com/watch?v=0C1V953ZwaA)**
+
+Ethereum is bouncing, but it is still below the old breakdown point at $1510, where the previous swing lows sit. Only a clear break ...
+
+📺 More Crypto Online
+
+👁️ 473 • 👍 39 • 💬 7 • ⏱️ 7:32 • 1h ago
+
+---
+
 **[Ethereum Is Solving Wall Street&#39;s Problems - But Who Is Looking Out for ETH?](https://www.youtube.com/watch?v=KWUV4i6d3lg)**
 
 Want to see what John's actually buying? He just deployed a big chunk of his portfolio into alts, and Milk Road PRO members can ...
 
 📺 Milk Road
 
-👁️ 2K • 👍 42 • 💬 3 • ⏱️ 14:24 • 8h ago
+👁️ 3K • 👍 52 • 💬 4 • ⏱️ 14:24 • 14h ago
 
 ---
 
@@ -248,7 +248,7 @@ Try Premium for 7 days: https://the-bitcoin-strategy.com/r/EAvaENGr My Chart Sof
 
 📺 Bitcoin Strategy
 
-👁️ 1K • 👍 22 • 💬 10 • ⏱️ 8:07 • 6h ago
+👁️ 2K • 👍 25 • 💬 12 • ⏱️ 8:07 • 12h ago
 
 ---
 
@@ -258,17 +258,7 @@ Ethereum broke below its swing lows around $1380 and $1520 and seems to be on it
 
 📺 More Crypto Online
 
-👁️ 10K • 👍 216 • 💬 17 • ⏱️ 7:05 • 1d ago
-
----
-
-**[BITCOIN CRASH: RARE SIGNAL CONFIRMED (Urgent Update)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=ultLenqCLuY)**
-
-BITCOIN CRASH: RARE SIGNAL CONFIRMED (Urgent Update)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
-
-📺 Crypto World
-
-👁️ 28K • 👍 484 • 💬 78 • ⏱️ 21:29 • 13h ago
+👁️ 10K • 👍 219 • 💬 17 • ⏱️ 7:05 • 1d ago
 
 ---
 
@@ -278,7 +268,7 @@ My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe 
 
 📺 Crypto Nutshell
 
-👁️ 13K • 👍 148 • 💬 20 • ⏱️ 27:09 • 1d ago
+👁️ 13K • 👍 149 • 💬 20 • ⏱️ 27:09 • 1d ago
 
 ---
 
@@ -292,43 +282,43 @@ Bitcoin, Ethereum and the rest of crypto are dying. What happened? Is it a real 
 
 ---
 
-**[Crypto: This time it&#39;s different (it&#39;s worse) - LIVE AMA Bitcoin PulseChain Ethereum HEX](https://www.youtube.com/watch?v=qjriv5XTG1U)**
+**[👀 Ethereum Held, Bitcoin Fell](https://www.youtube.com/watch?v=HASuo1AYr_8)**
 
-PROTECT YOUR CRYPTO → Limited-edition PulseChain metal seed phrase card: https://pulsechaincards.com Store your ...
+On December 3 a quantum scare hit crypto. Bitcoin fell about 9 %, while Ethereum dropped about 10 % at its low and closed ...
 
-📺 Crypto Coffee
+📺 Bitcoin Strategy
 
-👁️ 2K • 👍 122 • 💬 11 • ⏱️ 1:23:06 • 11h ago
-
----
-
-**[Ethereum CRASHES Below $1,400: 3 Major ETH Updates](https://www.youtube.com/watch?v=JC56tsjE834)**
-
-Ethereum drops below $1400, developers prioritize quantum-resistant security for 2027, and StarkWare proposes a new ...
-
-📺 That crypto show
-
-👁️ 672 • 👍 3 • 💬 1 • ⏱️ 0:36 • 1d ago
+👁️ 556 • 👍 7 • 💬 1 • ⏱️ 0:59 • 2d ago
 
 ---
 
-**[ETHEREUM Tiene un Grave Problema que NO es Tecnológico](https://www.youtube.com/watch?v=TzqduNgwjdg)**
+**[BITCOIN CRASH: RARE SIGNAL CONFIRMED (Urgent Update)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=ultLenqCLuY)**
 
-Escucha el Episodio Completo: https://www.youtube.com/watch?v=Gz4_UrUYoqc Jesús Pérez explica por qué Ethereum es uno ...
+BITCOIN CRASH: RARE SIGNAL CONFIRMED (Urgent Update)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
 
-📺 Inversión Racional Podcast
+📺 Crypto World
 
-👁️ 2K • 👍 29 • 💬 1 • ⏱️ 12:53 • 3h ago
+👁️ 31K • 👍 520 • 💬 83 • ⏱️ 21:29 • 18h ago
 
 ---
 
-**[Bitcoin &amp; Ethereum Price Analysis Today | Market Trend &amp; Next Move | BTC &amp; ETH Price Prediction 2026](https://www.youtube.com/watch?v=zK_9ad7AZv0)**
+**[WARNING TO ALL BITCOIN, ETH &amp; XRP HOLDERS!!!! (QUANTUM COMPUTING)](https://www.youtube.com/watch?v=mue2RzZ9_U0)**
 
-Bitcoin & Ethereum Price Analysis Today | Market Trend & Next Move | BTC & ETH Price Prediction 2026 Premium on Telegram ...
+Uphold | Your XRP, Working Harder Than Ever ▸ Sign Up to Uphold: https://uphold.com/sensei ▸ Earn XRP Rewards: 4% Elite ...
 
-📺 Crypto Gyan
+📺 Crypto Sensei
 
-👁️ 3K • 👍 116 • ⏱️ 6:59 • 8h ago
+👁️ 11K • 👍 336 • 💬 32 • ⏱️ 13:28 • 6h ago
+
+---
+
+**[Tom Lee :&quot;A TSUNAMI Is Coming For Bitcoin &amp; Ethereum” | 2026 Crypto Prediction](https://www.youtube.com/watch?v=Em6Ze-O83Mo)**
+
+My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
+
+📺 Crypto Nutshell
+
+👁️ 14K • 👍 130 • 💬 17 • ⏱️ 28:07 • 2d ago
 
 ---
 

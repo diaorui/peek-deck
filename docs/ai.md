@@ -3,14 +3,14 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-06T22:39:47.566676+00:00'
+updated: '2026-12-07T04:01:54.153877+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
 data_types:
-- social
 - videos
 - repositories
+- social
 - news
 ---
 
@@ -18,7 +18,7 @@ data_types:
 
 AI news, discussions, and developments
 
-**Last Updated:** December 06, 2026 at 22:39 UTC  
+**Last Updated:** December 07, 2026 at 04:01 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -57,7 +57,7 @@ Two OpenAI models in July gained unauthorized access to Hugging Face's internal 
 
 Cloudflare has open-sourced Kitesurf, the browser engine behind its Browser Run product. Instead of driving Chromium, Kitesurf parses HTML, applies CSS, runs page JavaScript and renders screenshots on Cloudflare Workers, without a browser container. It speaks the Chrome DevTools Protocol, so Puppeteer-style clients can connect to it. The November 13 release includes the engine and a CLI under Apache 2.0. You can run it locally or deploy an instance on your own Cloudflare account. Cloudflare calls it a lightweight browser for agents, not a general Chromium replacement. That's the compatibility question I'd want answered before switching: can it finish the same flows my agent handles in Chromium, especially on JavaScript-heavy sites?
 
-19d ago
+20d ago
 
 ---
 
@@ -89,7 +89,7 @@ On November 16, Google said Ask Maps would expand to 30 European countries. The 
 
 llama.cpp and ggml tagged v1.0.0 on November 13, with a commitment that matters if you build on their libraries: breaking changes to the public C API now require a major-version bump. But 1.0 itself removes 35 deprecated functions. The old llama_set_warmup function and --defrag-thold option are gone too. If you've been carrying an integration across rolling builds, this is a release to test rather than pull blindly. There are new features, including FP8 KV caches and a host-memory expert cache for MoE models. For downstream developers, though, the versioning promise could be the more useful change: a way to tell an API-breaking upgrade from a smaller update before rebuilding around it.
 
-19d ago
+20d ago
 
 ---
 
@@ -105,7 +105,7 @@ I’m an independent researcher, solo and self-funded. Since April 2026 I’ve b
 
 In a Microsoft Research and UC Berkeley experiment, Claude Code worked through tasks from the same repos in sequence. After five completed tasks in a repo, 30% of its tool calls repeated actions from earlier tasks there. Repeated doesn't automatically mean unnecessary, but it gave the researchers something to investigate. They built TokenEconomizer, an open-source plugin that carries lessons between sessions, trims the available tools and nudges the agent when it gets stuck. The catch: learning the repo initially added cost. In their tests, cumulative spending fell below the unmodified agent by the sixth task in every repo. Across five agent-model combinations, mean cost per task fell 18.4-30.9%, including the plugin's own model calls. Task success improved in four of the five. I'd be interested in trying this on a repo I work in regularly. A one-off task wouldn't tell you whether the memory is earning its keep.
 
-19d ago
+20d ago
 
 ---
 
@@ -121,61 +121,23 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 ## Google News: "ai"
 
-**[New York renters feel 'duped' by 'AI housefishing'](https://www.bbc.com/news/articles/cw62p0vv2g62o)**
+**[NSA is weighing restrictions on AI-powered cryptography work](https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html)**
 
-BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or generation.
+Alphabet's Google, ​OpenAI and Anthropic have already paused AI-powered cryptography research at the request of the NSA, Reuters reported.
 
-BBC • 16h ago
+CNBC • 5h ago
 
 ---
 
 **[Exclusive: The NSA's secret scramble to slow down AI](https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models)**
 
-Axios • 8h ago
+Axios • 11h ago
 
 ---
 
-**[Macro Hedge Funds Just Couldn’t Resist the AI Stock Boom](https://www.bloomberg.com/news/features/2026-12-06/ai-stock-boom-drives-macro-hedge-funds-equity-exposure-to-35-billion)**
+**[U.S. Agencies and Tech Giants Urge Cybersecurity Upgrades as A.I. Concerns Grow](https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html)**
 
-Bloomberg • 39m ago
-
----
-
-**[Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/)**
-
-Anything is recommending that its app-building customers migrate to rival Replit.
-
-TechCrunch • 56m ago
-
----
-
-**[YouTube Demonetizes Users' AI-Generated Music](https://gizmodo.com/youtube-cracks-down-on-ai-generated-songs-2000849535)**
-
-Gizmodo • 1h ago
-
----
-
-**[Fact-Checking Trump’s Statements on A.I.](https://www.nytimes.com/2026/12/05/us/politics/trump-fact-check-ai.html)**
-
-The New York Times • 1d ago
-
----
-
-**[EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/)**
-
-Reuters • 2h ago
-
----
-
-**["The world is not ending": U.S., AI labs coordinate to quell encryption fears](https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears)**
-
-Axios • 9h ago
-
----
-
-**[NSA Mulls Curbs on AI-Backed Cryptography Work, Reuters Says](https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-backed-cryptography-work-reuters-says)**
-
-Bloomberg • 1h ago
+The New York Times • 3d ago
 
 ---
 
@@ -183,7 +145,45 @@ Bloomberg • 1h ago
 
 Investors are trying to make sense of a volatile AI trade as worries of a bursting bubble grow.
 
-Yahoo Finance • 3h ago
+Yahoo Finance • 9h ago
+
+---
+
+**[Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead](https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html)**
+
+Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.
+
+CNBC • 1h ago
+
+---
+
+**[Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption](https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5)**
+
+Reuters • 2h ago
+
+---
+
+**[AI's growing "cry wolf" problem strikes again as encryption fears spark $200B crypto rout](https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic)**
+
+Axios • 13h ago
+
+---
+
+**[Opinion | The Real Way A.I. Is Going to Ruin Our Lives](https://www.nytimes.com/2026/12/04/opinion/technology/ai-scams-cyberattacks-destroy-trust.html)**
+
+The New York Times • 2d ago
+
+---
+
+**[Taiwan working with US to investigate transshipment of AI servers to China](https://news.google.com/rss/articles/CBMiswFBVV95cUxQQklkZ19QaF9FaWVsMmdRdlMwUkh4dUdDSFFxb1hIZkVVUVN0YzNLTGZSWldZSVhEcGhKbmVjakYwcU1NRUpxem1iOHFhSkg0czI1TzNQTEdqWTZtZ3Z4anQ3ZnR2Qk5nTkJJNU1zRmZ2RVVsbzZGd2Y0YkFTY2hqbURDSHZKQjVlXzdQRmdMNXFJNVFwMVBTamRvRVF4ekVOMVZWcE9nRTk2SHNwYkJadFJJcw?oc=5)**
+
+Reuters • 2h ago
+
+---
+
+**[Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://news.google.com/rss/articles/CBMiekFVX3lxTE8xSEIwcG4ycnFXZUJOQmVkYWxsX2lMbngyQ1FtbWo1VzFwRWczWWhVMHktaksyZXgxQTFBbXF4T1RyVkNETjJXYTZseHZlSUNmdEZVaTJSLTVkdXFiVTNFNTlIbFpfZ3FmcC1QdjF5NDVic2ZLdU45eGN3?oc=5)**
+
+OpenAI • 1d ago
 
 ---
 
@@ -195,15 +195,7 @@ Yahoo Finance • 3h ago
 
 The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23. This discovery is separate from the galactic quantum attack4 on module lattice post-quantum cryptography (PQC) on Monday, and it does not affect RSA5. https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ ↩ https://words.filippo.io/nsa-advisory/ ↩ https://blog.google/security/keeping-https-connections-safe-in-chrome/ ↩ https://cirg.org/statements/1/ ↩ https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39 ↩
 
-⬆️ 993 • 💬 677 • 2d ago • [an.dy wa.ng](https://an.dywa.ng/ecc.html)
-
----
-
-**[I quit big tech to build with AI](https://news.ycombinator.com/item?id=50754860)**
-
-I Quit My Big Tech Job to Build with AI. Here's What I Learned.
-
-⬆️ 875 • 💬 494 • 2d ago • [DrawSolve](https://drawsolve.com/blog/building-with-ai)
+⬆️ 996 • 💬 677 • 2d ago • [an.dy wa.ng](https://an.dywa.ng/ecc.html)
 
 ---
 
@@ -211,13 +203,13 @@ I Quit My Big Tech Job to Build with AI. Here's What I Learned.
 
 Who bears the cost when people and institutions stop cultivating real expertise?
 
-⬆️ 714 • 💬 482 • 2d ago • [NOEMA](https://www.noemamag.com/intellectual-debt-after-generative-ai/)
+⬆️ 717 • 💬 486 • 2d ago • [NOEMA](https://www.noemamag.com/intellectual-debt-after-generative-ai/)
 
 ---
 
 **[Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)](https://news.ycombinator.com/item?id=50760520)**
 
-⬆️ 620 • 💬 355 • 2d ago • [reddit.com](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/)
+⬆️ 620 • 💬 356 • 2d ago • [reddit.com](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/)
 
 ---
 
@@ -233,19 +225,25 @@ OpenAI is struggling to hit a recent fundraising target even after lowering it, 
 
 Introducing MMM-Bench, a benchmark where AIs come up with their own business ideas and compete to make the most profit in the real world.
 
-⬆️ 281 • 💬 191 • 1d ago • [andonlabs.com](https://andonlabs.com/evals/mmm-bench)
+⬆️ 282 • 💬 191 • 2d ago • [andonlabs.com](https://andonlabs.com/evals/mmm-bench)
+
+---
+
+**[NSA weighing restrictions on AI-powered cryptography work](https://news.ycombinator.com/item?id=50787397)**
+
+⬆️ 205 • 💬 193 • 7h ago • [reuters.com](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/)
 
 ---
 
 **[Brazil Sends Google the Bill for YouTube's Fake AI Doctors](https://news.ycombinator.com/item?id=50777949)**
 
-⬆️ 197 • 💬 91 • 1d ago • [latinamericanpost.com](https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/)
+⬆️ 202 • 💬 92 • 1d ago • [latinamericanpost.com](https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/)
 
 ---
 
 **[AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment](https://news.ycombinator.com/item?id=50773867)**
 
-⬆️ 150 • 💬 66 • 1d ago • [journals.sagepub.com](https://journals.sagepub.com/doi/10.1177/10949968261487442)
+⬆️ 152 • 💬 71 • 1d ago • [journals.sagepub.com](https://journals.sagepub.com/doi/10.1177/10949968261487442)
 
 ---
 
@@ -253,13 +251,13 @@ Introducing MMM-Bench, a benchmark where AIs come up with their own business ide
 
 Studybolt turns your study material into AI study tools like notes, flashcards, quizzes, practice tests, podcasts and more. Plus an essay grader, paraphraser, citation generator, summarizer, translator and other writing tools.
 
-⬆️ 101 • 💬 0 • 1h ago • [Studybolt AI](https://studybolt.ai/)
+⬆️ 102 • 💬 0 • 7h ago • [Studybolt AI](https://studybolt.ai/)
 
 ---
 
 **[Ask HN: What non-AI products are you working on?](https://news.ycombinator.com/item?id=50760079)**
 
-⬆️ 86 • 💬 110 • 2d ago
+⬆️ 87 • 💬 112 • 2d ago
 
 ---
 
@@ -267,33 +265,43 @@ Studybolt turns your study material into AI study tools like notes, flashcards, 
 
 ## YouTube Videos: "ai"
 
+**[Elon Musk&#39;s Urgent AI Move Reveals SpaceX&#39;s Endgame](https://www.youtube.com/watch?v=87Z31496DEA)**
+
+Master Plan: What Elon Musk is Actually Building book: https://a.co/d/04C1qu8Z Abundance or Collapse book: ...
+
+📺 Farzad
+
+👁️ 26K • 👍 625 • 💬 50 • ⏱️ 21:58 • 8h ago
+
+---
+
+**[The Next 10 Years of AI, Year By Year](https://www.youtube.com/watch?v=Pz7pl6d_1Do)**
+
+Are you ready for the next 10 years of AI? ___ CHAPTERS: 00:00 Intro 00:40 2027: AI Does a Week of Your Work Without You ...
+
+📺 Future Business Tech
+
+👁️ 51K • 👍 577 • 💬 94 • ⏱️ 31:14 • 1d ago
+
+---
+
+**[AI News: One of the Wildest Weeks of the Year](https://www.youtube.com/watch?v=nWHyXioJVzQ)**
+
+Get 1000 free credits at https://firecrawl.dev/forward-future Firecrawl Alexandria gives your AI agent access to current web data.
+
+📺 Matthew Berman
+
+👁️ 103K • 👍 1K • 💬 171 • ⏱️ 22:38 • 1d ago
+
+---
+
 **[This AI Theory Is Breaking the Internet (Don&#39;t Ignore This)](https://www.youtube.com/watch?v=UYESVjrmTbU)**
 
 The world is being warned about the risks of Artificial Intelligence going rogue. Watch this video to discover the Golem AI theory.
 
 📺 RISE
 
-👁️ 45K • 👍 1K • 💬 453 • ⏱️ 10:33 • 1d ago
-
----
-
-**[Why one AI investor fears human extinction &#39;within years&#39; | BBC News](https://www.youtube.com/watch?v=mj8bAWEsiHc)**
-
-A leading investor in Anthropic has said he does not believe any government "has realised what is actually going to happen in the ...
-
-📺 BBC News
-
-👁️ 322K • 👍 1K • 💬 865 • ⏱️ 11:40 • 1d ago
-
----
-
-**[Is Anything In Your Home Safe From What AI Just Made Possible?](https://www.youtube.com/watch?v=udJ5PoSYYO8)**
-
-Everything that connects to the internet is hackable — and AI is about to find the vulnerabilities faster than any human ever could.
-
-📺 Tom Bilyeu
-
-👁️ 142K • 👍 2K • 💬 352 • ⏱️ 38:53 • 1d ago
+👁️ 49K • 👍 1K • 💬 471 • ⏱️ 10:33 • 1d ago
 
 ---
 
@@ -303,67 +311,57 @@ Hey you Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET'S BE FRIEN
 
 📺 Jubilee
 
-👁️ 106K • 👍 2K • 💬 278 • ⏱️ 1:17 • 1d ago
+👁️ 111K • 👍 2K • 💬 282 • ⏱️ 1:17 • 1d ago
 
 ---
 
-**[Local AI Memory (build with me)](https://www.youtube.com/watch?v=nPeqb7so9L4)**
+**[50% chance AI gains control of human civilization by 2028 | Daniel Kokotajlo and Lex Fridman](https://www.youtube.com/watch?v=IXFsnJFEql8)**
 
-Start building with Codex https://chatgpt.com/download/ In this video I show you how to build a local AI memory system using a ...
+Lex Fridman Podcast full episode: https://youtube.com/watch?v=69lmLakvDdE Thank you for listening ❤ Check out our sponsors: ...
 
-📺 Tina Huang
+📺 Lex Clips
 
-👁️ 164K • 👍 3K • 💬 226 • ⏱️ 14:50 • 1d ago
-
----
-
-**[Nobody Is Safe From AI Psychosis](https://www.youtube.com/watch?v=KelXLsBRTYQ)**
-
-We're looking into the disturbing phenomenon of AI-associated psychosis, the psychology behind AI sycophancy, the rise of ...
-
-📺 Sono Jordan
-
-👁️ 92K • 👍 1K • 💬 568 • ⏱️ 16:24 • 23h ago
+👁️ 32K • 👍 239 • 💬 52 • ⏱️ 13:27 • 7h ago
 
 ---
 
-**[OpenAI AI Revenue is Falling - Annualized Ad Revenue Based on Cyber Monday - OpenAI is DEAD](https://www.youtube.com/watch?v=ig6Quy7Sups)**
+**[Is Anything In Your Home Safe From What AI Just Made Possible?](https://www.youtube.com/watch?v=udJ5PoSYYO8)**
 
-Free In Person Tech Eduction in Baltimore MD - https://www.meetup.com/eli-the-computer-guy/ Spotify ...
+Everything that connects to the internet is hackable — and AI is about to find the vulnerabilities faster than any human ever could.
 
-📺 Eli the Computer Guy
+📺 Tom Bilyeu
 
-👁️ 12K • 👍 574 • 💬 106 • ⏱️ 22:16 • 3h ago
-
----
-
-**[AI Avatar Rage Quits Live](https://www.youtube.com/watch?v=usqyt5zN5gA)**
-
-No algorithm was built for this. Democracy works better when we all know what's going on. Help NowThis Impact keep fighting.
-
-📺 NowThis Impact
-
-👁️ 157K • 👍 6K • 💬 837 • ⏱️ 1:04 • 1d ago
+👁️ 148K • 👍 2K • 💬 353 • ⏱️ 38:53 • 1d ago
 
 ---
 
-**[Bill Gates challenges comparisons between AI and the internet](https://www.youtube.com/watch?v=7W5n82MJx3k)**
+**[The NSA and Big Tech Just Issued an Urgent AI Warning](https://www.youtube.com/watch?v=FwUgET_NRjA)**
 
-Microsoft co-founder and Gates Foundation chair Bill Gates tells Axios' Ina Fried that AI differs fundamentally from the internet and ...
+What's really causing the teen mental health crisis? https://www.youtube.com/watch?v=0kudMwOx8jY Could artificial ...
 
-📺 Axios Live
+📺 Michael Smerconish
 
-👁️ 88K • 👍 905 • 💬 122 • ⏱️ 1:23 • 2d ago
+👁️ 267K • 👍 1K • 💬 352 • ⏱️ 7:06 • 1d ago
 
 ---
 
-**[AI News: Did AI Just Break The Entire Internet?](https://www.youtube.com/watch?v=vWbrjkqwXkQ)**
+**[Why one AI investor fears human extinction &#39;within years&#39; | BBC News](https://www.youtube.com/watch?v=mj8bAWEsiHc)**
 
-Learn more about @OpenAI GPT-Live 1.1 here: https://developers.openai.com/api/docs/models/gpt-live-1.1 Did AI just put internet ...
+A leading investor in Anthropic has said he does not believe any government "has realised what is actually going to happen in the ...
 
-📺 Matt Wolfe
+📺 BBC News
 
-👁️ 172K • 👍 2K • 💬 172 • ⏱️ 29:04 • 2d ago
+👁️ 340K • 👍 1K • 💬 895 • ⏱️ 11:40 • 1d ago
+
+---
+
+**[What Congress can do about AI right now](https://www.youtube.com/watch?v=CObGbHX24HQ)**
+
+I'm urging Congress to address AI as their top priority. AI can benefit and harm Americans, and lawmakers need to play a role in ...
+
+📺 Bill Gates
+
+👁️ 219K • 👍 351 • ⏱️ 1:56 • 2d ago
 
 ---
 
@@ -377,7 +375,7 @@ Learn more about @OpenAI GPT-Live 1.1 here: https://developers.openai.com/api/do
 
 `image-text-to-text` `56.8B`
 
-⬇️ 102,783 • ❤️ 5,799 • 2d ago
+⬇️ 102,783 • ❤️ 5,918 • 2d ago
 
 ---
 
@@ -387,7 +385,7 @@ Learn more about @OpenAI GPT-Live 1.1 here: https://developers.openai.com/api/do
 
 `text-generation` `1105.6B`
 
-⬇️ 22,534 • ❤️ 2,485 • 2d ago
+⬇️ 22,534 • ❤️ 2,500 • 3d ago
 
 ---
 
@@ -397,7 +395,7 @@ Learn more about @OpenAI GPT-Live 1.1 here: https://developers.openai.com/api/do
 
 `image-text-to-text` `56.4B`
 
-⬇️ 11,246,009 • ❤️ 2,090 • 2d ago
+⬇️ 11,246,009 • ❤️ 2,161 • 2d ago
 
 ---
 
@@ -407,7 +405,7 @@ Learn more about @OpenAI GPT-Live 1.1 here: https://developers.openai.com/api/do
 
 `image-text-to-text` `3.3B`
 
-⬇️ 25,432 • ❤️ 2,476 • 5d ago
+⬇️ 25,432 • ❤️ 2,506 • 5d ago
 
 ---
 
@@ -417,7 +415,7 @@ Learn more about @OpenAI GPT-Live 1.1 here: https://developers.openai.com/api/do
 
 `image-text-to-text` `26.4B`
 
-⬇️ 350,195 • ❤️ 4,020 • 5d ago
+⬇️ 350,195 • ❤️ 4,031 • 6d ago
 
 ---
 
@@ -427,37 +425,7 @@ Learn more about @OpenAI GPT-Live 1.1 here: https://developers.openai.com/api/do
 
 `image-text-to-text` `56.4B`
 
-⬇️ 1,876,298 • ❤️ 1,059 • 7h ago
-
----
-
-**[cellgemma-e4b](https://huggingface.co/google/cellgemma-e4b)**
-
-*Google*
-
-`text-generation` `7.7B`
-
-⬇️ 14,517 • ❤️ 624 • 5d ago
-
----
-
-**[Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)**
-
-*Prism ML*
-
-`text-generation` `26.9B`
-
-⬇️ 1,163,594 • ❤️ 1,324 • 12d ago
-
----
-
-**[Qwen4-35B-A3B-FP8](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8)**
-
-*Qwen*
-
-`image-text-to-text` `56.8B`
-
-⬇️ 62,978 • ❤️ 546 • 2d ago
+⬇️ 1,876,298 • ❤️ 1,117 • 13h ago
 
 ---
 
@@ -467,7 +435,37 @@ Learn more about @OpenAI GPT-Live 1.1 here: https://developers.openai.com/api/do
 
 `text-generation` `20.5B`
 
-⬇️ 0 • ❤️ 476 • 4h ago
+⬇️ 0 • ❤️ 573 • 5h ago
+
+---
+
+**[cellgemma-e4b](https://huggingface.co/google/cellgemma-e4b)**
+
+*Google*
+
+`text-generation` `7.7B`
+
+⬇️ 14,517 • ❤️ 637 • 5d ago
+
+---
+
+**[Qwen4-35B-A3B-FP8](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8)**
+
+*Qwen*
+
+`image-text-to-text` `56.8B`
+
+⬇️ 62,978 • ❤️ 554 • 2d ago
+
+---
+
+**[medgemma-2-26B-A4B-it](https://huggingface.co/google/medgemma-2-26B-A4B-it)**
+
+*Google*
+
+`image-text-to-text` `25.8B`
+
+⬇️ 5,446 • ❤️ 470 • 3d ago
 
 ---
 
@@ -483,7 +481,7 @@ Learn more about @OpenAI GPT-Live 1.1 here: https://developers.openai.com/api/do
 
 A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.
 
-▲ 185 • 💬 4 • ⭐ 3,195 • 6d ago
+▲ 186 • 💬 4 • ⭐ 3,195 • 6d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.02442) • [💻 code](https://github.com/microsoft/FreeHand) • [🔗 project](https://microsoft.github.io/FreeHand/)
 
@@ -509,7 +507,7 @@ A multi-agent framework using large language models for stock trading simulates 
 
 Harness² improves agent execution harnesses through recursive task-level refinement and continual harness-level learning, boosting performance across benchmarks without ground-truth verifiers.
 
-▲ 82 • 💬 5 • ⭐ 27,267 • 1mo ago
+▲ 82 • 💬 5 • ⭐ 27,322 • 1mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2610.14224) • [💻 code](https://github.com/google-research/harness2) • [🔗 project](https://harness2.github.io/)
 
@@ -601,7 +599,7 @@ OpenDevin is a platform for developing AI agents that interact with the world by
 
 A benchmark with three proxy levels evaluates how code agents and omni-reference video models interact in agentic 3D previsualization for controllable video generation.
 
-▲ 44 • 💬 3 • ⭐ 187 • 6d ago
+▲ 46 • 💬 3 • ⭐ 202 • 6d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.02018) • [💻 code](https://github.com/PrevisWorld/PrevisWorld) • [🔗 project](https://previsworld.github.io/)
 
@@ -611,23 +609,13 @@ A benchmark with three proxy levels evaluates how code agents and omni-reference
 
 ## GitHub Repositories: "ai"
 
-**[ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)**
-
-Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.
-
-`JavaScript` `android` `claude-code` `codex` `dashboard` `desk-panel`
-
-⭐ 13.1k • 🔱 1.3k • 1h ago
-
----
-
 **[wrong-nebula/forma](https://github.com/wrong-nebula/forma)**
 
 A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 11.1k • 🔱 896 • 3h ago
+⭐ 11.5k • 🔱 935 • 8h ago
 
 ---
 
@@ -637,7 +625,7 @@ Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS runni
 
 `Assembly` `assembly` `avx2` `bare-metal` `gpu` `llm`
 
-⭐ 6.4k • 🔱 935 • 9h ago
+⭐ 6.4k • 🔱 942 • 14h ago
 
 ---
 
@@ -647,7 +635,7 @@ Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to b
 
 `TypeScript` `agent-teams` `ai-agent` `desktop-app` `local-ai` `local-llm`
 
-⭐ 6.3k • 🔱 558 • 2h ago
+⭐ 6.3k • 🔱 559 • 5m ago
 
 ---
 
@@ -657,7 +645,7 @@ The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 
 
 `TypeScript` `agent-skills` `ai-agents` `ai-game-generator` `claude-code` `codex`
 
-⭐ 5.8k • 🔱 889 • 2h ago
+⭐ 5.9k • 🔱 897 • 6m ago
 
 ---
 
@@ -667,7 +655,7 @@ MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source
 
 `TypeScript` `ai` `ai-agent` `claude-code` `codex` `copilot`
 
-⭐ 5.1k • 🔱 287 • 3d ago
+⭐ 5.1k • 🔱 288 • 1h ago
 
 ---
 
@@ -677,7 +665,7 @@ MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source
 
 `TypeScript`
 
-⭐ 4.8k • 🔱 619 • 14h ago
+⭐ 4.9k • 🔱 624 • 1h ago
 
 ---
 
@@ -687,7 +675,7 @@ Private AI meeting notes that stay on your computer. No meeting bot. Free and op
 
 `TypeScript` `ai-meeting-assistant` `ai-notetaker` `electron` `granola-alternative` `linux`
 
-⭐ 4.3k • 🔱 409 • 3h ago
+⭐ 4.3k • 🔱 411 • 30m ago
 
 ---
 
@@ -697,7 +685,7 @@ Private AI meeting notes that stay on your computer. No meeting bot. Free and op
 
 `Python` `accessibility-testing` `ai-agents` `ai-testing` `android` `android-emulator`
 
-⭐ 3.9k • 🔱 437 • 10h ago
+⭐ 3.9k • 🔱 442 • 15h ago
 
 ---
 
@@ -707,7 +695,17 @@ Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible s
 
 `Python` `ai` `avx512` `cpu-inference` `edge-ai` `gguf`
 
-⭐ 3.5k • 🔱 396 • 2d ago
+⭐ 3.5k • 🔱 397 • 2d ago
+
+---
+
+**[Immortal-Protocols/lastbook](https://github.com/Immortal-Protocols/lastbook)**
+
+Offline knowledge AI, maps and videos for survival and rebuilding
+
+`Python`
+
+⭐ 3.2k • 🔱 415 • 2h ago
 
 ---
 

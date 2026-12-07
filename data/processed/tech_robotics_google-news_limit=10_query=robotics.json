@@ -5,24 +5,64 @@
   "search_query": "robotics",
   "articles": [
     {
-      "headline": "CES 2027: The race for humanoid robots begins",
-      "source": "Cybernews",
-      "source_url": "https://cybernews.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LZmNsdjZ3UFpfbDAwTkRsYS1LY1NfS1FGazNkLUdTMW5aTlFVZU5JN2YxWjJncnhFOE9IVnh0bG1jNnk5cHRfbVh1cjJTOXpvMXJGQ2M3SFl1MVBERksteFZKd0lPNHZ0VTdFTEZZeHhTNnhCM2lUc2d3WGVCaEU?oc=5",
-      "pub_date": 1796392245.0,
-      "article_url": "https://cybernews.com/events/ces-2027-the-race-for-humanoid-robots-begins/",
-      "image": "https://media.cybernews.com/images/featured-big/2026/12/Humanoid-robots.jpg",
+      "headline": "Robots are finally folding towels",
+      "source": "Popular Science",
+      "source_url": "https://www.popsci.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10VXlhTXBsZ3YweFd4Uzh0bmtMcVBiWk13N3I0SmwzS29ubUtabjZCOU8xbnBRNVFFelJfbTFUYXlIQVU2LU9UNHFROGpkbUpFcEt1cURRdEllSXNuaFQxRjlTdmJsOW8?oc=5",
+      "pub_date": 1796320380.0,
+      "article_url": "https://www.popsci.com/technology/robots-folding-towels/",
+      "image": "https://www.popsci.com/wp-content/uploads/2026/12/towel-robot.png?w=1200",
+      "description": "Don't let \u2018The Jetsons\u2019 fool you. Folding laundry is a challenge."
+    },
+    {
+      "headline": "Elon Musk\u2019s robot army would be his most ambitious plan yet. And maybe his biggest mistake",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rbURtNE1fQVNjWFl6YV9jYlo2eUljMnJlcXM0QlVyTGt6bW51dENva3ZFWHpfSlUzQzkxWGpubkVBalFvQ2doanlvdFdwdlZmMmkzb2FYNi10YTh5YW5pNnZZa3RkZTBiR0FFRlJ1anZYRC0wQ21QTXpJMzY?oc=5",
+      "pub_date": 1796554816.0,
+      "article_url": "https://www.cnn.com/2026/12/06/business/elon-musk-humanoid-robot-problem",
+      "image": "https://media.cnn.com/api/v1/images/stellar/prod/2026-04-22t090659z-426488283-rc27ukapuxjb-rtrmadp-3-tesla-india.JPG?c=16x9&q=w_800,c_fill",
+      "description": "Elon Musk is betting that the future of Tesla, the most valuable automaker in the world, will not be in cars. Instead, its growth will be tied to humanoid robots."
+    },
+    {
+      "headline": "Robins Depot to Add Humanoid Robots for Faster Aircraft Inspections",
+      "source": "Air & Space Forces Magazine",
+      "source_url": "https://www.airandspaceforces.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMEV3alc4ZzFJaFFqeWVha3BWT3hQUXZMb2VpY0pFU2x0ZzhpSEhsci16cVJQOTJyb1F0QlNkejdsUlktUXRQc28wLXpNb2g1V2hHektQVmpwZjhCVEQ0MF9XSUFrbm1LUV8ycHdCbDZER1Bxb1BSRkdfai1udmFnRU1GZjdJTTRlV1paaTIxbW9xYmtDN1Z6LU9renViVjdnN3k4?oc=5",
+      "pub_date": 1796426054.0,
+      "article_url": "https://www.airandspaceforces.com/robins-air-force-depot-humanoid-robots-faster-aircraft-inspections/",
+      "image": null,
+      "description": "Aircraft inspectors at the Warner Robins Air Logistics Complex in Georgia will soon get humanoid robots to go with ground and aerial drones."
+    },
+    {
+      "headline": "OpenMind Teaches Robots to Read Human Behavior",
+      "source": "EE Times",
+      "source_url": "https://www.eetimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LQ0hXazNuQlRPNzJwVDdlUGpDNVVCWWpqcEJNandtT01VUTBPNzRsTDhVZ2ZWbXkzNmRoNDZJcXljZTVRMDEzMERwcG8tdTNnQkdpN2FKb2hNRGloNk04UlhTSERRU0Yt?oc=5",
+      "pub_date": 1796425290.0,
+      "article_url": "https://www.eetimes.com/teaching-robots-to-read-the-room/",
+      "image": null,
       "description": null
     },
     {
-      "headline": "Elon Musk's robot army would be his most ambitious plan yet. And maybe his biggest mistake",
-      "source": "KSL",
-      "source_url": "https://www.ksl.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdTNnX0FvdnVoc2E4Y1FYVmhpeTVOTldvSUxya2s4azV2Nk5oM3czWHI2YjY3cllCNHotaU5GNkhqblZYRXVYdmpXWU5fcE1JOEJYcVk1UVZLVVdDaXdvSHhIWEZMUWRhV1FfNnVPamJ5Z2dVNzVCSXI1WjR5ZGpLYTgzRXZPdDNlYzdPdFJkSHpMOVNYaWZVQW5IWG1LdERmVWdEcWVId09mUUtzTlIwTHhyTUYtSDlUQllOU0VuNWRWWTA?oc=5",
-      "pub_date": 1796576978.0,
-      "article_url": "https://www.ksl.com/article/51650137/elon-musks-robot-army-would-be-his-most-ambitious-plan-yet-and-maybe-his-biggest-mistake",
-      "image": "https://img.ksl.com/slc/3210/321036/32103610.jpg?filter=kslv2/responsive_story_lg",
-      "description": "Elon Musk is betting that the future of Tesla, the world's most valuable automaker, will not be in cars. Instead, its growth will be tied to humanoid robots."
+      "headline": "How Cute Robot Beeps Quietly Boost Trust",
+      "source": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1laktjWEt6NEhzMlYtUS1kNjNaYkpMXzNwa0IxVWIzTE9Dc25qLWhsZnh4UXFlZlpBazloems3RV9ZRmVhMGwxTHFSTi1qaHc?oc=5",
+      "pub_date": 1796371200.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "A Robotics Startup Loaned Its CEO $4.6 Million for a House. The Co-Founder Who Questioned It Got Fired",
+      "source": "Inc.com",
+      "source_url": "https://www.inc.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT3FVbkRUaHFmbms5dnpqZWplZVkzT1FDSG5KQVlBM3lja2ZIbTZGdUpyODRoWVdWdENyWWFaYkRRWVk4Z1ZKRHYta2ZGeXRiZUNyWHpmaV9FVHVOd2VfdXNOek56NHYzR1p0VjFHWHZRU1VhdFVlbFI3UW5fSEpSOTcweVVjekc4b1diQzF1Vl9WcEZOZkphc2Z0Q2RQRW16M3UzODMydU5Rd1lpd2JyZE5OYV8yZmtIN0Z4cGJVaFRSSHN5UUhr?oc=5",
+      "pub_date": 1796421113.0,
+      "article_url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+      "image": null,
+      "description": null
     },
     {
       "headline": "$650 3D-printed robotic hand could change robotics",
@@ -33,46 +73,6 @@
       "article_url": "https://www.foxnews.com/tech/650-3d-printed-robotic-hand-could-change-robotics",
       "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/3d-printed-robot-hand.jpg",
       "description": "NJIT's 3D-printed PHD-Hand costs under $650, can open containers and tools and perform sign language gestures, aiming to be a Ford Model T of robot hands."
-    },
-    {
-      "headline": "Chinese robot soldier emerges as US-China tech war expands to humanoids",
-      "source": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
-      "source_url": "https://www.abc.net.au",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ1lubHExWGljT2sxQzVuQTNDNXBvV0hHUUY5SHoyZnlwSnNmdjItV0J3Wjd0SXBXWFRUSTNTaElpTkNJNGY4bHFuMmdaTnpBYWVzUmk2ZXF0VXBRQnY3OXFJRG1sZjJwZ2tnckhzY3pVZlZfZVVfWktQWUpVb1hiMkh3MGFyajlVZmo0THdnQ0RUT1BiUXdCSDFUYnFUMGV1TDhEeHAxUjZfTDVSeGNr?oc=5",
-      "pub_date": 1796493600.0,
-      "article_url": "https://www.abc.net.au/news/2026-12-06/chinese-humanoid-robot-soldier-revealed-china-us-export-rules/107446938",
-      "image": "https://live-production.wcms.abc-cdn.net.au/28da87b0286b0c92e19f8a9e3f9dadab?impolicy=wcms_watermark_news&cropH=617&cropW=1096&xPos=0&yPos=52&width=862&height=485&imformat=generic",
-      "description": "China leads the humanoid robots industry, but new trade restrictions on exports reveal growing tensions between superpowers."
-    },
-    {
-      "headline": "How Cute Robot Beeps Quietly Boost Trust",
-      "source": "IEEE Spectrum",
-      "source_url": "https://spectrum.ieee.org",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1laktjWEt6NEhzMlYtUS1kNjNaYkpMXzNwa0IxVWIzTE9Dc25qLWhsZnh4UXFlZlpBazloems3RV9ZRmVhMGwxTHFSTi1qaHc?oc=5",
-      "pub_date": 1796371200.0,
-      "article_url": "https://spectrum.ieee.org/robot-sounds",
-      "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68563173&width=1200&height=600&coordinates=0%2C50%2C0%2C50",
-      "description": "Should our robots talk to us, or can we do better?"
-    },
-    {
-      "headline": "Tampa robotics students\u2019 latest brainy project: An escape room",
-      "source": "Tampa Bay Times",
-      "source_url": "https://www.tampabay.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZmZ1WllwUGZhSnR0Sk9Vd2FZOFFEV0l6QTBfTENCTk1GOEZvcHRZSTJtaFJrX3B1bE5RaDVLOFJpbEIwSlhzZnNQUDlnZGFFenljRW9JWkozc25ZY0ZqZDBBOTJMVDlkUjNxUWVBZUs0N3g2QkFDRXNPd0NwTjlSWG4xOThMbHBwd2ZkSWgzZm0zMGFhdXVsaUVR?oc=5",
-      "pub_date": 1796558942.0,
-      "article_url": "https://www.tampabay.com/news/education/2026/12/06/robles-park-tampa-stem-schools-escape-room/",
-      "image": "https://www.tampabay.com/resizer/v2/AWUXRXICFNFEXAGZ27SNLJFGPM.JPG?auth=cfba31ca2498f5dd3d4c5e8e452538b1a2fb48d96d6293cf1ecdd724ad4b5d9e&height=675&width=1200&smart=true",
-      "description": "The Roland Park K-8 eighth graders\u2019 room offered real-world lessons while supporting the school\u2019s fall fundraiser."
-    },
-    {
-      "headline": "Jensen Huang Says \u2018Physical AI Has Arrived.\u2019 These Are the Top 10 Robotics and Physical AI Stocks Already Making Money From It.",
-      "source": "Barchart.com",
-      "source_url": "https://www.barchart.com",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNURtWEFjaUY2dF81LU9KQVpOYVdXRURZQlZpZ0FMbC13eE5DNmZiUVIwN1l3T0ZvaTVwNnV4NExNTTl5S1dUdzZmWjFfUnQtNTlleE5hM2xGdlpOeFZoVHZzbm9weV9oVTVDNmxYTXhSR21MUmsyc3BaTmg0NDV6YUNJWmxkbkpKYmI1cU1PdXAxSFh6YzlyLUlVR3RIc3FJX2kwRVhwNklQS2NsN2RfdVFhN0JwOWY2WElIT0NlS3VsemxyVVhjSjVNZzA4Zm5VU2VOTF93cTVONFlaUUNWSVlMQ09iM0Rla2ROcVc5ZkpRM0dRZlZoZVZ2bw?oc=5",
-      "pub_date": 1796575696.0,
-      "article_url": "https://www.barchart.com/story/news/9162016/jensen-huang-says-physical-ai-has-arrived-these-are-the-top-10-robotics-and-physical-ai-stocks-already-making-money-from-it",
-      "image": null,
-      "description": null
     },
     {
       "headline": "How to train your robot, with Odyssey CEO Oliver Cameron",
@@ -95,16 +95,16 @@
       "description": null
     },
     {
-      "headline": "Robots are finally folding towels",
-      "source": "Popular Science",
-      "source_url": "https://www.popsci.com",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10VXlhTXBsZ3YweFd4Uzh0bmtMcVBiWk13N3I0SmwzS29ubUtabjZCOU8xbnBRNVFFelJfbTFUYXlIQVU2LU9UNHFROGpkbUpFcEt1cURRdEllSXNuaFQxRjlTdmJsOW8?oc=5",
-      "pub_date": 1796320380.0,
-      "article_url": "https://www.popsci.com/technology/robots-folding-towels/",
-      "image": "https://www.popsci.com/wp-content/uploads/2026/12/towel-robot.png?w=1200",
-      "description": "Don't let \u2018The Jetsons\u2019 fool you. Folding laundry is a challenge."
+      "headline": "Helpful, Honest, and Harmless Robots",
+      "source": "Anthropic Alignment Science Blog",
+      "source_url": "https://alignment.anthropic.com",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5",
+      "pub_date": 1796422166.0,
+      "article_url": "https://alignment.anthropic.com/2026/hhh-robots/",
+      "image": null,
+      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-06T22:39:35.920799+00:00"
+  "fetched_at": "2026-12-07T04:01:52.220394+00:00"
 }
