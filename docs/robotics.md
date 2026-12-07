@@ -3,13 +3,13 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-06T22:39:47.577651+00:00'
+updated: '2026-12-07T04:01:54.166209+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- social
 - videos
+- social
 - news
 ---
 
@@ -17,7 +17,7 @@ data_types:
 
 Robotics research and industry news
 
-**Last Updated:** December 06, 2026 at 22:39 UTC  
+**Last Updated:** December 07, 2026 at 04:01 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -44,7 +44,7 @@ Hey everyone! I’ve been exploring robot learning, world models, and physical A
 
 We're now testing Asimov 1 outdoors, starting with the new walking gait. We're writing a paper on it and plan to open-source it.
 
-21d ago
+22d ago
 
 ---
 
@@ -76,7 +76,7 @@ Hello, I want to participate in th genius robotics olympiad. The allowed kits ar
 
 Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie chassis and an accelerometer and gyroscope sensor,all of which wirelessly controlled Im trying to make the wires look better cuz rn its just wire hell... Im tryna use single core wire so any advice?
 
-21d ago
+22d ago
 
 ---
 
@@ -110,17 +110,45 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
-**[CES 2027: The race for humanoid robots begins](https://cybernews.com/events/ces-2027-the-race-for-humanoid-robots-begins/)**
+**[Robots are finally folding towels](https://www.popsci.com/technology/robots-folding-towels/)**
 
-Cybernews • 2d ago
+Don't let ‘The Jetsons’ fool you. Folding laundry is a challenge.
+
+Popular Science • 3d ago
 
 ---
 
-**[Elon Musk's robot army would be his most ambitious plan yet. And maybe his biggest mistake](https://www.ksl.com/article/51650137/elon-musks-robot-army-would-be-his-most-ambitious-plan-yet-and-maybe-his-biggest-mistake)**
+**[Elon Musk’s robot army would be his most ambitious plan yet. And maybe his biggest mistake](https://www.cnn.com/2026/12/06/business/elon-musk-humanoid-robot-problem)**
 
-Elon Musk is betting that the future of Tesla, the world's most valuable automaker, will not be in cars. Instead, its growth will be tied to humanoid robots.
+Elon Musk is betting that the future of Tesla, the most valuable automaker in the world, will not be in cars. Instead, its growth will be tied to humanoid robots.
 
-KSL • 5h ago
+CNN • 17h ago
+
+---
+
+**[Robins Depot to Add Humanoid Robots for Faster Aircraft Inspections](https://www.airandspaceforces.com/robins-air-force-depot-humanoid-robots-faster-aircraft-inspections/)**
+
+Aircraft inspectors at the Warner Robins Air Logistics Complex in Georgia will soon get humanoid robots to go with ground and aerial drones.
+
+Air & Space Forces Magazine • 2d ago
+
+---
+
+**[OpenMind Teaches Robots to Read Human Behavior](https://www.eetimes.com/teaching-robots-to-read-the-room/)**
+
+EE Times • 2d ago
+
+---
+
+**[How Cute Robot Beeps Quietly Boost Trust](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1laktjWEt6NEhzMlYtUS1kNjNaYkpMXzNwa0IxVWIzTE9Dc25qLWhsZnh4UXFlZlpBazloems3RV9ZRmVhMGwxTHFSTi1qaHc?oc=5)**
+
+IEEE Spectrum • 2d ago
+
+---
+
+**[A Robotics Startup Loaned Its CEO $4.6 Million for a House. The Co-Founder Who Questioned It Got Fired](https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246)**
+
+Inc.com • 2d ago
 
 ---
 
@@ -128,37 +156,7 @@ KSL • 5h ago
 
 NJIT's 3D-printed PHD-Hand costs under $650, can open containers and tools and perform sign language gestures, aiming to be a Ford Model T of robot hands.
 
-Fox News • 4h ago
-
----
-
-**[Chinese robot soldier emerges as US-China tech war expands to humanoids](https://www.abc.net.au/news/2026-12-06/chinese-humanoid-robot-soldier-revealed-china-us-export-rules/107446938)**
-
-China leads the humanoid robots industry, but new trade restrictions on exports reveal growing tensions between superpowers.
-
-ABC News & Headlines – Australian Broadcasting Corporation • 1d ago
-
----
-
-**[How Cute Robot Beeps Quietly Boost Trust](https://spectrum.ieee.org/robot-sounds)**
-
-Should our robots talk to us, or can we do better?
-
-IEEE Spectrum • 2d ago
-
----
-
-**[Tampa robotics students’ latest brainy project: An escape room](https://www.tampabay.com/news/education/2026/12/06/robles-park-tampa-stem-schools-escape-room/)**
-
-The Roland Park K-8 eighth graders’ room offered real-world lessons while supporting the school’s fall fundraiser.
-
-Tampa Bay Times • 10h ago
-
----
-
-**[Jensen Huang Says ‘Physical AI Has Arrived.’ These Are the Top 10 Robotics and Physical AI Stocks Already Making Money From It.](https://www.barchart.com/story/news/9162016/jensen-huang-says-physical-ai-has-arrived-these-are-the-top-10-robotics-and-physical-ai-stocks-already-making-money-from-it)**
-
-Barchart.com • 5h ago
+Fox News • 10h ago
 
 ---
 
@@ -172,21 +170,69 @@ The Verge • 1d ago
 
 **[Macau hosts major AI, robotics expo in bid to rival Las Vegas CES](https://www.scmp.com/tech/tech-trends/article/3376749/macau-hosts-major-ai-robotics-expo-bid-rival-las-vegas-ces-amid-us-china-tech-curbs)**
 
-South China Morning Post • 2d ago
+South China Morning Post • 3d ago
 
 ---
 
-**[Robots are finally folding towels](https://www.popsci.com/technology/robots-folding-towels/)**
+**[Helpful, Honest, and Harmless Robots](https://alignment.anthropic.com/2026/hhh-robots/)**
 
-Don't let ‘The Jetsons’ fool you. Folding laundry is a challenge.
-
-Popular Science • 3d ago
+Anthropic Alignment Science Blog • 2d ago
 
 ---
 
 ---
 
 ## YouTube Videos: "robotics"
+
+**[China announces new humanoid robot soldier as arms race with U.S. expands](https://www.youtube.com/watch?v=9GuQpwsdQU0)**
+
+Chinese state media released video of a new humanoid robot soldier ahead of its annual international aviation and aerospace ...
+
+📺 NBC News
+
+👁️ 2.1M • 👍 8K • 💬 4K • ⏱️ 3:25 • 2d ago
+
+---
+
+**[US: Humanoid robot dances and takes selfies with New Yorkers](https://www.youtube.com/watch?v=44DywVnw9xU)**
+
+US: Humanoid robot dances and takes selfies with New Yorkers An AI-powered humanoid robot caused a stir on New York's Fifth ...
+
+📺 No Comment TV
+
+👁️ 13K • 👍 29 • 💬 37 • ⏱️ 1:00 • 2d ago
+
+---
+
+**[The Big Lie About Tesla&#39;s Optimus Robots](https://www.youtube.com/watch?v=fsbjfqxGvS0)**
+
+Matic, the AI Vacuum that actually survived our house: https://maticrobots.com/product?utm_term=FRIEND-FARZADMESBAHI Get ...
+
+📺 Farzad
+
+👁️ 121K • 👍 2K • 💬 167 • ⏱️ 20:10 • 2d ago
+
+---
+
+**[Robots are the new frontier of the AI revolution. This Is Why](https://www.youtube.com/watch?v=4neHPmU1Cdw)**
+
+The androids are coming... and with their human form and AI brains, they're going to be a big part of our world – much sooner than ...
+
+📺 Sky News
+
+👁️ 23K • 👍 102 • 💬 32 • ⏱️ 18:28 • 1d ago
+
+---
+
+**[🤖 How to Make a Mini automatic Robot Car 🚗 | Amazing DIY Science Project 😍🔥 #diy #project  #viral](https://www.youtube.com/watch?v=PvRKXYjBqi8)**
+
+In this video, I will show you how to build an amazing mini automatic robot car from scratch! This DIY science project is perfect for ...
+
+📺 Mr Raju Experiment
+
+👁️ 30K • 👍 1K • 💬 2 • ⏱️ 0:45 • 1d ago
+
+---
 
 **[XPeng&#39;s &#39;Most Advanced&#39; Robot Isn&#39;t What It Claims, Insiders Say](https://www.youtube.com/watch?v=fLkhT8GnXug)**
 
@@ -198,31 +244,13 @@ XPeng calls its Iron humanoid robot the world's most advanced, but with no discl
 
 ---
 
-**[Robots are the new frontier of the AI revolution. This Is Why](https://www.youtube.com/watch?v=4neHPmU1Cdw)**
+**[Tesla Optimus Robot Production Update at 2026 Shareholder Meeting](https://www.youtube.com/watch?v=rrkvaBC-JtM)**
 
-The androids are coming... and with their human form and AI brains, they're going to be a big part of our world – much sooner than ...
+Elon Musk has revealed major Tesla Optimus robot production updates at the 2026 Annual Shareholder Meeting. Tesla is ...
 
-📺 Sky News
+📺 DPCcars
 
-👁️ 22K • 👍 99 • 💬 32 • ⏱️ 18:28 • 1d ago
-
----
-
-**[US: Humanoid robot dances and takes selfies with New Yorkers](https://www.youtube.com/watch?v=44DywVnw9xU)**
-
-US: Humanoid robot dances and takes selfies with New Yorkers An AI-powered humanoid robot caused a stir on New York's Fifth ...
-
-📺 No Comment TV
-
-👁️ 13K • 👍 28 • 💬 37 • ⏱️ 1:00 • 2d ago
-
----
-
-**[THEY WILL REMEMBER #robot #robotics #techtok #humanoid](https://www.youtube.com/watch?v=4TzDlixTANs)**
-
-📺 Oba News Now
-
-👁️ 125K • 👍 1K • 💬 48 • ⏱️ 0:23 • 6d ago
+👁️ 99K • 👍 347 • 💬 78 • ⏱️ 3:43 • 3d ago
 
 ---
 
@@ -232,55 +260,25 @@ Humanoid robots that are becoming terrifyingly real explore advanced machines ca
 
 📺 MostAmazingTop10
 
-👁️ 97K • 👍 681 • 💬 144 • ⏱️ 9:27 • 4d ago
+👁️ 98K • 👍 690 • 💬 148 • ⏱️ 9:27 • 4d ago
 
 ---
 
-**[Tesla Optimus Robot Production Update at 2026 Shareholder Meeting](https://www.youtube.com/watch?v=rrkvaBC-JtM)**
+**[THEY WILL REMEMBER #robot #robotics #techtok #humanoid](https://www.youtube.com/watch?v=4TzDlixTANs)**
 
-Elon Musk has revealed major Tesla Optimus robot production updates at the 2026 Annual Shareholder Meeting. Tesla is ...
+📺 Oba News Now
 
-📺 DPCcars
-
-👁️ 96K • 👍 335 • 💬 78 • ⏱️ 3:43 • 3d ago
+👁️ 130K • 👍 1K • 💬 48 • ⏱️ 0:23 • 6d ago
 
 ---
 
-**[The T 800 humanoid robot just showed up with police units in Shenzhen 🤖🚔#robot #ai #shorts](https://www.youtube.com/watch?v=7VlwC4WqjS4)**
+**[Watch China&#39;s new humanoid robot soldier lead four-legged robot wolves in drill ahead of airshow](https://www.youtube.com/watch?v=rX9ygTVoa2w)**
 
-Car Channel: https://youtube.com/@barbarianempireus?si=tn_f_BP3p7C3GEB_ Football Channel: ...
+China unveiled a humanoid robot soldier ahead of Airshow China 2026, set to be held from December 7 to 13, showing how ...
 
-📺 Oba News
+📺 ShanghaiEye魔都眼
 
-👁️ 34K • 👍 375 • 💬 21 • ⏱️ 0:36 • 6d ago
-
----
-
-**[China&#39;s Humanoid Robot Struggles to Cut a Cucumber! 🤯](https://www.youtube.com/watch?v=hEBG2-PsMGQ)**
-
-Meet China's humanoid robot carefully slicing a cucumber with a kitchen knife, showing just how challenging everyday human ...
-
-📺 Techie Sapien
-
-👁️ 109K • 💬 43 • ⏱️ 0:07 • 2d ago
-
----
-
-**[An R1 Robot Dog Turned Her Day Around🥰🐾 #robot #robotics #robotdog #R1RobotDog #ruko #shorts](https://www.youtube.com/watch?v=FR8dFxQynBg)**
-
-📺 Smarttoy Ruko
-
-👁️ 33K • 👍 135 • 💬 1 • ⏱️ 0:18 • 13h ago
-
----
-
-**[Usain Bolt Vs Superman Robot #unitreerobotics #unitree #robotvshuman #robotics #robot #robots #ai](https://www.youtube.com/watch?v=j7aMD9WAgjU)**
-
-Usain Bolt Vs Superman Robot #unitreerobotics #unitree #robotvshuman #robotics #robot #robots #ai . . . [robot news,ai ...
-
-📺 Gadgets 360
-
-👁️ 18K • 👍 30 • 💬 2 • ⏱️ 0:39 • 1d ago
+👁️ 103K • 👍 629 • 💬 290 • ⏱️ 1:31 • 3d ago
 
 ---
 

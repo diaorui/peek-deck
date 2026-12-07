@@ -9,7 +9,7 @@
       "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
       "hn_url": "https://news.ycombinator.com/item?id=50763308",
       "author": "futurecat",
-      "points": 219,
+      "points": 220,
       "num_comments": 52,
       "created_at": "2026-12-04T16:47:29Z",
       "object_id": "50763308",
@@ -23,7 +23,7 @@
       "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
       "hn_url": "https://news.ycombinator.com/item?id=50765013",
       "author": "zzzeek",
-      "points": 52,
+      "points": 53,
       "num_comments": 33,
       "created_at": "2026-12-04T18:44:07Z",
       "object_id": "50765013",
@@ -38,7 +38,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50780464",
       "author": "jv22222",
       "points": 48,
-      "num_comments": 42,
+      "num_comments": 43,
       "created_at": "2026-12-06T03:01:19Z",
       "object_id": "50780464",
       "image": "https://opengraph.githubassets.com/6387f811c189fcff092f534efca506fb380a242fe3575e85b154140d7c4e6bd4/EspressoSystems/PQSB",
@@ -131,21 +131,21 @@
       "site_name": "BTC Puzzle"
     },
     {
-      "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
-      "hn_url": "https://news.ycombinator.com/item?id=50770129",
-      "author": "gwu78",
-      "points": 12,
-      "num_comments": 2,
-      "created_at": "2026-12-05T04:02:45Z",
-      "object_id": "50770129",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": "bloomberg.com"
+      "title": "Musk's Bitcoin bet at Tesla and SpaceX is starting to look like a bad idea",
+      "url": "https://electrek.co/2026/12/03/musk-bitcoin-tesla-spacex-crash-bad-idea/",
+      "hn_url": "https://news.ycombinator.com/item?id=50787500",
+      "author": "MilnerRoute",
+      "points": 13,
+      "num_comments": 3,
+      "created_at": "2026-12-06T20:40:10Z",
+      "object_id": "50787500",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2025/05/Elon-Musk-Tesla-Money-hero.png?resize=1200,628",
+      "description": "Bitcoin's crash to $51K has wiped nearly $1 billion off Tesla and SpaceX's 30,221 BTC since September, and Tesla faces a ~$371M Q4 hit.",
+      "favicon": "https://electrek.co/wp-content/uploads/sites/3/2017/03/electrek.png?w=180",
+      "site_name": "Electrek"
     }
   ],
   "total_hits": 41,
   "has_metadata": true,
-  "fetched_at": "2026-12-06T22:39:13.170432+00:00"
+  "fetched_at": "2026-12-07T04:01:36.551334+00:00"
 }
