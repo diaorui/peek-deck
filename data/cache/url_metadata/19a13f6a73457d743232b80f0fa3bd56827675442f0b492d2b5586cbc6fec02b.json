@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-07T15:58:51.218474+00:00",
+  "data": {
+    "url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning?ref=tftc.ghost.io",
+    "title": "A security warning about the BN254 curve | Ethereum Foundation Blog",
+    "description": "This is a security warning about BN254, a curve relied upon by Tornado Cash and other SNARK-based systems across Ethereum and other networks. BN254 should now...",
+    "image": "https://blog.ethereum.org/images/eth-org.jpeg",
+    "favicon": "https://blog.ethereum.org/images/favicon.png",
+    "site_name": "Ethereum Foundation Blog",
+    "author": null,
+    "keywords": null
+  }
+}
