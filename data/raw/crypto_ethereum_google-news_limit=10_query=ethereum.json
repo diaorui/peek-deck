@@ -5,14 +5,74 @@
   "search_query": "ethereum",
   "articles": [
     {
-      "headline": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
-      "source": "The Block",
-      "source_url": "https://www.theblock.co",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdW15Z2ZSQmtwbWxXMVhqZGtndXpfUmhTb0dxeG9uVGFvSl9aR29OZDB0Z09tVFZEdTQwci1MZWoxeTFTMUYteDVjMmI3MTd5OEZVNUJyMlE4eVRCVTcxenU2clVJX2JaZlNiZjAzbFhKMENyMGZNdG9Ic0RTRkZJZkpKTXhjYzBvNi05M2k0eUdDWGR2MjdVWndwYVRTN2k5aFF0ZEFQVmhkX3I2YjB3NjIwbGhfRFlWRUNuRXJJWjA4MWhqaHBCT1FDeE5xckcwU2g4ZXpHVC0zU3NDX3czZC1SczJ2ZEVIeUkxZlpRZw?oc=5",
-      "pub_date": 1796577240.0,
-      "article_url": null,
+      "headline": "A security warning about the BN254 curve",
+      "source": "ethereum.org",
+      "source_url": "https://blog.ethereum.org",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3FTX29zdWo3aktKOGx2RHF0RG9yb1FrNnFjQnpXX253M0Vsc2hBcXV0Ulp5aFM4emd6R3Znb1VrR0E2ZkJ3VjR0dmNYcGllZGVMcTFBRGZhZkhBNzVMRWJwMm1lcmhPbWVvQW1xbm1HanIwZWtmUXI0alFlaWNwSkw3TQ?oc=5",
+      "pub_date": 1796566326.0,
+      "article_url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning?ref=tftc.ghost.io",
+      "image": "https://blog.ethereum.org/images/eth-org.jpeg",
+      "description": "This is a security warning about BN254, a curve relied upon by Tornado Cash and other SNARK-based systems across Ethereum and other networks. BN254 should now..."
+    },
+    {
+      "headline": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "source": "Decrypt",
+      "source_url": "https://decrypt.co",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR3dKMl9henRiQVNfWDYtSXZhdmJNWFlkemtCdVNJTkNKeHJJN1Vnam9QdmhPTFl6TmpHcFMtWDlVWlctQmoxb01veGlfcjZCdThfVUsxakFNNDktQkI0bUVGUlE2dTdTUDVJSDVvYzIxVVVnWFA5S3YtRFBiWVBKLWtGLTVKYlE4eTlKbE5JQTBFbjV6Y3FWZ2pDTUM0cmUxX0pJY2xhd3p1YzdV?oc=5",
+      "pub_date": 1796479264.0,
+      "article_url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/07/tornado-cash-decrypt-style-gID_7.jpg",
+      "description": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers."
+    },
+    {
+      "headline": "Bitmine Purchases More Ethereum Despite Volatility",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcWM2VWNlV0c0ei1Ub0tlZUNKRGxybElUSGljbFQxS0VPLUgyUUs4Tk1qX1BlT0k2YjRUNS05Zm9QUXdUWEhuOEo1eXZOaXNCVmJlTk80NnQyMHhQQkhOS2lQbzZDWVpZak1xUlZXdzNUVlktU2VEUzd1dGVhekRfMkl0RTlkalNsUFBEeEQ5anVlelk1M2RSRUg2OWkwaHJFWEpoOHJaTQ?oc=5",
+      "pub_date": 1796653200.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitmine-purchases-more-ethereum-despite-142000290.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/a27f66b19748c7b7c63776f94ae34c95252b3fed47112ce0c4b00d860aba515c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcryptoprowl_304%2Ff34cc26bcce388b1fde474eda15f2f8f.jpg_up.jpg",
+      "description": "Bitmine Immersion Technologies (NYSE: $BMNR) acquired more Ethereum (CRYPTO: $ETH) over the past week despite risin..."
+    },
+    {
+      "headline": "Bitmine Backs OpenZeppelin Push to Bring Bank Deposits and Money Market Funds to Ethereum",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY3hlOGg3Qi1TSUY5TTBpYlg2QzFJcHJWUEQ3NVpxYzc0TDRQR04yeFpWZjVyVWhONzV2M3ltck9lcTl6UU5fcWN2U3MtdUJQMEFjYjBYY0g3OTFwT0RTcDQ3cHoxT2NNT19FZWw1U0xPcjlkLU43VWFWLW1uWWw2TzNnVlJhOUNaSmNrRzJEYlZrWm5hMmJEWGt4Q3lhXzc1Q2Fobg?oc=5",
+      "pub_date": 1796654340.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitmine-backs-openzeppelin-push-bring-143900289.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/d6b1cee1f16a75c77adc08c32359fe5acbff0476afd7911a5d092a849c2dba94/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcryptoprowl_304%2Fb72c77643a07044f08d8a5935854fb25.jpg_up.jpg",
+      "description": "Blockchain security firm OpenZeppelin, now part of S&P Global (NYSE: $SPGI), is partnering with Ether (CRYPTO: ..."
+    },
+    {
+      "headline": "Bitcoin, Ethereum, and XRP Prices Rise. 3 Reasons Crypto Pain Isn\u2019t Over Yet.",
+      "source": "Barron's",
+      "source_url": "https://www.barrons.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZbTYwajA0aDJ4MWdXRXlsZXBJbTlySGpiazhfM0VmTWRQVzFRd29LM1ZUT0dWQm8zTVdLMm0xSmZlVnZxOW4ycTdhdjNYWlI5U2NrNUVHQ3FIbi1mbFR2dkx0WkNONUNySDdfTXJlWUhYc0g4UWFmVWRibw?oc=5",
+      "pub_date": 1796655420.0,
+      "article_url": "https://www.barrons.com/articles/bitcoin-price-ethereum-xrp-ai-0857d0e1",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat?",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdWIzZ3paVEVybVp1UVNndFZKa1YzYjVTWWhiTGZMSVZaVVN3SHZqeGRPdEg1a1NTOXRIM1VDOEhYZS1ZZlhXRlBRVHRZd0liV3k0QnNJOU96eDRWa1RvbjBZR3RCUVRyeTlTMVluVFlPT0M1UFJaNzc3dFNvVFNHQXZZNlZBNjdfVXkyc01Lc1JQRU5vdlpMeE1KMWF4Mno0eUVBUjFMNTJMY2pLbWhz?oc=5",
+      "pub_date": 1796527560.0,
+      "article_url": "https://www.fool.com/investing/2026/12/05/could-ethereum-be-among-the-best-bets-to-survive-the-quantum-threat/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F818599a79429fe3f4e5a6e7d9e463a112e336d7b-1290x860.jpg&w=1200&op=resize",
+      "description": "Fears about quantum computing are pushing blockchains to rethink the digital locks that protect their coins. Ethereum started early, but its biggest test is still ahead."
+    },
+    {
+      "headline": "Current price of Ethereum for December 7, 2026",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50TU1sVFB4OW13cWtFOGFjeVhHcDY5QTZjMGl1V0ZQd0VYUFBuM0xVQWVESVFmRjQ0U1lMV29GOEJWTFE5bFFNVE1oblVZMFhDcVJTMU9WMnlZRWRsMnVjTlNnTFZOaXNz?oc=5",
+      "pub_date": 1796648585.0,
+      "article_url": "https://fortune.com/article/price-of-ethereum-12-07-2026/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-7.jpg?resize=1200,600",
+      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
     },
     {
       "headline": "ETH news: Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
@@ -25,74 +85,14 @@
       "description": null
     },
     {
-      "headline": "A security warning about the BN254 curve",
-      "source": "ethereum.org",
-      "source_url": "https://blog.ethereum.org",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zZWZTZV8zNzEtVWI0U2dxLTlpRFdQZnB0Tjl6bVQ1T1lMdXhYSVFNS1dGaHdhc2NoMkExaDNrMVZORlJzS3RzdFpDSVJIcDNlRGtyVHMtV242R3R3MnNsQ3V1Qmt0ZHg2Skxn?oc=5",
-      "pub_date": 1796566326.0,
-      "article_url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
-      "image": "https://blog.ethereum.org/images/eth-org.jpeg",
-      "description": "This is a security warning about BN254, a curve relied upon by Tornado Cash and other SNARK-based systems across Ethereum and other networks. BN254 should now..."
-    },
-    {
-      "headline": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat?",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMjZFUTRkbUxvNTRpNV9OMGNMS3E4QUdBc3lsbEV3dWJLNUYyRXJrSXpmT1BQWkRmcVQ4ako4Sko0RnI5eXJKY3lpNmFSclVlWVpxOUYwSEVTNDRScUsyZFJEYndmbDJCZGk2Nl9FdXB4bXFxNWNVMHZ1enFORDNObHNyYkhDTS1pSGhzeHhtVG1FdGxwSERHQTlxbw?oc=5",
-      "pub_date": 1796528760.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/could-ethereum-among-best-bets-034614635.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/0f032a6e3a0e6efffa8c3face5c33dcc60f0adc72a799646a9fbe0be34aae275/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F3ffa5d0da19be421f562409d312b9413.jpg",
-      "description": "Fears about quantum computing are pushing blockchains to rethink the digital locks that protect their coins. Ethereum started early, but its biggest test is still ahead."
-    },
-    {
-      "headline": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-      "source": "Decrypt",
-      "source_url": "https://decrypt.co",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR3dKMl9henRiQVNfWDYtSXZhdmJNWFlkemtCdVNJTkNKeHJJN1Vnam9QdmhPTFl6TmpHcFMtWDlVWlctQmoxb01veGlfcjZCdThfVUsxakFNNDktQkI0bUVGUlE2dTdTUDVJSDVvYzIxVVVnWFA5S3YtRFBiWVBKLWtGLTVKYlE4eTlKbE5JQTBFbjV6Y3FWZ2pDTUM0cmUxX0pJY2xhd3p1YzdV?oc=5",
-      "pub_date": 1796570300.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Ethereum leads the blockchain push toward quantum-safe cryptography",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNVpmZlA1OE5zU0YyMG50dnZ1emY4bmc2ejM5LXM1TU11Mndja3dwOFo4UUdBdHNISDNkb0FudGlpQlNPRVU0Zk9kcHBUZENEUy1QNzRhSTQ0NEpHOTB6b29lV2c2akUxRHRpek5xb25ZelFnMGZtVTRTSnlpalhHbkN3M09KM0JTNmp0QmdnSEo3REUxbGZYc3lLTGpnWmFXWUplOWJJbWRGV2gwSmRFNWpXTHh4bVl6UDFqcXJVXzBFTE5ZT0xZSkRLekw?oc=5",
-      "pub_date": 1796527860.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Ethereum Teams Back Dropping Hegot\u00e1\u2019s Anti-Censorship Feature",
-      "source": "The Defiant",
-      "source_url": "https://thedefiant.io",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTDBSUjVOYXA5S0dmb3U5a2hvd3lYM0NOdDhhN1ZuQlc1VGE1X2lEZEdaNmZTcDNfNXdrcGhzbW9Jakw0RjFEMmd6aE1HY284WVRiODdiRXgxREdFNEJIa3JhZVhFYm94TGplRFhKN3otZThfeGNRc1BDckwxLVF1RTZvVnNLdWoyU1EwRlVhLXhTd0Nqa29mbEVQQjFUWDAy?oc=5",
-      "pub_date": 1796412523.0,
-      "article_url": "https://thedefiant.io/news/blockchains/ethereum-teams-back-dropping-hegot-s-anti-censorship-feature",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Vitalik Buterin says cryptography behind Ethereum's validators is 'no longer comfortably safe'",
+      "headline": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
       "source": "The Block",
       "source_url": "https://www.theblock.co",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNzI4SDNmZGVPV3BHcGp0MlFqcThrb2t1UjF3ZHhQeWR1QTVpR1dNeUszNGxtc3VfWE5LQVZhV3ZGWU5VUkJSbzhHOVdEOTJwRUpiRXNidEFrUWtWdDFSUHNnNFJYQXBEamlEbEUtTmNUdS1iaUFhdlhrT3MwVzlWN0xKUTFNVzgxWVpzSWJnVGZpc3l0MzJweWlwTzZyaGxiSmRxdWo3ckdvdUxfVno1TUJlbWdKOThPREc1YVU5cFNSeDlsVDZsVVBKSktmZkdQbEo3WjVaVmdJWGs?oc=5",
-      "pub_date": 1796587980.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "How Far Are Bitcoin, XRP, Ethereum and Solana From Being Quantum-Ready by 2028?",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlZLN0FwTjJXWmJOS3BFbURyRVExNkl4cV9hUS1FbWhxRVhYUlBPOTR0N2RDLVN4M0dYQm5HTkpVYzByalhNWmRuYXBWLUNYOVZhQWNfWXl1bU96dHlrS1M1aUNSNGJCZ0JhWTlJTG95NmhPNGVCQXB6ZWk0RUdZWHBVSkVVTnNRNEFZTkJKdlhmRTR2T3lVemk3XzU?oc=5",
-      "pub_date": 1796414253.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/far-bitcoin-xrp-ethereum-solana-195733844.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/7fd81a6175e42cc635b80c67d7f69df663fa5e7695518bd84847b981d55cb388/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F610a7afb9f9f62afa87c5f532fe26422.jpg",
-      "description": "The NSA says the clock is ticking, and four major blockchains have set very different quantum deadlines. Only some of them can protect holders' coins in time, and one faces a hurdle no company can fix."
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdW15Z2ZSQmtwbWxXMVhqZGtndXpfUmhTb0dxeG9uVGFvSl9aR29OZDB0Z09tVFZEdTQwci1MZWoxeTFTMUYteDVjMmI3MTd5OEZVNUJyMlE4eVRCVTcxenU2clVJX2JaZlNiZjAzbFhKMENyMGZNdG9Ic0RTRkZJZkpKTXhjYzBvNi05M2k0eUdDWGR2MjdVWndwYVRTN2k5aFF0ZEFQVmhkX3I2YjB3NjIwbGhfRFlWRUNuRXJJWjA4MWhqaHBCT1FDeE5xckcwU2g4ZXpHVC0zU3NDX3czZC1SczJ2ZEVIeUkxZlpRZw?oc=5",
+      "pub_date": 1796577240.0,
+      "article_url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1193481773.jpg",
+      "description": "The foundation said a cryptographic system used by privacy apps like Tornado Cash is vulnerable to attacks from today's computers, but that the Ethereum blockchain and ordinary wallets are safe."
     },
     {
       "headline": "Bitcoin\u2019s $51,000 Slide, Trump-Linked WLFI\u2019s Ethereum Sale and Tom Lee\u2019s $10.9 Billion Crypto Bet: This Week in Crypto",
@@ -100,11 +100,11 @@
       "source_url": "https://www.tradingview.com",
       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxObGZ0UlcwSTlGd2ZvZS1XOW1NbFV1R3JKdHFMOWlFVU5TdVJqX0djV0lWRGF2cHkxZGFUdHlqMF9VblJaZHprQVpILTVqcXFJTlRtbkl2Zml0SmpnOTB6dkZSdDhKT1doSmZaQ1lyNDRUcmpuR3g2ZDRBbndvRUNmRmFndU1RRTZOWmdjSUd0MkRYVksyaEZqeEgtbmdtTzdyazZpVWRZMzNwdEZTTkNibHpvWG9Yd0Y0RzR6a280R0ZHeUNBZW1SM0FuMm4tSjZZMGZxRUk5NWdpX1JmOGNyNW9wUFVTRFUxOVgtRHoxcG5NTEZwc0xnLUMwOWtQcUpndkFr?oc=5",
       "pub_date": 1796565609.0,
-      "article_url": null,
-      "image": null,
-      "description": null
+      "article_url": "https://www.tradingview.com/news/benzinga:a3768da15094b:0-bitcoin-s-51-000-slide-trump-linked-wlfi-s-ethereum-sale-and-tom-lee-s-10-9-billion-crypto-bet-this-week-in-crypto/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "Bitcoin endured another difficult week, falling to $51,000 and extending its year-to-date decline to 40%. The selloff unfolded alongside growing debate about the cryptocurrency\u2019s long-term security.Recent advances in AI and quantum computing have not created an immediate threat to public blockchain\u2026"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-07T04:01:49.689237+00:00"
+  "fetched_at": "2026-12-07T15:59:03.684895+00:00"
 }
