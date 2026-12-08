@@ -37,8 +37,8 @@
       "url": "https://github.com/EspressoSystems/PQSB",
       "hn_url": "https://news.ycombinator.com/item?id=50780464",
       "author": "jv22222",
-      "points": 48,
-      "num_comments": 45,
+      "points": 49,
+      "num_comments": 46,
       "created_at": "2026-12-06T03:01:19Z",
       "object_id": "50780464",
       "image": "https://opengraph.githubassets.com/6387f811c189fcff092f534efca506fb380a242fe3575e85b154140d7c4e6bd4/EspressoSystems/PQSB",
@@ -65,7 +65,7 @@
       "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
       "hn_url": "https://news.ycombinator.com/item?id=50790346",
       "author": "gwu78",
-      "points": 17,
+      "points": 19,
       "num_comments": 10,
       "created_at": "2026-12-07T02:37:57Z",
       "object_id": "50790346",
@@ -103,6 +103,20 @@
       "site_name": "X (formerly Twitter)"
     },
     {
+      "title": "What if Bitcoin got cracked and nothing replaced it? It just went away.",
+      "url": "https://news.ycombinator.com/item?id=50773466",
+      "hn_url": "https://news.ycombinator.com/item?id=50773466",
+      "author": "AbstractH24",
+      "points": 15,
+      "num_comments": 31,
+      "created_at": "2026-12-05T13:44:51Z",
+      "object_id": "50773466",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": null
+    },
+    {
       "title": "Bitcoin plunges 13% as quantum security worries grow",
       "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
       "hn_url": "https://news.ycombinator.com/item?id=50744679",
@@ -115,20 +129,6 @@
       "description": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
       "favicon": "https://fm.cnbc.com/applications/cnbc.com/resources/img/CNBC_LOGO_FAVICON_1C_KO_RGB.ico",
       "site_name": "CNBC"
-    },
-    {
-      "title": "What if Bitcoin got cracked and nothing replaced it? It just went away.",
-      "url": "https://news.ycombinator.com/item?id=50773466",
-      "hn_url": "https://news.ycombinator.com/item?id=50773466",
-      "author": "AbstractH24",
-      "points": 14,
-      "num_comments": 26,
-      "created_at": "2026-12-05T13:44:51Z",
-      "object_id": "50773466",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": null
     },
     {
       "title": "No new Bitcoin puzzle cracked since July 2026",
@@ -145,7 +145,7 @@
       "site_name": "BTC Puzzle"
     }
   ],
-  "total_hits": 40,
+  "total_hits": 45,
   "has_metadata": true,
-  "fetched_at": "2026-12-07T15:58:37.099530+00:00"
+  "fetched_at": "2026-12-08T04:55:21.005057+00:00"
 }
