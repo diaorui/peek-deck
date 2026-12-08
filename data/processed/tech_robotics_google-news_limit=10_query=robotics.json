@@ -5,54 +5,94 @@
   "search_query": "robotics",
   "articles": [
     {
+      "headline": "Innovating the delivery experience with new, collaborative technology",
+      "source": "About Amazon",
+      "source_url": "https://www.aboutamazon.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRTl5VkNEOU5CZ2pZMkxhblp6UTZ2Ukl0VS1WcVdUWVF5TU5pT19uRDk0SC1lSFQ0ZlFhQkdHZHo1Qk9HSG5raVRDNUJZY2I2MURWbHJ2bHJmcEhyYjhVVGluMV9QdXh4a1N1MF9QVG5RYk0tcnVMd0FrMHFQUUYwWDVpQl9jd0FBUUxoTkdOWkwyMWM?oc=5",
+      "pub_date": 1796690378.0,
+      "article_url": "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation",
+      "image": "https://assets.aboutamazon.com/dims4/default/27d5194/2147483647/strip/true/crop/2000x1000+0+0/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fc2%2F4d%2Fc744ff54487983e86c429fe8ad45%2Famazon-delivery-robots-hero-v14-lm.jpg",
+      "description": "Small-scale test in Austin will explore how robots can support safety and the delivery experience."
+    },
+    {
+      "headline": "Amazon testing four-legged delivery robots in Austin",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tb1QzUk4zbkVhWW9EYVJ1cmloaENFa1V2dHlWczU5cTdONUl3cUlhTUpTQkJiUXFsMnk5WDZ2bVBSam90dE5fUVhLT2lzU09FUW1yTXV0cFdIN01qS3JHRTFOaGJhY2I4Q0ZfdXpRU2t6WERmSFNLZ3JB0gF_QVVfeXFMTlMzOEM1a3p1ZEhvZndwZjFDQkdYZnpSa2s3ZTFINmJHUEVYSU1Za3ZoYTJJbmhKSmFTNlhUc1ZBMGx6elItdHpMX0F3Sl83bjN3aERrZlAtMzduTl93QXNOSTRDXzFEWmcyTjhGUWM4YU1qTXZudkxfb3lLcF9DVQ?oc=5",
+      "pub_date": 1796744706.0,
+      "article_url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108566415-1796740725739-Amazon_RIVR_robot.jpg?v=1796740754&w=1920&h=1080",
+      "description": "Amazon says the robots are meant to operate alongside delivery drivers but could take on some work, like dropping off an item while a driver organizes packages."
+    },
+    {
+      "headline": "Amazon confirms it\u2019s testing rolling delivery robots that climb stairs, after sightings in Austin",
+      "source": "GeekWire",
+      "source_url": "https://www.geekwire.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQVlhUEQ2UTFOODBXZ1Jfb2F0UUJaRGRlQnF3ZkI2WkJjOF9qUTJHTE5fZEhDMjdDMTR6anBDY25fVEFxa1ZiSHJ6aUlDWGlLaDkyMFB2VGVuNThMWDYyR3JjNlZLMTFZREdDbGRMV21jblRabWxva1BjbjhJYUZlekxsQk9MelBsVm5Cc3oxNDBZNUdwaUhOTUVNTlNjQXlvOGJ1Z0ljcUhETE1PR0J5TV8xSjhhN3pJS2FTeGcyMG85R0tT?oc=5",
+      "pub_date": 1796693027.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "AMD Acquires Robotec.ai to Advance Physical AI and Robotics Simulation",
       "source": "AMD",
       "source_url": "https://newsroom.amd.com",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYk13aTU5cmxnTmxxU2c1RE92UkVxdlFYVnM4QWIyME9WdXFkR3lhZ2V6aXNJRjV2UjJlVVE3UTBmM2RJbGhxUmt0VjVUdHF2RTVNUXg2bFN3TzhLaEI0ckRYYjVFMm9nQk5kcW5NeHBtMkpJX05zSHVBRnZmektwWURNbmE2WFU?oc=5",
-      "pub_date": 1796677718.0,
+      "pub_date": 1796731120.0,
       "article_url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
       "image": "https://newsroom.amd.com/images/2026/12/eae325a0-7c6e-4501-b51f-2e038d80bd0d.jpg",
       "description": "Acquisition combines Robotec.ai\u2019s simulation technology with the AMD computing portfolio to simplify testing and help developers."
     },
     {
-      "headline": "Helpful, Honest, and Harmless Robots",
-      "source": "Anthropic Alignment Science Blog",
-      "source_url": "https://alignment.anthropic.com",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5",
-      "pub_date": 1796422166.0,
-      "article_url": "https://alignment.anthropic.com/2026/hhh-robots/",
+      "headline": "The Bristol lab building AI robots to help independent living",
+      "source": "BBC",
+      "source_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ENGVjYVEtM0tDMm5aNjdma1g3UWNCWmdham1sODhLRlgtYlVhRGpnR0poX2VxblBucDcwT0hBeFRxOG5ZR2JYZDVlc0dCeXMteFdEVVczclV0TEE?oc=5",
+      "pub_date": 1796710394.0,
+      "article_url": "https://www.bbc.com/news/articles/c6y4jgk77lvno",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/a7f2/live/66639920-f21e-11f1-805c-8fbfca3a3de6.jpg",
+      "description": "Jackie Redgate, who is testing a prototype robot to assist with walking, says the help is brilliant."
+    },
+    {
+      "headline": "Jensen Huang Says \u2018Physical AI Has Arrived.\u2019 These Are the Top 10 Robotics and Physical AI Stocks Already Making Money From It.",
+      "source": "Barchart.com",
+      "source_url": "https://www.barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNURtWEFjaUY2dF81LU9KQVpOYVdXRURZQlZpZ0FMbC13eE5DNmZiUVIwN1l3T0ZvaTVwNnV4NExNTTl5S1dUdzZmWjFfUnQtNTlleE5hM2xGdlpOeFZoVHZzbm9weV9oVTVDNmxYTXhSR21MUmsyc3BaTmg0NDV6YUNJWmxkbkpKYmI1cU1PdXAxSFh6YzlyLUlVR3RIc3FJX2kwRVhwNklQS2NsN2RfdVFhN0JwOWY2WElIT0NlS3VsemxyVVhjSjVNZzA4Zm5VU2VOTF93cTVONFlaUUNWSVlMQ09iM0Rla2ROcVc5ZkpRM0dRZlZoZVZ2bw?oc=5",
+      "pub_date": 1796575696.0,
+      "article_url": "https://www.barchart.com/story/news/9162016/jensen-huang-says-physical-ai-has-arrived-these-are-the-top-10-robotics-and-physical-ai-stocks-already-making-money-from-it",
       "image": null,
       "description": null
     },
     {
-      "headline": "A flood of Chinese humanoid robots seek jobs doing laundry, ironing, or cooking a steak",
-      "source": "EL PA\u00cdS English",
-      "source_url": "https://english.elpais.com",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaXFoWkxWbzVLWU9XUVdaZEdLMkRiWTZHellTRy1uXzlCeWxlWG1mdk1nbl91SDFYQWpGR0RhWnlaQmtpRFNjeTgtaFh4Z0xXdGdMSXJKUXI0clR2UFVQeFByVVoyQ045eUJURG9pZ3d4bDUyOFNqLUtNdHkzUC1qLS12cWlOSjhCeEFDczIybVM4d1FmOWIxREpQazZDTExkR0pLZ0xmNWFVaFZLR2hPTjdMcUtVZzREQjdqQnlNX0ptZmdVdHRaYlc4eTdnLWtvZ0piMlVR0gHqAUFVX3lxTFBqQkdyQVlXYnBQRWRGYlI2MXI1R2xrQXB5NngyZjU5NGlQMGpoVHE1eXNYYnVpSk1rbGdWTzJVdEE1LXZDNzZybU9xemtaRDl0a24xNndYaUZJTEFDc01ITVU4dllNdERjS3hveWdxVjVZa015emUtOXR4VjltODVfTTdDcXdMRnpMQjdTaWloUkk5YkhnMW96RTQ5RmlDRGhCVDB5cGpzSURYS1g0ZWp3Q3lFR0N2US1HWENXbFdTUlFWWnVOOGNOSllLX3dDZTZwU1dFWEh2WXM2TlBfbWNYb3NXcDZFaVRBUQ?oc=5",
-      "pub_date": 1796443200.0,
-      "article_url": "https://english.elpais.com/technology/2026-12-05/a-flood-of-chinese-humanoid-robots-seek-jobs-doing-laundry-ironing-or-cooking-a-steak.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/2MJLX37QJJBNLAJH564G47CCMI.jpg?auth=23a594da1fdb01594b4c4b7f455fb0e05d280e29060bc086eea6d4357ecc2080&width=1200",
-      "description": "The new generation of Asian robots \u2014 tens of thousands of which are already being manufactured \u2014 promises to handle a wide range of everyday tasks"
+      "headline": "Robots Are the Latest Casualty in the US-China AI Fight",
+      "source": "Bloomberg",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNW1FeW5CdTRWRGVZZHJHMV9sT0wwTEtReHJ6Skpob1NqQndqRGpTV0d6dkpjNURsSFAwSXkwQ3hEYW81MF9tMjdQWTEwUEdkcjViSVd6NW9UZWFtZ1hxcTNBa1FCcUg0MGFPbURhejZzdDRONWcxNkJJZVdKVmZVUEdmbW93aFJnNGYwdk9XSVk4cXdwNlc1NWdoQnpXWVFKZHo5YU95MEFMSlJFNE1mLWhxX250X05vWEE?oc=5",
+      "pub_date": 1796729281.0,
+      "article_url": "https://www.bloomberg.com/news/newsletters/2026-12-08/china-targets-us-ai-lead-with-new-humanoid-robot-export-controls",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "An American Startup Wants to Send Humanoid Robots to Gaza. Experts Are Alarmed.",
-      "source": "WIRED Middle East",
-      "source_url": "https://www.wired.me",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbXRzdG1DbW9ydkJyM2xDOG9ZWWJ3cHE3bTdDUUNSY240ckFzTlVHOVl5ZndSX1E2ZXhtbHpDQU41VnhzY2UzRm8xOE02dkt5RFFTc0x5Wnl0OFNYTDZpV1E2Y1BFWkxfV0NwaE9FY2swdXFjLXFSOEZNQXpRTGxXbjhLUmFmV1gxdjh1N1BzUFJlU0ZYYmEycl9yZ3R5Q1FmbkJ2b2pOZw?oc=5",
-      "pub_date": 1796627820.0,
-      "article_url": "https://www.wired.me/story/an-american-startup-wants-to-send-humanoid-robots-to-gaza-experts-are-alarmed",
-      "image": "https://media.wired.me/photos/6b165c86d83b3a7c66dd8ad3/191:100/w_1280,c_limit/Humanoid_Robots_updated.jpg",
-      "description": "An Eric Trump-backed startup pitched robots for Gaza. Experts question whether they\u2019d work and who would answer if they harmed civilians."
+      "headline": "China Built Its Robot Supply Chain In 20 Years. Ex-NASA Robotics Chief Says America Can Do It In 5",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbGZnM29TM1JqOGpqUFFBZjB1dGduZG8tOE95eC1ZVGRUSEtfYmM2aFZMTEFJdk9HSVp4ZlRCMmIwSWlqZ0l3bURGU0dieEdaYnBTcXdwQmZvbm1rX2N6eEsxSVdISFBkN3Bqd20ySnVoVkh5ckpHV0N1cXFtczB6aFRmczJVQU4xV0xUWGFZWndNT2wzTlJWTlpfOGtBQlNiLTRVb0M0ekRSUTFWWHkzQjExY3lwTTZ5d2ZXVGRNNkk1bDZnYlJpcjNPb3d0M1lmR0t0dUU4SVpiSWx2Q3pDN0dDdlZMUQ?oc=5",
+      "pub_date": 1796680405.0,
+      "article_url": "https://www.forbes.com/sites/johnkoetsier/2026/12/07/china-built-its-robot-supply-chain-in-20-years-ex-nasa-robotics-chief-says-america-can-do-it-in-5/",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "How California\u2019s robot-building boom depends on China for parts",
-      "source": "Los Angeles Times",
-      "source_url": "https://www.latimes.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdWlqVlY3VF9tMnlUMTg1YkZvekF4MDNkZk9NcXpJLThmM3VxM3VHTVgyMEdmWHBkamZnQ3RiMVB0c3FuRGVnMmR2S3FLTlN4eVY3dC1vLXBBSWxwWF9WSFpyUlNRalgtWXVEWVh1cl9YNDBmU2FlM0JMLVBBa0xCQnRKLXBPRUZURUotTDhpMUJOcmt4aW5MOUg1OWRwNWJudFZxcGt3?oc=5",
-      "pub_date": 1796687340.0,
-      "article_url": "https://www.latimes.com/business/story/2026-12-07/how-silicon-valley-is-tethered-to-chinas-robot-valley",
-      "image": "https://ca-times.brightspotcdn.com/dims4/default/2f83a02/2147483647/strip/true/crop/8149x4278+0+577/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fc1%2F5e%2Ff5cbdd894649b8de52c8cad31ba3%2Ff4bb415f1e8e457286a898a81950aff2.jpg",
-      "description": "As the San Francisco Bay Area races to become the country's robot hub, many startups are finding it hard to ramp up quickly without relying heavily on parts from China."
+      "headline": "Beyond humanoids: China\u2019s military robotics ambitions",
+      "source": "Breaking Defense",
+      "source_url": "https://breakingdefense.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV0hjZVNDRk1iOWd2STVHb3VJSUZSbDZZTENYcldYTTR4WlQ0RFFRLTFIcFV2dnVOa01wMmhacUhzendTa19pbWlJM0RyaVJ3c1VNZWd6TEExdzYxaF9DZmFtQTJBUG9FVjNEZjh4VUFRSHYzalJLbUdIVG9hV0V2OGhQb2R5RDBIQ2FzS0tFWWVSZw?oc=5",
+      "pub_date": 1796665097.0,
+      "article_url": "https://breakingdefense.com/2026/12/beyond-humanoids-chinas-military-robotics-ambitions/",
+      "image": null,
+      "description": null
     },
     {
       "headline": "$650 3D-printed robotic hand could change robotics",
@@ -63,48 +103,8 @@
       "article_url": "https://www.foxnews.com/tech/650-3d-printed-robotic-hand-could-change-robotics",
       "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/3d-printed-robot-hand.jpg",
       "description": "NJIT's 3D-printed PHD-Hand costs under $650, can open containers and tools and perform sign language gestures, aiming to be a Ford Model T of robot hands."
-    },
-    {
-      "headline": "$20,000 robot butler helps you with your household chores",
-      "source": "New Atlas",
-      "source_url": "https://newatlas.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQRWxMaUVyYzVqa1hIa2pQWVhOWWdtRVlpUi01cW5fNmJIY1NvQzA2UldTblU0OXhORk5mTVdfOFNaOUVVSFhVV29SeExXRFNYZld3bW9iLTZBcUc2YzVHSFVCWEd0OGZNeWdiRi1ZeUp6TjBmWWhuVi10OA?oc=5",
-      "pub_date": 1796632432.0,
-      "article_url": "https://newatlas.com/robotics/tuesday-labs-voxel-series-1-robot-butler/",
-      "image": "https://assets.newatlas.com/dims4/default/cfbd328/2147483647/strip/true/crop/2160x1134+0+153/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F22%2Ff3%2F993d00754338970baedd7f559378%2Fhero-kitchen.jpeg&na.image_optimisation=0",
-      "description": "In the future, robots will be all around us, whether we like it or not. While today\u2019s commercial robotics industry is mainly focused on building robots for industrial use, they're slowly but surely making their way into our homes, too."
-    },
-    {
-      "headline": "OpenMind Teaches Robots to Read Human Behavior",
-      "source": "EE Times",
-      "source_url": "https://www.eetimes.com",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LQ0hXazNuQlRPNzJwVDdlUGpDNVVCWWpqcEJNandtT01VUTBPNzRsTDhVZ2ZWbXkzNmRoNDZJcXljZTVRMDEzMERwcG8tdTNnQkdpN2FKb2hNRGloNk04UlhTSERRU0Yt?oc=5",
-      "pub_date": 1796425290.0,
-      "article_url": "https://www.eetimes.com/teaching-robots-to-read-the-room/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "NY appeals court overturns Medicaid denial for man\u2019s robotic arm",
-      "source": "Times Union",
-      "source_url": "https://www.timesunion.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcm9IRVhUUHBUdHVnRHQwLWgwMEo0R0g2ZU9HX0hGb3AwSHo3emNZMzFBNks2MVhBMjFtcXowcF9KWlFDdDR3aVRpSk10enFGbHRXVVExMy13UUlVWnNyYWZZTFdjNDNJVGMwYWlNVnNMc2MweDQ0a2dhNXZ1N0ItbS00Sl9EMXg5ZzhQOEhJLXU?oc=5",
-      "pub_date": 1796641413.0,
-      "article_url": "https://www.timesunion.com/news/article/appeals-court-medicaid-robotic-arm-22558779.php",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU2pHWmVMeXJfeVNrWVZweUNpUEJQNGI1ZUd3WlhOMmdZSXd4Szl4SUk3a1RpMDlYOXlYZzVzZ25wcWM1TENBaHl6Q3FZaXVIQ0FCQ0dSUjdtdWV1VU4tajhtU0EwVXpsWGVsM2lnNEJkYTNSaEIyb0J3Rkt2a0JYc1dPNzZtVnl2dFhBR0pQcmExYllSNU9lM0RwM3pCRzdMNFN3cW9qdlJ6LUVzczRyYmlRT2R2ckxjRHR5dWJ3?oc=5",
-      "pub_date": 1796482800.0,
-      "article_url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
-      "description": "The self-driving car industry is doing AI and robotics all wrong, says the cofounder of world model maker Odyssey."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-08T04:55:45.485619+00:00"
+  "fetched_at": "2026-12-08T16:16:10.680037+00:00"
 }
