@@ -189,6 +189,8 @@ See [pages/](pages/) for examples.
 
 Configure the index page in `config/index.yaml` (base URL, GitHub URL, analytics, SEO).
 
+Pages can optionally set `seo_title` and `seo_description` to override the `<title>` and meta description. Crypto and news widgets also contribute a dated "As of …" summary (e.g., current price, Fear & Greed value, top headline) shown at the top of each page and in its Markdown version. The render stage also generates `sitemap.xml`, `robots.txt`, and `llms.txt`.
+
 ## Extending PeekDeck
 
 To add custom widgets, subclass `BaseWidget` and implement `fetch_data()`, `process_data()`, and `render()` methods. See existing widgets in `src/peek_deck/widgets/` for examples.

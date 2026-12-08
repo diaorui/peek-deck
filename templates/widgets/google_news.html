@@ -163,7 +163,7 @@
 
 <div class="widget widget-google-news">
     <div class="widget-header">
-        <h3><a href="https://news.google.com/search?q={{ search_query|urlencode }}" target="_blank" style="color: inherit; text-decoration: none;">{{ title }}</a></h3>
+        <h2><a href="https://news.google.com/search?q={{ search_query|urlencode }}" target="_blank" style="color: inherit; text-decoration: none;">{{ title }}</a></h2>
         <div style="font-size: 0.75rem; color: #9ca3af;">
             "{{ search_query }}"
         </div>
@@ -213,7 +213,7 @@
                             <div class="news-meta-line">
                                 {% if article.pub_date %}
                                 <div class="news-meta-item">
-                                    <span data-timestamp="{{ article.pub_date }}"></span>
+                                    <time datetime="{{ article.pub_date|iso_datetime }}" data-timestamp="{{ article.pub_date }}">{{ article.pub_date|utc_display }}</time>
                                 </div>
                                 {% endif %}
                             </div>
@@ -241,7 +241,7 @@
 
     </div>
     <div class="widget-footer">
-        <small data-timestamp="{{ timestamp_iso }}">Updated {{ timestamp_iso }}</small>
+        <small><time datetime="{{ timestamp_iso }}" data-timestamp="{{ timestamp_iso }}">Updated {{ timestamp_iso|utc_display }}</time></small>
     </div>
 </div>
 

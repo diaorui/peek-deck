@@ -107,6 +107,13 @@ class CryptoFearGreedWidget(BaseWidget):
             timestamp_iso=timestamp_iso
         )
 
+    def get_summary_facts(self, processed_data: Dict[str, Any]) -> List[str]:
+        """Current Fear & Greed value and classification."""
+        return [
+            f"Crypto Fear & Greed Index is {processed_data['current_value']} "
+            f"({processed_data['current_classification']})"
+        ]
+
     def to_markdown(self, processed_data: Dict[str, Any]) -> str:
         """Convert Fear & Greed Index data to markdown format."""
         current_value = processed_data.get("current_value", 0)

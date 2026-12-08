@@ -3,30 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ project_name }} - Dashboard Index</title>
+    <title>{{ title }}</title>
 
     <!-- SEO Meta Tags -->
     <meta name="description" content="{{ index_description }}">
     <meta name="author" content="{{ project_name }}">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#627eea">
-    {% if base_url %}<link rel="canonical" href="{{ base_url }}/index.html">{% endif %}
+    {% if base_url %}<link rel="canonical" href="{{ base_url }}/">{% endif %}
 
     <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="{{ project_name }} - Dashboard Index">
+    <meta property="og:title" content="{{ title }}">
     <meta property="og:description" content="{{ index_description }}">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="{{ project_name }}">
-    {% if base_url %}<meta property="og:url" content="{{ base_url }}/index.html">{% endif %}
+    {% if base_url %}<meta property="og:url" content="{{ base_url }}/">{% endif %}
     {% if base_url %}<meta property="og:image" content="{{ base_url }}/og-image.png">{% endif %}
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="{{ project_name }} - Dashboard Index">
+    <meta name="twitter:title" content="{{ title }}">
     <meta name="twitter:description" content="{{ index_description }}">
-    {% if base_url %}<meta name="twitter:url" content="{{ base_url }}/index.html">{% endif %}
+    {% if base_url %}<meta name="twitter:url" content="{{ base_url }}/">{% endif %}
     {% if base_url %}<meta name="twitter:image" content="{{ base_url }}/og-image.png">{% endif %}
 
     <!-- Favicons -->
@@ -35,22 +35,10 @@
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 
-    {% if base_url %}
+    {% if structured_data %}
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "{{ project_name }}",
-      "description": "{{ index_description }}",
-      "url": "{{ base_url }}",
-      "author": {
-        "@type": "Organization",
-        "name": "{{ project_name }}",
-        "url": "{{ base_url }}"
-      },
-      "dateModified": "{{ generated_at }}"
-    }
+    {{ structured_data|tojson(indent=2) }}
     </script>
     {% endif %}
 

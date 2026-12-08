@@ -6,6 +6,7 @@ from typing import Any, Dict, List
 
 from ..core.base_widget import BaseWidget
 from ..core.url_fetch_manager import get_url_fetch_manager
+from ..core.utils import utc_display
 
 
 class CryptoPriceChartWidget(BaseWidget):
@@ -163,7 +164,7 @@ class CryptoPriceChartWidget(BaseWidget):
                 <canvas id="{chart_id}"></canvas>
             </div>
             <div class="widget-footer">
-                <small data-timestamp="{fetched_at}">Updated {fetched_at}</small>
+                <small><time datetime="{fetched_at}" data-timestamp="{fetched_at}">Updated {utc_display(fetched_at)}</time></small>
             </div>
         </div>"""
             tab_contents.append(tab_content)
@@ -296,6 +297,18 @@ class CryptoPriceChartWidget(BaseWidget):
             tab_contents=tab_contents,
             chart_scripts=chart_scripts
         )
+
+    def get_summary_facts(self, processed_data: Dict[str, Any]) -> list[str]:
+        """Price change over each configured timeframe."""
+        changes = []
+        for tab in processed_data.get("tabs", []):
+            candles = tab.get("candles", [])
+            if len(candles) >= 2:
+                first_close = candles[0]["close"]
+                change = (candles[-1]["close"] - first_close) / first_close * 100
+                sign = "+" if change >= 0 else ""
+                changes.append(f"{sign}{change:.1f}% ({tab.get('label', tab.get('interval', ''))})")
+        return [f"Price change: {', '.join(changes)}"] if changes else []
 
     def to_markdown(self, processed_data: Dict[str, Any]) -> str:
         """Convert crypto price chart data to markdown format."""

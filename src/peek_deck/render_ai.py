@@ -11,6 +11,8 @@ from .core.loader import (
     load_page_config,
     create_widget_instance
 )
+from .core.seo import build_page_summary, page_base_description
+from .render import index_description
 from peek_deck import PROJECT_NAME, PROJECT_TAGLINE
 
 
@@ -31,6 +33,7 @@ def render_ai_all():
     index_config_file = project_root / "config" / "index.yaml"
     index_config = None
     base_url = None
+    github_url = None
 
     if index_config_file.exists():
         try:
@@ -38,6 +41,7 @@ def render_ai_all():
                 index_config = yaml.safe_load(f)
                 if index_config:
                     base_url = index_config.get('base_url')
+                    github_url = index_config.get('github_url')
         except Exception as e:
             print(f"⚠️  Failed to load config/index.yaml: {e}")
 
@@ -55,6 +59,8 @@ def render_ai_all():
 
     print(f"📄 Found {len(page_files)} page(s)\n")
 
+    enabled_pages = []
+
     for page_file in page_files:
         # Load page config
         try:
@@ -67,12 +73,14 @@ def render_ai_all():
         if not page_config.enabled:
             continue
 
+        enabled_pages.append(page_config)
         print(f"📝 Rendering AI markdown: {page_config.id} ({page_config.name}) [{page_config.category}]")
 
         # Collect widget markdown and metadata
         widgets_markdown = []
         widget_types = []
         data_types = set()
+        widget_results = []
 
         for widget_config in page_config.widgets:
             widget_type = widget_config.type
@@ -114,6 +122,7 @@ def render_ai_all():
             try:
                 widget_markdown = widget.to_markdown(processed_data)
                 widgets_markdown.append(widget_markdown)
+                widget_results.append((widget, processed_data))
 
                 # Extract the actual header from widget markdown for TOC
                 # Look for first ## header
@@ -150,7 +159,8 @@ def render_ai_all():
                 widgets_markdown=widgets_markdown,
                 widget_types=widget_types,
                 data_types=list(data_types),
-                base_url=base_url
+                base_url=base_url,
+                summary=build_page_summary(widget_results)
             )
 
             # Save page markdown to flat structure: docs/{page_id}.md
@@ -164,6 +174,14 @@ def render_ai_all():
         except Exception as e:
             print(f"    ❌ Failed to render markdown page: {e}")
             failed_pages += 1
+
+    # Generate llms.txt
+    print("\n🤖 Generating llms.txt...")
+    try:
+        generate_llms_txt(enabled_pages, docs_dir, index_config, base_url, github_url)
+        print("    ✅ llms.txt generated")
+    except Exception as e:
+        print(f"    ❌ Failed to generate llms.txt: {e}")
 
     # Print summary
     print(f"\n{'='*60}")
@@ -179,7 +197,8 @@ def generate_page_markdown(
     widgets_markdown: list,
     widget_types: list,
     data_types: list,
-    base_url: str = None
+    base_url: str = None,
+    summary: dict = None
 ) -> str:
     """Generate comprehensive Markdown for a single page.
 
@@ -189,6 +208,7 @@ def generate_page_markdown(
         widget_types: List of widget type names
         data_types: List of data type categories
         base_url: Base URL for the site
+        summary: Page summary from build_page_summary() (optional)
 
     Returns:
         Complete markdown string for the page
@@ -223,8 +243,13 @@ def generate_page_markdown(
     # Add page header
     md_parts.append(f"# {page_config.name} Dashboard")
     md_parts.append("")
-    md_parts.append(page_config.description)
+    md_parts.append(page_config.description or "")
     md_parts.append("")
+
+    if summary:
+        as_of = f" (as of {summary['as_of_display']})" if summary.get("as_of_display") else ""
+        md_parts.append(f"**Summary{as_of}:** {summary['text']}")
+        md_parts.append("")
 
     # Add metadata (with double-space line breaks)
     updated_time = datetime.now(timezone.utc).strftime("%B %d, %Y at %H:%M UTC")
@@ -274,3 +299,44 @@ def generate_page_markdown(
 
 if __name__ == "__main__":
     render_ai_all()
+
+
+def generate_llms_txt(pages: list, docs_dir: Path, index_config: dict, base_url: str = None, github_url: str = None):
+    """Generate llms.txt (https://llmstxt.org) listing every dashboard's Markdown version."""
+    from collections import defaultdict
+
+    def link(path: str) -> str:
+        return f"{base_url}/{path}" if base_url else path
+
+    pages_by_category = defaultdict(list)
+    for page_config in pages:
+        pages_by_category[page_config.category].append(page_config)
+
+    lines = [f"# {PROJECT_NAME}", ""]
+    lines.append(f"> {index_description(index_config, pages)}")
+    lines.append("")
+    lines.append(
+        f"{PROJECT_NAME} publishes live, automatically updated dashboards. "
+        "Each dashboard is available as HTML and as Markdown (linked below). "
+        "The Markdown versions contain the full data without truncation, "
+        "start with a dated summary of key figures, and are the best source for AI agents."
+    )
+    lines.append("")
+
+    for category in sorted(pages_by_category):
+        lines.append(f"## {category.title()} dashboards")
+        lines.append("")
+        for page_config in sorted(pages_by_category[category], key=lambda p: p.name):
+            description = page_base_description(page_config)
+            suffix = f": {description}" if description else ""
+            lines.append(f"- [{page_config.name}]({link(page_config.id + '.md')}){suffix}")
+        lines.append("")
+
+    if github_url:
+        lines.append("## Optional")
+        lines.append("")
+        lines.append(f"- [Source code]({github_url}): Open-source generator for these dashboards (Python, YAML-configured widgets)")
+        lines.append("")
+
+    with open(docs_dir / "llms.txt", 'w') as f:
+        f.write('\n'.join(lines))

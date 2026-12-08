@@ -3,6 +3,8 @@ category: tech
 id: ai
 name: Artificial Intelligence
 description: AI news, discussions, and developments
+seo_title: "Latest AI News Today: Trending Models, Papers & Repos | PeekDeck"
+seo_description: "Today's AI news, Reddit and Hacker News discussions, YouTube videos, trending Hugging Face models and papers, and new GitHub repos."
 icon: "✨"
 enabled: true
 

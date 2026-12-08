@@ -3,6 +3,8 @@ category: crypto
 id: bitcoin
 name: Bitcoin
 description: Live Bitcoin monitoring dashboard
+seo_title: "Bitcoin Price Today: Live Chart, Fear & Greed & News | PeekDeck"
+seo_description: "Live Bitcoin (BTC) price, charts, market cap, and Fear & Greed Index, plus the latest Bitcoin news and Reddit, Hacker News, and YouTube discussions."
 icon: "₿"
 enabled: true
 

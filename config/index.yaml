@@ -13,6 +13,7 @@ google_analytics_id: "G-117VEW1TRM"
 # Optional: Custom SEO metadata for index page
 # If not provided, will auto-generate from pages
 seo:
+  title: "PeekDeck: Live Crypto, AI & Robotics Dashboards"  # Optional, defaults to "PeekDeck - Dashboard Index"
   description: "A glance is all you need - Live monitoring dashboards for cryptocurrency, AI, and more"
   # keywords: ["dashboard", "monitoring", "crypto", "AI"]  # Optional
 

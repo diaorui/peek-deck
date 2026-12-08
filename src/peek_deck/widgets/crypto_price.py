@@ -83,6 +83,12 @@ class CryptoPriceWidget(BaseWidget):
             timestamp_iso=processed_data['fetched_at']
         )
 
+    def get_summary_facts(self, processed_data: Dict[str, Any]) -> list[str]:
+        """Current price as a quotable fact."""
+        base_currency = processed_data["symbol"][:3]
+        display_name = {"BTC": "Bitcoin", "ETH": "Ethereum", "SOL": "Solana"}.get(base_currency, base_currency)
+        return [f"{display_name} price is ${processed_data['price']:,.2f}"]
+
     def to_markdown(self, processed_data: Dict[str, Any]) -> str:
         """Convert crypto price data to markdown format."""
         symbol = processed_data.get("symbol", "")

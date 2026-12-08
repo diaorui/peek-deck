@@ -10,6 +10,39 @@ from curl_cffi import requests
 from bs4 import BeautifulSoup
 
 
+def parse_timestamp(value) -> Optional[datetime]:
+    """Parse an ISO string or Unix timestamp (seconds) into an aware UTC datetime.
+
+    Mirrors the client-side formatTimeAgo() parsing rules. Returns None if unparseable.
+    """
+    if value is None or value == "":
+        return None
+    try:
+        if isinstance(value, datetime):
+            dt = value
+        elif isinstance(value, str) and '-' in value:
+            dt = datetime.fromisoformat(value.replace('Z', '+00:00'))
+        else:
+            dt = datetime.fromtimestamp(float(value), tz=timezone.utc)
+    except (ValueError, TypeError, OverflowError, OSError):
+        return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt.astimezone(timezone.utc)
+
+
+def iso_datetime(value) -> str:
+    """Format a timestamp as ISO 8601 (for <time datetime="...">). Empty string if unparseable."""
+    dt = parse_timestamp(value)
+    return dt.isoformat(timespec='seconds') if dt else ""
+
+
+def utc_display(value) -> str:
+    """Format a timestamp as human-readable UTC (e.g., "Dec 08, 2026 16:15 UTC")."""
+    dt = parse_timestamp(value)
+    return dt.strftime("%b %d, %Y %H:%M UTC") if dt else ""
+
+
 def format_time_ago(timestamp_str: str) -> str:
     """Convert ISO timestamp to relative time string.
 

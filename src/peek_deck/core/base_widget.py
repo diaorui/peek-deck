@@ -3,8 +3,10 @@
 from abc import ABC, abstractmethod
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Any, Dict, Optional
+from typing import Any, Dict, List, Optional
 from jinja2 import Environment, FileSystemLoader
+
+from .utils import iso_datetime, utc_display
 
 
 @dataclass
@@ -46,6 +48,8 @@ class BaseWidget(ABC):
         project_root = Path.cwd()
         templates_dir = project_root / "templates"
         self._jinja_env = Environment(loader=FileSystemLoader(templates_dir))
+        self._jinja_env.filters['iso_datetime'] = iso_datetime
+        self._jinja_env.filters['utc_display'] = utc_display
 
     @abstractmethod
     def fetch_data(self) -> Dict[str, Any]:
@@ -117,6 +121,14 @@ class BaseWidget(ABC):
         """
         template = self._jinja_env.get_template(template_name)
         return template.render(**context)
+
+    def get_summary_facts(self, processed_data: Dict[str, Any]) -> List[str]:
+        """Return short, quotable facts for the page summary (SEO/AEO).
+
+        Each fact should be a standalone sentence fragment without a trailing period,
+        e.g. "Bitcoin price is $46,591.19". Default: no facts.
+        """
+        return []
 
     def to_markdown(self, processed_data: Dict[str, Any]) -> str:
         """Convert processed data to markdown format for AI consumption.

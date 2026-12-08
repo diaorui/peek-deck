@@ -3,6 +3,8 @@ category: crypto
 id: ethereum
 name: Ethereum
 description: Live Ethereum monitoring dashboard
+seo_title: "Ethereum Price Today: Live ETH Chart, Market Cap & News | PeekDeck"
+seo_description: "Live Ethereum (ETH) price, charts, and market cap, plus the latest Ethereum news, Reddit discussions, and YouTube videos."
 icon: "Ξ"
 enabled: true
 

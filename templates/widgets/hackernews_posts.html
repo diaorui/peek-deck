@@ -174,7 +174,7 @@
 
 <div class="widget widget-hackernews-posts">
     <div class="widget-header">
-        <h3><a href="https://hn.algolia.com/?q={{ query|urlencode }}" target="_blank" style="color: inherit; text-decoration: none;">Hacker News</a></h3>
+        <h2><a href="https://hn.algolia.com/?q={{ query|urlencode }}" target="_blank" style="color: inherit; text-decoration: none;">Hacker News</a></h2>
         <div style="font-size: 0.75rem; color: #9ca3af;">
             "{{ query }}"
             {% if sort_by == 'date' %}
@@ -229,7 +229,7 @@
                             </div>
                             <div class="post-meta-line">
                                 <div class="post-meta-item">
-                                    <span class="post-age" data-timestamp="{{ post.created_at }}"></span>
+                                    <time class="post-age" datetime="{{ post.created_at|iso_datetime }}" data-timestamp="{{ post.created_at }}">{{ post.created_at|utc_display }}</time>
                                 </div>
                                 <!-- External article source (on same line as time) -->
                                 {% if post.url != post.hn_url %}
@@ -274,7 +274,7 @@
 
     </div>
     <div class="widget-footer">
-        <small data-timestamp="{{ timestamp_iso }}">Updated {{ timestamp_iso }}</small>
+        <small><time datetime="{{ timestamp_iso }}" data-timestamp="{{ timestamp_iso }}">Updated {{ timestamp_iso|utc_display }}</time></small>
     </div>
 </div>
 

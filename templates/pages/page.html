@@ -3,18 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ page.name }} - {{ project_name }}</title>
+    <title>{{ title }}</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="{{ page.description }}">
+    <meta name="description" content="{{ meta_description }}">
     <meta name="author" content="{{ project_name }}">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="{{ theme.primary_color }}">
     {% if base_url %}<link rel="canonical" href="{{ base_url }}/{{ page.id }}.html">{% endif %}
 
+    <!-- AI-friendly Markdown version of this page -->
+    <link rel="alternate" type="text/markdown" href="{% if base_url %}{{ base_url }}/{% endif %}{{ page.id }}.md" title="{{ page.name }} (Markdown)">
+
     <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="{{ page.name }} - {{ project_name }}">
-    <meta property="og:description" content="{{ page.description }}">
+    <meta property="og:title" content="{{ title }}">
+    <meta property="og:description" content="{{ meta_description }}">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="{{ project_name }}">
     {% if base_url %}<meta property="og:url" content="{{ base_url }}/{{ page.id }}.html">{% endif %}
@@ -24,8 +27,8 @@
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="{{ page.name }} - {{ project_name }}">
-    <meta name="twitter:description" content="{{ page.description }}">
+    <meta name="twitter:title" content="{{ title }}">
+    <meta name="twitter:description" content="{{ meta_description }}">
     {% if base_url %}<meta name="twitter:url" content="{{ base_url }}/{{ page.id }}.html">{% endif %}
     {% if base_url %}<meta name="twitter:image" content="{{ base_url }}/og-image.png">{% endif %}
 
@@ -35,49 +38,10 @@
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 
-    {% if base_url %}
+    {% if structured_data %}
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "WebApplication",
-          "name": "{{ page.name }} Dashboard",
-          "applicationCategory": "BusinessApplication",
-          "description": "{{ page.description }}",
-          "url": "{{ base_url }}/{{ page.id }}.html",
-          "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "USD"
-          },
-          "author": {
-            "@type": "Organization",
-            "name": "{{ project_name }}",
-            "url": "{{ base_url }}"
-          },
-          "dateModified": "{{ generated_at }}"
-        },
-        {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "{{ base_url }}/index.html"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "{{ page.name }}",
-              "item": "{{ base_url }}/{{ page.id }}.html"
-            }
-          ]
-        }
-      ]
-    }
+    {{ structured_data|tojson(indent=2) }}
     </script>
     {% endif %}
 
@@ -189,6 +153,53 @@
             font-size: 1.1rem;
         }
 
+        .page-header .page-summary {
+            margin-top: 12px;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .page-summary strong {
+            color: var(--text-color);
+            font-weight: 500;
+        }
+
+        .related-pages {
+            max-width: 1400px;
+            margin: 40px auto 0;
+        }
+
+        .related-pages h2 {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            margin-bottom: 12px;
+        }
+
+        .related-pages ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .related-pages a {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 12px;
+            border-radius: 6px;
+            background: var(--card-background);
+            color: var(--text-color);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: all 0.2s ease;
+        }
+
+        .related-pages a:hover {
+            color: var(--primary-color);
+        }
+
         footer {
             max-width: 1400px;
             margin: 40px auto 20px;
@@ -234,7 +245,7 @@
             gap: 6px;
         }
 
-        .widget-header h3 {
+        .widget-header h2 {
             font-size: 1.2rem;
             color: var(--primary-color);
             margin: 0;
@@ -410,6 +421,9 @@
         {% if page.description %}
         <p>{{ page.description }}</p>
         {% endif %}
+        {% if summary %}
+        <p class="page-summary">{% if summary.as_of_iso %}<strong>As of <time datetime="{{ summary.as_of_iso }}">{{ summary.as_of_display }}</time>:</strong> {% endif %}{{ summary.text }}</p>
+        {% endif %}
     </header>
 
     <main class="widgets-grid">
@@ -417,6 +431,17 @@
         {{ widget_html|safe }}
         {% endfor %}
     </main>
+
+    {% if related_pages %}
+    <nav class="related-pages" aria-label="More dashboards">
+        <h2>More dashboards</h2>
+        <ul>
+            {% for related in related_pages %}
+            <li><a href="{{ related.id }}.html">{% if related.icon %}<span>{{ related.icon }}</span>{% endif %}{{ related.name }}</a></li>
+            {% endfor %}
+        </ul>
+    </nav>
+    {% endif %}
 
     {% if github_url %}
     <footer>

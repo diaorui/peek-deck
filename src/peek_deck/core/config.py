@@ -23,6 +23,8 @@ class PageConfig(BaseModel):
     id: str = Field(pattern=r'^[a-z0-9-]+$')
     name: str
     description: Optional[str] = None
+    seo_title: Optional[str] = None  # <title>; defaults to "{name} - {project}"
+    seo_description: Optional[str] = None  # Meta description base; defaults to description
     icon: Optional[str] = None
     enabled: bool = True
     theme: Optional[Dict[str, str]] = None  # Optional page-specific theme

@@ -192,6 +192,15 @@ class GoogleNewsWidget(BaseWidget):
             timestamp_iso=timestamp_iso
         )
 
+    def get_summary_facts(self, processed_data: Dict[str, Any]) -> List[str]:
+        """Top news headline with its source."""
+        articles = processed_data.get("articles") or []
+        if not articles or not articles[0].get("headline"):
+            return []
+        top = articles[0]
+        source = f" ({top['source']})" if top.get("source") else ""
+        return [f"Top headline: \"{top['headline']}\"{source}"]
+
     def to_markdown(self, processed_data: Dict[str, Any]) -> str:
         """Convert Google News data to markdown format."""
         title = processed_data.get("title", "Google News")

@@ -183,7 +183,7 @@
 
 <div class="widget widget-reddit-posts">
     <div class="widget-header">
-        <h3><a href="https://www.reddit.com/r/{{ subreddit }}/rising" target="_blank" style="color: inherit; text-decoration: none;">Reddit Discussions</a></h3>
+        <h2><a href="https://www.reddit.com/r/{{ subreddit }}/rising" target="_blank" style="color: inherit; text-decoration: none;">Reddit Discussions</a></h2>
         <div style="font-size: 0.75rem; color: #9ca3af;">
             r/{{ subreddit }} · Rising
         </div>
@@ -223,7 +223,7 @@
                             <div class="post-meta-line">
                                 {% if post.published %}
                                 <div class="post-meta-item">
-                                    <span data-timestamp="{{ post.published }}"></span>
+                                    <time datetime="{{ post.published|iso_datetime }}" data-timestamp="{{ post.published }}">{{ post.published|utc_display }}</time>
                                 </div>
                                 {% endif %}
                                 <!-- External article source (on same line as time) -->
@@ -276,7 +276,7 @@
 
     </div>
     <div class="widget-footer">
-        <small data-timestamp="{{ timestamp_iso }}">Updated {{ timestamp_iso }}</small>
+        <small><time datetime="{{ timestamp_iso }}" data-timestamp="{{ timestamp_iso }}">Updated {{ timestamp_iso|utc_display }}</time></small>
     </div>
 </div>
 

@@ -121,6 +121,19 @@ class CryptoMarketStatsWidget(BaseWidget):
             timestamp_iso=timestamp_iso
         )
 
+    def get_summary_facts(self, processed_data: Dict[str, Any]) -> list[str]:
+        """Market cap, rank, and distance from all-time high."""
+        facts = []
+        market_cap = processed_data.get("market_cap")
+        if market_cap:
+            rank = processed_data.get("market_cap_rank")
+            rank_text = f" (rank #{rank})" if rank else ""
+            facts.append(f"Market cap is {format_large_number(market_cap)}{rank_text}")
+        ath = processed_data.get("ath") or {}
+        if ath.get("price"):
+            facts.append(f"All-time high is ${ath['price']:,.2f} ({ath.get('change_percent', 0):+.1f}% from current price)")
+        return facts
+
     def to_markdown(self, processed_data: Dict[str, Any]) -> str:
         """Convert crypto market stats data to markdown format."""
         name = processed_data.get("name", "")

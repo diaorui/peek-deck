@@ -11,6 +11,13 @@ from .core.loader import (
     load_page_config,
     create_widget_instance
 )
+from .core.seo import (
+    build_page_summary,
+    build_meta_description,
+    page_title,
+    organization_schema,
+    website_schema,
+)
 # Import project name from central config
 from peek_deck import PROJECT_NAME, PROJECT_TAGLINE
 
@@ -69,22 +76,24 @@ def render_all():
 
     print(f"📄 Found {len(page_files)} page(s)\n")
 
+    generated_at = datetime.now(timezone.utc).isoformat(timespec='seconds')
+
+    # Load all page configs up front (needed for cross-page links)
+    page_configs = []
     for page_file in page_files:
-        # Load page config
         try:
-            page_config = load_page_config(page_file)
+            page_configs.append(load_page_config(page_file))
         except Exception as e:
             print(f"❌ Failed to load {page_file.name}: {e}")
             failed_pages += 1
-            continue
+    enabled_pages = sorted((p for p in page_configs if p.enabled), key=lambda p: (p.category, p.name))
 
-        if not page_config.enabled:
-            continue
-
+    for page_config in enabled_pages:
         print(f"📄 Rendering: {page_config.id} ({page_config.name}) [{page_config.category}]")
 
         # Render each widget
         widget_htmls = []
+        widget_results = []
         for widget_config in page_config.widgets:
             widget_type = widget_config.type
 
@@ -125,12 +134,49 @@ def render_all():
             try:
                 widget_html = widget.render(processed_data)
                 widget_htmls.append(widget_html)
+                widget_results.append((widget, processed_data))
             except Exception as e:
                 print(f"    ❌ Failed to render {widget_type}: {e}")
                 continue
 
         # Render page
         try:
+            summary = build_page_summary(widget_results)
+            meta_description = build_meta_description(page_config, summary)
+            title = page_title(page_config, PROJECT_NAME)
+            related_pages = [p for p in enabled_pages if p.id != page_config.id]
+
+            structured_data = None
+            if base_url:
+                page_url = f"{base_url}/{page_config.id}.html"
+                structured_data = {
+                    "@context": "https://schema.org",
+                    "@graph": [
+                        organization_schema(PROJECT_NAME, base_url, github_url),
+                        website_schema(PROJECT_NAME, base_url, index_description(index_config, enabled_pages)),
+                        {
+                            "@type": "WebPage",
+                            "@id": page_url,
+                            "url": page_url,
+                            "name": title,
+                            "description": meta_description,
+                            "inLanguage": "en",
+                            "dateModified": (summary or {}).get("as_of_iso") or generated_at,
+                            "isPartOf": {"@id": f"{base_url}/#website"},
+                            "publisher": {"@id": f"{base_url}/#organization"},
+                            "breadcrumb": {"@id": f"{page_url}#breadcrumb"},
+                        },
+                        {
+                            "@type": "BreadcrumbList",
+                            "@id": f"{page_url}#breadcrumb",
+                            "itemListElement": [
+                                {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{base_url}/"},
+                                {"@type": "ListItem", "position": 2, "name": page_config.name, "item": page_url},
+                            ],
+                        },
+                    ],
+                }
+
             template = env.get_template("pages/page.html")
             # Use page's theme if defined, otherwise use default theme
             page_theme = page_config.theme if page_config.theme else {}
@@ -138,12 +184,17 @@ def render_all():
                 page=page_config,
                 theme=page_theme,
                 widgets=widget_htmls,
-                generated_at=datetime.now(timezone.utc).isoformat(),
+                generated_at=generated_at,
                 project_name=PROJECT_NAME,
                 project_tagline=PROJECT_TAGLINE,
                 base_url=base_url,
                 github_url=github_url,
-                google_analytics_id=google_analytics_id
+                google_analytics_id=google_analytics_id,
+                title=title,
+                meta_description=meta_description,
+                summary=summary,
+                related_pages=related_pages,
+                structured_data=structured_data
             )
 
             # Save page HTML to flat structure: docs/{page_id}.html
@@ -161,7 +212,7 @@ def render_all():
     # Generate index.html
     print("\n📑 Generating index.html...")
     try:
-        generate_index(page_files, docs_dir, templates_dir, index_config)
+        generate_index(enabled_pages, docs_dir, templates_dir, index_config, generated_at)
         print("    ✅ Index generated")
     except Exception as e:
         print(f"    ❌ Failed to generate index: {e}")
@@ -170,17 +221,7 @@ def render_all():
     if base_url:
         print("\n🗺️  Generating sitemap.xml and robots.txt...")
         try:
-            # Get all enabled pages
-            enabled_pages = []
-            for page_file in page_files:
-                try:
-                    page_config = load_page_config(page_file)
-                    if page_config.enabled:
-                        enabled_pages.append(page_config)
-                except Exception:
-                    continue
-
-            generate_sitemap(enabled_pages, base_url, docs_dir)
+            generate_sitemap(enabled_pages, base_url, docs_dir, generated_at)
             generate_robots_txt(base_url, docs_dir)
             print("    ✅ sitemap.xml and robots.txt generated")
         except Exception as e:
@@ -197,48 +238,81 @@ def render_all():
     print(f"{'='*60}\n")
 
 
-def generate_index(page_files: list, docs_dir: Path, templates_dir: Path, index_config: dict = None):
-    """Generate index.html that lists all pages grouped by category."""
+def index_description(index_config: dict, pages: list) -> str:
+    """Index/site description from config/index.yaml seo.description, or auto-generated from pages."""
+    if index_config and index_config.get('seo') and index_config['seo'].get('description'):
+        return index_config['seo']['description']
+
+    page_names = [p.name for p in pages[:5]]  # First 5 pages
+    if not page_names:
+        return PROJECT_TAGLINE
+    description = f"{PROJECT_TAGLINE} - Monitoring dashboards for {', '.join(page_names)}"
+    if len(pages) > 5:
+        description += ", and more"
+    return description
+
+
+def generate_index(pages: list, docs_dir: Path, templates_dir: Path, index_config: dict = None, generated_at: str = None):
+    """Generate index.html that lists all enabled pages grouped by category."""
     from collections import defaultdict
 
-    # Load all page configs and group by category
+    generated_at = generated_at or datetime.now(timezone.utc).isoformat(timespec='seconds')
+
+    # Group by category, sorted by name within each category
     pages_by_category = defaultdict(list)
-
-    for page_file in page_files:
-        try:
-            page_config = load_page_config(page_file)
-            if page_config.enabled:
-                pages_by_category[page_config.category].append(page_config)
-        except Exception as e:
-            print(f"    ⚠️  Skipping {page_file.name} in index: {e}")
-            continue
-
-    # Sort pages within each category by name
+    for page_config in pages:
+        pages_by_category[page_config.category].append(page_config)
     for category in pages_by_category:
         pages_by_category[category].sort(key=lambda p: p.name)
+    categories = sorted(pages_by_category.keys())
 
-    # Extract base_url, github_url, google_analytics_id, and description from config
+    # Extract base_url, github_url, google_analytics_id, and SEO from config
     base_url = None
     github_url = None
     google_analytics_id = None
-    index_description = None
+    seo_title = None
     if index_config:
         base_url = index_config.get('base_url')
         github_url = index_config.get('github_url')
         google_analytics_id = index_config.get('google_analytics_id')
-        if 'seo' in index_config:
-            index_description = index_config['seo'].get('description')
+        seo_title = (index_config.get('seo') or {}).get('title')
 
-    # Fallback: auto-generate description from pages
-    if not index_description:
-        all_pages = [p for pages in pages_by_category.values() for p in pages]
-        page_names = [p.name for p in all_pages[:5]]  # First 5 pages
-        if page_names:
-            index_description = f"{PROJECT_TAGLINE} - Monitoring dashboards for {', '.join(page_names)}"
-            if len(all_pages) > 5:
-                index_description += ", and more"
-        else:
-            index_description = PROJECT_TAGLINE
+    description = index_description(index_config, pages)
+    title = seo_title or f"{PROJECT_NAME} - Dashboard Index"
+
+    structured_data = None
+    if base_url:
+        ordered_pages = [p for c in categories for p in pages_by_category[c]]
+        structured_data = {
+            "@context": "https://schema.org",
+            "@graph": [
+                organization_schema(PROJECT_NAME, base_url, github_url),
+                website_schema(PROJECT_NAME, base_url, description),
+                {
+                    "@type": "CollectionPage",
+                    "@id": f"{base_url}/",
+                    "url": f"{base_url}/",
+                    "name": title,
+                    "description": description,
+                    "inLanguage": "en",
+                    "dateModified": generated_at,
+                    "isPartOf": {"@id": f"{base_url}/#website"},
+                    "publisher": {"@id": f"{base_url}/#organization"},
+                    "mainEntity": {
+                        "@type": "ItemList",
+                        "itemListElement": [
+                            {
+                                "@type": "ListItem",
+                                "position": i,
+                                "name": p.name,
+                                "url": f"{base_url}/{p.id}.html",
+                            }
+                            for i, p in enumerate(ordered_pages, 1)
+                        ],
+                    },
+                },
+            ],
+        }
 
     # Set up Jinja2 environment
     env = Environment(loader=FileSystemLoader(templates_dir))
@@ -247,14 +321,16 @@ def generate_index(page_files: list, docs_dir: Path, templates_dir: Path, index_
     # Render index
     index_html = template.render(
         pages_by_category=dict(pages_by_category),
-        categories=sorted(pages_by_category.keys()),
-        generated_at=datetime.now(timezone.utc).isoformat(),
+        categories=categories,
+        generated_at=generated_at,
         project_name=PROJECT_NAME,
         project_tagline=PROJECT_TAGLINE,
-        index_description=index_description,
+        index_description=description,
+        title=title,
         base_url=base_url,
         github_url=github_url,
-        google_analytics_id=google_analytics_id
+        google_analytics_id=google_analytics_id,
+        structured_data=structured_data
     )
 
     # Save index.html
@@ -263,34 +339,24 @@ def generate_index(page_files: list, docs_dir: Path, templates_dir: Path, index_
         f.write(index_html)
 
 
-def generate_sitemap(pages: list, base_url: str, docs_dir: Path):
+def generate_sitemap(pages: list, base_url: str, docs_dir: Path, generated_at: str = None):
     """Generate sitemap.xml for search engines."""
+    lastmod = generated_at or datetime.now(timezone.utc).isoformat(timespec='seconds')
+
+    urls = [(f"{base_url}/", "1.0")]
+    urls += [(f"{base_url}/{page.id}.html", "0.8") for page in pages]
+    # Markdown (AI-friendly) versions
+    urls += [(f"{base_url}/{page.id}.md", "0.7") for page in pages]
+
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>']
     sitemap.append('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">')
-
-    # Add index page
-    sitemap.append('  <url>')
-    sitemap.append(f'    <loc>{base_url}/index.html</loc>')
-    sitemap.append('    <priority>1.0</priority>')
-    sitemap.append('    <changefreq>hourly</changefreq>')
-    sitemap.append('  </url>')
-
-    # Add all pages (HTML)
-    for page in pages:
+    for loc, priority in urls:
         sitemap.append('  <url>')
-        sitemap.append(f'    <loc>{base_url}/{page.id}.html</loc>')
-        sitemap.append('    <priority>0.8</priority>')
+        sitemap.append(f'    <loc>{loc}</loc>')
+        sitemap.append(f'    <lastmod>{lastmod}</lastmod>')
+        sitemap.append(f'    <priority>{priority}</priority>')
         sitemap.append('    <changefreq>hourly</changefreq>')
         sitemap.append('  </url>')
-
-    # Add all pages (Markdown - AI-friendly versions)
-    for page in pages:
-        sitemap.append('  <url>')
-        sitemap.append(f'    <loc>{base_url}/{page.id}.md</loc>')
-        sitemap.append('    <priority>0.7</priority>')
-        sitemap.append('    <changefreq>hourly</changefreq>')
-        sitemap.append('  </url>')
-
     sitemap.append('</urlset>')
 
     # Save sitemap.xml

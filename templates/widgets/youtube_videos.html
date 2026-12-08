@@ -170,7 +170,7 @@
 
 <div class="widget widget-youtube-videos">
     <div class="widget-header">
-        <h3><a href="https://www.youtube.com/results?search_query={{ query|urlencode }}" target="_blank" style="color: inherit; text-decoration: none;">{{ title }}</a></h3>
+        <h2><a href="https://www.youtube.com/results?search_query={{ query|urlencode }}" target="_blank" style="color: inherit; text-decoration: none;">{{ title }}</a></h2>
         <div style="font-size: 0.75rem; color: #9ca3af;">
             "{{ query }}"{% if order != "relevance" %} • sorted by {{ order }}{% endif %}
         </div>
@@ -243,7 +243,7 @@
                             <div class="video-meta-line">
                                 {% if video.published_at %}
                                 <div class="video-meta-item">
-                                    <span data-timestamp="{{ video.published_at }}"></span>
+                                    <time datetime="{{ video.published_at|iso_datetime }}" data-timestamp="{{ video.published_at }}">{{ video.published_at|utc_display }}</time>
                                 </div>
                                 {% endif %}
                             </div>
@@ -271,7 +271,7 @@
 
     </div>
     <div class="widget-footer">
-        <small data-timestamp="{{ timestamp_iso }}">Updated {{ timestamp_iso }}</small>
+        <small><time datetime="{{ timestamp_iso }}" data-timestamp="{{ timestamp_iso }}">Updated {{ timestamp_iso|utc_display }}</time></small>
     </div>
 </div>
 

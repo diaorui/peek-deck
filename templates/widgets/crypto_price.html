@@ -26,7 +26,7 @@
 
 <div class="widget widget-crypto-price">
     <div class="widget-header">
-        <h3>{{ display_name }} Price</h3>
+        <h2>{{ display_name }} Price</h2>
     </div>
     <div class="widget-body">
         <div class="price-display">
@@ -34,6 +34,6 @@
         </div>
     </div>
     <div class="widget-footer">
-        <small data-timestamp="{{ timestamp_iso }}">Updated {{ timestamp_iso }}</small>
+        <small><time datetime="{{ timestamp_iso }}" data-timestamp="{{ timestamp_iso }}">Updated {{ timestamp_iso|utc_display }}</time></small>
     </div>
 </div>

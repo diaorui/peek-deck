@@ -192,7 +192,7 @@
 
 <div class="widget widget-huggingface-papers">
     <div class="widget-header">
-        <h3><a href="https://huggingface.co/papers" target="_blank" style="color: inherit; text-decoration: none;">HuggingFace Papers</a></h3>
+        <h2><a href="https://huggingface.co/papers" target="_blank" style="color: inherit; text-decoration: none;">HuggingFace Papers</a></h2>
         <div style="font-size: 0.75rem; color: #9ca3af;">
             {% if sort == 'trending' %}
             🔥 Trending
@@ -295,7 +295,7 @@
                             {% if paper.published_at %}
                             <div class="paper-meta-line">
                                 <div class="paper-meta-item">
-                                    <span class="paper-age" data-timestamp="{{ paper.published_at }}"></span>
+                                    <time class="paper-age" datetime="{{ paper.published_at|iso_datetime }}" data-timestamp="{{ paper.published_at }}">{{ paper.published_at|utc_display }}</time>
                                 </div>
                             </div>
                             {% endif %}
@@ -324,7 +324,7 @@
 
     </div>
     <div class="widget-footer">
-        <small data-timestamp="{{ timestamp_iso }}">Updated {{ timestamp_iso }}</small>
+        <small><time datetime="{{ timestamp_iso }}" data-timestamp="{{ timestamp_iso }}">Updated {{ timestamp_iso|utc_display }}</time></small>
     </div>
 </div>
 

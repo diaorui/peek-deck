@@ -116,7 +116,7 @@
     }
 
     /* Order: 1. Title, 2. Current Value, 3. Tabs, 4. Chart, 5. Footer */
-    .widget-crypto-fear-greed h3 {
+    .widget-crypto-fear-greed h2 {
         order: 1;
         margin-bottom: 15px;
         padding-bottom: 15px;
@@ -173,7 +173,7 @@
 
 <div class="widget widget-crypto-fear-greed">
     <div class="widget-header">
-        <h3>Fear & Greed Index</h3>
+        <h2>Fear & Greed Index</h2>
         <div class="chart-tabs">
             <button class="chart-tab-btn active" data-timeframe="7d">7d</button>
             <button class="chart-tab-btn" data-timeframe="30d">30d</button>
@@ -209,7 +209,7 @@
         </div>
     </div>
     <div class="widget-footer">
-        <small data-timestamp="{{ timestamp_iso }}">Updated {{ timestamp_iso }}</small>
+        <small><time datetime="{{ timestamp_iso }}" data-timestamp="{{ timestamp_iso }}">Updated {{ timestamp_iso|utc_display }}</time></small>
     </div>
 </div>
 

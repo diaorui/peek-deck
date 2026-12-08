@@ -35,7 +35,7 @@
 
 <div class="widget widget-crypto-market-stats">
     <div class="widget-header">
-        <h3>{{ name }} Market Stats</h3>
+        <h2>{{ name }} Market Stats</h2>
     </div>
     <div class="widget-body">
         <div class="market-stats-grid">
@@ -76,6 +76,6 @@
         </div>
     </div>
     <div class="widget-footer">
-        <small data-timestamp="{{ timestamp_iso }}">Updated {{ timestamp_iso }}</small>
+        <small><time datetime="{{ timestamp_iso }}" data-timestamp="{{ timestamp_iso }}">Updated {{ timestamp_iso|utc_display }}</time></small>
     </div>
 </div>
