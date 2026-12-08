@@ -5,7 +5,87 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "A California lawmaker wants to stop AI from being used to write the state's laws",
+      "headline": "AI told the BBC how to build and detonate a bomb",
+      "source": "BBC",
+      "source_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52Mk1vclp3blVCQ1RDVG12c2tnOUV1WGVXd0NTUjh1bDMtTmljM0U0MHZ2bktmYWNwS1d4dHZCZjUzMC1raGRlazd6MEpDcENISExxVncxMTFYQlE?oc=5",
+      "pub_date": 1796684363.0,
+      "article_url": "https://www.bbc.com/news/articles/ck20v51z3zlzo",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/cef4/live/8a80f820-f241-11f1-99a1-253766e7ad8b.png",
+      "description": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI."
+    },
+    {
+      "headline": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14aGhyVDRxSWljajRxMTA5d1F6WVktcXB0TVBQcVExSFl6RUVPTGk4TmJnWngybXBXQmE4M1dzNlZVREU1LVZuZDNCaWtCM2xXSWtMWTVrYU9nM18wSE5FMHdNelBUUG5TTGNNUGdnU3JhSUI2NEl4Tg?oc=5",
+      "pub_date": 1796686017.0,
+      "article_url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+      "pub_date": 1796587320.0,
+      "article_url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "AI Shakes the Technology That Protects the World\u2019s Secrets",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbTNzSUQwSzRzMjFIMHR4cno0QXltU281S05mZC1rbDhMYW1Dd2JfM1VCZUVnZURseHh0dkJYaEl5bk9YQzF2X0N0eFRNLXRDcGdEUXpVLU10UXA0M2lGR3pYZW4zdmZma0I5c1UxMG9CbkZrS2Jsc3Q1TWNkN2MtVE5GdFl6VDJfNE9QUzdKQ2xjMk0zUjBGZnlrM1RPMnliRHAyaWJsc2ZCOWlja3VGUW5EWUZwa3dpZVhn?oc=5",
+      "pub_date": 1796688480.0,
+      "article_url": "https://www.bloomberg.com/news/features/2026-12-08/ai-quantum-computing-discoveries-presents-threats-to-world-s-secrets",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "AI platform fills missing slices and sharpens 3D electron microscope images",
+      "source": "Phys.org",
+      "source_url": "https://phys.org",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rLXpSQnpVaHl5dFZOUDMxZzNMMEl5VHdCTTZReU9UbW9iM0gyeEN0akNRdVRpY2JCWk95Qk9jdUdUR2p5X0xjN1l6ak80bFRkVjVNQkxBSjNNcDhGMjJSQ3FQbHIwQk9lT2JaQUdVVFVtS2M?oc=5",
+      "pub_date": 1796704801.0,
+      "article_url": "https://phys.org/news/2026-12-ai-platform-slices-sharpens-3d.html",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "From healthcare to AI: Schumer outlines Democrats\u2019 priorities for next Congress",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSW5XOHZ2M3htZk5WYWg1YU9qNWx2MXRaQ2J4aUQ0Nkc2TkxIRzNtOHp5dXE2ZVVjUE5OYnRBVENZTGRub3JHejlxY1ExZ1hpeWdVd3NFdGpMX2dJQnVSX2xXU1JOdXpnQ1FlMGdZQW5NeHB1VGlUb3ZaUlFmcHJZMHFXVm1DdEloRUpTMnlTcXQ1aFpjMFM3QmdTeGxLVFlqZWc?oc=5",
+      "pub_date": 1796690280.0,
+      "article_url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+      "image": "https://i.guim.co.uk/img/media/55f4173d2eac487826672c5d9ad5db065ecede9d/397_0_3972_3179/master/3972.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b442b057aa29da8d047c03d3e59669d4",
+      "description": "The incoming Senate majority leader debuted his plans on the Senate floor, which include rewriting the tax code, ending Iran war and regulating AI"
+    },
+    {
+      "headline": "California Lawmakers Seek to Embed Safety Auditors in AI Companies",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qX2UxdDR3SXRiUWRmUUJ3eGpIbkJ6RnhvRzA2UzV2ODBiN1hkb0JLSTRoQ0o1NmNOWFk3ZUtvSUp1RmZNam9YYzBkVUMwOVFZUTBuVkR6aUJYUGc4bGVBQWRLNnJERTdhMmRqYm12WkJ6dWMxUGF1M0VzSHc?oc=5",
+      "pub_date": 1796665980.0,
+      "article_url": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "California state senator proposes bill to tighten AI safety as Legislature returns",
+      "source": "Sacramento Bee",
+      "source_url": "https://www.sacbee.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQVZfVm9ackwzSVpHOExDTDBXNmpNRVl6R0FvbkEydG1WZ2lUQnozelpUeGhqcjhNNldCSndQb0YtSXp6WGZFbWZ5Y0FjaVlUWkF3WUl6VnV5MWZqU09VeGN1NHhDUnZzdmtBaGZzdHZaN29jUE9NM2xXVjN6dmRVOTR0d3NSdEtmNTlV0gGLAUFVX3lxTE02NWxHT1dWMVZoa25ZaWxjYldNcGZJcTZ2VmdiOGVtcDZwSmpLbDRVOWM1b2YtTkJhSzRPaFJPMm43ZmRISkhuNnUzbGRMMUxXaHZ3anRYZGk1SmwxLWlRM1hJWEUyV21qYURhSUh1OTJnMk9IQjlXcG1QckVpMlJuVlhDRkxMMmdzRFU?oc=5",
+      "pub_date": 1796662800.0,
+      "article_url": "https://www.sacbee.com/news/politics-government/capitol-alert/article318387718.html",
+      "image": "https://www.sacbee.com/public/latest-news/acox9s/picture279358664/alternates/LANDSCAPE_1200/SAC_xm_230914legislature163028.JPG",
+      "description": "The measure is expected to be one of several introduced by California legislators in the coming weeks."
+    },
+    {
+      "headline": "'AI is not the 4th branch of government': A lawmaker wants to set limits",
       "source": "NPR",
       "source_url": "https://www.npr.org",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DdE0xV1lRSkFvams2Wkd6cU9BMlZzczNCVDN1Xy1wWF9sQVpaX2U5OXV0VE9FQVRGSHBMWHlrclFsQmIySWJHc1VmaU5VUUF1R1FWQ3RudEdkY2tzMGtvQzZFSVhIckxuYVF5cFFQUndTbVFuYXlJa0NGYjcwNXc?oc=5",
@@ -13,76 +93,6 @@
       "article_url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4864x2736+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6f%2Fc6%2Fd289e9054691b45db156252cba84%2Fgettyimages-2231020959.jpg",
       "description": "\"AI is not the 4th branch of government,\" said the lawmaker behind the proposed amendment. The effort comes as lawmakers in the states and Congress have disclosed using AI to draft bills."
-    },
-    {
-      "headline": "Magnifica Humanitas by Pope Leo review \u2013 an urgent message on AI that everyone should hear",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTEk1M2l1RlBwMHVvYjBGaGlQdEpmalpBWUZVOWlJZDNkSTNPdFlWQlVMekhycjh1Yzh1T2N6bjZmNy12YmNFTHV2TWNvaHMtVDFaWmxhaFJWcXNhMldYeWU1YTJoZDVVTGdsaGpSVXVZQ1FvYVhiQjg5TlE4c05IblAtcG4xVVpVMVQzbElJRTI4ZklwTmdORUxzVUpTZVdIczRUdGVBTE9KbEx5cV9OVS1vcmI3SzJaS3ZlcldraktCZDJjNnFPaENyaEZlRVE?oc=5",
-      "pub_date": 1796627880.0,
-      "article_url": "https://www.theguardian.com/books/2026/dec/07/magnifica-humanitas-by-pope-leo-review-an-urgent-message-on-ai-that-everyone-should-hear",
-      "image": "https://i.guim.co.uk/img/media/1d2cb4f96b2a07356ffa1583e034f263f5aa632f/0_0_3903_3122/master/3903.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d02ac918fdc5447720b914e67b65bc60",
-      "description": "The Pope shows leadership that extends far beyond the church in this profound, necessary document"
-    },
-    {
-      "headline": "Nasdaq, S&P 500 slip as AI growth worries mount; Tesla tumbles",
-      "source": "The Detroit News",
-      "source_url": "https://www.detroitnews.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMnoxUGE1Q3ZlVnVUVjlza0J0OHZYMnNVRGQ3WEk5QjNwMGw4ZGcyT3l6aWFmdDhEWnpjZnlDLUFjOFdoN2FjTjdyNTVsZnRXVDRXMmFlRDNkem1OVXpiR1dfNU5wdWdETm9OR2ZMNkV6OTJVS3ZEVVQ5UkZLSjJqQWxfajFqRHVaaFlHQVFPcWdzNkVGOXUwdTBDVXo4MWZHUVRVRkZId3k0YmhhUDdzOVJmcDJ3ZWFJNzI4eGVlVm1OS1FJ?oc=5",
-      "pub_date": 1796658000.0,
-      "article_url": "https://www.detroitnews.com/story/business/2026/12/07/nasdaq-sp-500-slip-as-ai-growth-worries-mount-tesla-tumbles/93128790007/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "A Fed tightening cycle could be bigger risk to stocks, AI trade",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeWZndGNEckZydVVnRmFXaU9oRHBkSHRFTE9TaTVXMVdxZkFVZXJweXEzZGNjWk10LVNlSGpQbHIxVEpLMjFYQVJ0dFdhVndmZkJSaXVUS2o4bzhXd1VHVW05VHhEMnVKNVpGOWdxVE1HZjlqZS1uenhWZVM5Uk5vU2kyOEltdlBLSWNoTU9LQmpwS09sTmhjUlgxUUN6RVJ3TGZjWFUtNl9NRmYybGc?oc=5",
-      "pub_date": 1796658063.0,
-      "article_url": "https://finance.yahoo.com/video/a-fed-tightening-cycle-could-be-bigger-risk-to-stocks-ai-trade-154103827.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/866cd8a6dae689011e91f435f5a49562a44f4eeba891b05ef15ee67ab3f2662f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1796657983364_5482.jpg_55bb10f7b699527b02119971892bc7e37b0bb00385aaf73c7a52c9685cfc76c4.jpg",
-      "description": "Yahoo Finance Executive Editor Brian Sozzi turns his attention to the Federal Reserve's next policy meeting this week, which investors expect to conclude with a hike in interest rates."
-    },
-    {
-      "headline": "Apple Needs to Reinvent iOS for AI, Not Replace the iPhone",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcWo5Nm41OVY3UzE2bU9zbUxUOVRWeUlCQUlldzkxaDRZanZnN3poeHFRcU9mTFptb3RTdDVaQ3N6WTM3dGM1aFF4YjF5eExnWC1zajdXTEV1MEctVlRHLThPZFpyeWJDRmRUNXJMektkMGJaci1uZFBVLUFObVRNZlRxeVREY3lUejNENVJobHJNX09pcl9KU01qeDJMZlExOWNyaGNTNDBnd29mUGlVVTNZTkZmblpKRVgwamtpM1d2OGYtd1J1WHJtQ0JlUQ?oc=5",
-      "pub_date": 1796569201.0,
-      "article_url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Apple could build an App Store for AI agents",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcVF2V3VGc2tSMFgtRnRyN3hzdzZPOFR3aGdBY3V6Zk83VkVoX091SzltM3lCR1VQU0hzTEN1dkVlbG9pWmxYTmtEblZXQ0VqcmRjWmk4Nm5TQTJwQWJxcHR2a3pxSTdKLXRvcUMxQVBSZTBCSmJBQjBiSTMtMnh6ZHlSRWNYZWlEZm1aaQ?oc=5",
-      "pub_date": 1796584319.0,
-      "article_url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200",
-      "description": "Bloomberg\u2019s Mark Gurman says Apple is embracing a \u2018legacy approach to software\u2019"
-    },
-    {
-      "headline": "How To Use Apple\u2019s Siri AI On iPhone To Plan Christmas Shopping, Recipes And Events",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY0FiQVZkdnRsZjNHOWdrUUt3REdTay0wUjZpU2ZVYnl2U2lZMC1QMXNPYnhTSmdqOEhMREpxamZkLUVuN1ZieUxkOW1GUEgxQ1paYnF4MGViUS01Sk5DSWRfZFdhS3Rva05jWk9NZmtyODU0b3cxMkZvSmh5Sm42RHVuUkZjOEhLMVB1S3NlLTAzOUxKVWJVYzlrMU1PX213M25DVVJQMWtxMk1wb3NOa0pHUERxT0VuZkw0cFQzWHEwMFRWM05ZZmlRVENoRm8?oc=5",
-      "pub_date": 1796657939.0,
-      "article_url": "https://www.forbes.com/sites/davidphelan/2026/12/07/how-to-use-apples-siri-ai-on-iphone-to-plan-christmas-shopping-recipes-and-events/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Nvidia Chips and Wall Street Money: How Southeast Asia Became an A.I. Hub for China",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVBlUmNpSkFXZmd4U1VPTFE4MUZLQlNONlI0eFVJZzBwa2FScTgtVzVGLXNyVGJZWmNMUWEtMU1WeXJucEdZaTQzQThhd1RJMGVuYWpVWlN2NWlWWkJwejVKZFFyMmZXRDE5MmkwTUZFZllwTGZOSXVTemcwUjE0Yk5YY05FaU9pRUF2M3BxaEIyc3ppallWdDBGdFE?oc=5",
-      "pub_date": 1796637715.0,
-      "article_url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
-      "image": null,
-      "description": null
     },
     {
       "headline": "AirSpace in the Age of A.I.",
@@ -93,18 +103,8 @@
       "article_url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
       "image": "https://media.newyorker.com/photos/6b136e0d39c9540c08a53bda/16:9/w_1280,c_limit/NewYorker_Airspace_final.jpg",
       "description": "A decade ago, Kyle Chayka coined the term \u201cAirSpace.\u201d Here\u2019s what\u2019s changed since then."
-    },
-    {
-      "headline": "NSA is weighing restrictions on AI-powered cryptography work",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWN0R1ODhzU0tsOHViY2docFp5OHl4aDZQVXRCakh5Y2xSLTMyQ09qenR6dVA3RC1odFo4V18tV2p2amNzdDNycURVUGhBWlNJTjdXUjlxbGdCNkRQczJPOTV0eU1mR2h3bWNQaGNHV0h6a1Z0MklBNdIBfkFVX3lxTE0xdWVYcUFIMTVhWlJuMnFaQVgzSUlzdFNxUmtRZDlNVzhFOFZ3SXFFTkZ5Y2ViY1dFSHZxNWVudTlobGNGRGNsV003WHJ3SVduVU96Ulc2Tk9JcW9KN2NSU2lLX1M1d05mSUlKODktb3E1d09lRk5RRkxRUFE3UQ?oc=5",
-      "pub_date": 1796596905.0,
-      "article_url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/104949306-GettyImages-525591674.jpg?v=1532563699&w=1920&h=1080",
-      "description": "Alphabet's Google, \u200bOpenAI and Anthropic have already paused AI-powered cryptography research at the request of the NSA, Reuters reported."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-07T15:59:06.343641+00:00"
+  "fetched_at": "2026-12-08T04:55:51.888168+00:00"
 }
