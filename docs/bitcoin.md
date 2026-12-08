@@ -3,22 +3,22 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-08T04:55:57.015846+00:00'
+updated: '2026-12-08T16:16:13.177989+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- news
-- cryptocurrency
-- social
 - videos
+- cryptocurrency
+- news
+- social
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Last Updated:** December 08, 2026 at 04:55 UTC  
+**Last Updated:** December 08, 2026 at 16:16 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -38,33 +38,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $47,355.65
+### $46,591.19
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** -1.1%  
-**7d:** -19.8%  
-**30d:** -37.3%  
-**90d:** -38.3%  
-**1y:** -49.1%  
+**24h:** -1.8%  
+**7d:** -21.2%  
+**30d:** -38.4%  
+**90d:** -39.4%  
+**1y:** -50.0%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $949.27B
+**Market Cap:** $933.61B
 Rank #1
 
-**Circulating Supply:** 20,122,569 BTC
+**Circulating Supply:** 20,122,781 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--62.6%
+-63.2%
 
 **All-Time Low:** $67.81
-+69482.7%
++68320.6%
 
 ---
 
@@ -81,7 +81,7 @@ Rank #1
 
 Hit my goal of a quarter of a bitcoin, feels good
 
-22d ago
+23d ago
 
 ---
 
@@ -89,7 +89,7 @@ Hit my goal of a quarter of a bitcoin, feels good
 
 We’re so back! /s
 
-22d ago
+23d ago
 
 ---
 
@@ -111,13 +111,13 @@ Congrats everyone.
 
 Trezor confirmed three Safe 5 hardware wallets sold through Southeast Asian reseller CryptoBilis contained unauthorized circuit boards designed to capture recovery phrases and transmit them through cellular networks. The affected purchases occurred between August 20 and September 23. Trezor released firmware 2.13.1 on November 11 to block the identified implant behavior. No affected customers had reported losing funds at the time of the disclosure. Hardware wallets are not automatically trustworthy if their physical supply chain is compromised. Firmware updates cannot undo recovery phrases already stolen.
 
-🔗 [BleepingComputer](https://www.bleepingcomputer.com/news/cryptocurrency/trezor-confirms-crypto-stealing-implants-in-three-wallets-releases-fix/) • 22d ago
+🔗 [BleepingComputer](https://www.bleepingcomputer.com/news/cryptocurrency/trezor-confirms-crypto-stealing-implants-in-three-wallets-releases-fix/) • 23d ago
 
 ---
 
 **[It's so over guys!!!](https://www.reddit.com/r/Bitcoin/comments/1xwnz3q/its_so_over_guys/)**
 
-22d ago
+23d ago
 
 ---
 
@@ -155,81 +155,75 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
-**[Bitcoin Steadies After Reassurances Over AI Encryption Threats](https://finance.yahoo.com/markets/crypto/articles/bitcoin-steadies-reassurances-over-ai-142408975.html)**
+**[Bitcoin briefly tops $48,000 as AI labs calm encryption panic, but choppy trading ahead](https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html)**
 
-Bitcoin halted a four-day slide of nearly 30% that saw the original cryptocurrency tumble to almost a three-year low amid concerns that artificial intelligence and quantum computing could threaten the future of digital asset security.
+Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.
 
-Yahoo Finance • 1d ago
-
----
-
-**[Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow](https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html)**
-
-Binance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny.
-
-CNBC • 2h ago
+CNBC • 1d ago
 
 ---
 
-**[Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’](https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html)**
+**[Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch](https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html)**
 
-Binance co-CEO Richard Teng told CNBC Monday that fears around quantum risks were based on "unfounded rumors," and that Bitcoin is nearing its bottom.
+Bitcoin fell to a nearly three-year low as AI security fears added to pressure from record ETF outflows and high Treasury yields, Deutsche Bank says.
 
-CNBC • 20h ago
-
----
-
-**[Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears](https://finance.yahoo.com/markets/crypto/articles/binance-moves-15-billion-bitcoin-203341692.html)**
-
-Binance has moved more than 340,000 BTC into fresh addresses and pledged at least $10 million to help the crypto industry prepare for future threats from AI and quantum computing.
-
-Yahoo Finance • 8h ago
+CNBC • 10h ago
 
 ---
 
-**[Bitcoin rebound stalls at $47k with encryption upgrades, Fed in focus](https://finance.yahoo.com/markets/crypto/articles/bitcoin-rebound-stalls-47k-encryption-034522719.html)**
+**[Bitcoin bust is a sideshow to Wall Street’s new casino economy](https://www.seattletimes.com/business/bitcoin-bust-is-a-sideshow-to-wall-streets-new-casino-economy/)**
 
-Investing.com-- Bitcoin fell slightly on Tuesday as a rebound from recent losses lost steam, with focus on a proposal to upgrade the Bitcoin network with post-quantum cryptographic security.
-
-Yahoo Finance • 1h ago
-
----
-
-**[Bitcoin Bust Is a Sideshow to Wall Street’s New Casino Economy](https://www.bloomberg.com/news/articles/2026-12-07/bitcoin-bust-is-a-sideshow-to-wall-street-s-new-casino-economy)**
-
-Bloomberg.com • 8h ago
-
----
-
-**[The plummeting price of bitcoin has put Trump Media in a difficult spot](https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/)**
-
-TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.
-
-TechCrunch • 11h ago
+The Seattle Times • 18h ago
 
 ---
 
 **[Trump Media Stock Plummets 12% To Lowest Close Ever—Here’s Why](https://www.forbes.com/sites/antoniopequenoiv/2026/12/07/trump-media-shares-close-at-all-time-low-after-bitcoin-price-slide-reportedly-triggered-margin-call/)**
 
-Forbes • 7h ago
+Forbes • 19h ago
 
 ---
 
-**[Trump Media hit with margin call on bitcoin-backed loan](https://finance.yahoo.com/video/trump-media-hit-margin-call-183000046.html)**
+**[Binance Moves $15 Billion in Bitcoin to Quantum-Safe Addresses as CZ Says He Kept Buying](https://bitcoinmagazine.com/news/binance-moves-15b-in-bitcoin-to-quantum)**
 
-Scott Melker discusses Trump Media's (DJT) bitcoin (BTC-USD)-backed loan — taken out to pay off a convertible note used to buy bitcoin — reportedly hit a margin call during the cryptocurrency's recent fall.
+Binance moved about 340,525 BTC, close to $15 billion, into eight new hashed SegWit addresses that hide their public keys, helping cut Galaxy Research's count of quantum-exposed bitcoin below 7 million coins, while founder Changpeng Zhao said he bought bitcoin near-daily through the crash with no leverage until he ran out of stablecoins.
 
-"The Daily Wolf with Scott Melker" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.
-
-Yahoo Finance • 10h ago
+Bitcoin Magazine • 2d ago
 
 ---
 
-**[Bitcoin Price (BTC - USD) price chart](https://www.businessinsider.com/markets/crypto/btc-usd)**
+**[Coinbase, BlackRock Back Push to Fortify Bitcoin’s Tech Defense](https://www.bloomberg.com/news/articles/2026-12-07/coinbase-blackrock-back-push-to-fortify-bitcoin-s-tech-defense)**
 
-Live Bitcoin Price (BTC - USD), chart and historical prices from Markets Insider.
+Bloomberg • 18h ago
 
-Business Insider • 1h ago
+---
+
+**[BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan](https://finance.yahoo.com/markets/crypto/articles/blackrock-coinbase-galaxy-throw-weight-174604266.html)**
+
+The Bitcoin Security Consortium pledged to fund, review and test developers' plan to add post-quantum signatures, while respecting Bitcoin's open development process.
+
+Yahoo Finance • 22h ago
+
+---
+
+**[BlackRock, Coinbase and Seven Other Firms Back Bitcoin Developers' Post-Quantum Signature Plan](https://unchainedcrypto.com/blackrock-coinbase-and-seven-other-firms-back-bitcoin-developers-post-quantum-signature-plan/)**
+
+The Bitcoin Security Consortium said its members will help fund, review and test the proposals, as a group of contributors shared a proposed design for the upgrade.
+
+unchainedcrypto.com • 5h ago
+
+---
+
+**[Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach](https://news.google.com/rss/articles/CBMipAFBVV95cUxNM3ZWbnRzSFZtM2NBOURHeXdDZjFuVXRYcC1WT09iUEJiTFhMU1lpYmlPOTFobEhjODduaWVvTG9Yc1VZLWR0UU9pQ19BUDYxNEQwbGlHMFhtN3Iwa2hTZ3l5WXEwWVRWVlp1blBxYnBla2g2NFJtOWtTRG92SzNHZEdzeGk3a2dhUGJ6WjJ2R09Xdlh6Ql9LUFNSSDBBY29CeXIxbw?oc=5)**
+
+Decrypt • 5h ago
+
+---
+
+**[Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion](https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236)**
+
+The debt-free company sold 2,991 BTC at an average net price of $58,446 as it shifts toward AI data centers.
+
+The Block • 5h ago
 
 ---
 
@@ -257,7 +251,7 @@ Bitcoin saw its "largest capitulation day ever," on Thursday, according to data 
 
 Contribute to EspressoSystems/PQSB development by creating an account on GitHub.
 
-⬆️ 49 • 💬 46 • 2d ago • [GitHub](https://github.com/EspressoSystems/PQSB)
+⬆️ 50 • 💬 47 • 2d ago • [GitHub](https://github.com/EspressoSystems/PQSB)
 
 ---
 
@@ -275,7 +269,13 @@ Contribute to EspressoSystems/PQSB development by creating an account on GitHub.
 
 **[Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption](https://news.ycombinator.com/item?id=50770557)**
 
-⬆️ 17 • 💬 0 • 2d ago • [nytimes.com](https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html)
+⬆️ 17 • 💬 0 • 3d ago • [nytimes.com](https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html)
+
+---
+
+**[What if Bitcoin got cracked and nothing replaced it? It just went away.](https://news.ycombinator.com/item?id=50773466)**
+
+⬆️ 16 • 💬 31 • 3d ago
 
 ---
 
@@ -287,17 +287,11 @@ BREAKING: 95 dormant Bitcoin addresses dating back to the Satoshi era have moved
 
 ---
 
-**[What if Bitcoin got cracked and nothing replaced it? It just went away.](https://news.ycombinator.com/item?id=50773466)**
-
-⬆️ 15 • 💬 31 • 2d ago
-
----
-
 **[Bitcoin plunges 13% as quantum security worries grow](https://news.ycombinator.com/item?id=50744679)**
 
 Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.
 
-⬆️ 15 • 💬 12 • 4d ago • [CNBC](https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html)
+⬆️ 15 • 💬 12 • 5d ago • [CNBC](https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html)
 
 ---
 
@@ -305,7 +299,7 @@ Cryptocurrencies are built on cryptography. The industry has been concerned abou
 
 The list of all 160 Bitcoin puzzle wallets: addresses, rewards, found private keys and the puzzles the pool is scanning.
 
-⬆️ 14 • 💬 4 • 2d ago • [BTC Puzzle](https://btcpuzzle.info/puzzles)
+⬆️ 14 • 💬 4 • 3d ago • [BTC Puzzle](https://btcpuzzle.info/puzzles)
 
 ---
 
@@ -319,7 +313,7 @@ The PBD Home Team debates what Coinbase's reported code red means for Bitcoin ho
 
 📺 Valuetainment
 
-👁️ 183K • 👍 1K • 💬 507 • ⏱️ 10:05 • 10h ago
+👁️ 239K • 👍 1K • 💬 633 • ⏱️ 10:05 • 21h ago
 
 ---
 
@@ -329,37 +323,7 @@ Anthony Pompliano breaks down bitcoin's 30%+ crash, the AI encryption rumors tha
 
 📺 Anthony Pompliano
 
-👁️ 49K • 👍 978 • 💬 68 • ⏱️ 22:43 • 6h ago
-
----
-
-**[Bitcoin Crashed to $40K. Here&#39;s What Really Happened.](https://www.youtube.com/watch?v=WgHz6LSRixo)**
-
-Bitcoin crashed below $41000 as fears spread over AI and quantum computing breaking the math that secures the network.
-
-📺 Natalie Brunell
-
-👁️ 39K • 👍 822 • 💬 135 • ⏱️ 9:49 • 13h ago
-
----
-
-**[Still Holding Bitcoin? You Just Survived History](https://www.youtube.com/watch?v=g19ylvYgDS8)**
-
-Bitcoin just went through the biggest capitulation in its history, and the Fear and Greed Index hit a record low of 2. At the same time ...
-
-📺 Digital Asset News
-
-👁️ 17K • 👍 626 • 💬 81 • ⏱️ 35:57 • 6h ago
-
----
-
-**[EMERGENCY UPLOAD: Bitcoin Going To &quot;Zero&quot;](https://www.youtube.com/watch?v=Z2zbs_j1z_g)**
-
-Take your personal data back with Incogni! Use code GRAHAM at the link below and get 60% off an annual plan: ...
-
-📺 Graham Stephan
-
-👁️ 908K • 👍 10K • 💬 3K • ⏱️ 22:09 • 1d ago
+👁️ 83K • 👍 1K • 💬 167 • ⏱️ 22:43 • 18h ago
 
 ---
 
@@ -369,47 +333,77 @@ Bitcoin crashed to $40K amid AI and quantum computing fears, rumors of a secret 
 
 📺 Simply Bitcoin
 
-👁️ 22K • 👍 1K • 💬 196 • ⏱️ 15:23 • 6h ago
+👁️ 43K • 👍 2K • 💬 248 • ⏱️ 15:23 • 17h ago
 
 ---
 
-**[Silver And Bitcoin Are About To React](https://www.youtube.com/watch?v=a9ygEJDP9Y0)**
+**[EMERGENCY UPLOAD: Bitcoin Going To &quot;Zero&quot;](https://www.youtube.com/watch?v=Z2zbs_j1z_g)**
 
-For The Gold And Silver Cycles Course: https://ninjamoneymindset.com/metals/
+Take your personal data back with Incogni! Use code GRAHAM at the link below and get 60% off an annual plan: ...
 
-📺 The Economic Ninja
+📺 Graham Stephan
 
-👁️ 44K • 👍 2K • 💬 263 • ⏱️ 15:40 • 12h ago
-
----
-
-**[Bitcoin: The Bottoming Process](https://www.youtube.com/watch?v=oGzMA9J2Qr0)**
-
-Into The Cryptoverse Premium BLACK Friday Sale (use discount code blackfriday for 50% off your 1st invoice - extending offer a ...
-
-📺 Benjamin Cowen
-
-👁️ 279K • 👍 9K • 💬 347 • ⏱️ 11:30 • 1d ago
+👁️ 959K • 👍 10K • 💬 3K • ⏱️ 22:09 • 1d ago
 
 ---
 
-**[Every Bitcoin Holder Should See What 80% of Traders Did](https://www.youtube.com/watch?v=S1wvL_FoioM)**
+**[Still Holding Bitcoin? You Just Survived History](https://www.youtube.com/watch?v=g19ylvYgDS8)**
 
-Join Learning Crypto: ...
+Bitcoin just went through the biggest capitulation in its history, and the Fear and Greed Index hit a record low of 2. At the same time ...
 
-📺 Crypto Tips
+📺 Digital Asset News
 
-👁️ 34K • 👍 1K • 💬 82 • ⏱️ 10:20 • 11h ago
+👁️ 24K • 👍 784 • 💬 121 • ⏱️ 35:57 • 18h ago
 
 ---
 
-**[This Just Broke Bitcoin](https://www.youtube.com/watch?v=LyTKkl2kcbs)**
+**[Here&#39;s Why 40k Isn&#39;t the Bitcoin Bottom - While I Correctly Predicted the BTC CRASH,  It Isn&#39;t Over!](https://www.youtube.com/watch?v=rV2pZyqFK34)**
 
-Bilt: Find the card that's right for you and apply at https://joinbilt.com/mindset *This is an advertiser. Minority Mindset is paid by this ...
+Thank you for taking the time to watch. If you want to support these videos, you can do so by following this link. Tips and Donations ...
 
-📺 Minority Mindset
+📺 Doctor of Pump & Dump
 
-👁️ 175K • 👍 3K • 💬 326 • ⏱️ 21:30 • 16h ago
+👁️ 15K • 👍 841 • ⏱️ 38:17 • 18h ago
+
+---
+
+**[Bitcoin Crashed to $40K. Here&#39;s What Really Happened.](https://www.youtube.com/watch?v=WgHz6LSRixo)**
+
+Bitcoin crashed below $41000 as fears spread over AI and quantum computing breaking the math that secures the network.
+
+📺 Natalie Brunell
+
+👁️ 47K • 👍 910 • 💬 150 • ⏱️ 9:49 • 1d ago
+
+---
+
+**[Crypto Investors, It&#39;s Time to Be Honest About Bitcoin...](https://www.youtube.com/watch?v=RrrgNyYM3uY)**
+
+Bitcoin is facing one of its most extreme capitulation events in history as quantum computing fears shake investor confidence.
+
+📺 Crypto Banter
+
+👁️ 63K • 👍 1K • 💬 52 • ⏱️ 29:40 • 1d ago
+
+---
+
+**[CLOUDFLARE GATE: Was Bitcoin’s Quantum Crash to $40K an Inside Job?](https://www.youtube.com/watch?v=Dc1qQjWW8Vc)**
+
+Bitcoin plunged to $40782, Cloudflare stock surged, and Cathie Wood's ARK dumped Cloudflare shares while buying Bitcoin ...
+
+📺 Simply Bitcoin
+
+👁️ 44K • 👍 2K • 💬 164 • ⏱️ 44:34 • 1d ago
+
+---
+
+**[The Bitcoin Crash Will Be Far Worse Than You Think…](https://www.youtube.com/watch?v=rzwrVBM5pOM)**
+
+Why I Think Bitcoin Could Collapse and Gold Could Skyrocket… The NSA just warned that new AI breakthroughs threaten some ...
+
+📺 Neal K. Shah
+
+👁️ 74K • 👍 2K • 💬 568 • ⏱️ 38:30 • 20h ago
 
 ---
 

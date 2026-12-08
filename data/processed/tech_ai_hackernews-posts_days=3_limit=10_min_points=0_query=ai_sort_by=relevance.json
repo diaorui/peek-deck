@@ -9,8 +9,8 @@
       "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
       "hn_url": "https://news.ycombinator.com/item?id=50787397",
       "author": "m-hodges",
-      "points": 474,
-      "num_comments": 496,
+      "points": 477,
+      "num_comments": 498,
       "created_at": "2026-12-06T20:29:13Z",
       "object_id": "50787397",
       "image": null,
@@ -19,32 +19,32 @@
       "site_name": "reuters.com"
     },
     {
-      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50792109",
-      "author": "fbrusch",
-      "points": 242,
-      "num_comments": 98,
-      "created_at": "2026-12-07T07:08:03Z",
-      "object_id": "50792109",
-      "image": "http://vitalik.ca/images/icon.png",
-      "description": null,
-      "favicon": "https://vitalik.eth.limo/favicon.ico",
-      "site_name": "vitalik.eth.limo"
-    },
-    {
       "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
       "url": "https://news.ycombinator.com/item?id=50796504",
       "hn_url": "https://news.ycombinator.com/item?id=50796504",
       "author": "nonethewiser",
-      "points": 241,
-      "num_comments": 223,
+      "points": 449,
+      "num_comments": 402,
       "created_at": "2026-12-07T15:39:06Z",
       "object_id": "50796504",
       "image": null,
       "description": null,
       "favicon": null,
       "site_name": null
+    },
+    {
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50792109",
+      "author": "fbrusch",
+      "points": 255,
+      "num_comments": 101,
+      "created_at": "2026-12-07T07:08:03Z",
+      "object_id": "50792109",
+      "image": "http://vitalik.ca/images/icon.png",
+      "description": null,
+      "favicon": "https://vitalik.eth.limo/favicon.ico",
+      "site_name": "vitalik.eth.limo"
     },
     {
       "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
@@ -61,26 +61,12 @@
       "site_name": "latinamericanpost.com"
     },
     {
-      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "hn_url": "https://news.ycombinator.com/item?id=50773867",
-      "author": "rbanffy",
-      "points": 154,
-      "num_comments": 71,
-      "created_at": "2026-12-05T14:23:49Z",
-      "object_id": "50773867",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": "journals.sagepub.com"
-    },
-    {
       "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
       "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
       "hn_url": "https://news.ycombinator.com/item?id=50798847",
       "author": "cdrnsf",
-      "points": 115,
-      "num_comments": 73,
+      "points": 118,
+      "num_comments": 78,
       "created_at": "2026-12-07T18:47:02Z",
       "object_id": "50798847",
       "image": null,
@@ -103,20 +89,6 @@
       "site_name": "Studybolt AI"
     },
     {
-      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
-      "hn_url": "https://news.ycombinator.com/item?id=50774533",
-      "author": "ClearwayLaw",
-      "points": 82,
-      "num_comments": 12,
-      "created_at": "2026-12-05T15:34:07Z",
-      "object_id": "50774533",
-      "image": "https://www.ctvnews.ca/resizer/v2/MN454NP3MNHH5MWXKCKEVUVDIY.png?smart=true&auth=99d510411de01a6151292b025839a9557a1549596549156264380e14620449ec&width=1200&height=630",
-      "description": "The primary target of the attack, which the government publicly disclosed on Monday, was an online trade portal called NEXCOL operated by Global Affairs Canada.",
-      "favicon": "https://www.ctvnews.ca/pf/resources/images/ctvnews/favicon.ico?d=241",
-      "site_name": "CTVNews"
-    },
-    {
       "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
       "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
       "hn_url": "https://news.ycombinator.com/item?id=50775498",
@@ -131,6 +103,20 @@
       "site_name": "XDA"
     },
     {
+      "title": "AI circular financing, mapped: is there an AI bubble?",
+      "url": "https://ai-circular-economy.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50802529",
+      "author": "gmays",
+      "points": 56,
+      "num_comments": 83,
+      "created_at": "2026-12-08T00:08:07Z",
+      "object_id": "50802529",
+      "image": "https://ai-circular-economy.com/og.png",
+      "description": "The world's biggest AI companies are financing each other in a circle. A live, sourced map of every deal, scored 74/100 on the Bubble Index.",
+      "favicon": "https://ai-circular-economy.com/apple-touch-icon.png",
+      "site_name": "AI Circular Economy"
+    },
+    {
       "title": "Time to Replace the Managers with AI?",
       "url": "https://openexecutive.ai",
       "hn_url": "https://news.ycombinator.com/item?id=50780803",
@@ -143,9 +129,23 @@
       "description": "An executive, not an assistant",
       "favicon": "https://openexecutive.ai/icon.svg?icon.0jjkkjo9e5okg.svg",
       "site_name": "Open Executive"
+    },
+    {
+      "title": "Is Amazon's writing culture collapsing because of AI?",
+      "url": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/",
+      "hn_url": "https://news.ycombinator.com/item?id=50801291",
+      "author": "binwang",
+      "points": 44,
+      "num_comments": 9,
+      "created_at": "2026-12-07T22:04:30Z",
+      "object_id": "50801291",
+      "image": "https://storage.ghost.io/c/39/f8/39f85cc7-8637-40fc-a57c-f45754453717/content/images/2023/05/Big-Tech---startups---from-the-inside.png",
+      "description": "A former Amazon engineer sees signs that the \u2018six-pager\u2019 documents used to promote good decision making are increasingly AI-generated and AI-read, and warns it\u2019s not a positive development.",
+      "favicon": "https://storage.ghost.io/c/39/f8/39f85cc7-8637-40fc-a57c-f45754453717/content/images/size/w256h256/2024/06/The-Pragmatic-Engineer-Blog-Publication-Icon--Logo-.png",
+      "site_name": "The Pragmatic Engineer"
     }
   ],
-  "total_hits": 528,
+  "total_hits": 602,
   "has_metadata": true,
-  "fetched_at": "2026-12-08T04:55:24.339223+00:00"
+  "fetched_at": "2026-12-08T16:15:36.234933+00:00"
 }
