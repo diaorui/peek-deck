@@ -3,21 +3,21 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-07T15:59:10.647291+00:00'
+updated: '2026-12-08T04:55:57.022053+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- videos
 - news
 - social
+- videos
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Last Updated:** December 07, 2026 at 15:59 UTC  
+**Last Updated:** December 08, 2026 at 04:55 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -44,7 +44,7 @@ Hey everyone! I’ve been exploring robot learning, world models, and physical A
 
 We're now testing Asimov 1 outdoors, starting with the new walking gait. We're writing a paper on it and plan to open-source it.
 
-22d ago
+23d ago
 
 ---
 
@@ -60,7 +60,7 @@ I made teleop demo of the open source Enhanced Amazing Hand by Lerobot/Hugging F
 
 Next robot will be a rover with the turret on top of it. Since it’s fixed the rover will let me learn gazebo or Isaac. Getting into the simulation next! The turret thought me so much!
 
-22d ago
+23d ago
 
 ---
 
@@ -76,7 +76,7 @@ Hello, I want to participate in th genius robotics olympiad. The allowed kits ar
 
 Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie chassis and an accelerometer and gyroscope sensor,all of which wirelessly controlled Im trying to make the wires look better cuz rn its just wire hell... Im tryna use single core wire so any advice?
 
-22d ago
+23d ago
 
 ---
 
@@ -88,7 +88,7 @@ Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie ch
 
 **[Meet WAAAGH-E!!!](https://www.reddit.com/r/robotics/comments/1xvkqbd/meet_waaaghe/)**
 
-23d ago
+24d ago
 
 ---
 
@@ -110,37 +110,41 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
-**[A Robotics Startup Loaned Its CEO $4.6 Million for a House. The Co-Founder Who Questioned It Got Fired](https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246)**
+**[AMD Acquires Robotec.ai to Advance Physical AI and Robotics Simulation](https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/)**
 
-Inc.com • 2d ago
+Acquisition combines Robotec.ai’s simulation technology with the AMD computing portfolio to simplify testing and help developers.
 
----
-
-**[OpenMind Teaches Robots to Read Human Behavior](https://www.eetimes.com/teaching-robots-to-read-the-room/)**
-
-EE Times • 2d ago
+AMD • 7h ago
 
 ---
 
-**[Robins Depot to Add Humanoid Robots for Faster Aircraft Inspections](https://www.airandspaceforces.com/robins-air-force-depot-humanoid-robots-faster-aircraft-inspections/)**
+**[Helpful, Honest, and Harmless Robots](https://alignment.anthropic.com/2026/hhh-robots/)**
 
-Aircraft inspectors at the Warner Robins Air Logistics Complex in Georgia will soon get humanoid robots to go with ground and aerial drones.
-
-Air & Space Forces Magazine • 2d ago
+Anthropic Alignment Science Blog • 3d ago
 
 ---
 
-**[How Silicon Valley is tethered to China’s ‘Robot Valley’](https://www.latimes.com/business/story/2026-12-07/how-silicon-valley-is-tethered-to-chinas-robot-valley)**
+**[A flood of Chinese humanoid robots seek jobs doing laundry, ironing, or cooking a steak](https://english.elpais.com/technology/2026-12-05/a-flood-of-chinese-humanoid-robots-seek-jobs-doing-laundry-ironing-or-cooking-a-steak.html)**
+
+The new generation of Asian robots — tens of thousands of which are already being manufactured — promises to handle a wide range of everyday tasks
+
+EL PAÍS English • 3d ago
+
+---
+
+**[An American Startup Wants to Send Humanoid Robots to Gaza. Experts Are Alarmed.](https://www.wired.me/story/an-american-startup-wants-to-send-humanoid-robots-to-gaza-experts-are-alarmed)**
+
+An Eric Trump-backed startup pitched robots for Gaza. Experts question whether they’d work and who would answer if they harmed civilians.
+
+WIRED Middle East • 21h ago
+
+---
+
+**[How California’s robot-building boom depends on China for parts](https://www.latimes.com/business/story/2026-12-07/how-silicon-valley-is-tethered-to-chinas-robot-valley)**
 
 As the San Francisco Bay Area races to become the country's robot hub, many startups are finding it hard to ramp up quickly without relying heavily on parts from China.
 
-Los Angeles Times • 4h ago
-
----
-
-**[NY appeals court overturns Medicaid denial for man’s robotic arm](https://www.timesunion.com/news/article/appeals-court-medicaid-robotic-arm-22558779.php)**
-
-Times Union • 4h ago
+Los Angeles Times • 5h ago
 
 ---
 
@@ -148,27 +152,27 @@ Times Union • 4h ago
 
 NJIT's 3D-printed PHD-Hand costs under $650, can open containers and tools and perform sign language gestures, aiming to be a Ford Model T of robot hands.
 
-Fox News • 22h ago
+Fox News • 1d ago
 
 ---
 
-**[How Cute Robot Beeps Quietly Boost Trust](https://spectrum.ieee.org/robot-sounds)**
+**[$20,000 robot butler helps you with your household chores](https://newatlas.com/robotics/tuesday-labs-voxel-series-1-robot-butler/)**
 
-Should our robots talk to us, or can we do better?
+In the future, robots will be all around us, whether we like it or not. While today’s commercial robotics industry is mainly focused on building robots for industrial use, they're slowly but surely making their way into our homes, too.
 
-IEEE Spectrum • 3d ago
-
----
-
-**[Lab-grown muscles snap into robots to move grippers and arms](https://techxplore.com/news/2026-12-lab-grown-muscles-snap-robots.html)**
-
-Tech Xplore • 2d ago
+New Atlas • 20h ago
 
 ---
 
-**[Japan’s AI Robots Don’t Need to Dance, They Need to Work](https://www.bloomberg.com/opinion/articles/2026-12-06/japan-s-ai-robots-don-t-need-to-dance-they-need-to-work)**
+**[OpenMind Teaches Robots to Read Human Behavior](https://www.eetimes.com/teaching-robots-to-read-the-room/)**
 
-Bloomberg • 21h ago
+EE Times • 3d ago
+
+---
+
+**[NY appeals court overturns Medicaid denial for man’s robotic arm](https://www.timesunion.com/news/article/appeals-court-medicaid-robotic-arm-22558779.php)**
+
+Times Union • 17h ago
 
 ---
 
@@ -184,49 +188,41 @@ The Verge • 2d ago
 
 ## YouTube Videos: "robotics"
 
-**[this robotic hand solved biggest problem of humanoid robots #humanoid #robot #robotics](https://www.youtube.com/watch?v=ZHKIChQScbw)**
+**[China Unveils Humanoid Military Robot: Latest Armoured Unit Heads To Zhuhai Air Show | WION News](https://www.youtube.com/watch?v=ou7z6Dn-QgE)**
 
-📺 VoltixTech
+China has unveiled a new armoured humanoid military robot, drawing attention ahead of its appearance at the Zhuhai Air Show.
 
-👁️ 931 • ⏱️ 0:21 • 6h ago
+📺 WION
 
----
-
-**[Black Rhino Robot Attacked the Village! Six Sisters Built a Giant Golden Garuda Robot to Save 🤠](https://www.youtube.com/watch?v=Fhf0DwkXXzU)**
-
-A terrifying 250-foot Black Rhino Robot enters a peaceful village and begins destroying roads and irrigation canals! The villagers ...
-
-📺 Gramixa
-
-👁️ 21K • ⏱️ 8:01 • 1d ago
+👁️ 72K • 👍 241 • 💬 123 • ⏱️ 1:19 • 3d ago
 
 ---
 
-**[Wrist differential based on my roller-pinion angular drive #robotics #3dprinting #robot #diy #cad](https://www.youtube.com/watch?v=9zly23db07A)**
+**[China’s North Industries Group Corporation has built a humanoid robot intended for military support](https://www.youtube.com/watch?v=KRh67HK2mYk)**
 
-📺 Mishin Machine
+📺 Kagan Dunlap
 
-👁️ 16K • 👍 392 • 💬 18 • ⏱️ 0:28 • 18h ago
-
----
-
-**[Your Robot Vacuum Thinks It&#39;s Inside Your Wall #shorts](https://www.youtube.com/watch?v=iaAY2_AgF30)**
-
-Its wheels slip, so its own count puts it inside your kitchen wall. Here's how it snaps back. Full video: How a Robot Vacuum Maps ...
-
-📺 John E.Y
-
-👁️ 37K • 👍 646 • 💬 10 • ⏱️ 0:48 • 1d ago
+👁️ 507K • 👍 24K • 💬 4K • ⏱️ 2:59 • 3d ago
 
 ---
 
-**[Scientists Turn Cockroaches Into Tiny Rescue Robots! 🪳🎥video credit : @zackdfilms](https://www.youtube.com/watch?v=-XgvyeZT_nA)**
+**[China announces new humanoid robot soldier as arms race with U.S. expands](https://www.youtube.com/watch?v=9GuQpwsdQU0)**
 
-Scientists have equipped cockroaches with tiny electronic backpacks containing batteries, radios, and microphones. They can ...
+Chinese state media released video of a new humanoid robot soldier ahead of its annual international aviation and aerospace ...
 
-📺 বিনোদন টিভি 25
+📺 NBC News
 
-👁️ 78K • 👍 3K • 💬 3 • ⏱️ 0:29 • 1d ago
+👁️ 2.1M • 👍 8K • 💬 4K • ⏱️ 3:25 • 3d ago
+
+---
+
+**[Robots are the new frontier of the AI revolution. This Is Why](https://www.youtube.com/watch?v=4neHPmU1Cdw)**
+
+The androids are coming... and with their human form and AI brains, they're going to be a big part of our world – much sooner than ...
+
+📺 Sky News
+
+👁️ 29K • 👍 118 • 💬 35 • ⏱️ 18:28 • 2d ago
 
 ---
 
@@ -236,27 +232,7 @@ Matic, the AI Vacuum that actually survived our house: https://maticrobots.com/p
 
 📺 Farzad
 
-👁️ 126K • 👍 2K • 💬 170 • ⏱️ 20:10 • 2d ago
-
----
-
-**[Watch China&#39;s new humanoid robot soldier lead four-legged robot wolves in drill ahead of airshow](https://www.youtube.com/watch?v=rX9ygTVoa2w)**
-
-China unveiled a humanoid robot soldier ahead of Airshow China 2026, set to be held from December 7 to 13, showing how ...
-
-📺 ShanghaiEye魔都眼
-
-👁️ 105K • 👍 635 • 💬 299 • ⏱️ 1:31 • 4d ago
-
----
-
-**[China Has Built Robots That Seem Unreal! 🤖 😳](https://www.youtube.com/watch?v=ocuMfIE6ZzE)**
-
-Meet this adorable little furball!  ❤️ With its fluffy fur, tiny paws, sparkling eyes, and the sweetest little face, this kitten is ...
-
-📺 Beast Fox
-
-👁️ 505K • 👍 5K • 💬 500 • ⏱️ 0:38 • 4d ago
+👁️ 129K • 👍 2K • 💬 172 • ⏱️ 20:10 • 3d ago
 
 ---
 
@@ -266,17 +242,47 @@ Humanoid robots that are becoming terrifyingly real explore advanced machines ca
 
 📺 MostAmazingTop10
 
-👁️ 100K • 👍 702 • 💬 152 • ⏱️ 9:27 • 4d ago
+👁️ 101K • 👍 709 • 💬 153 • ⏱️ 9:27 • 5d ago
 
 ---
 
-**[China&#39;s plans to stop humans falling for robots](https://www.youtube.com/watch?v=6bz_W3K1nzU)**
+**[Watch China&#39;s new humanoid robot soldier lead four-legged robot wolves in drill ahead of airshow](https://www.youtube.com/watch?v=rX9ygTVoa2w)**
 
-China has proposed measures to regulate human-robot relationships amid growing concerns about “excessive emotional ...
+China unveiled a humanoid robot soldier ahead of Airshow China 2026, set to be held from December 7 to 13, showing how ...
 
-📺 Channel 4 News
+📺 ShanghaiEye魔都眼
 
-👁️ 35K • 👍 637 • 💬 140 • ⏱️ 0:46 • 2d ago
+👁️ 107K • 👍 639 • 💬 302 • ⏱️ 1:31 • 4d ago
+
+---
+
+**[China Unveils Humanoid Robot Soldier and Powerful New Attack Drone Ahead of Airshow 2026| AI119](https://www.youtube.com/watch?v=ox8dsw1ZIH8)**
+
+China has unveiled a humanoid robot soldier and its latest attack drone ahead of Airshow China 2026 in Zhuhai. The robot ...
+
+📺 DRM News
+
+👁️ 42K • 👍 126 • 💬 93 • ⏱️ 2:52 • 2d ago
+
+---
+
+**[Tesla Optimus Robot Production Update at 2026 Shareholder Meeting](https://www.youtube.com/watch?v=rrkvaBC-JtM)**
+
+Elon Musk has revealed major Tesla Optimus robot production updates at the 2026 Annual Shareholder Meeting. Tesla is ...
+
+📺 DPCcars
+
+👁️ 113K • 👍 382 • 💬 80 • ⏱️ 3:43 • 4d ago
+
+---
+
+**[Most advanced humanoid robot in the world 🌎#Shorts #HumanoidRobot #AI #Robotics](https://www.youtube.com/watch?v=8ug1H118AqU)**
+
+Artificial intelligence is no longer just inside screens—it now has a physical body. Meet the most advanced humanoid robots in the ...
+
+📺 Beyond Earth Facts
+
+👁️ 1K • 👍 39 • ⏱️ 0:32 • 2h ago
 
 ---
 
