@@ -5,74 +5,34 @@
   "search_query": "bitcoin",
   "articles": [
     {
-      "headline": "Bitcoin Steadies After Reassurances Over AI Encryption Threats",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdWtlb0lvTlA0aE5tTUNYLVJUdzlESzVTZmdzQktVOEZobTBXVm9lMmlDdVJSZWRXUkNZcVIyUUdtVHdzQ0xOcE53NkFsUzNyMGluT3hLcDZObUhMd2ItakowTVVOazU1N1ZmZUVVekNIZ190b3B0ZW9QY1ZZTFpYX1dTS3kzUU1PcU1RSFBWQWlveDRqLTh3a3ZFeTQ3Qmd5U2lPTA?oc=5",
-      "pub_date": 1796567048.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-steadies-reassurances-over-ai-142408975.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/09060f8fe1c6f7d36b21ad0134307e1076a3ff83236ee4a432fd287532aa1c99/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_holding_pen_162%2F6dd493ad5d4e2220ebe439f083b2c69e.jpg",
-      "description": "Bitcoin halted a four-day slide of nearly 30% that saw the original cryptocurrency tumble to almost a three-year low amid concerns that artificial intelligence and quantum computing could threaten the future of digital asset security."
-    },
-    {
-      "headline": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+      "headline": "Bitcoin briefly tops $48,000 as AI labs calm encryption panic, but choppy trading ahead",
       "source": "CNBC",
       "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzaGJNTXd3U3Y0ZjNRNFlGUXY0NWhiWWh4elJrRU9HdXVrV0ZFOGhLVHlyYkdCb2ZPaXN5QjNWMjlQNWRiSmlwNnBWaElRYVpzSk5OemlEMWNZcnkxVGtCR1JjUTBMV0Z4N2x0Vll5OWY5VnRE0gF6QVVfeXFMT1loVE83UlJZQWZHODBab3lNckJjZHNtNlZYV1hYdnpoRTFoVUh1YTVhakdPRDJGZHpyZmtPMUNNTW9RTEhMelVieGxLeFVyZlRDQWowX25IaHQ5M282TDVhN3cybEVPRGNmVS1RODVVdXZvRmJPajJYdkE?oc=5",
-      "pub_date": 1796696040.0,
-      "article_url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108564775-1796404692384-gettyimages-2307590031-cfoto-bitcoin261204_npTn3.jpeg?v=1796404732&w=1920&h=1080",
-      "description": "Binance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny."
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wYjZ1d1FtZzg4UGtMb1VUT2dNVERQM0QyeE1JMUlFdW5CY3VBZjBONkg0LVpudHNXN21zTDlROTJmZ0h0TmF2akhBVXp2MHdEY0ZCanY3RzBSN1plUXJxbkFGRXFQcGoyUzFvRHFDX21RVFIwTkHSAXtBVV95cUxPSVhyeFNKZUZ5a19Fbm90RWFkTS1CT04zcDBvTjh5YzZYZmdNNF81MHRnLWlic1M5NHpHVDdyV2JGRHJWSC1BOVFVYlpPQ1FuN0thaXVmSUhnX2ZvQkp2bGhfUDZ4MWtVOFZhbXJjXzRXeGpFLVhIdlQ3OWs?oc=5",
+      "pub_date": 1796610600.0,
+      "article_url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556431-1795182074431-gettyimages-2224450056-HONG_KONG_CRYPTO.jpeg?v=1795182089&w=1920&h=1080",
+      "description": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week."
     },
     {
-      "headline": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is \u2018near the bottom\u2019",
+      "headline": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
       "source": "CNBC",
       "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeXV2UHRVTmI4V0ZYdWpCcW1VVW56S29qSE8xUllYd1drdERWLVhoQTlaQnFpQXZJUHBpM0dqbXFxSE83dFVLbGNyb2F2WHl6N0tGUzVrcTBxdGV4ZTNBdEhmN283UHFndWc5MS1FYl9YclY5Rlg0VzZlWGZsNjI5ZnRna9IBiAFBVV95cUxQM3pDR1RDdHR2Z3NzWHRPN01QYlRKQVRKeUdkQUx2VVZRXzVUR3AwcWJOVUVuLTZBNGZQQjFVQ2cweWgwMmRLclZZa0JzMGlFZ0hOeHlwWDE4SFVpSjdnUzBWMVRCM3RDcnI0a2FHM0tMdzVPNldEWGNSdnJYWFNlcWF0Um5ZTHlK?oc=5",
-      "pub_date": 1796633676.0,
-      "article_url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108487113-1793379275894-gettyimages-2298522855-SINGAPORE_TOKEN2049.jpeg?v=1793379302&w=1920&h=1080",
-      "description": "Binance co-CEO Richard Teng told CNBC Monday that fears around quantum risks were based on \"unfounded rumors,\" and that Bitcoin is nearing its bottom."
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51NFJ5djhtM25WOWR6bThpMzA0aUhINl9OYllGSDJOSWdFdFU0akdPaGduQlBYbFFlTmZZTmppY1RIVXh3Q2hON0duV1hpbGxsM0pKWU1JTnd1YUtLSElJc0pDa1pNNDI2SWRKazVPRGdPT194RHhhOUJ6UmFGTVk?oc=5",
+      "pub_date": 1796709601.0,
+      "article_url": "https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108565508-1796646130228-gettyimages-2307677997-Bitcoin.jpeg?v=1796646190&w=1920&h=1080",
+      "description": "Bitcoin fell to a nearly three-year low as AI security fears added to pressure from record ETF outflows and high Treasury yields, Deutsche Bank says."
     },
     {
-      "headline": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMmV1LUMzWE1uaTJDaFNleEZIYjZJZ3FRYnJrTUdXYUdFYnFGZnJMYk9kUUhOWnNlWkx6VUNjdGd2S3gxQVkxVWJTQWlvNUxXNmxVbkw4M1ljb2FIanZ4ZE0xQUNERDhVcWk4SjREUERlR29CZ3R6SjZiWkhqR0xMeFVRRXBuY1RKekk3Q2lRYXctbnRHc2hHYXpKRWh1Zw?oc=5",
-      "pub_date": 1796675621.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/binance-moves-15-billion-bitcoin-203341692.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/bfb971756d34cad5e0e1a5966861cbab078c216f07d99aa380904c5ccf42bb24/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdecrypt_157%2Fa7304b34d2024a1b1ed8734e7df3ba0a.png",
-      "description": "Binance has moved more than 340,000 BTC into fresh addresses and pledged at least $10 million to help the crypto industry prepare for future threats from AI and quantum computing."
-    },
-    {
-      "headline": "Bitcoin rebound stalls at $47k with encryption upgrades, Fed in focus",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeW0yQVBGUFBlOUlXUnE2UmVTS1lpSzVYSnJLYm95NE1PTlU4SlhxUXg4RFh1MExJV2lMQUtUQUtDdjJaUFNJWUp2S0NPcXVOOFNxRFB0VGdQYjdEY1hyZVlidThNT291Tl95eFlPbVdFWGtMcUVaMzltU1JlRGdCT1lTeUEtc0dYcHV0cldpZzlkM19mWEZsX3lXN1BXZHVxU1o0Mw?oc=5",
-      "pub_date": 1796701500.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rebound-stalls-47k-encryption-034522719.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
-      "description": "Investing.com-- Bitcoin fell slightly on Tuesday as a rebound from recent losses lost steam, with focus on a proposal to upgrade the Bitcoin network with post-quantum cryptographic security."
-    },
-    {
-      "headline": "Bitcoin Bust Is a Sideshow to Wall Street\u2019s New Casino Economy",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ0ZTV0RjSGpaRzh1SlRNYkdNM1VOMnNfNEhwXzROZVBJMlBvMVlyU2h4cE9RcGMyUEpBa1BXQ3R6ajZmeE05dXFYSHhlRmpBWUNZZUtvMDhGVndNbXp4ZnMydGx3bURETmFkS1BVX29zOG5kQ0lYTy1JZ2lCa2hQal9TZWpPaWZ3cXVDeXNnN0RnX3FZUzI0RGloc2tRc0lvVXktUWc1NTFNQXc1UUozNW5DWQ?oc=5",
-      "pub_date": 1796674732.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-07/bitcoin-bust-is-a-sideshow-to-wall-street-s-new-casino-economy",
+      "headline": "Bitcoin bust is a sideshow to Wall Street\u2019s new casino economy",
+      "source": "The Seattle Times",
+      "source_url": "https://www.seattletimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWUtYQXFqM3ZJVU95NUxoREI5c3NuX0NHNXU3Q3ZjWnl0NzRzQmU0Z0tUdzNFdnNVN3RLbldRd1JBR3FqLThXYUQzNWVnLTdLeUg0NnpIXzc2dk9iR3NtX1YySVloTk9UeU55LXpWSnY3WkpQSkYzUTU0VkhfdmtIZUI3VTZmRElPV2ZIdktPX2M2ZU9PLWJuYnYtNGFLZ0JhRVE?oc=5",
+      "pub_date": 1796678696.0,
+      "article_url": "https://www.seattletimes.com/business/bitcoin-bust-is-a-sideshow-to-wall-streets-new-casino-economy/",
       "image": null,
       "description": null
-    },
-    {
-      "headline": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRUFfZkFGR1FxbzZOWnFxc0dIVVByc0EwNGJLQ3RtQW81cFBWN0gxYjQyaEFTa1hoVEZOWFVfSnpUQm1NVnQ4NE12cnNMb2xxVm9KSV84TlBfMGhadUk1MV80OFE2TENZZzE4dVhSMkFWenZaWkhLUWNaelU0bVN3S0N1Z3hrbmQtT2VyMHdtckEtX1RLM3prSmlYSUpfeFRlMGRWV1pBY0Y4QQ?oc=5",
-      "pub_date": 1796662803.0,
-      "article_url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
-      "image": "https://techcrunch.com/wp-content/uploads/2023/10/ransomware-red-Samuil_Levich-getty.jpeg?resize=1200,798",
-      "description": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call \u2014 essentially forcing TMTG to pay up."
     },
     {
       "headline": "Trump Media Stock Plummets 12% To Lowest Close Ever\u2014Here\u2019s Why",
@@ -85,26 +45,66 @@
       "description": null
     },
     {
-      "headline": "Trump Media hit with margin call on bitcoin-backed loan",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KdDRHRHViOXVucHNEcVJidXNKNXlMRnFDMUkzbUpVWUtLQV9YRV9ZZTI5RFlWOE01VWpIQjFhaDdyMzFGZm84aHhQRU1GS2Z2Z0N0aDB3Uy1uNV9nSTh0SkdpRjZDVlZVQnlZNjhaNkQ4cG81a191dExIcXdBeW8?oc=5",
-      "pub_date": 1796668200.0,
-      "article_url": "https://finance.yahoo.com/video/trump-media-hit-margin-call-183000046.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/b49192b165b84d12e638c3c846d092382c8e337ba45c1054218596e5b95fee82/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1796665976974_8894.jpg_3b533f121a748a93cf0ed17d1965ef25a50e95edb369a51160442bd8762d7f47.jpg",
-      "description": "Scott Melker discusses Trump Media's (DJT) bitcoin (BTC-USD)-backed loan \u2014 taken out to pay off a convertible note used to buy bitcoin \u2014 reportedly hit a margin call during the cryptocurrency's recent fall.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto."
+      "headline": "Binance Moves $15 Billion in Bitcoin to Quantum-Safe Addresses as CZ Says He Kept Buying",
+      "source": "Bitcoin Magazine",
+      "source_url": "https://bitcoinmagazine.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12Vm56X1NidWxrVVI0dnR6R3pvWDk1Yk90cWV0SEpIMUxLWmJuNnJwQjNxSkhnUnR2THhJQ2k0U2NGUk11QXA5SHhDNkZVeW00RmpfTVVaMlhjQTIyZzBvV0toRUlkbmYxbENGVnZoWlh0dXpYbW45VUVoSlk?oc=5",
+      "pub_date": 1796544000.0,
+      "article_url": "https://bitcoinmagazine.com/news/binance-moves-15b-in-bitcoin-to-quantum",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Binance-Moves-15-Billion-in-Bitcoin-to-Quantum-Safe-Addresses-as-CZ-Says-He-Kept-Buying.jpg",
+      "description": "Binance moved about 340,525 BTC, close to $15 billion, into eight new hashed SegWit addresses that hide their public keys, helping cut Galaxy Research's count of quantum-exposed bitcoin below 7 million coins, while founder Changpeng Zhao said he bought bitcoin near-daily through the crash with no leverage until he ran out of stablecoins."
     },
     {
-      "headline": "Bitcoin Price (BTC - USD) price chart",
-      "source": "Business Insider",
-      "source_url": "https://www.businessinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHQWRxTlBFa2I4ek8tWVkzZGN4bFk0TDBuVEQ4VG83clNuWkJkVFBCaFMwTUhlRDZPMEZxamtkNzhGc2t2d1BvZWszaUhmNjV0MVJCenhLaFBMcElUUUtpR1phWFQ?oc=5",
-      "pub_date": 1796699502.0,
-      "article_url": "https://www.businessinsider.com/markets/crypto/btc-usd",
-      "image": "https://www.businessinsider.com/public/assets/logos/og-image-logo-social.png?v=2023-11",
-      "description": "Live Bitcoin Price (BTC - USD), chart and historical prices from Markets Insider."
+      "headline": "Coinbase, BlackRock Back Push to Fortify Bitcoin\u2019s Tech Defense",
+      "source": "Bloomberg",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT3d2c01saVAwOTY0SzVGdnhfSnVTVE1YY3d4emNFT01Qa2ZoSTZtWXJtT3psVGlheXJtbTlkZGFCeFBRcEdHby1jYnhmbTBUUlBaZVlJVGRsS3U4UDZiQzNKQlF1WEV1bnFNbTJyZ09Hd0otLVNfWGZycWVZVUdmMGRwZ01FVHdIS21LVEMtM1BDTTlNZlBQMWNGZXVuaW9COC1tYXlFbFRvS3gzanU4blJwWQ?oc=5",
+      "pub_date": 1796678504.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-07/coinbase-blackrock-back-push-to-fortify-bitcoin-s-tech-defense",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc01BOUhnZ1N2MlpuWkMzaTk2MnRiMWlPNDJqX05mNEFwSmc2Y2dVbU5SQzlpNTRlVE1NbjZGR0l5SUVMVGllWm9jM0p5Q2ttWGNiYUswdFhEaVg3SDExdEU5SEQydGxCWDVYam1nLXNWdER6VzhTUTMzZjUzbnpBVXgzM2VRUjBEQUVzeFRpZ3p0MXRRVHE1M09NSldIaEkyOTdDOVlR?oc=5",
+      "pub_date": 1796665564.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/blackrock-coinbase-galaxy-throw-weight-174604266.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/0f3e3a8bb36760e35d6ade1fe63bb884eb4ad319e94f16b243292a711da142d5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdecrypt_157%2F31d4a4a6846e84347151a1e99e5dc17b.png",
+      "description": "The Bitcoin Security Consortium pledged to fund, review and test developers' plan to add post-quantum signatures, while respecting Bitcoin's open development process."
+    },
+    {
+      "headline": "BlackRock, Coinbase and Seven Other Firms Back Bitcoin Developers' Post-Quantum Signature Plan",
+      "source": "unchainedcrypto.com",
+      "source_url": "https://unchainedcrypto.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPLWVxR3RjSS13aTk5a0tfN0lGN1pYNW9TdVZaS284NUluZzlPN0tWX2dQMTZlSkZNUHNJbzl3ejlrdW1vZ2NjMGlydF83ZlRJNVZVanJLbG9udk1vUDdHc1RnTXVMZWhqeUFsWmV2Ri1hR1hLQXZRVXl1YnV0NTAxWHotb1FuMDNweUV1c0I4ODRsbHY4eXJOOEZ2UWtrd3o4d3FGUmUxVHZGRVJRTzRPbC1SXzUwWXZVWF8zTy1B?oc=5",
+      "pub_date": 1796728500.0,
+      "article_url": "https://unchainedcrypto.com/blackrock-coinbase-and-seven-other-firms-back-bitcoin-developers-post-quantum-signature-plan/",
+      "image": "https://unchainedcrypto.com/wp-content/uploads/2026/12/2026-12-08-bitcoin-consortium-crypto-upgrade.webp",
+      "description": "The Bitcoin Security Consortium said its members will help fund, review and test the proposals, as a group of contributors shared a proposed design for the upgrade."
+    },
+    {
+      "headline": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+      "source": "Decrypt",
+      "source_url": "https://decrypt.co",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM3ZWbnRzSFZtM2NBOURHeXdDZjFuVXRYcC1WT09iUEJiTFhMU1lpYmlPOTFobEhjODduaWVvTG9Yc1VZLWR0UU9pQ19BUDYxNEQwbGlHMFhtN3Iwa2hTZ3l5WXEwWVRWVlp1blBxYnBla2g2NFJtOWtTRG92SzNHZEdzeGk3a2dhUGJ6WjJ2R09Xdlh6Ql9LUFNSSDBBY29CeXIxbw?oc=5",
+      "pub_date": 1796727136.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+      "source": "The Block",
+      "source_url": "https://www.theblock.co",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWnVYUE1naUdVSXpDMDBuUUpDQkRHbEFVM1RUMEp4RXFCYll2WEFxLWNtX0ZMem5xRzFCelRtUmt0eE5RSF8xR1hyLXhaTHFvbVdyVmlLQlJudW1FM0NPT016Z0Z4cndLcVFkWlFRb1ZDaGpKNnVNZDV6MlFXbU9HWFU3SmxoRExtZm1tZkJHRXZudnZnZ3pmUUhSLVhNcHFMbzJvemFlbWJoYXNoV3BjaF9oaUJaN0dwNTdsMi1PdHZIU0pVeVpTck1qNkw0T19hMHc?oc=5",
+      "pub_date": 1796725860.0,
+      "article_url": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-24.png",
+      "description": "The debt-free company sold 2,991 BTC at an average net price of $58,446 as it shifts toward AI data centers."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-08T04:55:52.862666+00:00"
+  "fetched_at": "2026-12-08T16:15:59.611129+00:00"
 }
