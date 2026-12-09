@@ -5,13 +5,13 @@
       "name": "sculta",
       "owner": "wrong-nebula",
       "owner_avatar": "https://avatars.githubusercontent.com/u/263823322?v=4",
-      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/sculta",
       "preview_image": "https://opengraph.githubassets.com/98f3fa1c569455f899030bf727d7202d928cfe08eafa08377605c664903a09d6/wrong-nebula/sculta",
-      "stars": 13608,
-      "stars_display": "13.6k",
-      "forks": 1114,
-      "forks_display": "1.1k",
+      "stars": 14038,
+      "stars_display": "14.0k",
+      "forks": 1153,
+      "forks_display": "1.2k",
       "language": "Rust",
       "topics": [
         "3d",
@@ -20,7 +20,7 @@
         "cad",
         "gltf"
       ],
-      "updated_at": "2026-12-08T14:26:31Z"
+      "updated_at": "2026-12-08T22:08:35Z"
     },
     {
       "full_name": "alesha-pro/llm.asm",
@@ -30,10 +30,10 @@
       "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "url": "https://github.com/alesha-pro/llm.asm",
       "preview_image": "https://opengraph.githubassets.com/6acae72ec815118e404735729a0b77908c961cb3420b225fc243456ae2eeef06/alesha-pro/llm.asm",
-      "stars": 6698,
+      "stars": 6749,
       "stars_display": "6.7k",
-      "forks": 986,
-      "forks_display": "986",
+      "forks": 991,
+      "forks_display": "991",
       "language": "Assembly",
       "topics": [
         "assembly",
@@ -42,7 +42,7 @@
         "gpu",
         "llm"
       ],
-      "updated_at": "2026-12-06T13:06:08Z"
+      "updated_at": "2026-12-08T19:26:15Z"
     },
     {
       "full_name": "simplexai-labs/linger",
@@ -52,10 +52,10 @@
       "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech\u2019s grip on AI by bringing powerful local AI to everyday computers through efficient model\u2013harness co-design, so everyone can run their own.",
       "url": "https://github.com/simplexai-labs/linger",
       "preview_image": "https://repository-images.githubusercontent.com/1452175380/82670003-b765-410c-8566-9c1675720087",
-      "stars": 6404,
+      "stars": 6430,
       "stars_display": "6.4k",
-      "forks": 571,
-      "forks_display": "571",
+      "forks": 574,
+      "forks_display": "574",
       "language": "TypeScript",
       "topics": [
         "agent-teams",
@@ -64,7 +64,7 @@
         "local-ai",
         "local-llm"
       ],
-      "updated_at": "2026-12-08T16:13:42Z"
+      "updated_at": "2026-12-08T23:19:30Z"
     },
     {
       "full_name": "nexu-io/opengame",
@@ -74,10 +74,10 @@
       "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
       "url": "https://github.com/nexu-io/opengame",
       "preview_image": "https://repository-images.githubusercontent.com/1471624301/e913bd79-c296-47cb-a727-ff4124bedcf2",
-      "stars": 6229,
-      "stars_display": "6.2k",
-      "forks": 950,
-      "forks_display": "950",
+      "stars": 6279,
+      "stars_display": "6.3k",
+      "forks": 954,
+      "forks_display": "954",
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -86,7 +86,7 @@
         "claude-code",
         "codex"
       ],
-      "updated_at": "2026-12-08T16:14:38Z"
+      "updated_at": "2026-12-09T01:55:37Z"
     },
     {
       "full_name": "ZiChuanLan/freebie-radar",
@@ -96,10 +96,10 @@
       "description": "\u767d\u5ad6\u4e0e\u8d44\u8baf\u8d44\u6e90\u805a\u5408\u96f7\u8fbe\uff1a100+\u4e2a\u6e90\u5b9a\u65f6\u91c7\u96c6 + AI \u4e8c\u5ba1\u8fc7\u6ee4\u5047\u798f\u5229 + \u83b7\u53d6\u65b9\u5f0f\u5206\u7ea7\u9694\u79bb\u62bd\u5956/\u8bd5\u7528/\u63a8\u5e7f + Telegram \u5373\u65f6\u63a8\u9001",
       "url": "https://github.com/ZiChuanLan/freebie-radar",
       "preview_image": "https://opengraph.githubassets.com/527c8708a369e0bb0acba34ac9c975886dc6786e632d479693b440511e570cc9/ZiChuanLan/freebie-radar",
-      "stars": 5202,
+      "stars": 5223,
       "stars_display": "5.2k",
-      "forks": 646,
-      "forks_display": "646",
+      "forks": 647,
+      "forks_display": "647",
       "language": "TypeScript",
       "topics": [],
       "updated_at": "2026-12-08T14:14:36Z"
@@ -124,7 +124,7 @@
         "codex",
         "copilot"
       ],
-      "updated_at": "2026-12-07T23:04:21Z"
+      "updated_at": "2026-12-08T20:46:07Z"
     },
     {
       "full_name": "FrigadeHQ/yogurt",
@@ -134,10 +134,10 @@
       "description": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
       "url": "https://github.com/FrigadeHQ/yogurt",
       "preview_image": "https://repository-images.githubusercontent.com/1453132706/97e29410-2cc5-4b5b-9223-bcec6ec9ca4a",
-      "stars": 4383,
+      "stars": 4403,
       "stars_display": "4.4k",
-      "forks": 421,
-      "forks_display": "421",
+      "forks": 424,
+      "forks_display": "424",
       "language": "TypeScript",
       "topics": [
         "ai-meeting-assistant",
@@ -146,7 +146,7 @@
         "granola-alternative",
         "linux"
       ],
-      "updated_at": "2026-12-08T12:37:43Z"
+      "updated_at": "2026-12-09T01:47:11Z"
     },
     {
       "full_name": "pierridotite/mobile-agent-testers",
@@ -156,10 +156,10 @@
       "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
       "url": "https://github.com/pierridotite/mobile-agent-testers",
       "preview_image": "https://repository-images.githubusercontent.com/1460452633/e9e71cf3-4c59-4b76-bd47-c15c7010b355",
-      "stars": 4067,
+      "stars": 4098,
       "stars_display": "4.1k",
-      "forks": 475,
-      "forks_display": "475",
+      "forks": 479,
+      "forks_display": "479",
       "language": "Python",
       "topics": [
         "accessibility-testing",
@@ -178,10 +178,10 @@
       "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
       "url": "https://github.com/opensetlabs/openset-llm",
       "preview_image": "https://opengraph.githubassets.com/7e7bd7ef6247e889e77f9c1a252c82538fc4293cd081eb1d336440e3c1093b38/opensetlabs/openset-llm",
-      "stars": 3585,
+      "stars": 3594,
       "stars_display": "3.6k",
-      "forks": 413,
-      "forks_display": "413",
+      "forks": 415,
+      "forks_display": "415",
       "language": "Python",
       "topics": [
         "ai",
@@ -193,32 +193,26 @@
       "updated_at": "2026-12-04T04:32:12Z"
     },
     {
-      "full_name": "erkamyaman/unslop-anything",
-      "name": "unslop-anything",
-      "owner": "erkamyaman",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/88717125?v=4",
-      "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
-      "url": "https://github.com/erkamyaman/unslop-anything",
-      "preview_image": "https://opengraph.githubassets.com/501e5dcc506e8420b01eab0fe2a7ddd40d95a4b4856e468ae18f1e27fbaf97dc/erkamyaman/unslop-anything",
-      "stars": 3391,
-      "stars_display": "3.4k",
-      "forks": 301,
-      "forks_display": "301",
-      "language": "JavaScript",
-      "topics": [
-        "accessibility",
-        "agent-skills",
-        "agent-skills-tools",
-        "agents",
-        "agentskills"
-      ],
-      "updated_at": "2026-12-07T21:14:44Z"
+      "full_name": "Immortal-Protocols/lastbook",
+      "name": "lastbook",
+      "owner": "Immortal-Protocols",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/223367958?v=4",
+      "description": "Offline knowledge AI, maps and videos for survival and rebuilding",
+      "url": "https://github.com/Immortal-Protocols/lastbook",
+      "preview_image": "https://opengraph.githubassets.com/a30dee072ac4b882aa650314832bef97fbd4b8dceebefb6136f2e9b8a06ff9a0/Immortal-Protocols/lastbook",
+      "stars": 3262,
+      "stars_display": "3.3k",
+      "forks": 418,
+      "forks_display": "418",
+      "language": "Python",
+      "topics": [],
+      "updated_at": "2026-12-07T11:05:14Z"
     }
   ],
   "query": "ai",
-  "search_query": "ai created:>2026-11-08",
+  "search_query": "ai created:>2026-11-09",
   "days": 30,
   "limit": 10,
-  "total_count": 718919,
-  "fetched_at": "2026-12-08T16:15:34.330908+00:00"
+  "total_count": 712822,
+  "fetched_at": "2026-12-09T02:00:04.784796+00:00"
 }

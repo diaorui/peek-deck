@@ -5,6 +5,36 @@
   "search_query": "robotics",
   "articles": [
     {
+      "headline": "This AI Startup Uses Tactile Gloves To Collect Data For Robots",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYkZWeVJCZmNJSXlINnZheEpnUGZ0cEFHeXAtLVdGRllTUXlMMVNyV012VnJQNC1ESjVBSHhjbklBZzBvWE42NXRqUGZXLXhYdXY1NVdMRzk5ckl3eW1BT0tzamV6QXlwTTZjWnhOYWZpWllQR0k4TFJDaEhReEZabEZybmwzaUlXNkNxT2hET1Zva3N5emR5eVFaTEFVaE9XcnR2LTJ2d1BSOGxoaHVNWDhYVExJUFk?oc=5",
+      "pub_date": 1796749838.0,
+      "article_url": "https://www.forbes.com/sites/the-prompt/2026/12/08/how-a-27-year-old-sci-fi-fan-built-a-14-billion-robotics-startup/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "AMD Acquires Robotec.ai to Advance Physical AI and Robotics Simulation",
+      "source": "AMD",
+      "source_url": "https://newsroom.amd.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYk13aTU5cmxnTmxxU2c1RE92UkVxdlFYVnM4QWIyME9WdXFkR3lhZ2V6aXNJRjV2UjJlVVE3UTBmM2RJbGhxUmt0VjVUdHF2RTVNUXg2bFN3TzhLaEI0ckRYYjVFMm9nQk5kcW5NeHBtMkpJX05zSHVBRnZmektwWURNbmE2WFU?oc=5",
+      "pub_date": 1796731120.0,
+      "article_url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+      "image": "https://newsroom.amd.com/images/2026/12/eae325a0-7c6e-4501-b51f-2e038d80bd0d.jpg",
+      "description": "Acquisition combines Robotec.ai\u2019s simulation technology with the AMD computing portfolio to simplify testing and help developers."
+    },
+    {
+      "headline": "Russia Buys Chinese Deep-Sea Robots With Potential Military Use",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUXlZNDR6SHBPczlQM3JnMGhWX25zQjlfLTlVejNGM1FiZklZbDlwZkpkSi1HMktZQ1duVG52bkV6T0hHQmZHN29COFZYenJKV0VEb19faGJmU3lRUDNxWElmanZWc1lFVTBZMFRiMU9xelIxaEZjZjFSNGlTUUFNLTVUNWhDbXY4UUxaVFJnR0t6RFh0N0pMcy1aaXlQeWZZVmR2SVVKUmRHLUE3M0tFaW9EX3g?oc=5",
+      "pub_date": 1796774460.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-09/russia-buys-chinese-deep-sea-robots-with-potential-military-use",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "Innovating the delivery experience with new, collaborative technology",
       "source": "About Amazon",
       "source_url": "https://www.aboutamazon.com",
@@ -25,24 +55,34 @@
       "description": "Amazon says the robots are meant to operate alongside delivery drivers but could take on some work, like dropping off an item while a driver organizes packages."
     },
     {
-      "headline": "Amazon confirms it\u2019s testing rolling delivery robots that climb stairs, after sightings in Austin",
-      "source": "GeekWire",
-      "source_url": "https://www.geekwire.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQVlhUEQ2UTFOODBXZ1Jfb2F0UUJaRGRlQnF3ZkI2WkJjOF9qUTJHTE5fZEhDMjdDMTR6anBDY25fVEFxa1ZiSHJ6aUlDWGlLaDkyMFB2VGVuNThMWDYyR3JjNlZLMTFZREdDbGRMV21jblRabWxva1BjbjhJYUZlekxsQk9MelBsVm5Cc3oxNDBZNUdwaUhOTUVNTlNjQXlvOGJ1Z0ljcUhETE1PR0J5TV8xSjhhN3pJS2FTeGcyMG85R0tT?oc=5",
-      "pub_date": 1796693027.0,
-      "article_url": null,
-      "image": null,
-      "description": null
+      "headline": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "source": "Ars Technica",
+      "source_url": "https://arstechnica.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZGJIelBOUTlWMl9vYkNNZEpXbC0yOENYX0tRa3phRXRxTzM1ZGxoSkwwcGN6SmtGZTZyVS1Pb0cydllsYUh4YUx6ajd2QTlrWWY3ZlRTM3hsc2ltazF5V1EzMjRRdFhpT0hrTWNHM2F0R2FVVVhLNVc4Z29NUkJMM0ZjVlVkWXF3Mm9DejlYVXMyNkFGbU9sb1k5ZlhVRzNSV0pIRi0yTk9UMllj?oc=5",
+      "pub_date": 1796759630.0,
+      "article_url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-robot-1152x648.jpeg",
+      "description": "Amazon\u2019s new delivery robots are part of a broader push into robotics, drones."
     },
     {
-      "headline": "AMD Acquires Robotec.ai to Advance Physical AI and Robotics Simulation",
-      "source": "AMD",
-      "source_url": "https://newsroom.amd.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYk13aTU5cmxnTmxxU2c1RE92UkVxdlFYVnM4QWIyME9WdXFkR3lhZ2V6aXNJRjV2UjJlVVE3UTBmM2RJbGhxUmt0VjVUdHF2RTVNUXg2bFN3TzhLaEI0ckRYYjVFMm9nQk5kcW5NeHBtMkpJX05zSHVBRnZmektwWURNbmE2WFU?oc=5",
-      "pub_date": 1796731120.0,
-      "article_url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
-      "image": "https://newsroom.amd.com/images/2026/12/eae325a0-7c6e-4501-b51f-2e038d80bd0d.jpg",
-      "description": "Acquisition combines Robotec.ai\u2019s simulation technology with the AMD computing portfolio to simplify testing and help developers."
+      "headline": "Anthropic is building robots in-house, a job posting revealed. It took the listing down after we asked.",
+      "source": "Business Insider",
+      "source_url": "https://www.businessinsider.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR1RmSnFjTHNlWGEtNy1NSXZnLVNlbFVRdWVtczYyZkdMSjFUTkpsQUpBalBzRV9Mc1l2MnVoazN1WVl5S0FjcTc0QkY4NTBPZ2dHZDV5TU00UjhUWDFZc3NST2JKaEFRUUFPMnZVRnJETlNiSGJJZGQ3SGFVTFJMSnNvOWRxMnRUSFpKMksyVnpCOVk2MjhtU3BDcTlTMVFuRE5KaHFMYlY?oc=5",
+      "pub_date": 1796773200.0,
+      "article_url": "https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12",
+      "image": "https://i.insider.com/6b18aded26e650c15721d1d0?width=1200&format=jpeg",
+      "description": "Anthropic posted a job listing for a security researcher to work on \"our in-house robot builds.\" It took down the listing after we reached out."
+    },
+    {
+      "headline": "Burro raises $30m to scale Swiss army knife of ag robotics: \u2018A great robot blends into the background\u2019",
+      "source": "AgFunderNews",
+      "source_url": "https://agfundernews.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcUlyR1BFR1dZWkxJTERwcjcyaGM4bVh2M2FfOTNELWpfSW1uZkFtalZHR2dSMk5KVjgtNWVidDFuTWd3TkZ2dHY4c0ppUHFUZ2dVU1h6Vm1HTjl2a183UUVkUy05eldMbVdWbHd0eUVWczM1OUFFNTZIRmlDNVBvaXNQZnZrNDVYSmZ4TVlHWFpsNWloZl9MQ2E5R1d1ZnBndjc3WmV4VU12SGExNUY5SW5TbXp0cUJhRWxHdjhlWDg?oc=5",
+      "pub_date": 1796738433.0,
+      "article_url": "https://agfundernews.com/burro-raises-30m-to-scale-swiss-army-knife-of-ag-robotics-a-great-robot-blends-into-the-background",
+      "image": "https://agfundernews.com/wp-content/uploads/2026/12/Charlie-Anderson-CEO-Burro-Image-credit-Burro-1024x616.png",
+      "description": "In robotics, boring is good, says Burro CEO Charlie Andersen. \u201cTo me, a great robot blends into the background. It\u2019s boring and predictable.\""
     },
     {
       "headline": "The Bristol lab building AI robots to help independent living",
@@ -55,56 +95,16 @@
       "description": "Jackie Redgate, who is testing a prototype robot to assist with walking, says the help is brilliant."
     },
     {
-      "headline": "Jensen Huang Says \u2018Physical AI Has Arrived.\u2019 These Are the Top 10 Robotics and Physical AI Stocks Already Making Money From It.",
-      "source": "Barchart.com",
-      "source_url": "https://www.barchart.com",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNURtWEFjaUY2dF81LU9KQVpOYVdXRURZQlZpZ0FMbC13eE5DNmZiUVIwN1l3T0ZvaTVwNnV4NExNTTl5S1dUdzZmWjFfUnQtNTlleE5hM2xGdlpOeFZoVHZzbm9weV9oVTVDNmxYTXhSR21MUmsyc3BaTmg0NDV6YUNJWmxkbkpKYmI1cU1PdXAxSFh6YzlyLUlVR3RIc3FJX2kwRVhwNklQS2NsN2RfdVFhN0JwOWY2WElIT0NlS3VsemxyVVhjSjVNZzA4Zm5VU2VOTF93cTVONFlaUUNWSVlMQ09iM0Rla2ROcVc5ZkpRM0dRZlZoZVZ2bw?oc=5",
-      "pub_date": 1796575696.0,
-      "article_url": "https://www.barchart.com/story/news/9162016/jensen-huang-says-physical-ai-has-arrived-these-are-the-top-10-robotics-and-physical-ai-stocks-already-making-money-from-it",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Robots Are the Latest Casualty in the US-China AI Fight",
-      "source": "Bloomberg",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNW1FeW5CdTRWRGVZZHJHMV9sT0wwTEtReHJ6Skpob1NqQndqRGpTV0d6dkpjNURsSFAwSXkwQ3hEYW81MF9tMjdQWTEwUEdkcjViSVd6NW9UZWFtZ1hxcTNBa1FCcUg0MGFPbURhejZzdDRONWcxNkJJZVdKVmZVUEdmbW93aFJnNGYwdk9XSVk4cXdwNlc1NWdoQnpXWVFKZHo5YU95MEFMSlJFNE1mLWhxX250X05vWEE?oc=5",
-      "pub_date": 1796729281.0,
-      "article_url": "https://www.bloomberg.com/news/newsletters/2026-12-08/china-targets-us-ai-lead-with-new-humanoid-robot-export-controls",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "China Built Its Robot Supply Chain In 20 Years. Ex-NASA Robotics Chief Says America Can Do It In 5",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbGZnM29TM1JqOGpqUFFBZjB1dGduZG8tOE95eC1ZVGRUSEtfYmM2aFZMTEFJdk9HSVp4ZlRCMmIwSWlqZ0l3bURGU0dieEdaYnBTcXdwQmZvbm1rX2N6eEsxSVdISFBkN3Bqd20ySnVoVkh5ckpHV0N1cXFtczB6aFRmczJVQU4xV0xUWGFZWndNT2wzTlJWTlpfOGtBQlNiLTRVb0M0ekRSUTFWWHkzQjExY3lwTTZ5d2ZXVGRNNkk1bDZnYlJpcjNPb3d0M1lmR0t0dUU4SVpiSWx2Q3pDN0dDdlZMUQ?oc=5",
-      "pub_date": 1796680405.0,
-      "article_url": "https://www.forbes.com/sites/johnkoetsier/2026/12/07/china-built-its-robot-supply-chain-in-20-years-ex-nasa-robotics-chief-says-america-can-do-it-in-5/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Beyond humanoids: China\u2019s military robotics ambitions",
-      "source": "Breaking Defense",
-      "source_url": "https://breakingdefense.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV0hjZVNDRk1iOWd2STVHb3VJSUZSbDZZTENYcldYTTR4WlQ0RFFRLTFIcFV2dnVOa01wMmhacUhzendTa19pbWlJM0RyaVJ3c1VNZWd6TEExdzYxaF9DZmFtQTJBUG9FVjNEZjh4VUFRSHYzalJLbUdIVG9hV0V2OGhQb2R5RDBIQ2FzS0tFWWVSZw?oc=5",
-      "pub_date": 1796665097.0,
-      "article_url": "https://breakingdefense.com/2026/12/beyond-humanoids-chinas-military-robotics-ambitions/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "$650 3D-printed robotic hand could change robotics",
-      "source": "Fox News",
-      "source_url": "https://www.foxnews.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdlZsQ0hLbWUyWlV6MHllaFo5Tk1IQjR6QzhqRi1jTnl6MVFHcmVIN3d6TXNhTGpXcjJSOEUteUZnU1lVU1V0UFFqTEh5R0tiUHV4UkYySldSQTZvd0JGbGhZaWY3a1hWNG5lZzFLeENKY3hmOXAtTmtkZkxvRE02Qno0NW3SAYoBQVVfeXFMUENSUU9kXzM3OGZ3Z3FCQzBJNklQZm9oS180RVpBczVLajZ3SkZyb1VqcUdwREVxSlFzcE9JdGxTWHlHWWUzT2pqLTNhRGJwU0FwdTlLQkQ3dFZPQWhFQlVIRDhTbHlNbk1uNlZwdTlHYlZrU3hsQ2RWcWcxenQ3QWhSMVZ2Z1E3SjZR?oc=5",
-      "pub_date": 1796579446.0,
-      "article_url": "https://www.foxnews.com/tech/650-3d-printed-robotic-hand-could-change-robotics",
-      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/3d-printed-robot-hand.jpg",
-      "description": "NJIT's 3D-printed PHD-Hand costs under $650, can open containers and tools and perform sign language gestures, aiming to be a Ford Model T of robot hands."
+      "headline": "SF Robotics Startup Founders Sue Each Other Over Millions as Employees Wait For Back Pay",
+      "source": "SFist",
+      "source_url": "https://sfist.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOejFqWVI2ZUdvV195V2Q1dFB5U1pOSW5CdWt0NDFBU3RXdUtOcWcwRTJiWnVtVmdCOUhKWU9yVHB1RUxNVS04dVVqSjhsVmFQdm9wYUdBcGVOS1ZzVzIyaWt2eHlsV1c4eGxWX3k1YXdmc1ZkN0JISE1QRGNHOE1IQVdkMkxvUWZ6ZUMxSDBub2dqbS11eThBb2d0UGZscWhiWHBsRl80TmVYMmRUckNVbFdSX05qZUUtMHc?oc=5",
+      "pub_date": 1796757645.0,
+      "article_url": "https://sfist.com/2026/12/08/sf-robotics-startup-founders-sue-each-other-over-millions-as-employees-wait-for-back-pay/",
+      "image": "https://img.sfist.com/2026/12/Foundation_Future_Industries_Phantom_mk1.jpg",
+      "description": "An SF robotics startup is fighting over millions in allegedly misused funds, including lavish trips and a $4.6 million home loan, while employees go unpaid and production has reached less than 1% of its most ambitious target."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-08T16:16:10.680037+00:00"
+  "fetched_at": "2026-12-09T02:00:47.975507+00:00"
 }
