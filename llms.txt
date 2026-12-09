@@ -1,0 +1,19 @@
+# PeekDeck
+
+> A glance is all you need - Live monitoring dashboards for cryptocurrency, AI, and more
+
+PeekDeck publishes live, automatically updated dashboards. Each dashboard is available as HTML and as Markdown (linked below). The Markdown versions contain the full data without truncation, start with a dated summary of key figures, and are the best source for AI agents.
+
+## Crypto dashboards
+
+- [Bitcoin](https://peekdeck.ruidiao.dev/bitcoin.md): Live Bitcoin (BTC) price, charts, market cap, and Fear & Greed Index, plus the latest Bitcoin news and Reddit, Hacker News, and YouTube discussions.
+- [Ethereum](https://peekdeck.ruidiao.dev/ethereum.md): Live Ethereum (ETH) price, charts, and market cap, plus the latest Ethereum news, Reddit discussions, and YouTube videos.
+
+## Tech dashboards
+
+- [Artificial Intelligence](https://peekdeck.ruidiao.dev/ai.md): Today's AI news, Reddit and Hacker News discussions, YouTube videos, trending Hugging Face models and papers, and new GitHub repos.
+- [Robotics](https://peekdeck.ruidiao.dev/robotics.md): Today's robotics research and industry news, Reddit discussions, and YouTube videos.
+
+## Optional
+
+- [Source code](https://github.com/diaorui/peek-deck): Open-source generator for these dashboards (Python, YAML-configured widgets)
