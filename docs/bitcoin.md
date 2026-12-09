@@ -3,13 +3,13 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-09T02:00:50.355193+00:00'
+updated: '2026-12-09T14:40:19.822450+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- videos
 - news
+- videos
 - social
 - cryptocurrency
 ---
@@ -18,9 +18,9 @@ data_types:
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 09, 2026 02:00 UTC):** Bitcoin price is $47,425.75. Price change: +1.4% (24h), -9.7% (7d), -35.3% (30d), -38.2% (90d), -48.1% (1y). Market cap is $958.98B (rank #1). All-time high is $126,080.00 (-62.2% from current price). Crypto Fear & Greed Index is 5 (Extreme Fear). Top headline: "Is bitcoin dead, for real this time?" (The Economist).
+**Summary (as of Dec 09, 2026 14:40 UTC):** Bitcoin price is $49,542.29. Price change: +7.9% (24h), -5.4% (7d), -32.3% (30d), -35.2% (90d), -45.6% (1y). Market cap is $1001.73B (rank #1). All-time high is $126,080.00 (-60.6% from current price). Crypto Fear & Greed Index is 5 (Extreme Fear). Top headline: "Is bitcoin dead, for real this time?" (The Economist).
 
-**Last Updated:** December 09, 2026 at 02:00 UTC  
+**Last Updated:** December 09, 2026 at 14:40 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,33 +40,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $47,425.75
+### $49,542.29
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** +1.4%  
-**7d:** -9.7%  
-**30d:** -35.3%  
-**90d:** -38.2%  
-**1y:** -48.1%  
+**24h:** +7.9%  
+**7d:** -5.4%  
+**30d:** -32.3%  
+**90d:** -35.2%  
+**1y:** -45.6%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $958.98B
+**Market Cap:** $1001.73B
 Rank #1
 
-**Circulating Supply:** 20,122,903 BTC
+**Circulating Supply:** 20,122,972 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--62.2%
+-60.6%
 
 **All-Time Low:** $67.81
-+70178.7%
++73213.7%
 
 ---
 
@@ -91,7 +91,7 @@ Hit my goal of a quarter of a bitcoin, feels good
 
 We’re so back! /s
 
-23d ago
+24d ago
 
 ---
 
@@ -119,7 +119,7 @@ Trezor confirmed three Safe 5 hardware wallets sold through Southeast Asian rese
 
 **[It's so over guys!!!](https://www.reddit.com/r/Bitcoin/comments/1xwnz3q/its_so_over_guys/)**
 
-23d ago
+24d ago
 
 ---
 
@@ -127,7 +127,7 @@ Trezor confirmed three Safe 5 hardware wallets sold through Southeast Asian rese
 
 62 > 64.5
 
-23d ago
+24d ago
 
 ---
 
@@ -149,7 +149,7 @@ I really have no words of hope. But I am holding on.
 
 What is going on with Bitcoin today?
 
-23d ago
+24d ago
 
 ---
 
@@ -159,79 +159,87 @@ What is going on with Bitcoin today?
 
 **[Is bitcoin dead, for real this time?](https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time)**
 
-The Economist • 6h ago
+The Economist • 19h ago
 
 ---
 
-**[GameStop dumps $329 million in bitcoin after buying at much higher prices](https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price)**
+**[Bitcoin briefly tops $48,000 as AI labs calm encryption panic, but choppy trading ahead](https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html)**
 
-CoinDesk • 3h ago
+Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.
 
----
-
-**[Strategy is more than $20 billion underwater on bitcoin: Chart of the Day](https://finance.yahoo.com/markets/crypto/article/strategy-is-more-than-20-billion-underwater-on-bitcoin-chart-of-the-day-110000013.html)**
-
-Strategy is down more than $20 billion on bitcoin yet has about three years of cash.
-
-Yahoo Finance • 15h ago
+CNBC • 2d ago
 
 ---
 
-**[Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow](https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html)**
+**[Texas lost half of its $10 million Bitcoin investment](https://www.texastribune.org/2026/12/09/texas-bitcoin-fund-loss-hacking-artificial-intelligence/)**
 
-Binance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny.
-
-CNBC • 23h ago
+The Texas Tribune • 3h ago
 
 ---
 
-**[Bitcoin Pares Losses on Anthropic Move as $35,000 Puts Draw Bids](https://www.bloomberg.com/news/articles/2026-12-08/bitcoin-pares-losses-on-anthropic-move-as-35-000-puts-draw-bids)**
+**[Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch](https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html)**
 
-Bloomberg.com • 4h ago
+Bitcoin fell to a nearly three-year low as AI security fears added to pressure from record ETF outflows and high Treasury yields, Deutsche Bank says.
 
----
-
-**[Bitcoin bust is a sideshow to Wall Street’s new casino economy](https://www.seattletimes.com/business/bitcoin-bust-is-a-sideshow-to-wall-streets-new-casino-economy/)**
-
-The Seattle Times • 1d ago
+CNBC • 1d ago
 
 ---
 
-**[Trump’s Truth Social Made a Staggeringly Bad Bet on Bitcoin](https://futurism.com/future-society/trumps-truth-social-made-a-staggeringly-bad-bet-on-bitcoin)**
+**[GameStop Dumps All Bitcoin Holdings—Sells $329 Million Worth At Nearly 20% Loss](https://www.forbes.com/sites/siladityaray/2026/12/09/gamestop-dumps-all-bitcoin-holdings-sells-329-million-worth-at-nearly-20-loss/)**
 
-President Donald Trump's Truth Social platform has made yet another crypto blunder -- and its stock is suffering.
-
-Futurism • 5h ago
+Forbes • 4h ago
 
 ---
 
-**[Had You Invested $10,000 in Bitcoin 5 Years Ago, Here's the Surprising Amount You'd Have Today](https://www.fool.com/investing/2026/12/08/had-you-invested-usd10-000-bitcoin-5-years-ago-surprising-amount-today/)**
+**[GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin](https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545)**
 
-Bitcoin is currently in the throes of its worst sell-off since 2022.
+The video game retailer liquidated its entire bitcoin treasury during the quarter ended Oct. 31, selling roughly 3,858 BTC for $328.7 million.
 
-The Motley Fool • 16h ago
-
----
-
-**[Bitcoin's price keeps falling as crypto loses its swagger. Here's how it can find its footing.](https://www.businessinsider.com/bitcoin-price-crash-crypto-selloff-investors-outlook-etfs-interest-rates-2026-12)**
-
-Bitcoin's failed rallies, record ETF outflows, and encryption fears have investors looking for a reason to return.
-
-Business Insider • 15h ago
+The Block • 10h ago
 
 ---
 
-**[Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts](https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186)**
+**[GameStop exited its entire Bitcoin treasury, selling coins at nearly 20% below purchase price](https://qz.com/gamestop-bitcoin-treasury-exit-below-purchase-price-120926)**
 
-The design would use a Merkle tree of Tapscript-like Scripts, with the SHRINCS signature scheme as a cornerstone and the P-521 elliptic curve as an option to ease adoption.
+The retailer sold about 3,858 Bitcoin for $328.7 million and delivered about 864 more to settle options, leaving none on its balance sheet
 
-The Block • 20h ago
+Quartz • 52m ago
+
+---
+
+**[Bitcoin’s Price Has Been Dropping. Here’s How Many Americans Actually Own Crypto](https://www.investopedia.com/bitcoin-s-price-has-been-dropping-here-s-how-many-americans-actually-own-crypto-btc-12355731)**
+
+Crypto has had a wild ride, but how many Americans actually own it? Here’s what the latest surveys show about who holds digital assets.
+
+Investopedia • 19h ago
+
+---
+
+**['Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning](https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash)**
+
+Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings.
+
+Decrypt • 16h ago
+
+---
+
+**[Leading crypto experts reveal truth about Bitcoin's death spiral](https://www.thisismoney.co.uk/money/crypto/article-16353667/Truth-Bitcoin-death-spiral-prices-plunge-fears-collapse.html)**
+
+The digital money has plummeted two-thirds in value since the end of September last year, when it stood at more than $120,000 a Bitcoin, to as low as $41,000 this month.
+
+This is Money • 55m ago
 
 ---
 
 ---
 
 ## HackerNews: "bitcoin"
+
+**[GameStop exits its entire Bitcoin position at below purchase price](https://news.ycombinator.com/item?id=50816784)**
+
+⬆️ 278 • 💬 191 • 14h ago • [coindesk.com](https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price)
+
+---
 
 **[I pen plotted secp256k1 (Bitcoin's elliptic curve)](https://news.ycombinator.com/item?id=50763308)**
 
@@ -253,7 +261,7 @@ Bitcoin saw its "largest capitulation day ever," on Thursday, according to data 
 
 Contribute to EspressoSystems/PQSB development by creating an account on GitHub.
 
-⬆️ 50 • 💬 47 • 2d ago • [GitHub](https://github.com/EspressoSystems/PQSB)
+⬆️ 50 • 💬 47 • 3d ago • [GitHub](https://github.com/EspressoSystems/PQSB)
 
 ---
 
@@ -265,19 +273,19 @@ Contribute to EspressoSystems/PQSB development by creating an account on GitHub.
 
 **[Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption](https://news.ycombinator.com/item?id=50790346)**
 
-⬆️ 19 • 💬 10 • 1d ago • [reuters.com](https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/)
+⬆️ 19 • 💬 10 • 2d ago • [reuters.com](https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/)
 
 ---
 
 **[Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption](https://news.ycombinator.com/item?id=50770557)**
 
-⬆️ 17 • 💬 0 • 3d ago • [nytimes.com](https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html)
+⬆️ 17 • 💬 0 • 4d ago • [nytimes.com](https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html)
 
 ---
 
 **[What if Bitcoin got cracked and nothing replaced it? It just went away.](https://news.ycombinator.com/item?id=50773466)**
 
-⬆️ 16 • 💬 31 • 3d ago
+⬆️ 16 • 💬 32 • 4d ago
 
 ---
 
@@ -285,7 +293,7 @@ Contribute to EspressoSystems/PQSB development by creating an account on GitHub.
 
 BREAKING: 95 dormant Bitcoin addresses dating back to the Satoshi era have moved 4,750 BTC over the past 2 days.
 
-⬆️ 16 • 💬 4 • 3d ago • [X (formerly Twitter)](https://twitter.com/Polymarket/status/2128903743504629762)
+⬆️ 16 • 💬 4 • 4d ago • [X (formerly Twitter)](https://twitter.com/Polymarket/status/2128903743504629762)
 
 ---
 
@@ -293,15 +301,7 @@ BREAKING: 95 dormant Bitcoin addresses dating back to the Satoshi era have moved
 
 Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.
 
-⬆️ 15 • 💬 12 • 5d ago • [CNBC](https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html)
-
----
-
-**[No new Bitcoin puzzle cracked since July 2026](https://news.ycombinator.com/item?id=50774828)**
-
-The list of all 160 Bitcoin puzzle wallets: addresses, rewards, found private keys and the puzzles the pool is scanning.
-
-⬆️ 14 • 💬 4 • 3d ago • [BTC Puzzle](https://btcpuzzle.info/puzzles)
+⬆️ 15 • 💬 12 • 6d ago • [CNBC](https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html)
 
 ---
 
@@ -309,53 +309,23 @@ The list of all 160 Bitcoin puzzle wallets: addresses, rewards, found private ke
 
 ## YouTube Videos: "bitcoin"
 
-**[BlackRock just bankrolled a fix for Bitcoin](https://www.youtube.com/watch?v=otuejGKZFfU)**
-
-Nine firms announced the Bitcoin Security Consortium on Monday: BlackRock, Coinbase, Strategy, Fidelity Digital Assets, ARK ...
-
-📺 Yahoo Finance
-
-👁️ 38K • 👍 727 • 💬 131 • ⏱️ 14:52 • 8h ago
-
----
-
-**[Is The Bitcoin Crash Over?](https://www.youtube.com/watch?v=zNo9ci06uFI)**
-
-Anthony Pompliano breaks down bitcoin's 30%+ crash, the AI encryption rumors that set off the panic, and why experts like Elon ...
-
-📺 Anthony Pompliano
-
-👁️ 96K • 👍 2K • 💬 181 • ⏱️ 22:43 • 1d ago
-
----
-
-**[Is Bitcoin Dead? What the NSA Quantum Warning Really Means](https://www.youtube.com/watch?v=7HqbZ3mKlsY)**
-
-Grok Bot: Head to https://x.ai/impact today and get 50% off your first month. Base44: Go to https://base44.com/impact and get 30% ...
-
-📺 Tom Bilyeu
-
-👁️ 93K • 👍 821 • 💬 232 • ⏱️ 34:04 • 12h ago
-
----
-
-**[The Bitcoin Singularity Is Here](https://www.youtube.com/watch?v=RJyjJRVJUlI)**
-
-AI Just Attacked Bitcoin ▻ Ready to be seen? Check that appointment off your to-do list with Zocdoc ✓ : https://zocdoc.com/andrei ...
-
-📺 Andrei Jikh
-
-👁️ 763K • 👍 13K • 💬 2K • ⏱️ 24:34 • 8h ago
-
----
-
 **[Bitcoin to $150K? CK Zheng&#39;s Crypto Bull Case Amid AI Encryption Fears](https://www.youtube.com/watch?v=Y9cobhSiQtk)**
 
 "Put things in perspective" when it comes to Bitcoin, says CK Zheng, who points out the cryptocurrency's Saturday low of $41000 ...
 
 📺 Schwab Network
 
-👁️ 8K • 👍 93 • 💬 17 • ⏱️ 6:10 • 5h ago
+👁️ 36K • 👍 291 • 💬 46 • ⏱️ 6:10 • 17h ago
+
+---
+
+**[BlackRock just bankrolled a fix for Bitcoin](https://www.youtube.com/watch?v=otuejGKZFfU)**
+
+Nine firms announced the Bitcoin Security Consortium on Monday: BlackRock, Coinbase, Strategy, Fidelity Digital Assets, ARK ...
+
+📺 Yahoo Finance
+
+👁️ 58K • 👍 972 • 💬 161 • ⏱️ 14:52 • 20h ago
 
 ---
 
@@ -365,7 +335,37 @@ The analyst who predicted $40000 Bitcoin back in February believes the market co
 
 📺 Simply Bitcoin
 
-👁️ 9K • 👍 565 • 💬 101 • ⏱️ 12:58 • 4h ago
+👁️ 28K • 👍 1K • 💬 125 • ⏱️ 12:58 • 16h ago
+
+---
+
+**[The Bitcoin Singularity Is Here](https://www.youtube.com/watch?v=RJyjJRVJUlI)**
+
+AI Just Attacked Bitcoin ▻ Ready to be seen? Check that appointment off your to-do list with Zocdoc ✓ : https://zocdoc.com/andrei ...
+
+📺 Andrei Jikh
+
+👁️ 1.2M • 👍 17K • 💬 2K • ⏱️ 24:34 • 20h ago
+
+---
+
+**[Bitcoin: The Whales Have Arrived](https://www.youtube.com/watch?v=7_ATIppKUjg)**
+
+Did whales really buy the Bitcoin crash? Sean Hagan breaks down the on-chain data: whales sold going into Thursday, flipped to ...
+
+📺 Bitcoin Magazine
+
+👁️ 63K • 👍 349 • 💬 64 • ⏱️ 6:11 • 15h ago
+
+---
+
+**[Is Bitcoin Short Squeeze Next? (Major Levels Revealed)](https://www.youtube.com/watch?v=j4cCG6wwIS8)**
+
+Nick Valdez, Chief Crypto Strategist for Verified Investing, asks whether a Bitcoin short squeeze is next. He breaks down the ...
+
+📺 Verified Investing
+
+👁️ 21K • 👍 615 • 💬 15 • ⏱️ 18:38 • 19h ago
 
 ---
 
@@ -375,37 +375,37 @@ The PBD Home Team debates what Coinbase's reported code red means for Bitcoin ho
 
 📺 Valuetainment
 
-👁️ 283K • 👍 2K • 💬 705 • ⏱️ 10:05 • 1d ago
+👁️ 308K • 👍 2K • 💬 731 • ⏱️ 10:05 • 1d ago
 
 ---
 
-**[How Bitcoin’s Greatest Threat Launches the Biggest Bull Run Ever!](https://www.youtube.com/watch?v=FIh8CaTsNms)**
+**[Fed Rate Hike Countdown 👀 What It Means for Bitcoin](https://www.youtube.com/watch?v=XE4QS8skMiE)**
 
-Bitcoin crashed to $40K amid AI and quantum computing fears, rumors of a secret NSA briefing and panic over Satoshi ...
+The Fed hands down its rate decision tomorrow, and markets are pricing a 25 basis point hike as close to certain. A hike would hit ...
 
-📺 Simply Bitcoin
+📺 Paul Barron Network
 
-👁️ 52K • 👍 2K • 💬 264 • ⏱️ 15:23 • 1d ago
-
----
-
-**[I Lost $200K in a Week. Here’s Why I’m Still Buying Bitcoin | Crypto Kid](https://www.youtube.com/watch?v=LXokzjX5NTE)**
-
-Bitcoin is crashing, investors are panicking, and fears over quantum computing are shaking market confidence. Speaking to ...
-
-📺 Cointelegraph
-
-👁️ 4K • 👍 55 • 💬 12 • ⏱️ 4:37 • 8h ago
+👁️ 62K • 👍 1K • 💬 55 • ⏱️ 17:29 • 19h ago
 
 ---
 
-**[Is It Now Time To Go All In On Bitcoin? [Honest Thoughts]](https://www.youtube.com/watch?v=UbBrY5k8Zmk)**
+**[TD Cowen’s Lance Vitanza: Bitcoin is BETTER Off After Quantum Test](https://www.youtube.com/watch?v=gnhGFMVpYWo)**
 
-In today's video, Kyledoops show you what technicals say about buying Bitcoin right here right now. Is it time to market buy, ...
+TD Cowen's Lance Vitanza says the quantum threat to Bitcoin hasn't changed, only the urgency around it. No one has shown that ...
 
-📺 Crypto Banter
+📺 Bitcoin Magazine
 
-👁️ 31K • 👍 1K • 💬 29 • ⏱️ 46:46 • 17h ago
+👁️ 22K • 👍 300 • 💬 30 • ⏱️ 14:09 • 17h ago
+
+---
+
+**[Is The Bitcoin Crash Over?](https://www.youtube.com/watch?v=zNo9ci06uFI)**
+
+Anthony Pompliano breaks down bitcoin's 30%+ crash, the AI encryption rumors that set off the panic, and why experts like Elon ...
+
+📺 Anthony Pompliano
+
+👁️ 99K • 👍 2K • 💬 185 • ⏱️ 22:43 • 1d ago
 
 ---
 
