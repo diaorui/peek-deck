@@ -12,11 +12,11 @@
       "hf_url": "https://huggingface.co/papers/2612.02442",
       "arxiv_url": "https://arxiv.org/abs/2612.02442",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02442.png",
-      "upvotes": 111,
+      "upvotes": 114,
       "num_comments": 7,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/microsoft/FreeHand",
-      "github_stars": 7927,
+      "github_stars": 8735,
       "project_page": "https://microsoft.github.io/FreeHand/"
     },
     {
@@ -31,11 +31,11 @@
       "hf_url": "https://huggingface.co/papers/2612.05429",
       "arxiv_url": "https://arxiv.org/abs/2612.05429",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05429.png",
-      "upvotes": 159,
+      "upvotes": 194,
       "num_comments": 3,
       "published_at": "2026-12-02T19:00:00.000Z",
       "github_repo": "https://github.com/shengshu-ai/Vidu-S3",
-      "github_stars": 724,
+      "github_stars": 905,
       "project_page": "https://github.com/shengshu-ai/Vidu-S3"
     },
     {
@@ -50,11 +50,11 @@
       "hf_url": "https://huggingface.co/papers/2612.10354",
       "arxiv_url": "https://arxiv.org/abs/2612.10354",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10354.png",
-      "upvotes": 18,
+      "upvotes": 19,
       "num_comments": 2,
       "published_at": "2026-12-06T19:00:00.000Z",
       "github_repo": "https://github.com/NVlabs/nanolize",
-      "github_stars": 397,
+      "github_stars": 551,
       "project_page": "https://nvlabs.github.io/nanolize/"
     },
     {
@@ -73,7 +73,7 @@
       "num_comments": 2,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/LumineResearch/Lumine2",
-      "github_stars": 1658,
+      "github_stars": 1824,
       "project_page": "https://www.lumine2-ai.org/"
     },
     {
@@ -92,7 +92,7 @@
       "num_comments": 9,
       "published_at": "2026-09-15T20:00:00.000Z",
       "github_repo": "https://github.com/Edge0-AI/edge0",
-      "github_stars": 11782,
+      "github_stars": 11859,
       "project_page": null
     },
     {
@@ -111,7 +111,7 @@
       "num_comments": 6,
       "published_at": "2024-12-28T07:54:06.000Z",
       "github_repo": "https://github.com/tauricresearch/tradingagents",
-      "github_stars": 125808,
+      "github_stars": 125870,
       "project_page": null
     },
     {
@@ -126,11 +126,11 @@
       "hf_url": "https://huggingface.co/papers/2610.14224",
       "arxiv_url": "https://arxiv.org/abs/2610.14224",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2610.14224.png",
-      "upvotes": 81,
+      "upvotes": 82,
       "num_comments": 5,
       "published_at": "2026-10-08T20:00:00.000Z",
       "github_repo": "https://github.com/google-research/harness2",
-      "github_stars": 27487,
+      "github_stars": 27543,
       "project_page": "https://harness2.github.io/"
     },
     {
@@ -168,30 +168,30 @@
       "num_comments": 8,
       "published_at": "2026-12-01T19:00:00.000Z",
       "github_repo": "https://github.com/PaddlePaddle/PaddleOCR",
-      "github_stars": 94021,
+      "github_stars": 94065,
       "project_page": "https://www.paddleocr.com"
     },
     {
-      "id": "2407.16741",
-      "title": "OpenDevin: An Open Platform for AI Software Developers as Generalist\n  Agents",
-      "authors": "Xingyao Wang, Boxuan Li, Yufan Song et al. (24 authors)",
-      "organization_name": null,
-      "organization_fullname": null,
-      "organization_avatar": null,
-      "summary": "Software is one of the most powerful tools that we humans have at our\ndisposal; it allows a skilled programmer to interact with the world in complex\nand profound ways. At the same time, thanks to improvements in large language\nmodels (LLMs), there has also been a rapid development in AI agents that\ninteract with and affect change in their surrounding environments. In this\npaper, we introduce OpenDevin, a platform for the development of powerful and\nflexible AI agents that interact with the world in similar ways to those of a\nhuman developer: by writing code, interacting with a command line, and browsing\nthe web. We describe how the platform allows for the implementation of new\nagents, safe interaction with sandboxed environments for code execution,\ncoordination between multiple agents, and incorporation of evaluation\nbenchmarks. Based on our currently incorporated benchmarks, we perform an\nevaluation of agents over 15 challenging tasks, including software engineering\n(e.g., SWE-Bench) and web browsing (e.g., WebArena), among others. Released\nunder the permissive MIT license, OpenDevin is a community project spanning\nacademia and industry with more than 1.3K contributions from over 160\ncontributors and will improve going forward.",
-      "ai_summary": "OpenDevin is a platform for developing AI agents that interact with the world by writing code, using command lines, and browsing the web, with support for multiple agents and evaluation benchmarks.",
-      "hf_url": "https://huggingface.co/papers/2407.16741",
-      "arxiv_url": "https://arxiv.org/abs/2407.16741",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2407.16741.png",
-      "upvotes": 89,
-      "num_comments": 7,
-      "published_at": "2024-07-23T13:50:43.000Z",
-      "github_repo": "https://github.com/opendevin/opendevin",
-      "github_stars": 95169,
-      "project_page": null
+      "id": "2610.08699",
+      "title": "nanoMuse: An Open-Source Personal Agent for Every Device You Own",
+      "authors": "Guangyi Liu, Yong Liu, Jiangning Zhang",
+      "organization_name": "zju",
+      "organization_fullname": "Zhejiang University",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/5e1058e9fcf41d740b69966d/7G1xjlxwCdMEmKcxNR0n5.png",
+      "summary": "Assistants from 2011 answered and waited, and agents from 2023 did a task and stopped. In September 2026 Meta's Muse showed an agent for one person, with accounts, devices, memory and a conversation that lasts, closed, in a vendor's cloud, in one country. Such an agent is expected to act on a person's accounts and devices, remember them across weeks, speak first when it is worth it, and answer for what it did. It is a kind of software, not a model, and until now had no open counterpart. This report defines the personal agent in five questions and three horizons. It reads how Muse is built from Meta's public record and a copy of its production prompt, each statement marked by its source. It then presents nanoMuse, the open-source counterpart under the GPL-3.0, one agent on every device a person owns, with hands on the phone's screen and the computer's. They share one conversation over a relay anyone can run; every action goes through a Sentinel, memory is files the person can read, and the model is their choice. Its size and cost are given as estimates. What is open, memory with provenance, an evaluation suite for the hands and an open model for them, is set out as a roadmap.",
+      "ai_summary": "",
+      "hf_url": "https://huggingface.co/papers/2610.08699",
+      "arxiv_url": "https://arxiv.org/abs/2610.08699",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2610.08699.png",
+      "upvotes": 103,
+      "num_comments": 3,
+      "published_at": "2026-10-05T20:00:00.000Z",
+      "github_repo": "https://github.com/nano-muse/nanoMuse",
+      "github_stars": 4272,
+      "project_page": "https://nanomuse.cn/"
     }
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-09T02:00:16.212454+00:00"
+  "fetched_at": "2026-12-09T14:39:55.097128+00:00"
 }
