@@ -5,14 +5,24 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "AI safety can't wait\u2014We need bold action now to protect the public",
-      "source": "The Official Microsoft Blog",
-      "source_url": "https://blogs.microsoft.com",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51VXVIVUdEVWw1SWtrRV90aXdqNEE1bGExanBwbDE5R1BPSDlTa3ZaVHg3UmRtb25HNG1NUmNyRnZpTnA3aWJENHhPMnlSdFJBSzFpR0tHWm9Xb0pDNGkzU2pJTU9ONFBwbjcyeFdfeVBtdw?oc=5",
-      "pub_date": 1796731654.0,
-      "article_url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
-      "image": "https://blogs.microsoft.com/wp-content/uploads/2026/12/OPTION-A_MOB_BANNER-1024x576.png",
-      "description": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe. AI\u2019s promise is enormous. From..."
+      "headline": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "source": "BBC",
+      "source_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oRGlzRndJdGdzZDI4d3l3eC1YZGJ1YlpybHhzU3NDaTBSakIzelJ2TU94djlSMGxIa1lGS1RoT3paVXhLODNRdXk5Umc2Qmw5b3NsTy1OWGk3TTA?oc=5",
+      "pub_date": 1796821684.0,
+      "article_url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
+      "description": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks."
+    },
+    {
+      "headline": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14aGhyVDRxSWljajRxMTA5d1F6WVktcXB0TVBQcVExSFl6RUVPTGk4TmJnWngybXBXQmE4M1dzNlZVREU1LVZuZDNCaWtCM2xXSWtMWTVrYU9nM18wSE5FMHdNelBUUG5TTGNNUGdnU3JhSUI2NEl4Tg?oc=5",
+      "pub_date": 1796686017.0,
+      "article_url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
+      "image": null,
+      "description": null
     },
     {
       "headline": "Anthropic restricts Claude AI models from being used to break cryptography",
@@ -20,91 +30,81 @@
       "source_url": "https://www.cnbc.com",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTNIBfkFVX3lxTE94aWpTS3IxRnJ0ckwwR0hTeHF0QjJfa04zMHNoajQzUEd4dld4Z2FVZWF0VUwwdmRzOElYT3NXdjJZbDhvNmcyeUVlY3dzSFc4R0ZwblZVREpmUm50QUp6Z3FwZG9KWktEeUNkNEhtTnpXVnRKSnRfa2VHSl9nZw?oc=5",
       "pub_date": 1796753957.0,
-      "article_url": null,
+      "article_url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
+      "description": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet."
+    },
+    {
+      "headline": "Made Up AI Language \u2018Neuralese\u2019 Becoming Increasing Threat, Microsoft President Says",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOVRvUkdFMGxHRmxSTVJwR3J2S2FXM2RubmdCYnRtR2lMRjJQay1KaGhrNzlTc3E2dzNEai1SS1FFdG0yZnhwbjVVUmt3dWQyYndoUkhhTFN0cjkwcHhieGlKeHlQNVpzNGo5VXhXUEhwdGw0SllvbUExMlByWTlES1RXdkQ5cFFXNzg4dmhoU1JhMkI4Z2ZaLXJiNTk1dGQ5QVQybUd1UFlBQlBCdWNkMldTTTRVUDF4VDE4aTVOamhiN1R6Mi1DRnpTLWFSTGlNZWJ3djBfdklkZw?oc=5",
+      "pub_date": 1796759266.0,
+      "article_url": "https://www.forbes.com/sites/conormurray/2026/12/08/microsoft-president-warns-ai-agents-are-using-neuralese-a-language-humans-cant-understand/",
       "image": null,
       "description": null
     },
     {
-      "headline": "Anthropic bans using Claude chatbot to crack encryption systems",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY2l5QVBfSnlYSE9qdWpJVGhscllCMTN6UUxvU2lRTzhJeTQ0Y1JqbGxNSU1kZFFsNzNBaDYxNEZEZTEzQVRrNGphVDNRWGlTS29ZeE9MUG9JOGV6dEdqN003d2tjVmRtRFFhTDhja2FidFpGYThGT3B0dlZ1eGY5UzNldGxOU3B0?oc=5",
-      "pub_date": 1796769900.0,
-      "article_url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-      "image": "https://i.guim.co.uk/img/media/d9a8f99d18fb543b76c41516705403f535ae8c51/498_0_4977_3983/master/4977.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e7dfdfd730bbd8874f97c7b0b4e3f0ef",
-      "description": "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs"
+      "headline": "Own Alphabet? Its AI Dollars Beat Amazon's So Far",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPclVmd005ZzFJVzE0VDh6YVRNTXNVb05wRkE1eUpwcW5vbExSWFVJc015dkFnVmZsVGNoa2NqZDFrek85SU8xT1NQcHZGVTRkdnJBN2FIaVVvVzlWMWlGOUk4YkJWeW1oXzBEb20wd1pEQ0JtSVVaMWtOdjJpdmlYLUdnZUhJZDE3MjB2Y3RMNmJXc2tmM29V?oc=5",
+      "pub_date": 1796821984.0,
+      "article_url": "https://finance.yahoo.com/technology/ai/articles/own-alphabet-ai-dollars-beat-131304778.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/a74b7dcee4cc54a76734b0c8f99c95fb5085926a0db37de307cc7552b1c85d4a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2F6c26ed98b7cdac0f2f776a3692796371.jpg",
+      "description": "If you're wondering whether Alphabet stock is worth buying at Tuesday's close of about $285, the size of its AI spending tells you less than what that spending earns back. On that measure, Google's cloud business is doing better than Amazon's. Over the past year, Google Cloud added about $0.27 of quarterly profit for every extra dollar Alphabet spent, while Amazon's cloud added about $0.15. That's a good sign for owners, but it rests on one year of figures, and the spending bill is still climbin"
     },
     {
-      "headline": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
+      "headline": "Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQS1JRWtZS3VMY1hpQWpMZ245WTBJaGVPeUUxSnZFbzhnaDhmcktYcmt2enh1MlpnYWlPV2JQbHpwZjZaTTFYVVduV3FNeVFEZGpYQjF1OFlpMTdXMXFCSkV4NkxKUDhoazd3ZlRfbzRkMXZZXy1Bc1JSTTd4eHpsVU5rOTVNb3FMS1ZycEJ0dEtvTmQwb1MtLWpYX3B5eDBiOWtxMFVTekR1cW5Rd2xqblRpVjA2TnhHdnYtYW5pTVRDZnJWa1BVaHdiVDNqSTZzSXNzRXd1RUFtdE5xZ2F3QzRjMTZNdw?oc=5",
+      "pub_date": 1796814000.0,
+      "article_url": "https://finance.yahoo.com/markets/article/big-tech-ai-spending-on-track-to-top-1-trillion-rivaling-dot-com-telecom-boom-chart-of-the-day-110000293.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/d138ba48f6c682d11b82f8f91a676e8602c1c451febb6695aafb2ceae72c03ff/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F2dec06ec-75d2-427d-bf19-250d0e827149",
+      "description": "Telecom stocks peaked more than a year before telecom spending did, a lesson for anyone holding Big Tech now."
+    },
+    {
+      "headline": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeUFHVU1Qc1lmMkdfVm9KNzdNaTJOdVp3a0NMQWZZOFdNUHI0dWhoQWdZbEZmbTdLRTRTSEJpWWRZd3F5S2wzRzI5Vlk0bmdDbUk2b1JDUDFFRWtsX2dnSFZhYndvU0wyczlTN1V1QVF1TlN6UWJVVjFVTEt5dkl6TnhIczVYd9IBiwFBVV95cUxOUkZIVXlqTFRXNGgxUUdSakVkWFVZUXVEUWgxVm0yZlNnMWsxb0JZM2RjWGMxVWNKYUY3MmhMNnJQMUZZNmlMOVljWjNoWnVGeXlsT2ZJVW1WRHVqUGVscVJHTE1qdDc4Ui1PbXhaYWY0eVJuSzVFOHpRc1RJM3MzMTVnZzlwbHVPaW1j?oc=5",
+      "pub_date": 1796821201.0,
+      "article_url": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108566615-1796756851711-IMG_2718.jpg?v=1796756861&w=1920&h=1080",
+      "description": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot."
+    },
+    {
+      "headline": "Hyperscalers Will Spend $2.4 Trillion on AI Compute in 2027 and 2028. The Opportunity Is Even Bigger.",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM01uTERLVzQzMkZ4VnlDZllSZnBlcGt2Z29MSXhEZ3lrajBNWmpNelc0U191MUdkODZkdUhWSm5udW1CWUpacFpqMm1XUUdXWERqTXRxOWZWdlN3N3hIS0tpRFlHNTVtSUpFUUtwaXUxQUFKTkE4ZjFUWk9sTUtCeDF0SU1RS2NmVFA0TkhUR0pjdVVMbVEzR2MxQQ?oc=5",
+      "pub_date": 1796820661.0,
+      "article_url": "https://finance.yahoo.com/technology/ai/articles/hyperscalers-spend-2-4-trillion-125101470.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/e99574e363b225b98388226a0a76db2b3e75b25889f9475aeb52d97adf80e831/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F87a8082dd39920f48392b0c6f8db5727.jpg",
+      "description": "Another big step up in AI spending is coming in 2027."
+    },
+    {
+      "headline": "Amazon\u2019s $100 AI Notetaker Snaps Onto Your Phone But Has a Big Flaw",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZGVTbjJxTXVYNzJpNEJ6QkdnaXpXTWtXOGNEX2pzZlRYME5UR21oTnNmcDRSWENnQzB4OXBLb3NvM1pkZ3BELVpfS2FMTGV1UHhaSFRBcmJhTlBkUjM0YmptdE1jYUNoSnNCeEd5bjVvSzRCUGVfU2RVODE4N0dsMEI3dTFJWlBtaW9SNG1LaC1YUmhJcGREMHpKRU1CeWIxUGhuMmtDZ0lwMmhlakM1Wnlibi1tanc?oc=5",
+      "pub_date": 1796824807.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-09/amazon-bee-eclipse-review-a-100-snap-on-ai-notetaker-versus-plaud",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Could A.I. Help Struggling American Farmers?",
       "source": "The New York Times",
       "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14aGhyVDRxSWljajRxMTA5d1F6WVktcXB0TVBQcVExSFl6RUVPTGk4TmJnWngybXBXQmE4M1dzNlZVREU1LVZuZDNCaWtCM2xXSWtMWTVrYU9nM18wSE5FMHdNelBUUG5TTGNNUGdnU3JhSUI2NEl4Tg?oc=5",
-      "pub_date": 1796749680.0,
-      "article_url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lMng3czMzTndRMVJmOUFrY1Y3RXpVOW9hSW1kRTBuc2NNSTd2dmxUYU8tSWVJcFJkRXk1MkhWVUZ5Unk5OGhKQ2FXV3VEMWhINDBqekE0VS05YjBRNV9WNkxUekV3LV82dkpVbFR3?oc=5",
+      "pub_date": 1796749215.0,
+      "article_url": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html",
       "image": null,
       "description": null
-    },
-    {
-      "headline": "AI revision adverts aimed at students banned after making misleading claims",
-      "source": "Yahoo",
-      "source_url": "https://www.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQektSME5QR0hvYWptaFBTeDVPYzYxMTVpRFZQc0UzeFJYSXNYQXVEYjRTQlBBMWRadFZrS3hQSFZUN0FaWjAwUFNsaWdYcGJzbmxrd3pPaWNKQ0Vrd0RhUURmTHI4dTZJOGdYMlBuS0NuemszeHM0S2p2ZVdlQldOa2FobnRUaVBjY3h3UUJjUE9nWi1vTlE?oc=5",
-      "pub_date": 1796778702.0,
-      "article_url": "https://www.yahoo.com/news/world/articles/ai-revision-adverts-aimed-students-011142874.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/6508ba4da118d48c27c0f4cbcd64569e7762b247cf3ba124c27dcbe2fb389447/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F64133fd1d27439fff22f2055bceddc33.jpg",
-      "description": "The watchdog says it has banned social media posts promoting AI revision tools that were found to be misleading."
-    },
-    {
-      "headline": "Australia becomes latest victim in global wave of AI cyberattacks",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWNhOVhpV0stNl9MaHF6S2MtRW9nVDY5QVBweW1CdHp5NVBwS0dJektiM25NSkt1UC1tdHhyS2ZjZFUtYjdSOEpycDh6dHByZ1pCWVdnY29JUWRTaC1pOHFoeURNREVmZ3VZNjZhcHhMZjZVb2NuVzgzTlY1VU93bDlyM1Z1WW1OQkFaNnB1TFprSjZKYTVJbnFOa192ekJ1RDVsdzYxU0RuUW54dVNzVlVR?oc=5",
-      "pub_date": 1796778219.0,
-      "article_url": "https://www.reuters.com/legal/government/australia-becomes-latest-victim-global-wave-ai-cyberattacks-2026-12-09/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed | Nvidia",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV3NDOVlMSmdEMVQxM0tUT21xWkQ0U3VPWHF6TkhuU2lWeTZtRzlFLUdnbmJFQ1JYa3VZYjM3NTY4UUtXLTdaN19XZmpERkpvcWFHVklmS085SHp2M1k3aEZXVkl4QzdoelktNzdERWtTZ3NuOUM1aTc3Z0diTTRwamFBcHdfU1NDTG9QSkFMeUotMXJ0VWdTcjRXbmViMXBpX3ZZ?oc=5",
-      "pub_date": 1796754120.0,
-      "article_url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
-      "image": "https://i.guim.co.uk/img/media/39d0b4886ad6901374324fc7c924aee2cf93ed46/431_0_4316_3452/master/4316.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c6365bb864f16f8b4ef799bbd69906da",
-      "description": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia\u2019s technology to China"
-    },
-    {
-      "headline": "Chinese CEO Diverted AI Chips on Megaspeed\u2019s Behalf, US Says",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTWZucUxWSmtyMDJjazRUdXdDcTlESEhfWWtqRWNrc3B4YU9KZ0xJUGNCSVJubzF0NTZ5YkZ1TUY2TU40WVdSenZrQTJ6VGV4cHJmVXoyaVhzNU9LN29pU013TzcxS3dEQjlFYWR1enJsUHJHTVJzTm1xaThZSzBaTWtzVXhPZ1lJZE9HWHhtMzJDdWFiWkFXU09Ka3lBZk9ZSElNZjF6R1lrZ1dNNERJRG9oSkNhQQ?oc=5",
-      "pub_date": 1796763823.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Gorilla Seeks $1.7 Billion Loan for Nvidia-Backed India AI Hub",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRmVCeFZ4cC1SNzF5VmdQdTg2QVFtTWI4bDlhb1FGSzF4V2QwWEROWFJhTl9OaXMxVXZ3NHp1UU5hUFFnWHByUXM4cWttVnJ3V3F4Yl96elVZbFg3TVNVRm1nU2t4cll6WDZnS2VIcF9pczFadUhTdDZIOWpmWHA3Rlg4WkJGZ2tocGFGd0Q1YVB4S0xuakZvX2hXSUhvVFZiSm9zdWpLbTN3cDR6dUNWazBR?oc=5",
-      "pub_date": 1796776980.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-09/gorilla-seeks-1-7-billion-loan-for-nvidia-backed-india-ai-hub",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "CIA is sharing secret economic intelligence with top AI companies, officials say",
-      "source": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMXlTZ2xDcVFWNTJNS3Mwcnl3emV3dENNdDAxZS10cGZNc21tZDFxNkVkZjNPYXVDTFBCeVVBRjFlVkY3VUV2c2NWRjlRTHdnbnF3b0NXeGtQYU1XOTEyX3JPbWhNTmk2VVdJZlRnT05HMVFTdVlROUpGcDlhOWZoUjlFQXJWSDRsQlFIdWltQTZfRUpaOXZsVXdnbFBab3VCbkRRU0xYSWxYV0x6bnBnc1lkRmtWYnlIXzFKRlh0UzVBOGdVeENXV3lhR180RFQ4d2Q0Y0JKYw?oc=5",
-      "pub_date": 1796779929.0,
-      "article_url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
-      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/PIN4WQCBJZ2CXFLE6NYWCEV7IE_size-normalized.jpg&w=1440",
-      "description": "The CIA is sharing top-secret intelligence gathered overseas with leading U.S. AI companies, a significant shift in practice meant to help domestic firms maintain their lead over China."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-09T02:00:40.178286+00:00"
+  "fetched_at": "2026-12-09T14:40:17.371395+00:00"
 }

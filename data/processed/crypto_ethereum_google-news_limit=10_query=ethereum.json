@@ -15,14 +15,14 @@
       "description": "Recent cryptanalysis and frontier AI capability developments have substantially increased the urgency of Ethereum reaching post-quantum and post-AI security..."
     },
     {
-      "headline": "A security warning about the BN254 curve",
-      "source": "ethereum.org",
-      "source_url": "https://blog.ethereum.org",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zZWZTZV8zNzEtVWI0U2dxLTlpRFdQZnB0Tjl6bVQ1T1lMdXhYSVFNS1dGaHdhc2NoMkExaDNrMVZORlJzS3RzdFpDSVJIcDNlRGtyVHMtV242R3R3MnNsQ3V1Qmt0ZHg2Skxn?oc=5",
-      "pub_date": 1796566326.0,
-      "article_url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
-      "image": "https://blog.ethereum.org/images/eth-org.jpeg",
-      "description": "This is a security warning about BN254, a curve relied upon by Tornado Cash and other SNARK-based systems across Ethereum and other networks. BN254 should now..."
+      "headline": "Buterin Casts Doubt on Safety of Ethereum's Cryptography",
+      "source": "Gizmodo",
+      "source_url": "https://gizmodo.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM3FFY3JBUGdSOTdpMGppbGRTSEVSOEl3Tk9EdVZuOUxwXzlZQTN1M2hHYkc3eVJZM3BXZ2JiYzYzNHdkS25iVmpDVmx5OWF2dVUwUjZzTHJwaUxSUGxpOEJMMkNxMEhMaTFQMUtSQ0NmbTctenV3UFp5TmtVZGMyNHVSdnNXV3M1aENSczJWblhtWDJ1UmFRMWJ0RVo3UzNLYS1MdEFxZXJpdDNjdks2Z0dVbWdES0k?oc=5",
+      "pub_date": 1796682526.0,
+      "article_url": "https://gizmodo.com/ethereum-founder-says-part-of-the-networks-cryptography-is-no-longer-comfortably-safe-2000849984",
+      "image": null,
+      "description": null
     },
     {
       "headline": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
@@ -35,12 +35,22 @@
       "description": null
     },
     {
-      "headline": "Buterin Casts Doubt on Safety of Ethereum's Cryptography",
-      "source": "Gizmodo",
-      "source_url": "https://gizmodo.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM3FFY3JBUGdSOTdpMGppbGRTSEVSOEl3Tk9EdVZuOUxwXzlZQTN1M2hHYkc3eVJZM3BXZ2JiYzYzNHdkS25iVmpDVmx5OWF2dVUwUjZzTHJwaUxSUGxpOEJMMkNxMEhMaTFQMUtSQ0NmbTctenV3UFp5TmtVZGMyNHVSdnNXV3M1aENSczJWblhtWDJ1UmFRMWJ0RVo3UzNLYS1MdEFxZXJpdDNjdks2Z0dVbWdES0k?oc=5",
-      "pub_date": 1796682526.0,
-      "article_url": "https://gizmodo.com/ethereum-founder-says-part-of-the-networks-cryptography-is-no-longer-comfortably-safe-2000849984",
+      "headline": "Vitalik Buterin says cryptography behind Ethereum's validators is 'no longer comfortably safe'",
+      "source": "The Block",
+      "source_url": "https://www.theblock.co",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNzI4SDNmZGVPV3BHcGp0MlFqcThrb2t1UjF3ZHhQeWR1QTVpR1dNeUszNGxtc3VfWE5LQVZhV3ZGWU5VUkJSbzhHOVdEOTJwRUpiRXNidEFrUWtWdDFSUHNnNFJYQXBEamlEbEUtTmNUdS1iaUFhdlhrT3MwVzlWN0xKUTFNVzgxWVpzSWJnVGZpc3l0MzJweWlwTzZyaGxiSmRxdWo3ckdvdUxfVno1TUJlbWdKOThPREc1YVU5cFNSeDlsVDZsVVBKSktmZkdQbEo3WjVaVmdJWGs?oc=5",
+      "pub_date": 1796587980.0,
+      "article_url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-500445678-scaled.jpg",
+      "description": "The Ethereum co-founder said rumors point to elliptic curve cryptography having been weakened and that Ethereum developers are speeding up plans to move to newer cryptography."
+    },
+    {
+      "headline": "Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV1V3cjV2M2hwdDdlU2xKLXEtNGNMMDBFSE91T0FmMnRTSFFfUS02UlZwU0ZMdW5yTTJNT3VoQVVhSWJHN2dZb05hQWx4Vk81Q2tWZTF2cXBMQ1p5N05Sb1ZsdnZWV2NRLThHUUFnUHFacGpIbnJpeXpwZGhJOVhQd3hNUUZxRkhlQjlwWFczNm50SEtfaUJieWQ2OHZsQ0NEMU04XzdUMW1TLWV4aXBwVDNqSVRsaTJIVHJSZ2F6cGVFeFFk?oc=5",
+      "pub_date": 1796800920.0,
+      "article_url": "https://www.coindesk.com/tech/2026/12/09/ethereum-foundation-enters-war-mode-to-protect-network-against-quantum-and-ai-attacks",
       "image": null,
       "description": null
     },
@@ -55,24 +65,14 @@
       "description": "In 2015, Vitalik Buterin cofounded Ethereum, one of the world's largest cryptocurrency networks \u2014 but he says it was never just about money. In conversation with social technologist Divya Siddarth, he explores the bigger idea behind the technology and seeks to answer a new question: Could AI, built on the same principles as Ethereum, help us govern ourselves better than ever?"
     },
     {
-      "headline": "Bitmine's Tom Lee Says Ethereum Is as Scarce as Bitcoin. Here's Why He's Wrong.",
+      "headline": "BMNR Stock Hits Lowest Level Since Ethereum Treasury Pivot: Retail Traders Turn On Chairman Tom Lee",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd0hqOXVmTTR6YWlISDI3SVE5R0haUFFNVXZSRDVoRXVVRF9QcFc5cXNsOE9YMVJiaWRGMEJRZ1VFQ0NVc2hSMjFJN0tqTGxaa3BHVU5MZU1fdnk4Ml9GdEJTUW9oS185dHpWdXJRWEp1bGZyelFvWklYaXZ2b1VzN0o5dEVzbGk1VnNCWldxaU9LblJmTWVOWWR5bw?oc=5",
-      "pub_date": 1796741402.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitmines-tom-lee-says-ethereum-145002749.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/0f032a6e3a0e6efffa8c3face5c33dcc60f0adc72a799646a9fbe0be34aae275/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F3ffa5d0da19be421f562409d312b9413.jpg",
-      "description": "Tom Lee says Ethereum's 0.90% growth rate makes it as scarce as Bitcoin, but his argument leaves out some important details."
-    },
-    {
-      "headline": "Bitcoin, Ethereum, and XRP Prices Rise. 3 Reasons Crypto Pain Isn\u2019t Over Yet.",
-      "source": "Barron's",
-      "source_url": "https://www.barrons.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZbTYwajA0aDJ4MWdXRXlsZXBJbTlySGpiazhfM0VmTWRQVzFRd29LM1ZUT0dWQm8zTVdLMm0xSmZlVnZxOW4ycTdhdjNYWlI5U2NrNUVHQ3FIbi1mbFR2dkx0WkNONUNySDdfTXJlWUhYc0g4UWFmVWRibw?oc=5",
-      "pub_date": 1796682180.0,
-      "article_url": "https://www.barrons.com/articles/bitcoin-price-ethereum-xrp-ai-0857d0e1",
-      "image": null,
-      "description": null
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSElhdnNZZTA0cS1DUUdrMDAyYUlUSVAyUk1CYm1wQUUxM0xuWkZIQnBCMDFiYmVkOGxVejhyd2Z4MTlXUzlkU2dnbWJOMW9yTzEzaExfUlo5cWZMWWhGc09vWHJ6cFFGMEQ0NUc4a2F6YlBCaWtINjdNUV9YQi1rS2FNOG15ZkoyakJKTG1TUjVUbkV4Rlh3YQ?oc=5",
+      "pub_date": 1796755878.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bmnr-stock-hits-lowest-level-185118087.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/397488919b5dd195ccf0f134c9221cd6384c9155ac92e5610334704155cbf63a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fc59a791d07eaa24652d0fea59a189db9.jpg",
+      "description": "Bitmine shares were struggling to hold above the $11 on Tuesday, hitting their lowest level since the company began buying Ethereum in mid-2025."
     },
     {
       "headline": "Ethereum Foundation targets early 2027 for quantum security upgrade",
@@ -85,26 +85,26 @@
       "description": null
     },
     {
-      "headline": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
-      "source": "Decrypt",
-      "source_url": "https://decrypt.co",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSW1XZ3NsTHlYSVJhamswNHRmV3ozRFlPYURsV0VDMG1SUU5CYkZlakJ1dmNfcWU0cVNiVHU0eUZfcGdwc3pPRlVuYzVhTDkxT3ZadDR3Q1cxR1RLdXEtSllPWTlfN0hGbWwyZXppX0FqWGVPMTFQSk50ZFNIR3JwTC1xbjh2Q0k?oc=5",
-      "pub_date": 1796660706.0,
-      "article_url": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
-      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/11/tom-lee-fundstrat-decrypt-style-02-gID_7.jpg",
-      "description": "Bitmine extended its weekly Ethereum buying streak, adding 8,623 ETH worth roughly $12.5 million, and Tom Lee remains bullish as ever."
-    },
-    {
-      "headline": "Current price of Ethereum for December 8, 2026",
+      "headline": "Current price of Ethereum for Dec. 9, 2026",
       "source": "Fortune",
       "source_url": "https://fortune.com",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtQUFmTUY1dkhiQ3Y3Q0ZWVExtckxETF9vLTVKVEYwaTNxdlAtX280N0lQdVRJZnNCUGo2YlhTR2dwZ0NUY2tLQlhWVXMxYUtQZlJpWmxDWHdSeGt4WFBwc09KM2VpVGRi?oc=5",
-      "pub_date": 1796737500.0,
-      "article_url": "https://fortune.com/article/price-of-ethereum-12-08-2026/",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-8.jpg?resize=1200,600",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QVjdGQU9qUFFaby11TXM4SE1nOU1KMlkwMDBpT0xyTWZPc1V6ZnJXRXozUEFxdGFkZVhtcmE5MncxUWZtNi1hQWdoVkxURE90TmhNWXVqcFFRSHlnMEtqQXRpSHphQ3VE?oc=5",
+      "pub_date": 1796820300.0,
+      "article_url": "https://fortune.com/article/price-of-ethereum-12-09-2026/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-9.jpg?resize=1200,600",
       "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
+    },
+    {
+      "headline": "Bitcoin, Ethereum, and XRP Prices Rise. 3 Reasons Crypto Pain Isn\u2019t Over Yet.",
+      "source": "Barron's",
+      "source_url": "https://www.barrons.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZbTYwajA0aDJ4MWdXRXlsZXBJbTlySGpiazhfM0VmTWRQVzFRd29LM1ZUT0dWQm8zTVdLMm0xSmZlVnZxOW4ycTdhdjNYWlI5U2NrNUVHQ3FIbi1mbFR2dkx0WkNONUNySDdfTXJlWUhYc0g4UWFmVWRibw?oc=5",
+      "pub_date": 1796682180.0,
+      "article_url": "https://www.barrons.com/articles/bitcoin-price-ethereum-xrp-ai-0857d0e1",
+      "image": null,
+      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-09T02:00:32.116398+00:00"
+  "fetched_at": "2026-12-09T14:40:11.344154+00:00"
 }

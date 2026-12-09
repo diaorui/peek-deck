@@ -5,6 +5,20 @@
   "days": 7,
   "posts": [
     {
+      "title": "GameStop exits its entire Bitcoin position at below purchase price",
+      "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+      "hn_url": "https://news.ycombinator.com/item?id=50816784",
+      "author": "mrkn1",
+      "points": 278,
+      "num_comments": 191,
+      "created_at": "2026-12-09T00:32:14Z",
+      "object_id": "50816784",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": "coindesk.com"
+    },
+    {
       "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
       "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
       "hn_url": "https://news.ycombinator.com/item?id=50763308",
@@ -94,7 +108,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50773466",
       "author": "AbstractH24",
       "points": 16,
-      "num_comments": 31,
+      "num_comments": 32,
       "created_at": "2026-12-05T13:44:51Z",
       "object_id": "50773466",
       "image": null,
@@ -129,23 +143,9 @@
       "description": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
       "favicon": "https://fm.cnbc.com/applications/cnbc.com/resources/img/CNBC_LOGO_FAVICON_1C_KO_RGB.ico",
       "site_name": "CNBC"
-    },
-    {
-      "title": "No new Bitcoin puzzle cracked since July 2026",
-      "url": "https://btcpuzzle.info/puzzles",
-      "hn_url": "https://news.ycombinator.com/item?id=50774828",
-      "author": "jwpapi",
-      "points": 14,
-      "num_comments": 4,
-      "created_at": "2026-12-05T16:02:33Z",
-      "object_id": "50774828",
-      "image": "https://btcpuzzle.info/icons/og-image.png?v=y193VQrotaO8_8v_Er9CJt1aseaiaa-DGEe2hDDmqx0",
-      "description": "The list of all 160 Bitcoin puzzle wallets: addresses, rewards, found private keys and the puzzles the pool is scanning.",
-      "favicon": "https://btcpuzzle.info/icons/apple-touch-icon.png?v=vXuHRPKqbgheEytfVuoTsQ_X9e2Uu5Hu037VfCDaVRU",
-      "site_name": "BTC Puzzle"
     }
   ],
-  "total_hits": 41,
+  "total_hits": 55,
   "has_metadata": true,
-  "fetched_at": "2026-12-08T16:15:36.198025+00:00"
+  "fetched_at": "2026-12-09T14:39:45.629068+00:00"
 }
