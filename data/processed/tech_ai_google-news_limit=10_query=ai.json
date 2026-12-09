@@ -15,96 +15,96 @@
       "description": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe. AI\u2019s promise is enormous. From..."
     },
     {
-      "headline": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14aGhyVDRxSWljajRxMTA5d1F6WVktcXB0TVBQcVExSFl6RUVPTGk4TmJnWngybXBXQmE4M1dzNlZVREU1LVZuZDNCaWtCM2xXSWtMWTVrYU9nM18wSE5FMHdNelBUUG5TTGNNUGdnU3JhSUI2NEl4Tg?oc=5",
-      "pub_date": 1796744580.0,
-      "article_url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "AI\u2019s cryptography breakthroughs present a danger \u2013 and an opportunity | Bruce Schneier",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNzFTeFA3MjFlNmFnbzd2dFJ3VWpWbTl3TTd2R1VIVkVLOGkzdlZZTjJFU1NOdDJab0VPQjRaS2JUaC1tTFFpOFRTWnd0dHp3ZldWN2JFSUVPVW1nZjhMUkFOWTBCMnRkNjV0WVJnRlNhRFU5NmdTV25mVlVqM1V4SlpWWkZEdUFhb3c5VnYwaw?oc=5",
-      "pub_date": 1796740680.0,
-      "article_url": "https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security",
-      "image": "https://i.guim.co.uk/img/media/baa90e36f9d5071e25aba5a07388aad4dd29ae1a/635_0_5031_4024/master/5031.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=bd459b073c553e506d4e7c3aac923d26",
-      "description": "AI has cracked some of the math that underpins digital security. Cryptographers like me must act quickly"
-    },
-    {
-      "headline": "NSA Push to Nationalize AI Encryption Research Is Dangerous Threat to Speech & Security",
-      "source": "Democracy Now!",
-      "source_url": "https://www.democracynow.org",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CME1sV0NCYTl0c21FWGpjX0d0aHQ2dG9tVXRISTBBNFgwZ0FfT1JMUGlBd3ZIYlN1dV9YcEFham5ib0JCVW51bmhsYld4LUhDS09wY2Y2ZTNfS2tUanVqcDIwUHZZOFA4OXNqY0lDbndTVmJGVGh4ZWUwdw?oc=5",
-      "pub_date": 1796744914.0,
-      "article_url": "https://www.democracynow.org/2026/12/8/ai_threat_to_encryption_security",
-      "image": "https://www.democracynow.org/images/story/85/84585/full_hd/NSA.jpg",
-      "description": "The National Security Agency has directed three major AI companies \u2014 Google, OpenAI and Anthropic \u2014 to limit their research on cryptography, following recent breakthroughs by AI systems that could have repercussions for privacy and the global economy. The directive would also cut off academic researchers\u2019 access to AI tools for encryption research, placing power in the NSA and only its approved researchers to conduct the work. It is unclear what legal authority the NSA has to impose restrictions.\n\u201cThe encryption that the entire world, the entire economy depends on is getting a bit old, and experts have known for a while that there was going to need to be an upgrade to a newer generation of encryption,\u201d says cybersecurity researcher Christopher Soghoian, referencing post-quantum cryptography. \u201cUnfortunately, the recent developments by the AI companies have pushed the schedule forward much faster than people expected.\u201d\n\u201cIt shouldn\u2019t have happened in this rushed manner. And the government should be providing much clearer information,\u201d he adds."
-    },
-    {
-      "headline": "AI's credibility issue is bigger than Jensen Huang",
-      "source": "Axios",
-      "source_url": "https://www.axios.com",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16SG1WUGN5c0hjZmlvXzhYS0ktOEdhXzJkWXRTazVoWjg4QTRaNkw4X1JGU1FSMWdYRlFzUEJsZnlEQi1BSHFjWm1WdGVNeGZ3WFN4Qy1BV09uaU5YdWF6dGNQdGMxTFg2cktLWUJR?oc=5",
-      "pub_date": 1796734557.0,
+      "headline": "Anthropic restricts Claude AI models from being used to break cryptography",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTNIBfkFVX3lxTE94aWpTS3IxRnJ0ckwwR0hTeHF0QjJfa04zMHNoajQzUEd4dld4Z2FVZWF0VUwwdmRzOElYT3NXdjJZbDhvNmcyeUVlY3dzSFc4R0ZwblZVREpmUm50QUp6Z3FwZG9KWktEeUNkNEhtTnpXVnRKSnRfa2VHSl9nZw?oc=5",
+      "pub_date": 1796753957.0,
       "article_url": null,
       "image": null,
       "description": null
     },
     {
-      "headline": "Top AI developers looking to boost teamwork for agents",
-      "source": "Fox News",
-      "source_url": "https://www.foxnews.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80ZVRXcERwRDU0MFB2bEhfcVVUZ0hYbHVneWkyUGNrRTI4bkFKbGxQRHlqY2VsOGZDQUJHbi1qOEJya09LLTBZYnBqT0xic05mSVBIU3ZhTk51X2xFT1RQVFctLWpoVTJWSEw2R2hkdWtrV2oxMmlVUl9TQXRVdw?oc=5",
-      "pub_date": 1796744919.0,
-      "article_url": "https://www.foxnews.com/live-news/nvidia-openai-tech-microsoft-december-8",
-      "image": "https://assets.foxnews.com/liveblog/fn/prod/images/2026/12/d494197c2a90e878825679dd8b8f39ec.jpg",
-      "description": "Nvidia, Microsoft and other AI developers are looking to make their agents more capable of teamwork this week, even as California lawmakers pursue legislation aimed at limiting AI development."
+      "headline": "Anthropic bans using Claude chatbot to crack encryption systems",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY2l5QVBfSnlYSE9qdWpJVGhscllCMTN6UUxvU2lRTzhJeTQ0Y1JqbGxNSU1kZFFsNzNBaDYxNEZEZTEzQVRrNGphVDNRWGlTS29ZeE9MUG9JOGV6dEdqN003d2tjVmRtRFFhTDhja2FidFpGYThGT3B0dlZ1eGY5UzNldGxOU3B0?oc=5",
+      "pub_date": 1796769900.0,
+      "article_url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+      "image": "https://i.guim.co.uk/img/media/d9a8f99d18fb543b76c41516705403f535ae8c51/498_0_4977_3983/master/4977.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e7dfdfd730bbd8874f97c7b0b4e3f0ef",
+      "description": "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs"
     },
     {
-      "headline": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
-      "source": "The Seattle Times",
-      "source_url": "https://www.seattletimes.com",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONVdONjh6RWZ2VUFMR0RjMnJxTFRLZ2hiYnhqbFdEdDUtUXFyb3ZSSjc0bE9iUk02ZWliNkRZblo3c256dzROaDlQN21CZVZTbHhhb1VINjNGOFprU2tFRWpYMlZzS3k0bkxZQjZSQlF4RHZVV3l2MTdlRDJrcXRVVTl1UURaNktzZmNTSGQwaEMyQ0NtR3dRTnVnR2hpTzEwbUZ1ZWpoWmNQSGVIdU9aZ3JHX2NrRkdTSUZDeWI1WWd6ejBpalQ1RXhBaklkVUJuUW9n?oc=5",
-      "pub_date": 1796745980.0,
-      "article_url": "https://www.seattletimes.com/business/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-us-indictment-alleges/",
+      "headline": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14aGhyVDRxSWljajRxMTA5d1F6WVktcXB0TVBQcVExSFl6RUVPTGk4TmJnWngybXBXQmE4M1dzNlZVREU1LVZuZDNCaWtCM2xXSWtMWTVrYU9nM18wSE5FMHdNelBUUG5TTGNNUGdnU3JhSUI2NEl4Tg?oc=5",
+      "pub_date": 1796749680.0,
+      "article_url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
       "image": null,
       "description": null
     },
     {
-      "headline": "Roblox brings its AI game creation tool Build to the US",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMTFTSDFFZTNCeGxQREJCbnNNMHh1eWd4c0dBbzhDVUJVY0dhangzeElxeWx1Sl9LMG4xaU1sWFo2bWxQQzlXNDZMeDdxV1BrZzFRaC1jejlUTXhNNmltTTRlZ0Jjb2d3b1FEZUFSUFJ2X0dxZzJEVGRVSEM4QmNsdTRvWC1KWnQzQWhVWm1tYzdOU1ZC?oc=5",
-      "pub_date": 1796744468.0,
-      "article_url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/02/roblox-header.jpg?resize=1200,800",
-      "description": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games."
+      "headline": "AI revision adverts aimed at students banned after making misleading claims",
+      "source": "Yahoo",
+      "source_url": "https://www.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQektSME5QR0hvYWptaFBTeDVPYzYxMTVpRFZQc0UzeFJYSXNYQXVEYjRTQlBBMWRadFZrS3hQSFZUN0FaWjAwUFNsaWdYcGJzbmxrd3pPaWNKQ0Vrd0RhUURmTHI4dTZJOGdYMlBuS0NuemszeHM0S2p2ZVdlQldOa2FobnRUaVBjY3h3UUJjUE9nWi1vTlE?oc=5",
+      "pub_date": 1796778702.0,
+      "article_url": "https://www.yahoo.com/news/world/articles/ai-revision-adverts-aimed-students-011142874.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/6508ba4da118d48c27c0f4cbcd64569e7762b247cf3ba124c27dcbe2fb389447/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F64133fd1d27439fff22f2055bceddc33.jpg",
+      "description": "The watchdog says it has banned social media posts promoting AI revision tools that were found to be misleading."
     },
     {
-      "headline": "Letters to the Editor: If AI replaces drawing, our children\u2019s development will suffer",
-      "source": "Los Angeles Times",
-      "source_url": "https://www.latimes.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNVFmbm4zQTJCckFESE1lb3VqXzh4T0l4d0UzWjJaOTFBS2VySkFNTDlRelF3a1FTUFplTGFJb1FpNE5WNU4za0tUeDJ6dlRKQmpDdlpTT3hiZ2N2QmhPbmdBVndMNmVCOUtERjlEVFdBRXJsdXYzOWFXSGI2cjJPZDhUbzlNOVUya0VEbG5DUE9zOVVCWUNqZDdnOA?oc=5",
-      "pub_date": 1796745600.0,
-      "article_url": "https://www.latimes.com/opinion/letters-to-the-editor/story/2026-12-08/ai-toys-drawing-holidays",
-      "image": "https://ca-times.brightspotcdn.com/dims4/default/bb856d5/2147483647/strip/true/crop/5066x2660+0+359/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F6f%2Fd3%2F6679fbc1423cbca92b95bb7889ce%2F1580763-me-ai-toys-3-gmf.jpg",
-      "description": "'Cognitive development of spatial relationships is directly linked to children\u2019s drawings, which help foster a basic understanding of physical space. If a machine is drawing pictures for them, when would they ever need to draw themselves?,' writes an L.A. Times reader."
+      "headline": "Australia becomes latest victim in global wave of AI cyberattacks",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWNhOVhpV0stNl9MaHF6S2MtRW9nVDY5QVBweW1CdHp5NVBwS0dJektiM25NSkt1UC1tdHhyS2ZjZFUtYjdSOEpycDh6dHByZ1pCWVdnY29JUWRTaC1pOHFoeURNREVmZ3VZNjZhcHhMZjZVb2NuVzgzTlY1VU93bDlyM1Z1WW1OQkFaNnB1TFprSjZKYTVJbnFOa192ekJ1RDVsdzYxU0RuUW54dVNzVlVR?oc=5",
+      "pub_date": 1796778219.0,
+      "article_url": "https://www.reuters.com/legal/government/australia-becomes-latest-victim-global-wave-ai-cyberattacks-2026-12-09/",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "Did AI kill math? How the field has changed forever",
-      "source": "CNN",
-      "source_url": "https://www.cnn.com",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XYkRSc3ZZSUdmUllXa3BpTnZsSThqRnF1QnJNc0ZmbWtJaG9PM3BLc3RyT09iaGNxclcwWHNQbldmTmJzRzVEVV9Ocnh3UEhHMFp5dG9EOC0taE13b3JLVmw2WElQTENn?oc=5",
-      "pub_date": 1796737944.0,
-      "article_url": "https://www.cnn.com/2026/12/08/science/ai-math-disruption",
-      "image": "https://media.cnn.com/api/v1/images/stellar/prod/120126-aimath.jpg?c=16x9&q=w_800,c_fill",
-      "description": "In 2026, AI has solved some of mathematics\u2019 most complex problems in a matter of days or hours, leaving the field and mathematicians in turmoil."
+      "headline": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed | Nvidia",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV3NDOVlMSmdEMVQxM0tUT21xWkQ0U3VPWHF6TkhuU2lWeTZtRzlFLUdnbmJFQ1JYa3VZYjM3NTY4UUtXLTdaN19XZmpERkpvcWFHVklmS085SHp2M1k3aEZXVkl4QzdoelktNzdERWtTZ3NuOUM1aTc3Z0diTTRwamFBcHdfU1NDTG9QSkFMeUotMXJ0VWdTcjRXbmViMXBpX3ZZ?oc=5",
+      "pub_date": 1796754120.0,
+      "article_url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+      "image": "https://i.guim.co.uk/img/media/39d0b4886ad6901374324fc7c924aee2cf93ed46/431_0_4316_3452/master/4316.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c6365bb864f16f8b4ef799bbd69906da",
+      "description": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia\u2019s technology to China"
+    },
+    {
+      "headline": "Chinese CEO Diverted AI Chips on Megaspeed\u2019s Behalf, US Says",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTWZucUxWSmtyMDJjazRUdXdDcTlESEhfWWtqRWNrc3B4YU9KZ0xJUGNCSVJubzF0NTZ5YkZ1TUY2TU40WVdSenZrQTJ6VGV4cHJmVXoyaVhzNU9LN29pU013TzcxS3dEQjlFYWR1enJsUHJHTVJzTm1xaThZSzBaTWtzVXhPZ1lJZE9HWHhtMzJDdWFiWkFXU09Ka3lBZk9ZSElNZjF6R1lrZ1dNNERJRG9oSkNhQQ?oc=5",
+      "pub_date": 1796763823.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Gorilla Seeks $1.7 Billion Loan for Nvidia-Backed India AI Hub",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRmVCeFZ4cC1SNzF5VmdQdTg2QVFtTWI4bDlhb1FGSzF4V2QwWEROWFJhTl9OaXMxVXZ3NHp1UU5hUFFnWHByUXM4cWttVnJ3V3F4Yl96elVZbFg3TVNVRm1nU2t4cll6WDZnS2VIcF9pczFadUhTdDZIOWpmWHA3Rlg4WkJGZ2tocGFGd0Q1YVB4S0xuakZvX2hXSUhvVFZiSm9zdWpLbTN3cDR6dUNWazBR?oc=5",
+      "pub_date": 1796776980.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-09/gorilla-seeks-1-7-billion-loan-for-nvidia-backed-india-ai-hub",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "CIA is sharing secret economic intelligence with top AI companies, officials say",
+      "source": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMXlTZ2xDcVFWNTJNS3Mwcnl3emV3dENNdDAxZS10cGZNc21tZDFxNkVkZjNPYXVDTFBCeVVBRjFlVkY3VUV2c2NWRjlRTHdnbnF3b0NXeGtQYU1XOTEyX3JPbWhNTmk2VVdJZlRnT05HMVFTdVlROUpGcDlhOWZoUjlFQXJWSDRsQlFIdWltQTZfRUpaOXZsVXdnbFBab3VCbkRRU0xYSWxYV0x6bnBnc1lkRmtWYnlIXzFKRlh0UzVBOGdVeENXV3lhR180RFQ4d2Q0Y0JKYw?oc=5",
+      "pub_date": 1796779929.0,
+      "article_url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/PIN4WQCBJZ2CXFLE6NYWCEV7IE_size-normalized.jpg&w=1440",
+      "description": "The CIA is sharing top-secret intelligence gathered overseas with leading U.S. AI companies, a significant shift in practice meant to help domestic firms maintain their lead over China."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-08T16:15:55.789814+00:00"
+  "fetched_at": "2026-12-09T02:00:40.178286+00:00"
 }

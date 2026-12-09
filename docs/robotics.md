@@ -3,7 +3,7 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-08T16:16:13.187245+00:00'
+updated: '2026-12-09T02:00:50.365419+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
@@ -17,7 +17,9 @@ data_types:
 
 Robotics research and industry news
 
-**Last Updated:** December 08, 2026 at 16:16 UTC  
+**Summary (as of Dec 09, 2026 02:00 UTC):** Top headline: "This AI Startup Uses Tactile Gloves To Collect Data For Robots" (Forbes).
+
+**Last Updated:** December 09, 2026 at 02:00 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -60,7 +62,7 @@ I made teleop demo of the open source Enhanced Amazing Hand by Lerobot/Hugging F
 
 Next robot will be a rover with the turret on top of it. Since it’s fixed the rover will let me learn gazebo or Isaac. Getting into the simulation next! The turret thought me so much!
 
-23d ago
+24d ago
 
 ---
 
@@ -88,7 +90,7 @@ Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie ch
 
 **[Meet WAAAGH-E!!!](https://www.reddit.com/r/robotics/comments/1xvkqbd/meet_waaaghe/)**
 
-24d ago
+25d ago
 
 ---
 
@@ -110,25 +112,9 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
-**[Innovating the delivery experience with new, collaborative technology](https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation)**
+**[This AI Startup Uses Tactile Gloves To Collect Data For Robots](https://www.forbes.com/sites/the-prompt/2026/12/08/how-a-27-year-old-sci-fi-fan-built-a-14-billion-robotics-startup/)**
 
-Small-scale test in Austin will explore how robots can support safety and the delivery experience.
-
-About Amazon • 15h ago
-
----
-
-**[Amazon testing four-legged delivery robots in Austin](https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html)**
-
-Amazon says the robots are meant to operate alongside delivery drivers but could take on some work, like dropping off an item while a driver organizes packages.
-
-CNBC • 31m ago
-
----
-
-**[Amazon confirms it’s testing rolling delivery robots that climb stairs, after sightings in Austin](https://news.google.com/rss/articles/CBMixAFBVV95cUxPQVlhUEQ2UTFOODBXZ1Jfb2F0UUJaRGRlQnF3ZkI2WkJjOF9qUTJHTE5fZEhDMjdDMTR6anBDY25fVEFxa1ZiSHJ6aUlDWGlLaDkyMFB2VGVuNThMWDYyR3JjNlZLMTFZREdDbGRMV21jblRabWxva1BjbjhJYUZlekxsQk9MelBsVm5Cc3oxNDBZNUdwaUhOTUVNTlNjQXlvOGJ1Z0ljcUhETE1PR0J5TV8xSjhhN3pJS2FTeGcyMG85R0tT?oc=5)**
-
-GeekWire • 14h ago
+Forbes • 8h ago
 
 ---
 
@@ -136,7 +122,53 @@ GeekWire • 14h ago
 
 Acquisition combines Robotec.ai’s simulation technology with the AMD computing portfolio to simplify testing and help developers.
 
-AMD • 4h ago
+AMD • 14h ago
+
+---
+
+**[Russia Buys Chinese Deep-Sea Robots With Potential Military Use](https://www.bloomberg.com/news/articles/2026-12-09/russia-buys-chinese-deep-sea-robots-with-potential-military-use)**
+
+Bloomberg.com • 1h ago
+
+---
+
+**[Innovating the delivery experience with new, collaborative technology](https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation)**
+
+Small-scale test in Austin will explore how robots can support safety and the delivery experience.
+
+About Amazon • 1d ago
+
+---
+
+**[Amazon testing four-legged delivery robots in Austin](https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html)**
+
+Amazon says the robots are meant to operate alongside delivery drivers but could take on some work, like dropping off an item while a driver organizes packages.
+
+CNBC • 10h ago
+
+---
+
+**[Amazon rolls out delivery robots again for deliveries to Texas customers](https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/)**
+
+Amazon’s new delivery robots are part of a broader push into robotics, drones.
+
+Ars Technica • 6h ago
+
+---
+
+**[Anthropic is building robots in-house, a job posting revealed. It took the listing down after we asked.](https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12)**
+
+Anthropic posted a job listing for a security researcher to work on "our in-house robot builds." It took down the listing after we reached out.
+
+Business Insider • 2h ago
+
+---
+
+**[Burro raises $30m to scale Swiss army knife of ag robotics: ‘A great robot blends into the background’](https://agfundernews.com/burro-raises-30m-to-scale-swiss-army-knife-of-ag-robotics-a-great-robot-blends-into-the-background)**
+
+In robotics, boring is good, says Burro CEO Charlie Andersen. “To me, a great robot blends into the background. It’s boring and predictable."
+
+AgFunderNews • 12h ago
 
 ---
 
@@ -144,39 +176,15 @@ AMD • 4h ago
 
 Jackie Redgate, who is testing a prototype robot to assist with walking, says the help is brilliant.
 
-BBC • 10h ago
+BBC • 19h ago
 
 ---
 
-**[Jensen Huang Says ‘Physical AI Has Arrived.’ These Are the Top 10 Robotics and Physical AI Stocks Already Making Money From It.](https://www.barchart.com/story/news/9162016/jensen-huang-says-physical-ai-has-arrived-these-are-the-top-10-robotics-and-physical-ai-stocks-already-making-money-from-it)**
+**[SF Robotics Startup Founders Sue Each Other Over Millions as Employees Wait For Back Pay](https://sfist.com/2026/12/08/sf-robotics-startup-founders-sue-each-other-over-millions-as-employees-wait-for-back-pay/)**
 
-Barchart.com • 1d ago
+An SF robotics startup is fighting over millions in allegedly misused funds, including lavish trips and a $4.6 million home loan, while employees go unpaid and production has reached less than 1% of its most ambitious target.
 
----
-
-**[Robots Are the Latest Casualty in the US-China AI Fight](https://www.bloomberg.com/news/newsletters/2026-12-08/china-targets-us-ai-lead-with-new-humanoid-robot-export-controls)**
-
-Bloomberg • 4h ago
-
----
-
-**[China Built Its Robot Supply Chain In 20 Years. Ex-NASA Robotics Chief Says America Can Do It In 5](https://www.forbes.com/sites/johnkoetsier/2026/12/07/china-built-its-robot-supply-chain-in-20-years-ex-nasa-robotics-chief-says-america-can-do-it-in-5/)**
-
-Forbes • 18h ago
-
----
-
-**[Beyond humanoids: China’s military robotics ambitions](https://breakingdefense.com/2026/12/beyond-humanoids-chinas-military-robotics-ambitions/)**
-
-Breaking Defense • 22h ago
-
----
-
-**[$650 3D-printed robotic hand could change robotics](https://www.foxnews.com/tech/650-3d-printed-robotic-hand-could-change-robotics)**
-
-NJIT's 3D-printed PHD-Hand costs under $650, can open containers and tools and perform sign language gestures, aiming to be a Ford Model T of robot hands.
-
-Fox News • 1d ago
+SFist • 6h ago
 
 ---
 
@@ -200,15 +208,7 @@ China has unveiled a new armoured humanoid military robot, drawing attention ahe
 
 📺 WION
 
-👁️ 73K • 👍 243 • 💬 132 • ⏱️ 1:19 • 4d ago
-
----
-
-**[China’s North Industries Group Corporation has built a humanoid robot intended for military support](https://www.youtube.com/watch?v=KRh67HK2mYk)**
-
-📺 Kagan Dunlap
-
-👁️ 516K • 👍 24K • 💬 4K • ⏱️ 2:59 • 3d ago
+👁️ 74K • 👍 244 • 💬 132 • ⏱️ 1:19 • 4d ago
 
 ---
 
@@ -218,7 +218,7 @@ Chinese state media released video of a new humanoid robot soldier ahead of its 
 
 📺 NBC News
 
-👁️ 2.2M • 👍 8K • 💬 4K • ⏱️ 3:25 • 3d ago
+👁️ 2.2M • 👍 8K • 💬 4K • ⏱️ 3:25 • 4d ago
 
 ---
 
@@ -228,7 +228,7 @@ New Tesla Bot Gen 3 Massive Update | It's Eye-Opening! Tesla Bot Gen 3 is coming
 
 📺 TESLA CAR WORLD
 
-👁️ 309K • 👍 2K • 💬 294 • ⏱️ 13:31 • 4d ago
+👁️ 313K • 👍 2K • 💬 299 • ⏱️ 13:31 • 4d ago
 
 ---
 
@@ -238,17 +238,7 @@ Matic, the AI Vacuum that actually survived our house: https://maticrobots.com/p
 
 📺 Farzad
 
-👁️ 131K • 👍 2K • 💬 172 • ⏱️ 20:10 • 3d ago
-
----
-
-**[Humanoid Robots That Are Becoming Terrifyingly Real](https://www.youtube.com/watch?v=mibBB3VDFHE)**
-
-Humanoid robots that are becoming terrifyingly real explore advanced machines capable of mimicking human movements, facial ...
-
-📺 MostAmazingTop10
-
-👁️ 102K • 👍 711 • 💬 156 • ⏱️ 9:27 • 6d ago
+👁️ 132K • 👍 2K • 💬 173 • ⏱️ 20:10 • 4d ago
 
 ---
 
@@ -258,7 +248,25 @@ China unveils a new humanoid robot soldier and attack drones. For more context a
 
 📺 NBC News
 
-👁️ 234K • 👍 1K • 💬 487 • ⏱️ 0:27 • 4d ago
+👁️ 237K • 👍 1K • 💬 488 • ⏱️ 0:27 • 4d ago
+
+---
+
+**[Humanoid Robots That Are Becoming Terrifyingly Real](https://www.youtube.com/watch?v=mibBB3VDFHE)**
+
+Humanoid robots that are becoming terrifyingly real explore advanced machines capable of mimicking human movements, facial ...
+
+📺 MostAmazingTop10
+
+👁️ 103K • 👍 714 • 💬 156 • ⏱️ 9:27 • 6d ago
+
+---
+
+**[This Robot Has Some Unexpected Moves 🤖 #robot #robotics #smartrobot #ruko #shorts](https://www.youtube.com/watch?v=_1EcZpbC_uY)**
+
+📺 Smarttoy Ruko
+
+👁️ 2K • 👍 19 • ⏱️ 0:16 • 2h ago
 
 ---
 
@@ -268,17 +276,17 @@ Elon Musk has revealed major Tesla Optimus robot production updates at the 2026 
 
 📺 DPCcars
 
-👁️ 118K • 👍 387 • 💬 82 • ⏱️ 3:43 • 4d ago
+👁️ 120K • 👍 390 • 💬 83 • ⏱️ 3:43 • 5d ago
 
 ---
 
-**[These Humanoid Robots Do Real Surgery. Would You Trust Them?](https://www.youtube.com/watch?v=n4gUJoLCvwY)**
+**[Robots are the new frontier of the AI revolution. This Is Why](https://www.youtube.com/watch?v=4neHPmU1Cdw)**
 
-Humanoid robots are doing real surgery. Would you trust one with your operation? I'm Oren Gottfried, a neurosurgeon and ...
+The androids are coming... and with their human form and AI brains, they're going to be a big part of our world – much sooner than ...
 
-📺 Oren N. Gottfried, M.D.
+📺 Sky News
 
-👁️ 2K • 👍 23 • 💬 2 • ⏱️ 0:29 • 5d ago
+👁️ 31K • 👍 129 • 💬 37 • ⏱️ 18:28 • 3d ago
 
 ---
 

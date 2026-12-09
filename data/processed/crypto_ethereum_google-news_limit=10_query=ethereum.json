@@ -5,12 +5,22 @@
   "search_query": "ethereum",
   "articles": [
     {
+      "headline": "PQAI #2: Cryptographic War Mode",
+      "source": "ethereum.org",
+      "source_url": "https://blog.ethereum.org",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCYVVsbWpDT0cwc21IX1J4VjlZXzNVNXlLTG9seU5IYktMbTJZNUVObXlaTGpLeGdWd0p2MlhrbWJQSHdpalZQeFlNS1c4S29vU0xkbEZB?oc=5",
+      "pub_date": 1796745138.0,
+      "article_url": "https://blog.ethereum.org/2026/12/08/pqai-2",
+      "image": "https://storage.googleapis.com/ethereum-hackmd/upload_558cc2161e0fdd518bbcc61368cd0368.png",
+      "description": "Recent cryptanalysis and frontier AI capability developments have substantially increased the urgency of Ethereum reaching post-quantum and post-AI security..."
+    },
+    {
       "headline": "A security warning about the BN254 curve",
       "source": "ethereum.org",
       "source_url": "https://blog.ethereum.org",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3FTX29zdWo3aktKOGx2RHF0RG9yb1FrNnFjQnpXX253M0Vsc2hBcXV0Ulp5aFM4emd6R3Znb1VrR0E2ZkJ3VjR0dmNYcGllZGVMcTFBRGZhZkhBNzVMRWJwMm1lcmhPbWVvQW1xbm1HanIwZWtmUXI0alFlaWNwSkw3TQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zZWZTZV8zNzEtVWI0U2dxLTlpRFdQZnB0Tjl6bVQ1T1lMdXhYSVFNS1dGaHdhc2NoMkExaDNrMVZORlJzS3RzdFpDSVJIcDNlRGtyVHMtV242R3R3MnNsQ3V1Qmt0ZHg2Skxn?oc=5",
       "pub_date": 1796566326.0,
-      "article_url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning?ref=tftc.ghost.io",
+      "article_url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
       "image": "https://blog.ethereum.org/images/eth-org.jpeg",
       "description": "This is a security warning about BN254, a curve relied upon by Tornado Cash and other SNARK-based systems across Ethereum and other networks. BN254 should now..."
     },
@@ -35,34 +45,24 @@
       "description": null
     },
     {
-      "headline": "Ethereum Foundation flags BN254 as insecure and urges Tornado Cash withdrawals",
-      "source": "The Register",
-      "source_url": "https://www.theregister.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNjdFWmlCbFd6MFh6ci0yaHFFejlCTVdaVGU2Vi1jZXdmR3kxZkJ5OWxZZ3hfLUkxeVp3RUMtcENWUGN5WW9JTkJBMHYyY3E1dDhVNTVpeU9DQzJfVzVIWjJYeXBzOXJqTTlwdkgxRG1iTHBlMXZ4S1gxdkhFYU9hMWdEYWR4dUM0Skx6ZXdydnlzUFBqVDlsZjdoOURkdTFEMHBOTmtseHJkOTFPd2JyQTBsODBfd3Z4UU82aS1BbHRHN1pDcjZqTVh4MG1QQ0E?oc=5",
-      "pub_date": 1796660100.0,
-      "article_url": "https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941",
-      "image": "https://image.theregister.com/239887.jpg?imageId=239887&x=0&y=13.76&cropw=100&croph=68.25&panox=0&panoy=13.76&panow=100&panoh=68.25&width=1200&height=683",
-      "description": "Warning concerns forged proofs that could unlock fraudulent payments, ordinary wallets remain unaffected"
+      "headline": "Vitalik Buterin: Ethereum's cofounder on the future of crypto and AI",
+      "source": "TED",
+      "source_url": "https://www.ted.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSkJzd2FGckFDR1hKYklicEV5VFpkeVE2ZXVCMkZQb2VHRlA1V3l0Y1Y4SWdpLVlIWWN5QkREcThSWVhwcHE3dXg2YTFid0twQnpiV0toV2x0YmxxTnRUYnY3djBlZHRmdzFIaElra2p3TnNGRHpKTjJWajRVMkdmV0N4YjJCajRJb2FDVXJ1bm1kVklSbUNOQg?oc=5",
+      "pub_date": 1796658705.0,
+      "article_url": "https://www.ted.com/talks/vitalik_buterin_ethereum_s_cofounder_on_the_future_of_crypto_and_ai",
+      "image": "https://pi.tedcdn.com/r/talkstar-assets.s3.amazonaws.com/production/talks/talk_194922/8c115714-e584-4664-9af0-0c8609f9eb9a/VitalikButerin_2026-embed.jpg?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=1050",
+      "description": "In 2015, Vitalik Buterin cofounded Ethereum, one of the world's largest cryptocurrency networks \u2014 but he says it was never just about money. In conversation with social technologist Divya Siddarth, he explores the bigger idea behind the technology and seeks to answer a new question: Could AI, built on the same principles as Ethereum, help us govern ourselves better than ever?"
     },
     {
       "headline": "Bitmine's Tom Lee Says Ethereum Is as Scarce as Bitcoin. Here's Why He's Wrong.",
-      "source": "Nasdaq",
-      "source_url": "https://www.nasdaq.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWUyQ2FfeTNPSUhsZmZfMXNtcngyblo4MmRhVUdqRFBrVzRwRHQ5N2dUeE9iNHl2TnVRaGo5ZW1zU0sxRHMwWU5LNmFyX0V1dkM0TXRnZXUxU0FLUXZhMC1EN3RfTW4zOG5MWFJOV1A3WVA3R1pFVGs4d2JUdnpVV3JudWpUd2d2aUp0TXpmQ3RjQmo0TE0xRzkzbUpGQQ?oc=5",
-      "pub_date": 1796741400.0,
-      "article_url": "https://www.nasdaq.com/articles/bitmines-tom-lee-says-ethereum-scarce-bitcoin-heres-why-hes-wrong",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "PQAI #2: Cryptographic War Mode",
-      "source": "ethereum.org",
-      "source_url": "https://blog.ethereum.org",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCYVVsbWpDT0cwc21IX1J4VjlZXzNVNXlLTG9seU5IYktMbTJZNUVObXlaTGpLeGdWd0p2MlhrbWJQSHdpalZQeFlNS1c4S29vU0xkbEZB?oc=5",
-      "pub_date": 1796745138.0,
-      "article_url": "https://blog.ethereum.org/2026/12/08/pqai-2",
-      "image": "https://storage.googleapis.com/ethereum-hackmd/upload_558cc2161e0fdd518bbcc61368cd0368.png",
-      "description": "Recent cryptanalysis and frontier AI capability developments have substantially increased the urgency of Ethereum reaching post-quantum and post-AI security..."
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd0hqOXVmTTR6YWlISDI3SVE5R0haUFFNVXZSRDVoRXVVRF9QcFc5cXNsOE9YMVJiaWRGMEJRZ1VFQ0NVc2hSMjFJN0tqTGxaa3BHVU5MZU1fdnk4Ml9GdEJTUW9oS185dHpWdXJRWEp1bGZyelFvWklYaXZ2b1VzN0o5dEVzbGk1VnNCWldxaU9LblJmTWVOWWR5bw?oc=5",
+      "pub_date": 1796741402.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitmines-tom-lee-says-ethereum-145002749.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/0f032a6e3a0e6efffa8c3face5c33dcc60f0adc72a799646a9fbe0be34aae275/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F3ffa5d0da19be421f562409d312b9413.jpg",
+      "description": "Tom Lee says Ethereum's 0.90% growth rate makes it as scarce as Bitcoin, but his argument leaves out some important details."
     },
     {
       "headline": "Bitcoin, Ethereum, and XRP Prices Rise. 3 Reasons Crypto Pain Isn\u2019t Over Yet.",
@@ -75,27 +75,27 @@
       "description": null
     },
     {
-      "headline": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUHBYd3BqMXM2R3NkRW9sWnRMMTNiX2JpS3BGYXFTUnVPdFlXYXZOSWMwV3plMDNyMVdGbFN3MGpkajl0TWhRbVdlN3ZObE1KMVJoNmlvaENhNFBzUWMtS3EtcktMakotUHh6ZktuNDA2Vkp3bXlfWm9pQmhuM29STjA3ZUMzQmhOZ081aEhJbXE?oc=5",
-      "pub_date": 1796660706.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/fire-ready-aim-tom-lee-162506784.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/f5c22ffc4d404c54217cacfb36c18b2147761191725900f81f5e0a3109a9f794/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdecrypt_157%2Fa0780072c989e0792375e74c1841ae7f.jpg_up.jpg",
-      "description": "Bitmine Chairman Tom Lee dismissed the quantum- and AI-driven crash as a \"fire, ready, aim\" reaction, citing Anthropic and OpenAI's assurance that their findings don't affect post-quantum standards."
-    },
-    {
-      "headline": "Ethereum leads way as most big cryptocurrencies post decreases",
-      "source": "MarketWatch",
-      "source_url": "https://www.marketwatch.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORG1OZmwwbWxxMERDY09SYVBIQUpncnhvU25vSkR5Tk9Na1dvU3BQdDdDSWZTSWlYQk1LRGVwTlVSamFtci1laEV3NUowTEhYNzZrU3ZPd184QjUzSk9qVHVmRktsTjhWbDNvSHhaaWNVcmdJUEZiMXozWmp5NVdjNkFjeVY3S3luV2xqY0ZEejlqV2RlOTFZZHZZc3g5VnRoZjc2N0tYaWhwMmVna2NtMXMwUDNmQXFITVBiTEtWaw?oc=5",
-      "pub_date": 1796742000.0,
-      "article_url": null,
+      "headline": "Ethereum Foundation targets early 2027 for quantum security upgrade",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMElCN2hWT204ZU5wWWJDMWtKMVA4WTQxMl9vMEM4NnJaQkFmMUV2bV9EbUtiVGJFQWZFaUhFYXMzalg1VUVwa3hvbXM0STlFXzdtZzFISTlBODlMRHYwTVNtTXNqd0tyZGxlelk5YzRzVmpFUGVOUnNPUGl6aVhCLUZlLXRLTXQyM3VUZG44TE1WZnJGdmY0SnBRclUxT3NTb1JEZzg4T0IyV0s3ekdB?oc=5",
+      "pub_date": 1796780135.0,
+      "article_url": "https://www.reuters.com/technology/ethereum-foundation-targets-early-2027-quantum-security-upgrade-2026-12-09/",
       "image": null,
       "description": null
     },
     {
-      "headline": "Current price of Ethereum for Dec. 8, 2026",
+      "headline": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
+      "source": "Decrypt",
+      "source_url": "https://decrypt.co",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSW1XZ3NsTHlYSVJhamswNHRmV3ozRFlPYURsV0VDMG1SUU5CYkZlakJ1dmNfcWU0cVNiVHU0eUZfcGdwc3pPRlVuYzVhTDkxT3ZadDR3Q1cxR1RLdXEtSllPWTlfN0hGbWwyZXppX0FqWGVPMTFQSk50ZFNIR3JwTC1xbjh2Q0k?oc=5",
+      "pub_date": 1796660706.0,
+      "article_url": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/11/tom-lee-fundstrat-decrypt-style-02-gID_7.jpg",
+      "description": "Bitmine extended its weekly Ethereum buying streak, adding 8,623 ETH worth roughly $12.5 million, and Tom Lee remains bullish as ever."
+    },
+    {
+      "headline": "Current price of Ethereum for December 8, 2026",
       "source": "Fortune",
       "source_url": "https://fortune.com",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtQUFmTUY1dkhiQ3Y3Q0ZWVExtckxETF9vLTVKVEYwaTNxdlAtX280N0lQdVRJZnNCUGo2YlhTR2dwZ0NUY2tLQlhWVXMxYUtQZlJpWmxDWHdSeGt4WFBwc09KM2VpVGRi?oc=5",
@@ -106,5 +106,5 @@
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-08T16:15:58.295420+00:00"
+  "fetched_at": "2026-12-09T02:00:32.116398+00:00"
 }
