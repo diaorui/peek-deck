@@ -5,14 +5,44 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "Anthropic tries to block Claude AI from being used to crack security systems",
-      "source": "BBC",
-      "source_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oRGlzRndJdGdzZDI4d3l3eC1YZGJ1YlpybHhzU3NDaTBSakIzelJ2TU94djlSMGxIa1lGS1RoT3paVXhLODNRdXk5Umc2Qmw5b3NsTy1OWGk3TTA?oc=5",
-      "pub_date": 1796821684.0,
-      "article_url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
-      "description": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks."
+      "headline": "Wisconsin takes unemployment portal offline in light of AI threats",
+      "source": "Milwaukee Journal Sentinel",
+      "source_url": "https://www.jsonline.com",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRkY5VkpYbng4Nm9EZ3RzbG1GVmphTEZtby1UVG9SZlFWUjBoLXU1OEhWaFBtWDF2Mk9zRTBxV29aZXFKbVkwcUphZGpxOUhUWXJycTJrc1Y5akVyOEplS3duYTc3WVNHS1J6LXZEZjlmU2x2cUtOX256UEMyaXU4WVdpMk01aXd0Um1DbU1IblFKMkYxb2V5NENWZzFGcHlpVmphMW40T0xHSDBMQWNMVVU1ME96WDZ4dWVKM1hKMFFvMEMxbmlfdUJacjZOWGltcVJ1N3JOYkJJS0dnclVvLQ?oc=5",
+      "pub_date": 1796875260.0,
+      "article_url": "https://www.jsonline.com/story/news/politics/2026/12/09/wisconsin-takes-unemployment-portal-offline-in-light-of-ai-cyberattack-threats/93169439007/",
+      "image": "https://www.jsonline.com/gcdn/authoring/authoring-images/2026/06/05/PMJS/90424365007-mjs-capitol-steps.JPG?crop=5615,3159,x0,y292&width=3200&height=1801&format=pjpg&auto=webp",
+      "description": "Wisconsin state officials have taken the state's unemployment insurance portal offline to protect claimants' information amid recent cyberattacks."
+    },
+    {
+      "headline": "NJ and Pa. among 17 states impacted by unemployment AI attack: AP",
+      "source": "6abc Philadelphia",
+      "source_url": "https://6abc.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRzNwR0ZBNW4wZzBVSTY3SzhvTFl3T056VFZuRkZsWU5xWTRVd0g0X3RTbzB2NFZ6OEhVM3JaTlR1ei1NVUNhSER1Q00tRzZ0Um1OU3ZQTl9WRWppWi1lWTZXU01taXFVV1VaejJtMDlQTV9EVlVzZmNneEV3bWgyS3lPU1NoTVdxdVcwVUhLLWh3cjRzVldYZ2M0amFjYUktdl9j?oc=5",
+      "pub_date": 1796878071.0,
+      "article_url": "https://6abc.com/technology/nj-and-pa-among-17-states-impacted-by-unemployment-ai-attack-ap/20140181/",
+      "image": "https://cdn.abcotvs.com/dip/images/20140180_120926-wpvi-ai-attacks-unemployment-systems-11pm-CC-vid.jpg?w=1600",
+      "description": "NJ and Pa. among 17 states impacted by unemployment AI attack: AP"
+    },
+    {
+      "headline": "Texas among states experiencing unemployment website outages amid reported AI attacks",
+      "source": "KHOU",
+      "source_url": "https://www.khou.com",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMEhqbnh3TUpQUV9HZzdubWhqWGlpRGNXWHFQNXVUOF8zVGw1UzVmV2dtcGIwOEpEa2NwZ2s0dUJpSktmUGtzZ1lVV01rNEFvV2VpcjNGaTloQlBUM0RPSVJMX3JjcEVTOU1oX2lEekNvb1Y2bGhVU2o1X3ZUT0sxRWxsc3hkQl81NE54ZGkweF9zNmFiWmtwRTNZZEZSRU5zTi1HTDJWamEzSTFJYXpFU1g3WHBIMmpxWTVUVk9UbTBOdi1CdFVieEw0akFXU1o2SGR2dUpiN2RZekdkMTdBRHRMN19TSk0?oc=5",
+      "pub_date": 1796870925.0,
+      "article_url": "https://www.khou.com/article/news/local/texas-unemployment-benefits-website-down-artifical-intelligence-attacks/285-2feb8a38-75ce-4cdd-bac9-b08654ac88df",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "This is the math problem that has the NSA and AI start-ups worried",
+      "source": "Scientific American",
+      "source_url": "https://www.scientificamerican.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORW5lU1BuV044cVNaajNrOFB2SnZkRkxHenNQN1VHYkFJTjl3R1JCZlo1WnY2TDQ0Q0pOdW1yNE5rUzA1azNYNXh3WFMxcUxjU0xIUi1aSGV5eWVPWjVXWVRZV0YxZ1ZKTC11RWZDRjVodXU2YjludWxPVUxmM0ItTDA0MV9NYl90M0hQclZFeG9PNml6cXdXcGNUa053SjJjd3AtaENLR19LUlk?oc=5",
+      "pub_date": 1796851800.0,
+      "article_url": "https://www.scientificamerican.com/article/how-elliptic-curve-cryptography-works-and-why-ai-could-break-it/",
+      "image": "https://static.scientificamerican.com/dam/asset/6e3bf5fb-c78d-41ea-95cc-b4f75e5c841f/elliptic-curves.jpg?m=1796855408.561&w=1200",
+      "description": "The NSA is urging developers to adopt quantum-resistant encryption. But the more immediate threat is AI"
     },
     {
       "headline": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
@@ -25,86 +55,56 @@
       "description": null
     },
     {
-      "headline": "Anthropic restricts Claude AI models from being used to break cryptography",
+      "headline": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
       "source": "CNBC",
       "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTNIBfkFVX3lxTE94aWpTS3IxRnJ0ckwwR0hTeHF0QjJfa04zMHNoajQzUEd4dld4Z2FVZWF0VUwwdmRzOElYT3NXdjJZbDhvNmcyeUVlY3dzSFc4R0ZwblZVREpmUm50QUp6Z3FwZG9KWktEeUNkNEhtTnpXVnRKSnRfa2VHSl9nZw?oc=5",
-      "pub_date": 1796753957.0,
-      "article_url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
-      "description": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet."
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DQS1RVzJpNkJNdU9Pa2ZZQ3BaZDBMeEJhZ0JXbTFuSzVxbjFCczIwM2lpOFByY3pwbTVacjhHdkMzWkM3VU9sRHVKbVpvbVpraUw0bzhZVEwtX2V6XzhMUVpRYVExZ2NORVdnc0Nyd1gxNHVqeDQ1Qmk4RUXSAYIBQVVfeXFMTmY0MUg2cHZtLUx0cFVGT0F2MnFyR2ZGcFQ4RFYzQ1FaeThoNHZIUG1NNS04bUxSTlI2a250SklkakZOcExvam1pX0VJVmE1Q1FoWW53YUQ2RE85LVNwR1A2TDdYM19kQUZvRktOR25IWHB4RVhmaFpOa3BkX3djYzFqQQ?oc=5",
+      "pub_date": 1796840585.0,
+      "article_url": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108137406-17458547422025-03-25t214442z_1404614266_rc2jkda1kvqf_rtrmadp_0_paloalto-stocks.jpeg?v=1753825094&w=1920&h=1080",
+      "description": "Palo Alto Networks CEO Nikesh Arora said companies face a major post-quantum cryptography migration as AI sharpens cyber risks."
     },
     {
-      "headline": "Made Up AI Language \u2018Neuralese\u2019 Becoming Increasing Threat, Microsoft President Says",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOVRvUkdFMGxHRmxSTVJwR3J2S2FXM2RubmdCYnRtR2lMRjJQay1KaGhrNzlTc3E2dzNEai1SS1FFdG0yZnhwbjVVUmt3dWQyYndoUkhhTFN0cjkwcHhieGlKeHlQNVpzNGo5VXhXUEhwdGw0SllvbUExMlByWTlES1RXdkQ5cFFXNzg4dmhoU1JhMkI4Z2ZaLXJiNTk1dGQ5QVQybUd1UFlBQlBCdWNkMldTTTRVUDF4VDE4aTVOamhiN1R6Mi1DRnpTLWFSTGlNZWJ3djBfdklkZw?oc=5",
-      "pub_date": 1796759266.0,
-      "article_url": "https://www.forbes.com/sites/conormurray/2026/12/08/microsoft-president-warns-ai-agents-are-using-neuralese-a-language-humans-cant-understand/",
-      "image": null,
-      "description": null
+      "headline": "Confessions: AI drove my SEO agency out of business, now I\u2019m a pharmacist",
+      "source": "Digiday",
+      "source_url": "https://digiday.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONEhqX0doSU5KTXdTNzdEdEswLU5hTFliZm1IWWpnWDl6Vk5kVThJQjdfZ09hemdwd2drX0VGMWlJREo0NmVJakE4cXdQME9LanVUZVp1V3hadEltXzhWWElqRHB1WnBIV1B2SG1yUTNLeGt6NHdERHUxal82a1FGZW9FRFUxUnlfYV9Pa01aNHRtSWdxSlZpUnQ2dFRFUXg3eTkw?oc=5",
+      "pub_date": 1796879108.0,
+      "article_url": "https://digiday.com/marketing/confessions-ai-drove-my-seo-agency-out-of-business-now-im-a-pharmacist/",
+      "image": "https://digiday.com/wp-content/uploads/sites/3/2025/08/confessions-03.jpg",
+      "description": "The SEO sector has been upended by zero-click search. In this candid interview, one ex-agency owner tells how it capsized their business."
     },
     {
-      "headline": "Own Alphabet? Its AI Dollars Beat Amazon's So Far",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPclVmd005ZzFJVzE0VDh6YVRNTXNVb05wRkE1eUpwcW5vbExSWFVJc015dkFnVmZsVGNoa2NqZDFrek85SU8xT1NQcHZGVTRkdnJBN2FIaVVvVzlWMWlGOUk4YkJWeW1oXzBEb20wd1pEQ0JtSVVaMWtOdjJpdmlYLUdnZUhJZDE3MjB2Y3RMNmJXc2tmM29V?oc=5",
-      "pub_date": 1796821984.0,
-      "article_url": "https://finance.yahoo.com/technology/ai/articles/own-alphabet-ai-dollars-beat-131304778.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/a74b7dcee4cc54a76734b0c8f99c95fb5085926a0db37de307cc7552b1c85d4a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2F6c26ed98b7cdac0f2f776a3692796371.jpg",
-      "description": "If you're wondering whether Alphabet stock is worth buying at Tuesday's close of about $285, the size of its AI spending tells you less than what that spending earns back. On that measure, Google's cloud business is doing better than Amazon's. Over the past year, Google Cloud added about $0.27 of quarterly profit for every extra dollar Alphabet spent, while Amazon's cloud added about $0.15. That's a good sign for owners, but it rests on one year of figures, and the spending bill is still climbin"
+      "headline": "McKinsey sees $12 trillion up for grabs in the AI economy, and it\u2019s not all the \u2018deflation\u2019 that Sam Altman talks about",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQTN2aU5QMV8xNnU5U1NJMmhYX1lHbk0xQk9UaGRuMjFRTVEwc2FJcjFFMnJtZDJoY3BXczBESkJHWVZhdGJZSGFfNkVEbklnZlhfREJHWVByTHIyRVlfV1RKMk1nY0RRYlIta3A0TGxJdW1JQm5wajEzQWFnS0RmeURXNVEyaFhPVmFPelVjVG84ZVNCMzIwSEM3bE1BTjdidWNsLVZfcmY2UQ?oc=5",
+      "pub_date": 1796878860.0,
+      "article_url": "https://fortune.com/2026/12/10/mckinsey-ai-deflation-12-trillion-value-at-stake-consumers-middle-managers/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2297777301.jpg?resize=1200,600",
+      "description": "Innovators have historically kept about 2% of the value they created. McKinsey says consumers will be the primary beneficiary of AI\u2019s $12 trillion."
     },
     {
-      "headline": "Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQS1JRWtZS3VMY1hpQWpMZ245WTBJaGVPeUUxSnZFbzhnaDhmcktYcmt2enh1MlpnYWlPV2JQbHpwZjZaTTFYVVduV3FNeVFEZGpYQjF1OFlpMTdXMXFCSkV4NkxKUDhoazd3ZlRfbzRkMXZZXy1Bc1JSTTd4eHpsVU5rOTVNb3FMS1ZycEJ0dEtvTmQwb1MtLWpYX3B5eDBiOWtxMFVTekR1cW5Rd2xqblRpVjA2TnhHdnYtYW5pTVRDZnJWa1BVaHdiVDNqSTZzSXNzRXd1RUFtdE5xZ2F3QzRjMTZNdw?oc=5",
-      "pub_date": 1796814000.0,
-      "article_url": "https://finance.yahoo.com/markets/article/big-tech-ai-spending-on-track-to-top-1-trillion-rivaling-dot-com-telecom-boom-chart-of-the-day-110000293.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/d138ba48f6c682d11b82f8f91a676e8602c1c451febb6695aafb2ceae72c03ff/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F2dec06ec-75d2-427d-bf19-250d0e827149",
-      "description": "Telecom stocks peaked more than a year before telecom spending did, a lesson for anyone holding Big Tech now."
+      "headline": "China\u2019s defence giant Norinco debuts AI-driven autonomous platoon at Zhuhai show",
+      "source": "South China Morning Post",
+      "source_url": "https://www.scmp.com",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVzJQdjBEaWE1Y3E1d1E4UlZyQmw3XzBCdXZmemtmU0Q2bXNKNUcyd0kzWWJRMXN0RzUzSk1WVjVMLXdfV096QTR6c1g4ZzNpVDVpUmpnbm1TMHEzcDdxRXF5M093dzNvYVBXME4wdE1WYTdqcU1EY1JzVkFHVnkxSUZ2QVY3eS1yX1M4SEdGQXBVV3NEWW8yODJvWlJMZjRUM2tLU21tOUdWYndGM241TEhxWVF6eVR0bVFKZ1ZDWWhRQkN2a1AtRUp2bUpIT1BKVFAyZlpremF0VmhheUE?oc=5",
+      "pub_date": 1796877484.0,
+      "article_url": "https://www.scmp.com/news/china/military/article/3377520/chinas-defence-giant-norinco-debuts-ai-driven-autonomous-platoon-zhuhai-show?pgtype=live",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/10/95a3d6d5-f17f-4d40-ae7c-73dea11a671e_9c64ce1f.jpg?itok=VSQ2VuGK&v=1796876483",
+      "description": "17 troops working with packs of robot wolves and swarms of aerial drones can deliver \u2018company-level combat power\u2019."
     },
     {
-      "headline": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeUFHVU1Qc1lmMkdfVm9KNzdNaTJOdVp3a0NMQWZZOFdNUHI0dWhoQWdZbEZmbTdLRTRTSEJpWWRZd3F5S2wzRzI5Vlk0bmdDbUk2b1JDUDFFRWtsX2dnSFZhYndvU0wyczlTN1V1QVF1TlN6UWJVVjFVTEt5dkl6TnhIczVYd9IBiwFBVV95cUxOUkZIVXlqTFRXNGgxUUdSakVkWFVZUXVEUWgxVm0yZlNnMWsxb0JZM2RjWGMxVWNKYUY3MmhMNnJQMUZZNmlMOVljWjNoWnVGeXlsT2ZJVW1WRHVqUGVscVJHTE1qdDc4Ui1PbXhaYWY0eVJuSzVFOHpRc1RJM3MzMTVnZzlwbHVPaW1j?oc=5",
-      "pub_date": 1796821201.0,
-      "article_url": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108566615-1796756851711-IMG_2718.jpg?v=1796756861&w=1920&h=1080",
-      "description": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot."
-    },
-    {
-      "headline": "Hyperscalers Will Spend $2.4 Trillion on AI Compute in 2027 and 2028. The Opportunity Is Even Bigger.",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM01uTERLVzQzMkZ4VnlDZllSZnBlcGt2Z29MSXhEZ3lrajBNWmpNelc0U191MUdkODZkdUhWSm5udW1CWUpacFpqMm1XUUdXWERqTXRxOWZWdlN3N3hIS0tpRFlHNTVtSUpFUUtwaXUxQUFKTkE4ZjFUWk9sTUtCeDF0SU1RS2NmVFA0TkhUR0pjdVVMbVEzR2MxQQ?oc=5",
-      "pub_date": 1796820661.0,
-      "article_url": "https://finance.yahoo.com/technology/ai/articles/hyperscalers-spend-2-4-trillion-125101470.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/e99574e363b225b98388226a0a76db2b3e75b25889f9475aeb52d97adf80e831/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F87a8082dd39920f48392b0c6f8db5727.jpg",
-      "description": "Another big step up in AI spending is coming in 2027."
-    },
-    {
-      "headline": "Amazon\u2019s $100 AI Notetaker Snaps Onto Your Phone But Has a Big Flaw",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZGVTbjJxTXVYNzJpNEJ6QkdnaXpXTWtXOGNEX2pzZlRYME5UR21oTnNmcDRSWENnQzB4OXBLb3NvM1pkZ3BELVpfS2FMTGV1UHhaSFRBcmJhTlBkUjM0YmptdE1jYUNoSnNCeEd5bjVvSzRCUGVfU2RVODE4N0dsMEI3dTFJWlBtaW9SNG1LaC1YUmhJcGREMHpKRU1CeWIxUGhuMmtDZ0lwMmhlakM1Wnlibi1tanc?oc=5",
-      "pub_date": 1796824807.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-09/amazon-bee-eclipse-review-a-100-snap-on-ai-notetaker-versus-plaud",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Could A.I. Help Struggling American Farmers?",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lMng3czMzTndRMVJmOUFrY1Y3RXpVOW9hSW1kRTBuc2NNSTd2dmxUYU8tSWVJcFJkRXk1MkhWVUZ5Unk5OGhKQ2FXV3VEMWhINDBqekE0VS05YjBRNV9WNkxUekV3LV82dkpVbFR3?oc=5",
-      "pub_date": 1796749215.0,
-      "article_url": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html",
+      "headline": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+      "source": "NPR",
+      "source_url": "https://www.npr.org",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44dnVLMG9IS2k0a2J4X1dTM0tNc1lybXhsZ0xwSmo1OVJGYlNlMWF3bDBOcWpIMjNvS3FwWTVleGtOR3hfdnRLeFdCVDl1MVRpVWZ5ME1qczQwTXljTmhZR3JlZXFrNXlnWE1HX3I0bEQxeWhhTi1Ub1MyMA?oc=5",
+      "pub_date": 1796860059.0,
+      "article_url": null,
       "image": null,
       "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-09T14:40:17.371395+00:00"
+  "fetched_at": "2026-12-10T05:31:27.635521+00:00"
 }
