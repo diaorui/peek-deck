@@ -20,7 +20,7 @@
       "source_url": "https://www.reuters.com",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMElCN2hWT204ZU5wWWJDMWtKMVA4WTQxMl9vMEM4NnJaQkFmMUV2bV9EbUtiVGJFQWZFaUhFYXMzalg1VUVwa3hvbXM0STlFXzdtZzFISTlBODlMRHYwTVNtTXNqd0tyZGxlelk5YzRzVmpFUGVOUnNPUGl6aVhCLUZlLXRLTXQyM3VUZG44TE1WZnJGdmY0SnBRclUxT3NTb1JEZzg4T0IyV0s3ekdB?oc=5",
       "pub_date": 1796832115.0,
-      "article_url": "https://www.reuters.com/technology/ethereum-foundation-targets-early-2027-quantum-security-upgrade-2026-12-09/",
+      "article_url": null,
       "image": null,
       "description": null
     },
@@ -35,52 +35,52 @@
       "description": null
     },
     {
-      "headline": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
-      "source": "Decrypt",
-      "source_url": "https://decrypt.co",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSW1XZ3NsTHlYSVJhamswNHRmV3ozRFlPYURsV0VDMG1SUU5CYkZlakJ1dmNfcWU0cVNiVHU0eUZfcGdwc3pPRlVuYzVhTDkxT3ZadDR3Q1cxR1RLdXEtSllPWTlfN0hGbWwyZXppX0FqWGVPMTFQSk50ZFNIR3JwTC1xbjh2Q0k?oc=5",
-      "pub_date": 1796660706.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Vitalik Buterin: Ethereum's cofounder on the future of crypto and AI",
-      "source": "TED",
-      "source_url": "https://www.ted.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSkJzd2FGckFDR1hKYklicEV5VFpkeVE2ZXVCMkZQb2VHRlA1V3l0Y1Y4SWdpLVlIWWN5QkREcThSWVhwcHE3dXg2YTFid0twQnpiV0toV2x0YmxxTnRUYnY3djBlZHRmdzFIaElra2p3TnNGRHpKTjJWajRVMkdmV0N4YjJCajRJb2FDVXJ1bm1kVklSbUNOQg?oc=5",
-      "pub_date": 1796658705.0,
-      "article_url": "https://www.ted.com/talks/vitalik_buterin_ethereum_s_cofounder_on_the_future_of_crypto_and_ai",
-      "image": "https://pi.tedcdn.com/r/talkstar-assets.s3.amazonaws.com/production/talks/talk_194922/8c115714-e584-4664-9af0-0c8609f9eb9a/VitalikButerin_2026-embed.jpg?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=1050",
-      "description": "In 2015, Vitalik Buterin cofounded Ethereum, one of the world's largest cryptocurrency networks \u2014 but he says it was never just about money. In conversation with social technologist Divya Siddarth, he explores the bigger idea behind the technology and seeks to answer a new question: Could AI, built on the same principles as Ethereum, help us govern ourselves better than ever?"
-    },
-    {
-      "headline": "BMNR Stock Hits Lowest Level Since Ethereum Treasury Pivot: Retail Traders Turn On Chairman Tom Lee",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSElhdnNZZTA0cS1DUUdrMDAyYUlUSVAyUk1CYm1wQUUxM0xuWkZIQnBCMDFiYmVkOGxVejhyd2Z4MTlXUzlkU2dnbWJOMW9yTzEzaExfUlo5cWZMWWhGc09vWHJ6cFFGMEQ0NUc4a2F6YlBCaWtINjdNUV9YQi1rS2FNOG15ZkoyakJKTG1TUjVUbkV4Rlh3YQ?oc=5",
-      "pub_date": 1796755878.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bmnr-stock-hits-lowest-level-185118087.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/397488919b5dd195ccf0f134c9221cd6384c9155ac92e5610334704155cbf63a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fc59a791d07eaa24652d0fea59a189db9.jpg",
-      "description": "Bitmine shares were struggling to hold above the $11 on Tuesday, hitting their lowest level since the company began buying Ethereum in mid-2025."
-    },
-    {
-      "headline": "Bitcoin, Ethereum, and XRP Prices Rise. 3 Reasons Crypto Pain Isn\u2019t Over Yet.",
-      "source": "Barron's",
-      "source_url": "https://www.barrons.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZbTYwajA0aDJ4MWdXRXlsZXBJbTlySGpiazhfM0VmTWRQVzFRd29LM1ZUT0dWQm8zTVdLMm0xSmZlVnZxOW4ycTdhdjNYWlI5U2NrNUVHQ3FIbi1mbFR2dkx0WkNONUNySDdfTXJlWUhYc0g4UWFmVWRibw?oc=5",
-      "pub_date": 1796682180.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Bitcoin and Ethereum\u2019s quantum race will heat up in 2027. Here\u2019s what insiders expect",
+      "headline": "Crypto has more blockchains than it can pay for. 2027 might close more of them",
       "source": "CoinDesk",
       "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX296cWw5ODNmMXlZVVdRWkNpcUtIRWlULVQybDZvLUZXbGFFUmtlemZpYlU5M1ZjZXlZckcxUW9la2ZTRzdUQjdPbzREUDdpZkQ2emRvV2JGckxBSVVsd1Z6NlBRT3BnLWZJZ21PMGotUm1ZVzVydjN3RURzeFJyQlBSLVVSZDM2aDJQcGEwU1NmRTBfVjB1NUFISl91RElMdklFLWxmRGxPLUR0NXNoTFhPaEFLcDFYRWEwd19UWGlrN2s?oc=5",
-      "pub_date": 1796841333.0,
-      "article_url": "https://www.coindesk.com/tech/2026/12/09/bitcoin-and-ethereum-s-quantum-race-will-heat-up-in-2027-here-s-what-insiders-expect",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORk5PS2dlRFVaeUJEbk5qaHVpcHdpV0hKVzVXYi1pdmlRVm1raXlsQ3kwWjhYdW5OWlZkV1lHTVBRbmtPQnZEc2NOOFVwS0JoUzVHM0tLMEZvX1NpVUsySjhON0RUT1NLcVBqMGd1VzJZdndEbFZ1LUZkdE0zVEk1V21XZk9mc1hjcEdkX05BaFdtQjhNX0JQS25uLU1BdVRsZEpnVll2LUlCX0V2S0dUWmVNRkc1MXhVTmc?oc=5",
+      "pub_date": 1796932557.0,
+      "article_url": "https://www.coindesk.com/tech/2026/12/10/crypto-has-more-blockchains-than-it-can-pay-for-2027-might-close-more-of-them",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Bitmine's Tom Lee Says Ethereum Is as Scarce as Bitcoin. Here's Why He's Wrong.",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd0hqOXVmTTR6YWlISDI3SVE5R0haUFFNVXZSRDVoRXVVRF9QcFc5cXNsOE9YMVJiaWRGMEJRZ1VFQ0NVc2hSMjFJN0tqTGxaa3BHVU5MZU1fdnk4Ml9GdEJTUW9oS185dHpWdXJRWEp1bGZyelFvWklYaXZ2b1VzN0o5dEVzbGk1VnNCWldxaU9LblJmTWVOWWR5bw?oc=5",
+      "pub_date": 1796741402.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitmines-tom-lee-says-ethereum-145002749.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/0f032a6e3a0e6efffa8c3face5c33dcc60f0adc72a799646a9fbe0be34aae275/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F3ffa5d0da19be421f562409d312b9413.jpg",
+      "description": "Tom Lee says Ethereum's 0.90% growth rate makes it as scarce as Bitcoin, but his argument leaves out some important details."
+    },
+    {
+      "headline": "Ethereum price flashes its strongest bottom signal since the 2022 crypto crash",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ0N6aGNydDRBZFVlUWZDSGV1WWNud0tjUGZ2eXFDVDcxWG5faFJmQlBnSFFuMUpkenVRcEtiS1BuNW9UU0lWZ1lVNDRRaDlmWndRR1c0b0hucV85WjVlV25TM3JzZ0QwQWxZV3ZpMm16SWJGNDlsRWZpbkJDbmYteGlhY081ZC0wY254TXF1NDRLUDNVdkx1MmtjQnFrWEJqUTl1S0JaNmFkY2QtZ1dvWWpjbWFRM3pjal9XY3dVSmllTGZLOVpZdzQteHNPdVB2?oc=5",
+      "pub_date": 1796890729.0,
+      "article_url": "https://www.tradingview.com/news/invezz:4738f5f46094b:0-ethereum-price-flashes-its-strongest-bottom-signal-since-the-2022-crypto-crash/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "Ethereum (ETH) could be approaching a market bottom after triggering a historically significant on-chain valuation signal following its decline to a four-year low over the weekend.The second-largest cryptocurrency by market capitalization dropped to $1,243 on Saturday, its lowest level since Decemb\u2026"
+    },
+    {
+      "headline": "Bitcoin, Ethereum & XRP Prices Rise Ahead of the FED Rate Decision Today \u2013 Here\u2019s What You Need to Watch!",
+      "source": "Coinpedia",
+      "source_url": "https://coinpedia.org",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRTZjbUctTTF5b3VFdWlPWW5VUjVfbzhrZXd4VkxIMUpwbjlFQXdLbkJ1cTJwM1oxMmJfN1M2MXN0TU1XNnF0VktzZEpmanVMbk5HbUdUcExhbm5EalR5T1RSSTV5TnJWT2tpRWFlQ2U2UGd6S1VyQ2NmR251cGZwcE92T0g3ZW5oX2JRdmVXX3A1YmhVV2o3SllrZlJUNGxJNHZyaGJtcmNDelFKdjVYX2pfLURSTEpzRGxQS0FjcEFsWGZ5QXRwdF9CQTEzUncwdnfSAdcBQVVfeXFMTnoxUW1WSng5c3ZFWmdBbjdBRTdObXpBMk9lR0hZNXRIRW96TnBSb1FqTF80TXJKaHdhdmpoVFZnSlotUlhyZVJ1dW91RmZoeDFuZHN6VVo3SDlZcGlycUQ1ejB6b3B3bFhyWVh0VnN1U0NabnM5R1hfZW1iSkc2b2I2dWJfWlFNdGYyemtrZTZXdzFQbWV3VWNVYnVRYWE3Z3V0VV9kWlF6WUZBRERJNXFEZXhjSXdzdG40TEQwMFJGcHFiZEwzaHlCNkp1RmFPMkNzR21GVXM?oc=5",
+      "pub_date": 1796770860.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Current price of Ethereum for Dec. 10, 2026",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VRUVieWRER3VOdDM3bmYyN3lmX0ZaOG9sb1NhNnhFMGdxSmV3ZVhBNnVndUk1ZmtRYm9UUUdtYjB0b1B6Q2xnVHpJcFpRc3VKNHpjbjg2MG84RndmUUFtUzBTbzh1ZURh?oc=5",
+      "pub_date": 1796908500.0,
+      "article_url": null,
       "image": null,
       "description": null
     },
@@ -90,21 +90,21 @@
       "source_url": "https://www.fool.com",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR1RMdExXaWNtdWRtNmRtVUpoZEoydWllU292QnEweDdWTXZqM2ZoOWR0Zk11R2tSd1VLZDRFSGFrVndhV1NlWng3aWNZazFTeE9mV0I1cklfMTd3dkkzR1hnc1VGdEt4WktzdkF4SDBoNERKQ0JZM0ZNcXFMZ0VETlcwbG85bDByM3RCM2JBeUNyNV9YYlFEdHM4dllweUN2?oc=5",
       "pub_date": 1796862600.0,
-      "article_url": "https://www.fool.com/investing/2026/12/09/why-ishares-ethereum-trust-etf-was-a-winner-on-wednesday/",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ff9f7a2c980b50173aece5edf3c8dcd00bf488619-1290x860.jpg&w=1200&op=resize",
-      "description": "It benefited from a rally in its favorite crypto."
+      "article_url": null,
+      "image": null,
+      "description": null
     },
     {
-      "headline": "Buterin Casts Doubt on Safety of Ethereum's Cryptography",
-      "source": "Gizmodo",
-      "source_url": "https://gizmodo.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM3FFY3JBUGdSOTdpMGppbGRTSEVSOEl3Tk9EdVZuOUxwXzlZQTN1M2hHYkc3eVJZM3BXZ2JiYzYzNHdkS25iVmpDVmx5OWF2dVUwUjZzTHJwaUxSUGxpOEJMMkNxMEhMaTFQMUtSQ0NmbTctenV3UFp5TmtVZGMyNHVSdnNXV3M1aENSczJWblhtWDJ1UmFRMWJ0RVo3UzNLYS1MdEFxZXJpdDNjdks2Z0dVbWdES0k?oc=5",
-      "pub_date": 1796682526.0,
-      "article_url": "https://gizmodo.com/ethereum-founder-says-part-of-the-networks-cryptography-is-no-longer-comfortably-safe-2000849984",
+      "headline": "Franco-German Tokenization Report Names Canton, Hedera, Solana, Ethereum and Polygon in Plan to Scale Europe's Onchain Markets",
+      "source": "https://genfinity.io/",
+      "source_url": "https://genfinity.io",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSlY4ZURUc1QzUWhUVk94dWp2Z1ZYUUR4MlowOURJWU5aa0JHZmxocHMwbi1WdVNnN3ZvQ3JNV05VcFZ6UXE4UjZwbF9RT2k4Vks0V0FrWkxuWDR3VVpBODNlenNEajIzbFNqaEhHbFFjYkRQNl9OXy1yYWFmR0hyWGpMZXUtNG0zZHVZS1JsR3dtRmFXRFBFM1pidVZsLThEU2Rfb1k5MA?oc=5",
+      "pub_date": 1796839166.0,
+      "article_url": "https://genfinity.io/2026/12/09/franco-german-tokenization-report-canton-hedera-solana-ethereum-polygon/",
       "image": null,
       "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-10T05:31:30.995912+00:00"
+  "fetched_at": "2026-12-10T22:02:18.940631+00:00"
 }

@@ -5,106 +5,106 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "Wisconsin takes unemployment portal offline in light of AI threats",
-      "source": "Milwaukee Journal Sentinel",
-      "source_url": "https://www.jsonline.com",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRkY5VkpYbng4Nm9EZ3RzbG1GVmphTEZtby1UVG9SZlFWUjBoLXU1OEhWaFBtWDF2Mk9zRTBxV29aZXFKbVkwcUphZGpxOUhUWXJycTJrc1Y5akVyOEplS3duYTc3WVNHS1J6LXZEZjlmU2x2cUtOX256UEMyaXU4WVdpMk01aXd0Um1DbU1IblFKMkYxb2V5NENWZzFGcHlpVmphMW40T0xHSDBMQWNMVVU1ME96WDZ4dWVKM1hKMFFvMEMxbmlfdUJacjZOWGltcVJ1N3JOYkJJS0dnclVvLQ?oc=5",
-      "pub_date": 1796875260.0,
-      "article_url": "https://www.jsonline.com/story/news/politics/2026/12/09/wisconsin-takes-unemployment-portal-offline-in-light-of-ai-cyberattack-threats/93169439007/",
-      "image": "https://www.jsonline.com/gcdn/authoring/authoring-images/2026/06/05/PMJS/90424365007-mjs-capitol-steps.JPG?crop=5615,3159,x0,y292&width=3200&height=1801&format=pjpg&auto=webp",
-      "description": "Wisconsin state officials have taken the state's unemployment insurance portal offline to protect claimants' information amid recent cyberattacks."
-    },
-    {
-      "headline": "NJ and Pa. among 17 states impacted by unemployment AI attack: AP",
-      "source": "6abc Philadelphia",
-      "source_url": "https://6abc.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRzNwR0ZBNW4wZzBVSTY3SzhvTFl3T056VFZuRkZsWU5xWTRVd0g0X3RTbzB2NFZ6OEhVM3JaTlR1ei1NVUNhSER1Q00tRzZ0Um1OU3ZQTl9WRWppWi1lWTZXU01taXFVV1VaejJtMDlQTV9EVlVzZmNneEV3bWgyS3lPU1NoTVdxdVcwVUhLLWh3cjRzVldYZ2M0amFjYUktdl9j?oc=5",
-      "pub_date": 1796878071.0,
-      "article_url": "https://6abc.com/technology/nj-and-pa-among-17-states-impacted-by-unemployment-ai-attack-ap/20140181/",
-      "image": "https://cdn.abcotvs.com/dip/images/20140180_120926-wpvi-ai-attacks-unemployment-systems-11pm-CC-vid.jpg?w=1600",
-      "description": "NJ and Pa. among 17 states impacted by unemployment AI attack: AP"
-    },
-    {
-      "headline": "Texas among states experiencing unemployment website outages amid reported AI attacks",
-      "source": "KHOU",
-      "source_url": "https://www.khou.com",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMEhqbnh3TUpQUV9HZzdubWhqWGlpRGNXWHFQNXVUOF8zVGw1UzVmV2dtcGIwOEpEa2NwZ2s0dUJpSktmUGtzZ1lVV01rNEFvV2VpcjNGaTloQlBUM0RPSVJMX3JjcEVTOU1oX2lEekNvb1Y2bGhVU2o1X3ZUT0sxRWxsc3hkQl81NE54ZGkweF9zNmFiWmtwRTNZZEZSRU5zTi1HTDJWamEzSTFJYXpFU1g3WHBIMmpxWTVUVk9UbTBOdi1CdFVieEw0akFXU1o2SGR2dUpiN2RZekdkMTdBRHRMN19TSk0?oc=5",
-      "pub_date": 1796870925.0,
-      "article_url": "https://www.khou.com/article/news/local/texas-unemployment-benefits-website-down-artifical-intelligence-attacks/285-2feb8a38-75ce-4cdd-bac9-b08654ac88df",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "This is the math problem that has the NSA and AI start-ups worried",
-      "source": "Scientific American",
-      "source_url": "https://www.scientificamerican.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORW5lU1BuV044cVNaajNrOFB2SnZkRkxHenNQN1VHYkFJTjl3R1JCZlo1WnY2TDQ0Q0pOdW1yNE5rUzA1azNYNXh3WFMxcUxjU0xIUi1aSGV5eWVPWjVXWVRZV0YxZ1ZKTC11RWZDRjVodXU2YjludWxPVUxmM0ItTDA0MV9NYl90M0hQclZFeG9PNml6cXdXcGNUa053SjJjd3AtaENLR19LUlk?oc=5",
-      "pub_date": 1796851800.0,
-      "article_url": "https://www.scientificamerican.com/article/how-elliptic-curve-cryptography-works-and-why-ai-could-break-it/",
-      "image": "https://static.scientificamerican.com/dam/asset/6e3bf5fb-c78d-41ea-95cc-b4f75e5c841f/elliptic-curves.jpg?m=1796855408.561&w=1200",
-      "description": "The NSA is urging developers to adopt quantum-resistant encryption. But the more immediate threat is AI"
-    },
-    {
-      "headline": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14aGhyVDRxSWljajRxMTA5d1F6WVktcXB0TVBQcVExSFl6RUVPTGk4TmJnWngybXBXQmE4M1dzNlZVREU1LVZuZDNCaWtCM2xXSWtMWTVrYU9nM18wSE5FMHdNelBUUG5TTGNNUGdnU3JhSUI2NEl4Tg?oc=5",
-      "pub_date": 1796686017.0,
-      "article_url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DQS1RVzJpNkJNdU9Pa2ZZQ3BaZDBMeEJhZ0JXbTFuSzVxbjFCczIwM2lpOFByY3pwbTVacjhHdkMzWkM3VU9sRHVKbVpvbVpraUw0bzhZVEwtX2V6XzhMUVpRYVExZ2NORVdnc0Nyd1gxNHVqeDQ1Qmk4RUXSAYIBQVVfeXFMTmY0MUg2cHZtLUx0cFVGT0F2MnFyR2ZGcFQ4RFYzQ1FaeThoNHZIUG1NNS04bUxSTlI2a250SklkakZOcExvam1pX0VJVmE1Q1FoWW53YUQ2RE85LVNwR1A2TDdYM19kQUZvRktOR25IWHB4RVhmaFpOa3BkX3djYzFqQQ?oc=5",
-      "pub_date": 1796840585.0,
-      "article_url": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108137406-17458547422025-03-25t214442z_1404614266_rc2jkda1kvqf_rtrmadp_0_paloalto-stocks.jpeg?v=1753825094&w=1920&h=1080",
-      "description": "Palo Alto Networks CEO Nikesh Arora said companies face a major post-quantum cryptography migration as AI sharpens cyber risks."
-    },
-    {
-      "headline": "Confessions: AI drove my SEO agency out of business, now I\u2019m a pharmacist",
-      "source": "Digiday",
-      "source_url": "https://digiday.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONEhqX0doSU5KTXdTNzdEdEswLU5hTFliZm1IWWpnWDl6Vk5kVThJQjdfZ09hemdwd2drX0VGMWlJREo0NmVJakE4cXdQME9LanVUZVp1V3hadEltXzhWWElqRHB1WnBIV1B2SG1yUTNLeGt6NHdERHUxal82a1FGZW9FRFUxUnlfYV9Pa01aNHRtSWdxSlZpUnQ2dFRFUXg3eTkw?oc=5",
-      "pub_date": 1796879108.0,
-      "article_url": "https://digiday.com/marketing/confessions-ai-drove-my-seo-agency-out-of-business-now-im-a-pharmacist/",
-      "image": "https://digiday.com/wp-content/uploads/sites/3/2025/08/confessions-03.jpg",
-      "description": "The SEO sector has been upended by zero-click search. In this candid interview, one ex-agency owner tells how it capsized their business."
-    },
-    {
-      "headline": "McKinsey sees $12 trillion up for grabs in the AI economy, and it\u2019s not all the \u2018deflation\u2019 that Sam Altman talks about",
-      "source": "Fortune",
-      "source_url": "https://fortune.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQTN2aU5QMV8xNnU5U1NJMmhYX1lHbk0xQk9UaGRuMjFRTVEwc2FJcjFFMnJtZDJoY3BXczBESkJHWVZhdGJZSGFfNkVEbklnZlhfREJHWVByTHIyRVlfV1RKMk1nY0RRYlIta3A0TGxJdW1JQm5wajEzQWFnS0RmeURXNVEyaFhPVmFPelVjVG84ZVNCMzIwSEM3bE1BTjdidWNsLVZfcmY2UQ?oc=5",
-      "pub_date": 1796878860.0,
-      "article_url": "https://fortune.com/2026/12/10/mckinsey-ai-deflation-12-trillion-value-at-stake-consumers-middle-managers/",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2297777301.jpg?resize=1200,600",
-      "description": "Innovators have historically kept about 2% of the value they created. McKinsey says consumers will be the primary beneficiary of AI\u2019s $12 trillion."
-    },
-    {
-      "headline": "China\u2019s defence giant Norinco debuts AI-driven autonomous platoon at Zhuhai show",
-      "source": "South China Morning Post",
-      "source_url": "https://www.scmp.com",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVzJQdjBEaWE1Y3E1d1E4UlZyQmw3XzBCdXZmemtmU0Q2bXNKNUcyd0kzWWJRMXN0RzUzSk1WVjVMLXdfV096QTR6c1g4ZzNpVDVpUmpnbm1TMHEzcDdxRXF5M093dzNvYVBXME4wdE1WYTdqcU1EY1JzVkFHVnkxSUZ2QVY3eS1yX1M4SEdGQXBVV3NEWW8yODJvWlJMZjRUM2tLU21tOUdWYndGM241TEhxWVF6eVR0bVFKZ1ZDWWhRQkN2a1AtRUp2bUpIT1BKVFAyZlpremF0VmhheUE?oc=5",
-      "pub_date": 1796877484.0,
-      "article_url": "https://www.scmp.com/news/china/military/article/3377520/chinas-defence-giant-norinco-debuts-ai-driven-autonomous-platoon-zhuhai-show?pgtype=live",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/10/95a3d6d5-f17f-4d40-ae7c-73dea11a671e_9c64ce1f.jpg?itok=VSQ2VuGK&v=1796876483",
-      "description": "17 troops working with packs of robot wolves and swarms of aerial drones can deliver \u2018company-level combat power\u2019."
-    },
-    {
-      "headline": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
-      "source": "NPR",
-      "source_url": "https://www.npr.org",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44dnVLMG9IS2k0a2J4X1dTM0tNc1lybXhsZ0xwSmo1OVJGYlNlMWF3bDBOcWpIMjNvS3FwWTVleGtOR3hfdnRLeFdCVDl1MVRpVWZ5ME1qczQwTXljTmhZR3JlZXFrNXlnWE1HX3I0bEQxeWhhTi1Ub1MyMA?oc=5",
-      "pub_date": 1796860059.0,
+      "headline": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
+      "source": "AP News",
+      "source_url": "https://apnews.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbU1uRFgtclhVam5GTUZqbXZFMWtNaWFBWVdLYm5FZ0RHcDdsczM3WERoeE5zcmVrbi14ckYzeGVYak9neWh6U29NLXItamExU2g3ZlM0RVRYN09XeUxkZGM1STktUEpWMk5tU0k1cDdpMG5jVENxTUpZRDhBS3FSck15NlVoRF94elBnNDFoUXdoMTlFUkprVFNBOWhZOUxWNmZSdV9HelVKZ3ZmR2I1Ug?oc=5",
+      "pub_date": 1796938380.0,
       "article_url": null,
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Online unemployment systems are offline in many states after apparent AI-involved attacks",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZNWVpVWN0LWthWkZUWnJreDgwSlI2eW5RaVVGVmR1elNQSG52SXdRTFQ4ckFCNjE2cHZZYW5rSXZORzVlMGFQdVNPZHBpZWYyem16VWZNaVJpMm9CckFQaDVYbkExWEVYNHJuenp4dDAxTDdUQ200bw?oc=5",
+      "pub_date": 1796873580.0,
+      "article_url": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk",
+      "image": "https://media.cnn.com/api/v1/images/stellar/prod/ap26247533499377.jpg?c=16x9&q=w_800,c_fill",
+      "description": "Websites allowing people to access unemployment benefits have gone offline this week in several US states, and attacks using artificial intelligence are being blamed."
+    },
+    {
+      "headline": "Suspected AI cyberattacks hit multiple state unemployment websites",
+      "source": "CBS News",
+      "source_url": "https://www.cbsnews.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcjJYZmRNc3lmVk5SWjFMZmJGWnB0SDFmc2R6Z3BlcHM4NTBINTY0UllsajFUd0lQQ01BMUFYS1k5b2JtZ2E3YTdPSXpGOUJlbGFoYkNqTjhoYWN1T0FJNGs3NUp2cmI0T21HSFJFU1l6TFI5bm1VZV9JUE5hb1h1OXR0WE4?oc=5",
+      "pub_date": 1796881980.0,
+      "article_url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/10/b0f7ef6b-8307-4338-a449-c805eab9967a/thumbnail/1200x630/5a9e719a6b5c9f0eed56c289b95f70dd/maryland-unemployment-cyberattack.png",
+      "description": "Maryland officials say a cybersecurity incident that hit the state's unemployment insurance system is widespread, affecting \"multiple states across the country.\""
+    },
+    {
+      "headline": "The AI 'hackpocalypse' is coming for you - here's how to get ready",
+      "source": "BBC",
+      "source_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTmpfZjRLcWF5RHItTVhTWmtqTHFpeGhtbkFpRGt3bTFwbk5RTnl1VHBWTjJPeHVvdkpNY3A1WlQ4QUZ4RkUxUENIczJ0LTI4YWRCTnE0TXNXbDNRRkdVUlNVaVV4Q3BndXJxcXRrVDBjYUwxSzRSWVl6TGpiMUtlSFpIUkVnblczS09qX1ZZVk5zdEtWZzJoWTFOZ0xvdw?oc=5",
+      "pub_date": 1796896800.0,
+      "article_url": "https://www.bbc.com/future/article/20261209-the-ai-hackpocalypse-is-coming-heres-how-to-get-ready",
+      "image": "https://ychef.files.bbci.co.uk/624x351/p0pscnl4.jpg",
+      "description": "Keep cash, ditch passwords, trash your old router: AI is cracking open online security systems and it is getting worse. I asked security veterans how you can stay safe."
+    },
+    {
+      "headline": "A.I. Photos Are Flooding Real Estate Listings. New York Has a Plan to Change That.",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMnVZRlFQWDgzQzNNdTgyRFdTcXltNlhkOENIcGE1WXNfWVM3NXFWYzRWZmVMcHlMYXZUUUNPcEJhMnFqaDRYdHdKTGdFcmtPQUs2LXpUVExkTktPNWE4WS1UcjRHRzRfNEo2LUJzVEg0cGIxVUNXUm1aRlNGOUZWMGprQmg0RUtCRElLU2lfUFBlNmdHZWpvc180aEE1ejdjeThSbXY4aTJuRXI1WUtmcGhaZ0dfUDVKTTR2ZVQ2UU42anVQSG1jeg?oc=5",
+      "pub_date": 1796937153.0,
+      "article_url": "https://www.nytimes.com/2026/12/10/realestate/ai-photos-are-flooding-real-estate-listings-new-york-has-a-plan-to-change-that.html",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Google engineer resigns over \u2018reckless pace of AI development\u2019",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWVplNFFUUTF6YUt2UjVyLWJNS2h6WTE2UjNqaVlCaDNJZjJ6RjVVTmt1QUZVcTh0Znd0cnptbi1CQXQtMjVFOTVMZGRaNEJuS0o0V2FkVU5na2YxN0lnTjk4WWlBQk5HSkNGSDEyRHFjRGtYX2N4N044anVUOHg2QjYzaTh4bkxhM3h2ZFFNbl9yNGFuQXI5Z1BwNA?oc=5",
+      "pub_date": 1796937299.0,
+      "article_url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024",
+      "description": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\""
+    },
+    {
+      "headline": "Chinese hackers use AI to target 290 organizations in sweeping global campaign, CrowdStrike says",
+      "source": "NBC News",
+      "source_url": "https://www.nbcnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmlVakoybk9wdlU4bGZyWV9rZzRzRno1eDNJbmY1eFNaSVRleFlFbTB2YVFsMUI1SVRGbjFaMXBIbW42MENJNWNKM2xoc0ZTRzNic1VwbnNZcmt6UUFLN2hkVGthYkxhTUFIenUxYktjUUhaWjUwXzNIZlVMQ1BYaGJRTUtDaEtfaFZCXzFCSGtOR0pVLXFRaV9hcVhYTlZ2djJpRjBuR2xrOEJfWjlPUWljNEFodEh5bGc?oc=5",
+      "pub_date": 1796936400.0,
+      "article_url": "https://www.nbcnews.com/tech/security/chinese-hackers-use-ai-artex-290-organizations-sweeping-global-campai-rcna613896",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261210-row-of-computers-stock-ch-1127-b32c07.jpg",
+      "description": "The group, which CrowdStrike calls Vapor Panda, uses a tool called Artex that has quickly spread among hackers."
+    },
+    {
+      "headline": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORmhiakRDbHIxOU5LN3ptQTc0a25RQ2dxamlYOU5TUkVDVjRJZ0plbHlqVG03eVR1b0hYa3I1MExnSUR4Z1BWUEhQYmlNZWtJNmFFM1VIUUdQbDFLdkVQdjRPcEFzNGtkQmtlTDRTUHJ3R24wT2VvOGNqMEZTSTJ6V1hVOEMwLXZyWkpVV2lRWE9NXzhPN1M4TUJ3c2sxampUX3k0S2V4RW0tX2ZBeHVJRmVyMWQ3Wk1KS2RNVNIBwgFBVV95cUxQak1BbXdhUjREdWVRZHpncXVfQVZ0NXJxYXJVcHI1QXlDcTJFRjg0MHhRSWtNalF3ODF0XzFaaUMzZ0pPY3d6dGZLaEhpd3gxejBua01zSmszTXFSSHBaQXl4UGFPZEs0MEx5eDlROXMyTW1Kak9Td2hvNjQ4TnZNbEhpR0JTbEE0ekpLWDRmZk1FMGF4NUFRX2gtTmJxeFJNUU51UUM4T3U1Z3dITzRaMTkyMG5ybkNWNUlITFRkaXVMdw?oc=5",
+      "pub_date": 1796932039.0,
+      "article_url": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108285959-1775048846881-gettyimages-2269291724-6e6a0702_copy_dn4ok2wo.jpeg?v=1775048926&w=1920&h=1080",
+      "description": "CoreWeave and other neocloud stocks are falling. Options traders are piling in"
+    },
+    {
+      "headline": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ2U1cGpGel85clAzYjBmY3A3QkFOOEhVN0ZYdXhGOEtEZjFBUkpKUWtuc3JzX1R6TlhqVVVZeEU2Sm9UYy03aVQ0WE5uc2VUVUxsSUsxemRvV181ejFETTdJYVM2Yk9aTXBMVVdwYi13YVNpQnlXWEdMQjNHaDUzTTB6dlVmaGfSAYwBQVVfeXFMUHY1YllwUzlvaGJVZFNxeERFRzkzRDhGbUZqSHg2MmcwRUdKcG5OMjJ6TUp3bXQ5U0NESmVtYWFaZUR0MGxrdkdBQVlLMHRVU0E3bEZjWFFBS2E3T0lTUzl4dWlsV1ppZ0RqTmJOdVUwaHU3TF9kVmFfVXdTMmpVNE5kU0cyRm15bnJRZVA?oc=5",
+      "pub_date": 1796924613.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries | CNN Business",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcElXeHpfX1ZLLTN5NWNMb2dDRUVsczRqaFBKQUtxQlVmSHk0OXk2VndQaXRxSjA2MHBzd2VEQ3hzTXJXSEZlT2wxVThPSl82QTNfNFNTb1lzUllhel8yZ1BKaGhET0ZFWHZFamNldS1lQkdHbmh5QmRVM2ZUOXdXT3lR?oc=5",
+      "pub_date": 1796924816.0,
+      "article_url": "https://www.cnn.com/2026/12/10/investing/wall-street-faces-rate-hike-reality",
+      "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2308505638.jpg?c=16x9&q=w_800,c_fill",
+      "description": "Wall Street\u2019s major indexes tumbled Thursday, with the Dow dropping by almost 1,600 points, after expectations for more interest rate hikes and concerns about the AI data center buildout unsettled investors."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-10T05:31:27.635521+00:00"
+  "fetched_at": "2026-12-10T22:02:13.947194+00:00"
 }
