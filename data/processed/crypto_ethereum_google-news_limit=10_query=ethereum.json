@@ -5,44 +5,24 @@
   "search_query": "ethereum",
   "articles": [
     {
-      "headline": "PQAI #2: Cryptographic War Mode",
+      "headline": "Introducing the Ethereum Kernel",
       "source": "ethereum.org",
       "source_url": "https://blog.ethereum.org",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCYVVsbWpDT0cwc21IX1J4VjlZXzNVNXlLTG9seU5IYktMbTJZNUVObXlaTGpLeGdWd0p2MlhrbWJQSHdpalZQeFlNS1c4S29vU0xkbEZB?oc=5",
-      "pub_date": 1796745138.0,
-      "article_url": "https://blog.ethereum.org/2026/12/08/pqai-2",
-      "image": "https://storage.googleapis.com/ethereum-hackmd/upload_558cc2161e0fdd518bbcc61368cd0368.png",
-      "description": "Recent cryptanalysis and frontier AI capability developments have substantially increased the urgency of Ethereum reaching post-quantum and post-AI security..."
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WTmJFSmFSTS1aV3FzRXJ3ZDFmUldCcExQWENmVlhSSlNHaE9IMUNFazNHWGFVWUhrQzVvT1hJdmhZcEtTZmI4T2tGSE5nQS1DQUdYT20zQWI1NTlCb2VzWnczQmgxZw?oc=5",
+      "pub_date": 1796853752.0,
+      "article_url": "https://blog.ethereum.org/2026/12/09/introducing-kernel",
+      "image": "https://storage.googleapis.com/ethereum-hackmd/upload_bd7336e8ee7dc80bd542b55747692e1d.png",
+      "description": "A map of the work Ethereum can't do without"
     },
     {
-      "headline": "Buterin Casts Doubt on Safety of Ethereum's Cryptography",
-      "source": "Gizmodo",
-      "source_url": "https://gizmodo.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM3FFY3JBUGdSOTdpMGppbGRTSEVSOEl3Tk9EdVZuOUxwXzlZQTN1M2hHYkc3eVJZM3BXZ2JiYzYzNHdkS25iVmpDVmx5OWF2dVUwUjZzTHJwaUxSUGxpOEJMMkNxMEhMaTFQMUtSQ0NmbTctenV3UFp5TmtVZGMyNHVSdnNXV3M1aENSczJWblhtWDJ1UmFRMWJ0RVo3UzNLYS1MdEFxZXJpdDNjdks2Z0dVbWdES0k?oc=5",
-      "pub_date": 1796682526.0,
-      "article_url": "https://gizmodo.com/ethereum-founder-says-part-of-the-networks-cryptography-is-no-longer-comfortably-safe-2000849984",
+      "headline": "Ethereum Foundation targets early 2027 for quantum security upgrade",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMElCN2hWT204ZU5wWWJDMWtKMVA4WTQxMl9vMEM4NnJaQkFmMUV2bV9EbUtiVGJFQWZFaUhFYXMzalg1VUVwa3hvbXM0STlFXzdtZzFISTlBODlMRHYwTVNtTXNqd0tyZGxlelk5YzRzVmpFUGVOUnNPUGl6aVhCLUZlLXRLTXQyM3VUZG44TE1WZnJGdmY0SnBRclUxT3NTb1JEZzg4T0IyV0s3ekdB?oc=5",
+      "pub_date": 1796832115.0,
+      "article_url": "https://www.reuters.com/technology/ethereum-foundation-targets-early-2027-quantum-security-upgrade-2026-12-09/",
       "image": null,
       "description": null
-    },
-    {
-      "headline": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOekROa29rU3g4MWxvTjdXWk9CX00yTUI4eUw5b3YtbjVFT29vVnBWQi0zSWppUE0tLUk2MURpTTNYQVVjN2VOdU84TXcweG9OVFltUTBVekJjYktEd2kxMVkyNFZMTWZxdHFNc3R4VmNxbFRIeV9VZHRGMk1FYWNPaUxGZno4MEV5SEFPb082Mk5Wd0s4bWdya0h1TjY4aEZqNW40TGJ5bkNWVzRYblRZNVBqc3ViNjJ6dGFQYnNhaHkyZmRobFhGd1h3?oc=5",
-      "pub_date": 1796702520.0,
-      "article_url": "https://www.coindesk.com/tech/2026/12/08/ethereum-foundation-warns-tornado-cash-users-to-withdraw-funds-but-usd400-million-remains",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Vitalik Buterin says cryptography behind Ethereum's validators is 'no longer comfortably safe'",
-      "source": "The Block",
-      "source_url": "https://www.theblock.co",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNzI4SDNmZGVPV3BHcGp0MlFqcThrb2t1UjF3ZHhQeWR1QTVpR1dNeUszNGxtc3VfWE5LQVZhV3ZGWU5VUkJSbzhHOVdEOTJwRUpiRXNidEFrUWtWdDFSUHNnNFJYQXBEamlEbEUtTmNUdS1iaUFhdlhrT3MwVzlWN0xKUTFNVzgxWVpzSWJnVGZpc3l0MzJweWlwTzZyaGxiSmRxdWo3ckdvdUxfVno1TUJlbWdKOThPREc1YVU5cFNSeDlsVDZsVVBKSktmZkdQbEo3WjVaVmdJWGs?oc=5",
-      "pub_date": 1796587980.0,
-      "article_url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-500445678-scaled.jpg",
-      "description": "The Ethereum co-founder said rumors point to elliptic curve cryptography having been weakened and that Ethereum developers are speeding up plans to move to newer cryptography."
     },
     {
       "headline": "Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks",
@@ -51,6 +31,16 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV1V3cjV2M2hwdDdlU2xKLXEtNGNMMDBFSE91T0FmMnRTSFFfUS02UlZwU0ZMdW5yTTJNT3VoQVVhSWJHN2dZb05hQWx4Vk81Q2tWZTF2cXBMQ1p5N05Sb1ZsdnZWV2NRLThHUUFnUHFacGpIbnJpeXpwZGhJOVhQd3hNUUZxRkhlQjlwWFczNm50SEtfaUJieWQ2OHZsQ0NEMU04XzdUMW1TLWV4aXBwVDNqSVRsaTJIVHJSZ2F6cGVFeFFk?oc=5",
       "pub_date": 1796800920.0,
       "article_url": "https://www.coindesk.com/tech/2026/12/09/ethereum-foundation-enters-war-mode-to-protect-network-against-quantum-and-ai-attacks",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
+      "source": "Decrypt",
+      "source_url": "https://decrypt.co",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSW1XZ3NsTHlYSVJhamswNHRmV3ozRFlPYURsV0VDMG1SUU5CYkZlakJ1dmNfcWU0cVNiVHU0eUZfcGdwc3pPRlVuYzVhTDkxT3ZadDR3Q1cxR1RLdXEtSllPWTlfN0hGbWwyZXppX0FqWGVPMTFQSk50ZFNIR3JwTC1xbjh2Q0k?oc=5",
+      "pub_date": 1796660706.0,
+      "article_url": null,
       "image": null,
       "description": null
     },
@@ -75,36 +65,46 @@
       "description": "Bitmine shares were struggling to hold above the $11 on Tuesday, hitting their lowest level since the company began buying Ethereum in mid-2025."
     },
     {
-      "headline": "Ethereum Foundation targets early 2027 for quantum security upgrade",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMElCN2hWT204ZU5wWWJDMWtKMVA4WTQxMl9vMEM4NnJaQkFmMUV2bV9EbUtiVGJFQWZFaUhFYXMzalg1VUVwa3hvbXM0STlFXzdtZzFISTlBODlMRHYwTVNtTXNqd0tyZGxlelk5YzRzVmpFUGVOUnNPUGl6aVhCLUZlLXRLTXQyM3VUZG44TE1WZnJGdmY0SnBRclUxT3NTb1JEZzg4T0IyV0s3ekdB?oc=5",
-      "pub_date": 1796780135.0,
-      "article_url": "https://www.reuters.com/technology/ethereum-foundation-targets-early-2027-quantum-security-upgrade-2026-12-09/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Current price of Ethereum for Dec. 9, 2026",
-      "source": "Fortune",
-      "source_url": "https://fortune.com",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QVjdGQU9qUFFaby11TXM4SE1nOU1KMlkwMDBpT0xyTWZPc1V6ZnJXRXozUEFxdGFkZVhtcmE5MncxUWZtNi1hQWdoVkxURE90TmhNWXVqcFFRSHlnMEtqQXRpSHphQ3VE?oc=5",
-      "pub_date": 1796820300.0,
-      "article_url": "https://fortune.com/article/price-of-ethereum-12-09-2026/",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-9.jpg?resize=1200,600",
-      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
-    },
-    {
       "headline": "Bitcoin, Ethereum, and XRP Prices Rise. 3 Reasons Crypto Pain Isn\u2019t Over Yet.",
       "source": "Barron's",
       "source_url": "https://www.barrons.com",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZbTYwajA0aDJ4MWdXRXlsZXBJbTlySGpiazhfM0VmTWRQVzFRd29LM1ZUT0dWQm8zTVdLMm0xSmZlVnZxOW4ycTdhdjNYWlI5U2NrNUVHQ3FIbi1mbFR2dkx0WkNONUNySDdfTXJlWUhYc0g4UWFmVWRibw?oc=5",
       "pub_date": 1796682180.0,
-      "article_url": "https://www.barrons.com/articles/bitcoin-price-ethereum-xrp-ai-0857d0e1",
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Bitcoin and Ethereum\u2019s quantum race will heat up in 2027. Here\u2019s what insiders expect",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX296cWw5ODNmMXlZVVdRWkNpcUtIRWlULVQybDZvLUZXbGFFUmtlemZpYlU5M1ZjZXlZckcxUW9la2ZTRzdUQjdPbzREUDdpZkQ2emRvV2JGckxBSVVsd1Z6NlBRT3BnLWZJZ21PMGotUm1ZVzVydjN3RURzeFJyQlBSLVVSZDM2aDJQcGEwU1NmRTBfVjB1NUFISl91RElMdklFLWxmRGxPLUR0NXNoTFhPaEFLcDFYRWEwd19UWGlrN2s?oc=5",
+      "pub_date": 1796841333.0,
+      "article_url": "https://www.coindesk.com/tech/2026/12/09/bitcoin-and-ethereum-s-quantum-race-will-heat-up-in-2027-here-s-what-insiders-expect",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Why iShares Ethereum Trust ETF Was a Winner on Wednesday",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR1RMdExXaWNtdWRtNmRtVUpoZEoydWllU292QnEweDdWTXZqM2ZoOWR0Zk11R2tSd1VLZDRFSGFrVndhV1NlWng3aWNZazFTeE9mV0I1cklfMTd3dkkzR1hnc1VGdEt4WktzdkF4SDBoNERKQ0JZM0ZNcXFMZ0VETlcwbG85bDByM3RCM2JBeUNyNV9YYlFEdHM4dllweUN2?oc=5",
+      "pub_date": 1796862600.0,
+      "article_url": "https://www.fool.com/investing/2026/12/09/why-ishares-ethereum-trust-etf-was-a-winner-on-wednesday/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ff9f7a2c980b50173aece5edf3c8dcd00bf488619-1290x860.jpg&w=1200&op=resize",
+      "description": "It benefited from a rally in its favorite crypto."
+    },
+    {
+      "headline": "Buterin Casts Doubt on Safety of Ethereum's Cryptography",
+      "source": "Gizmodo",
+      "source_url": "https://gizmodo.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM3FFY3JBUGdSOTdpMGppbGRTSEVSOEl3Tk9EdVZuOUxwXzlZQTN1M2hHYkc3eVJZM3BXZ2JiYzYzNHdkS25iVmpDVmx5OWF2dVUwUjZzTHJwaUxSUGxpOEJMMkNxMEhMaTFQMUtSQ0NmbTctenV3UFp5TmtVZGMyNHVSdnNXV3M1aENSczJWblhtWDJ1UmFRMWJ0RVo3UzNLYS1MdEFxZXJpdDNjdks2Z0dVbWdES0k?oc=5",
+      "pub_date": 1796682526.0,
+      "article_url": "https://gizmodo.com/ethereum-founder-says-part-of-the-networks-cryptography-is-no-longer-comfortably-safe-2000849984",
       "image": null,
       "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-09T14:40:11.344154+00:00"
+  "fetched_at": "2026-12-10T05:31:30.995912+00:00"
 }
