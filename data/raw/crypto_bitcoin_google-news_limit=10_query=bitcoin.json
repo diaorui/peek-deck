@@ -5,27 +5,37 @@
   "search_query": "bitcoin",
   "articles": [
     {
-      "headline": "Is bitcoin dead, for real this time?",
-      "source": "The Economist",
-      "source_url": "https://www.economist.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYlU2VlhMeEVHSnRaOVRreWxYc0gtOGVYWllBV3dwVzI4MExFWGZYdngtb3NWclRnbXRSUDF4M0NVMWlIdHlKUjZwXzVaSlhxbXMxWWwxSkF1T0JiSXRtTVpILXZPbTc2MUNIQmRwZEdDUDQxYzMtLTBFZUFBUkEyM0hDVFFjRkdvYmNtanExbW9QYm1STmw1dQ?oc=5",
-      "pub_date": 1796756534.0,
-      "article_url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
-      "image": null,
-      "description": null
+      "headline": "Google says 13 quantum computers could break a bitcoin key in 21 seconds \u2014 the trick is when those machines will exist",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRXNRTW9QN1JwdFdWcFR5N1Mzd1dPaG45SVhEb1huZ0s2ZzVYSWZOdEp4ZGIyWHFIOEhyMnBLdF9TXzkwTXhoay1YUHFLekowS0xyYW1OZG1kNUIzVlpZZkhpMWY0WFltM2xOZm80S2Jqb1NDemV2NGdSVk5RLXJXcnZzT1dZVkxkTElXck5YZDV2cG1nSlMxQXdMZTVDajB3TGhMaGtjSnRIRC1sVmMzcnNWLTZla01FQXhwSi03OWpEVWsyRmxCdDU0RzVDZzFvX1BZR2J4eFpVYWJlZGdPaHc0Z0gtSi1CWlFqSFpmQ3Ixc3M2SGRnZ2Y0SnQ1VnR5MjB2SWRvN18?oc=5",
+      "pub_date": 1796835544.0,
+      "article_url": "https://finance.yahoo.com/technology/article/google-says-13-quantum-computers-could-break-a-bitcoin-key-in-21-seconds--the-trick-is-when-those-machines-will-exist-165904910.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/abe3d5c84ca9f4c53370f6b171d6513a958514782c7f04204688e89b4829eeb0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F692bf675-d79f-4067-8bf5-6ec8ad2f4e67",
+      "description": "If you own bitcoin, here's how far away the quantum threat really is."
     },
     {
-      "headline": "Bitcoin briefly tops $48,000 as AI labs calm encryption panic, but choppy trading ahead",
+      "headline": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
       "source": "CNBC",
       "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wYjZ1d1FtZzg4UGtMb1VUT2dNVERQM0QyeE1JMUlFdW5CY3VBZjBONkg0LVpudHNXN21zTDlROTJmZ0h0TmF2akhBVXp2MHdEY0ZCanY3RzBSN1plUXJxbkFGRXFQcGoyUzFvRHFDX21RVFIwTkHSAXtBVV95cUxPSVhyeFNKZUZ5a19Fbm90RWFkTS1CT04zcDBvTjh5YzZYZmdNNF81MHRnLWlic1M5NHpHVDdyV2JGRHJWSC1BOVFVYlpPQ1FuN0thaXVmSUhnX2ZvQkp2bGhfUDZ4MWtVOFZhbXJjXzRXeGpFLVhIdlQ3OWs?oc=5",
-      "pub_date": 1796610600.0,
-      "article_url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556431-1795182074431-gettyimages-2224450056-HONG_KONG_CRYPTO.jpeg?v=1795182089&w=1920&h=1080",
-      "description": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week."
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UYUZCUmI2QXJmOS1DZnpyekNSNzA2ZG9penYwZ05nTmtROHJBbmZDcjZ4V0R0X25rdmEyOVZhM1BoblVMT3U4ZDJSQnVsQTNMMEJrVHFsTDYyYUZxeGFIcVBad0hscEHSAWxBVV95cUxQa2YzX2lOODhpMGR1YjhkaThUWkNvMERndkRFZThucEMtSkoyMVVkNHRiVGl4ajZYU3hBMnV1cmxxR0cyZTVhbXVnSl9wN1g2NmhQSWZTcW9RYlJkcnRKNVFYYlh4SXBpUGdZZmU?oc=5",
+      "pub_date": 1796834087.0,
+      "article_url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108268515-1771860022960-gettyimages-2260000027-raa-trumpmem260208_npy20.jpeg?v=1771860130&w=1920&h=1080",
+      "description": "Google researchers published a report that appears to have tempered concerns about Bitcoin's vulnerability to quantum computing."
     },
     {
-      "headline": "Texas lost half of its $10 million Bitcoin investment",
+      "headline": "Bitcoin Just Fell to a 35-Month Low on Quantum and AI Security Fears. Here's the Contrarian Case for Buying Now.",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMmx4amxxRGZYUUF0dkxORkJaTXNoUkE0ejVpaTRFVDdXVVoxMDlfb1h4Q3g0d2czZTB5d2ltS0RsQXQxQlUzQzZKUDFQVnN3Vk5BV09ZZmpFeWJoa3F3aFZNU2JaQWZpbUx3X2VkeGgzbU5PNE52bWp2YUwxdWlaYWlKSXdDXzh5UTFiei11cE1pVl9QOUVCYU44UkNsdU9EQlp3aHNQejJNanJRM2ZsRHFxV191UFV3dklTTWlMQ0ZiWWd4eFRqNFBGU0RBcGUwMjdrSlQxQ1c4OFE4T3lnMjBweHRYeWtxTi1KVUFn?oc=5",
+      "pub_date": 1796723401.0,
+      "article_url": "https://www.fool.com/investing/2026/12/08/bitcoin-just-fell-to-a-35-month-low-on-quantum-and-ai-security-fears-here-s-the-contrarian-case-for-buying-btc-now/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F33502d8250148a8ae9a850821673088b574fb5a5-3840x2160.jpg&w=1200&op=resize",
+      "description": "The possibility of a future quantum attack drove a Bitcoin sell-off, and it may have created a rare buying opportunity."
+    },
+    {
+      "headline": "Texas has lost half of its $10 million investment in Bitcoin",
       "source": "The Texas Tribune",
       "source_url": "https://www.texastribune.org",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWi1VNXhySlJVaWZUanJfQ3RxcGI2WVJTZlhOdTItWElqU2h4SDVTT3FObENOWGJxcE9IOUdZdkNBYkkybXNKRjcyQi1YVlU0OElwTWk1clpaWWc3V0xyME9nX1VNSmpLazJaZWpXcDQ3TlB0SnhwS0tkVEtpX0U0ekxuN0Y4eml5UXc0cXRaYmcyVXVZYmg5aThxR2c?oc=5",
@@ -35,14 +45,54 @@
       "description": null
     },
     {
-      "headline": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51NFJ5djhtM25WOWR6bThpMzA0aUhINl9OYllGSDJOSWdFdFU0akdPaGduQlBYbFFlTmZZTmppY1RIVXh3Q2hON0duV1hpbGxsM0pKWU1JTnd1YUtLSElJc0pDa1pNNDI2SWRKazVPRGdPT194RHhhOUJ6UmFGTVk?oc=5",
-      "pub_date": 1796709601.0,
-      "article_url": "https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108565508-1796646130228-gettyimages-2307677997-Bitcoin.jpeg?v=1796646190&w=1920&h=1080",
-      "description": "Bitcoin fell to a nearly three-year low as AI security fears added to pressure from record ETF outflows and high Treasury yields, Deutsche Bank says."
+      "headline": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+      "source": "Decrypt",
+      "source_url": "https://decrypt.co",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZHNjZnk3WkxvMVhlNncyMEVUMUQtVjhEcDNCOVJ6NFhvQlpkbHBOY2pPUlVtQmRWZ3hXdmZPS3hSbjJvVUpDdlBlN0gta2N5ZGhpdU1vZGlyN2hVMGFEMnN3d0c1T3NOS2h1M1lWM0MxWXhOWjZFNFVJM3dMQ0QyS214TzVpMVZl?oc=5",
+      "pub_date": 1796843407.0,
+      "article_url": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/08/Federal-Reserve-Bank-gID_7.jpg",
+      "description": "The Federal Reserve raised borrowing costs at its final meeting of 2026 despite President Donald Trump's calls for lower interest rates."
+    },
+    {
+      "headline": "Live updates: Bitcoin slips to $50,000 after Fed hikes, points to further rate increases",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbFo5amtyWFZSZTBqMy1fNU1qUDJJNmRRLW9ZUTZKSm16MUdfR1B1NlAzWTBIQlpMeTlTcmdhMVdwWVZ2RkhRaVkyeExtREFlVk1PQWM2ZGZjUWVvend5UlUwZ2xnQTM1YVVUTC1rdXBIUlZIQ0swVTlLMGZqRnhNMXNqaGRVRHRadVh2eGRXblhBY2ZRQlllOEh4b1oybU9VRktCMlFRXzU?oc=5",
+      "pub_date": 1796853608.0,
+      "article_url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Trump Says Fed Is Killing Economy After Rate Hike While Bitcoin Holds Near $50,000",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSFpvQkVLMmpNODdRWUtpbko4UnVKc2Q5dXdEWU5wX3ZXWE45QnhuTFI5YXJHNXFWS0lMaVU3QTVQYXF5U29fdlRhZ0R0Uk81MlBsOFFBV1pJM0FIMWZ6NHBNSGVjY3pZRkwxQnVENS00SmtQM1FCVmVtME9Uc3c4SWNNaDZyZWM0dlcweXJ0VVlUdFNmOVR1OG9YRQ?oc=5",
+      "pub_date": 1796875200.0,
+      "article_url": "https://finance.yahoo.com/economy/policy/articles/trump-says-fed-killing-economy-040000514.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/c4b0b35a0c940333e3f0b750c76f81e19bf9e41d29ef1813a4f924c24ddd5137/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2F55c374aab8d236c3a21c991bf3698933.png",
+      "description": "Trump says the Fed is killing the economy after a 12-0 Fed rate hike, while Bitcoin trades near $50,000. See what comes next."
+    },
+    {
+      "headline": "America needs more Buffett, less bitcoin",
+      "source": "The Economist",
+      "source_url": "https://www.economist.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUWh3Z2F0NjlQQlpFMFlKUFN0VDZuRzBaSFpJTzhaSWZJQS1Vc0w4aXFSV0tDd0MtVzRMQUpzU0VQd1p0QXdTczhrSFM0Tll3Y2Fpb0RjUXVhc3FkX3VWOU9EZnlWMkJxdk5IS3MtaDEtd1NiUG1aZjVBS1ZSUHJZX3Jld2YxY1RKeTVCWGZ3?oc=5",
+      "pub_date": 1796851272.0,
+      "article_url": "https://www.economist.com/business/2026/12/09/america-needs-more-buffett-less-bitcoin",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost",
+      "source": "Bitcoin Magazine",
+      "source_url": "https://bitcoinmagazine.com",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yZnpCemFnUHlfSktFT3NJSHdfWjlnX05wcjJBNWVQZ2h1TUh1aEJBU1lzazlxTWR3aXVxbEhqd21JSnh0Zmp6Skw1TmVscFMtMTZOeTlqa20tclhybVFKRXdyTURfT3I4cWRHWlFNNFNKQQ?oc=5",
+      "pub_date": 1796772367.0,
+      "article_url": null,
+      "image": null,
+      "description": null
     },
     {
       "headline": "GameStop Dumps All Bitcoin Holdings\u2014Sells $329 Million Worth At Nearly 20% Loss",
@@ -53,58 +103,8 @@
       "article_url": "https://www.forbes.com/sites/siladityaray/2026/12/09/gamestop-dumps-all-bitcoin-holdings-sells-329-million-worth-at-nearly-20-loss/",
       "image": null,
       "description": null
-    },
-    {
-      "headline": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
-      "source": "The Block",
-      "source_url": "https://www.theblock.co",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUi1TN2FhdXRxc2hDU0hiMEV0ZFA1MjlnZWZiWTJkUkFfbS1wTG1pc3N1WVRDNXp0Q0FNR0xnLXJJLUFubXZSZC1mV0s5N0tqd0U5WTMxUFpBSEFBYWxtSU14YWxfYWdRMlVBMHZiRW5XTzZZbndRSW5DazZ2cEt3X0toRk5Mc3hINElCUThRLTg?oc=5",
-      "pub_date": 1796789640.0,
-      "article_url": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gamestop-getty-crop.jpg",
-      "description": "The video game retailer liquidated its entire bitcoin treasury during the quarter ended Oct. 31, selling roughly 3,858 BTC for $328.7 million."
-    },
-    {
-      "headline": "GameStop exited its entire Bitcoin treasury, selling coins at nearly 20% below purchase price",
-      "source": "Quartz",
-      "source_url": "https://qz.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KeE1nZE9oNkhuN2h5YVRxY2l3UEE5TGpOMjdXY2xRZjdLeEhUUWtoSDlCZGhiNTlST00tQlZ2ejI5YTY3WDhyMi1sRXZDSUhfSVNxeGdaWHFwbjZuZDhZUEhQSVk2Zk9qRFp0dmlqQ1ZfQTRNR0xWV1dDam1NUQ?oc=5",
-      "pub_date": 1796824040.0,
-      "article_url": "https://qz.com/gamestop-bitcoin-treasury-exit-below-purchase-price-120926",
-      "image": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2274484368-1200x630.jpg",
-      "description": "The retailer sold about 3,858 Bitcoin for $328.7 million and delivered about 864 more to settle options, leaving none on its balance sheet"
-    },
-    {
-      "headline": "Bitcoin\u2019s Price Has Been Dropping. Here\u2019s How Many Americans Actually Own Crypto",
-      "source": "Investopedia",
-      "source_url": "https://www.investopedia.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZEl4cDlKSVNlYnA1SE1JYmYyaHhsVTFfcXRUVXNTcUJiYkVNcHdtZF9FZkJFWmpVMzM5RVktUDJMUjVTZG1EUTdGOHBBU0J0SHl1c3lDWnl4MG56X0lJZHQ2anZzNG54eVRvRlFtT3hlVDVlcUR0dVFDeW1zOGtoZE9jZmZPUWR6UXBSQkVYaVZsaHFkSVhVcnpmZEVGLUJJbjVlVUs5TnB3bV9RalBsSjFmcThNcV9MU1JtMmhR?oc=5",
-      "pub_date": 1796756910.0,
-      "article_url": "https://www.investopedia.com/bitcoin-s-price-has-been-dropping-here-s-how-many-americans-actually-own-crypto-btc-12355731",
-      "image": "https://www.investopedia.com/thmb/aRsMvla8EUgWpbJpBuKnYLAGmSI=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-1917134691-ecc811b783ad46dabea861ab43a36660.jpg",
-      "description": "Crypto has had a wild ride, but how many Americans actually own it? Here\u2019s what the latest surveys show about who holds digital assets."
-    },
-    {
-      "headline": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
-      "source": "Decrypt",
-      "source_url": "https://decrypt.co",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BVURMU0h2ZkVfLWlETUczTUtPTlV5RC1zckVtdGI3akRpQ0tVMWhZMmtJbnhoQ19vay0zaW9LS2FoTUo0LVhqX2duRU9ZTWwwN1FWaWRMWncwZ043Mm1KZGIyaUw2MlJnSUItVmZtLWFGVUQ3bmVfcGxUWXliQQ?oc=5",
-      "pub_date": 1796766363.0,
-      "article_url": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
-      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/06/decrypt-style-angry-man-gID_7.png",
-      "description": "Matthew Prince reignited the debate over Bitcoin\u2019s cryptographic security, drawing criticism from industry figures over his vague warnings."
-    },
-    {
-      "headline": "Leading crypto experts reveal truth about Bitcoin's death spiral",
-      "source": "This is Money",
-      "source_url": "https://www.thisismoney.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb1g1QWZNXzU2eG1ZeWV6VzEwQ1gyYUpQOVF1Q3pXRlhXbWQzdmZ0X2o5Q2pONVM0d2JZbmk4UVREV2JkTktUU2pwbG5uV3Y2LXdWT3Y3dTdQQV92MnFGdWRBM1J2ZjdGUG5XTTRqa29aUm1HUVFsS3lqSWdOLVd3WHBxdUVkXzNTTXI5SE1JeE9jSmc4R0N4OVJ6bTBZUXRGOGVwX2hoanZXRjJwOHhmWXQwR1NIdHFmR1dQUQ?oc=5",
-      "pub_date": 1796823911.0,
-      "article_url": "https://www.thisismoney.co.uk/money/crypto/article-16353667/Truth-Bitcoin-death-spiral-prices-plunge-fears-collapse.html",
-      "image": "https://i.dailymail.com/1s/2026/12/09/12/112965909-0-image-m-2_1796819264621.jpg",
-      "description": "The digital money has plummeted two-thirds in value since the end of September last year, when it stood at more than $120,000 a Bitcoin, to as low as $41,000 this month."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-09T14:40:13.952738+00:00"
+  "fetched_at": "2026-12-10T05:31:31.137185+00:00"
 }

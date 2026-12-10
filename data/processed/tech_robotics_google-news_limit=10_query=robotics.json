@@ -5,16 +5,6 @@
   "search_query": "robotics",
   "articles": [
     {
-      "headline": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLUNGRVpHV2tYQ0ZUMGdkWWpScE5TaWdHTVozczduMHdkeGctRUw5UU9WeFUydDNyc2dCWkpFNnE1bnR4S253WWN1cUlDaFJ3MERMSzhEOUhmRmdKY0p1dGdrZGlKRnQ2YVk3SVpyUGlQZm1meXJ2WVhoNU84enFHYnB5RFhRZUplSkpLaDdyU2l4U1hyZ2dvdEF1Nl93QVItLTRvY0hvVFg5eHNfQzdZYzBWYU14WTNUZlE?oc=5",
-      "pub_date": 1796770467.0,
-      "article_url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2294590819.jpg?resize=1200,675",
-      "description": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear."
-    },
-    {
       "headline": "Anthropic is building robots in-house, a job posting revealed. It took the listing down after we asked.",
       "source": "Business Insider",
       "source_url": "https://www.businessinsider.com",
@@ -25,22 +15,22 @@
       "description": "Anthropic posted a job listing for a security researcher to work on \"our in-house robot builds.\" It took down the listing after we reached out."
     },
     {
-      "headline": "Agile Drone Production Combines Print Farms, Robotics, and Hybrid Tooling",
-      "source": "Tech Briefs",
-      "source_url": "https://www.techbriefs.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWEZmNE1DUmRxUjVnMFhTOXJKSjlBcjAwcTFrOEdndFczcE9XdXBkeFZZTEhqdzc0QWRmZGprVWJjdDVTRVRRb3psZTZzSnpaOU5DVTVEMVpaeVRSUmExR2Rra1BlS3VvMHpqMVdsbVdVRDJFRXNmbWw1c2RPRTc1eU51LS1QRExQUHhYTUh4YWxUUHVFSlhXckgyTkU0WF9JOFVkelFicXB6cGZQajRQWjluVWRiYkxIWnYwdFdaWHl6cDBTRnlYVzd3?oc=5",
-      "pub_date": 1796818748.0,
-      "article_url": "https://www.techbriefs.com/component/content/article/56429-agile-drone-production-combines-print-farms-robotics-and-hybrid-tooling",
-      "image": "http://res.cloudinary.com/tbmg/ar_16:9,c_thumb,g_auto:subject,f_auto,q_auto/c_limit,w_400/v1796749035/sites/tb/econa-16x9/56429/1000/agile-drone-manufacturing.jpeg",
-      "description": "Traditional injection molding is expensive and slow to iterate, while standalone 3D printing can struggle to scale."
+      "headline": "Reflection Robotics\u2019 new model aims to one-shot electronics manufacturing",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa0MyR2lhQ3VFR3d5MjJEUnEyTTFMLVZUNDZranlmejliN2oydWZhWENSSjNFMnFVbmlYQ2NCREFiTjJWMnp0bVdWdW9paHpWTHFDS1NuX1UzV3R0NzloQkQ5N2dlTTdhTWZBNVg0OG5QNy1hR2lBTXNtTVBoT3ZzeC01VzR0anQ0SGFTNDM0ak5ONW16N1hEX3pvX1ZkcGJONm9mOFhyamtrWFU?oc=5",
+      "pub_date": 1796817600.0,
+      "article_url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Reflection-Robotics-Founders-1.jpg?resize=1200,874",
+      "description": "It's been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by"
     },
     {
-      "headline": "Valued over $2B, Path Robotics tackles welder shortage with AI",
-      "source": "Axios",
-      "source_url": "https://www.axios.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZExMcDZXUDBFd1d4UnZ2YkFwczFsVnVrZi1hOUVOakV5c2FvUmpNUzViT3JSLVNQNTBMbG51eks3Q0czS3ZEM05lQXQ3WmVtLU45Zk5IWERoY1JNNmFiOFplbTNoNmtPRGV1VnlpUk1JNE04dzBtM0t6bm9vMWp6bHFQREV1TjFsOHhtVGQtM19rYUIxSUlrX1NvRHQ?oc=5",
-      "pub_date": 1796815451.0,
-      "article_url": "https://www.axios.com/local/columbus/2026/12/09/path-robotics-welding-artificial-intelligence-ai",
+      "headline": "Humanoid robot soldier wows China air show, but combat use may be years away",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRnNleXp6SnNDUXhqQmVMaHVkMG00TjJwb2JtXzJ6YzRNTDJoakFNMlFnVDVCNmg2TElrU2doSDdEYjE3LTNXdW0tdU1CWUxvUWxGcGR3X19tcjRfN3B1RVQxX3FaNURPaXpxZHRMMEs5S3VZY1RKRzBYMWhzVzNpWGczenNYYTZEbHg2WDFLWHB6bmZvZ2VyeGYwQkRpWUVLZExtUGgzeHh4c0lxZ2x2amVpRnQ2SW5hLWdJ?oc=5",
+      "pub_date": 1796867839.0,
+      "article_url": "https://www.reuters.com/world/china/humanoid-robot-soldier-wows-china-air-show-combat-use-may-be-years-away-2026-12-10/",
       "image": null,
       "description": null
     },
@@ -55,16 +45,6 @@
       "description": "Amazon says the robots are meant to operate alongside delivery drivers but could take on some work, like dropping off an item while a driver organizes packages."
     },
     {
-      "headline": "Innovating the delivery experience with new, collaborative technology",
-      "source": "About Amazon",
-      "source_url": "https://www.aboutamazon.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRTl5VkNEOU5CZ2pZMkxhblp6UTZ2Ukl0VS1WcVdUWVF5TU5pT19uRDk0SC1lSFQ0ZlFhQkdHZHo1Qk9HSG5raVRDNUJZY2I2MURWbHJ2bHJmcEhyYjhVVGluMV9QdXh4a1N1MF9QVG5RYk0tcnVMd0FrMHFQUUYwWDVpQl9jd0FBUUxoTkdOWkwyMWM?oc=5",
-      "pub_date": 1796690378.0,
-      "article_url": "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation",
-      "image": "https://assets.aboutamazon.com/dims4/default/27d5194/2147483647/strip/true/crop/2000x1000+0+0/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fc2%2F4d%2Fc744ff54487983e86c429fe8ad45%2Famazon-delivery-robots-hero-v14-lm.jpg",
-      "description": "Small-scale test in Austin will explore how robots can support safety and the delivery experience."
-    },
-    {
       "headline": "Amazon rolls out delivery robots again for deliveries to Texas customers",
       "source": "Ars Technica",
       "source_url": "https://arstechnica.com",
@@ -75,12 +55,32 @@
       "description": "Amazon\u2019s new delivery robots are part of a broader push into robotics, drones."
     },
     {
-      "headline": "Russia Buys Chinese Deep-Sea Robots With Potential Military Use",
+      "headline": "Amazon\u2019s delivery robots start rolling around Austin",
+      "source": "NBC News",
+      "source_url": "https://www.nbcnews.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVG5UMFhpbmt2eGpCRVBaSDNyRDhINVZRd1RXTkhGZE5nNTUwY3cybnBBSmdMTThET0xhd3hGSTJGSmVKbFE3SzRmTnFaQUt1Z2otdzF0d2dJT0dFMXNIR251cG5XWjBXdlotQ2VmLV9QR1lWOGZhQlRhT2Q0UUwxejFKZnBQTTJHRXBkQkRhU2h4VFByekViTHVn?oc=5",
+      "pub_date": 1796840462.0,
+      "article_url": "https://www.nbcnews.com/tech/tech-news/amazons-delivery-robots-start-rolling-austin-rcna613670",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261209-delivery-robot-rs-98f254.jpg",
+      "description": "The e-commerce giant is experimenting with four-legged robots developed by Rivr, a European company it acquired earlier this year."
+    },
+    {
+      "headline": "If Humanoid Robots Ever Become a Thing, This Company Will Be One of the Main Suppliers",
+      "source": "Barron's",
+      "source_url": "https://www.barrons.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbTZuZ3hhMjZZc0ROQ2J6dGZaN2w1QTB0MlNmT2dvM2FxRGVvS1BoNDNBNHRIdVpOUnVZQ1hfbjFzN2ZleUZCbHpPaHF4X1NEX1pDTzU3QXV0bWoxWXpHWmtiNnFCeE0za1loUXU3X0xUbUo0Z2N1OW9XZ3czOFNsWGV2QQ?oc=5",
+      "pub_date": 1796778000.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027",
       "source": "Bloomberg.com",
       "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUXlZNDR6SHBPczlQM3JnMGhWX25zQjlfLTlVejNGM1FiZklZbDlwZkpkSi1HMktZQ1duVG52bkV6T0hHQmZHN29COFZYenJKV0VEb19faGJmU3lRUDNxWElmanZWc1lFVTBZMFRiMU9xelIxaEZjZjFSNGlTUUFNLTVUNWhDbXY4UUxaVFJnR0t6RFh0N0pMcy1aaXlQeWZZVmR2SVVKUmRHLUE3M0tFaW9EX3g?oc=5",
-      "pub_date": 1796774460.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-09/russia-buys-chinese-deep-sea-robots-with-potential-military-use",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbXBrVGFfTmRTOWJsWFJtX1ZsQlF6WTFiVGhZVVQzZ1lnSzNIUEJucjk2Zm1wZkJDeXFXTi1kUE5KU2tGbTRhTWp5S3NESDlnelltZmNWeEU2UTA4clVLUVBXeTM3bkNhbTNLYVh2ZVpWZzRyVmNPTTRHdmFMQnBXUHBhbTZYWVN2OFpTMmF3b3BpVndwZ2Z6RGtPelMxUGNUZEMtLTBVTHgtWUwxVWozb1M4NU9odW9mY0k4SlJDQ0NJMnRUTGFBaW9n?oc=5",
+      "pub_date": 1796760766.0,
+      "article_url": null,
       "image": null,
       "description": null
     },
@@ -90,21 +90,21 @@
       "source_url": "https://www.forbes.com",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbGZnM29TM1JqOGpqUFFBZjB1dGduZG8tOE95eC1ZVGRUSEtfYmM2aFZMTEFJdk9HSVp4ZlRCMmIwSWlqZ0l3bURGU0dieEdaYnBTcXdwQmZvbm1rX2N6eEsxSVdISFBkN3Bqd20ySnVoVkh5ckpHV0N1cXFtczB6aFRmczJVQU4xV0xUWGFZWndNT2wzTlJWTlpfOGtBQlNiLTRVb0M0ekRSUTFWWHkzQjExY3lwTTZ5d2ZXVGRNNkk1bDZnYlJpcjNPb3d0M1lmR0t0dUU4SVpiSWx2Q3pDN0dDdlZMUQ?oc=5",
       "pub_date": 1796680405.0,
-      "article_url": "https://www.forbes.com/sites/johnkoetsier/2026/12/07/china-built-its-robot-supply-chain-in-20-years-ex-nasa-robotics-chief-says-america-can-do-it-in-5/",
+      "article_url": null,
       "image": null,
       "description": null
     },
     {
-      "headline": "If Humanoid Robots Ever Become a Thing, This Company Will Be One of the Main Suppliers",
-      "source": "Barron's",
-      "source_url": "https://www.barrons.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbTZuZ3hhMjZZc0ROQ2J6dGZaN2w1QTB0MlNmT2dvM2FxRGVvS1BoNDNBNHRIdVpOUnVZQ1hfbjFzN2ZleUZCbHpPaHF4X1NEX1pDTzU3QXV0bWoxWXpHWmtiNnFCeE0za1loUXU3X0xUbUo0Z2N1OW9XZ3czOFNsWGV2QQ?oc=5",
-      "pub_date": 1796778000.0,
-      "article_url": "https://www.barrons.com/articles/buy-novanta-stock-robotics-supplier-0581adac",
+      "headline": "\u2018Robots you can hug\u2019: How one CEO is preparing for a future where they outnumber people",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdGZwM1VueXFXU3otaDJDaXlVblFiMXlTX1R0ZXNtZ0k3Y05LZm1FTnNQRzVyZWQ4bHVFWDdfSmxOT2RicjU0VTJ4YkVKVjI3Y2Jwb1FrcHl2M3VQbWcydFR6Zl9VeE55WjVWNGM5MzRkUWJDU08wTVoweUtXVnc0SU1haHlEWDVDYXhHdExfbDByQWJWSUpUOE5zYVhCNllINTZ0TU1JNEdtN1dCYzNJR3NUbzd3WU1kNHE5YUozb1NJSXY5X2xWd1Z3?oc=5",
+      "pub_date": 1796834100.0,
+      "article_url": null,
       "image": null,
       "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-09T14:40:16.211229+00:00"
+  "fetched_at": "2026-12-10T05:31:32.235106+00:00"
 }
