@@ -9,8 +9,8 @@
       "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
       "hn_url": "https://news.ycombinator.com/item?id=50816784",
       "author": "mrkn1",
-      "points": 304,
-      "num_comments": 210,
+      "points": 306,
+      "num_comments": 214,
       "created_at": "2026-12-09T00:32:14Z",
       "object_id": "50816784",
       "image": null,
@@ -37,7 +37,7 @@
       "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
       "hn_url": "https://news.ycombinator.com/item?id=50828826",
       "author": "kristianp",
-      "points": 83,
+      "points": 86,
       "num_comments": 2,
       "created_at": "2026-12-09T21:04:49Z",
       "object_id": "50828826",
@@ -79,7 +79,7 @@
       "url": "https://www.texastribune.org/2026/12/09/texas-bitcoin-fund-loss-hacking-artificial-intelligence/",
       "hn_url": "https://news.ycombinator.com/item?id=50831549",
       "author": "toomuchtodo",
-      "points": 23,
+      "points": 27,
       "num_comments": 5,
       "created_at": "2026-12-10T00:31:06Z",
       "object_id": "50831549",
@@ -122,7 +122,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50773466",
       "author": "AbstractH24",
       "points": 16,
-      "num_comments": 32,
+      "num_comments": 33,
       "created_at": "2026-12-05T13:44:51Z",
       "object_id": "50773466",
       "image": null,
@@ -145,7 +145,7 @@
       "site_name": "X (formerly Twitter)"
     }
   ],
-  "total_hits": 59,
+  "total_hits": 47,
   "has_metadata": true,
-  "fetched_at": "2026-12-10T05:31:04.296068+00:00"
+  "fetched_at": "2026-12-10T22:01:59.596616+00:00"
 }
