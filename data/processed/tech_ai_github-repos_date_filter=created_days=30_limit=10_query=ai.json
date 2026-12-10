@@ -8,10 +8,10 @@
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/sculta",
       "preview_image": "https://opengraph.githubassets.com/98f3fa1c569455f899030bf727d7202d928cfe08eafa08377605c664903a09d6/wrong-nebula/sculta",
-      "stars": 16211,
-      "stars_display": "16.2k",
-      "forks": 1316,
-      "forks_display": "1.3k",
+      "stars": 17346,
+      "stars_display": "17.3k",
+      "forks": 1396,
+      "forks_display": "1.4k",
       "language": "Rust",
       "topics": [
         "3d",
@@ -20,7 +20,7 @@
         "cad",
         "gltf"
       ],
-      "updated_at": "2026-12-09T18:40:26Z"
+      "updated_at": "2026-12-10T19:12:43Z"
     },
     {
       "full_name": "alesha-pro/llm.asm",
@@ -30,9 +30,9 @@
       "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "url": "https://github.com/alesha-pro/llm.asm",
       "preview_image": "https://opengraph.githubassets.com/6acae72ec815118e404735729a0b77908c961cb3420b225fc243456ae2eeef06/alesha-pro/llm.asm",
-      "stars": 6900,
-      "stars_display": "6.9k",
-      "forks": 1016,
+      "stars": 6987,
+      "stars_display": "7.0k",
+      "forks": 1031,
       "forks_display": "1.0k",
       "language": "Assembly",
       "topics": [
@@ -42,7 +42,7 @@
         "gpu",
         "llm"
       ],
-      "updated_at": "2026-12-08T19:26:15Z"
+      "updated_at": "2026-12-10T17:46:27Z"
     },
     {
       "full_name": "nexu-io/opengame",
@@ -52,10 +52,10 @@
       "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
       "url": "https://github.com/nexu-io/opengame",
       "preview_image": "https://repository-images.githubusercontent.com/1471624301/e913bd79-c296-47cb-a727-ff4124bedcf2",
-      "stars": 6506,
-      "stars_display": "6.5k",
-      "forks": 982,
-      "forks_display": "982",
+      "stars": 6599,
+      "stars_display": "6.6k",
+      "forks": 995,
+      "forks_display": "995",
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -64,7 +64,7 @@
         "claude-code",
         "codex"
       ],
-      "updated_at": "2026-12-10T05:27:08Z"
+      "updated_at": "2026-12-10T16:51:58Z"
     },
     {
       "full_name": "ZiChuanLan/freebie-radar",
@@ -74,13 +74,13 @@
       "description": "\u767d\u5ad6\u4e0e\u8d44\u8baf\u8d44\u6e90\u805a\u5408\u96f7\u8fbe\uff1a100+\u4e2a\u6e90\u5b9a\u65f6\u91c7\u96c6 + AI \u4e8c\u5ba1\u8fc7\u6ee4\u5047\u798f\u5229 + \u83b7\u53d6\u65b9\u5f0f\u5206\u7ea7\u9694\u79bb\u62bd\u5956/\u8bd5\u7528/\u63a8\u5e7f + Telegram \u5373\u65f6\u63a8\u9001",
       "url": "https://github.com/ZiChuanLan/freebie-radar",
       "preview_image": "https://opengraph.githubassets.com/527c8708a369e0bb0acba34ac9c975886dc6786e632d479693b440511e570cc9/ZiChuanLan/freebie-radar",
-      "stars": 5351,
+      "stars": 5415,
       "stars_display": "5.4k",
-      "forks": 657,
-      "forks_display": "657",
+      "forks": 663,
+      "forks_display": "663",
       "language": "TypeScript",
       "topics": [],
-      "updated_at": "2026-12-09T17:21:45Z"
+      "updated_at": "2026-12-10T20:11:09Z"
     },
     {
       "full_name": "pierridotite/mobile-agent-testers",
@@ -90,10 +90,10 @@
       "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
       "url": "https://github.com/pierridotite/mobile-agent-testers",
       "preview_image": "https://repository-images.githubusercontent.com/1460452633/e9e71cf3-4c59-4b76-bd47-c15c7010b355",
-      "stars": 4229,
-      "stars_display": "4.2k",
-      "forks": 495,
-      "forks_display": "495",
+      "stars": 4296,
+      "stars_display": "4.3k",
+      "forks": 497,
+      "forks_display": "497",
       "language": "Python",
       "topics": [
         "accessibility-testing",
@@ -102,7 +102,7 @@
         "android",
         "android-emulator"
       ],
-      "updated_at": "2026-12-09T20:56:47Z"
+      "updated_at": "2026-12-10T21:04:59Z"
     },
     {
       "full_name": "opensetlabs/openset-llm",
@@ -112,10 +112,10 @@
       "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
       "url": "https://github.com/opensetlabs/openset-llm",
       "preview_image": "https://opengraph.githubassets.com/7e7bd7ef6247e889e77f9c1a252c82538fc4293cd081eb1d336440e3c1093b38/opensetlabs/openset-llm",
-      "stars": 3626,
+      "stars": 3648,
       "stars_display": "3.6k",
-      "forks": 420,
-      "forks_display": "420",
+      "forks": 422,
+      "forks_display": "422",
       "language": "Python",
       "topics": [
         "ai",
@@ -150,10 +150,10 @@
       "description": "KuroCat (\u552f\u4e00\u5b98\u7f51 kurocat.org) \u2014 Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative \u00b7 MCP \u00b7 Win/Mac/Linux/Android)",
       "url": "https://github.com/qianyiai/KuroCat",
       "preview_image": "https://repository-images.githubusercontent.com/1466700014/cfce7876-d466-4cce-b898-4ad0210a51eb",
-      "stars": 3212,
-      "stars_display": "3.2k",
-      "forks": 414,
-      "forks_display": "414",
+      "stars": 3253,
+      "stars_display": "3.3k",
+      "forks": 415,
+      "forks_display": "415",
       "language": "TypeScript",
       "topics": [
         "3d",
@@ -162,7 +162,7 @@
         "bongo-cat",
         "bongocat"
       ],
-      "updated_at": "2026-12-10T02:19:56Z"
+      "updated_at": "2026-12-10T13:34:59Z"
     },
     {
       "full_name": "sol1560/Captae",
@@ -172,10 +172,10 @@
       "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
       "url": "https://github.com/sol1560/Captae",
       "preview_image": "https://opengraph.githubassets.com/516bcba70fa551c496854e54e5445921c978a1b6f00d87f6d139b2998769f33b/sol1560/Captae",
-      "stars": 2328,
+      "stars": 2349,
       "stars_display": "2.3k",
-      "forks": 285,
-      "forks_display": "285",
+      "forks": 287,
+      "forks_display": "287",
       "language": "Rust",
       "topics": [
         "browser-extension",
@@ -187,32 +187,32 @@
       "updated_at": "2026-12-03T00:24:39Z"
     },
     {
-      "full_name": "haziqahmedqasmi/PeakCut",
-      "name": "PeakCut",
-      "owner": "haziqahmedqasmi",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/134844667?v=4",
-      "description": "AI clipping for long videos and live streams: captioned 9:16 clips for Shorts, Reels and TikTok. Self-hosted with your own AI key, or the full version at peakcut.live.",
-      "url": "https://github.com/haziqahmedqasmi/PeakCut",
-      "preview_image": "https://opengraph.githubassets.com/b8daf3dc83156ff03399413afc14a41327b738c0e571ad456dd011f4c02d2bc3/haziqahmedqasmi/PeakCut",
-      "stars": 2292,
+      "full_name": "clipy-recorder/clipy",
+      "name": "clipy",
+      "owner": "clipy-recorder",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/350477596?v=4",
+      "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "preview_image": "https://repository-images.githubusercontent.com/1467736489/b2536cf0-7a75-4f91-aeee-2135c3d4cf90",
+      "stars": 2301,
       "stars_display": "2.3k",
-      "forks": 680,
-      "forks_display": "680",
-      "language": "Python",
+      "forks": 4397,
+      "forks_display": "4.4k",
+      "language": "Rust",
       "topics": [
-        "ai",
-        "ai-video",
-        "captions",
-        "clipping",
-        "content-creation"
+        "agent-readable",
+        "ai-agents",
+        "ai-screen-recorder",
+        "arec",
+        "claude-code"
       ],
-      "updated_at": "2026-12-06T06:52:22Z"
+      "updated_at": "2026-12-10T21:58:56Z"
     }
   ],
   "query": "ai",
   "search_query": "ai created:>2026-11-10",
   "days": 30,
   "limit": 10,
-  "total_count": 729955,
-  "fetched_at": "2026-12-10T05:31:05.007043+00:00"
+  "total_count": 750915,
+  "fetched_at": "2026-12-10T22:01:49.099557+00:00"
 }
