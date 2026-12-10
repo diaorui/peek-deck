@@ -5,16 +5,6 @@
   "search_query": "bitcoin",
   "articles": [
     {
-      "headline": "Google says 13 quantum computers could break a bitcoin key in 21 seconds \u2014 the trick is when those machines will exist",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRXNRTW9QN1JwdFdWcFR5N1Mzd1dPaG45SVhEb1huZ0s2ZzVYSWZOdEp4ZGIyWHFIOEhyMnBLdF9TXzkwTXhoay1YUHFLekowS0xyYW1OZG1kNUIzVlpZZkhpMWY0WFltM2xOZm80S2Jqb1NDemV2NGdSVk5RLXJXcnZzT1dZVkxkTElXck5YZDV2cG1nSlMxQXdMZTVDajB3TGhMaGtjSnRIRC1sVmMzcnNWLTZla01FQXhwSi03OWpEVWsyRmxCdDU0RzVDZzFvX1BZR2J4eFpVYWJlZGdPaHc0Z0gtSi1CWlFqSFpmQ3Ixc3M2SGRnZ2Y0SnQ1VnR5MjB2SWRvN18?oc=5",
-      "pub_date": 1796835544.0,
-      "article_url": "https://finance.yahoo.com/technology/article/google-says-13-quantum-computers-could-break-a-bitcoin-key-in-21-seconds--the-trick-is-when-those-machines-will-exist-165904910.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/abe3d5c84ca9f4c53370f6b171d6513a958514782c7f04204688e89b4829eeb0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F692bf675-d79f-4067-8bf5-6ec8ad2f4e67",
-      "description": "If you own bitcoin, here's how far away the quantum threat really is."
-    },
-    {
       "headline": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
       "source": "CNBC",
       "source_url": "https://www.cnbc.com",
@@ -25,14 +15,24 @@
       "description": "Google researchers published a report that appears to have tempered concerns about Bitcoin's vulnerability to quantum computing."
     },
     {
-      "headline": "Bitcoin Just Fell to a 35-Month Low on Quantum and AI Security Fears. Here's the Contrarian Case for Buying Now.",
-      "source": "The Motley Fool",
-      "source_url": "https://www.fool.com",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMmx4amxxRGZYUUF0dkxORkJaTXNoUkE0ejVpaTRFVDdXVVoxMDlfb1h4Q3g0d2czZTB5d2ltS0RsQXQxQlUzQzZKUDFQVnN3Vk5BV09ZZmpFeWJoa3F3aFZNU2JaQWZpbUx3X2VkeGgzbU5PNE52bWp2YUwxdWlaYWlKSXdDXzh5UTFiei11cE1pVl9QOUVCYU44UkNsdU9EQlp3aHNQejJNanJRM2ZsRHFxV191UFV3dklTTWlMQ0ZiWWd4eFRqNFBGU0RBcGUwMjdrSlQxQ1c4OFE4T3lnMjBweHRYeWtxTi1KVUFn?oc=5",
-      "pub_date": 1796723401.0,
-      "article_url": "https://www.fool.com/investing/2026/12/08/bitcoin-just-fell-to-a-35-month-low-on-quantum-and-ai-security-fears-here-s-the-contrarian-case-for-buying-btc-now/",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F33502d8250148a8ae9a850821673088b574fb5a5-3840x2160.jpg&w=1200&op=resize",
-      "description": "The possibility of a future quantum attack drove a Bitcoin sell-off, and it may have created a rare buying opportunity."
+      "headline": "Google says 13 quantum computers could break a bitcoin key in 21 seconds \u2014 the trick is when those machines will exist",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRXNRTW9QN1JwdFdWcFR5N1Mzd1dPaG45SVhEb1huZ0s2ZzVYSWZOdEp4ZGIyWHFIOEhyMnBLdF9TXzkwTXhoay1YUHFLekowS0xyYW1OZG1kNUIzVlpZZkhpMWY0WFltM2xOZm80S2Jqb1NDemV2NGdSVk5RLXJXcnZzT1dZVkxkTElXck5YZDV2cG1nSlMxQXdMZTVDajB3TGhMaGtjSnRIRC1sVmMzcnNWLTZla01FQXhwSi03OWpEVWsyRmxCdDU0RzVDZzFvX1BZR2J4eFpVYWJlZGdPaHc0Z0gtSi1CWlFqSFpmQ3Ixc3M2SGRnZ2Y0SnQ1VnR5MjB2SWRvN18?oc=5",
+      "pub_date": 1796835544.0,
+      "article_url": "https://finance.yahoo.com/technology/article/google-says-13-quantum-computers-could-break-a-bitcoin-key-in-21-seconds--the-trick-is-when-those-machines-will-exist-165904910.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/abe3d5c84ca9f4c53370f6b171d6513a958514782c7f04204688e89b4829eeb0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F692bf675-d79f-4067-8bf5-6ec8ad2f4e67",
+      "description": "If you own bitcoin, here's how far away the quantum threat really is."
+    },
+    {
+      "headline": "Quantum Computing Study Cuts Bitcoin Key-Recovery Estimate to 21 Seconds",
+      "source": "The Quantum Insider",
+      "source_url": "https://thequantuminsider.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT1RTNGhETUplTVBOc0pJUHAwYTZwUnR1TG5FWWdEZWx6NXhhQzF1VGxRZ2xUbC1lel9Cb2lqUy1HREJCRTl3RzBLdTJTbWkzS1J6c2twd29ENExBdVZpcWw2WWdQYW9YT1lyMTJRNDNkY1dYSDhFQzVnYUxmbWhsbG1qNUJWeVViSHhNLVdieEZkcFBjQ3VCWndsdnZnMlBOR05lQ1JyejR4WlNsbjZTalRieXc?oc=5",
+      "pub_date": 1796825932.0,
+      "article_url": "https://thequantuminsider.com/2026/12/09/quantum-computing-study-cuts-bitcoin-key-recovery-estimate-to-21-seconds/",
+      "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/trligkpo7jy.jpg",
+      "description": "Researchers estimate that a fleet of future quantum computers could recover a Bitcoin private key in about 21 seconds."
     },
     {
       "headline": "Texas has lost half of its $10 million investment in Bitcoin",
@@ -40,71 +40,71 @@
       "source_url": "https://www.texastribune.org",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWi1VNXhySlJVaWZUanJfQ3RxcGI2WVJTZlhOdTItWElqU2h4SDVTT3FObENOWGJxcE9IOUdZdkNBYkkybXNKRjcyQi1YVlU0OElwTWk1clpaWWc3V0xyME9nX1VNSmpLazJaZWpXcDQ3TlB0SnhwS0tkVEtpX0U0ekxuN0Y4eml5UXc0cXRaYmcyVXVZYmg5aThxR2c?oc=5",
       "pub_date": 1796814000.0,
-      "article_url": "https://www.texastribune.org/2026/12/09/texas-bitcoin-fund-loss-hacking-artificial-intelligence/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
-      "source": "Decrypt",
-      "source_url": "https://decrypt.co",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZHNjZnk3WkxvMVhlNncyMEVUMUQtVjhEcDNCOVJ6NFhvQlpkbHBOY2pPUlVtQmRWZ3hXdmZPS3hSbjJvVUpDdlBlN0gta2N5ZGhpdU1vZGlyN2hVMGFEMnN3d0c1T3NOS2h1M1lWM0MxWXhOWjZFNFVJM3dMQ0QyS214TzVpMVZl?oc=5",
-      "pub_date": 1796843407.0,
-      "article_url": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
-      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/08/Federal-Reserve-Bank-gID_7.jpg",
-      "description": "The Federal Reserve raised borrowing costs at its final meeting of 2026 despite President Donald Trump's calls for lower interest rates."
-    },
-    {
-      "headline": "Live updates: Bitcoin slips to $50,000 after Fed hikes, points to further rate increases",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbFo5amtyWFZSZTBqMy1fNU1qUDJJNmRRLW9ZUTZKSm16MUdfR1B1NlAzWTBIQlpMeTlTcmdhMVdwWVZ2RkhRaVkyeExtREFlVk1PQWM2ZGZjUWVvend5UlUwZ2xnQTM1YVVUTC1rdXBIUlZIQ0swVTlLMGZqRnhNMXNqaGRVRHRadVh2eGRXblhBY2ZRQlllOEh4b1oybU9VRktCMlFRXzU?oc=5",
-      "pub_date": 1796853608.0,
-      "article_url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Trump Says Fed Is Killing Economy After Rate Hike While Bitcoin Holds Near $50,000",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSFpvQkVLMmpNODdRWUtpbko4UnVKc2Q5dXdEWU5wX3ZXWE45QnhuTFI5YXJHNXFWS0lMaVU3QTVQYXF5U29fdlRhZ0R0Uk81MlBsOFFBV1pJM0FIMWZ6NHBNSGVjY3pZRkwxQnVENS00SmtQM1FCVmVtME9Uc3c4SWNNaDZyZWM0dlcweXJ0VVlUdFNmOVR1OG9YRQ?oc=5",
-      "pub_date": 1796875200.0,
-      "article_url": "https://finance.yahoo.com/economy/policy/articles/trump-says-fed-killing-economy-040000514.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/c4b0b35a0c940333e3f0b750c76f81e19bf9e41d29ef1813a4f924c24ddd5137/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2F55c374aab8d236c3a21c991bf3698933.png",
-      "description": "Trump says the Fed is killing the economy after a 12-0 Fed rate hike, while Bitcoin trades near $50,000. See what comes next."
-    },
-    {
-      "headline": "America needs more Buffett, less bitcoin",
-      "source": "The Economist",
-      "source_url": "https://www.economist.com",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUWh3Z2F0NjlQQlpFMFlKUFN0VDZuRzBaSFpJTzhaSWZJQS1Vc0w4aXFSV0tDd0MtVzRMQUpzU0VQd1p0QXdTczhrSFM0Tll3Y2Fpb0RjUXVhc3FkX3VWOU9EZnlWMkJxdk5IS3MtaDEtd1NiUG1aZjVBS1ZSUHJZX3Jld2YxY1RKeTVCWGZ3?oc=5",
-      "pub_date": 1796851272.0,
-      "article_url": "https://www.economist.com/business/2026/12/09/america-needs-more-buffett-less-bitcoin",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost",
-      "source": "Bitcoin Magazine",
-      "source_url": "https://bitcoinmagazine.com",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yZnpCemFnUHlfSktFT3NJSHdfWjlnX05wcjJBNWVQZ2h1TUh1aEJBU1lzazlxTWR3aXVxbEhqd21JSnh0Zmp6Skw1TmVscFMtMTZOeTlqa20tclhybVFKRXdyTURfT3I4cWRHWlFNNFNKQQ?oc=5",
-      "pub_date": 1796772367.0,
       "article_url": null,
       "image": null,
       "description": null
     },
     {
-      "headline": "GameStop Dumps All Bitcoin Holdings\u2014Sells $329 Million Worth At Nearly 20% Loss",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQVE3S3FCMXVibnNvU0E1ZGw3VGFqZmg3TXFwRkZfYTliZEZrdVFaWmZMRjgzczVBUWQwUFV2allVSFdtV3UyaEZqQm1VeEQ4Z1J4UXdBajFKNWFZNThRRWZtRFZHRlluZUtSRjctZEIxQ1pJMWZLVGotYjFhMHlWVGY3UGhSYkFSdlQyb3k2YU1EYWZxU19zRUFaT2s2T2lvQkVpQVBYV1JnUlU1M1lEZnp1VFJrS1Y2bERvOVJfVFZOR0ZzdFVrQkU1VQ?oc=5",
-      "pub_date": 1796811698.0,
-      "article_url": "https://www.forbes.com/sites/siladityaray/2026/12/09/gamestop-dumps-all-bitcoin-holdings-sells-329-million-worth-at-nearly-20-loss/",
+      "headline": "Nestl\u00e9 confirms data breach as hackers demand $80 million in bitcoin, monero",
+      "source": "The Block",
+      "source_url": "https://www.theblock.co",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTFJ1Mi1JdUdtVGY5YjJHRkNvb1REM0E5a3AwS0ZlZE5uSWpsZEhRNG95QnBrWF9SY1ozSGZYWGJEdDFwUlFHdzQ2Wl9uN1h2bEJ2RzNZQ2pMZElyUXEyUTNZUFNjOFFaQnFWYlRLeUdxYkJ0TVpEVmNqUmw0bjhxOHZ5M3k5djRmeFdKVTcwb0c3b0k5MUt4R1JNb1pFX19wQlB3RURDRTJWdWI0UktPdUpUa2t3akJ3dUd5NDhhT2ZMdw?oc=5",
+      "pub_date": 1796935200.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Fed Raises Rates Despite Trump's Demands, Sending Bitcoin and Gold Lower",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORE55TVRYWWEtZ0FPWUx5RDR1NzY1SWtqU3VHSnJIeUQxRGlBbk9IWmxfMy04Y21IaUE1bG9YNHNNYU9MYklUY2s0R1NCcFFGamFpdkMwSjlUYnFmWDhhMjQ2WXc3eU5tVEN2QW9KWnpnTVpHbTZ3UkRzdXAtcmRuT25STjY1Ql9uQ3ExX0twUQ?oc=5",
+      "pub_date": 1796843000.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Live updates: Bitcoin adds to losses as U.S. stocks plunge nearly 3%",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdEFvbkh4T1dQNF9wVTZKZUN0Wk5OakJmRUtzN19VTEZ3Ri1jNFRkVEQ2OXE4ZmZWQmtYYzhEVEVvSHRWTVpWeHRzcXBsNFU2RHF0UkQwT0kwZ1FCMDhheDc5VzhsdHdPSkNWSjdqQk82aG9SSGt3ZVVseFJCSkVJYjZQb25LbGlHdHdZMkNBam9CS1VvWlRUa1lEOGhTSnNpR2gtRkl6TncxN1g5UDNhdFRoR3Zqa1BsVHFxVmxUTnE2dDBuWHc?oc=5",
+      "pub_date": 1796936300.0,
+      "article_url": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Bitcoin Drops Under $50,000 Again After Fed Hike and Nscale Data Center Pause",
+      "source": "unchainedcrypto.com",
+      "source_url": "https://unchainedcrypto.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa2VaNmQycXlYRThTeE8tSHJHN3hxcE4yTkNFM2JJUmxPdXVTVEFseFlBWkRNRlMwMnRheU5heXFjOWxVTmtMalk5NVV6ZkVYMFdBclNTV3FfZ01nXzFwdm41VGFSRm9EamdGM0hlc1VIVHFMOV9NQU1wZ3R3ak9jS3RzeFR3NExUdGRybG5uVFNDcVlEdGhvRzJDaUdIMm1ZNV9makVKdw?oc=5",
+      "pub_date": 1796896800.0,
+      "article_url": "https://unchainedcrypto.com/bitcoin-drops-under-50000-again-after-fed-hike-and-nscale-data-center-pause/",
+      "image": "https://unchainedcrypto.com/wp-content/uploads/2026/12/2026-12-10-bitcoin-below-50k-nscale-fed-cpi.webp",
+      "description": "The pullback came as Nscale paused work at its Monarch Compute Campus, citing financing and \"current market conditions,\" with U.S. inflation data due at 8:30 a.m. ET."
+    },
+    {
+      "headline": "JPMorgan Leaves Bitcoin Out of Its 2027 Outlook, Weeks After Tipping It to Beat Gold",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaVJhbFBqZ2FkOWNMdlEzQU1sSlZvQ0ZhMDBYY1I5NHRLY01mWGxxcmpLZ19RSXJ6XzlNUDdJejJkSzNnalc1ZHBuNGtiaC15NzZ0SFF2NnZBc0x5NmJXdUd0ejRuMWNKM1k2alRSU29HUDZZdW9fdHlERm9ZUlM1RlpubVRiTVQ0ZkZPanZORm05aGRRWENveDlGNWlhUlUtUDJR?oc=5",
+      "pub_date": 1796932800.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Is Bitcoin dead, for real this time?",
+      "source": "The Economist",
+      "source_url": "https://www.economist.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYlU2VlhMeEVHSnRaOVRreWxYc0gtOGVYWllBV3dwVzI4MExFWGZYdngtb3NWclRnbXRSUDF4M0NVMWlIdHlKUjZwXzVaSlhxbXMxWWwxSkF1T0JiSXRtTVpILXZPbTc2MUNIQmRwZEdDUDQxYzMtLTBFZUFBUkEyM0hDVFFjRkdvYmNtanExbW9QYm1STmw1dQ?oc=5",
+      "pub_date": 1796756534.0,
+      "article_url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
       "image": null,
       "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-10T05:31:31.137185+00:00"
+  "fetched_at": "2026-12-10T22:02:10.665012+00:00"
 }
