@@ -10,59 +10,79 @@
       "source_url": "https://www.wired.com",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5LTBKTmdOVnNURjcyM1JYOVdCbnZNV2RuaUV4TEY1dHQzNUVEbUd6bGR5U0JvOUZvcVR5UTZrWVNKRkNZaW9PejJpRlp4TXBYeUt3MVZ4TnFjRVVGSkktOVhiSXVsbTU3cnlXeTZZT1pfa3RKRTBKSTdB?oc=5",
       "pub_date": 1796889600.0,
-      "article_url": null,
-      "image": null,
-      "description": null
+      "article_url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "image": "https://media.wired.com/photos/6b171f8a7eee16fad0752cbf/191:100/w_1280,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business-DSC07397_BTS.jpg",
+      "description": "Black Forest Labs made its name building AI models that generate images. It\u2019s betting it can use that technology to power robots\u2014and return Europe to its former industrial glory."
     },
     {
-      "headline": "Anthropic revealed it's building robots in a job post \u2014 and yanked it after we asked about it",
-      "source": "Business Insider",
-      "source_url": "https://www.businessinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR1RmSnFjTHNlWGEtNy1NSXZnLVNlbFVRdWVtczYyZkdMSjFUTkpsQUpBalBzRV9Mc1l2MnVoazN1WVl5S0FjcTc0QkY4NTBPZ2dHZDV5TU00UjhUWDFZc3NST2JKaEFRUUFPMnZVRnJETlNiSGJJZGQ3SGFVTFJMSnNvOWRxMnRUSFpKMksyVnpCOVk2MjhtU3BDcTlTMVFuRE5KaHFMYlY?oc=5",
-      "pub_date": 1796773200.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Black Forest Labs acquires mimic robotics",
-      "source": "The Robot Report",
-      "source_url": "https://www.therobotreport.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjdXVaQTA5dzlaZXozeHFoaU8yQUdLOGtnel9Id3BPVkhVN2JPYjY2ZC1xLVBlRzBtcVZlbTFwN1c2dVNRdkJzb1lma1h1YVVrSTh6M3l4RmNsNUkyREtJQTVFU3U3LXdxX0hsekRkZktLR0dHZXdEdWZ0ZGNjUQ?oc=5",
-      "pub_date": 1796939701.0,
-      "article_url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
-      "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/blackforestlabsmimic-featured.jpg",
-      "description": "mimic robotics will be joining Black Forest Labs and operate as Black Forest Labs Robotics, the company's dedicated robotics division."
+      "headline": "Reflection Robotics\u2019 new model aims to one-shot electronics manufacturing",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa0MyR2lhQ3VFR3d5MjJEUnEyTTFMLVZUNDZranlmejliN2oydWZhWENSSjNFMnFVbmlYQ2NCREFiTjJWMnp0bVdWdW9paHpWTHFDS1NuX1UzV3R0NzloQkQ5N2dlTTdhTWZBNVg0OG5QNy1hR2lBTXNtTVBoT3ZzeC01VzR0anQ0SGFTNDM0ak5ONW16N1hEX3pvX1ZkcGJONm9mOFhyamtrWFU?oc=5",
+      "pub_date": 1796817600.0,
+      "article_url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Reflection-Robotics-Founders-1.jpg?resize=1200,874",
+      "description": "It's been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by"
     },
     {
       "headline": "Humanoid robot soldier wows China air show, but combat use may be years away",
       "source": "Reuters",
       "source_url": "https://www.reuters.com",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRnNleXp6SnNDUXhqQmVMaHVkMG00TjJwb2JtXzJ6YzRNTDJoakFNMlFnVDVCNmg2TElrU2doSDdEYjE3LTNXdW0tdU1CWUxvUWxGcGR3X19tcjRfN3B1RVQxX3FaNURPaXpxZHRMMEs5S3VZY1RKRzBYMWhzVzNpWGczenNYYTZEbHg2WDFLWHB6bmZvZ2VyeGYwQkRpWUVLZExtUGgzeHh4c0lxZ2x2amVpRnQ2SW5hLWdJ?oc=5",
-      "pub_date": 1796900208.0,
+      "pub_date": 1796967166.0,
       "article_url": "https://www.reuters.com/world/china/humanoid-robot-soldier-wows-china-air-show-combat-use-may-be-years-away-2026-12-10/",
       "image": null,
       "description": null
     },
     {
-      "headline": "Robotic Arm Embodiment to Restore Physical Autonomy",
-      "source": "Neuralink",
-      "source_url": "https://neuralink.com",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WMksxSFhiQkRRWldxSlBjdkZDLVdDWDl4cERwWnRWZmtZbS05cDA1WHJHZ19WYXJGSzV6MVNKM3RlODN1X0taODZERVZzMWpkZHFLSE1YX2YtU1Ata2NCLUJTSQ?oc=5",
-      "pub_date": 1796770003.0,
-      "article_url": "https://neuralink.com/updates/robotic-arm-embodiment/",
-      "image": "https://content.neuralink.com/images/updates/robotic-arm-embodiment/robotic-arm-embodiment-preview.jpg",
-      "description": "Our journey towards making robotic arm control feel as natural as moving your own arm."
-    },
-    {
-      "headline": "If Humanoid Robots Ever Become a Thing, This Company Will Be One of the Main Suppliers",
-      "source": "Barron's",
-      "source_url": "https://www.barrons.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbTZuZ3hhMjZZc0ROQ2J6dGZaN2w1QTB0MlNmT2dvM2FxRGVvS1BoNDNBNHRIdVpOUnVZQ1hfbjFzN2ZleUZCbHpPaHF4X1NEX1pDTzU3QXV0bWoxWXpHWmtiNnFCeE0za1loUXU3X0xUbUo0Z2N1OW9XZ3czOFNsWGV2QQ?oc=5",
-      "pub_date": 1796778000.0,
-      "article_url": "https://www.barrons.com/articles/buy-novanta-stock-robotics-supplier-0581adac",
+      "headline": "Robot \u2018Children\u2019 Are Becoming Real Family in Aging Japan",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdTcyRGJXZ3pKUURPNnJDUzgzdlBhMTBtcTVmcnJZOU0zakhsblFFdmVTemIxZHVwdnJ1TnRmY1pJaU1scDdWa0FSQWdmY2h4UmNFMVBUeDNsbWJHeE1GcERBb0JUb2FOMnZKY2lzQzNBTGc0YWRBelNRNkZienhzLTJfREVFSHlTaUN3VUZheTU0QlVuYW1ENXpFVHYtX3V5a1VYRnlwNFVFcWVpektaNm1TTFZKSm5jYWk0?oc=5",
+      "pub_date": 1796950800.0,
+      "article_url": "https://www.bloomberg.com/news/features/2026-12-11/japan-s-elderly-are-turning-to-robot-companions-for-love-and-comfort",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "US lawmakers, experts warn China holds lead in \u2018physical AI\u2019 robotics arms race",
+      "source": "South China Morning Post",
+      "source_url": "https://www.scmp.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdEZ1eVNXaDhYdF9rQ2llMUtFa0RJZi0zRzhuVW1aUWtXcEowcG9WRUpSZGRfS1NEM0tCdDFoamtzWE9qZUFqU1pEZlJwd1NRNTF2RUs4MGlhaEhxQ2FQVG05emRMdTlvNEF0NEY3bVVNTEp3Wjk2VTM3YUxsNHNGTWRNN2RlWm1OczRmbDFNVHg2TWQwZWFTaHpaSmN2eDVWaXNMbHI3R3lLN1g1aFp0ZGRxMEd5Nm56cVdGMXk3SmtRcF85Nk9OdmFOa9IBywFBVV95cUxOQTFwcFJxZG9OcWFPNTNXYnRnM19NYV9ZVkZPTERwNUZDd2s2YWNUVFVFOUlpd3JMYzRudVR4dmJPdWZ4ZGZ6eERUUDNyNmU5WV8weVVqWWo1anBiZ3FnNFdLN2w3bGV4NU9weFVtRUl0Y2hxNFNqc050R1RueFdJWm5MYkllQjlUbDBrQWJsZXgtMDRmSzFObjRIcUg5WUdBNFBIU0czc3JNSFk0cF84a25zSEk5aFE5ZzRYZGFSVlM0MHRCcE5ITnY4OA?oc=5",
+      "pub_date": 1796861811.0,
+      "article_url": "https://www.scmp.com/news/china/diplomacy/article/3377499/us-lawmakers-experts-warn-china-holds-lead-physical-ai-robotics-arms-race",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Innovating the delivery experience with new, collaborative technology",
+      "source": "About Amazon",
+      "source_url": "https://www.aboutamazon.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRTl5VkNEOU5CZ2pZMkxhblp6UTZ2Ukl0VS1WcVdUWVF5TU5pT19uRDk0SC1lSFQ0ZlFhQkdHZHo1Qk9HSG5raVRDNUJZY2I2MURWbHJ2bHJmcEhyYjhVVGluMV9QdXh4a1N1MF9QVG5RYk0tcnVMd0FrMHFQUUYwWDVpQl9jd0FBUUxoTkdOWkwyMWM?oc=5",
+      "pub_date": 1796690378.0,
+      "article_url": "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation",
+      "image": "https://assets.aboutamazon.com/dims4/default/27d5194/2147483647/strip/true/crop/2000x1000+0+0/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fc2%2F4d%2Fc744ff54487983e86c429fe8ad45%2Famazon-delivery-robots-hero-v14-lm.jpg",
+      "description": "Small-scale test in Austin will explore how robots can support safety and the delivery experience."
+    },
+    {
+      "headline": "Amazon\u2019s delivery robots start rolling around Austin",
+      "source": "NBC News",
+      "source_url": "https://www.nbcnews.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVG5UMFhpbmt2eGpCRVBaSDNyRDhINVZRd1RXTkhGZE5nNTUwY3cybnBBSmdMTThET0xhd3hGSTJGSmVKbFE3SzRmTnFaQUt1Z2otdzF0d2dJT0dFMXNIR251cG5XWjBXdlotQ2VmLV9QR1lWOGZhQlRhT2Q0UUwxejFKZnBQTTJHRXBkQkRhU2h4VFByekViTHVn?oc=5",
+      "pub_date": 1796840462.0,
+      "article_url": "https://www.nbcnews.com/tech/tech-news/amazons-delivery-robots-start-rolling-austin-rcna613670",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261209-delivery-robot-rs-98f254.jpg",
+      "description": "The e-commerce giant is experimenting with four-legged robots developed by Rivr, a European company it acquired earlier this year."
+    },
+    {
+      "headline": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "source": "Ars Technica",
+      "source_url": "https://arstechnica.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZGJIelBOUTlWMl9vYkNNZEpXbC0yOENYX0tRa3phRXRxTzM1ZGxoSkwwcGN6SmtGZTZyVS1Pb0cydllsYUh4YUx6ajd2QTlrWWY3ZlRTM3hsc2ltazF5V1EzMjRRdFhpT0hrTWNHM2F0R2FVVVhLNVc4Z29NUkJMM0ZjVlVkWXF3Mm9DejlYVXMyNkFGbU9sb1k5ZlhVRzNSV0pIRi0yTk9UMllj?oc=5",
+      "pub_date": 1796759630.0,
+      "article_url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-robot-1152x648.jpeg",
+      "description": "Amazon\u2019s new delivery robots are part of a broader push into robotics, drones."
     },
     {
       "headline": "This AI Startup Uses Tactile Gloves To Collect Data For Robots",
@@ -75,36 +95,16 @@
       "description": null
     },
     {
-      "headline": "Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027",
-      "source": "Bloomberg",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbXBrVGFfTmRTOWJsWFJtX1ZsQlF6WTFiVGhZVVQzZ1lnSzNIUEJucjk2Zm1wZkJDeXFXTi1kUE5KU2tGbTRhTWp5S3NESDlnelltZmNWeEU2UTA4clVLUVBXeTM3bkNhbTNLYVh2ZVpWZzRyVmNPTTRHdmFMQnBXUHBhbTZYWVN2OFpTMmF3b3BpVndwZ2Z6RGtPelMxUGNUZEMtLTBVTHgtWUwxVWozb1M4NU9odW9mY0k4SlJDQ0NJMnRUTGFBaW9n?oc=5",
-      "pub_date": 1796760766.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Cartwheel Announces Integration with Serve Robotics",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSXpSVUlQWFZkR2RmVXM0V0ljU1lyd3dpeHZtdXJMdFZ1dHBoYklBUDF0SGx5dzdESlYtT0lPdVJ2cHB6VzBZRl94dlNXWVBuenpCUkFJMjlnTW1uQWp1UzhGTVh6UGVRbVAxdS1WXzJNRnhPT1JMdkdjb2tIYkg2b19qV2pDZzRSVktXZG44RFYzYWs4a2tDd0QwcXZ5X1hoTGlGOGM3ZHlwcFpoT0Nz?oc=5",
-      "pub_date": 1796839274.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Q&A: Robotics\u2014after a decade of action, looking ahead to interaction",
-      "source": "Tech Xplore",
-      "source_url": "https://techxplore.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdENlTV9aelo3NndtT1p6UDlTQUFLd3ZhMjhIMUZmaTJhay1QMjFZRG9md0VZVVd4QmlWT05DUHpyXzBjUEM3TXhwLURJaWdBcndVenc2cXdQcExsM013U284VVRsLUhHbXBlaERTX19zclRzSndjMkJDZVZpdFMxUGFWUXg?oc=5",
-      "pub_date": 1796936404.0,
-      "article_url": null,
-      "image": null,
-      "description": null
+      "headline": "Robotic Arm Embodiment to Restore Physical Autonomy",
+      "source": "Neuralink",
+      "source_url": "https://neuralink.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WMksxSFhiQkRRWldxSlBjdkZDLVdDWDl4cERwWnRWZmtZbS05cDA1WHJHZ19WYXJGSzV6MVNKM3RlODN1X0taODZERVZzMWpkZHFLSE1YX2YtU1Ata2NCLUJTSQ?oc=5",
+      "pub_date": 1796770003.0,
+      "article_url": "https://neuralink.com/updates/robotic-arm-embodiment/",
+      "image": "https://content.neuralink.com/images/updates/robotic-arm-embodiment/robotic-arm-embodiment-preview.jpg",
+      "description": "Our journey towards making robotic arm control feel as natural as moving your own arm."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-10T22:02:15.382533+00:00"
+  "fetched_at": "2026-12-11T11:41:25.742923+00:00"
 }
