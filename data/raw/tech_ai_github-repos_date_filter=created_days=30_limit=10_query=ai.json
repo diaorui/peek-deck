@@ -8,9 +8,9 @@
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/sculta",
       "preview_image": "https://opengraph.githubassets.com/98f3fa1c569455f899030bf727d7202d928cfe08eafa08377605c664903a09d6/wrong-nebula/sculta",
-      "stars": 17346,
-      "stars_display": "17.3k",
-      "forks": 1396,
+      "stars": 17974,
+      "stars_display": "18.0k",
+      "forks": 1436,
       "forks_display": "1.4k",
       "language": "Rust",
       "topics": [
@@ -30,9 +30,9 @@
       "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "url": "https://github.com/alesha-pro/llm.asm",
       "preview_image": "https://opengraph.githubassets.com/6acae72ec815118e404735729a0b77908c961cb3420b225fc243456ae2eeef06/alesha-pro/llm.asm",
-      "stars": 6987,
+      "stars": 7029,
       "stars_display": "7.0k",
-      "forks": 1031,
+      "forks": 1036,
       "forks_display": "1.0k",
       "language": "Assembly",
       "topics": [
@@ -52,10 +52,10 @@
       "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
       "url": "https://github.com/nexu-io/opengame",
       "preview_image": "https://repository-images.githubusercontent.com/1471624301/e913bd79-c296-47cb-a727-ff4124bedcf2",
-      "stars": 6599,
-      "stars_display": "6.6k",
-      "forks": 995,
-      "forks_display": "995",
+      "stars": 6679,
+      "stars_display": "6.7k",
+      "forks": 1003,
+      "forks_display": "1.0k",
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -64,7 +64,7 @@
         "claude-code",
         "codex"
       ],
-      "updated_at": "2026-12-10T16:51:58Z"
+      "updated_at": "2026-12-11T11:39:08Z"
     },
     {
       "full_name": "ZiChuanLan/freebie-radar",
@@ -74,13 +74,13 @@
       "description": "\u767d\u5ad6\u4e0e\u8d44\u8baf\u8d44\u6e90\u805a\u5408\u96f7\u8fbe\uff1a100+\u4e2a\u6e90\u5b9a\u65f6\u91c7\u96c6 + AI \u4e8c\u5ba1\u8fc7\u6ee4\u5047\u798f\u5229 + \u83b7\u53d6\u65b9\u5f0f\u5206\u7ea7\u9694\u79bb\u62bd\u5956/\u8bd5\u7528/\u63a8\u5e7f + Telegram \u5373\u65f6\u63a8\u9001",
       "url": "https://github.com/ZiChuanLan/freebie-radar",
       "preview_image": "https://opengraph.githubassets.com/527c8708a369e0bb0acba34ac9c975886dc6786e632d479693b440511e570cc9/ZiChuanLan/freebie-radar",
-      "stars": 5415,
-      "stars_display": "5.4k",
-      "forks": 663,
-      "forks_display": "663",
+      "stars": 5460,
+      "stars_display": "5.5k",
+      "forks": 668,
+      "forks_display": "668",
       "language": "TypeScript",
       "topics": [],
-      "updated_at": "2026-12-10T20:11:09Z"
+      "updated_at": "2026-12-11T11:16:07Z"
     },
     {
       "full_name": "pierridotite/mobile-agent-testers",
@@ -90,10 +90,10 @@
       "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
       "url": "https://github.com/pierridotite/mobile-agent-testers",
       "preview_image": "https://repository-images.githubusercontent.com/1460452633/e9e71cf3-4c59-4b76-bd47-c15c7010b355",
-      "stars": 4296,
+      "stars": 4333,
       "stars_display": "4.3k",
-      "forks": 497,
-      "forks_display": "497",
+      "forks": 500,
+      "forks_display": "500",
       "language": "Python",
       "topics": [
         "accessibility-testing",
@@ -102,7 +102,7 @@
         "android",
         "android-emulator"
       ],
-      "updated_at": "2026-12-10T21:04:59Z"
+      "updated_at": "2026-12-11T10:50:40Z"
     },
     {
       "full_name": "opensetlabs/openset-llm",
@@ -112,10 +112,10 @@
       "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
       "url": "https://github.com/opensetlabs/openset-llm",
       "preview_image": "https://opengraph.githubassets.com/7e7bd7ef6247e889e77f9c1a252c82538fc4293cd081eb1d336440e3c1093b38/opensetlabs/openset-llm",
-      "stars": 3648,
-      "stars_display": "3.6k",
-      "forks": 422,
-      "forks_display": "422",
+      "stars": 3668,
+      "stars_display": "3.7k",
+      "forks": 425,
+      "forks_display": "425",
       "language": "Python",
       "topics": [
         "ai",
@@ -127,33 +127,17 @@
       "updated_at": "2026-12-09T17:09:14Z"
     },
     {
-      "full_name": "Immortal-Protocols/lastbook",
-      "name": "lastbook",
-      "owner": "Immortal-Protocols",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/223367958?v=4",
-      "description": "Offline knowledge AI, maps and videos for survival and rebuilding",
-      "url": "https://github.com/Immortal-Protocols/lastbook",
-      "preview_image": "https://opengraph.githubassets.com/a30dee072ac4b882aa650314832bef97fbd4b8dceebefb6136f2e9b8a06ff9a0/Immortal-Protocols/lastbook",
-      "stars": 3276,
-      "stars_display": "3.3k",
-      "forks": 419,
-      "forks_display": "419",
-      "language": "Python",
-      "topics": [],
-      "updated_at": "2026-12-07T11:05:14Z"
-    },
-    {
       "full_name": "qianyiai/KuroCat",
       "name": "KuroCat",
       "owner": "qianyiai",
       "owner_avatar": "https://avatars.githubusercontent.com/u/77205788?v=4",
-      "description": "KuroCat (\u552f\u4e00\u5b98\u7f51 kurocat.org) \u2014 Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative \u00b7 MCP \u00b7 Win/Mac/Linux/Android)",
+      "description": "KuroCat \u2014 Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)",
       "url": "https://github.com/qianyiai/KuroCat",
       "preview_image": "https://repository-images.githubusercontent.com/1466700014/cfce7876-d466-4cce-b898-4ad0210a51eb",
-      "stars": 3253,
+      "stars": 3283,
       "stars_display": "3.3k",
-      "forks": 415,
-      "forks_display": "415",
+      "forks": 416,
+      "forks_display": "416",
       "language": "TypeScript",
       "topics": [
         "3d",
@@ -162,29 +146,45 @@
         "bongo-cat",
         "bongocat"
       ],
-      "updated_at": "2026-12-10T13:34:59Z"
+      "updated_at": "2026-12-11T09:42:11Z"
     },
     {
-      "full_name": "sol1560/Captae",
-      "name": "Captae",
-      "owner": "sol1560",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/128750819?v=4",
-      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "url": "https://github.com/sol1560/Captae",
-      "preview_image": "https://opengraph.githubassets.com/516bcba70fa551c496854e54e5445921c978a1b6f00d87f6d139b2998769f33b/sol1560/Captae",
-      "stars": 2349,
-      "stars_display": "2.3k",
-      "forks": 287,
-      "forks_display": "287",
-      "language": "Rust",
+      "full_name": "Immortal-Protocols/lastbook",
+      "name": "lastbook",
+      "owner": "Immortal-Protocols",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/223367958?v=4",
+      "description": "Offline knowledge AI, maps and videos for survival and rebuilding",
+      "url": "https://github.com/Immortal-Protocols/lastbook",
+      "preview_image": "https://opengraph.githubassets.com/a30dee072ac4b882aa650314832bef97fbd4b8dceebefb6136f2e9b8a06ff9a0/Immortal-Protocols/lastbook",
+      "stars": 3281,
+      "stars_display": "3.3k",
+      "forks": 420,
+      "forks_display": "420",
+      "language": "Python",
+      "topics": [],
+      "updated_at": "2026-12-07T11:05:14Z"
+    },
+    {
+      "full_name": "51bodila/all-uncensored-ai",
+      "name": "all-uncensored-ai",
+      "owner": "51bodila",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/360441996?v=4",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "preview_image": "https://opengraph.githubassets.com/08b7fe315e23a963fe158ce3589477052b4099fa598795de591850eb452051ac/51bodila/all-uncensored-ai",
+      "stars": 3130,
+      "stars_display": "3.1k",
+      "forks": 313,
+      "forks_display": "313",
+      "language": "Python",
       "topics": [
-        "browser-extension",
-        "downloader",
-        "mcp",
-        "media-library",
-        "rust"
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai"
       ],
-      "updated_at": "2026-12-03T00:24:39Z"
+      "updated_at": "2026-12-10T23:26:39Z"
     },
     {
       "full_name": "clipy-recorder/clipy",
@@ -194,9 +194,9 @@
       "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
       "url": "https://github.com/clipy-recorder/clipy",
       "preview_image": "https://repository-images.githubusercontent.com/1467736489/b2536cf0-7a75-4f91-aeee-2135c3d4cf90",
-      "stars": 2301,
-      "stars_display": "2.3k",
-      "forks": 4397,
+      "stars": 2465,
+      "stars_display": "2.5k",
+      "forks": 4437,
       "forks_display": "4.4k",
       "language": "Rust",
       "topics": [
@@ -206,13 +206,13 @@
         "arec",
         "claude-code"
       ],
-      "updated_at": "2026-12-10T21:58:56Z"
+      "updated_at": "2026-12-10T23:04:33Z"
     }
   ],
   "query": "ai",
-  "search_query": "ai created:>2026-11-10",
+  "search_query": "ai created:>2026-11-11",
   "days": 30,
   "limit": 10,
-  "total_count": 750915,
-  "fetched_at": "2026-12-10T22:01:49.099557+00:00"
+  "total_count": 749146,
+  "fetched_at": "2026-12-11T11:40:57.725611+00:00"
 }

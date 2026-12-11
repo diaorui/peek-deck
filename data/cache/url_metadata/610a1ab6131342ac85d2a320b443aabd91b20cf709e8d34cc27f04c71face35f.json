@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-11T11:41:00.194101+00:00",
+  "data": {
+    "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+    "title": "How to Make Real Pixel Art Games with AI | Mopan",
+    "description": "Lots of people love pixel art games, but when they make one with AI tools, it never looks quite right. It looks a little sloppy, and that usually comes down to a few core ideas of pixel art itself. This guide is a complete introduction to them: the grid, color, light, depth, motion and more. What each one is, how the industry does it well, which open-source libraries to learn from, and how to talk to your agent to get it right.",
+    "image": "https://d2xgca3wj83hg6.cloudfront.net/storage/v1/object/public/user-assets/blog/f90c139076352246d70d5d21d7da9b717fe3718dcfd600fe43c00d088325b703.webp",
+    "favicon": "https://mopan.ai/apple-touch-icon.png",
+    "site_name": "Mopan",
+    "author": "Mopan",
+    "keywords": "Mopan blog, AI game creation, Mopan"
+  }
+}

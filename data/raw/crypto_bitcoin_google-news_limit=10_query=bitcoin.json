@@ -5,91 +5,11 @@
   "search_query": "bitcoin",
   "articles": [
     {
-      "headline": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UYUZCUmI2QXJmOS1DZnpyekNSNzA2ZG9penYwZ05nTmtROHJBbmZDcjZ4V0R0X25rdmEyOVZhM1BoblVMT3U4ZDJSQnVsQTNMMEJrVHFsTDYyYUZxeGFIcVBad0hscEHSAWxBVV95cUxQa2YzX2lOODhpMGR1YjhkaThUWkNvMERndkRFZThucEMtSkoyMVVkNHRiVGl4ajZYU3hBMnV1cmxxR0cyZTVhbXVnSl9wN1g2NmhQSWZTcW9RYlJkcnRKNVFYYlh4SXBpUGdZZmU?oc=5",
-      "pub_date": 1796834087.0,
-      "article_url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108268515-1771860022960-gettyimages-2260000027-raa-trumpmem260208_npy20.jpeg?v=1771860130&w=1920&h=1080",
-      "description": "Google researchers published a report that appears to have tempered concerns about Bitcoin's vulnerability to quantum computing."
-    },
-    {
-      "headline": "Google says 13 quantum computers could break a bitcoin key in 21 seconds \u2014 the trick is when those machines will exist",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRXNRTW9QN1JwdFdWcFR5N1Mzd1dPaG45SVhEb1huZ0s2ZzVYSWZOdEp4ZGIyWHFIOEhyMnBLdF9TXzkwTXhoay1YUHFLekowS0xyYW1OZG1kNUIzVlpZZkhpMWY0WFltM2xOZm80S2Jqb1NDemV2NGdSVk5RLXJXcnZzT1dZVkxkTElXck5YZDV2cG1nSlMxQXdMZTVDajB3TGhMaGtjSnRIRC1sVmMzcnNWLTZla01FQXhwSi03OWpEVWsyRmxCdDU0RzVDZzFvX1BZR2J4eFpVYWJlZGdPaHc0Z0gtSi1CWlFqSFpmQ3Ixc3M2SGRnZ2Y0SnQ1VnR5MjB2SWRvN18?oc=5",
-      "pub_date": 1796835544.0,
-      "article_url": "https://finance.yahoo.com/technology/article/google-says-13-quantum-computers-could-break-a-bitcoin-key-in-21-seconds--the-trick-is-when-those-machines-will-exist-165904910.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/abe3d5c84ca9f4c53370f6b171d6513a958514782c7f04204688e89b4829eeb0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F692bf675-d79f-4067-8bf5-6ec8ad2f4e67",
-      "description": "If you own bitcoin, here's how far away the quantum threat really is."
-    },
-    {
-      "headline": "Quantum Computing Study Cuts Bitcoin Key-Recovery Estimate to 21 Seconds",
-      "source": "The Quantum Insider",
-      "source_url": "https://thequantuminsider.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT1RTNGhETUplTVBOc0pJUHAwYTZwUnR1TG5FWWdEZWx6NXhhQzF1VGxRZ2xUbC1lel9Cb2lqUy1HREJCRTl3RzBLdTJTbWkzS1J6c2twd29ENExBdVZpcWw2WWdQYW9YT1lyMTJRNDNkY1dYSDhFQzVnYUxmbWhsbG1qNUJWeVViSHhNLVdieEZkcFBjQ3VCWndsdnZnMlBOR05lQ1JyejR4WlNsbjZTalRieXc?oc=5",
-      "pub_date": 1796825932.0,
-      "article_url": "https://thequantuminsider.com/2026/12/09/quantum-computing-study-cuts-bitcoin-key-recovery-estimate-to-21-seconds/",
-      "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/trligkpo7jy.jpg",
-      "description": "Researchers estimate that a fleet of future quantum computers could recover a Bitcoin private key in about 21 seconds."
-    },
-    {
-      "headline": "Texas has lost half of its $10 million investment in Bitcoin",
-      "source": "The Texas Tribune",
-      "source_url": "https://www.texastribune.org",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWi1VNXhySlJVaWZUanJfQ3RxcGI2WVJTZlhOdTItWElqU2h4SDVTT3FObENOWGJxcE9IOUdZdkNBYkkybXNKRjcyQi1YVlU0OElwTWk1clpaWWc3V0xyME9nX1VNSmpLazJaZWpXcDQ3TlB0SnhwS0tkVEtpX0U0ekxuN0Y4eml5UXc0cXRaYmcyVXVZYmg5aThxR2c?oc=5",
-      "pub_date": 1796814000.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Nestl\u00e9 confirms data breach as hackers demand $80 million in bitcoin, monero",
-      "source": "The Block",
-      "source_url": "https://www.theblock.co",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTFJ1Mi1JdUdtVGY5YjJHRkNvb1REM0E5a3AwS0ZlZE5uSWpsZEhRNG95QnBrWF9SY1ozSGZYWGJEdDFwUlFHdzQ2Wl9uN1h2bEJ2RzNZQ2pMZElyUXEyUTNZUFNjOFFaQnFWYlRLeUdxYkJ0TVpEVmNqUmw0bjhxOHZ5M3k5djRmeFdKVTcwb0c3b0k5MUt4R1JNb1pFX19wQlB3RURDRTJWdWI0UktPdUpUa2t3akJ3dUd5NDhhT2ZMdw?oc=5",
-      "pub_date": 1796935200.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Fed Raises Rates Despite Trump's Demands, Sending Bitcoin and Gold Lower",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORE55TVRYWWEtZ0FPWUx5RDR1NzY1SWtqU3VHSnJIeUQxRGlBbk9IWmxfMy04Y21IaUE1bG9YNHNNYU9MYklUY2s0R1NCcFFGamFpdkMwSjlUYnFmWDhhMjQ2WXc3eU5tVEN2QW9KWnpnTVpHbTZ3UkRzdXAtcmRuT25STjY1Ql9uQ3ExX0twUQ?oc=5",
-      "pub_date": 1796843000.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Live updates: Bitcoin adds to losses as U.S. stocks plunge nearly 3%",
+      "headline": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
       "source": "CoinDesk",
       "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdEFvbkh4T1dQNF9wVTZKZUN0Wk5OakJmRUtzN19VTEZ3Ri1jNFRkVEQ2OXE4ZmZWQmtYYzhEVEVvSHRWTVpWeHRzcXBsNFU2RHF0UkQwT0kwZ1FCMDhheDc5VzhsdHdPSkNWSjdqQk82aG9SSGt3ZVVseFJCSkVJYjZQb25LbGlHdHdZMkNBam9CS1VvWlRUa1lEOGhTSnNpR2gtRkl6TncxN1g5UDNhdFRoR3Zqa1BsVHFxVmxUTnE2dDBuWHc?oc=5",
-      "pub_date": 1796936300.0,
-      "article_url": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Bitcoin Drops Under $50,000 Again After Fed Hike and Nscale Data Center Pause",
-      "source": "unchainedcrypto.com",
-      "source_url": "https://unchainedcrypto.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa2VaNmQycXlYRThTeE8tSHJHN3hxcE4yTkNFM2JJUmxPdXVTVEFseFlBWkRNRlMwMnRheU5heXFjOWxVTmtMalk5NVV6ZkVYMFdBclNTV3FfZ01nXzFwdm41VGFSRm9EamdGM0hlc1VIVHFMOV9NQU1wZ3R3ak9jS3RzeFR3NExUdGRybG5uVFNDcVlEdGhvRzJDaUdIMm1ZNV9makVKdw?oc=5",
-      "pub_date": 1796896800.0,
-      "article_url": "https://unchainedcrypto.com/bitcoin-drops-under-50000-again-after-fed-hike-and-nscale-data-center-pause/",
-      "image": "https://unchainedcrypto.com/wp-content/uploads/2026/12/2026-12-10-bitcoin-below-50k-nscale-fed-cpi.webp",
-      "description": "The pullback came as Nscale paused work at its Monarch Compute Campus, citing financing and \"current market conditions,\" with U.S. inflation data due at 8:30 a.m. ET."
-    },
-    {
-      "headline": "JPMorgan Leaves Bitcoin Out of Its 2027 Outlook, Weeks After Tipping It to Beat Gold",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaVJhbFBqZ2FkOWNMdlEzQU1sSlZvQ0ZhMDBYY1I5NHRLY01mWGxxcmpLZ19RSXJ6XzlNUDdJejJkSzNnalc1ZHBuNGtiaC15NzZ0SFF2NnZBc0x5NmJXdUd0ejRuMWNKM1k2alRSU29HUDZZdW9fdHlERm9ZUlM1RlpubVRiTVQ0ZkZPanZORm05aGRRWENveDlGNWlhUlUtUDJR?oc=5",
-      "pub_date": 1796932800.0,
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS05Ea2liZzZJUmljdHVWV3p1d2lmVXdONk4yQy1hU2FLaFZscHpGc2dfV2R2M2tuTm1pZUtzMjVTOHljT0M4ZHRfMm1VVVNuUkJyaU1ONVlxRll5d2R2c1pJZ2RvRWZLenZSYy1BSC1MSzIxdl9jZ0Z3ZHY4Nm95amJkWDZudXByNllwNVRlVjVHaU1xLU5rRlVWckxHaFJOSUZGcno2Nm9icXdnWWRVUFVUdWxKbmZ6SWZ6WlRIRk5obEFqYlk2QWRJdw?oc=5",
+      "pub_date": 1796965726.0,
       "article_url": null,
       "image": null,
       "description": null
@@ -103,8 +23,88 @@
       "article_url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Bitcoin Fell Below $50,000 for the First Time Since 2024. Here's What History Says Happens Next.",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcDBnb1dCajRRUzExaDhJMW9UaUJISXRiblhXbV9zQmhlX2oyeHNkckEzY2g5UTJycjBfQUwzM1BmMVVnVTdicTV0WkVqUjNyNXVZYUR5WVc4OWlfWk9aNHhqNkZYcG9oWlpzQ3F3T04takhuaFd4T1lTQnVGWnMteXJxQmczd0VqNkltWFBVOXBtM3NKdF93VE90QnNmWTFCZ01HQlhvaWRVOEZacU1jVU5JMk81U0xkVTB2YWtIQzU3SFpWZnUzaXVQY0tPNkoxaThMZEtB?oc=5",
+      "pub_date": 1796982361.0,
+      "article_url": "https://www.fool.com/investing/2026/12/11/bitcoin-fell-below-usd50-000-for-the-first-time-since-2024-here-s-what-history-says-happens-next/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fef6ebf412f3dcc98462d681e3fd548f507cd6747-1301x867.jpg&w=1200&op=resize",
+      "description": "Bitcoin's previous crashes offer surprisingly different lessons depending on when investors bought the cryptocurrency."
+    },
+    {
+      "headline": "Commentary: Bitcoin has often been declared dead. This time is it for real?",
+      "source": "Los Angeles Times",
+      "source_url": "https://www.latimes.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUlVubFJkYi1QRTJseC1mYXgzWkpXYzRHbUFNZGRwZVZRLUJfLXJYM2htYjNxOXNzc1prMHhPRnZUM2wzbE1qRlRXelhuMURUMlRjaFh6VFBfZTVVbVlHYl9rUVpWdzlYekJ3UmV5Z0JKV20xcWRyc1F4RURSX3JPQ29YMWJfUGtGRDY1YzRwVW53QTk0SkY5MnJhcGtVdU9VLTlpY2JvOEp4QjBjTU9RVWRCU1ZRUQ?oc=5",
+      "pub_date": 1796986800.0,
+      "article_url": "https://www.latimes.com/business/story/2026-12-11/bitcoin-has-often-been-declared-dead-this-time-it-may-be-for-real",
+      "image": "https://ca-times.brightspotcdn.com/dims4/default/4284098/2147483647/strip/true/crop/5863x3078+0+619/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fa6%2F68%2Fa0e748c34a50bbe7708e0c59dfa5%2Fgettyimages-2229940407.jpg",
+      "description": "With accusations of corruption and criminality infecting the sector, a cryptocurrency winter is upon us. Will it last?"
+    },
+    {
+      "headline": "Live news: oil falls and tech futures edge higher after thursday\u2019s selloff",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbnFibm9LcXdYSmV5dTFud2Q0WUVNUzJwdW44TFRBSGNIZDlMZnpnSFo4dkozal9yVE9mSnkxakx0XzF3V0cwVlhDalhqNEJocEpFSnA3cTc2bzgzUDZzdWJqWWJjM1kzU0F5R2Nma0xUTXdtSS1Kc2szZjJNdkhDcDhINVVuLTc1N0l4M2tLdWVENlNsMm5xMmhEOGJ3Q3RHdTB3?oc=5",
+      "pub_date": 1796984939.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeGRtSUJ2YW0xZEpGZVV2aGxlUl9Vb040S2dKNHhVbjZGWTRZeDFUbmNiQjg1djl5UzhEdERNZHA5RjF3d2UtOW1FaGZ5RDcyRk5kVjdreDhzYS1mUC1UVjBMdi1peTkyR0N4MGNlYjNOa2xNRThma2QyZDljSndPUtIBhgFBVV95cUxNeEE4VkVsVnlrVUc1cXJOdVhDdWk4SDFiSXJ4b0kwTTBsMlh5X0s2Mzg1S2tlNmtWY2Y5N3c2NlZwOVBvN1QxT1c0Z0V2cmpRa3c0MDF1SXdJRWdhMkpLa2VlYm9MZkdSZldLSTczcUlYOFh5eUtuLVg5WU5MNGlCOGxRTERJdw?oc=5",
+      "pub_date": 1796904105.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+      "source": "Decrypt",
+      "source_url": "https://decrypt.co",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX29YemNXZEhpcjFPNFhPSlExN3dXNFhfNi1ydGNvRVNmd2xmVlBsaklKWFBrX25HTzZuS3VrWjBEVGxYTEZZMktJSXRYZ1kwTUEzWnJ0Q2M2bTcwLUI3SmFfdERINk5OOE1EcGVhNGhFVjl4dWgycVV0Mnd5UGFJZw?oc=5",
+      "pub_date": 1796931963.0,
+      "article_url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg",
+      "description": "Coinbase is moving customers\u2019 funds to single-use wallets, targeting January 19 for Bitcoin and the end of February for 85% of its assets."
+    },
+    {
+      "headline": "Coinbase Gives Itself 40 Days to Quantum-Proof Every Bitcoin It Holds Amid New Warning",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbkN1TjF6S2oxbnNHZkQxNTgtaUwtemRRUU9ubHlyN0pEN2lmYXNsSzZTMFFzVm12RUtTalZ4X0VXcVJaU3pQUzBWVF9xcXlwV0lkR1JfOFc5TkJDNVB1akd2UTZjT1hZS3htTU5TTDU1dDBxenc5a001bkNzQ3BTMGRjckJUT2VvSkNmX05pMGk5VktISnVicFdB?oc=5",
+      "pub_date": 1796917288.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-gives-itself-40-days-154128063.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/2755d5c83ab5dc7f218812e2ac4c76c4b9339b222333c27a8b1e8695f3867746/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2Fbdb82a8f00337b64e5c4d9fbf227649c.jpg",
+      "description": "Coinbase sets a January 19 deadline to quantum-proof customer Bitcoin as Matt Corallo warns delay risks mass theft."
+    },
+    {
+      "headline": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ192aEE3RmFmSkFkLXF6Wnp5bUdIbjhzYVZld3Z3WUVKME1aRV9yZG5mMDZPUWk1WDgxVV9aMEJfdjFYVUtoY0V0YmxfcC1FckxkdFNVSmE0OHdpaGhXd21WSkNHYXNMaW9rTDdYam9mVG5Cb2N4a2NyX1U1RzhLLVFHTjBNRXZfWXg0a2gtNUNFYkZSMUtKd3d5bllDQzVuRFE2bFZyU0h2dFRuNVkzZngwbmNaZy0yeVk1YUJDQkNJOU9SUkZrUHY3NGk?oc=5",
+      "pub_date": 1796938156.0,
+      "article_url": "https://www.tradingview.com/news/cointelegraph:f5bb7533c094b:0-coinbase-sets-january-deadline-for-bitcoin-quantum-security-upgrades/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "Coinbase plans to complete a security upgrade for all Bitcoin held in its cold storage by Jan. 19, 2027, to reduce exposure to potential quantum attacks and other cryptographic threats.In a Thursday blog post, the crypto exchange outlined its security upgrade roadmap, a week after CEO Brian Armstro\u2026"
+    },
+    {
+      "headline": "Why AI Might Break Bitcoin Forever",
+      "source": "Business Insider",
+      "source_url": "https://www.businessinsider.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVEJ5ZjcxV3pEcHdtVEk0S09hTGp6dFVNbHFXcndMY3RuYnNpeTdEel9KTmg0WjQ5cVBmM2NmcFhyRFRDSkNveXRFWGY4RTItMTd3R1Ffbk9jUG9sZk1KNmYxQi1IV2ROcjd2TzB0M3BKWDBmNEk1M25sNWluYVliLWhFUTVoelg2a3JPc1pmdw?oc=5",
+      "pub_date": 1796922694.0,
+      "article_url": null,
+      "image": null,
+      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-10T22:02:10.665012+00:00"
+  "fetched_at": "2026-12-11T11:41:16.416682+00:00"
 }
