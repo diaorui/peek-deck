@@ -12,11 +12,11 @@
       "hf_url": "https://huggingface.co/papers/2612.02442",
       "arxiv_url": "https://arxiv.org/abs/2612.02442",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02442.png",
-      "upvotes": 116,
+      "upvotes": 118,
       "num_comments": 7,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/microsoft/FreeHand",
-      "github_stars": 9486,
+      "github_stars": 10112,
       "project_page": "https://microsoft.github.io/FreeHand/"
     },
     {
@@ -31,11 +31,11 @@
       "hf_url": "https://huggingface.co/papers/2612.05429",
       "arxiv_url": "https://arxiv.org/abs/2612.05429",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05429.png",
-      "upvotes": 194,
+      "upvotes": 196,
       "num_comments": 3,
       "published_at": "2026-12-02T19:00:00.000Z",
       "github_repo": "https://github.com/shengshu-ai/Vidu-S3",
-      "github_stars": 1203,
+      "github_stars": 1275,
       "project_page": "https://github.com/shengshu-ai/Vidu-S3"
     },
     {
@@ -54,7 +54,7 @@
       "num_comments": 3,
       "published_at": "2026-12-06T19:00:00.000Z",
       "github_repo": "https://github.com/NVlabs/nanolize",
-      "github_stars": 840,
+      "github_stars": 916,
       "project_page": "https://nvlabs.github.io/nanolize/"
     },
     {
@@ -73,7 +73,7 @@
       "num_comments": 2,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/LumineResearch/Lumine2",
-      "github_stars": 1951,
+      "github_stars": 1970,
       "project_page": "https://www.lumine2-ai.org/"
     },
     {
@@ -92,7 +92,7 @@
       "num_comments": 5,
       "published_at": "2026-10-08T20:00:00.000Z",
       "github_repo": "https://github.com/google-research/harness2",
-      "github_stars": 27885,
+      "github_stars": 27960,
       "project_page": "https://harness2.github.io/"
     },
     {
@@ -111,7 +111,7 @@
       "num_comments": 6,
       "published_at": "2024-12-28T07:54:06.000Z",
       "github_repo": "https://github.com/tauricresearch/tradingagents",
-      "github_stars": 126020,
+      "github_stars": 126065,
       "project_page": null
     },
     {
@@ -130,27 +130,8 @@
       "num_comments": 10,
       "published_at": "2026-09-15T20:00:00.000Z",
       "github_repo": "https://github.com/Edge0-AI/edge0",
-      "github_stars": 11909,
+      "github_stars": 11923,
       "project_page": null
-    },
-    {
-      "id": "2612.13684",
-      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
-      "authors": "Jiaqi Li, Yutong Bian, Yanglin Zhang et al. (10 authors)",
-      "organization_name": "AmphionLive",
-      "organization_fullname": "AmphionLive",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6635a711a5243c9638f5e4df/uN7bWyo7te3iS3Kymb_gd.png",
-      "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call corrections. EmiliaDuplex provides 55.8k generated hours of multilingual two-channel dialogue. To our knowledge, it is the first public corpus for interaction models with asynchronous delegation. Our AmphionLive-1.0 suite (1.7B, 4B, and 9B) adapts public text LLMs via lightweight single-node LoRA training into a Thinker-Talker frontend that makes turn-taking and barge-in decisions every 80 ms, letting speaking, tool calling, and listening run concurrently in real time. Across Full-Duplex-Bench v1.0, v1.5, and v3, \u03c4-Voice, VoiceBench, and OpenAudioBench, AmphionLive-1.0-9B delivers low latency with natural turn-taking and leads evaluated open full-duplex models on tool use. We open-source the dataset, models, and the AmphionLive agent harness, which integrates directly into DeepSeek Harness, Pi, Claude Code, and Codex CLI. The release is at https://github.com/AmphionTeam/AmphionLive and the live demo page is at https://amphionlive.github.io",
-      "ai_summary": "AmphionLive is an open-source full-duplex voice agent that pairs a fast spoken frontend with an asynchronous LLM backend to enable real-time conversation, tool calls, and user interruptions, supported by a new multilingual dialogue corpus and a model suite.",
-      "hf_url": "https://huggingface.co/papers/2612.13684",
-      "arxiv_url": "https://arxiv.org/abs/2612.13684",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.13684.png",
-      "upvotes": 17,
-      "num_comments": 4,
-      "published_at": "2026-12-07T19:00:00.000Z",
-      "github_repo": "https://github.com/AmphionTeam/AmphionLive",
-      "github_stars": 202,
-      "project_page": "https://amphionlive.github.io/"
     },
     {
       "id": "2612.13700",
@@ -164,34 +145,53 @@
       "hf_url": "https://huggingface.co/papers/2612.13700",
       "arxiv_url": "https://arxiv.org/abs/2612.13700",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.13700.png",
-      "upvotes": 51,
+      "upvotes": 67,
       "num_comments": 2,
       "published_at": "2026-12-07T19:00:00.000Z",
       "github_repo": "https://github.com/TaobaoTmall-AlgorithmProducts/WearAct",
-      "github_stars": 180,
+      "github_stars": 255,
       "project_page": "https://taobaotmall-algorithmproducts.github.io/wearact/"
     },
     {
-      "id": "2612.15097",
-      "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
-      "authors": "Junjie Zhou, Ke Mei, Lei Li et al. (12 authors)",
-      "organization_name": "tencent",
-      "organization_fullname": "Tencent",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/5dd96eb166059660ed1ee413/Lp3m-XLpjQGwBItlvn69q.png",
-      "summary": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained through a three-stage pipeline combining large-scale omnimodal alignment and curated multi-teacher distillation with joint training that incorporates closed-set decision tasks into the same bi-encoder model. WeMM-Embedding-Omni achieves state-of-the-art performance across extensive public evaluations. Our 35B-A3B model reaches 65.4 on MMEB-v3, significantly surpassing all prior models, and even the 0.9B model exceeds most larger baselines. The family outperforms existing baselines by nearly 10 points on the MAEB audio and MVEB audio--visual video benchmarks, with joint audio--visual encoding consistently improving over visual-only representations. It also leads omnimodal models on MIEB-lite and MTEB retrieval, and shows solid generalization in our initial exploration of closed-set decision-making. On in-house tasks across real-world WeChat applications, the models deliver substantial gains over strong baselines. We release the model weights and code to facilitate future research.",
-      "ai_summary": "",
-      "hf_url": "https://huggingface.co/papers/2612.15097",
-      "arxiv_url": "https://arxiv.org/abs/2612.15097",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15097.png",
-      "upvotes": 51,
+      "id": "2612.13684",
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "authors": "Jiaqi Li, Yutong Bian, Yanglin Zhang et al. (10 authors)",
+      "organization_name": "AmphionLive",
+      "organization_fullname": "AmphionLive",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6635a711a5243c9638f5e4df/uN7bWyo7te3iS3Kymb_gd.png",
+      "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call corrections. EmiliaDuplex provides 55.8k generated hours of multilingual two-channel dialogue. To our knowledge, it is the first public corpus for interaction models with asynchronous delegation. Our AmphionLive-1.0 suite (1.7B, 4B, and 9B) adapts public text LLMs via lightweight single-node LoRA training into a Thinker-Talker frontend that makes turn-taking and barge-in decisions every 80 ms, letting speaking, tool calling, and listening run concurrently in real time. Across Full-Duplex-Bench v1.0, v1.5, and v3, \u03c4-Voice, VoiceBench, and OpenAudioBench, AmphionLive-1.0-9B delivers low latency with natural turn-taking and leads evaluated open full-duplex models on tool use. We open-source the dataset, models, and the AmphionLive agent harness, which integrates directly into DeepSeek Harness, Pi, Claude Code, and Codex CLI. The release is at https://github.com/AmphionTeam/AmphionLive and the live demo page is at https://amphionlive.github.io",
+      "ai_summary": "AmphionLive is an open-source full-duplex voice agent that pairs a fast spoken frontend with an asynchronous LLM backend to enable real-time conversation, tool calls, and user interruptions, supported by a new multilingual dialogue corpus and a model suite.",
+      "hf_url": "https://huggingface.co/papers/2612.13684",
+      "arxiv_url": "https://arxiv.org/abs/2612.13684",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.13684.png",
+      "upvotes": 18,
+      "num_comments": 4,
+      "published_at": "2026-12-07T19:00:00.000Z",
+      "github_repo": "https://github.com/AmphionTeam/AmphionLive",
+      "github_stars": 227,
+      "project_page": "https://amphionlive.github.io/"
+    },
+    {
+      "id": "2309.06180",
+      "title": "Efficient Memory Management for Large Language Model Serving with\n  PagedAttention",
+      "authors": "Woosuk Kwon, Zhuohan Li, Siyuan Zhuang et al. (9 authors)",
+      "organization_name": null,
+      "organization_fullname": null,
+      "organization_avatar": null,
+      "summary": "High throughput serving of large language models (LLMs) requires batching\nsufficiently many requests at a time. However, existing systems struggle\nbecause the key-value cache (KV cache) memory for each request is huge and\ngrows and shrinks dynamically. When managed inefficiently, this memory can be\nsignificantly wasted by fragmentation and redundant duplication, limiting the\nbatch size. To address this problem, we propose PagedAttention, an attention\nalgorithm inspired by the classical virtual memory and paging techniques in\noperating systems. On top of it, we build vLLM, an LLM serving system that\nachieves (1) near-zero waste in KV cache memory and (2) flexible sharing of KV\ncache within and across requests to further reduce memory usage. Our\nevaluations show that vLLM improves the throughput of popular LLMs by\n2-4times with the same level of latency compared to the state-of-the-art\nsystems, such as FasterTransformer and Orca. The improvement is more pronounced\nwith longer sequences, larger models, and more complex decoding algorithms.\nvLLM's source code is publicly available at\nhttps://github.com/vllm-project/vllm",
+      "ai_summary": "PagedAttention algorithm and vLLM system enhance the throughput of large language models by efficiently managing memory and reducing waste in the key-value cache.",
+      "hf_url": "https://huggingface.co/papers/2309.06180",
+      "arxiv_url": "https://arxiv.org/abs/2309.06180",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2309.06180.png",
+      "upvotes": 82,
       "num_comments": 1,
-      "published_at": "2026-12-08T19:00:00.000Z",
-      "github_repo": "https://github.com/Tencent/WeMM-Embedding",
-      "github_stars": 1909,
+      "published_at": "2023-09-12T08:50:04.000Z",
+      "github_repo": "https://github.com/vllm-project/vllm",
+      "github_stars": 86094,
       "project_page": null
     }
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-10T22:01:46.746423+00:00"
+  "fetched_at": "2026-12-11T11:40:55.886425+00:00"
 }

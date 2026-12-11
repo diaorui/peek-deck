@@ -5,34 +5,44 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
-      "source": "AP News",
-      "source_url": "https://apnews.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbU1uRFgtclhVam5GTUZqbXZFMWtNaWFBWVdLYm5FZ0RHcDdsczM3WERoeE5zcmVrbi14ckYzeGVYak9neWh6U29NLXItamExU2g3ZlM0RVRYN09XeUxkZGM1STktUEpWMk5tU0k1cDdpMG5jVENxTUpZRDhBS3FSck15NlVoRF94elBnNDFoUXdoMTlFUkprVFNBOWhZOUxWNmZSdV9HelVKZ3ZmR2I1Ug?oc=5",
-      "pub_date": 1796938380.0,
-      "article_url": null,
+      "headline": "Boris Cherny: Here\u2019s Where I Think A.I. Is Headed",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMGlROWRlNm96VlIyOXQ1YWlYNm9KRWI0VUJWbzdYbFZRZTR3Q2NvbHJ4UUMxdFVkeXJoTzhwLVU4aGh0c1FfNUxTTkpfZWVmc1R2dVpxcjZqaUsteHZQRm1tUnpUMkdJWVY5d3g0bjB5dERwY0lZdVFzVngzZVdjLS16dmtQWEVE?oc=5",
+      "pub_date": 1796828405.0,
+      "article_url": "https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.html",
       "image": null,
       "description": null
     },
     {
-      "headline": "Online unemployment systems are offline in many states after apparent AI-involved attacks",
-      "source": "CNN",
-      "source_url": "https://www.cnn.com",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZNWVpVWN0LWthWkZUWnJreDgwSlI2eW5RaVVGVmR1elNQSG52SXdRTFQ4ckFCNjE2cHZZYW5rSXZORzVlMGFQdVNPZHBpZWYyem16VWZNaVJpMm9CckFQaDVYbkExWEVYNHJuenp4dDAxTDdUQ200bw?oc=5",
-      "pub_date": 1796873580.0,
-      "article_url": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk",
-      "image": "https://media.cnn.com/api/v1/images/stellar/prod/ap26247533499377.jpg?c=16x9&q=w_800,c_fill",
-      "description": "Websites allowing people to access unemployment benefits have gone offline this week in several US states, and attacks using artificial intelligence are being blamed."
+      "headline": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
+      "pub_date": 1796984764.0,
+      "article_url": "https://www.reuters.com/legal/legalindustry/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-2026-12-11/",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "Suspected AI cyberattacks hit multiple state unemployment websites",
-      "source": "CBS News",
-      "source_url": "https://www.cbsnews.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcjJYZmRNc3lmVk5SWjFMZmJGWnB0SDFmc2R6Z3BlcHM4NTBINTY0UllsajFUd0lQQ01BMUFYS1k5b2JtZ2E3YTdPSXpGOUJlbGFoYkNqTjhoYWN1T0FJNGs3NUp2cmI0T21HSFJFU1l6TFI5bm1VZV9JUE5hb1h1OXR0WE4?oc=5",
-      "pub_date": 1796881980.0,
-      "article_url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/10/b0f7ef6b-8307-4338-a449-c805eab9967a/thumbnail/1200x630/5a9e719a6b5c9f0eed56c289b95f70dd/maryland-unemployment-cyberattack.png",
-      "description": "Maryland officials say a cybersecurity incident that hit the state's unemployment insurance system is widespread, affecting \"multiple states across the country.\""
+      "headline": "Anthropic Set for Wall Street\u2019s Verdict as Post-IPO Doubts Fade",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSURzZG1iUFp1SjdrMWVpaDg5WUJ6bEptSjVZZFItcm5fTWozWFA1ZG05aDVCOTh0RE9oQVdWR0Z2Rk1JVDlvcDdCOG5vck5ZcGYyQkJUZm1KV013aVBBRzRxbHJ2Mm0zQmpmM3hXNUg5UVVIZWdrZElRZjR4VE9Oa0tLa2Q3MDNuMW9haV9Calp3RnZCamJKel9FTkZiREZJS2VjdmM2a19QWDU5Ulc5NzdPei13V0d2YTVzOUNB?oc=5",
+      "pub_date": 1796987718.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-11/anthropic-ant-ipo-analyst-recommendations-due-as-ai-stock-fears-linger",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "State medical boards push for AI oversight",
+      "source": "Axios",
+      "source_url": "https://www.axios.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbG9KV3NPMW1xYnRfdjcxb1BrRUN3SF92cW5TQk5sY0xkQUJLYUhhRXNhbjBaaTZMZmdrbDBBSVlBR1VJQWtoWXl3WWo1cnhyZjdCUU5fbmdRMHhwZVlfV3Y1UGh6bzhXczZZd0lBRW1kT25kNkkxUnEzd0pjZjVBX293?oc=5",
+      "pub_date": 1796985124.0,
+      "article_url": "https://www.axios.com/2026/12/11/clinical-ai-state-guardrails-medical-boards",
+      "image": null,
+      "description": null
     },
     {
       "headline": "The AI 'hackpocalypse' is coming for you - here's how to get ready",
@@ -40,39 +50,19 @@
       "source_url": "https://www.bbc.com",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTmpfZjRLcWF5RHItTVhTWmtqTHFpeGhtbkFpRGt3bTFwbk5RTnl1VHBWTjJPeHVvdkpNY3A1WlQ4QUZ4RkUxUENIczJ0LTI4YWRCTnE0TXNXbDNRRkdVUlNVaVV4Q3BndXJxcXRrVDBjYUwxSzRSWVl6TGpiMUtlSFpIUkVnblczS09qX1ZZVk5zdEtWZzJoWTFOZ0xvdw?oc=5",
       "pub_date": 1796896800.0,
-      "article_url": "https://www.bbc.com/future/article/20261209-the-ai-hackpocalypse-is-coming-heres-how-to-get-ready",
-      "image": "https://ychef.files.bbci.co.uk/624x351/p0pscnl4.jpg",
-      "description": "Keep cash, ditch passwords, trash your old router: AI is cracking open online security systems and it is getting worse. I asked security veterans how you can stay safe."
-    },
-    {
-      "headline": "A.I. Photos Are Flooding Real Estate Listings. New York Has a Plan to Change That.",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMnVZRlFQWDgzQzNNdTgyRFdTcXltNlhkOENIcGE1WXNfWVM3NXFWYzRWZmVMcHlMYXZUUUNPcEJhMnFqaDRYdHdKTGdFcmtPQUs2LXpUVExkTktPNWE4WS1UcjRHRzRfNEo2LUJzVEg0cGIxVUNXUm1aRlNGOUZWMGprQmg0RUtCRElLU2lfUFBlNmdHZWpvc180aEE1ejdjeThSbXY4aTJuRXI1WUtmcGhaZ0dfUDVKTTR2ZVQ2UU42anVQSG1jeg?oc=5",
-      "pub_date": 1796937153.0,
-      "article_url": "https://www.nytimes.com/2026/12/10/realestate/ai-photos-are-flooding-real-estate-listings-new-york-has-a-plan-to-change-that.html",
+      "article_url": null,
       "image": null,
       "description": null
     },
     {
-      "headline": "Google engineer resigns over \u2018reckless pace of AI development\u2019",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWVplNFFUUTF6YUt2UjVyLWJNS2h6WTE2UjNqaVlCaDNJZjJ6RjVVTmt1QUZVcTh0Znd0cnptbi1CQXQtMjVFOTVMZGRaNEJuS0o0V2FkVU5na2YxN0lnTjk4WWlBQk5HSkNGSDEyRHFjRGtYX2N4N044anVUOHg2QjYzaTh4bkxhM3h2ZFFNbl9yNGFuQXI5Z1BwNA?oc=5",
-      "pub_date": 1796937299.0,
-      "article_url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024",
-      "description": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\""
-    },
-    {
-      "headline": "Chinese hackers use AI to target 290 organizations in sweeping global campaign, CrowdStrike says",
-      "source": "NBC News",
-      "source_url": "https://www.nbcnews.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmlVakoybk9wdlU4bGZyWV9rZzRzRno1eDNJbmY1eFNaSVRleFlFbTB2YVFsMUI1SVRGbjFaMXBIbW42MENJNWNKM2xoc0ZTRzNic1VwbnNZcmt6UUFLN2hkVGthYkxhTUFIenUxYktjUUhaWjUwXzNIZlVMQ1BYaGJRTUtDaEtfaFZCXzFCSGtOR0pVLXFRaV9hcVhYTlZ2djJpRjBuR2xrOEJfWjlPUWljNEFodEh5bGc?oc=5",
-      "pub_date": 1796936400.0,
-      "article_url": "https://www.nbcnews.com/tech/security/chinese-hackers-use-ai-artex-290-organizations-sweeping-global-campai-rcna613896",
-      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261210-row-of-computers-stock-ch-1127-b32c07.jpg",
-      "description": "The group, which CrowdStrike calls Vapor Panda, uses a tool called Artex that has quickly spread among hackers."
+      "headline": "Tech leads fresh rout across Asian markets as AI fears grow",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcm5HQ0hpWVRUUmY2ZTVoTHVCd3VMZW5XRzN1RjlLTjNYZGxIU01CN3VoRklxN0N5QzNKYThNVm45eUVpc0JDbUkwZEtGVThUYXp1V3JIcmZIWERHOVh3UmNRUWQ2NVhtOGJmUnQwU2I5alhJMXZTUTJfM0hEWXJMUVZIcGlvTWR0NmhKZ0oyeWxMZ0FkYXJDZUJzeEp3U1MyWXc?oc=5",
+      "pub_date": 1796956800.0,
+      "article_url": "https://finance.yahoo.com/markets/world-indices/articles/tech-leads-fresh-rout-across-024052927.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/97f4575f66b1b7bac5323d2771bb1d7ce09d4c482a6bdf1f1ed39d9806d71ee0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fafp.com%2Ffec53017cdf10383fa2971401afdd486.jpg_up.jpg",
+      "description": "Technology led sharp losses across Asian markets on Friday as investors once again questioned the outlook for the AI buildout, while contemplating more US interest rate hikes in the new year.Investors were also contemplating the prospect of more rate hikes after key data showed consumer price inflation remained well above the Fed's two percent target."
     },
     {
       "headline": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
@@ -85,26 +75,36 @@
       "description": "CoreWeave and other neocloud stocks are falling. Options traders are piling in"
     },
     {
-      "headline": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ2U1cGpGel85clAzYjBmY3A3QkFOOEhVN0ZYdXhGOEtEZjFBUkpKUWtuc3JzX1R6TlhqVVVZeEU2Sm9UYy03aVQ0WE5uc2VUVUxsSUsxemRvV181ejFETTdJYVM2Yk9aTXBMVVdwYi13YVNpQnlXWEdMQjNHaDUzTTB6dlVmaGfSAYwBQVVfeXFMUHY1YllwUzlvaGJVZFNxeERFRzkzRDhGbUZqSHg2MmcwRUdKcG5OMjJ6TUp3bXQ5U0NESmVtYWFaZUR0MGxrdkdBQVlLMHRVU0E3bEZjWFFBS2E3T0lTUzl4dWlsV1ppZ0RqTmJOdVUwaHU3TF9kVmFfVXdTMmpVNE5kU0cyRm15bnJRZVA?oc=5",
-      "pub_date": 1796924613.0,
-      "article_url": null,
+      "headline": "Alarm Bells are Ringing in the AI Ecosystem",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOenZmRjRuMFg0eDMzaEJmaFYxVnJDX21USzhUc3JfQm1STzRNc3MwMFpySW81OXE0VExRTW4xUjBHbE5TNVJaSXhjQTUxRDR3QkRYLXh5OTl0MXRfUFB1RFJhTVZvSTZUd241Wk9WU1FhOGxzS3hkVEJ2ZGFJaVVZTFQ3NUNqVU02NFJVaVltNzU2dDJ0?oc=5",
+      "pub_date": 1796988826.0,
+      "article_url": "https://www.wsj.com/finance/investing/alarm-bells-are-ringing-in-the-ai-ecosystem-d1746ce1",
       "image": null,
       "description": null
     },
     {
-      "headline": "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries | CNN Business",
-      "source": "CNN",
-      "source_url": "https://www.cnn.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcElXeHpfX1ZLLTN5NWNMb2dDRUVsczRqaFBKQUtxQlVmSHk0OXk2VndQaXRxSjA2MHBzd2VEQ3hzTXJXSEZlT2wxVThPSl82QTNfNFNTb1lzUllhel8yZ1BKaGhET0ZFWHZFamNldS1lQkdHbmh5QmRVM2ZUOXdXT3lR?oc=5",
-      "pub_date": 1796924816.0,
-      "article_url": "https://www.cnn.com/2026/12/10/investing/wall-street-faces-rate-hike-reality",
-      "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2308505638.jpg?c=16x9&q=w_800,c_fill",
-      "description": "Wall Street\u2019s major indexes tumbled Thursday, with the Dow dropping by almost 1,600 points, after expectations for more interest rate hikes and concerns about the AI data center buildout unsettled investors."
+      "headline": "AI is about to bestow income inequality we\u2019ve never seen before",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQkxkVmFSU0VfamFtYnRBZjB6Vm9ncUJIamUyeHdMbDVTd1dLS21XOGtISjBrVUtoRUxxYU5qT3dUX1lrN2tqdXk3QVVrVnUzS2dlOUhjQ3BIUTFiTGVSY1JuV2RRTHVOcVFqRmRmeWdmTFo3bzBIbUdmTUs5SU5TS0V3Z0FNZw?oc=5",
+      "pub_date": 1796986860.0,
+      "article_url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+      "image": "https://i.guim.co.uk/img/media/5e56a06c8f69a24970ea798c875d539935199750/375_0_3750_3000/master/3750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c9e6c15897013073a608e0b8104d60cf",
+      "description": "It\u2019s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines"
+    },
+    {
+      "headline": "Opinion | China Might Get High on Its \u2018A.I. Sugar,\u2019 but the U.S. Can Still Win Out",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlREtOOWN5QnpwRk9wLVhNdmZkbm9PWTI1RjhmRXpmLUFScm9XMUtpWXVCU2RVNFJUMWFpcHFzeDNYQmZtSDFORUdmckJkM1F0T3ZTTjY1azRjalhEUVJaWEw5M3liRE9POWdFUnFfUmM3QWFZMUE?oc=5",
+      "pub_date": 1796983286.0,
+      "article_url": null,
+      "image": null,
+      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-10T22:02:13.947194+00:00"
+  "fetched_at": "2026-12-11T11:41:36.570365+00:00"
 }
