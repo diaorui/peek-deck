@@ -3,7 +3,7 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-10T22:02:21.388368+00:00'
+updated: '2026-12-11T11:41:38.601912+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
@@ -17,9 +17,9 @@ data_types:
 
 Robotics research and industry news
 
-**Summary (as of Dec 10, 2026 22:02 UTC):** Top headline: "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing" (WIRED).
+**Summary (as of Dec 11, 2026 11:41 UTC):** Top headline: "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing" (WIRED).
 
-**Last Updated:** December 10, 2026 at 22:02 UTC  
+**Last Updated:** December 11, 2026 at 11:41 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -38,7 +38,7 @@ Robotics research and industry news
 
 Hey everyone! I’ve been exploring robot learning, world models, and physical AI lately, and I’m looking to connect with people who share similar interests. I feel like there’s a lot of interesting stuff to build in this space right now, and I’d love to meet researchers, engineers, or anyone interested in exploring ideas and potentially building something together. If this sounds like you, feel free to comment or DM me. Would love to chat!
 
-25d ago
+26d ago
 
 ---
 
@@ -46,7 +46,7 @@ Hey everyone! I’ve been exploring robot learning, world models, and physical A
 
 We're now testing Asimov 1 outdoors, starting with the new walking gait. We're writing a paper on it and plan to open-source it.
 
-25d ago
+26d ago
 
 ---
 
@@ -70,7 +70,7 @@ Next robot will be a rover with the turret on top of it. Since it’s fixed the 
 
 Hello, I want to participate in th genius robotics olympiad. The allowed kits are REV, TETRIX, VEX-EXP, VEX-V5, VEX-Pro, goBilda, other comparable robotics kits, or student-developed robots using similar motor power and operating at 12 V or less. The issue is that I don't have access to any of those. The best motors and hubs I can use are mbot and Lego mindstorm, which are both pretty weak. Are there any cheap motors and a hub? They must be controlled remotely.
 
-25d ago
+26d ago
 
 ---
 
@@ -78,13 +78,13 @@ Hello, I want to participate in th genius robotics olympiad. The allowed kits ar
 
 Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie chassis and an accelerometer and gyroscope sensor,all of which wirelessly controlled Im trying to make the wires look better cuz rn its just wire hell... Im tryna use single core wire so any advice?
 
-25d ago
+26d ago
 
 ---
 
 **[VICON VERO 2.2 MOTION CAPTURE CAMERA SYSTEM FOR SALE](https://www.reddit.com/r/robotics/comments/1xwsrgh/vicon_vero_22_motion_capture_camera_system_for/)**
 
-25d ago
+26d ago
 
 ---
 
@@ -104,7 +104,7 @@ Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie ch
 
 Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom legs, hands or actuators, with a Mac mini M4 Pro strapped to its back running an open language model entirely offline. That seems backwards from how people usually talk about humanoid hardware, where the hard part is supposed to be the actuators and the dexterous hand, the stuff that takes years to engineer. Apple apparently skipped all of that and just bought the body. Same week, Unitree itself had a supplier deliver it a bolt-on "brain backpack" for extra compute, treating its own compute stack as a separate module you can plug onto the body after the fact. If the maker of the body thinks of the brain as removable, and an outside company can drop its own brain onto that body and get a 91 percent hit rate in unfamiliar rooms, the chassis starts to look like something you buy off a shelf rather than something you have to own end to end. Is there an engineering reason the body stays hard to copy even once this happens, or is the leg-and-hand work already commoditizing faster than the training-and-software side?
 
-26d ago
+27d ago
 
 ---
 
@@ -112,43 +112,61 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
-**[An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing](https://news.google.com/rss/articles/CBMiekFVX3lxTFB5LTBKTmdOVnNURjcyM1JYOVdCbnZNV2RuaUV4TEY1dHQzNUVEbUd6bGR5U0JvOUZvcVR5UTZrWVNKRkNZaW9PejJpRlp4TXBYeUt3MVZ4TnFjRVVGSkktOVhiSXVsbTU3cnlXeTZZT1pfa3RKRTBKSTdB?oc=5)**
+**[An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing](https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/)**
 
-WIRED • 14h ago
+Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.
 
----
-
-**[Anthropic revealed it's building robots in a job post — and yanked it after we asked about it](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR1RmSnFjTHNlWGEtNy1NSXZnLVNlbFVRdWVtczYyZkdMSjFUTkpsQUpBalBzRV9Mc1l2MnVoazN1WVl5S0FjcTc0QkY4NTBPZ2dHZDV5TU00UjhUWDFZc3NST2JKaEFRUUFPMnZVRnJETlNiSGJJZGQ3SGFVTFJMSnNvOWRxMnRUSFpKMksyVnpCOVk2MjhtU3BDcTlTMVFuRE5KaHFMYlY?oc=5)**
-
-Business Insider • 1d ago
+WIRED • 1d ago
 
 ---
 
-**[Black Forest Labs acquires mimic robotics](https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/)**
+**[Reflection Robotics’ new model aims to one-shot electronics manufacturing](https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/)**
 
-mimic robotics will be joining Black Forest Labs and operate as Black Forest Labs Robotics, the company's dedicated robotics division.
+It's been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by
 
-The Robot Report • 7m ago
+TechCrunch • 1d ago
 
 ---
 
 **[Humanoid robot soldier wows China air show, but combat use may be years away](https://www.reuters.com/world/china/humanoid-robot-soldier-wows-china-air-show-combat-use-may-be-years-away-2026-12-10/)**
 
-Reuters • 11h ago
+Reuters • 6h ago
 
 ---
 
-**[Robotic Arm Embodiment to Restore Physical Autonomy](https://neuralink.com/updates/robotic-arm-embodiment/)**
+**[Robot ‘Children’ Are Becoming Real Family in Aging Japan](https://www.bloomberg.com/news/features/2026-12-11/japan-s-elderly-are-turning-to-robot-companions-for-love-and-comfort)**
 
-Our journey towards making robotic arm control feel as natural as moving your own arm.
-
-Neuralink • 1d ago
+Bloomberg.com • 10h ago
 
 ---
 
-**[If Humanoid Robots Ever Become a Thing, This Company Will Be One of the Main Suppliers](https://www.barrons.com/articles/buy-novanta-stock-robotics-supplier-0581adac)**
+**[US lawmakers, experts warn China holds lead in ‘physical AI’ robotics arms race](https://www.scmp.com/news/china/diplomacy/article/3377499/us-lawmakers-experts-warn-china-holds-lead-physical-ai-robotics-arms-race)**
 
-Barron's • 1d ago
+South China Morning Post • 1d ago
+
+---
+
+**[Innovating the delivery experience with new, collaborative technology](https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation)**
+
+Small-scale test in Austin will explore how robots can support safety and the delivery experience.
+
+About Amazon • 3d ago
+
+---
+
+**[Amazon’s delivery robots start rolling around Austin](https://www.nbcnews.com/tech/tech-news/amazons-delivery-robots-start-rolling-austin-rcna613670)**
+
+The e-commerce giant is experimenting with four-legged robots developed by Rivr, a European company it acquired earlier this year.
+
+NBC News • 1d ago
+
+---
+
+**[Amazon rolls out delivery robots again for deliveries to Texas customers](https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/)**
+
+Amazon’s new delivery robots are part of a broader push into robotics, drones.
+
+Ars Technica • 2d ago
 
 ---
 
@@ -158,21 +176,11 @@ Forbes • 2d ago
 
 ---
 
-**[Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027](https://news.google.com/rss/articles/CBMiygFBVV95cUxQbXBrVGFfTmRTOWJsWFJtX1ZsQlF6WTFiVGhZVVQzZ1lnSzNIUEJucjk2Zm1wZkJDeXFXTi1kUE5KU2tGbTRhTWp5S3NESDlnelltZmNWeEU2UTA4clVLUVBXeTM3bkNhbTNLYVh2ZVpWZzRyVmNPTTRHdmFMQnBXUHBhbTZYWVN2OFpTMmF3b3BpVndwZ2Z6RGtPelMxUGNUZEMtLTBVTHgtWUwxVWozb1M4NU9odW9mY0k4SlJDQ0NJMnRUTGFBaW9n?oc=5)**
+**[Robotic Arm Embodiment to Restore Physical Autonomy](https://neuralink.com/updates/robotic-arm-embodiment/)**
 
-Bloomberg • 2d ago
+Our journey towards making robotic arm control feel as natural as moving your own arm.
 
----
-
-**[Cartwheel Announces Integration with Serve Robotics](https://news.google.com/rss/articles/CBMirwFBVV95cUxNSXpSVUlQWFZkR2RmVXM0V0ljU1lyd3dpeHZtdXJMdFZ1dHBoYklBUDF0SGx5dzdESlYtT0lPdVJ2cHB6VzBZRl94dlNXWVBuenpCUkFJMjlnTW1uQWp1UzhGTVh6UGVRbVAxdS1WXzJNRnhPT1JMdkdjb2tIYkg2b19qV2pDZzRSVktXZG44RFYzYWs4a2tDd0QwcXZ5X1hoTGlGOGM3ZHlwcFpoT0Nz?oc=5)**
-
-Yahoo Finance • 1d ago
-
----
-
-**[Q&A: Robotics—after a decade of action, looking ahead to interaction](https://news.google.com/rss/articles/CBMihAFBVV95cUxOdENlTV9aelo3NndtT1p6UDlTQUFLd3ZhMjhIMUZmaTJhay1QMjFZRG9md0VZVVd4QmlWT05DUHpyXzBjUEM3TXhwLURJaWdBcndVenc2cXdQcExsM013U284VVRsLUhHbXBlaERTX19zclRzSndjMkJDZVZpdFMxUGFWUXg?oc=5)**
-
-Tech Xplore • 1h ago
+Neuralink • 2d ago
 
 ---
 
@@ -180,61 +188,21 @@ Tech Xplore • 1h ago
 
 ## YouTube Videos: "robotics"
 
-**[I Raced The World&#39;s Fastest Robot..](https://www.youtube.com/watch?v=K1U1ATUIqtA)**
-
-I Raced The World's Fastest Robot.. JOIN!
-
-📺 Live Speedy
-
-👁️ 229K • 👍 3K • 💬 345 • ⏱️ 14:42 • 11h ago
-
----
-
-**[The Big Lie About Tesla&#39;s Optimus Robots](https://www.youtube.com/watch?v=fsbjfqxGvS0)**
-
-Matic, the AI Vacuum that actually survived our house: https://maticrobots.com/product?utm_term=FRIEND-FARZADMESBAHI Get ...
-
-📺 Farzad
-
-👁️ 141K • 👍 2K • 💬 173 • ⏱️ 20:10 • 6d ago
-
----
-
-**[iShowSpeed Controls A ROBOT With His Own Movements In China 🤯 (Real Steel)](https://www.youtube.com/watch?v=5J95nfihM08)**
+**[iShowSpeed KICKS A ROBOT Until It BREAKS In China 😭💀](https://www.youtube.com/watch?v=g4Pz0lcFhqI)**
 
 IM LIVE EVERY DAY- https://www.youtube.com/channel/UCWsD... Check Out My Second Channel!
 
 📺 Speedy Boykins
 
-👁️ 20K • 👍 519 • 💬 64 • ⏱️ 2:00 • 5h ago
+👁️ 125K • 👍 1K • 💬 184 • ⏱️ 2:20 • 18h ago
 
 ---
 
-**[Robots are the new frontier of the AI revolution. This Is Why](https://www.youtube.com/watch?v=4neHPmU1Cdw)**
+**[The Wrong Robot Dog Got Caught!🐾🐶 #robot #robotics #robotdog #ruko #shorts  #gift](https://www.youtube.com/watch?v=8ZIiyT9173Y)**
 
-The androids are coming... and with their human form and AI brains, they're going to be a big part of our world – much sooner than ...
+📺 Smarttoy Ruko
 
-📺 Sky News
-
-👁️ 34K • 👍 143 • 💬 37 • ⏱️ 18:28 • 5d ago
-
----
-
-**[China announces new humanoid robot soldier as arms race with U.S. expands](https://www.youtube.com/watch?v=9GuQpwsdQU0)**
-
-Chinese state media released video of a new humanoid robot soldier ahead of its annual international aviation and aerospace ...
-
-📺 NBC News
-
-👁️ 2.3M • 👍 8K • 💬 4K • ⏱️ 3:25 • 5d ago
-
----
-
-**[SPEED Tries To KICK a ROBOT That Instantly Gets Back Up😭 #ishowspeed #shenzhen #robot #china](https://www.youtube.com/watch?v=DtZOCbbJick)**
-
-📺 Cup Of Trending 
-
-👁️ 1.8M • 👍 43K • 💬 2K • ⏱️ 0:49 • 13h ago
+👁️ 4K • 👍 27 • ⏱️ 0:18 • 1h ago
 
 ---
 
@@ -244,27 +212,27 @@ AI robots are advancing faster than expected, and the latest humanoid robot deve
 
 📺 NextGen Humanoids
 
-👁️ 12K • 👍 68 • 💬 6 • ⏱️ 11:36 • 3d ago
+👁️ 12K • 👍 69 • 💬 6 • ⏱️ 11:36 • 4d ago
 
 ---
 
-**[New Tesla Bot Gen 3 Massive Update | It&#39;s Eye-Opening!](https://www.youtube.com/watch?v=MD5MmIvksFE)**
+**[iShowSpeed Controls A ROBOT With His Own Movements In China 🤯 (Real Steel)](https://www.youtube.com/watch?v=5J95nfihM08)**
 
-New Tesla Bot Gen 3 Massive Update | It's Eye-Opening! Tesla Bot Gen 3 is coming with massive upgrades that could bring Elon ...
+IM LIVE EVERY DAY- https://www.youtube.com/channel/UCWsD... Check Out My Second Channel!
 
-📺 TESLA CAR WORLD
+📺 Speedy Boykins
 
-👁️ 324K • 👍 2K • 💬 307 • ⏱️ 13:31 • 6d ago
+👁️ 227K • 👍 2K • 💬 395 • ⏱️ 2:00 • 18h ago
 
 ---
 
-**[Tesla Optimus Robot Production Update at 2026 Shareholder Meeting](https://www.youtube.com/watch?v=rrkvaBC-JtM)**
+**[Robots are the new frontier of the AI revolution. This Is Why](https://www.youtube.com/watch?v=4neHPmU1Cdw)**
 
-Elon Musk has revealed major Tesla Optimus robot production updates at the 2026 Annual Shareholder Meeting. Tesla is ...
+The androids are coming... and with their human form and AI brains, they're going to be a big part of our world – much sooner than ...
 
-📺 DPCcars
+📺 Sky News
 
-👁️ 124K • 👍 406 • 💬 84 • ⏱️ 3:43 • 6d ago
+👁️ 34K • 👍 146 • 💬 37 • ⏱️ 18:28 • 6d ago
 
 ---
 
@@ -274,7 +242,47 @@ Tesla Optimus, Figure 03, and Boston Dynamics Atlas are competing to become the 
 
 📺 COOPEREXPLAINS
 
-👁️ 446K • 👍 9K • 💬 1K • ⏱️ 3:00 • 4d ago
+👁️ 460K • 👍 9K • 💬 1K • ⏱️ 3:00 • 4d ago
+
+---
+
+**[The Big Lie About Tesla&#39;s Optimus Robots](https://www.youtube.com/watch?v=fsbjfqxGvS0)**
+
+Matic, the AI Vacuum that actually survived our house: https://maticrobots.com/product?utm_term=FRIEND-FARZADMESBAHI Get ...
+
+📺 Farzad
+
+👁️ 143K • 👍 2K • 💬 174 • ⏱️ 20:10 • 6d ago
+
+---
+
+**[China announces new humanoid robot soldier as arms race with U.S. expands](https://www.youtube.com/watch?v=9GuQpwsdQU0)**
+
+Chinese state media released video of a new humanoid robot soldier ahead of its annual international aviation and aerospace ...
+
+📺 NBC News
+
+👁️ 2.3M • 👍 8K • 💬 4K • ⏱️ 3:25 • 6d ago
+
+---
+
+**[3D Printed Rotating Robot Base with MG996R Servo 🤖 #Shorts #diyelectronics #arduino #nikolatech](https://www.youtube.com/watch?v=NSxk8O-k8Vo)**
+
+3D printed a rotating base for my robot project. An MG996R metal-gear servo sits inside the white housing and turns the blue top ...
+
+📺 Nikola Tech
+
+👁️ 6K • 👍 98 • ⏱️ 0:19 • 4h ago
+
+---
+
+**[I Raced The World&#39;s Fastest Robot..](https://www.youtube.com/watch?v=K1U1ATUIqtA)**
+
+I Raced The World's Fastest Robot.. JOIN!
+
+📺 Live Speedy
+
+👁️ 403K • 👍 5K • 💬 455 • ⏱️ 14:42 • 1d ago
 
 ---
 
