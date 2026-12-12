@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-12T05:16:27.977238+00:00",
+  "data": {
+    "url": "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+    "title": "Ledger Confirms Taproot Flaw, Tells Users To Move Funds",
+    "description": "Ledger confirmed Friday that older versions of its Bitcoin app can put Taproot keys at risk, and said about 1 BTC has been identified in transactions \u201cconsistent with potential exploitation.\u201d",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Ledger-Confirms-Flaw-in-Older-Bitcoin-App-Can-Expose-Taproot-Keys-Galaxy-Says-1211-BTC-At-Risk.jpg",
+    "favicon": "https://cdn-ileamcn.nitrocdn.com/BngESKHdyFjXuZbvyAhEMmtQtwLKSKkU/assets/images/optimized/rev-846bf38/bitcoinmagazine.com/wp-content/uploads/2024/09/cropped-Bitcoin-Magazine-glyph-black-01-180x180.png",
+    "site_name": "Bitcoin Magazine",
+    "author": "Micah Zimmerman",
+    "keywords": null
+  }
+}
