@@ -5,16 +5,6 @@
   "search_query": "bitcoin",
   "articles": [
     {
-      "headline": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS05Ea2liZzZJUmljdHVWV3p1d2lmVXdONk4yQy1hU2FLaFZscHpGc2dfV2R2M2tuTm1pZUtzMjVTOHljT0M4ZHRfMm1VVVNuUkJyaU1ONVlxRll5d2R2c1pJZ2RvRWZLenZSYy1BSC1MSzIxdl9jZ0Z3ZHY4Nm95amJkWDZudXByNllwNVRlVjVHaU1xLU5rRlVWckxHaFJOSUZGcno2Nm9icXdnWWRVUFVUdWxKbmZ6SWZ6WlRIRk5obEFqYlk2QWRJdw?oc=5",
-      "pub_date": 1796965726.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
       "headline": "Is Bitcoin dead, for real this time?",
       "source": "The Economist",
       "source_url": "https://www.economist.com",
@@ -25,34 +15,84 @@
       "description": null
     },
     {
-      "headline": "Bitcoin Fell Below $50,000 for the First Time Since 2024. Here's What History Says Happens Next.",
-      "source": "The Motley Fool",
-      "source_url": "https://www.fool.com",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcDBnb1dCajRRUzExaDhJMW9UaUJISXRiblhXbV9zQmhlX2oyeHNkckEzY2g5UTJycjBfQUwzM1BmMVVnVTdicTV0WkVqUjNyNXVZYUR5WVc4OWlfWk9aNHhqNkZYcG9oWlpzQ3F3T04takhuaFd4T1lTQnVGWnMteXJxQmczd0VqNkltWFBVOXBtM3NKdF93VE90QnNmWTFCZ01HQlhvaWRVOEZacU1jVU5JMk81U0xkVTB2YWtIQzU3SFpWZnUzaXVQY0tPNkoxaThMZEtB?oc=5",
-      "pub_date": 1796982361.0,
-      "article_url": "https://www.fool.com/investing/2026/12/11/bitcoin-fell-below-usd50-000-for-the-first-time-since-2024-here-s-what-history-says-happens-next/",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fef6ebf412f3dcc98462d681e3fd548f507cd6747-1301x867.jpg&w=1200&op=resize",
-      "description": "Bitcoin's previous crashes offer surprisingly different lessons depending on when investors bought the cryptocurrency."
+      "headline": "Ledger Confirms Taproot Flaw, Tells Users To Move Funds",
+      "source": "Bitcoin Magazine",
+      "source_url": "https://bitcoinmagazine.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WcFNqczhQNmdZbGdYbnhpM3RVcXI4YmJ4T0I1RFRIVTFJWW9RTDNxQzkyUkhMby1mQXVkYWlPUEFWWmExUnhXeDc0d1JuZ0ZFZmdBa0hMUDE0NFdVVnN5a0ttNEp6N3RkNEZBaE1xMFJVNy1aMVdIbER3?oc=5",
+      "pub_date": 1796999405.0,
+      "article_url": "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Ledger-Confirms-Flaw-in-Older-Bitcoin-App-Can-Expose-Taproot-Keys-Galaxy-Says-1211-BTC-At-Risk.jpg",
+      "description": "Ledger confirmed Friday that older versions of its Bitcoin app can put Taproot keys at risk, and said about 1 BTC has been identified in transactions \u201cconsistent with potential exploitation.\u201d"
     },
     {
-      "headline": "Commentary: Bitcoin has often been declared dead. This time is it for real?",
-      "source": "Los Angeles Times",
-      "source_url": "https://www.latimes.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUlVubFJkYi1QRTJseC1mYXgzWkpXYzRHbUFNZGRwZVZRLUJfLXJYM2htYjNxOXNzc1prMHhPRnZUM2wzbE1qRlRXelhuMURUMlRjaFh6VFBfZTVVbVlHYl9rUVpWdzlYekJ3UmV5Z0JKV20xcWRyc1F4RURSX3JPQ29YMWJfUGtGRDY1YzRwVW53QTk0SkY5MnJhcGtVdU9VLTlpY2JvOEp4QjBjTU9RVWRCU1ZRUQ?oc=5",
-      "pub_date": 1796986800.0,
-      "article_url": "https://www.latimes.com/business/story/2026-12-11/bitcoin-has-often-been-declared-dead-this-time-it-may-be-for-real",
-      "image": "https://ca-times.brightspotcdn.com/dims4/default/4284098/2147483647/strip/true/crop/5863x3078+0+619/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fa6%2F68%2Fa0e748c34a50bbe7708e0c59dfa5%2Fgettyimages-2229940407.jpg",
-      "description": "With accusations of corruption and criminality infecting the sector, a cryptocurrency winter is upon us. Will it last?"
-    },
-    {
-      "headline": "Live news: oil falls and tech futures edge higher after thursday\u2019s selloff",
+      "headline": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
       "source": "CoinDesk",
       "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbnFibm9LcXdYSmV5dTFud2Q0WUVNUzJwdW44TFRBSGNIZDlMZnpnSFo4dkozal9yVE9mSnkxakx0XzF3V0cwVlhDalhqNEJocEpFSnA3cTc2bzgzUDZzdWJqWWJjM1kzU0F5R2Nma0xUTXdtSS1Kc2szZjJNdkhDcDhINVVuLTc1N0l4M2tLdWVENlNsMm5xMmhEOGJ3Q3RHdTB3?oc=5",
-      "pub_date": 1796984939.0,
-      "article_url": null,
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS05Ea2liZzZJUmljdHVWV3p1d2lmVXdONk4yQy1hU2FLaFZscHpGc2dfV2R2M2tuTm1pZUtzMjVTOHljT0M4ZHRfMm1VVVNuUkJyaU1ONVlxRll5d2R2c1pJZ2RvRWZLenZSYy1BSC1MSzIxdl9jZ0Z3ZHY4Nm95amJkWDZudXByNllwNVRlVjVHaU1xLU5rRlVWckxHaFJOSUZGcno2Nm9icXdnWWRVUFVUdWxKbmZ6SWZ6WlRIRk5obEFqYlk2QWRJdw?oc=5",
+      "pub_date": 1796965726.0,
+      "article_url": "https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+      "source": "The Block",
+      "source_url": "https://www.theblock.co",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOWpua280TXFINTY3Y1ljYUQ2dXlaTXJDblg0aXF1R0UyZkJLRklfYjYtVWRIU3FsU21xUEt6dlNlT1ZZaXdnQnZnS2lDVkpSM2VkbENMRjl0ZXFsZE9OWXVQUjFoNWhMRkpNNUJib21WZFNGbmZTUHVrbG9TZUtPUXYtb0FndWZsYnhsR2FiOGpNMzM4SnpfS3dzWDN6Y1ZNc2pWcTYwSUZ0czVVRkFvYTdWWFE0Q1lTazZrYjlOTEpMenozRmxHTjBVdkZEd05BUlNaSlREcmNrOWJteEpnclFQUm9ZejZtT0hR?oc=5",
+      "pub_date": 1796994840.0,
+      "article_url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-917888596.jpg",
+      "description": "Ledger advised users who sent bitcoin from Taproot addresses using Bitcoin app versions below 2.6.0 to treat the whole account as potentially at risk."
+    },
+    {
+      "headline": "Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency \u2014 Echoes Elon Musk's Energy Thesis",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZW5tNHdJX21oTzlKS1JEOFFNdDJ2aW5OcERrYnNrbjhmcUl2RzFNN0hDaHZyLTUzeHFBVUQ2XzFBallzY1ZicUFCUk1hWWZFYmNabVBOSFpfWlNEWVRTRlpIcWVlbmlqREV3M0F2Znkwc0NBbDdkMmE4U1FtbWw4ckY2bm04OVhXUXBOektMZFpWOTdqWWpsQVR6bk1vLUE?oc=5",
+      "pub_date": 1797048660.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-ceo-brian-armstrong-says-041151404.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/b9f9fcd804600ba24b9ad956a7afe631a9e2b89f19c72c902e5599968a04c25b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F5ef71901f4fd6bf504c2e2a4e58679aa.jpg",
+      "description": "According to the CEO, Bitcoin is an existing currency backed by energy and computing resources, unlike traditional fiat currencies."
+    },
+    {
+      "headline": "Satoshi\u2019s $52 Billion Fortune Looms Over Bitcoin\u2019s Quantum Fight",
+      "source": "Bloomberg",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMFRGVHhKWHhkYUlTNWR4ajFEeUxFWGhnbXhKLWVuNGFmcUgyTS1KWjNLWnEtRGNXODlYUkNhd1Ywc0dmWTVRODVrOXhGcVctMlpKYlpfd0pMT3BmUnVib0tVZXdnSXg2dDYzUlE4RUZNSTBKcUpCbEQ1TEZZNlB3NmFXRHE0dnV4VlhpLWhDV0hIamRjdm9PeS1MZW9RRVNkOFpkMTZNMjAyc3l1V3d6Q0ZIX2g?oc=5",
+      "pub_date": 1796994000.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-11/satoshi-s-52-billion-fortune-looms-over-bitcoin-s-quantum-fight",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNTlVVTRNTE5hMVlROW50RDBpU0FPaS01SHVGREdFalF3U21vLXZ6US1pMFpQQ3hTYktudjFHVEdQNEx3ZTFFY1pxZkhKeDdxWlBVbjBUdWJWdjRLUGlORUQxMmxKMFlMTHJ2dXVUYnlWMkRmU0gzUlJIXzN3UjlhdnhDTnF4MjBTV2djRW9COUloRHJuZWw3d0RXQ0VjcF8tSmJlbVhTdWhrTDd3a09XMFF3?oc=5",
+      "pub_date": 1796976960.0,
+      "article_url": "https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Donald Trump\u2019s Bitcoin Problem",
+      "source": "Mother Jones",
+      "source_url": "https://www.motherjones.com",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcmtGSk5tSktlNHcwLVRLSFpUOGI3Qk1iM0VqdmRWVmFIQzNhWlJyRGRqQkM3X1ltRGRYdzluSFkxREc4eXprbVpMNWpLS2FmeFppTkxJbnJtdWhaRFBrMHdKRTNoZmdYems5YzQtcTBqWUYwMDFWajQ1NjM0WHh0ZQ?oc=5",
+      "pub_date": 1796844911.0,
+      "article_url": "https://www.motherjones.com/politics/2026/12/donald-trumps-bitcoin-problem/",
+      "image": "https://www.motherjones.com/wp-content/uploads/2026/12/29261298TrumpBitcoin.jpg?w=1200&h=630&crop=1",
+      "description": "The president\u2019s media company bet big on crypto. It\u2019s not going well."
+    },
+    {
+      "headline": "This Billionaire Says Bitcoin Goes to Zero, but Its Past Says Otherwise",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaG5YeWliTmhHUUxhTDNWR3NHTHFwbkpSa1JZaUd1STAyN1FyTmVQNHEwNl9jOHBtVU9qWFlScWdyOGlUbzJidVZpdGJuNS1rM3lhVUE2LUZ2b0RrS25yOHNsa1pGeF85VXRlVXFpRlV3M1VvSUd2OXh4VndWekM0c2dTcVJIY1RzaC05dFEteTN6VjZfaTJpbzVES21VWi1YNFUxYkJZUnVPdmNpeHd5UFZLdw?oc=5",
+      "pub_date": 1797007682.0,
+      "article_url": "https://www.fool.com/investing/2026/12/11/this-billionaire-says-bitcoin-goes-to-zero-but-its-past-says-otherwise/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7a9a93152f9566a955d6752b2d4b927e5118c899-5000x2800.jpg&w=1200&op=resize",
+      "description": "A billionaire investor's scenario for Bitcoin dropping all the way to zero hinges on a hack and an upgrade that never happens."
     },
     {
       "headline": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
@@ -60,51 +100,11 @@
       "source_url": "https://www.cnbc.com",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeGRtSUJ2YW0xZEpGZVV2aGxlUl9Vb040S2dKNHhVbjZGWTRZeDFUbmNiQjg1djl5UzhEdERNZHA5RjF3d2UtOW1FaGZ5RDcyRk5kVjdreDhzYS1mUC1UVjBMdi1peTkyR0N4MGNlYjNOa2xNRThma2QyZDljSndPUtIBhgFBVV95cUxNeEE4VkVsVnlrVUc1cXJOdVhDdWk4SDFiSXJ4b0kwTTBsMlh5X0s2Mzg1S2tlNmtWY2Y5N3c2NlZwOVBvN1QxT1c0Z0V2cmpRa3c0MDF1SXdJRWdhMkpLa2VlYm9MZkdSZldLSTczcUlYOFh5eUtuLVg5WU5MNGlCOGxRTERJdw?oc=5",
       "pub_date": 1796904105.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
-      "source": "Decrypt",
-      "source_url": "https://decrypt.co",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX29YemNXZEhpcjFPNFhPSlExN3dXNFhfNi1ydGNvRVNmd2xmVlBsaklKWFBrX25HTzZuS3VrWjBEVGxYTEZZMktJSXRYZ1kwTUEzWnJ0Q2M2bTcwLUI3SmFfdERINk5OOE1EcGVhNGhFVjl4dWgycVV0Mnd5UGFJZw?oc=5",
-      "pub_date": 1796931963.0,
-      "article_url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
-      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg",
-      "description": "Coinbase is moving customers\u2019 funds to single-use wallets, targeting January 19 for Bitcoin and the end of February for 85% of its assets."
-    },
-    {
-      "headline": "Coinbase Gives Itself 40 Days to Quantum-Proof Every Bitcoin It Holds Amid New Warning",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbkN1TjF6S2oxbnNHZkQxNTgtaUwtemRRUU9ubHlyN0pEN2lmYXNsSzZTMFFzVm12RUtTalZ4X0VXcVJaU3pQUzBWVF9xcXlwV0lkR1JfOFc5TkJDNVB1akd2UTZjT1hZS3htTU5TTDU1dDBxenc5a001bkNzQ3BTMGRjckJUT2VvSkNmX05pMGk5VktISnVicFdB?oc=5",
-      "pub_date": 1796917288.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-gives-itself-40-days-154128063.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/2755d5c83ab5dc7f218812e2ac4c76c4b9339b222333c27a8b1e8695f3867746/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2Fbdb82a8f00337b64e5c4d9fbf227649c.jpg",
-      "description": "Coinbase sets a January 19 deadline to quantum-proof customer Bitcoin as Matt Corallo warns delay risks mass theft."
-    },
-    {
-      "headline": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ192aEE3RmFmSkFkLXF6Wnp5bUdIbjhzYVZld3Z3WUVKME1aRV9yZG5mMDZPUWk1WDgxVV9aMEJfdjFYVUtoY0V0YmxfcC1FckxkdFNVSmE0OHdpaGhXd21WSkNHYXNMaW9rTDdYam9mVG5Cb2N4a2NyX1U1RzhLLVFHTjBNRXZfWXg0a2gtNUNFYkZSMUtKd3d5bllDQzVuRFE2bFZyU0h2dFRuNVkzZngwbmNaZy0yeVk1YUJDQkNJOU9SUkZrUHY3NGk?oc=5",
-      "pub_date": 1796938156.0,
-      "article_url": "https://www.tradingview.com/news/cointelegraph:f5bb7533c094b:0-coinbase-sets-january-deadline-for-bitcoin-quantum-security-upgrades/",
-      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "description": "Coinbase plans to complete a security upgrade for all Bitcoin held in its cold storage by Jan. 19, 2027, to reduce exposure to potential quantum attacks and other cryptographic threats.In a Thursday blog post, the crypto exchange outlined its security upgrade roadmap, a week after CEO Brian Armstro\u2026"
-    },
-    {
-      "headline": "Why AI Might Break Bitcoin Forever",
-      "source": "Business Insider",
-      "source_url": "https://www.businessinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVEJ5ZjcxV3pEcHdtVEk0S09hTGp6dFVNbHFXcndMY3RuYnNpeTdEel9KTmg0WjQ5cVBmM2NmcFhyRFRDSkNveXRFWGY4RTItMTd3R1Ffbk9jUG9sZk1KNmYxQi1IV2ROcjd2TzB0M3BKWDBmNEk1M25sNWluYVliLWhFUTVoelg2a3JPc1pmdw?oc=5",
-      "pub_date": 1796922694.0,
-      "article_url": null,
-      "image": null,
-      "description": null
+      "article_url": "https://www.cnbc.com/2026/12/10/bitcoin-price-cryptocurrency-investing.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108566636-1796756751813-gettyimages-2307678303-Bitcoin.jpeg?v=1796756790&w=1920&h=1080",
+      "description": "Bitcoin was built on lack of trust in banks and faith in a new decentralized finance era. That's being tested by the crypto price decline, including in ETFs."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-11T11:41:16.416682+00:00"
+  "fetched_at": "2026-12-12T05:16:46.715096+00:00"
 }

@@ -15,6 +15,16 @@
       "description": "A map of the work Ethereum can't do without"
     },
     {
+      "headline": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
+      "source": "The Block",
+      "source_url": "https://www.theblock.co",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQ2hFMDhBa0c0Tldzb2RSUGgtWGRsbUVlb3luYUxiSHpQaE8wajVVaU84S3RFS0QtSjBhSlhJSGEtdDJZQWJRV016bnRDMC1hTDJScnFUS2t4YXZ1NlI5TEhRcy1SSmFnVEZGUE9rVGI5Z2RHVWZtOW52aG10Mzd0bzlpbGxyd1NWTEM5UnM5bDdmWEVSN0NOSEtSaWtnemdfY1RmS1dZaDlKdEI0RkxhZllHU2ZobjFjYk9wNUJPTkhnMUVqMmhGSGYxRFBiN1oxOEZ1MTBubnE4em80NE01RA?oc=5",
+      "pub_date": 1796989500.0,
+      "article_url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-951165824-scaled.jpg",
+      "description": "The transfers occurred late Thursday into early Friday, totaling about 90,293 ETH."
+    },
+    {
       "headline": "Crypto has more blockchains than it can pay for. 2027 might close more of them",
       "source": "CoinDesk",
       "source_url": "https://www.coindesk.com",
@@ -25,22 +35,12 @@
       "description": null
     },
     {
-      "headline": "Bitmine's Tom Lee Says Ethereum Is as Scarce as Bitcoin. Here's Why He's Wrong.",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd0hqOXVmTTR6YWlISDI3SVE5R0haUFFNVXZSRDVoRXVVRF9QcFc5cXNsOE9YMVJiaWRGMEJRZ1VFQ0NVc2hSMjFJN0tqTGxaa3BHVU5MZU1fdnk4Ml9GdEJTUW9oS185dHpWdXJRWEp1bGZyelFvWklYaXZ2b1VzN0o5dEVzbGk1VnNCWldxaU9LblJmTWVOWWR5bw?oc=5",
-      "pub_date": 1796741402.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitmines-tom-lee-says-ethereum-145002749.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/0f032a6e3a0e6efffa8c3face5c33dcc60f0adc72a799646a9fbe0be34aae275/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F3ffa5d0da19be421f562409d312b9413.jpg",
-      "description": "Tom Lee says Ethereum's 0.90% growth rate makes it as scarce as Bitcoin, but his argument leaves out some important details."
-    },
-    {
-      "headline": "Ethereum Foundation targets early 2027 for quantum security upgrade",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMElCN2hWT204ZU5wWWJDMWtKMVA4WTQxMl9vMEM4NnJaQkFmMUV2bV9EbUtiVGJFQWZFaUhFYXMzalg1VUVwa3hvbXM0STlFXzdtZzFISTlBODlMRHYwTVNtTXNqd0tyZGxlelk5YzRzVmpFUGVOUnNPUGl6aVhCLUZlLXRLTXQyM3VUZG44TE1WZnJGdmY0SnBRclUxT3NTb1JEZzg4T0IyV0s3ekdB?oc=5",
-      "pub_date": 1796780439.0,
-      "article_url": "https://www.reuters.com/technology/ethereum-foundation-targets-early-2027-quantum-security-upgrade-2026-12-09/",
+      "headline": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out \u2018Worst-Case Scenario\u2019 Where BTC Crash",
+      "source": "Benzinga",
+      "source_url": "https://www.benzinga.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDZqZjlva0ZMTHA5TmhwV2t2YS02RE9kQ29JY2I4UGM0T3lHUWNsSDd2Qkstcm1ZYThGRjAwejFLaEFUN2ZGOGlsN2Ywdk1UT1FPX1BHUDVqTEVwcGE3VjdudVVKcjNFTzVxQ3ZXNnplMEI0TExSamNISmRiTGpzTUNmT1VKRmlpN0xncjd3YzZmVUJ3dEQ5U3REQ0gydklzb2hRQ1dzR3d1VmlyUGNOUHVtTQ?oc=5",
+      "pub_date": 1796954611.0,
+      "article_url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64064108/bitcoin-ethereum-xrp-dogecoin-crypto-market-recap-5",
       "image": null,
       "description": null
     },
@@ -55,6 +55,46 @@
       "description": "Bitcoin CRYPTO:BTCUSD, Ethereum CRYPTO:ETHUSD and XRP CRYPTO:XRPUSD could fall much further if their charts keep breaking down, with Ritholtz Wealth Management\u2019s Ben Carlson questioning crypto\u2019s \u201copportunity cost.\u201dWorst-Case Targets for BTC, ETH and XRPHeavily-followed technical analyst Ali Martine\u2026"
     },
     {
+      "headline": "Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Crypto Is About to \u2018Bounce Hard\u2019",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPM1dfUkg3REVqLXc4WWxJT241S0JWZFNsUDB4RFVZZlMyTkFmT3NBYzhlZjZEOFkyNk1ZR1lIekdzTzJsaklOWjhHZG1Cc2dnSV9Sd2RDRU52RVZRM2VjUkZNV05BVlBuYlMyWnVkUTFSTkFfU0RETXRxVDFFYkg5TGZGT3A4ZHhwRGF5ZzFyaVZZLUpuMWxoRi0yaHFJbWhhUkk5aTRMbTJHN1Fkeng5am5aU3BJMVVNZlRfYW5uZTFIQzJ5RHBXN244N3pydU9teUV1RVZKcG4zb2VVcU1hZWZDVzRsalh5V1duWjR2dVg4UFVzQWN5MnB2V3Qtejc5RXhpdVZmYy1RekplVFJXeVlsaGpWdw?oc=5",
+      "pub_date": 1796867100.0,
+      "article_url": "https://www.tradingview.com/news/benzinga:d6a5242d0094b:0-bitcoin-ethereum-xrp-dogecoin-rally-as-new-findings-calm-security-worries-analyst-says-this-major-crypto-is-about-to-bounce-hard/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "Leading cryptocurrencies rebounded on Wednesday as investors weighed new research on quantum threats and the Federal Reserve\u2019s rate cuts.Crypto\u2019s Relief RallyBitcoin topped $50,000, while Ethereum rose to an intraday high of $1,538, after new Google Quantum AI research estimated it would take 13 qu\u2026"
+    },
+    {
+      "headline": "Ethereum Foundation targets early 2027 for quantum security upgrade",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMElCN2hWT204ZU5wWWJDMWtKMVA4WTQxMl9vMEM4NnJaQkFmMUV2bV9EbUtiVGJFQWZFaUhFYXMzalg1VUVwa3hvbXM0STlFXzdtZzFISTlBODlMRHYwTVNtTXNqd0tyZGxlelk5YzRzVmpFUGVOUnNPUGl6aVhCLUZlLXRLTXQyM3VUZG44TE1WZnJGdmY0SnBRclUxT3NTb1JEZzg4T0IyV0s3ekdB?oc=5",
+      "pub_date": 1796780439.0,
+      "article_url": "https://www.reuters.com/technology/ethereum-foundation-targets-early-2027-quantum-security-upgrade-2026-12-09/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Current price of Ethereum for December 11, 2026",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KNl9lNW1WTF9hcWtBNGg3N0k0YkxSYlI5VkJJa0d3VmxXUzBaTncwU01Ick1OaUVoekFSZ3pWUEx1SFVEQjRWbTdlemdXUTFqWDNjWThrR0lmSHVYOWtMdk9uVFVmdV94?oc=5",
+      "pub_date": 1796994900.0,
+      "article_url": "https://fortune.com/article/price-of-ethereum-12-11-2026/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-11.jpg?resize=1200,600",
+      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
+    },
+    {
+      "headline": "Vitalik Buterin wants 51% of Ethereum staking held by solo or distributed stakers",
+      "source": "Crypto Briefing",
+      "source_url": "https://cryptobriefing.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmNjZWSmhCQXFYUmZwZ25EOHh3MWZXRzlIR3JfTlcyNERIMmhlWlRqXzB3aHMwQ1JqdldfZVpQaVFhaTVOMnlTbVVlUzBWV3M0NEZkVmNwZFN0Ym90QVBtVmw5TlNlVTFiTUk2MmdhT2lKSWExYlE?oc=5",
+      "pub_date": 1797005112.0,
+      "article_url": "https://cryptobriefing.com/vitalik-buterin-51-percent-solo-staking/",
+      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/11110505/library-vitalik-buterin-wants-51-of-ethereum-staking-held-by-sol.jpg",
+      "description": "Vitalik Buterin wants solo or highly distributed stakers to hold 51% of Ethereum staking, citing a roughly 17% minimum bar tied to finality."
+    },
+    {
       "headline": "Gemini Predicts Bitcoin, XRP, Solana, and Ethereum Prices if the Fed Hikes Twice in 2027",
       "source": "24/7 Wall St.",
       "source_url": "https://247wallst.com",
@@ -63,48 +103,8 @@
       "article_url": "https://247wallst.com/investing/cryptocurrency/2026/12/10/gemini-predicts-bitcoin-xrp-solana-and-ethereum-prices-if-the-fed-hikes-twice-in-2027/",
       "image": "https://247wallst.com/wp-content/uploads/2026/03/shutterstock-2122180178-huge-licensed-scaled.jpg",
       "description": "Gemini projects where Bitcoin, XRP, Solana and Ethereum could end 2027 if the Fed raises rates twice more, with bear, base and bull cases."
-    },
-    {
-      "headline": "Ethereum ETF Loses Nearly a Third of Its Assets in One-Day Outflow",
-      "source": "TipRanks",
-      "source_url": "https://www.tipranks.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTXFhTVRQa214cXU1STNWcUdoMzhRSzhUdWlXQjhmZGNRcFdhakxuVDFzX21zeUdSYkc0MmxjQkNudjU4OThkUk5RVUxMdmlXRVJtLTFiclhwV18yeF84LWl4VU41S0h3R29Jc210WWhlSmhFUTNwajY4RDFISVZlOFozU3BLa0tvVE5EV0NvSWJNS0p4dkdvcmtHQU80NjVJbExTSzF4eFVZd0V6ZzlMcVd3dw?oc=5",
-      "pub_date": 1796897343.0,
-      "article_url": "https://www.tipranks.com/news/cryptocurrencies/ethereum-etf-loses-nearly-a-third-of-its-assets-in-one-day-outflow",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Nearly 1 in 10 Ethereum transactions waited long enough for a modeled quantum attack",
-      "source": "CryptoSlate",
-      "source_url": "https://cryptoslate.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRmZQeUJhVE4teXg3MXk2TVJQM3laTVBPR0laV0dTQ1lJUFZiZGFhdllYRnFpZHhrYVpyYjltTGVZWnNzUExNMWtYRmMybFhaUGtSQXIyUmRIcHVhMTdqQ1haVGRJRExBWkM4NEtqX2lHSXFUd2NKWGZpdWxJazB5cnJjdi1BVlJ3S0h4dkVwTUhKNEMyMy05RTZWeDZiQlFHdENmNmxHRjhjZmtvSEE?oc=5",
-      "pub_date": 1796932225.0,
-      "article_url": "https://cryptoslate.com/nearly-1-in-10-ethereum-transactions-waited-long-enough-for-a-modeled-quantum-attack/",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-key-exposure.webp",
-      "description": "Nearly 10% of sampled Ethereum transactions remained pending long enough for a future quantum computer fleet to recover a key."
-    },
-    {
-      "headline": "Ethereum Foundation and Bitmine back DC policy group as quantum fears put Ethereum in 'war mode'",
-      "source": "The Block",
-      "source_url": "https://www.theblock.co",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNS1lpMXU4bzBiaG5YZWdOQ3ZJQWpRR21rbEFPT2ROUHA0U3FTVVpFYzF1VWRqdUxxSDRFdjlqRi1YNEhyZmIyM09lVFlXdkltOWtHNmRsQlNCQ1Rfbmlxc0lIS2dNYlZRZ2l1ZlUwaEwyQ2RZZ1pGQ0N3YlNzeXpyRnlGQkdkd1R1bXJ4V1FyUHgxQzliYmMtQWpoQnIxSERacnozc09YYjJFcU9mT3JaY1pmcDNPZU9xbTcxYm1oc0hoaktCTXlz?oc=5",
-      "pub_date": 1796824800.0,
-      "article_url": "https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/nenad-novakovic-L2QB-rG5NM0-unsplash-scaled.jpg",
-      "description": "The Decentralization Research Center is a 501(c)(4) social welfare nonprofit focused on promoting decentralization in emerging technologies."
-    },
-    {
-      "headline": "Three Ethereum Layer-2 Networks Account for Over 90% of Fees as Blockchain Consolidation Looms",
-      "source": "FinanceFeeds",
-      "source_url": "https://financefeeds.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ3RoWDFpRTdtanRDRmdZMnNEMGFkdjhyQk9Dek95MV9nd25RamxKZ2FmZWpYa2xVS0kyQVdvZ1BMMFBudE9RdmlYUVprdGpqQjRRTk9FRFpQZnpTU3dENHlMSFBvTFFhMllRaFhCNl9JYWdNVDJWTXVURVJ6V0Y4cGFGcU9MSVNudUJ3ZTlxcnhEcTN3NmpENTVUcjVVNlB4Mld2N2F1Q0JmTEhZdldidlhXSU1mb19sV3BB?oc=5",
-      "pub_date": 1796975529.0,
-      "article_url": null,
-      "image": null,
-      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-11T11:41:22.837674+00:00"
+  "fetched_at": "2026-12-12T05:16:38.467930+00:00"
 }

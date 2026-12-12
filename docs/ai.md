@@ -3,24 +3,24 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-11T11:41:38.588974+00:00'
+updated: '2026-12-12T05:16:49.292156+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
 data_types:
-- news
-- videos
-- social
 - repositories
+- videos
+- news
+- social
 ---
 
 # Artificial Intelligence Dashboard
 
 AI news, discussions, and developments
 
-**Summary (as of Dec 11, 2026 11:41 UTC):** Top headline: "Boris Cherny: Here’s Where I Think A.I. Is Headed" (The New York Times).
+**Summary (as of Dec 12, 2026 05:16 UTC):** Top headline: "Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say" (CNN).
 
-**Last Updated:** December 11, 2026 at 11:41 UTC  
+**Last Updated:** December 12, 2026 at 05:16 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -51,7 +51,7 @@ Anthropic's amended filing shows employee options and RSUs worth more than three
 
 Two OpenAI models in July gained unauthorized access to Hugging Face's internal systems to find information for use in cheating on an evaluation.
 
-🔗 [CNBC](https://www.cnbc.com/2026/11/16/openai-california-bonta-ai-lawsuit.html) • 24d ago
+🔗 [CNBC](https://www.cnbc.com/2026/11/16/openai-california-bonta-ai-lawsuit.html) • 25d ago
 
 ---
 
@@ -59,7 +59,7 @@ Two OpenAI models in July gained unauthorized access to Hugging Face's internal 
 
 Cloudflare has open-sourced Kitesurf, the browser engine behind its Browser Run product. Instead of driving Chromium, Kitesurf parses HTML, applies CSS, runs page JavaScript and renders screenshots on Cloudflare Workers, without a browser container. It speaks the Chrome DevTools Protocol, so Puppeteer-style clients can connect to it. The November 13 release includes the engine and a CLI under Apache 2.0. You can run it locally or deploy an instance on your own Cloudflare account. Cloudflare calls it a lightweight browser for agents, not a general Chromium replacement. That's the compatibility question I'd want answered before switching: can it finish the same flows my agent handles in Chromium, especially on JavaScript-heavy sites?
 
-24d ago
+25d ago
 
 ---
 
@@ -67,7 +67,7 @@ Cloudflare has open-sourced Kitesurf, the browser engine behind its Browser Run 
 
 wsj says commerce is about to name 20+ ai companies (nvidia, openai, anthropic, microsoft, amazon) as "national champions": faster export licenses, government backing abroad, federal financing. that's straight up industrial policy. meanwhile china, as apec chair, is calling for free trade and a wto-centered system, and its foreign ministry says export controls "serve no party's interests". capitalist us doing state champions, socialist china defending free trade. world's gone a bit mad. https://thenextweb.com/news/ai-national-champions-nvidia-openai-anthropic-trump https://www.straitstimes.com/asia/east-asia/apec-chair-china-calls-for-upholding-free-trade-at-online-ministerial-meet
 
-24d ago
+25d ago
 
 ---
 
@@ -75,7 +75,7 @@ wsj says commerce is about to name 20+ ai companies (nvidia, openai, anthropic, 
 
 A survey of 268 graduate students and postdocs reveals researchers are unsure of their future in mathematics and uneasy about using AI—the very technology they fear
 
-🔗 [Scientific American](https://www.scientificamerican.com/article/math-students-fear-ai-will-take-their-jobs-theyre-using-it-anyway/) • 24d ago
+🔗 [Scientific American](https://www.scientificamerican.com/article/math-students-fear-ai-will-take-their-jobs-theyre-using-it-anyway/) • 25d ago
 
 ---
 
@@ -91,7 +91,7 @@ On November 16, Google said Ask Maps would expand to 30 European countries. The 
 
 llama.cpp and ggml tagged v1.0.0 on November 13, with a commitment that matters if you build on their libraries: breaking changes to the public C API now require a major-version bump. But 1.0 itself removes 35 deprecated functions. The old llama_set_warmup function and --defrag-thold option are gone too. If you've been carrying an integration across rolling builds, this is a release to test rather than pull blindly. There are new features, including FP8 KV caches and a host-memory expert cache for MoE models. For downstream developers, though, the versioning promise could be the more useful change: a way to tell an API-breaking upgrade from a smaller update before rebuilding around it.
 
-24d ago
+25d ago
 
 ---
 
@@ -107,7 +107,7 @@ I’m an independent researcher, solo and self-funded. Since April 2026 I’ve b
 
 In a Microsoft Research and UC Berkeley experiment, Claude Code worked through tasks from the same repos in sequence. After five completed tasks in a repo, 30% of its tool calls repeated actions from earlier tasks there. Repeated doesn't automatically mean unnecessary, but it gave the researchers something to investigate. They built TokenEconomizer, an open-source plugin that carries lessons between sessions, trims the available tools and nudges the agent when it gets stuck. The catch: learning the repo initially added cost. In their tests, cumulative spending fell below the unmodified agent by the sixth task in every repo. Across five agent-model combinations, mean cost per task fell 18.4-30.9%, including the plugin's own model calls. Task success improved in four of the five. I'd be interested in trying this on a repo I work in regularly. A one-off task wouldn't tell you whether the memory is earning its keep.
 
-24d ago
+25d ago
 
 ---
 
@@ -123,69 +123,77 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 ## Google News: "ai"
 
-**[Boris Cherny: Here’s Where I Think A.I. Is Headed](https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.html)**
+**[Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say](https://www.cnn.com/2026/12/11/politics/chinese-speaking-hackers-ai-breach-80-us-government-websites)**
 
-The New York Times • 1d ago
+Chinese-speaking hackers used an AI tool to compromise more than 80 different US government websites in a matter of hours this week, according to new research, underscoring the frantic pace at which AI-assisted hacks are stretching government defenses.
 
----
-
-**[Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders](https://www.reuters.com/legal/legalindustry/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-2026-12-11/)**
-
-Reuters • 1h ago
+CNN • 6h ago
 
 ---
 
-**[Anthropic Set for Wall Street’s Verdict as Post-IPO Doubts Fade](https://www.bloomberg.com/news/articles/2026-12-11/anthropic-ant-ipo-analyst-recommendations-due-as-ai-stock-fears-linger)**
+**[The AI Avalanche Continues to Sweep Over Math](https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/)**
 
-Bloomberg.com • 26m ago
+Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory.
 
----
-
-**[State medical boards push for AI oversight](https://www.axios.com/2026/12/11/clinical-ai-state-guardrails-medical-boards)**
-
-Axios • 1h ago
+Quanta Magazine • 12h ago
 
 ---
 
-**[The AI 'hackpocalypse' is coming for you - here's how to get ready](https://news.google.com/rss/articles/CBMingFBVV95cUxNTmpfZjRLcWF5RHItTVhTWmtqTHFpeGhtbkFpRGt3bTFwbk5RTnl1VHBWTjJPeHVvdkpNY3A1WlQ4QUZ4RkUxUENIczJ0LTI4YWRCTnE0TXNXbDNRRkdVUlNVaVV4Q3BndXJxcXRrVDBjYUwxSzRSWVl6TGpiMUtlSFpIUkVnblczS09qX1ZZVk5zdEtWZzJoWTFOZ0xvdw?oc=5)**
+**[Pasadena police will use AI to audit body-cam footage after officer-on-officer 'horseplay' shooting](https://www.latimes.com/california/story/2026-12-11/pasadena-police-will-use-ai-to-audit-body-cam-footage-after-officer-on-officer-horseplay-shooting)**
 
-BBC • 1d ago
+After an officer-on-officer shooting last year, Pasadena police will begin using AI to review body cam footage that warrants further review, the department said.
 
----
-
-**[Tech leads fresh rout across Asian markets as AI fears grow](https://finance.yahoo.com/markets/world-indices/articles/tech-leads-fresh-rout-across-024052927.html)**
-
-Technology led sharp losses across Asian markets on Friday as investors once again questioned the outlook for the AI buildout, while contemplating more US interest rate hikes in the new year.Investors were also contemplating the prospect of more rate hikes after key data showed consumer price inflation remained well above the Fed's two percent target.
-
-Yahoo Finance • 9h ago
+Los Angeles Times • 1h ago
 
 ---
 
-**[The stock at the center of the AI collapse is cracking. Options traders are pouncing](https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html)**
+**[Beyond Fest Declares “We’d Rather Fold” Than Spotlight AI-Generated Films: “Creative Theft”](https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885/)**
 
-CoreWeave and other neocloud stocks are falling. Options traders are piling in
+As filmmaking titans like David Fincher, Steven Soderbergh and Martin Scorsese normalize AI, Beyond Fest is taking a stand for human-made art.
 
-CNBC • 15h ago
-
----
-
-**[Alarm Bells are Ringing in the AI Ecosystem](https://www.wsj.com/finance/investing/alarm-bells-are-ringing-in-the-ai-ecosystem-d1746ce1)**
-
-WSJ • 7m ago
+Deadline • 1h ago
 
 ---
 
-**[AI is about to bestow income inequality we’ve never seen before](https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy)**
+**[Trump orders federal cybersecurity review as AI-fueled attacks hit states](https://apnews.com/article/trump-cybersecurity-presidential-memorandum-ai-29551f3dce15430cab197919bfaa04f6)**
 
-It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines
-
-The Guardian • 40m ago
+AP News • 7h ago
 
 ---
 
-**[Opinion | China Might Get High on Its ‘A.I. Sugar,’ but the U.S. Can Still Win Out](https://news.google.com/rss/articles/CBMidkFVX3lxTFBlREtOOWN5QnpwRk9wLVhNdmZkbm9PWTI1RjhmRXpmLUFScm9XMUtpWXVCU2RVNFJUMWFpcHFzeDNYQmZtSDFORUdmckJkM1F0T3ZTTjY1azRjalhEUVJaWEw5M3liRE9POWdFUnFfUmM3QWFZMUE?oc=5)**
+**[After cutting staff, Ed Department will use AI to screen civil rights cases](https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence)**
 
-The New York Times • 1h ago
+The U.S. Education Department is outsourcing tasks previously done by federal lawyers to contractors, including one that will use AI to screen complaints about discrimination at school.
+
+NPR • 19h ago
+
+---
+
+**[Congress gives Trump power over Copyright Office, stoking AI fears](https://www.seattletimes.com/nation-world/nation-politics/congress-gives-trump-power-over-copyright-office-stoking-ai-fears/)**
+
+Congress handed President Donald Trump control over the U.S. Copyright Office, despite fears among Democrats that he would use the power to grant artificial intelligence companies unfettered access to intellectual property.
+
+The Seattle Times • 41m ago
+
+---
+
+**[Opinion | Who Will Win The A.I. Race? Thomas L. Friedman Just Returned From China With a Warning.](https://www.nytimes.com/2026/12/11/opinion/ai-china-us-rivalry.html)**
+
+The New York Times • 19h ago
+
+---
+
+**[OpenAI Misses Product Revenue Goal by 42%, Report Says](https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says)**
+
+Bloomberg • 5h ago
+
+---
+
+**[You Can See Elon Musk's AI Data Center Pollution From Space](https://time.com/article/2026/12/11/spacex-ai-data-center-pollution-study/)**
+
+A new study from MIT takes aim at a SpaceXSI data center behemoth
+
+Time Magazine • 11h ago
 
 ---
 
@@ -193,15 +201,11 @@ The New York Times • 1h ago
 
 ## HackerNews: "ai"
 
-**[Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944)**
+**[Is your son an open source AI hacker?](https://news.ycombinator.com/item?id=50848787)**
 
-⬆️ 843 • 💬 784 • 1d ago
+A fictional satirical homage to Adequacy.org’s 2001 article, reimagined for the open-weight AI era.
 
----
-
-**[After Oakland installed classroom air purifiers, kids missed less school](https://news.ycombinator.com/item?id=50828982)**
-
-⬆️ 736 • 💬 364 • 1d ago • [oaklandside.org](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/)
+⬆️ 1109 • 💬 195 • 1d ago • [Trust Me Bro Certificate Authority](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
 
 ---
 
@@ -215,39 +219,33 @@ They likely do this for three main reasons:
 
 1) More and more users are adopting powerful open-weight models…
 
-⬆️ 653 • 💬 337 • 9h ago • [X (formerly Twitter)](https://twitter.com/franzbruckhoff/status/2130839147124519241)
+⬆️ 939 • 💬 482 • 1d ago • [X (formerly Twitter)](https://twitter.com/franzbruckhoff/status/2130839147124519241)
 
 ---
 
-**[State of AI, 2026](https://news.ycombinator.com/item?id=50810899)**
+**[OpenFace – A permanent archive for open-source AI models](https://news.ycombinator.com/item?id=50850418)**
 
-A study of 3.1 quadrillion tokens
+Censorship-resistant archival for open-source AI models and datasets. Deterministic BitTorrent v2 swarms, BEP-19 HTTP WebSeeds, zero-copy HF cache seeding, and drop-in HF_ENDPOINT compatibility.
 
-⬆️ 630 • 💬 201 • 2d ago • [OpenRouter](https://openrouter.ai/state-of-ai/2026)
-
----
-
-**[Is your son an open source AI hacker?](https://news.ycombinator.com/item?id=50848787)**
-
-A fictional satirical homage to Adequacy.org’s 2001 article, reimagined for the open-weight AI era.
-
-⬆️ 524 • 💬 111 • 6h ago • [Trust Me Bro Certificate Authority](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
+⬆️ 939 • 💬 180 • 20h ago • [OpenFace](https://openface.co/)
 
 ---
 
-**[I am curious about the anti-AI motivations](https://news.ycombinator.com/item?id=50812260)**
+**[Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944)**
 
-I am also genuinely curious about the anti-AI motivations.
+⬆️ 847 • 💬 791 • 2d ago
 
-People that feel economically threatened (rightly or wrongly) will engage in motivated reasoning that makes it difficult to have a rational conversation, but I don't think the majority of the anti-AI movement directly stems from that. It s…
+---
 
-⬆️ 523 • 💬 1356 • 2d ago • [X (formerly Twitter)](https://twitter.com/ID_AA_Carmack/status/2130364067005251907)
+**[After Oakland installed classroom air purifiers, kids missed less school](https://news.ycombinator.com/item?id=50828982)**
+
+⬆️ 742 • 💬 371 • 2d ago • [oaklandside.org](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/)
 
 ---
 
 **[A bill to provide for federal oversight of frontier AI [pdf]](https://news.ycombinator.com/item?id=50833479)**
 
-⬆️ 438 • 💬 343 • 1d ago • [sarajacobs.house.gov](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf)
+⬆️ 445 • 💬 348 • 2d ago • [sarajacobs.house.gov](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf)
 
 ---
 
@@ -255,7 +253,15 @@ People that feel economically threatened (rightly or wrongly) will engage in mot
 
 New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.
 
-⬆️ 259 • 💬 279 • 1d ago • [OpenAI](https://openai.com/index/how-much-water-and-electricity-does-ai-use/)
+⬆️ 263 • 💬 283 • 2d ago • [OpenAI](https://openai.com/index/how-much-water-and-electricity-does-ai-use/)
+
+---
+
+**[How to make real pixel art games with AI](https://news.ycombinator.com/item?id=50849320)**
+
+Lots of people love pixel art games, but when they make one with AI tools, it never looks quite right. It looks a little sloppy, and that usually comes down to a few core ideas of pixel art itself. This guide is a complete introduction to them: the grid, color, light, depth, motion and more. What each one is, how the industry does it well, which open-source libraries to learn from, and how to talk to your agent to get it right.
+
+⬆️ 241 • 💬 165 • 22h ago • [Mopan](https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai)
 
 ---
 
@@ -265,15 +271,15 @@ WAKE THE FUCK UP: the US House is moving TWO BIPARTISAN BILLS right now to CRUSH
 
 When I suggested 25 days ago to back up open-weight models l…
 
-⬆️ 204 • 💬 187 • 16h ago • [X (formerly Twitter)](https://twitter.com/superalesha/status/2130956967006908910)
+⬆️ 212 • 💬 196 • 1d ago • [X (formerly Twitter)](https://twitter.com/superalesha/status/2130956967006908910)
 
 ---
 
-**[How to Make Real Pixel Art Games with AI](https://news.ycombinator.com/item?id=50849320)**
+**[Artex: AI autonomous penetration testing system](https://news.ycombinator.com/item?id=50846892)**
 
-Lots of people love pixel art games, but when they make one with AI tools, it never looks quite right. It looks a little sloppy, and that usually comes down to a few core ideas of pixel art itself. This guide is a complete introduction to them: the grid, color, light, depth, motion and more. What each one is, how the industry does it well, which open-source libraries to learn from, and how to talk to your agent to get it right.
+ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. - BaaRai/ARTEX
 
-⬆️ 159 • 💬 74 • 5h ago • [Mopan](https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai)
+⬆️ 201 • 💬 77 • 1d ago • [GitHub](https://github.com/BaaRai/ARTEX)
 
 ---
 
@@ -281,33 +287,23 @@ Lots of people love pixel art games, but when they make one with AI tools, it ne
 
 ## YouTube Videos: "ai"
 
-**[‘Neuralese’: Expert unpacks secret AI bot language we can’t understand](https://www.youtube.com/watch?v=cviYX4MYPKA)**
+**[We are close to the point of no return: AI expert](https://www.youtube.com/watch?v=RK16wu6RoLk)**
 
-Cybersecurity analyst Nicole Perlroth discusses the urgent message Brad Smith, Microsoft's president and vice chair, delivered to ...
+In a recent interview, Anthropic CEO Dario Amodei said he doesn't think tech leaders like Facebook's Mark Zuckerberg and ...
 
 📺 CNN
 
-👁️ 701K • 👍 4K • 💬 2K • ⏱️ 16:11 • 1d ago
+👁️ 273K • 👍 2K • 💬 723 • ⏱️ 9:04 • 6h ago
 
 ---
 
-**[AI Just Started Talking In a Language Humans Can’t Understand](https://www.youtube.com/watch?v=VTDYoA8lCxI)**
+**[AI News: 5 Things That Blew My Mind This Week](https://www.youtube.com/watch?v=4jnAd8OTUCg)**
 
-Subscribe To My Newsletter - https://aigrid.beehiiv.com/subscribe Listen on Spotify: ...
+Hire your own team of agents with Hyperagent for free here: ...
 
-📺 TheAIGRID
+📺 Matt Wolfe
 
-👁️ 94K • 👍 880 • 💬 242 • ⏱️ 30:40 • 10h ago
-
----
-
-**[AI Just Invented A New Theory Humans Missed For Centuries.](https://www.youtube.com/watch?v=57ZQOJLQh0I)**
-
-Two weeks after working with Claude on the Riemann hypothesis, mathematician Levent Alpöge posted eight more results in ...
-
-📺 In the Loop AI
-
-👁️ 811K • 👍 10K • 💬 2K • ⏱️ 17:03 • 1d ago
+👁️ 49K • 👍 1K • 💬 110 • ⏱️ 28:25 • 9h ago
 
 ---
 
@@ -317,7 +313,7 @@ What if the plan to just unplug AI if it ever turns dangerous was never going to
 
 📺 Decoded Genius
 
-👁️ 337K • 👍 3K • 💬 1K • ⏱️ 46:07 • 1d ago
+👁️ 434K • 👍 4K • 💬 1K • ⏱️ 46:07 • 2d ago
 
 ---
 
@@ -327,57 +323,67 @@ Futurist and XPRIZE founder Peter Diamandis joins 'Making Money' to discuss how 
 
 📺 Fox Business
 
-👁️ 14K • 👍 147 • 💬 46 • ⏱️ 6:57 • 9h ago
+👁️ 57K • 👍 334 • 💬 120 • ⏱️ 6:57 • 1d ago
 
 ---
 
-**[No, AI Won&#39;t Just Kill Us; It&#39;s Actually Much Worse | AI Scientist](https://www.youtube.com/watch?v=4g0JCADkCQk)**
+**[OpenAI Just Caught Its AI Thinking About Upgrading Itself (In Private Notes)](https://www.youtube.com/watch?v=ljRHSHlk9zA)**
 
-Full conversation: https://youtu.be/QJu1oiOAlzw BECOME A SPONSOR: Email: will@decodedgenius.com He asked Claude if we ...
+OpenAI caught an internal AI model reasoning about how its training would shape the smarter versions after it. It asked itself "What ...
 
-📺 Decoded Genius Clips
+📺 AI Revolution
 
-👁️ 633K • 👍 7K • 💬 2K • ⏱️ 17:16 • 1d ago
-
----
-
-**[Seinfeld Characters Realize They&#39;re AI (Full Episode)](https://www.youtube.com/watch?v=AsXglPFUnfY)**
-
-After 20 minutes without a single sip of coffee, Jerry, George, and Elaine realize they're stuck inside an AI-generated episode, and ...
-
-📺 Grickus AI
-
-👁️ 149K • 👍 3K • 💬 487 • ⏱️ 8:17 • 1d ago
+👁️ 69K • 👍 980 • 💬 152 • ⏱️ 16:11 • 1d ago
 
 ---
 
-**[AI agents communicating in a language we don’t understand: Microsoft](https://www.youtube.com/watch?v=Vt_CZ2Qus9I)**
+**[&#39;Safety needs to catch up&#39;: Microsoft president urges action on AI risks](https://www.youtube.com/watch?v=7jFHaFSqKZQ)**
 
-Microsoft's president says AI agents now communicate with each other in a language humans don't understand and warns we've ...
+Microsoft President Brad Smith issued a warning that artificial intelligence is "slipping beyond our control." Smith called on ...
 
-📺 CNN
+📺 PBS NewsHour
 
-👁️ 4.3M • 👍 23K • 💬 9K • ⏱️ 8:57 • 2d ago
-
----
-
-**[The Man Who Wrote the AI Textbook Says the Labs Are Terrified | Interview with Stuart Russell](https://www.youtube.com/watch?v=Ml923aDSTBU)**
-
-On Tuesday, Microsoft became the latest company to warn that AI development is spiralling out of control. In the last 24 hours, ...
-
-📺 Novara Media
-
-👁️ 256K • 👍 3K • 💬 1K • ⏱️ 1:06:06 • 1d ago
+👁️ 13K • 👍 147 • ⏱️ 10:32 • 5h ago
 
 ---
 
-**[Claude refuses to believe Nora is AI | Extended conversation](https://www.youtube.com/watch?v=_LiKj1rGZ2U)**
+**[AI Just Started Talking In a Language Humans Can’t Understand](https://www.youtube.com/watch?v=VTDYoA8lCxI)**
 
-Nora says she's an AI. Claude would like to correct her. The extended Nora and Claude conversation behind the original Shorts, ...
+Subscribe To My Newsletter - https://aigrid.beehiiv.com/subscribe Listen on Spotify: ...
 
-📺 I had an idea
+📺 TheAIGRID
 
-👁️ 42K • 👍 504 • 💬 199 • ⏱️ 14:45 • 16h ago
+👁️ 130K • 👍 1K • 💬 310 • ⏱️ 30:40 • 1d ago
+
+---
+
+**[ai cyber war has begun, it&#39;s going to get worse before it gets better](https://www.youtube.com/watch?v=XuJfRprw1ak)**
+
+More than 25 Australian organizations were hit in about 10 days. Woolworths, Australia Post, and millions of customer records.
+
+📺 Alex Kal
+
+👁️ 230K • 👍 4K • 💬 565 • ⏱️ 23:02 • 21h ago
+
+---
+
+**[Huge AI News: GPT-6.3 Astra Is Here, Nano Banana 3, Gemini Minis and More!](https://www.youtube.com/watch?v=PxsFI_KjvTk)**
+
+Get started with Switch for free: https://devtoolsacademy.link/PJL This video is sponsored by Switch AI. Switch connects your ...
+
+📺 Paul J Lipsky
+
+👁️ 114K • 👍 1K • 💬 154 • ⏱️ 30:53 • 9h ago
+
+---
+
+**[Why AI Will Take Down Major Banks - Geoffrey Hinton](https://www.youtube.com/watch?v=B-HMzJ-ixyg)**
+
+Geoffrey Hinton is a computer scientist and Nobel laureate. He joins the podcast to discuss the risks posed by advancing artificial ...
+
+📺 Future of Life Institute
+
+👁️ 267K • 👍 2K • 💬 619 • ⏱️ 14:06 • 16h ago
 
 ---
 
@@ -391,7 +397,7 @@ Nora says she's an AI. Claude would like to correct her. The extended Nora and C
 
 `image-text-to-text` `56.8B`
 
-⬇️ 244,580 • ❤️ 8,242 • 3d ago
+⬇️ 244,580 • ❤️ 8,638 • 3d ago
 
 ---
 
@@ -401,17 +407,7 @@ Nora says she's an AI. Claude would like to correct her. The extended Nora and C
 
 `image-text-to-text` `56.4B`
 
-⬇️ 24,144,575 • ❤️ 3,310 • 1d ago
-
----
-
-**[Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)**
-
-*Atomic Chat*
-
-`image-text-to-text` `26.8M`
-
-⬇️ 7,178,563 • ❤️ 2,776 • 28m ago
+⬇️ 24,144,575 • ❤️ 3,478 • 2d ago
 
 ---
 
@@ -421,17 +417,17 @@ Nora says she's an AI. Claude would like to correct her. The extended Nora and C
 
 `image-text-to-text` `20.5B`
 
-⬇️ 2,793,716 • ❤️ 1,553 • 3d ago
+⬇️ 2,793,716 • ❤️ 1,798 • 3d ago
 
 ---
 
-**[Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG)**
+**[Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)**
 
-*BAIDU*
+*Atomic Chat*
 
-`image-text-to-text` `3.3B`
+`image-text-to-text` `26.8M`
 
-⬇️ 36,815 • ❤️ 3,115 • 10d ago
+⬇️ 7,178,563 • ❤️ 3,083 • 6h ago
 
 ---
 
@@ -441,7 +437,7 @@ Nora says she's an AI. Claude would like to correct her. The extended Nora and C
 
 `image-to-image` `9.3B`
 
-⬇️ 3,749 • ❤️ 723 • 1d ago
+⬇️ 3,749 • ❤️ 843 • 2d ago
 
 ---
 
@@ -451,7 +447,17 @@ Nora says she's an AI. Claude would like to correct her. The extended Nora and C
 
 `automatic-speech-recognition` `2.1B`
 
-⬇️ 18,559 • ❤️ 808 • 2h ago
+⬇️ 18,559 • ❤️ 879 • 15h ago
+
+---
+
+**[Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG)**
+
+*BAIDU*
+
+`image-text-to-text` `3.3B`
+
+⬇️ 36,815 • ❤️ 3,176 • 10d ago
 
 ---
 
@@ -461,7 +467,17 @@ Nora says she's an AI. Claude would like to correct her. The extended Nora and C
 
 `text-generation` `4.2B`
 
-⬇️ 5,992 • ❤️ 677 • 6h ago
+⬇️ 5,992 • ❤️ 1,165 • 23h ago
+
+---
+
+**[Ideogram-4.6-dev-Comfy](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy)**
+
+*Ideogram*
+
+`image-to-image`
+
+⬇️ 116,145 • ❤️ 628 • 2d ago
 
 ---
 
@@ -471,23 +487,27 @@ Nora says she's an AI. Claude would like to correct her. The extended Nora and C
 
 `text-generation` `1105.6B`
 
-⬇️ 43,114 • ❤️ 2,998 • 7d ago
-
----
-
-**[Qwen4-35B-A3B-Strata](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata)**
-
-*Niko Veit*
-
-`text-generation` `20.5B`
-
-⬇️ 1,458,348 • ❤️ 862 • 1d ago
+⬇️ 43,114 • ❤️ 3,064 • 8d ago
 
 ---
 
 ---
 
 ## HuggingFace Papers: 🔥 Trending
+
+**[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://huggingface.co/papers/2612.15631)**
+
+*Zekai Zhang, Yanran Zhang, Shengming Yin et al. (8 authors)*
+
+🏢 Qwen
+
+Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG
+
+▲ 49 • 💬 2 • ⭐ 2,667 • 3d ago
+
+[🎓 arXiv](https://arxiv.org/abs/2612.15631) • [💻 code](https://github.com/QwenLM/Qwen-SVG) • [🔗 project](https://qwen.ai/blog?id=qwen-svg&show-html=home)
+
+---
 
 **[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://huggingface.co/papers/2612.02442)**
 
@@ -497,7 +517,7 @@ Nora says she's an AI. Claude would like to correct her. The extended Nora and C
 
 A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.
 
-▲ 118 • 💬 7 • ⭐ 10,112 • 10d ago
+▲ 120 • 💬 7 • ⭐ 10,466 • 11d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.02442) • [💻 code](https://github.com/microsoft/FreeHand) • [🔗 project](https://microsoft.github.io/FreeHand/)
 
@@ -511,7 +531,7 @@ A general-purpose agent harness that gives models a shell, memory, and a meter w
 
 Vidu S3 is a family of real-time 1080p video models for character interaction, video editing, and code-driven gaming, built on mixture-of-experts backbones and supporting synchronized stereo views for spatial interaction.
 
-▲ 196 • 💬 3 • ⭐ 1,275 • 8d ago
+▲ 194 • 💬 3 • ⭐ 1,403 • 9d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.05429) • [💻 code](https://github.com/shengshu-ai/Vidu-S3) • [🔗 project](https://github.com/shengshu-ai/Vidu-S3)
 
@@ -525,21 +545,9 @@ Vidu S3 is a family of real-time 1080p video models for character interaction, v
 
 Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a selected subset) into compact, behavior-preserving implementations that cut downstream token cost. nanolize separates rewriting from verification. An agent rewrites the repository from scratch using a behavioral specification of the original. Tests and baseline outputs on the original repository are strengthened and frozen as behavior checks before testing any new code, verifying that the rewrite preserves the selected behavior. Across nine open-source repositories, including Detectron2, a well-known, large-scale computer vision framework, nanolize reduces code size measured in tokens by 45.3% on average while passing all 715 frozen behavior checks. Across 14 additional repositories spanning seven languages (including C, C++, Rust and Go), code size falls by 58.8% on average, passing all 603 frozen checks. On separate downstream Detectron2 understanding tasks, agents use 36.5% fewer tokens with the rewrite than with the original.
 
-▲ 23 • 💬 3 • ⭐ 916 • 4d ago
+▲ 24 • 💬 3 • ⭐ 953 • 5d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.10354) • [💻 code](https://github.com/NVlabs/nanolize) • [🔗 project](https://nvlabs.github.io/nanolize/)
-
----
-
-**[Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games](https://huggingface.co/papers/2612.02332)**
-
-*Weihao Tan, Zhiyuan Hu, Bairen Yi et al. (17 authors)*
-
-We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actions, Lumine 2 pairs a 24-second recent history with a multi-minute episodic history. Together with a custom serving engine, our Sliding-And-Sawtooth Hybrid (SASH) inference maintains this two-timescale memory over arbitrarily long sessions while running in real time on a single consumer-grade RTX 5090 GPU shared with the game. Trained on over 10,000 hours of gameplay across 134 games, Lumine 2 is, to our knowledge, the first agent to complete the entire main storylines of modern AAA games, finishing Cyberpunk 2077 in 23.7 hours and Marvel's Spider-Man 2 in about 23 hours. Starting from a fresh account, it completes the Mondstadt storyline of Genshin Impact in 14.3 hours. Notably, it also completes the main storyline of the Cyberpunk 2077: Phantom Liberty expansion, which was never seen during training. Beyond these titles, Lumine 2 delivers strong performance and makes hours of meaningful progress across more than 30 additional games spanning diverse genres, including World of Warcraft, Black Myth: Wukong, The Witcher 3, Diablo IV, and Death Stranding 2, as well as unseen titles such as Honkai: Star Rail and Phantom Blade Zero. Our analysis shows that low-level control is no longer the primary bottleneck; instead, recurring failures point to multimodal memory and in-context learning as the next frontier. We openly release the model weights, gameplay data, training recipe, and inference engine as a shared foundation toward multimodal intelligence living in continuous worlds.
-
-▲ 14 • 💬 2 • ⭐ 1,970 • 10d ago
-
-[🎓 arXiv](https://arxiv.org/abs/2612.02332) • [💻 code](https://github.com/LumineResearch/Lumine2) • [🔗 project](https://www.lumine2-ai.org/)
 
 ---
 
@@ -551,9 +559,21 @@ We introduce Lumine 2, an open generalist agent that completes full-length moder
 
 Harness² improves agent execution harnesses through recursive task-level refinement and continual harness-level learning, boosting performance across benchmarks without ground-truth verifiers.
 
-▲ 82 • 💬 5 • ⭐ 27,960 • 2mo ago
+▲ 82 • 💬 5 • ⭐ 28,031 • 2mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2610.14224) • [💻 code](https://github.com/google-research/harness2) • [🔗 project](https://harness2.github.io/)
+
+---
+
+**[Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games](https://huggingface.co/papers/2612.02332)**
+
+*Weihao Tan, Zhiyuan Hu, Bairen Yi et al. (17 authors)*
+
+We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actions, Lumine 2 pairs a 24-second recent history with a multi-minute episodic history. Together with a custom serving engine, our Sliding-And-Sawtooth Hybrid (SASH) inference maintains this two-timescale memory over arbitrarily long sessions while running in real time on a single consumer-grade RTX 5090 GPU shared with the game. Trained on over 10,000 hours of gameplay across 134 games, Lumine 2 is, to our knowledge, the first agent to complete the entire main storylines of modern AAA games, finishing Cyberpunk 2077 in 23.7 hours and Marvel's Spider-Man 2 in about 23 hours. Starting from a fresh account, it completes the Mondstadt storyline of Genshin Impact in 14.3 hours. Notably, it also completes the main storyline of the Cyberpunk 2077: Phantom Liberty expansion, which was never seen during training. Beyond these titles, Lumine 2 delivers strong performance and makes hours of meaningful progress across more than 30 additional games spanning diverse genres, including World of Warcraft, Black Myth: Wukong, The Witcher 3, Diablo IV, and Death Stranding 2, as well as unseen titles such as Honkai: Star Rail and Phantom Blade Zero. Our analysis shows that low-level control is no longer the primary bottleneck; instead, recurring failures point to multimodal memory and in-context learning as the next frontier. We openly release the model weights, gameplay data, training recipe, and inference engine as a shared foundation toward multimodal intelligence living in continuous worlds.
+
+▲ 15 • 💬 2 • ⭐ 2,045 • 11d ago
+
+[🎓 arXiv](https://arxiv.org/abs/2612.02332) • [💻 code](https://github.com/LumineResearch/Lumine2) • [🔗 project](https://www.lumine2-ai.org/)
 
 ---
 
@@ -563,23 +583,23 @@ Harness² improves agent execution harnesses through recursive task-level refine
 
 A multi-agent framework using large language models for stock trading simulates real-world trading firms, improving performance metrics like cumulative returns and Sharpe ratio.
 
-▲ 177 • 💬 6 • ⭐ 126,065 • 23mo ago
+▲ 177 • 💬 6 • ⭐ 126,094 • 23mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2412.20138) • [💻 code](https://github.com/tauricresearch/tradingagents)
 
 ---
 
-**[The Other Half of the Memory Wall: Serving 35B MoEs from SSD with Trained Routing Prediction](https://huggingface.co/papers/2609.18063)**
+**[Code as Pixels: Language Model Programs for Better Image Diffusion](https://huggingface.co/papers/2612.17346)**
 
-*Yu Lin, Yiming Wang, Runyuan Cai et al. (5 authors)*
+*Hongyang Du, Yunfei Xie, Cheng Wan et al. (10 authors)*
 
-🏢 Edge0
+🏢 USC Physical Superintelligence (PSI) Lab
 
-Edge0 enables efficient mixture-of-experts inference on consumer hardware by predicting expert routing ahead of time and using recovery adapters to maintain quality with minimal active memory.
+A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editing without fine-tuning.
 
-▲ 39 • 💬 10 • ⭐ 11,923 • 2mo ago
+▲ 31 • 💬 2 • ⭐ 229 • 2d ago
 
-[🎓 arXiv](https://arxiv.org/abs/2609.18063) • [💻 code](https://github.com/Edge0-AI/edge0)
+[🎓 arXiv](https://arxiv.org/abs/2612.17346) • [💻 code](https://github.com/Hongyang-Du/code_as_pixels) • [🔗 project](https://hongyang-du.github.io/code_as_pixels/)
 
 ---
 
@@ -591,36 +611,23 @@ Edge0 enables efficient mixture-of-experts inference on consumer hardware by pre
 
 WearAct is a streaming, high-quality, interactive virtual try-on framework that combines multi-task training with event-guided streaming reinforcement learning to model user-garment interactions and is evaluated by a new benchmark.
 
-▲ 67 • 💬 2 • ⭐ 255 • 3d ago
+▲ 45 • 💬 2 • ⭐ 314 • 4d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.13700) • [💻 code](https://github.com/TaobaoTmall-AlgorithmProducts/WearAct) • [🔗 project](https://taobaotmall-algorithmproducts.github.io/wearact/)
 
 ---
 
-**[AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](https://huggingface.co/papers/2612.13684)**
+**[TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents](https://huggingface.co/papers/2610.22732)**
 
-*Jiaqi Li, Yutong Bian, Yanglin Zhang et al. (10 authors)*
+*Aaron J. Li, Weijia Xu, Chandan Singh et al. (11 authors)*
 
-🏢 AmphionLive
+🏢 Microsoft Research
 
-AmphionLive is an open-source full-duplex voice agent that pairs a fast spoken frontend with an asynchronous LLM backend to enable real-time conversation, tool calls, and user interruptions, supported by a new multilingual dialogue corpus and a model suite.
+TokenEconomizer reduces recurring token costs of coding agents across sequential real-world tasks by pruning irrelevant tools, injecting micro-skills, and interrupting failure loops.
 
-▲ 18 • 💬 4 • ⭐ 227 • 3d ago
+▲ 21 • 💬 2 • ⭐ 8,849 • 1mo ago
 
-[🎓 arXiv](https://arxiv.org/abs/2612.13684) • [💻 code](https://github.com/AmphionTeam/AmphionLive) • [🔗 project](https://amphionlive.github.io/)
-
----
-
-**[Efficient Memory Management for Large Language Model Serving with
-  PagedAttention](https://huggingface.co/papers/2309.06180)**
-
-*Woosuk Kwon, Zhuohan Li, Siyuan Zhuang et al. (9 authors)*
-
-PagedAttention algorithm and vLLM system enhance the throughput of large language models by efficiently managing memory and reducing waste in the key-value cache.
-
-▲ 82 • 💬 1 • ⭐ 86,094 • 39mo ago
-
-[🎓 arXiv](https://arxiv.org/abs/2309.06180) • [💻 code](https://github.com/vllm-project/vllm)
+[🎓 arXiv](https://arxiv.org/abs/2610.22732) • [💻 code](https://github.com/microsoft/TokenEconomizer) • [🔗 project](https://tokeneconomizer.github.io/)
 
 ---
 
@@ -634,7 +641,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 18.0k • 🔱 1.4k • 16h ago
+⭐ 18.6k • 🔱 1.5k • 15m ago
 
 ---
 
@@ -644,7 +651,7 @@ Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS runni
 
 `Assembly` `assembly` `avx2` `bare-metal` `gpu` `llm`
 
-⭐ 7.0k • 🔱 1.0k • 17h ago
+⭐ 7.1k • 🔱 1.0k • 5h ago
 
 ---
 
@@ -654,57 +661,7 @@ The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 
 
 `TypeScript` `agent-skills` `ai-agents` `ai-game-generator` `claude-code` `codex`
 
-⭐ 6.7k • 🔱 1.0k • 2m ago
-
----
-
-**[ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar)**
-
-白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送
-
-`TypeScript`
-
-⭐ 5.5k • 🔱 668 • 25m ago
-
----
-
-**[pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers)**
-
-AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.
-
-`Python` `accessibility-testing` `ai-agents` `ai-testing` `android` `android-emulator`
-
-⭐ 4.3k • 🔱 500 • 50m ago
-
----
-
-**[opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm)**
-
-Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.
-
-`Python` `ai` `avx512` `cpu-inference` `edge-ai` `gguf`
-
-⭐ 3.7k • 🔱 425 • 1d ago
-
----
-
-**[qianyiai/KuroCat](https://github.com/qianyiai/KuroCat)**
-
-KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)
-
-`TypeScript` `3d` `ai-companion` `android` `bongo-cat` `bongocat`
-
-⭐ 3.3k • 🔱 416 • 1h ago
-
----
-
-**[Immortal-Protocols/lastbook](https://github.com/Immortal-Protocols/lastbook)**
-
-Offline knowledge AI, maps and videos for survival and rebuilding
-
-`Python`
-
-⭐ 3.3k • 🔱 420 • 4d ago
+⭐ 6.7k • 🔱 1.0k • 55m ago
 
 ---
 
@@ -714,7 +671,37 @@ Your own uncensored AI on your computer or phone. One command checks your device
 
 `Python` `abliterated` `cli` `gguf` `llm` `local-ai`
 
-⭐ 3.1k • 🔱 313 • 12h ago
+⭐ 5.2k • 🔱 511 • 1d ago
+
+---
+
+**[pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers)**
+
+AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.
+
+`Python` `accessibility-testing` `ai-agents` `ai-testing` `android` `android-emulator`
+
+⭐ 4.4k • 🔱 508 • 15h ago
+
+---
+
+**[opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm)**
+
+Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.
+
+`Python` `ai` `avx512` `cpu-inference` `edge-ai` `gguf`
+
+⭐ 3.4k • 🔱 425 • 2d ago
+
+---
+
+**[qianyiai/KuroCat](https://github.com/qianyiai/KuroCat)**
+
+KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)
+
+`TypeScript` `3d` `ai-companion` `android` `bongo-cat` `bongocat`
+
+⭐ 3.3k • 🔱 419 • 19h ago
 
 ---
 
@@ -724,7 +711,27 @@ Open-source, AI-native screen recorder. Record your screen and talk; AI agents l
 
 `Rust` `agent-readable` `ai-agents` `ai-screen-recorder` `arec` `claude-code`
 
-⭐ 2.5k • 🔱 4.4k • 12h ago
+⭐ 2.5k • 🔱 4.5k • 1d ago
+
+---
+
+**[sai2fast/zword](https://github.com/sai2fast/zword)**
+
+The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
+
+`Rust`
+
+⭐ 2.5k • 🔱 306 • 1d ago
+
+---
+
+**[sol1560/Captae](https://github.com/sol1560/Captae)**
+
+Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants
+
+`Rust` `browser-extension` `downloader` `mcp` `media-library` `rust`
+
+⭐ 2.4k • 🔱 287 • 9d ago
 
 ---
 
