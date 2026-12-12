@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-12T05:16:33.204806+00:00",
+  "data": {
+    "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+    "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+    "description": "Ledger advised users who sent bitcoin from Taproot addresses using Bitcoin app versions below 2.6.0 to treat the whole account as potentially at risk.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-917888596.jpg",
+    "favicon": "https://www.theblock.co/tbco/apple-touch-icon.png",
+    "site_name": "The Block",
+    "author": null,
+    "keywords": "ledger bitcoin"
+  }
+}

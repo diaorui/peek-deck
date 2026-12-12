@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-12T05:16:14.366761+00:00",
+  "data": {
+    "url": "https://openface.co/",
+    "title": "OpenFace \u2014 The Permanent Archive for Open-Source AI",
+    "description": "Censorship-resistant archival for open-source AI models and datasets. Deterministic BitTorrent v2 swarms, BEP-19 HTTP WebSeeds, zero-copy HF cache seeding, and drop-in HF_ENDPOINT compatibility.",
+    "image": "https://openface.co/og-card.png?v=3",
+    "favicon": "https://openface.co/logo.png",
+    "site_name": "OpenFace",
+    "author": null,
+    "keywords": null
+  }
+}
