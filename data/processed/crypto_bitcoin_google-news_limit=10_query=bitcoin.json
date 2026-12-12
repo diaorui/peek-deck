@@ -5,24 +5,84 @@
   "search_query": "bitcoin",
   "articles": [
     {
-      "headline": "Is Bitcoin dead, for real this time?",
-      "source": "The Economist",
-      "source_url": "https://www.economist.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYlU2VlhMeEVHSnRaOVRreWxYc0gtOGVYWllBV3dwVzI4MExFWGZYdngtb3NWclRnbXRSUDF4M0NVMWlIdHlKUjZwXzVaSlhxbXMxWWwxSkF1T0JiSXRtTVpILXZPbTc2MUNIQmRwZEdDUDQxYzMtLTBFZUFBUkEyM0hDVFFjRkdvYmNtanExbW9QYm1STmw1dQ?oc=5",
-      "pub_date": 1796756534.0,
-      "article_url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
+      "headline": "The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
+      "source": "Bloomberg",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbXBNVS1zdzFCalRsTm8xUHRxTFRtQ0RNbjJzM3A2UmRjR3c3MFR5QVpVYnVtQmdwWDNxQzRNZmhNYVNFNUlEYTdIWkRIYWlaSjlENE1QRkJkMnFyaWVIX3N1Y05HNEFtcGVVRmViOUZqdmVsaDBjeWlmWTBpX3FpT19PM2Q2WDNKcGd6WHQ1RHpUTU4xajRfUlhmZFJNMWM0VWszS21iMVlPd2twUjE2VjFZOA?oc=5",
+      "pub_date": 1797084000.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-12/the-bitcoin-faithful-are-losing-their-religion-and-cashing-out",
       "image": null,
       "description": null
     },
     {
-      "headline": "Ledger Confirms Taproot Flaw, Tells Users To Move Funds",
-      "source": "Bitcoin Magazine",
-      "source_url": "https://bitcoinmagazine.com",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WcFNqczhQNmdZbGdYbnhpM3RVcXI4YmJ4T0I1RFRIVTFJWW9RTDNxQzkyUkhMby1mQXVkYWlPUEFWWmExUnhXeDc0d1JuZ0ZFZmdBa0hMUDE0NFdVVnN5a0ttNEp6N3RkNEZBaE1xMFJVNy1aMVdIbER3?oc=5",
-      "pub_date": 1796999405.0,
-      "article_url": "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Ledger-Confirms-Flaw-in-Older-Bitcoin-App-Can-Expose-Taproot-Keys-Galaxy-Says-1211-BTC-At-Risk.jpg",
-      "description": "Ledger confirmed Friday that older versions of its Bitcoin app can put Taproot keys at risk, and said about 1 BTC has been identified in transactions \u201cconsistent with potential exploitation.\u201d"
+      "headline": "Companies That \"Invested\" in Bitcoin Are Learning a Grim Lesson Right Now",
+      "source": "Futurism",
+      "source_url": "https://futurism.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52d25FcW1MQVhBaVh6NzZrNDNUUFg4a3ZyLWFkdC1tbFhWS1RpX3BQaDBvRWFhN24tU0lDZGlWb3JUemEyak8yR002eGVERDJrbkhGdkJQWmlSbVZFN1RMbWtHejFzaGozWURr?oc=5",
+      "pub_date": 1797087000.0,
+      "article_url": "https://futurism.com/future-society/gamestop-bitcoin-losses",
+      "image": "https://futurism.com/wp-content/uploads/2026/12/gamestop-bitcoin-losses.jpg?quality=85&w=1200",
+      "description": "GameStop bought half a billion dollars worth of Bitcoin over a year ago, and it's now paying a steep price."
+    },
+    {
+      "headline": "Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRDlaVzRnX2NVQjQzTEctdlJXZG1YMVFMR2UxZzhQY0dHc1BzMGtuN0xUTlZubk1JODF1YUlKS1l6Mkx6NFhQYTF6OF95cU9DYms1RFhDM1ByUjNyWXp5MGtkb0p3S01lR2ZmZ183Y0FiQmFLNnVKVHBVcnFKMF82UDVQSkFMLUZ0ZmFPN0tVbHQwOGZMbDB2SnRQbnYzWWlsOHdjTF9WMW84YkswSTlDdmh4X3dXQQ?oc=5",
+      "pub_date": 1797107642.0,
+      "article_url": "https://www.fool.com/investing/2026/12/12/strategy-s-853-000-bitcoins-are-worth-37-less-than-what-it-paid-for-them/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fd9ed8ea54b3f1ff3fe91a49f7c0bbd855e8d7679-2400x1600.png&w=1200&op=resize",
+      "description": "The Bitcoin treasury pioneer appears to be spending shareholder money to prop up its preferred stock."
+    },
+    {
+      "headline": "Bitcoin at $50,000: Is AI a Real Threat to Its Encryption?",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUHpZb09kUGFzeFJzYjBQWUZicGxCbElNUnp0UHN6V0ZLQjdxODRxeEZ3LUgyMHZfWlJwYXhSQXRrSkwzZFNuMTZlQlJXUXUxWnIxZEZjUGFiQzJCMzVyZTlQdHNwSlpIajVuRklZdFhQRXowdTc2akZacm1PWHE1Z25sQWNRT1FSdXNSRWZ0T1E?oc=5",
+      "pub_date": 1797077222.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-50-000-ai-real-120702391.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/d804127a9df235a7a053b7673585259e7da9055ebc5f325086be7e74bb44fee0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F7c5717868c48bb23da9cc3239544d23d.jpg",
+      "description": "The scary headlines this month may say more about leverage than about broken encryption."
+    },
+    {
+      "headline": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVGZFTUVJbXdkVGJETllCVjVPU3pJNkM2RmNFOXNweHd3U3hEYm1laTRBUTBMczRHOGpscTBqVlRrNU1yUFZzVXdnaGJ1Y2FYUngwN2pyakcwTU5UclhMNVI4RFN1blN6cFppelY2RFZJRVZWOFA1cUFBeV9oOWxQZ1lSWlE4a1RTU3ZyYXFOSHdoaDlNbmZfdkJmT1NXTkRCOFZydTRCU2lBajJOcVBvZ1JJVTZzbkJKWENUYTdGRVJnQW9iSzlLY1VYSQ?oc=5",
+      "pub_date": 1797004474.0,
+      "article_url": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Is the Bitcoin Crash a Buying Opportunity?",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzRBdjJuTnI0cUJzcFh1QWxPdFdtcG5fcEE5Q3A0ZzU5c1BBTTc2WHhjSUlQblBSWmxTYVVUeFlEMWoyM0tXVHloRVNmeGFKbHY0Z2M2TDUwQl9Kalc1YThqRXN3MFE2RkRsRXQyTV9FNWkxQVZ0OUpCSnRHR3ZJS0c2WHhJRE1ReS1uMw?oc=5",
+      "pub_date": 1797079201.0,
+      "article_url": "https://www.fool.com/investing/2026/12/12/is-the-bitcoin-crash-a-buying-opportunity/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fbe9b2859216402424c866a8980b450ef4386ae61-5423x4608.jpg&w=1200&op=resize",
+      "description": "Disruptive technologies can also get disrupted."
+    },
+    {
+      "headline": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcVViekViNUhraUtFTHBqQUt3R29GVTJZeWI5Mlpjbm9QQ0VsaUhPR2VQcGlNekxjTFFwRDZfR1c3LUVSX3Vwcm12dXF2V0VoRlppMlJpYzNEdS1Ra0lneU5TWUVWNGpnUmpnbGJqSHlIT2RhaDd0c2hranhXazJ0MGl2alBQRndjSmk0b3FONndYNFJDOVgxbmtoYzJMYmxRU0xnM1plNTVPVEI1dGRCV2FILTFSRWN5U3BkRTNpdjVYa09lMjlCanZqX3c?oc=5",
+      "pub_date": 1797097428.0,
+      "article_url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Trump Media Bet The House On Bitcoin Just Before 'Holy Grail' Nuke Merger Closes",
+      "source": "Investor's Business Daily",
+      "source_url": "https://www.investors.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWlWUE5iclVDV0VYaV9mOHdMc0EzanJIQU5Hakl3T3ppZk5qN3Q4OHc4UnowSTBxUmR4VGpMLUl3U1BkaTZqMnJNcHQtLTZxTnFHR05KTkpQbWNtZXctLXZEb012bXRBNENXckoyNjlXR3pqMGtEM1k5dUdDOFJoUjFXMHpMdWhNcnRVMHhHbw?oc=5",
+      "pub_date": 1797081480.0,
+      "article_url": "https://www.investors.com/news/trump-media-djt-stock-nuclear-fusion-tae-bitcoin-loans/",
+      "image": "https://www.investors.com/wp-content/uploads/2025/11/Stock-Trump-chinUp-shut.jpg",
+      "description": "Trump Media just put all its cash at risk by leveraging up on bitcoin, despite nuclear fusion merger partner TAE's $1 billion funding need."
     },
     {
       "headline": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
@@ -35,76 +95,16 @@
       "description": null
     },
     {
-      "headline": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
-      "source": "The Block",
-      "source_url": "https://www.theblock.co",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOWpua280TXFINTY3Y1ljYUQ2dXlaTXJDblg0aXF1R0UyZkJLRklfYjYtVWRIU3FsU21xUEt6dlNlT1ZZaXdnQnZnS2lDVkpSM2VkbENMRjl0ZXFsZE9OWXVQUjFoNWhMRkpNNUJib21WZFNGbmZTUHVrbG9TZUtPUXYtb0FndWZsYnhsR2FiOGpNMzM4SnpfS3dzWDN6Y1ZNc2pWcTYwSUZ0czVVRkFvYTdWWFE0Q1lTazZrYjlOTEpMenozRmxHTjBVdkZEd05BUlNaSlREcmNrOWJteEpnclFQUm9ZejZtT0hR?oc=5",
-      "pub_date": 1796994840.0,
-      "article_url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-917888596.jpg",
-      "description": "Ledger advised users who sent bitcoin from Taproot addresses using Bitcoin app versions below 2.6.0 to treat the whole account as potentially at risk."
-    },
-    {
-      "headline": "Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency \u2014 Echoes Elon Musk's Energy Thesis",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZW5tNHdJX21oTzlKS1JEOFFNdDJ2aW5OcERrYnNrbjhmcUl2RzFNN0hDaHZyLTUzeHFBVUQ2XzFBallzY1ZicUFCUk1hWWZFYmNabVBOSFpfWlNEWVRTRlpIcWVlbmlqREV3M0F2Znkwc0NBbDdkMmE4U1FtbWw4ckY2bm04OVhXUXBOektMZFpWOTdqWWpsQVR6bk1vLUE?oc=5",
-      "pub_date": 1797048660.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-ceo-brian-armstrong-says-041151404.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/b9f9fcd804600ba24b9ad956a7afe631a9e2b89f19c72c902e5599968a04c25b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F5ef71901f4fd6bf504c2e2a4e58679aa.jpg",
-      "description": "According to the CEO, Bitcoin is an existing currency backed by energy and computing resources, unlike traditional fiat currencies."
-    },
-    {
-      "headline": "Satoshi\u2019s $52 Billion Fortune Looms Over Bitcoin\u2019s Quantum Fight",
-      "source": "Bloomberg",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMFRGVHhKWHhkYUlTNWR4ajFEeUxFWGhnbXhKLWVuNGFmcUgyTS1KWjNLWnEtRGNXODlYUkNhd1Ywc0dmWTVRODVrOXhGcVctMlpKYlpfd0pMT3BmUnVib0tVZXdnSXg2dDYzUlE4RUZNSTBKcUpCbEQ1TEZZNlB3NmFXRHE0dnV4VlhpLWhDV0hIamRjdm9PeS1MZW9RRVNkOFpkMTZNMjAyc3l1V3d6Q0ZIX2g?oc=5",
-      "pub_date": 1796994000.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-11/satoshi-s-52-billion-fortune-looms-over-bitcoin-s-quantum-fight",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling",
-      "source": "WSJ",
-      "source_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNTlVVTRNTE5hMVlROW50RDBpU0FPaS01SHVGREdFalF3U21vLXZ6US1pMFpQQ3hTYktudjFHVEdQNEx3ZTFFY1pxZkhKeDdxWlBVbjBUdWJWdjRLUGlORUQxMmxKMFlMTHJ2dXVUYnlWMkRmU0gzUlJIXzN3UjlhdnhDTnF4MjBTV2djRW9COUloRHJuZWw3d0RXQ0VjcF8tSmJlbVhTdWhrTDd3a09XMFF3?oc=5",
-      "pub_date": 1796976960.0,
-      "article_url": "https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Donald Trump\u2019s Bitcoin Problem",
-      "source": "Mother Jones",
-      "source_url": "https://www.motherjones.com",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcmtGSk5tSktlNHcwLVRLSFpUOGI3Qk1iM0VqdmRWVmFIQzNhWlJyRGRqQkM3X1ltRGRYdzluSFkxREc4eXprbVpMNWpLS2FmeFppTkxJbnJtdWhaRFBrMHdKRTNoZmdYems5YzQtcTBqWUYwMDFWajQ1NjM0WHh0ZQ?oc=5",
-      "pub_date": 1796844911.0,
-      "article_url": "https://www.motherjones.com/politics/2026/12/donald-trumps-bitcoin-problem/",
-      "image": "https://www.motherjones.com/wp-content/uploads/2026/12/29261298TrumpBitcoin.jpg?w=1200&h=630&crop=1",
-      "description": "The president\u2019s media company bet big on crypto. It\u2019s not going well."
-    },
-    {
-      "headline": "This Billionaire Says Bitcoin Goes to Zero, but Its Past Says Otherwise",
-      "source": "The Motley Fool",
-      "source_url": "https://www.fool.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaG5YeWliTmhHUUxhTDNWR3NHTHFwbkpSa1JZaUd1STAyN1FyTmVQNHEwNl9jOHBtVU9qWFlScWdyOGlUbzJidVZpdGJuNS1rM3lhVUE2LUZ2b0RrS25yOHNsa1pGeF85VXRlVXFpRlV3M1VvSUd2OXh4VndWekM0c2dTcVJIY1RzaC05dFEteTN6VjZfaTJpbzVES21VWi1YNFUxYkJZUnVPdmNpeHd5UFZLdw?oc=5",
-      "pub_date": 1797007682.0,
-      "article_url": "https://www.fool.com/investing/2026/12/11/this-billionaire-says-bitcoin-goes-to-zero-but-its-past-says-otherwise/",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7a9a93152f9566a955d6752b2d4b927e5118c899-5000x2800.jpg&w=1200&op=resize",
-      "description": "A billionaire investor's scenario for Bitcoin dropping all the way to zero hinges on a hack and an upgrade that never happens."
-    },
-    {
-      "headline": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeGRtSUJ2YW0xZEpGZVV2aGxlUl9Vb040S2dKNHhVbjZGWTRZeDFUbmNiQjg1djl5UzhEdERNZHA5RjF3d2UtOW1FaGZ5RDcyRk5kVjdreDhzYS1mUC1UVjBMdi1peTkyR0N4MGNlYjNOa2xNRThma2QyZDljSndPUtIBhgFBVV95cUxNeEE4VkVsVnlrVUc1cXJOdVhDdWk4SDFiSXJ4b0kwTTBsMlh5X0s2Mzg1S2tlNmtWY2Y5N3c2NlZwOVBvN1QxT1c0Z0V2cmpRa3c0MDF1SXdJRWdhMkpLa2VlYm9MZkdSZldLSTczcUlYOFh5eUtuLVg5WU5MNGlCOGxRTERJdw?oc=5",
-      "pub_date": 1796904105.0,
-      "article_url": "https://www.cnbc.com/2026/12/10/bitcoin-price-cryptocurrency-investing.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108566636-1796756751813-gettyimages-2307678303-Bitcoin.jpeg?v=1796756790&w=1920&h=1080",
-      "description": "Bitcoin was built on lack of trust in banks and faith in a new decentralized finance era. That's being tested by the crypto price decline, including in ETFs."
+      "headline": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50RHg2VExTSjEwQ3JWMS1GOGFoLW5mbGFQY0xKYVcxT0RSM0NGQ1JnbU9TR0lmeHFISnR0T2FMYW9OOHZ4UV9VaU1SaHl3TGVPUUk4azB2cGZEdWdzRTkwcjdXdnJ5SktiU1BLeUp3N1hyMVYwX2ozTVhXVjZJdEk?oc=5",
+      "pub_date": 1797076080.0,
+      "article_url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB0c1n3jza7Gj12G5r3LvSPBre5oa2CVFKTGzkEe7tDQuS7UsL5MNZgBqtm8NO4sOHS2X7QEF-Qm7SxsLS3rnVnHaMKzKS48C5kWrVzbWetJiVyBmlIFJayWiK_VeaZphL7jfJ7UOKjRq3yg3WCiSqNaO8SZpqlAQZx9je-q9eD2BvfVhroKo8i7t3DB3o/s1700-nu-rw-lo-l85-e365/leger.png",
+      "description": "Ledger says a signing flaw can expose keys for Taproot accounts that sent bitcoin with older apps; affected users should update and move funds."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-12T05:16:46.715096+00:00"
+  "fetched_at": "2026-12-12T20:57:49.925559+00:00"
 }
