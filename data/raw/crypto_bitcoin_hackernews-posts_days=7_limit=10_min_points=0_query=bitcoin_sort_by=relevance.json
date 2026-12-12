@@ -19,20 +19,6 @@
       "site_name": "coindesk.com"
     },
     {
-      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
-      "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
-      "hn_url": "https://news.ycombinator.com/item?id=50763308",
-      "author": "futurecat",
-      "points": 222,
-      "num_comments": 52,
-      "created_at": "2026-12-04T16:47:29Z",
-      "object_id": "50763308",
-      "image": "https://harmonique.one/rails/active_storage/blobs/eyJfcmFpbHMiOnsiZGF0YSI6MTA2NiwicHVyIjoiYmxvYl9pZCJ9fQ==--04c87b09b51daf60f177de64172df83fe210f9a5/secp256k1-og.jpg",
-      "description": "Bitcoin's elliptic curve, secp256k1, drawn in ink by a pen plotter as a god, a sci-fi world, a manga hero and a prehistoric statue. Plots for sale.",
-      "favicon": "https://harmonique.one/apple-touch-icon.png",
-      "site_name": "Harmonique"
-    },
-    {
       "title": "13 Quantum Computers with 1450 Qubits Could Crack a Bitcoin Key in 21 Seconds",
       "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
       "hn_url": "https://news.ycombinator.com/item?id=50828826",
@@ -45,20 +31,6 @@
       "description": "Google researchers estimate that networked quantum computers could break Bitcoin's cryptography before transactions are confirmed.",
       "favicon": "https://cdn.decrypt.co/wp-content/themes/decrypt-media/assets/images/favicon-96x96.png",
       "site_name": "Decrypt"
-    },
-    {
-      "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
-      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50765013",
-      "author": "zzzeek",
-      "points": 53,
-      "num_comments": 33,
-      "created_at": "2026-12-04T18:44:07Z",
-      "object_id": "50765013",
-      "image": "https://image.cnbcfm.com/api/v1/image/108268515-1771860022960-gettyimages-2260000027-raa-trumpmem260208_npy20.jpeg?v=1771860130&w=1920&h=1080",
-      "description": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
-      "favicon": "https://fm.cnbc.com/applications/cnbc.com/resources/img/CNBC_LOGO_FAVICON_1C_KO_RGB.ico",
-      "site_name": "CNBC"
     },
     {
       "title": "Practical Quantum Safe Bitcoin",
@@ -89,6 +61,20 @@
       "site_name": "texastribune.org"
     },
     {
+      "title": "Is Bitcoin dead, for real this time?",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
+      "hn_url": "https://news.ycombinator.com/item?id=50844779",
+      "author": "FabHK",
+      "points": 20,
+      "num_comments": 16,
+      "created_at": "2026-12-10T21:26:55Z",
+      "object_id": "50844779",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": "economist.com"
+    },
+    {
       "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption",
       "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
       "hn_url": "https://news.ycombinator.com/item?id=50790346",
@@ -101,20 +87,6 @@
       "description": null,
       "favicon": null,
       "site_name": "reuters.com"
-    },
-    {
-      "title": "Is Bitcoin dead, for real this time?",
-      "url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
-      "hn_url": "https://news.ycombinator.com/item?id=50844779",
-      "author": "FabHK",
-      "points": 17,
-      "num_comments": 14,
-      "created_at": "2026-12-10T21:26:55Z",
-      "object_id": "50844779",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": "economist.com"
     },
     {
       "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
@@ -143,9 +115,37 @@
       "description": null,
       "favicon": null,
       "site_name": null
+    },
+    {
+      "title": "No new Bitcoin puzzle cracked since July 2026",
+      "url": "https://btcpuzzle.info/puzzles",
+      "hn_url": "https://news.ycombinator.com/item?id=50774828",
+      "author": "jwpapi",
+      "points": 14,
+      "num_comments": 4,
+      "created_at": "2026-12-05T16:02:33Z",
+      "object_id": "50774828",
+      "image": "https://btcpuzzle.info/icons/og-image.png?v=y193VQrotaO8_8v_Er9CJt1aseaiaa-DGEe2hDDmqx0",
+      "description": "The list of all 160 Bitcoin puzzle wallets: addresses, rewards, found private keys and the puzzles the pool is scanning.",
+      "favicon": "https://btcpuzzle.info/icons/apple-touch-icon.png?v=vXuHRPKqbgheEytfVuoTsQ_X9e2Uu5Hu037VfCDaVRU",
+      "site_name": "BTC Puzzle"
+    },
+    {
+      "title": "Musk's Bitcoin bet at Tesla and SpaceX is starting to look like a bad idea",
+      "url": "https://electrek.co/2026/12/03/musk-bitcoin-tesla-spacex-crash-bad-idea/",
+      "hn_url": "https://news.ycombinator.com/item?id=50787500",
+      "author": "MilnerRoute",
+      "points": 14,
+      "num_comments": 3,
+      "created_at": "2026-12-06T20:40:10Z",
+      "object_id": "50787500",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2025/05/Elon-Musk-Tesla-Money-hero.png?resize=1200,628",
+      "description": "Bitcoin's crash to $51K has wiped nearly $1 billion off Tesla and SpaceX's 30,221 BTC since September, and Tesla faces a ~$371M Q4 hit.",
+      "favicon": "https://electrek.co/wp-content/uploads/sites/3/2017/03/electrek.png?w=180",
+      "site_name": "Electrek"
     }
   ],
-  "total_hits": 45,
+  "total_hits": 46,
   "has_metadata": true,
-  "fetched_at": "2026-12-11T11:40:58.208532+00:00"
+  "fetched_at": "2026-12-12T05:16:15.368507+00:00"
 }
