@@ -89,48 +89,6 @@
       "site_name": "reuters.com"
     },
     {
-      "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
-      "url": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50770557",
-      "author": "jonbaer",
-      "points": 17,
-      "num_comments": 0,
-      "created_at": "2026-12-05T05:18:06Z",
-      "object_id": "50770557",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": "nytimes.com"
-    },
-    {
-      "title": "What if Bitcoin got cracked and nothing replaced it? It just went away.",
-      "url": "https://news.ycombinator.com/item?id=50773466",
-      "hn_url": "https://news.ycombinator.com/item?id=50773466",
-      "author": "AbstractH24",
-      "points": 16,
-      "num_comments": 33,
-      "created_at": "2026-12-05T13:44:51Z",
-      "object_id": "50773466",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": null
-    },
-    {
-      "title": "No new Bitcoin puzzle cracked since July 2026",
-      "url": "https://btcpuzzle.info/puzzles",
-      "hn_url": "https://news.ycombinator.com/item?id=50774828",
-      "author": "jwpapi",
-      "points": 14,
-      "num_comments": 4,
-      "created_at": "2026-12-05T16:02:33Z",
-      "object_id": "50774828",
-      "image": "https://btcpuzzle.info/icons/og-image.png?v=y193VQrotaO8_8v_Er9CJt1aseaiaa-DGEe2hDDmqx0",
-      "description": "The list of all 160 Bitcoin puzzle wallets: addresses, rewards, found private keys and the puzzles the pool is scanning.",
-      "favicon": "https://btcpuzzle.info/icons/apple-touch-icon.png?v=vXuHRPKqbgheEytfVuoTsQ_X9e2Uu5Hu037VfCDaVRU",
-      "site_name": "BTC Puzzle"
-    },
-    {
       "title": "Musk's Bitcoin bet at Tesla and SpaceX is starting to look like a bad idea",
       "url": "https://electrek.co/2026/12/03/musk-bitcoin-tesla-spacex-crash-bad-idea/",
       "hn_url": "https://news.ycombinator.com/item?id=50787500",
@@ -143,9 +101,51 @@
       "description": "Bitcoin's crash to $51K has wiped nearly $1 billion off Tesla and SpaceX's 30,221 BTC since September, and Tesla faces a ~$371M Q4 hit.",
       "favicon": "https://electrek.co/wp-content/uploads/sites/3/2017/03/electrek.png?w=180",
       "site_name": "Electrek"
+    },
+    {
+      "title": "Steal My Bitcoin (Again)",
+      "url": "https://stealmybitcoin.com/index.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50779180",
+      "author": "cloudlandsdev",
+      "points": 12,
+      "num_comments": 1,
+      "created_at": "2026-12-05T23:35:46Z",
+      "object_id": "50779180",
+      "image": null,
+      "description": "Recover a flag encrypted with P-256 and CMS in the second Steal my Bitcoin challenge.",
+      "favicon": "https://stealmybitcoin.com/favicon.ico",
+      "site_name": "stealmybitcoin.com"
+    },
+    {
+      "title": "Bitcoin is down 67%, right on cycle. Is the halving/price relation still there?",
+      "url": "https://blockchainli.com/blog/bitcoins-recent-crash-its-not-due",
+      "hn_url": "https://news.ycombinator.com/item?id=50817075",
+      "author": "bokmann",
+      "points": 9,
+      "num_comments": 1,
+      "created_at": "2026-12-09T01:15:07Z",
+      "object_id": "50817075",
+      "image": "https://blockchainli.com/media/blog/1e6f5518-429c-47ab-86c2-26aea5fa814e_1344x650.png",
+      "description": "Bitcoin is down 67% from its peak of $126K, crypto analysts say it follow the predictable 4-year halvening cycle. Coincidence? It actually might be.",
+      "favicon": "https://blockchainli.com/images/favicon/apple-touch-icon.png",
+      "site_name": "Blockchainli"
+    },
+    {
+      "title": "Is Bitcoin dead, for real this time?",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
+      "hn_url": "https://news.ycombinator.com/item?id=50813466",
+      "author": "thm",
+      "points": 6,
+      "num_comments": 1,
+      "created_at": "2026-12-08T19:43:24Z",
+      "object_id": "50813466",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": "economist.com"
     }
   ],
-  "total_hits": 46,
+  "total_hits": 40,
   "has_metadata": true,
-  "fetched_at": "2026-12-12T05:16:15.368507+00:00"
+  "fetched_at": "2026-12-12T20:57:21.633707+00:00"
 }
