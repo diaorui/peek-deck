@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-12T20:57:46.069355+00:00",
+  "data": {
+    "url": "https://cryptobriefing.com/etherscan-likely-quantum-safe-label/",
+    "title": "Etherscan labels Ethereum addresses that have never sent transactions as likely quantum-safe",
+    "description": "Etherscan now tags Ethereum addresses that have never sent a transaction as Likely Quantum-Safe, since their public keys remain hidden.",
+    "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/11063347/library-etherscan-labels-ethereum-addresses-that-have-never-sent.jpg",
+    "favicon": "https://cryptobriefing.com/wp-content/themes/cryptobriefing-lovable/assets/img/brand/apple-touch-icon.png",
+    "site_name": "Crypto Briefing",
+    "author": "Vivian Nguyen",
+    "keywords": null
+  }
+}

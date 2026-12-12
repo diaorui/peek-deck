@@ -5,54 +5,24 @@
   "search_query": "robotics",
   "articles": [
     {
-      "headline": "An AI Startup Is Enlisting Robots to Break China\u2019s Grip on Manufacturing",
-      "source": "WIRED",
-      "source_url": "https://www.wired.com",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5LTBKTmdOVnNURjcyM1JYOVdCbnZNV2RuaUV4TEY1dHQzNUVEbUd6bGR5U0JvOUZvcVR5UTZrWVNKRkNZaW9PejJpRlp4TXBYeUt3MVZ4TnFjRVVGSkktOVhiSXVsbTU3cnlXeTZZT1pfa3RKRTBKSTdB?oc=5",
-      "pub_date": 1796889600.0,
-      "article_url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-      "image": "https://media.wired.com/photos/6b171f8a7eee16fad0752cbf/191:100/w_1280,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business-DSC07397_BTS.jpg",
-      "description": "Black Forest Labs made its name building AI models that generate images. It\u2019s betting it can use that technology to power robots\u2014and return Europe to its former industrial glory."
+      "headline": "Ex-Nvidia and Meta researchers raise $12M for AI that lets factory robots learn the job from one demo",
+      "source": "GeekWire",
+      "source_url": "https://www.geekwire.com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOVE1Tkd3akZnUVEwZWFQZFkyaGFiN0RpeUxiMHFuYXNVWi1ha0t6Q0sxNl95S3FmMTZzYWVTQUR0M0FxeG8wUWFYQ1hVRmlTdUFDb00yZGdVamg5NVpUQVBuSzNEVWptWUZhWTBqUnJIa3F2ZHFabmZZbFlTQzVUdE5QOEtLR2Y0TzR3YzN0RV9FeW9jWU5OSGZpcDltZENwenNsdy1lYXhwdUtnTFdPMVhEeElXYjA4Y3hXa25qd09kcHB5ejJXUVNn?oc=5",
+      "pub_date": 1797004743.0,
+      "article_url": "https://www.geekwire.com/2026/former-nvidia-robotics-leaders-raise-12m-for-ai-that-learns-electronics-assembly-from-a-single-demo/",
+      "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/reflection-robotics-founders.jpg",
+      "description": "Reflection Robotics unveiled RM-1, an AI model it says can learn precise assembly tasks from a single demonstration, and disclosed a $12 million seed round. The six-person company says a robot can go from demo to deployment in about half a day, using arms factories already own."
     },
     {
-      "headline": "Robotics startup Microagi in talks to raise over $100 million at $1.1 billion valuation",
-      "source": "Business Insider",
-      "source_url": "https://www.businessinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSFFtWXA0R3FmaHBBWTA5S1FGVlpycS1HYm5WampreGdsZ1luNkRPVWtBOV9CZVVmT24wbE5CTDVNTzdkRlNxTVNHbEgtaUotRm8wSVRaajhWWHV0VGNVQzZqX3FIY0ZVWW9ZSWViZEFOS3NYMHg2eWpNaEtidG9xMTk4Y2Z4eW1l?oc=5",
-      "pub_date": 1796810400.0,
-      "article_url": "https://www.businessinsider.com/microagi-robotics-funding-talks-billion-valuation",
-      "image": "https://i.insider.com/6b18771d05ebedb9d388a18c?width=1200&format=jpeg",
-      "description": "The Munich robotics startup is in talks to raise more than $100 million at a $1.1 billion valuation."
-    },
-    {
-      "headline": "Black Forest Labs acquires ETH spinout Mimic Robotics to bolster its physical AI bet",
-      "source": "Sifted",
-      "source_url": "https://sifted.eu",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOFctZmlNY3daTXBjNnM4SGgta1kzdE1DdFFvMDJmd2xEamlUSTBvbkRLRU4xelIxdWVKYldMZWpHTmJXLUlvREV3V2NUc1dibUw1cXZFZ3Y0UnNHdHctTTA3R3RuNExPNklDbU41V3hDOWNXZTNFS0JUYzFEMmwtaGpFTlhCNGhyTXdiT0lzcERxb0FfczVhS1VKdlhoNXJzY3VVSVhyUUIwMExET3FaUg?oc=5",
-      "pub_date": 1796890761.0,
-      "article_url": "https://sifted.eu/articles/black-forest-labs-acquires-eth-spinout-mimic-robotics-to-bolster-its-physical-ai-bet",
-      "image": "https://images.sifted.eu/cdn-cgi/image/width=800,quality=75,fit=cover,format=auto/wp-content/uploads/2025/10/31161635/mimics-Humanoid-Robot-Hands-Learn-from-Human-Action.jpg",
-      "description": "The nine-figure deal builds on a partnership between Mimic Robots and Black Forest Labs, and aims to make robots for manufacturing work"
-    },
-    {
-      "headline": "China shows armed humanoid robots: Are these the soldiers of tomorrow?",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZUFkc0ZlQUl4bTA2bkVmb3g2UGN0X1dDRzJYSEI3Y0E0d3FEbnlNLU5NazlJUGd6OFg1RHQ1RV9QeG1kVlFmbDYwc3V2NURwekJINzNwTFlxM2dHRllMQkFlalFsemxlZ3pVZVNNOUdfdURaTlpXOWpYendxNlZ1Z1NPemd6TzZtbkR4TjNEVnE4Q3ZUeHRZR1dLX3BGclQ0Z3B5ZF93VHVra0FyM3g40gG0AUFVX3lxTE5BWm9Ldkl3NVdYcmdqM09weW5pVnBHRk9Dc1J2c3d6WGd1ZThXX1ZrdFBLS29NaGQwNnk0NGJSVmVzQ29xQm1OMDNpaVJ3ZmVocUtTckY3SV9nWGNkTXhJZHZGLUd6SEZ3bjEzRGFSNWNYb2dWOVdRa19ESTN5LUR0Z0NPNjJXTWIyR1puTVNyVnlfMExKalc3aFh1am1QcWtFLVZFS3dYZ1IxODJ3SVdtRW5vaw?oc=5",
-      "pub_date": 1796994159.0,
-      "article_url": "https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T062010Z_922037246_RC2W2PAT05B9_RTRMADP_3_CHINA-AIRSHOW-ROBOTS-1796991161_c4c71a-1796991688.jpg?resize=1200%2C630&quality=80",
-      "description": "China also displayed upgraded anti-submarine aircraft, new drone weapons and capabilities at this week's airshow."
-    },
-    {
-      "headline": "Potential deployment of humanoid robots to Gaza prompts concerns",
-      "source": "NewsNation",
-      "source_url": "https://www.newsnationnow.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91ckYtT0dGMy1ocVBMVGlfMDZXWUYwVXR0TklEUWdhcld4M2FmY0Zpb3pJR3FhZU5GZVEwLVlJZndwVTFDY2dtQ2dwNGZjVDlfckNlZ3E0WWVNeE54WnAxNk5mTEJEcXUzSC0zaUtLUXhDSmhYd0NRV29iOXVhR1nSAYQBQVVfeXFMUEl1QzBnQ3BmODl5OS1kcHZ1UmVEWkZwQzJEWE5LcTZ4VVdnUndEOVlPRDNxWW10QVpJdWYzeUx3RFA4OF9nRDBod1lDbGozV2FzdWthclJZTksxZE81RURzYVpnMnJuVGN3clZENGI3OHJqTk56X1R4dWJDc3ZYb0xPWVVt?oc=5",
-      "pub_date": 1797021916.0,
-      "article_url": "https://www.newsnationnow.com/business/tech/humanoid-robots-gaza-concerns/",
-      "image": null,
-      "description": null
+      "headline": "Amazon\u2019s Fauna wants to build \u2018robots for everyone.\u2019 Its humanoids still have a way to go",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2ZTRmpPM0tfVkxfYXROdXI1RDlOdE9vbU5QblJDUG5Qbk1YZXpKY0RMLWYtdWpyRUozY0twdjM0UFpjXzdHN2F6SjJZOWp4ZUp3emFLRXJCOWRqZUdrZXlzdUY2N19yTDk1NmZ0RVlTR28yTWtoUXdYSFN1QmlWd0V5bUhZT3k1MUhVM1IwUWVFLVViZUNBUVBTTmhIX0XSAaQBQVVfeXFMTzQ1Q2FFWXMtZl94MDZITzk0bi1mWHlRQXhRQW54NE5vOEtTMjByN18tSnVjRVlWMV9Fc0hDd09BbWRKcWNJVUlEOE13VnlQR21EaEpFOXphRnAyU1Q5WTcybkZoWEhwU2pNMUlCeHIyak9DQV9IOHl4V2wwVnpwX0x5YTV6SUlwR0tfVlJwYWxmQmNYX1NhWWxLUDBTbDJrZDVYRVE?oc=5",
+      "pub_date": 1797080401.0,
+      "article_url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108569663-1797025585125-FAUNA_ROBOTICS_Dance.jpeg?v=1797025659&w=1920&h=1080",
+      "description": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home."
     },
     {
       "headline": "Humanoid robot soldier wows China air show, but combat use may be years away",
@@ -65,8 +35,18 @@
       "description": null
     },
     {
+      "headline": "China shows armed humanoid robots: Are these the soldiers of tomorrow?",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZUFkc0ZlQUl4bTA2bkVmb3g2UGN0X1dDRzJYSEI3Y0E0d3FEbnlNLU5NazlJUGd6OFg1RHQ1RV9QeG1kVlFmbDYwc3V2NURwekJINzNwTFlxM2dHRllMQkFlalFsemxlZ3pVZVNNOUdfdURaTlpXOWpYendxNlZ1Z1NPemd6TzZtbkR4TjNEVnE4Q3ZUeHRZR1dLX3BGclQ0Z3B5ZF93VHVra0FyM3g40gG0AUFVX3lxTE5BWm9Ldkl3NVdYcmdqM09weW5pVnBHRk9Dc1J2c3d6WGd1ZThXX1ZrdFBLS29NaGQwNnk0NGJSVmVzQ29xQm1OMDNpaVJ3ZmVocUtTckY3SV9nWGNkTXhJZHZGLUd6SEZ3bjEzRGFSNWNYb2dWOVdRa19ESTN5LUR0Z0NPNjJXTWIyR1puTVNyVnlfMExKalc3aFh1am1QcWtFLVZFS3dYZ1IxODJ3SVdtRW5vaw?oc=5",
+      "pub_date": 1796994159.0,
+      "article_url": "https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T062010Z_922037246_RC2W2PAT05B9_RTRMADP_3_CHINA-AIRSHOW-ROBOTS-1796991161_c4c71a-1796991688.jpg?resize=1200%2C630&quality=80",
+      "description": "China also displayed upgraded anti-submarine aircraft, new drone weapons and capabilities at this week's airshow."
+    },
+    {
       "headline": "Robot \u2018Children\u2019 Are Becoming Real Family in Aging Japan",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "source_url": "https://www.bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdTcyRGJXZ3pKUURPNnJDUzgzdlBhMTBtcTVmcnJZOU0zakhsblFFdmVTemIxZHVwdnJ1TnRmY1pJaU1scDdWa0FSQWdmY2h4UmNFMVBUeDNsbWJHeE1GcERBb0JUb2FOMnZKY2lzQzNBTGc0YWRBelNRNkZienhzLTJfREVFSHlTaUN3VUZheTU0QlVuYW1ENXpFVHYtX3V5a1VYRnlwNFVFcWVpektaNm1TTFZKSm5jYWk0?oc=5",
       "pub_date": 1796950800.0,
@@ -75,24 +55,34 @@
       "description": null
     },
     {
-      "headline": "Ex-Nvidia and Meta researchers raise $12M for AI that lets factory robots learn the job from one demo",
-      "source": "GeekWire",
-      "source_url": "https://www.geekwire.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOVE1Tkd3akZnUVEwZWFQZFkyaGFiN0RpeUxiMHFuYXNVWi1ha0t6Q0sxNl95S3FmMTZzYWVTQUR0M0FxeG8wUWFYQ1hVRmlTdUFDb00yZGdVamg5NVpUQVBuSzNEVWptWUZhWTBqUnJIa3F2ZHFabmZZbFlTQzVUdE5QOEtLR2Y0TzR3YzN0RV9FeW9jWU5OSGZpcDltZENwenNsdy1lYXhwdUtnTFdPMVhEeElXYjA4Y3hXa25qd09kcHB5ejJXUVNn?oc=5",
-      "pub_date": 1797004743.0,
-      "article_url": "https://www.geekwire.com/2026/former-nvidia-robotics-leaders-raise-12m-for-ai-that-learns-electronics-assembly-from-a-single-demo/",
-      "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/reflection-robotics-founders.jpg",
-      "description": "Reflection Robotics unveiled RM-1, an AI model it says can learn precise assembly tasks from a single demonstration, and disclosed a $12 million seed round. The six-person company says a robot can go from demo to deployment in about half a day, using arms factories already own."
+      "headline": "Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles",
+      "source": "Breaking Defense",
+      "source_url": "https://breakingdefense.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcTVER1lpbDJUSGVqbmRnNGZ5R1UyM0x6MXdvWVlUbjRaVkdET211TXpNbHliei1mMXpmbVFIWmtzcHg4LUJsLWVoVnpCUHZsbDlpV1A3TTVWUVFCcTE4bkJYQ3M5ZV9jamZLREV0Q2VyX3hqcE5SaVV3RE5hUksyUHc4R3BVTHdUalVzX1NyYzNJM1V4X1otOVh1aFhHWGQyb1U3STM3Tl9TVERRcndHa2JR?oc=5",
+      "pub_date": 1797019372.0,
+      "article_url": "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles/",
+      "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/9966429-scaled-e1797011595659.jpg",
+      "description": "The contract marks the first production award for the Army\u2019s Autonomy Transport Vehicle System, which aims to reduce soldiers\u2019 exposure to threats and ease the manpower burden of moving supplies."
     },
     {
-      "headline": "Robotic Arm Embodiment to Restore Physical Autonomy",
-      "source": "Neuralink",
-      "source_url": "https://neuralink.com",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WMksxSFhiQkRRWldxSlBjdkZDLVdDWDl4cERwWnRWZmtZbS05cDA1WHJHZ19WYXJGSzV6MVNKM3RlODN1X0taODZERVZzMWpkZHFLSE1YX2YtU1Ata2NCLUJTSQ?oc=5",
-      "pub_date": 1796770003.0,
-      "article_url": "https://neuralink.com/updates/robotic-arm-embodiment/",
-      "image": "https://content.neuralink.com/images/updates/robotic-arm-embodiment/robotic-arm-embodiment-preview.jpg",
-      "description": "Our journey towards making robotic arm control feel as natural as moving your own arm."
+      "headline": "Bionic eyes inspired by carp could help robots see with 4 times the pixel density of an iPhone 18 Pro",
+      "source": "Live Science",
+      "source_url": "https://www.livescience.com",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQ2FGVWpndHNtb2lEQjM3cC1Cb3dPLW5mUkhvQWN0OVc1QWlWa3M3MUNOc0E1dnJvcWxkQXR3MXFkcVZDamhvb3pTbTdQSHRreFJZcmFfaUpLMUVrbUhWMkhYVWt0WHU3OEF0TFhhTVI0TC0zaGN4VW9lYWVqTUE2Z2ZaV2pCc1hCZGNoSEh3bzlVd2JBQUFza0tJWVptRzJQaGVhQTlTY1JiTXJQRTU5eVpsbUdQMGlqVkFTYWNNWjBKOGI5ZDRWMnlfMWNqYVdvT0FkOGpkcVZUYm8wODdod1Q2UXQ?oc=5",
+      "pub_date": 1797084000.0,
+      "article_url": "https://www.livescience.com/technology/computing/bionic-eyes-inspired-by-carp-could-help-robots-see-with-4-times-the-pixel-density-of-an-iphone-18-pro",
+      "image": "https://cdn.mos.cms.futurecdn.net/9gbmkxcmXTkAjAXzS3U66E-1000-80.jpg",
+      "description": "The robotic peepers inspired by carp eyes boast a 160-degree field of view and can \"see\" some wavelengths of UV and infrared light."
+    },
+    {
+      "headline": "An AI Startup Is Enlisting Robots to Break China\u2019s Grip on Manufacturing",
+      "source": "WIRED",
+      "source_url": "https://www.wired.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5LTBKTmdOVnNURjcyM1JYOVdCbnZNV2RuaUV4TEY1dHQzNUVEbUd6bGR5U0JvOUZvcVR5UTZrWVNKRkNZaW9PejJpRlp4TXBYeUt3MVZ4TnFjRVVGSkktOVhiSXVsbTU3cnlXeTZZT1pfa3RKRTBKSTdB?oc=5",
+      "pub_date": 1796889600.0,
+      "article_url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "image": "https://media.wired.com/photos/6b171f8a7eee16fad0752cbf/191:100/w_1280,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business-DSC07397_BTS.jpg",
+      "description": "Black Forest Labs made its name building AI models that generate images. It\u2019s betting it can use that technology to power robots\u2014and return Europe to its former industrial glory."
     },
     {
       "headline": "Amazon\u2019s delivery robots start rolling around Austin",
@@ -103,8 +93,18 @@
       "article_url": "https://www.nbcnews.com/tech/tech-news/amazons-delivery-robots-start-rolling-austin-rcna613670",
       "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261209-delivery-robot-rs-98f254.jpg",
       "description": "The e-commerce giant is experimenting with four-legged robots developed by Rivr, a European company it acquired earlier this year."
+    },
+    {
+      "headline": "Ukraine Claims World First With AI-Powered Ground Robots Successfully Carrying Out Battlefield Missions",
+      "source": "UNITED24 Media",
+      "source_url": "https://united24media.com",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSzRMQkpieFFPZXh2WWNIbm5TWVJoQThQZlFXUFpiWVNpVWM1TngwVjNsc2ZMZ25nVzBLcHNGYW95U2pnbzNrVElUM3MxUU9TWXlRdndKbVlvM3FPQ2tadGxkT2dTdWxRY2R0ZHdVY0JBQ0RBQ2FOc0o1V25fbE1YRzJ4eWRMSnBKOUV2c1JMSGVXWXo5OVBrOC01MlUwSDFCMlpmSEZGOEE0dHJfM01KSEJlTkxHUDRWcnlVX0RFUm92OXVZbWRYcHpSdklPalNGR0NJWjBOYmNtUmxoTmZfZjdn?oc=5",
+      "pub_date": 1796988266.0,
+      "article_url": "https://united24media.com/defense-tech/ukraine-claims-world-first-with-ai-powered-ground-robots-successfully-carrying-out-battlefield-missions-25146",
+      "image": "https://storage.united24media.com/og/b/e8/947805f71d5fb193ccc75ff7c7987e8b.jpg",
+      "description": "Ukraine's Ministry of Defense reported successfully deploying AI-enabled unmanned ground vehicles for battlefield missions lasting up to 17 hours and 20 km."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-12T05:16:42.872266+00:00"
+  "fetched_at": "2026-12-12T20:57:43.277615+00:00"
 }
