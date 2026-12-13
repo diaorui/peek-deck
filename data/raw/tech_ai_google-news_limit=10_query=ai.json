@@ -1,0 +1,110 @@
+{
+  "title": "Google News",
+  "query": "ai",
+  "site": null,
+  "search_query": "ai",
+  "articles": [
+    {
+      "headline": "Anthropic IPO meets AI backlash after midterms show stinging rebuke of data centers",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkVFNKdFlSLTl6ZndHZTBvOFFta0JaelYzcldkc21kSVJiSHNOcDVBX19xTVY3clpiekZSWmpRbFdtaHdTbVo1d3lNNXJTa3FfQ2NiWHhJV3Vvb3hEekdfQnJDV2xQcU0wUFo4dnBiM050YnhVOVFfYXo4VW5PRWc?oc=5",
+      "pub_date": 1794056401.0,
+      "article_url": "https://www.cnbc.com/2026/11/07/anthropic-ipo-ai-data-center-backlash.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108342838-1785448086438-gettyimages-2256659205-DAVOS_WEF_2026.jpeg?v=1785448353&w=1920&h=1080",
+      "description": "Anthropic is poised to become the first pure-play AI company to hit the public market at a time when the public is increasingly leary of the industry."
+    },
+    {
+      "headline": "How A.I. Just Blew Up a Key Tenet of Computer Science",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSEpJYzllMkoxeFFPVDVISGp6T1hLcDc2Vm9oVnk5SFFGWWVPdjBXY2hGNG1lLTJ6cm1Dc2tpVlJOc0pqMjF1b0FCY3lYeU96QlFOaGM4TlNZZEtzNXN1MXFPNzBTY01UNFM4OG0zOXRnWmJkMVI5b2UwZFNzTkFWdUVTMWc?oc=5",
+      "pub_date": 1793959326.0,
+      "article_url": "https://www.nytimes.com/2026/11/06/science/ai-exponential-time-hypothesis.html",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Coherent Moves Trade Compliance AI Agents To The Front Of The Process",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQnV1MEZuU1FHSjRncU5rcHRUYXlRMklQNzhPSmFSUUhieHZHMnI0cEdBSE9FZ3hYMFN4Tnp6b1YyRE1LeVdRaFFWX0ptcFd2WDBlMXl3TS1xV0FTMjVpZHBTVDFJZ2YzUmY4clpmd1pIZ3FXSy10d0ZVcm9kcm80ejZTLUp0X2VySE5JbXgtaUFmd1dLUnJmVGxPVE5haWNEdTJoMWFvRWdPZlkxN1djUzFsbTNXQXoyS0xOdDZLVQ?oc=5",
+      "pub_date": 1794081142.0,
+      "article_url": "https://www.forbes.com/sites/stevebanker/2026/11/07/coherent-moves-trade-compliance-ai-agents-to-the-front-of-the-process/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Why The Use Of AI In Luxury Fashion Is Becoming So Controversial",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZFVCWlFJMUpWc3d4YXdmOU1NSUh5RktRenY2eFM0NkdFWGxPQnBKLWUydV9kSzRCSHF5WDAwYUk0c1hUa0t0VWk0a1ExUEUwREVuRDlmUGZCU0VPbVhHWTlVbXFmQmdPdDUydEZIVVVPRGNOSWk4R09fWS1MelVNOHdBYTRyclZHek9TOFR1QXlRSXo1NlNBUHdmVjlOdnQ1QS1OS2Z5MjJTWG5XV3I2QmVnX3JaSWEwSk9FUFVsWmE?oc=5",
+      "pub_date": 1794083615.0,
+      "article_url": "https://www.forbes.com/sites/brettfbraleypalko/2026/11/07/why-the-use-of-ai-in-luxury-fashion-is-becoming-so-controversial/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Americans are anxious about the AI boom going bust",
+      "source": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb1VmQjZaSFpBNlM4eXNWWGdfZ05kR1p6SnhJMVh2OURjd0t3Nl9kUHBiS3pXUzRfVDlOcUY4UUI2ejZ0RWZfd2gwbEl6WWhMWE5xNDd1SkxZVWhXVjNsWWRRRm45bl9VVFVCMkxQRjdDOU42ekhTWUoyMFhjZUtxazByTFhxYTVZb3l5RGlHT0xlaTFOQTVkbVpVLTJPeW8tRkZXbTFuQU5XSzNJTnF2dUo0MA?oc=5",
+      "pub_date": 1794074474.0,
+      "article_url": "https://www.washingtonpost.com/technology/2026/11/07/americans-are-worried-about-ai-boom-going-bust-survey-finds/",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Farc-anglerfish-washpost-prod-washpost.s3.amazonaws.com%2Fpublic%2FI6M2F42I7MFG5T4XO7IFBD44YY_size-normalized.jpg&w=1200",
+      "description": "There\u2019s one more thing to fear in the economy, according to a new survey."
+    },
+    {
+      "headline": "Will A.I make America richer? Kevin O\u2019Leary weighs in",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNXl1cGNoYjRMcHRxRkRoS0pqaGZUNERONFRickNuWmJ0NW5LOURWWC0xdTNsaFR1bFo5NGlvSmdMSm1vdzhjMmpGT0lXdVRsaG5GTElmOTlxOV9NYXR4c003ZVpLRF9pYzM3QndnOWJUX0hzZWY1RFBCdVd5bDlVODBvbjJ0RlZ1NzE3cWdsWlpOZk1zOEE?oc=5",
+      "pub_date": 1794066397.0,
+      "article_url": "https://www.cnn.com/2026/11/07/us/video/will-a-i-make-america-richer-kevin-oleary-weighs-in",
+      "image": "https://media.cnn.com/api/v1/images/stellar/prod/screenshot-2026-11-07-at-10-44-09-am-20261107154445767.png?c=16x9&q=w_800,c_fill",
+      "description": "Kevin O\u2019Leary joins Smerconish to discuss AI data center expansion and what that means for the American people."
+    },
+    {
+      "headline": "Q-Day may arrive by 2030. AI\u2019s power problem isn\u2019t going anywhere",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON2syTTdnMDdBbWxpNXUtZXJ6ZkNLRWtfSnZheUxRZW9IRzRQc0xwUGlsQmlKNWx2SlpTMU1lWmJjazI0QWNJSTBqVUpxX29Dbk9xYzI3Um1SZldZcExmQlR6UEFmSW5xZzAzNDFpSEhId2lFdUR5dTh1WWNCa1V1R2VScThZY1BnNGNFaGxvRllZR2dZT3c5Y1l1a0pIVmh0VEp0V2RBOHp3RTcwY3RMZU8xNjRSVS1hWF9CQVpXNWpuUQ?oc=5",
+      "pub_date": 1794049200.0,
+      "article_url": "https://finance.yahoo.com/technology/article/ai-powered-hacking-risk-is-getting-worse--and-thats-before-q-day-110000397.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/b70e6facb3acefc4c1377e6a6fe397ad56815bb3050ff4ca426393b1a755d53a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F9e916b91-5118-4c8e-9596-c68464e1b467",
+      "description": "A new note from Bank of America says that while quantum can deliver significant efficiency gains, classical computing isn't going away \u2014 and neither is the shortage of power generation."
+    },
+    {
+      "headline": "Real or AI? Viral Kauai monk seal photos spark backlash, investigations",
+      "source": "Hawaii News Now",
+      "source_url": "https://www.hawaiinewsnow.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMFk3Tzl6QVNfanAxbHRYNEtBckVKOHgwS2xPOGVrZFVMdXNxVHlqMHpESDBScUUtdmo1UlVfTTBpdmE1ZGNpVVVDQUpPLXkyM3JPVXFkZmNVeG9aT3oxLVhabVdWdm9FRzg4bHp1dldsbU5EaXlXQWFEdHEwSFBBM0VBajBIN2dtVi10ZEd1MkRZcTc3RmY1Zkprb2pSN05IUnhCejJhZmVsRHJoUDdMRtIBxAFBVV95cUxQNzlSZkZUX01aRkRTTmhtNGRRYXZQa29WaGQ2NUYxckdQWlI3SVJqNEE5X2FpZ2lLMzFNamJLcE14ZTAyX21Gcng3VmtxRjFYOXZETUtpQVBpYXU0S3ltX0tSaVlQNG1JWTg1Slppcl9mUTlHNmU4cE5kbkc1alloeFhlMmt1cDJnMGp6TTZqSW1LcnlOWlgwYk8wQWNmWWFpMEtPcEp3d1hsX2tvWkhMQ2tuQWlRdWtwd2RQSEloMGdjZjBf?oc=5",
+      "pub_date": 1794024780.0,
+      "article_url": "https://www.hawaiinewsnow.com/2026/11/07/real-or-ai-viral-kauai-monk-seal-photos-spark-backlash-investigations/",
+      "image": "https://gray-khnl-prod.gtv-cdn.com/resizer/v2/W24AQOCT3NA2REHNNYFEATN76Y.jpg?auth=4706854ed27d9e921cf0e159c9a0be454c43b2d511d36e3f32093942ab36f4f8&width=1200&height=600&smart=false&focal=968%2C870",
+      "description": "A social media post showing two women with a Hawaiian monk seal is drawing backlash and prompting an investigation by state and federal authorities."
+    },
+    {
+      "headline": "Environmental groups embrace AI, even as they warn of data center impacts",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSmxyU3I5VWJjVjhxTjhobWVHa2MwT3p3NlliNUZsVG14VkVsMHI4cGhsOXNfY1Q3TDRoQ09Hc3RwR0xNaUZvejFKLWU0dUtzelVaeEtucU9Sa3JOVUhKcDNqcFpxZ2tnZms0cEFuM0hqUzM0SC1lTXdIM1EzX09lRE0wd3pkYVVqYXFYaE5iOFVoV0R2aWhGM3hIM3ZnR2lNQjhJVDBxSWJpbFFORkpISGh2SmgyZE1SRmhjcXFn?oc=5",
+      "pub_date": 1794031620.0,
+      "article_url": "https://www.reuters.com/sustainability/cop/environmental-groups-embrace-ai-even-they-warn-data-center-impacts-2026-11-07/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Schools scramble after Google gives AI ultimatum",
+      "source": "The Hill",
+      "source_url": "https://thehill.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV0VPSjI5VUxzak0yZDhYXzVrTDU4azU4cHdsZFF0UkJuTDlwY2lNZXpMZENEMDJWdkhMUVNSN3hhYXdra0ZCNnktMkR0cEJaNy1nQl94T3FVanE1Z2czS1VxU0R0VnltZDJFb3ZyUkVhTWtJQTh1a2xGNENma1FOZk9WbW9QNDRlNEQ1TFY2Z3Q4djREaW1nRU9zUy3SAaIBQVVfeXFMUDVFZ3RJRVg2RGl1NzBTVHFuTWg3YnNQR2lnYkx4VWk4ZGxMWTg4TXpFeEk2UHJNd0wtMUNUTm95ZndMaS1FREo3S2dXZnpYaHI3VXhSUndEQzRRUW9aSVRlYi1yVDgzZzBBWkVtRThSeXRMc2NTeUQyQ1RXakNWWmotRXJmZFc4UFl4Sy1NMWVzb1d3VGtOTndxTmtwUVFqVy1B?oc=5",
+      "pub_date": 1794049200.0,
+      "article_url": "https://thehill.com/homenews/education/6198820-schools-scramble-after-google-gives-ai-ultimatum/",
+      "image": null,
+      "description": null
+    }
+  ],
+  "has_metadata": true,
+  "fetched_at": "2026-11-07T21:03:45.370625+00:00"
+}

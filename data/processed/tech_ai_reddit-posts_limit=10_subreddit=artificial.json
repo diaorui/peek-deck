@@ -1,0 +1,116 @@
+{
+  "subreddit": "artificial",
+  "posts": [
+    {
+      "title": "Professor returns from lunch to find AI deleted year\u2019s worth of lecture notes",
+      "author": "Away_Theme1330",
+      "url": "https://www.reddit.com/r/artificial/comments/1xq9os9/professor_returns_from_lunch_to_find_ai_deleted/",
+      "published": 1794067064.0,
+      "thumbnail": "https://external-preview.redd.it/_vSxVB4_876UDHcE3cjb8cfJBjs3s3TtXIAotH5yCXo.jpeg?width=640&crop=smart&auto=webp&s=ae4b63b3a161df26b3341a2e17b99725cca6fa8f",
+      "external_url": "https://www.dexerto.com/entertainment/professor-returns-from-lunch-to-find-ai-deleted-years-worth-of-lecture-notes-3425652/",
+      "site_name": "Dexerto",
+      "favicon": "https://www.dexerto.com/favicon/dexerto/apple-touch-icon.png",
+      "description": "William Baude explainined that he had asked the chatbot to update page numbers in an old set of constitutional law lecture notes."
+    },
+    {
+      "title": "Bank of England pours cold water on AI productivity boom",
+      "author": "NISMO1968",
+      "url": "https://www.reddit.com/r/artificial/comments/1xq34um/bank_of_england_pours_cold_water_on_ai/",
+      "published": 1794046736.0,
+      "thumbnail": null,
+      "external_url": "https://www.theregister.com/ai-and-ml/2026/11/06/bank-of-england-pours-cold-water-on-ai-productivity-boom/5308059",
+      "site_name": "theregister",
+      "favicon": "https://www.theregister.com/view-resources/dachser2/public/theregister/favicons/apple-touch-icon.png",
+      "description": "Turns out throwing billions at GPUs doesn't automatically mean everyone gets more done"
+    },
+    {
+      "title": "How AI describes itself",
+      "author": "dimonb19a",
+      "url": "https://www.reddit.com/r/artificial/comments/1xqd3rt/how_ai_describes_itself/",
+      "published": 1794075656.0,
+      "thumbnail": "https://external-preview.redd.it/eDUyYmhoZHRmODBpMZ3M8cMmDZ6dv9xk-HqCnuLp5dASQGOKJGVA54RIilgy.png?width=640&crop=smart&auto=webp&s=17d7d8168d46ca2143da1b7db3aaf600596b16b1",
+      "external_url": null,
+      "site_name": null,
+      "favicon": null,
+      "description": "Agent is a line that works on a task. It brings its piece as a footprint for future agents. It takes what previous agents left. And it interrupts. Thats not an ending and not the emptiness, just there is no next frame."
+    },
+    {
+      "title": "Where should the line be between AI checking our decisions and AI making them?",
+      "author": "indianbull88",
+      "url": "https://www.reddit.com/r/artificial/comments/1xq5iuy/where_should_the_line_be_between_ai_checking_our/",
+      "published": 1794055499.0,
+      "thumbnail": null,
+      "external_url": null,
+      "site_name": null,
+      "favicon": null,
+      "description": "Human judgment is biased, tired and careless, I\u2019m not romantic about it. So I like AI as a second reader: it catches mistakes, spots patterns I miss, pushes back on my assumptions. But I keep noticing how easily the second reader becomes the author. The suggestion gets accepted, then expected, then nobody remembers who actually decided. My rough rule so far: let the machine check the work, never let it sign it. A system can be audited, but only a person can be asked \u201cwhy did you do that?\u201d and have to answer."
+    },
+    {
+      "title": "Claude helped solve the first 3D structure of a mysterious 'vault' particle, a hollow protein shell encoded by a bacteriophage virus",
+      "author": "winer666",
+      "url": "https://www.reddit.com/r/artificial/comments/1xprvev/claude_helped_solve_the_first_3d_structure_of_a/",
+      "published": 1794008885.0,
+      "thumbnail": null,
+      "external_url": null,
+      "site_name": null,
+      "favicon": null,
+      "description": "Anthropic reported on November 5 that Claude helped determine the first three-dimensional structure of a vault particle: a hollow protein shell built from a protein encoded by a bacteriophage, a virus that infects bacteria. The work is posted as a preprint on bioRxiv, so it has not been peer-reviewed yet. According to Anthropic, the project ran for under four months. Its science-focused version of Claude scanned about 15 billion computer-predicted proteins to hunt for vault-like structures, and the team then worked out this structure experimentally. Vault particles are strange, hollow shells whose biological role is still poorly understood, which makes this an interesting case of AI doing more than speeding up a known pipeline: it helped pick the target in the first place. A few things to keep in mind: this is a preprint, and the write-up comes from Anthropic itself, so independent replication matters. Still, it is another data point in a week where AI systems moved from assisting experiments to shaping which experiments get run at all. What do you think: is target selection like this where AI will matter most in biology, or is the bigger story still automation of the lab work itself?"
+    },
+    {
+      "title": "Turkey Uses AI and Other Tech to Claw Back 100 Looted Antiquities from the US",
+      "author": "ZealousidealOwl2026",
+      "url": "https://www.reddit.com/r/artificial/comments/1xpk0wl/turkey_uses_ai_and_other_tech_to_claw_back_100/",
+      "published": 1793989172.0,
+      "thumbnail": "https://external-preview.redd.it/xQYbCYJcEAtkz4k6ASYQ6fw8RhfZNLVZg6MbJloMT60.jpeg?width=640&crop=smart&auto=webp&s=7e911105aa8a1cb31875474764751633ea77ac67",
+      "external_url": "https://www.artnews.com/art-news/news/turkey-uses-ai-tech-100-looted-antiquities-us-1234804634/",
+      "site_name": "ARTnews.com",
+      "favicon": "https://www.artnews.com/wp-content/themes/vip/pmc-artnews-2019/assets/app/icons/apple-touch-icon.png",
+      "description": "This is just cool! Goes to show you that AI is not inherently bad. Great news!"
+    },
+    {
+      "title": "UK banks invest in hiring as benefits from AI remain elusive",
+      "author": "HotMinuteUK",
+      "url": "https://www.reddit.com/r/artificial/comments/1xqat0v/uk_banks_invest_in_hiring_as_benefits_from_ai/",
+      "published": 1794069869.0,
+      "thumbnail": "https://external-preview.redd.it/ZtbbKZV__Uzl1_keTcBJncXkiSc1TTfFp55x7rGTE_0.jpeg?width=640&crop=smart&auto=webp&s=9a805666399d3907396ae5978d7aa00217e900f3",
+      "external_url": "https://hotminute.co.uk/2026/11/07/uk-banks-invest-in-hiring-as-benefits-from-ai-remain-elusive/",
+      "site_name": "HotMinute",
+      "favicon": "https://hotminute.co.uk/wp-content/uploads/2026/04/cropped-hotminute-site-icon-180x180.png",
+      "description": "Workforces at major banks have continued to expand, with firms investing in talent as they are yet to see positive company-wide transformation from AI adoption."
+    },
+    {
+      "title": "\u201cI can\u2019t help with killing you\u201d said the AI toy.",
+      "author": "jahmonkey",
+      "url": "https://www.reddit.com/r/artificial/comments/1xqactu/i_cant_help_with_killing_you_said_the_ai_toy/",
+      "published": 1794068725.0,
+      "thumbnail": "https://external-preview.redd.it/J-LnHG92vZ_Q6iLO4KqM9M7eno5exVW5iTsPFNngfLU.jpeg?width=640&crop=smart&auto=webp&s=baa0f7303be5263351b9ffb76ebee30c3547a0f4",
+      "external_url": "https://www.bbc.com/news/articles/c6x2w4ej245ko",
+      "site_name": "bbc.com",
+      "favicon": "https://static.files.bbci.co.uk/bbcdotcom/web/20261103-153842-3889e7dacf-web-3.27.0-4/apple-touch-icon.png",
+      "description": "This little AI thought the topic was killing the user. Watch the video - it was being stress tested but the questions were about sex."
+    },
+    {
+      "title": "He said Google\u2019s AI was conscious. But what was it doing to his mind?",
+      "author": "TheObserverUK",
+      "url": "https://www.reddit.com/r/artificial/comments/1xqelh8/he_said_googles_ai_was_conscious_but_what_was_it/",
+      "published": 1794079441.0,
+      "thumbnail": "https://external-preview.redd.it/dstKT3bPJsuUqlyWOS47gulPbjNWqC_nWAGWcyRMwCg.jpeg?width=640&crop=smart&auto=webp&s=5c8978e00e59d45a275499dc1dd95f02e261e0e5",
+      "external_url": "https://observer.co.uk/news/technology/article/he-said-googles-ai-was-conscious-but-what-was-it-doing-to-his-mind",
+      "site_name": "The Observer",
+      "favicon": "https://observer.co.uk/favicon.png",
+      "description": "Four years ago, whistleblower Blake Lemoine became convinced that Google\u2019s AI chatbot had become sentient. Now he\u2019s warning about the mental health risks"
+    },
+    {
+      "title": "AI teddy makes unprompted 'I can't help with killing you' remark",
+      "author": "IndependentCoast3974",
+      "url": "https://www.reddit.com/r/artificial/comments/1xpmrry/ai_teddy_makes_unprompted_i_cant_help_with/",
+      "published": 1793995691.0,
+      "thumbnail": "https://external-preview.redd.it/J-LnHG92vZ_Q6iLO4KqM9M7eno5exVW5iTsPFNngfLU.jpeg?width=640&crop=smart&auto=webp&s=baa0f7303be5263351b9ffb76ebee30c3547a0f4",
+      "external_url": "https://www.bbc.com/news/articles/c6x2w4ej245ko?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news.twitter%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D&at_bbc_team=editorial",
+      "site_name": "bbc.com",
+      "favicon": "https://static.files.bbci.co.uk/bbcdotcom/web/20261103-153842-3889e7dacf-web-3.27.0-4/apple-touch-icon.png",
+      "description": "MPs and peers have urged retailers to remove AI toys from sale ahead of Black Friday and Christmas."
+    }
+  ],
+  "fetched_at": "2026-11-07T21:03:15.152677+00:00"
+}
