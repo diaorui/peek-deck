@@ -5,14 +5,14 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
-      "source": "NPR",
-      "source_url": "https://www.npr.org",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWpGRUVzQXZhQzRLa0ZkYUU1RmY4ZVVjUnl3cFJlT2dVdTM2SkVQLVVTUk40cjhweDBDLWhYbjZGWVEzbm15OU5ibng4T2RWTFE4Y25PeU95RmIxWkpyY21sRXZlOHlZS1VoMDJKRUFXZHd0Y3AyLUM4N1F6bUxrZ1RHUmdmd2VXX3JUVGk5cXdGaEZma0E?oc=5",
-      "pub_date": 1797069600.0,
-      "article_url": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x1969+0+196/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F11%2F69%2Ff2f5aac246048f02c003aa6446b8%2F20261117-ai-chatbots-eating-disorders-9.jpg",
-      "description": "A growing number of people have called the National Alliance for Eating Disorders helpline, saying chatbots reinforced their disordered eating habits."
+      "headline": "Exclusive | OpenAI Financials Show Just How Much It Has Riding on New Model Launches",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVzBZNVZheHkwbkhYM2wzMV9BenFzcnpUd1FxVjV0bDcwQTlCTk5ndHRLWjMzNTExeEE5THZJOUJfWHprRVl0MWQzZ0lOZmJKaU1qcmU3WGhQRHBQNGQ5SVBzbVRSZ2htMXBFLWdPdVZCb2g2UVVaX0h3QXhoNUZBdEtySHZYVjJxVTJxSTdZRjRkZTFoSEdRMFJQc3hmazVpbWVKUm1QUE9iMmFLV1E?oc=5",
+      "pub_date": 1797031800.0,
+      "article_url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "image": null,
+      "description": null
     },
     {
       "headline": "16-year-old \u2018stayed up all night\u2019 to build an AI side hustle\u2014it brought in $23,000 in one day",
@@ -25,14 +25,64 @@
       "description": "AI can make it easier to start a business and harder to stay ahead. Evan Coxon, a teenager in Boise, Idaho, knows this firsthand."
     },
     {
-      "headline": "JD Vance to urge executives to expand profit-sharing amid AI boom to avert \u2018revolution\u2019",
+      "headline": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027?",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRnU5YWtsc2FmS2gtakhHVmtaOW1lMnZjOGl4REFUVGRpT1hVWTVkaFpCNEdBYVRzV3NJbzN6Z1NSbVVxakZsaXprWnBPb2syUXY2d0w1dmozZU1PbWI1MFF5Wk0zeDdELVh3SGV4VDFMYkZsdnVpWklKOGpoUWxrMGVzOEVoM0RGcHRoNDNweHc0VFhhZXJvQzJORThIN0Q3SVdWTlFNblZBNklCSjNVZTYtYW9TM1hrb2daSl9OWFBBOU9ieE5R?oc=5",
+      "pub_date": 1797129420.0,
+      "article_url": "https://www.fool.com/investing/2026/12/12/could-nvidia-be-the-most-undervalued-stock-in-ai-right-now-and-ready-to-surge-in-2027/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F45aa0c0c9ca6f4702e02f7178bfd5c5f7715cff3-2560x1707.jpg&w=1200&op=resize",
+      "description": "Nvidia's valuation has sunk to bargain levels."
+    },
+    {
+      "headline": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027?",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVlnNEY3TTM2NVg1dzFZMFMwNmwzZGlsTEVCaWtVSXY0dmp3eldHVXY0Q2dEbnZScWJsMWVuVlVhVkY4cW9UUlhTT25RTGE0WG5jMmNZazBSOFFZTFNhd0tDNUlndnhIaURneUhFeW9ZQXBMVEVhUE5KbTN1YzZHbTQ3UzVKR3VJSnVWVVFSN2R0UVZKM0xHdDllV2NOd29NM0sxaHBR?oc=5",
+      "pub_date": 1797148020.0,
+      "article_url": "https://finance.yahoo.com/technology/ai/articles/spacex-anthropic-nvidia-best-artificial-074701272.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/0d8ed6459acddddb6823388f54387332124a32f4beb4e53467f1927d1e12ead9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F1d23ebef352800f2c866cb79c6914824.jpg",
+      "description": "These tech stocks have all been in the spotlight recently."
+    },
+    {
+      "headline": "Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027.",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOFVad3d0Y0JtazhROUZfZFlYWDMtdU13SnQ5ajAtQldJRkJGNmJJd2loenktaW9RcW9ZVm9jbGhPWE5SRTc3UmV5RndxRWdxR19jVGdsZ29zdTBhTHFsbGNNUHFpdDhCUW41ajRXSGZoc01pNEV2QnJydEEyVUFWRk85dGZYSjFzOW9ZQm11enhjUQ?oc=5",
+      "pub_date": 1797101942.0,
+      "article_url": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-micron-ai-185902721.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/c614f225a98b80130a20217bbccac89da9703aedd98f09a57e225b85886600b5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fc073574521e44df36d6b1834a1a7d059.jpg",
+      "description": "This AI stock has far fewer question marks surrounding its business."
+    },
+    {
+      "headline": "Anthropic's Claude flags synagogue massacre threat, leading to arrest in Texas",
+      "source": "The Jerusalem Post",
+      "source_url": "https://www.jpost.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaMnhVUXB4Q09jaGE1U2VpeGNzUmtxX2RCcVBsQ19UZHk4c3gwZHZ3VkxEV1AwS0puN09tU19rcG5KbHF1cFI4X2R5VmhRcTBxNzVKYUNMTjdHRUtKN0tYeG1pdzlQREp4X3c?oc=5",
+      "pub_date": 1797148429.0,
+      "article_url": "https://www.jpost.com/diaspora/antisemitism/article-917981",
+      "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/706799",
+      "description": "Anthropic reported the threatening messages to federal authorities, renewing questions over AI companies' responsibility to identify and report potential threats."
+    },
+    {
+      "headline": "JD Vance warns CEOs that growing economic inequality will lead to US socialism",
       "source": "The Guardian",
       "source_url": "https://www.theguardian.com",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRTVVczJEeXV1bGROX2EtdXNhNEFRUGRmTl91MUNhUnNsTUpManZJdUk4Q29LOWZSOGNPeHdUd3NEemg4N1c5ZlMzb2kzTmFNNUZES3pCLWQ2WVVLOXhDS3NMQmR4eVdaOVlJSXlpWTBUWmZjaVVHZDdFUkVfU000cA?oc=5",
-      "pub_date": 1797102840.0,
+      "pub_date": 1797102720.0,
       "article_url": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
       "image": "https://i.guim.co.uk/img/media/5de22e5f748510a17090372b8fb2169e43ec9dc1/0_0_2530_2024/master/2530.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9b72b7eddb236244533970426b717d1c",
       "description": "In prepared remarks for Business Roundtable, US vice-president further embraces rhetoric of economic populism"
+    },
+    {
+      "headline": "Bill Gates says cyberattacks will be \u2018happening every week\u2019 as AI proliferates",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5TklQYXBMdlZIVUUtMEs3T3hKSjJrVkxFVWo2QUlramtDWU52UmctVDlVQWx6dkF3R3FTMWlyQUhhb1Fwcy1IQ0VqY3pPN2ZPdVFJQVpQX24xWGNTZnJCdmFPSk96VVFVOV81NU9BMWJQZk15UlZF0gF8QVVfeXFMT3lkaVUweHFONVM4SlZoS3NZVVBmLWpPUmo4aHI0VWNxT3Q2dnl5MkhXUGdUdGZISFUwMHFYZmVaUDJGaWhxY016Zno0cDlCWE1lR1dGeDZ5dzlkVkJta0hVRWNRSmJCLUkzTGNRRGRzNmFtSW8wRHFBQ3dyNA?oc=5",
+      "pub_date": 1796988891.0,
+      "article_url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108569050-1796994168023-frame.jpg?v=1796994194&w=1920&h=1080",
+      "description": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation."
     },
     {
       "headline": "In AI-powered cyberattacks, it\u2019s all about speed",
@@ -45,66 +95,16 @@
       "description": "With increasing urgency, federal authorities are reaching out to state and local governments, hospitals, and industry leaders, warning that governments and businesses need to improve and increase cyber defenses against powerful AI hacking tools."
     },
     {
-      "headline": "AI upends mathematics as machines tackle problems once reserved for humans",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUWxRR0ZxdExNZkgyYm81X1cxRE9WZ0JTT0N1MGsyZUhNcEJiZGxSQWhYeEprU3VzaGVRX2w3SXhHSEowcFJTWDlkN09ucUFmRl9SVFBSTUVGM2pFNk9yTHBxSmllTXFCQzVyUkJVRzBQZHVwUGFUSDktSHF6ZFZ6a3RqX0VSVTMyUXVJb0w5V0dTYTJNTERXN3hkTENaTi1tLVdRM25saUJ2LW1wWFQzM3Z3?oc=5",
-      "pub_date": 1797087816.0,
-      "article_url": "https://www.reuters.com/business/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans-2026-12-12/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "An AI private school was proposed in Lexington. Here\u2019s how that\u2019s going.",
-      "source": "The Boston Globe",
-      "source_url": "https://www.bostonglobe.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZG1sOWpNTWMtbVJtdkRqVi0tR2otaE52ejIxd3NVZFVCal9Rel8xcUw4VmhWV3EzOVZJNlBuX1ctOFlERGhCOGpTVXE0TXEtSWgyaXUwRUp4bGFqT2pWSkM1TGp5eTViY0tOTHE1Y1ZGeC1kRS0wT1dIcUJOdnhsQndVX2h0dw?oc=5",
-      "pub_date": 1797073306.0,
-      "article_url": "https://www.bostonglobe.com/2026/12/12/metro/lexington-private-school-alpha-ai/",
-      "image": "https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/4EGGXS5EP6BWSZR77ZUMV6MSMA.jpg?auth=4e530c09728b72a4d12c2fd33e17b411605f89f3c111a1b7b8bfbfbe5e8b8e9f&width=1440",
-      "description": "The fate of a proposed Lexington private school that replaces teachers with AI tutors could be decided by the School Committee next month, after a town review argued that Alpha School doesn\u2019t offer the rigor and \u201chuman engagement\u201d students need."
-    },
-    {
-      "headline": "5 reasons investors are freaking out about AI and fleeing stocks",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcDZlSGJjZXRWTHBxN2d3VVptT2hueHVCTGQ2VFhtMF80ZkNpNmxPUFR3OEFleExfdXdoUnZEcldfVnlvTzg5QnZvQ1BtdFdmVEpIcXFXUXRKY2NuY0lVSnRZMkJmMkdTSjJ2bjFTVFZqRE1DN04xQzVFTzZYS1FnQTlMcGYya2E3bXlsN3I5bUxzc1dWRmpNT3NEMA?oc=5",
-      "pub_date": 1797021223.0,
-      "article_url": "https://finance.yahoo.com/technology/ai/articles/5-reasons-investors-freaking-ai-192844452.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/9a17a1825305c4693027bd516685a6db322c6aedd624d545b1605b635d10f3e8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcbs_news_897%2F725a433a36f62c2c91c70080bb75d53e.jpg",
-      "description": "\"It's truly like a perfect storm, like a Category Five hurricane,\" one noted Wall Street analyst said of this week's stock market turmoil."
-    },
-    {
-      "headline": "So I Hired an AI Wife",
-      "source": "The Atlantic",
-      "source_url": "https://www.theatlantic.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FVmtYUXJMYnROWEd1M3pIZHllSXNZbENCanIxTE1KcGZzNE1lWkp6MlNlN2VYck1td2piY1BSNk5UNmJGeXFtVEpURTg5Y2NKOGFSbHBMNmNVRkpMQ3dWcFVUbmozdE1ici1wb016TlUwQk9QV2Qza2NFazN2QQ?oc=5",
-      "pub_date": 1797083871.0,
-      "article_url": "https://www.theatlantic.com/technology/2026/12/i-hired-an-ai-wife/689706/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Opinion | Who Will Win The A.I. Race? Thomas L. Friedman Just Returned From China With a Warning.",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlREtOOWN5QnpwRk9wLVhNdmZkbm9PWTI1RjhmRXpmLUFScm9XMUtpWXVCU2RVNFJUMWFpcHFzeDNYQmZtSDFORUdmckJkM1F0T3ZTTjY1azRjalhEUVJaWEw5M3liRE9POWdFUnFfUmM3QWFZMUE?oc=5",
-      "pub_date": 1796983287.0,
-      "article_url": "https://www.nytimes.com/2026/12/11/opinion/ai-china-us-rivalry.html",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Google Pauses Work With AI Data Labeler Mercor",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNmluMGFKc2RwX21IbVJETDBPTjRQZUpDeDI5VW5PVlFBZ29LeGxiZ0NZN0NvYmtYcTFKTG50ZlpKMFN2MnhlamJnZXhPYXliREQwUlhfR0N2MHloS3RaU0dQeVRYbkNsWWdVRW0xQlppcnlpOXlvTm1YU2FVUUVXdGUwSWJiMDQ4WmxLUHV6ZTlUUmdxUElYTGZHbnR6TFM5NktaRTBkZw?oc=5",
-      "pub_date": 1797029624.0,
-      "article_url": "https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/",
+      "headline": "Trump orders federal cybersecurity review as AI-fueled attacks hit states",
+      "source": "PBS",
+      "source_url": "https://www.pbs.org",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZFg3SjRvV0ZhSGRZeXF2M3pBWEkzUk9HRzI5Z1NMTzBoSmdyenR1a282U2hGdXUwd2NiYjNIUlZxUGU4cDk5c3VYdGRCNkhFc0U5WkJRVmwtbXMxSVlvNUFKb2RvWkhPcGJOcUF0dEJKZUxHdEx6Qmd0cUliTl9IWUpPeDliRmg2SmZjVG5uX1o2cmxhWjdZUFlGRGFuVHJwN0J3dXM4dDFjVlBaTVQybw?oc=5",
+      "pub_date": 1797091830.0,
+      "article_url": "https://www.pbs.org/newshour/politics/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states",
       "image": null,
       "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-12T20:57:49.333774+00:00"
+  "fetched_at": "2026-12-13T09:01:05.601769+00:00"
 }

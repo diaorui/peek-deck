@@ -3,24 +3,24 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-12T20:57:52.134291+00:00'
+updated: '2026-12-13T09:01:14.806542+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
-- cryptocurrency
+- social
 - videos
 - news
-- social
+- cryptocurrency
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Dec 12, 2026 20:57 UTC):** Ethereum price is $1,456.79. Price change: +1.3% (24h), +2.2% (7d), -24.2% (30d), -41.8% (90d), -53.0% (1y). Market cap is $178.93B (rank #2). All-time high is $4,946.05 (-70.4% from current price). Top headline: "Introducing the Ethereum Kernel" (ethereum.org).
+**Summary (as of Dec 13, 2026 09:01 UTC):** Ethereum price is $1,503.79. Price change: +1.4% (24h), +2.8% (7d), -16.1% (30d), -38.2% (90d), -51.6% (1y). Market cap is $181.73B (rank #2). All-time high is $4,946.05 (-70.0% from current price). Top headline: "Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027." (The Motley Fool).
 
-**Last Updated:** December 12, 2026 at 20:57 UTC  
+**Last Updated:** December 13, 2026 at 09:01 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -38,33 +38,33 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Price
 
-### $1,456.79
+### $1,503.79
 
 ---
 
 ## Ethereum Chart
 
-**24h:** +1.3%  
-**7d:** +2.2%  
-**30d:** -24.2%  
-**90d:** -41.8%  
-**1y:** -53.0%  
+**24h:** +1.4%  
+**7d:** +2.8%  
+**30d:** -16.1%  
+**90d:** -38.2%  
+**1y:** -51.6%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $178.93B
+**Market Cap:** $181.73B
 Rank #2
 
-**Circulating Supply:** 122,296,604 ETH
+**Circulating Supply:** 122,299,600 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--70.4%
+-70.0%
 
 **All-Time Low:** $0.43
-+337810.2%
++343092.2%
 
 ---
 
@@ -74,7 +74,7 @@ No max supply
 
 Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP Bookmarking this link will always bring you to the current daily: https://old.reddit.com/r/ethereum/about/sticky/?num=2 Please use this thread to discuss Ethereum topics, news, events, and even price! Price discussion posted elsewhere in the subreddit will continue to be removed. As always, be constructive. - Subreddit Rules Want to stake? Learn more at r/ethstaker Community Links Ethereum Jobs, Twitter EVMavericks YouTube, Discord, Doots Podcast Calendar: https://dailydoots.com/events/
 
-26d ago
+27d ago
 
 ---
 
@@ -90,7 +90,7 @@ Does anybody know of any good decentralized email services?
 
 Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP Bookmarking this link will always bring you to the current daily: https://old.reddit.com/r/ethereum/about/sticky/?num=2 Please use this thread to discuss Ethereum topics, news, events, and even price! Price discussion posted elsewhere in the subreddit will continue to be removed. As always, be constructive. - Subreddit Rules Want to stake? Learn more at r/ethstaker Community Links Ethereum Jobs, Twitter EVMavericks YouTube, Discord, Doots Podcast Calendar: https://dailydoots.com/events/
 
-27d ago
+28d ago
 
 ---
 
@@ -98,7 +98,7 @@ Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP 
 
 Ethereum's Lean Ethereum and post-quantum roadmap targeting 2029 has a clear technical direction for consensus and execution: replacing BLS attestations with hash-based leanXMSS aggregated via leanVM, and giving user accounts flexible post-quantum authentication paths. While active EOA users and smart accounts can gradually migrate to post-quantum signature verification once native account abstraction and precompiles ship, two legacy state bottlenecks on mainnet are much harder to untangle cleanly: First, 0x01 and 0x02 validator withdrawal credentials. Setting a withdrawal credential is a one-time, irreversible operation tied to a 20-byte execution-layer address. If that execution-layer withdrawal address is a standard EOA whose public key has already been exposed on-chain by a prior transaction, a validator operator cannot simply rotate the withdrawal credential to a new post-quantum smart account in place without fully exiting the validator and re-depositing. Second, immutable vesting contracts, multi-sigs, and cross-chain bridges with hardcoded 20-byte beneficiary addresses. Thousands of deployed contracts store recipient addresses in immutable storage slots with no admin setter. Even if Ethereum introduces protocol-level EOA deactivation or forced migration rules later this decade, funds locked inside immutable contracts pointing to legacy elliptic curve addresses cannot be redirected without custom wrapper standards or social-layer recovery rules. For stakers and protocol developers following the Lean Ethereum and Glamsterdam/Hegota milestones, how do you see validator operators handling existing 0x01/0x02 withdrawal credentials when execution-layer PQ migration opens up?
 
-27d ago
+28d ago
 
 ---
 
@@ -106,7 +106,7 @@ Ethereum's Lean Ethereum and post-quantum roadmap targeting 2029 has a clear tec
 
 Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP Bookmarking this link will always bring you to the current daily: https://old.reddit.com/r/ethereum/about/sticky/?num=2 Please use this thread to discuss Ethereum topics, news, events, and even price! Price discussion posted elsewhere in the subreddit will continue to be removed. As always, be constructive. - Subreddit Rules Want to stake? Learn more at r/ethstaker Community Links Ethereum Jobs, Twitter EVMavericks YouTube, Discord, Doots Podcast Calendar: https://dailydoots.com/events/
 
-28d ago
+29d ago
 
 ---
 
@@ -114,7 +114,7 @@ Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP 
 
 Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP Bookmarking this link will always bring you to the current daily: https://old.reddit.com/r/ethereum/about/sticky/?num=2 Please use this thread to discuss Ethereum topics, news, events, and even price! Price discussion posted elsewhere in the subreddit will continue to be removed. As always, be constructive. - Subreddit Rules Want to stake? Learn more at r/ethstaker Community Links Ethereum Jobs, Twitter EVMavericks YouTube, Discord, Doots Podcast Calendar: https://dailydoots.com/events/
 
-29d ago
+1mo ago
 
 ---
 
@@ -154,17 +154,27 @@ Why Ethereum should become post-quantum and post-AI in 2027, and what that means
 
 ## Google News: "ethereum"
 
+**[Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.](https://www.fool.com/investing/2026/12/12/not-bitcoin-not-ethereum-this-will-be-the-top-cryptocurrency-of-2027/)**
+
+This high-flying cryptocurrency is at the forefront of two key trends: AI agents and post-quantum cryptography.
+
+The Motley Fool • 22h ago
+
+---
+
 **[Introducing the Ethereum Kernel](https://blog.ethereum.org/2026/12/09/introducing-kernel)**
 
 A map of the work Ethereum can't do without
 
-ethereum.org • 2d ago
+ethereum.org • 3d ago
 
 ---
 
-**[Crypto has more blockchains than it can pay for. 2027 might close more of them](https://www.coindesk.com/tech/2026/12/10/crypto-has-more-blockchains-than-it-can-pay-for-2027-might-close-more-of-them)**
+**[Ethereum Co-Founder Vitalik Buterin Says He's 'Deeply' Disappointed With Tech Elites' Closed Doomsday Bunkers](https://tech.yahoo.com/ai/meta-ai/articles/ethereum-co-founder-vitalik-buterin-095606263.html)**
 
-CoinDesk • 2d ago
+According to Buterin, one family's push for safety could spark open technology for all of society.
+
+Yahoo Tech • 23h ago
 
 ---
 
@@ -176,11 +186,15 @@ The Block • 1d ago
 
 ---
 
-**[Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.](https://www.fool.com/investing/2026/12/12/not-bitcoin-not-ethereum-this-will-be-the-top-cryptocurrency-of-2027/)**
+**[Crypto has more blockchains than it can pay for. 2027 might close more of them](https://www.coindesk.com/tech/2026/12/10/crypto-has-more-blockchains-than-it-can-pay-for-2027-might-close-more-of-them)**
 
-This high-flying cryptocurrency is at the forefront of two key trends: AI agents and post-quantum cryptography.
+CoinDesk • 2d ago
 
-The Motley Fool • 9h ago
+---
+
+**[Ethereum ETF Takes a $39.7 Million Hit as Bearish Momentum Deepens](https://www.tipranks.com/news/cryptocurrencies/ethereum-etf-takes-a-39-7-million-hit-as-bearish-momentum-deepens)**
+
+TipRanks • 22h ago
 
 ---
 
@@ -200,31 +214,17 @@ Gemini projects where Bitcoin, XRP, Solana and Ethereum could end 2027 if the Fe
 
 ---
 
-**[Ethereum’s Slide Deepens as Morgan Stanley’s Trust Loses More Than a Quarter of Its Assets](https://www.tipranks.com/news/cryptocurrencies/ethereums-slide-deepens-as-morgan-stanleys-trust-loses-more-than-a-quarter-of-its-assets)**
+**[Ethereum’s quantum proposal could leave smaller validators without a vote on transaction finality](https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/)**
 
-TipRanks • 1d ago
+PQ Orbit would let up to 6,144 Ethereum validators vote on finality. Smaller validators could still propose blocks and earn rewards.
 
----
-
-**[TD Cowen Slashes Bitcoin Forecast by 35%, Revises ETH, MSTR Targets](https://www.benzinga.com/crypto/cryptocurrency/26/12/64088049/td-cowen-slashes-bitcoin-forecast-by-35-revises-eth-mstr-targets)**
-
-Benzinga • 1d ago
+CryptoSlate • 10h ago
 
 ---
 
-**[How to Read Bitcoin and Ethereum ETF Outflows to Spot Market Trends](https://financefeeds.com/how-to-read-bitcoin-and-ethereum-etf-outflows-to-spot-market-trends/)**
+**[Ethereum’s Share of Tracked Dollar Stablecoins Falls Below Half](https://thedefiant.io/news/markets/ethereum-s-share-of-tracked-dollar-stablecoins-falls-below-half)**
 
-Spot Bitcoin ETFs lost $1.8B in one week, Ether ETFs $364.6M. Read ETF outflows by fund, share of AUM, price and volume to tell a dip from a trend.
-
-FinanceFeeds • 2d ago
-
----
-
-**[Etherscan labels Ethereum addresses that have never sent transactions as likely quantum-safe](https://cryptobriefing.com/etherscan-likely-quantum-safe-label/)**
-
-Etherscan now tags Ethereum addresses that have never sent a transaction as Likely Quantum-Safe, since their public keys remain hidden.
-
-Crypto Briefing • 1d ago
+The Defiant • 1d ago
 
 ---
 
@@ -232,33 +232,73 @@ Crypto Briefing • 1d ago
 
 ## YouTube Videos: "ethereum"
 
-**[Raoul Pal Ethereum Prediction: $20K or $250K? - New Price Update](https://www.youtube.com/watch?v=Mzt6vO5ReQo)**
-
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
-
-📺 Crypto Nutshell
-
-👁️ 6K • 👍 99 • 💬 14 • ⏱️ 21:52 • 1d ago
-
----
-
-**[&quot;If You Own ETH or BTC, You Have Just Weeks to Prepare for What&#39;s Coming&quot;: Tom Lee](https://www.youtube.com/watch?v=09Ojvl65Jag)**
-
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
-
-📺 Crypto Nutshell
-
-👁️ 30K • 👍 339 • 💬 19 • ⏱️ 26:12 • 2d ago
-
----
-
 **[🚀 Ethereum Hits The Fast Button - ETH Crypto Analysis](https://www.youtube.com/watch?v=KLc-DhhXg58)**
 
 Automatic Copy Trading: https://the-bitcoin-strategy.com/r/ZvaxyFDN Clips: Justin Drake on Unchained (Dec 1, 2026); Vitalik ...
 
 📺 Bitcoin Strategy
 
-👁️ 3K • 👍 43 • 💬 11 • ⏱️ 15:33 • 1d ago
+👁️ 4K • 👍 50 • 💬 11 • ⏱️ 15:33 • 1d ago
+
+---
+
+**[BITCOIN SQUEEZE: EVERYONE IS WRONG (Exact Price Target)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=FxhkEeBgnrU)**
+
+BITCOIN SQUEEZE: EVERYONE IS WRONG (Exact Price Target)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+
+📺 Crypto World
+
+👁️ 6K • 👍 231 • 💬 98 • ⏱️ 17:07 • 5h ago
+
+---
+
+**[What Kept Ethereum Alive?](https://www.youtube.com/watch?v=Teo6cHoe7Vk)**
+
+Coin Bureau Telegram https://t.me/+oDVuC3lXllwwMzBh Get The Hottest Crypto Deals ...
+
+📺 Coin Bureau
+
+👁️ 4K • 👍 120 • 💬 4 • ⏱️ 1:18 • 12h ago
+
+---
+
+**[Bitcoin &amp; Ethereum Price Analysis Today | Market Trend &amp; Next Move | BTC &amp; ETH Price Prediction 2026](https://www.youtube.com/watch?v=qnsL9-cbIIY)**
+
+Bitcoin & Ethereum Price Analysis Today | Market Trend & Next Move | BTC & ETH Price Prediction 2026 Premium on Telegram ...
+
+📺 Profit First
+
+👁️ 1K • 👍 75 • ⏱️ 7:52 • 6h ago
+
+---
+
+**[Raoul Pal Ethereum Prediction: $20K or $250K? - New Price Update](https://www.youtube.com/watch?v=Mzt6vO5ReQo)**
+
+My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
+
+📺 Crypto Nutshell
+
+👁️ 7K • 👍 106 • 💬 14 • ⏱️ 21:52 • 2d ago
+
+---
+
+**[Ethereum still accepts the original transaction format. How often?](https://www.youtube.com/watch?v=-RlwC7CFZ5M)**
+
+Of 210 transactions, 191 used type 2, 16 used the legacy format and three used type 4. Type 2 accounted for 91% of this block.
+
+📺 Vibeymonk
+
+👁️ 3 • ⏱️ 0:45 • 2h ago
+
+---
+
+**[IS CRYPTO GOING LOWER? BITCOIN, XRP, ETHEREUM, &amp; SOLANA ANALYSIS!](https://www.youtube.com/watch?v=V1P-nOwYNaI)**
+
+Brian from Santiment joined me to review the crypto market metrics for Bitcoin, Ripple XRP, Ethereum, and Solana. Have we ...
+
+📺 Thinking Crypto
+
+👁️ 8K • 👍 261 • 💬 29 • ⏱️ 27:14 • 20h ago
 
 ---
 
@@ -268,7 +308,17 @@ CoinGPT - today's sponsor, the AI Trade Agent I use to find trade setups, free t
 
 📺 Marzell Crypto
 
-👁️ 984 • 👍 17 • 💬 1 • ⏱️ 4:03 • 1d ago
+👁️ 1K • 👍 20 • 💬 2 • ⏱️ 4:03 • 1d ago
+
+---
+
+**[You Need Only 0.21 Bitcoin](https://www.youtube.com/watch?v=jY9qpygmNhY)**
+
+How Much Bitcoin Is Enough? (The Case for 0.21) Follow Brian on X: https://twitter.com/BrainHarrington Follow Brian on YouTube: ...
+
+📺 Altcoin Daily
+
+👁️ 20K • 👍 334 • 💬 34 • ⏱️ 0:53 • 14h ago
 
 ---
 
@@ -278,57 +328,7 @@ Our newest crypto analyst just started building his portfolio. With the market d
 
 📺 Milk Road
 
-👁️ 17K • 👍 235 • 💬 69 • ⏱️ 44:05 • 2d ago
-
----
-
-**[BITCOIN FLIPPED: EVERYTHING JUST CHANGED (for now)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=Jtbm4JI_S24)**
-
-BITCOIN FLIPPED: EVERYTHING JUST CHANGED (for now)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
-
-📺 Crypto World
-
-👁️ 15K • 👍 311 • 💬 182 • ⏱️ 23:47 • 19h ago
-
----
-
-**[Ethereum Validators Not Secure - Cryptocurrency Can Be Hacked](https://www.youtube.com/watch?v=c9h8DAiQ66c)**
-
-Free In Person Tech Eduction in Baltimore MD - https://www.meetup.com/eli-the-computer-guy/ Spotify ...
-
-📺 Eli the Computer Guy
-
-👁️ 41K • 👍 762 • 💬 217 • ⏱️ 21:37 • 2d ago
-
----
-
-**[XRP, Bitcoin &amp; Ethereum: Why Crypto Won’t Hit Zero #shorts](https://www.youtube.com/watch?v=ODMPTlmJsak)**
-
-Crypto isn't going anywhere. Despite many Robinhood users being in the red, intraday borrowing could add risk—while market ...
-
-📺 Martyn Lucas INVESTOR
-
-👁️ 125 • 👍 3 • 💬 1 • ⏱️ 0:28 • 53m ago
-
----
-
-**[Bitcoin, Ethereum and the Digital Euro: Who Will Control the Money of the Future | 4k](https://www.youtube.com/watch?v=kKt61Pj_R08)**
-
-The Future of Money - Governments, central banks and blockchain developers compete to define the next global monetary system ...
-
-📺 Moconomy
-
-👁️ 4K • 👍 37 • 💬 3 • ⏱️ 2:35:12 • 1d ago
-
----
-
-**[Charles Unveils Cardano&#39;s Massive Post-Quantum Advantage! RealFi To Launch On Ethereum!](https://www.youtube.com/watch?v=5oqVTAila4o)**
-
-Cardano $ADA 24h trade volume surpasses $230000000 according to Coingecko. Cardano surpasses 128000000 transactions ...
-
-📺 Angry Crypto Show
-
-👁️ 4K • 👍 165 • 💬 28 • ⏱️ 15:07 • 2d ago
+👁️ 18K • 👍 251 • 💬 69 • ⏱️ 44:05 • 2d ago
 
 ---
 

@@ -33,20 +33,6 @@
       "site_name": "Decrypt"
     },
     {
-      "title": "Practical Quantum Safe Bitcoin",
-      "url": "https://github.com/EspressoSystems/PQSB",
-      "hn_url": "https://news.ycombinator.com/item?id=50780464",
-      "author": "jv22222",
-      "points": 50,
-      "num_comments": 55,
-      "created_at": "2026-12-06T03:01:19Z",
-      "object_id": "50780464",
-      "image": "https://opengraph.githubassets.com/6387f811c189fcff092f534efca506fb380a242fe3575e85b154140d7c4e6bd4/EspressoSystems/PQSB",
-      "description": "Contribute to EspressoSystems/PQSB development by creating an account on GitHub.",
-      "favicon": "https://github.githubassets.com/favicons/favicon.png",
-      "site_name": "GitHub"
-    },
-    {
       "title": "Texas lost half of its $10M Bitcoin investment",
       "url": "https://www.texastribune.org/2026/12/09/texas-bitcoin-fund-loss-hacking-artificial-intelligence/",
       "hn_url": "https://news.ycombinator.com/item?id=50831549",
@@ -103,20 +89,6 @@
       "site_name": "Electrek"
     },
     {
-      "title": "Steal My Bitcoin (Again)",
-      "url": "https://stealmybitcoin.com/index.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50779180",
-      "author": "cloudlandsdev",
-      "points": 12,
-      "num_comments": 1,
-      "created_at": "2026-12-05T23:35:46Z",
-      "object_id": "50779180",
-      "image": null,
-      "description": "Recover a flag encrypted with P-256 and CMS in the second Steal my Bitcoin challenge.",
-      "favicon": "https://stealmybitcoin.com/favicon.ico",
-      "site_name": "stealmybitcoin.com"
-    },
-    {
       "title": "Bitcoin is down 67%, right on cycle. Is the halving/price relation still there?",
       "url": "https://blockchainli.com/blog/bitcoins-recent-crash-its-not-due",
       "hn_url": "https://news.ycombinator.com/item?id=50817075",
@@ -143,9 +115,37 @@
       "description": null,
       "favicon": null,
       "site_name": "economist.com"
+    },
+    {
+      "title": "Is Bitcoin dead, for real this time?",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
+      "hn_url": "https://news.ycombinator.com/item?id=50820631",
+      "author": "vinni2",
+      "points": 5,
+      "num_comments": 3,
+      "created_at": "2026-12-09T09:56:57Z",
+      "object_id": "50820631",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": "economist.com"
+    },
+    {
+      "title": "Ask HN: Has anyone made an LLM with pre-2008 internet could rediscover Bitcoin",
+      "url": "https://news.ycombinator.com/item?id=50810861",
+      "hn_url": "https://news.ycombinator.com/item?id=50810861",
+      "author": "anshumankmr",
+      "points": 5,
+      "num_comments": 3,
+      "created_at": "2026-12-08T16:58:08Z",
+      "object_id": "50810861",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": null
     }
   ],
   "total_hits": 40,
   "has_metadata": true,
-  "fetched_at": "2026-12-12T20:57:21.633707+00:00"
+  "fetched_at": "2026-12-13T09:00:52.215289+00:00"
 }

@@ -8,10 +8,10 @@
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/sculta",
       "preview_image": "https://opengraph.githubassets.com/98f3fa1c569455f899030bf727d7202d928cfe08eafa08377605c664903a09d6/wrong-nebula/sculta",
-      "stars": 19336,
-      "stars_display": "19.3k",
-      "forks": 1529,
-      "forks_display": "1.5k",
+      "stars": 21303,
+      "stars_display": "21.3k",
+      "forks": 1667,
+      "forks_display": "1.7k",
       "language": "Rust",
       "topics": [
         "3d",
@@ -20,7 +20,7 @@
         "cad",
         "gltf"
       ],
-      "updated_at": "2026-12-12T20:38:05Z"
+      "updated_at": "2026-12-13T08:51:39Z"
     },
     {
       "full_name": "alesha-pro/llm.asm",
@@ -30,9 +30,9 @@
       "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "url": "https://github.com/alesha-pro/llm.asm",
       "preview_image": "https://opengraph.githubassets.com/6acae72ec815118e404735729a0b77908c961cb3420b225fc243456ae2eeef06/alesha-pro/llm.asm",
-      "stars": 7124,
-      "stars_display": "7.1k",
-      "forks": 1053,
+      "stars": 7226,
+      "stars_display": "7.2k",
+      "forks": 1067,
       "forks_display": "1.1k",
       "language": "Assembly",
       "topics": [
@@ -42,7 +42,7 @@
         "gpu",
         "llm"
       ],
-      "updated_at": "2026-12-12T18:24:52Z"
+      "updated_at": "2026-12-13T06:28:08Z"
     },
     {
       "full_name": "nexu-io/opengame",
@@ -52,9 +52,9 @@
       "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
       "url": "https://github.com/nexu-io/opengame",
       "preview_image": "https://repository-images.githubusercontent.com/1471624301/e913bd79-c296-47cb-a727-ff4124bedcf2",
-      "stars": 6769,
+      "stars": 6794,
       "stars_display": "6.8k",
-      "forks": 1017,
+      "forks": 1025,
       "forks_display": "1.0k",
       "language": "TypeScript",
       "topics": [
@@ -64,7 +64,7 @@
         "claude-code",
         "codex"
       ],
-      "updated_at": "2026-12-12T17:35:36Z"
+      "updated_at": "2026-12-13T08:15:51Z"
     },
     {
       "full_name": "51bodila/all-uncensored-ai",
@@ -74,10 +74,10 @@
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "preview_image": "https://opengraph.githubassets.com/08b7fe315e23a963fe158ce3589477052b4099fa598795de591850eb452051ac/51bodila/all-uncensored-ai",
-      "stars": 5700,
-      "stars_display": "5.7k",
-      "forks": 582,
-      "forks_display": "582",
+      "stars": 5972,
+      "stars_display": "6.0k",
+      "forks": 612,
+      "forks_display": "612",
       "language": "Python",
       "topics": [
         "abliterated",
@@ -96,10 +96,10 @@
       "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
       "url": "https://github.com/pierridotite/mobile-agent-testers",
       "preview_image": "https://repository-images.githubusercontent.com/1460452633/e9e71cf3-4c59-4b76-bd47-c15c7010b355",
-      "stars": 4405,
+      "stars": 4426,
       "stars_display": "4.4k",
-      "forks": 514,
-      "forks_display": "514",
+      "forks": 517,
+      "forks_display": "517",
       "language": "Python",
       "topics": [
         "accessibility-testing",
@@ -118,10 +118,10 @@
       "description": "KuroCat \u2014 Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)",
       "url": "https://github.com/qianyiai/KuroCat",
       "preview_image": "https://repository-images.githubusercontent.com/1466700014/cfce7876-d466-4cce-b898-4ad0210a51eb",
-      "stars": 3315,
+      "stars": 3323,
       "stars_display": "3.3k",
-      "forks": 423,
-      "forks_display": "423",
+      "forks": 424,
+      "forks_display": "424",
       "language": "TypeScript",
       "topics": [
         "3d",
@@ -130,29 +130,7 @@
         "bongo-cat",
         "bongocat"
       ],
-      "updated_at": "2026-12-12T17:26:01Z"
-    },
-    {
-      "full_name": "opensetlabs/openset-llm",
-      "name": "openset-llm",
-      "owner": "opensetlabs",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/355911895?v=4",
-      "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
-      "url": "https://github.com/opensetlabs/openset-llm",
-      "preview_image": "https://opengraph.githubassets.com/7e7bd7ef6247e889e77f9c1a252c82538fc4293cd081eb1d336440e3c1093b38/opensetlabs/openset-llm",
-      "stars": 2956,
-      "stars_display": "3.0k",
-      "forks": 372,
-      "forks_display": "372",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "avx512",
-        "cpu-inference",
-        "edge-ai",
-        "gguf"
-      ],
-      "updated_at": "2026-12-09T17:09:14Z"
+      "updated_at": "2026-12-13T03:13:23Z"
     },
     {
       "full_name": "sai2fast/zword",
@@ -162,13 +140,13 @@
       "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "url": "https://github.com/sai2fast/zword",
       "preview_image": "https://repository-images.githubusercontent.com/1486665636/975339f9-79a4-4542-9bd7-7bb284deba36",
-      "stars": 2658,
+      "stars": 2718,
       "stars_display": "2.7k",
-      "forks": 328,
-      "forks_display": "328",
+      "forks": 340,
+      "forks_display": "340",
       "language": "Rust",
       "topics": [],
-      "updated_at": "2026-12-10T19:39:23Z"
+      "updated_at": "2026-12-13T04:06:52Z"
     },
     {
       "full_name": "clipy-recorder/clipy",
@@ -178,9 +156,9 @@
       "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
       "url": "https://github.com/clipy-recorder/clipy",
       "preview_image": "https://repository-images.githubusercontent.com/1467736489/b2536cf0-7a75-4f91-aeee-2135c3d4cf90",
-      "stars": 2632,
-      "stars_display": "2.6k",
-      "forks": 4478,
+      "stars": 2656,
+      "stars_display": "2.7k",
+      "forks": 4484,
       "forks_display": "4.5k",
       "language": "Rust",
       "topics": [
@@ -200,22 +178,44 @@
       "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "preview_image": "https://opengraph.githubassets.com/a4d2ee678cf55be8eac47b5307efc2449ef88ad29a05597d201c64460ec334f7/RitOnchain/awesome-free-ai-apis",
-      "stars": 2529,
-      "stars_display": "2.5k",
-      "forks": 299,
-      "forks_display": "299",
+      "stars": 2626,
+      "stars_display": "2.6k",
+      "forks": 316,
+      "forks_display": "316",
       "language": "Python",
       "topics": [
         "awesome-list",
         "free-llm-api"
       ],
       "updated_at": "2026-12-10T21:54:21Z"
+    },
+    {
+      "full_name": "mrnote-ai/MRNote",
+      "name": "MRNote",
+      "owner": "mrnote-ai",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/363962482?v=4",
+      "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "preview_image": "https://opengraph.githubassets.com/ed28d401eccdce646081856e98dfa2a7c22e1f1438c7a0f14c61d3f9b2b9aab5/mrnote-ai/MRNote",
+      "stars": 2593,
+      "stars_display": "2.6k",
+      "forks": 248,
+      "forks_display": "248",
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "app",
+        "crdt",
+        "docx",
+        "editor"
+      ],
+      "updated_at": "2026-12-12T22:49:07Z"
     }
   ],
   "query": "ai",
-  "search_query": "ai created:>2026-11-12",
+  "search_query": "ai created:>2026-11-13",
   "days": 30,
   "limit": 10,
-  "total_count": 763606,
-  "fetched_at": "2026-12-12T20:57:17.693998+00:00"
+  "total_count": 756202,
+  "fetched_at": "2026-12-13T09:00:43.354843+00:00"
 }
