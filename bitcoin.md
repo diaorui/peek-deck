@@ -3,24 +3,24 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-12T20:57:52.128834+00:00'
+updated: '2026-12-13T09:01:14.800164+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- cryptocurrency
+- social
 - videos
 - news
-- social
+- cryptocurrency
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 12, 2026 20:57 UTC):** Bitcoin price is $47,784.70. Price change: +2.3% (24h), +3.0% (7d), -30.0% (30d), -38.8% (90d), -47.0% (1y). Market cap is $961.99B (rank #1). All-time high is $126,080.00 (-62.1% from current price). Crypto Fear & Greed Index is 7 (Extreme Fear). Top headline: "The Bitcoin Faithful Are Losing Their Religion and Cashing Out" (Bloomberg).
+**Summary (as of Dec 13, 2026 09:01 UTC):** Bitcoin price is $48,652.10. Price change: +1.0% (24h), +1.6% (7d), -24.9% (30d), -36.3% (90d), -45.4% (1y). Market cap is $973.10B (rank #1). All-time high is $126,080.00 (-61.6% from current price). Crypto Fear & Greed Index is 7 (Extreme Fear). Top headline: "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error" (CoinDesk).
 
-**Last Updated:** December 12, 2026 at 20:57 UTC  
+**Last Updated:** December 13, 2026 at 09:01 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,33 +40,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $47,784.70
+### $48,652.10
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** +2.3%  
-**7d:** +3.0%  
-**30d:** -30.0%  
-**90d:** -38.8%  
-**1y:** -47.0%  
+**24h:** +1.0%  
+**7d:** +1.6%  
+**30d:** -24.9%  
+**90d:** -36.3%  
+**1y:** -45.4%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $961.99B
+**Market Cap:** $973.10B
 Rank #1
 
-**Circulating Supply:** 20,124,331 BTC
+**Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--62.1%
+-61.6%
 
 **All-Time Low:** $67.81
-+70398.5%
++71205.1%
 
 ---
 
@@ -99,7 +99,7 @@ We’re so back! /s
 
 Congrats everyone.
 
-27d ago
+28d ago
 
 ---
 
@@ -119,7 +119,7 @@ Trezor confirmed three Safe 5 hardware wallets sold through Southeast Asian rese
 
 **[It's so over guys!!!](https://www.reddit.com/r/Bitcoin/comments/1xwnz3q/its_so_over_guys/)**
 
-27d ago
+28d ago
 
 ---
 
@@ -127,7 +127,7 @@ Trezor confirmed three Safe 5 hardware wallets sold through Southeast Asian rese
 
 62 > 64.5
 
-27d ago
+28d ago
 
 ---
 
@@ -135,13 +135,13 @@ Trezor confirmed three Safe 5 hardware wallets sold through Southeast Asian rese
 
 I really have no words of hope. But I am holding on.
 
-27d ago
+28d ago
 
 ---
 
 **[HODL](https://www.reddit.com/r/Bitcoin/comments/1xwizma/hodl/)**
 
-27d ago
+28d ago
 
 ---
 
@@ -149,7 +149,7 @@ I really have no words of hope. But I am holding on.
 
 What is going on with Bitcoin today?
 
-27d ago
+28d ago
 
 ---
 
@@ -157,33 +157,25 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
-**[The Bitcoin Faithful Are Losing Their Religion and Cashing Out](https://www.bloomberg.com/news/articles/2026-12-12/the-bitcoin-faithful-are-losing-their-religion-and-cashing-out)**
+**[A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error](https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error)**
 
-Bloomberg • 6h ago
-
----
-
-**[Companies That "Invested" in Bitcoin Are Learning a Grim Lesson Right Now](https://futurism.com/future-society/gamestop-bitcoin-losses)**
-
-GameStop bought half a billion dollars worth of Bitcoin over a year ago, and it's now paying a steep price.
-
-Futurism • 6h ago
+CoinDesk • 15h ago
 
 ---
 
-**[Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them](https://www.fool.com/investing/2026/12/12/strategy-s-853-000-bitcoins-are-worth-37-less-than-what-it-paid-for-them/)**
+**[Trump Media Bet The House On Bitcoin Just Before 'Holy Grail' Nuke Merger Closes](https://www.investors.com/news/trump-media-djt-stock-nuclear-fusion-tae-bitcoin-loans/)**
 
-The Bitcoin treasury pioneer appears to be spending shareholder money to prop up its preferred stock.
+Trump Media just put all its cash at risk by leveraging up on bitcoin, despite nuclear fusion merger partner TAE's $1 billion funding need.
 
-The Motley Fool • 23m ago
+Investor's Business Daily • 19h ago
 
 ---
 
-**[Bitcoin at $50,000: Is AI a Real Threat to Its Encryption?](https://finance.yahoo.com/markets/crypto/articles/bitcoin-50-000-ai-real-120702391.html)**
+**[Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?](https://finance.yahoo.com/markets/crypto/articles/mike-mcglone-sounds-alarm-bitcoin-074129157.html)**
 
-The scary headlines this month may say more about leverage than about broken encryption.
+Mike McGlone sees Bitcoin facing sharp price reversion risks amid unlimited crypto supply.
 
-Yahoo Finance • 8h ago
+Yahoo Finance • 1h ago
 
 ---
 
@@ -193,31 +185,39 @@ CoinDesk • 1d ago
 
 ---
 
-**[Is the Bitcoin Crash a Buying Opportunity?](https://www.fool.com/investing/2026/12/12/is-the-bitcoin-crash-a-buying-opportunity/)**
+**[Jordi Visser Says AI Uncertainty Has Turned The S&P 500 Into A 'Meme Coin' — Sees Bitcoin As The Future](https://www.tradingview.com/news/stocktwits:f42d54255094b:0-jordi-visser-says-ai-uncertainty-has-turned-the-s-p-500-into-a-meme-coin-sees-bitcoin-as-the-future/)**
 
-Disruptive technologies can also get disrupted.
+Wall Street veteran Jordi Visser said rapid advances in artificial Iintelligence have left investors unsure about the future, and the S&P 500 (SPX) now trades like a “meme coin,” a shift he believes could help Bitcoin (BTC) in the long run.Speaking on The Pomp Podcast, published on Saturday, Visser…
 
-The Motley Fool • 8h ago
-
----
-
-**[A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error](https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error)**
-
-CoinDesk • 3h ago
+TradingView • 2h ago
 
 ---
 
-**[Trump Media Bet The House On Bitcoin Just Before 'Holy Grail' Nuke Merger Closes](https://www.investors.com/news/trump-media-djt-stock-nuclear-fusion-tae-bitcoin-loans/)**
+**[AI Fears Push Bitcoin’s Rebels Into an Unlikely Alliance With Wall Street](https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947)**
 
-Trump Media just put all its cash at risk by leveraging up on bitcoin, despite nuclear fusion merger partner TAE's $1 billion funding need.
-
-Investor's Business Daily • 7h ago
+WSJ • 8h ago
 
 ---
 
-**[Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins](https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins)**
+**[Scaramucci Says Bitcoin Rout May Deepen Into the Low $30,000s](https://news.google.com/rss/articles/CBMisAFBVV95cUxOOWNrRW1EWm8zejdwaERLbVFxeHlueVdWb2dWb1dOLVdCUjZ3WGVoMzNnZENOdS1WV1FMdU1nWW9qN24tZk1OWXk5WGwyRmhfUnExMkRHcURlNzhHa05XN0ZoMUs0NGFMYjh4SGZTdWVhTUZScks3dDRBSzRFbGh4R2dkeGRLY29iS05ETjVNcHl2NENaUkktdzdPbGpWMXRTeFBkRjlvNUVBQTJ5ajlWYg?oc=5)**
 
-CoinDesk • 1d ago
+Bloomberg.com • 1d ago
+
+---
+
+**[Scaramucci says Bitcoin sell-off could reach low $30Ks: Bloomberg](https://seekingalpha.com/news/4681909-scaramucci-says-bitcoin-slide-can-hit-30k)**
+
+Bitcoin (BTC-USD) could fall to the low $30,000s amid FUD after testing $40,000 and losing roughly 25% in a week, according to Anthony Scaramucci. Read more here.
+
+Seeking Alpha • 17h ago
+
+---
+
+**[Scaramucci says Bitcoin sell-off could reach low $30Ks: Bloomberg](https://www.tradingview.com/news/seekingalpha:93a2f6dfc094b:0-scaramucci-says-bitcoin-sell-off-could-reach-low-30ks-bloomberg/)**
+
+Long-time cryptocurrency investor Anthony Scaramucci says that Bitcoin CRYPTO:BTCUSD could reach “low" $30K levels, extending a selloff mainly attributed to FUD—a crypto abbreviation for fear, uncertainty, and doubt.The world's largest cryptocurrency could reach the “low 30s” if past trading patter…
+
+TradingView • 17h ago
 
 ---
 
@@ -225,7 +225,7 @@ CoinDesk • 1d ago
 
 Ledger says a signing flaw can expose keys for Taproot accounts that sent bitcoin with older apps; affected users should update and move funds.
 
-The Hacker News • 9h ago
+The Hacker News • 21h ago
 
 ---
 
@@ -235,7 +235,7 @@ The Hacker News • 9h ago
 
 **[GameStop exits its entire Bitcoin position at below purchase price](https://news.ycombinator.com/item?id=50816784)**
 
-⬆️ 307 • 💬 219 • 3d ago • [coindesk.com](https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price)
+⬆️ 307 • 💬 219 • 4d ago • [coindesk.com](https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price)
 
 ---
 
@@ -243,33 +243,25 @@ The Hacker News • 9h ago
 
 Google researchers estimate that networked quantum computers could break Bitcoin's cryptography before transactions are confirmed.
 
-⬆️ 87 • 💬 2 • 2d ago • [Decrypt](https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds)
-
----
-
-**[Practical Quantum Safe Bitcoin](https://news.ycombinator.com/item?id=50780464)**
-
-Contribute to EspressoSystems/PQSB development by creating an account on GitHub.
-
-⬆️ 50 • 💬 55 • 6d ago • [GitHub](https://github.com/EspressoSystems/PQSB)
+⬆️ 87 • 💬 2 • 3d ago • [Decrypt](https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds)
 
 ---
 
 **[Texas lost half of its $10M Bitcoin investment](https://news.ycombinator.com/item?id=50831549)**
 
-⬆️ 27 • 💬 5 • 2d ago • [texastribune.org](https://www.texastribune.org/2026/12/09/texas-bitcoin-fund-loss-hacking-artificial-intelligence/)
+⬆️ 27 • 💬 5 • 3d ago • [texastribune.org](https://www.texastribune.org/2026/12/09/texas-bitcoin-fund-loss-hacking-artificial-intelligence/)
 
 ---
 
 **[Is Bitcoin dead, for real this time?](https://news.ycombinator.com/item?id=50844779)**
 
-⬆️ 20 • 💬 16 • 1d ago • [economist.com](https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time)
+⬆️ 20 • 💬 16 • 2d ago • [economist.com](https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time)
 
 ---
 
 **[Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption](https://news.ycombinator.com/item?id=50790346)**
 
-⬆️ 19 • 💬 10 • 5d ago • [reuters.com](https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/)
+⬆️ 19 • 💬 10 • 6d ago • [reuters.com](https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/)
 
 ---
 
@@ -281,19 +273,11 @@ Bitcoin's crash to $51K has wiped nearly $1 billion off Tesla and SpaceX's 30,22
 
 ---
 
-**[Steal My Bitcoin (Again)](https://news.ycombinator.com/item?id=50779180)**
-
-Recover a flag encrypted with P-256 and CMS in the second Steal my Bitcoin challenge.
-
-⬆️ 12 • 💬 1 • 6d ago • [stealmybitcoin.com](https://stealmybitcoin.com/index.html)
-
----
-
 **[Bitcoin is down 67%, right on cycle. Is the halving/price relation still there?](https://news.ycombinator.com/item?id=50817075)**
 
 Bitcoin is down 67% from its peak of $126K, crypto analysts say it follow the predictable 4-year halvening cycle. Coincidence? It actually might be.
 
-⬆️ 9 • 💬 1 • 3d ago • [Blockchainli](https://blockchainli.com/blog/bitcoins-recent-crash-its-not-due)
+⬆️ 9 • 💬 1 • 4d ago • [Blockchainli](https://blockchainli.com/blog/bitcoins-recent-crash-its-not-due)
 
 ---
 
@@ -303,105 +287,119 @@ Bitcoin is down 67% from its peak of $126K, crypto analysts say it follow the pr
 
 ---
 
+**[Is Bitcoin dead, for real this time?](https://news.ycombinator.com/item?id=50820631)**
+
+⬆️ 5 • 💬 3 • 3d ago • [economist.com](https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time)
+
+---
+
+**[Ask HN: Has anyone made an LLM with pre-2008 internet could rediscover Bitcoin](https://news.ycombinator.com/item?id=50810861)**
+
+⬆️ 5 • 💬 3 • 4d ago
+
+---
+
 ---
 
 ## YouTube Videos: "bitcoin"
 
-**[Is bitcoin a buy? 👀#investing #stockmarket #stocks #funny #bitcoin](https://www.youtube.com/watch?v=JZoVJVnhKgY)**
+**[The Bond Market Just Flashed a MASSIVE Bitcoin Signal](https://www.youtube.com/watch?v=Mvh1caK1Z-Y)**
 
-📺 FinanceWithAndre 
+Disclaimer: none of this is financial advice. Follow me on X for updates: http://www.X.com/AdamBLiv What Exploding Credit ...
 
-👁️ 23K • 👍 419 • 💬 8 • ⏱️ 0:10 • 1d ago
+📺 Adam Livingston
+
+👁️ 18K • 👍 585 • 💬 61 • ⏱️ 8:36 • 12h ago
 
 ---
 
-**[Cloudflare CEO’s Bitcoin FUD BACKFIRES as $NET Slides and Bitcoin Surges Back to $50,000!](https://www.youtube.com/watch?v=58wYVYWFjlQ)**
+**[Bitcoin at $48K! What If Everyone Is Wrong?](https://www.youtube.com/watch?v=HHFpn8MFFe8)**
 
-Bitcoin is back above $50000 after a week of quantum panic, and Rustin breaks down what Cloudflare's CEO posted, the rumors ...
+Your retirement has office hours. Bitcoin doesn't. Principal Financial, one of America's biggest 401(k) providers, has locked 11.3 ...
 
 📺 Simply Bitcoin
 
-👁️ 36K • 👍 2K • 💬 97 • ⏱️ 20:24 • 2d ago
+👁️ 14K • 👍 686 • 💬 65 • ⏱️ 29:23 • 8h ago
 
 ---
 
-**[Live Crypto Trading Today | Bitcoin &amp; Altcoin Market Analysis | Live Trading Session](https://www.youtube.com/watch?v=4hJfuwk1A_s)**
+**[BREAKING BlackRock Just EXPOSED The TRUTH About The Bitcoin and Crypto Market!](https://www.youtube.com/watch?v=8D-sH7qn5ek)**
 
-Open Crypto/Gold Trading Account: https://india.delta.exchange/?code=stockburner Explore Deeepr AI: https://deeepr.ai/ ...
+BREAKING BlackRock Just EXPOSED The TRUTH About The Bitcoin and Crypto Market! Ledger's Taproot issue is real — I'm ...
 
-📺 Stock Burner
+📺 CryptoWendyO
 
-👁️ 218K • 👍 3K • 💬 27 • ⏱️ 2:12:05 • 1d ago
-
----
-
-**[LIVE TRADING | GOLD &amp; BTC | FOREX |TRADE WITH MALIKA](https://www.youtube.com/watch?v=TKs-fL1b-jk)**
-
-Welcome to Malika Trades — your destination for real-time market insights, live technical analysis, and disciplined trading ...
-
-📺 Trade Like Malika
-
-👁️ 72K • 👍 1K • 💬 7 • ⏱️ 3:34:08 • 1d ago
+👁️ 11K • 👍 385 • 💬 12 • ⏱️ 13:52 • 14h ago
 
 ---
 
-**[Bitcoin. Repunte para intentar seguir rebotando al inicio de la semana que viene.](https://www.youtube.com/watch?v=qy2p5T4ve7k)**
+**[BITCOIN SQUEEZE: EVERYONE IS WRONG (Exact Price Target)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=FxhkEeBgnrU)**
 
-Link de BackPack: https://backpack.exchange/join/bitcoinaldia Link de Kraken : https://proinvite.kraken.com/9f1e/ap7zsrg8 Link de ...
+BITCOIN SQUEEZE: EVERYONE IS WRONG (Exact Price Target)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
 
-📺 Bitcoin al dia
+📺 Crypto World
 
-👁️ 7K • 👍 530 • 💬 43 • ⏱️ 18:57 • 10h ago
-
----
-
-**[🚀 Bitcoin Miners Are Giving Up Again](https://www.youtube.com/watch?v=Z04GuzxNb2s)**
-
-Try Premium for 7 days: https://the-bitcoin-strategy.com/r/pyZnOOol The hash ribbons compare the 30-day and the 60-day ...
-
-📺 Bitcoin Strategy
-
-👁️ 3K • 👍 51 • 💬 24 • ⏱️ 7:04 • 8h ago
+👁️ 6K • 👍 231 • 💬 98 • ⏱️ 17:07 • 5h ago
 
 ---
 
-**[Crypto Gold Live Trading 🔴 Bitcoin, Ethereum &amp; XAUUSD | 12 DEC | #goldtrading #cryptotrading](https://www.youtube.com/watch?v=enyo4Vjfww0)**
+**[Bitcoin Is Dangerous!!!](https://www.youtube.com/watch?v=VNwoIGk7xzI)**
 
-NEW YOUTUBE CHANNEL LINK https://www.youtube.com/@tradewithpawanlive Live Crypto and Gold Analysis | Trade like ...
+I told you before, and I'll tell you again: Don't put your rent money in cryptocurrency! I'm not anti-crypto. I'm pro-financial security.
 
-📺 Wealth By Trading
+📺 John Hope Bryant
 
-👁️ 24K • 👍 563 • ⏱️ 2:26:04 • 3h ago
-
----
-
-**[Crypto Market में सबकी लगी लंका? 😱| crypto news today hindi |Crypto Market Update |crypto news today](https://www.youtube.com/watch?v=QGfFrAa5fNs)**
-
-Telegram link:- https://t.me/thecryptobyte Twitter Id :- https://twitter.com/CryptoByte19 Like, Comment, Share And Subscribe Thanks ...
-
-📺 The Crypto Byte
-
-👁️ 2K • 👍 76 • ⏱️ 6:23 • 8h ago
+👁️ 4K • 👍 209 • 💬 13 • ⏱️ 1:49 • 7h ago
 
 ---
 
-**[Jack Mallers | AI Could Make Bitcoin the World’s Safest Money](https://www.youtube.com/watch?v=4rRqSX8-TR4)**
+**[You Need Only 0.21 Bitcoin](https://www.youtube.com/watch?v=jY9qpygmNhY)**
 
-If Bitcoin has a problem, we'll just fix it.” Bitcoin has crashed, and fears about AI breaking cryptography have sparked a fierce ...
+How Much Bitcoin Is Enough? (The Case for 0.21) Follow Brian on X: https://twitter.com/BrainHarrington Follow Brian on YouTube: ...
 
-📺 What Bitcoin Did
+📺 Altcoin Daily
 
-👁️ 26K • 👍 593 • 💬 128 • ⏱️ 1:14:15 • 1d ago
+👁️ 20K • 👍 334 • 💬 34 • ⏱️ 0:53 • 14h ago
 
 ---
 
-**[MINEFIELD: The hidden China-tied crypto web, plugged into Oklahoma’s grid](https://www.youtube.com/watch?v=54JwNS5QxcM)**
+**[Michael Saylor: A FINAL Warning to Everybody Holding Bitcoin](https://www.youtube.com/watch?v=KCypRygDJh8)**
 
-MINEFIELD: The hidden China-tied crypto web, plugged into Oklahoma's grid Stay informed about Oklahoma news and weather!
+A FINAL Warning to Everybody Holding Bitcoin Earn $14550 as a new user on Bitbase (sign-up & trading bonuses): ...
 
-📺 KFOR Oklahoma's News 4
+📺 Altcoin Daily
 
-👁️ 431K • 👍 4K • 💬 731 • ⏱️ 9:25 • 1d ago
+👁️ 85K • 👍 2K • 💬 154 • ⏱️ 12:21 • 2d ago
+
+---
+
+**[CRYPTO CRASH: Bitcoin TANKS as Google raises major security question](https://www.youtube.com/watch?v=-0C2qjngZ0A)**
+
+Silvia Chairman and CEO Anthony Pompliano discusses Bitcoin's sell-off, the Fed's impact on crypto, quantum computing risks ...
+
+📺 Fox Business
+
+👁️ 166K • 👍 922 • 💬 744 • ⏱️ 6:16 • 1d ago
+
+---
+
+**[Why Bitcoin Goes HIGHER From AI Explosion](https://www.youtube.com/watch?v=iaSptOuzp5Y)**
+
+Jordi Visser (@JordiVisserLabs) is a veteran macro investor with 30+ years of experience and the author of the VisserLabs ...
+
+📺 Anthony Pompliano
+
+👁️ 101K • 👍 2K • 💬 86 • ⏱️ 1:08:22 • 19h ago
+
+---
+
+**[Lyn Alden: I Just Changed My Prediction For Bitcoin Because of This](https://www.youtube.com/watch?v=9Qo7CbYqTbg)**
+
+Money is broken, the deficit keeps growing, and gold and Bitcoin are both well off their highs. So was the debasement trade wrong ...
+
+📺 Re Ta
+
+👁️ 6K • 👍 72 • 💬 20 • ⏱️ 26:07 • 1d ago
 
 ---
 
