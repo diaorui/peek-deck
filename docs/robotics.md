@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-12T20:57:52.137224+00:00'
+updated: '2026-12-13T09:01:14.809991+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- social
 - videos
 - news
+- social
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 12, 2026 20:57 UTC):** Top headline: "Ex-Nvidia and Meta researchers raise $12M for AI that lets factory robots learn the job from one demo" (GeekWire).
+**Summary (as of Dec 13, 2026 09:01 UTC):** Top headline: "Ex-Nvidia and Meta researchers raise $12M for AI that lets factory robots learn the job from one demo" (GeekWire).
 
-**Last Updated:** December 12, 2026 at 20:57 UTC  
+**Last Updated:** December 13, 2026 at 09:01 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -46,7 +46,7 @@ Hey everyone! I’ve been exploring robot learning, world models, and physical A
 
 We're now testing Asimov 1 outdoors, starting with the new walking gait. We're writing a paper on it and plan to open-source it.
 
-27d ago
+28d ago
 
 ---
 
@@ -70,7 +70,7 @@ Next robot will be a rover with the turret on top of it. Since it’s fixed the 
 
 Hello, I want to participate in th genius robotics olympiad. The allowed kits are REV, TETRIX, VEX-EXP, VEX-V5, VEX-Pro, goBilda, other comparable robotics kits, or student-developed robots using similar motor power and operating at 12 V or less. The issue is that I don't have access to any of those. The best motors and hubs I can use are mbot and Lego mindstorm, which are both pretty weak. Are there any cheap motors and a hub? They must be controlled remotely.
 
-27d ago
+28d ago
 
 ---
 
@@ -78,7 +78,7 @@ Hello, I want to participate in th genius robotics olympiad. The allowed kits ar
 
 Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie chassis and an accelerometer and gyroscope sensor,all of which wirelessly controlled Im trying to make the wires look better cuz rn its just wire hell... Im tryna use single core wire so any advice?
 
-27d ago
+28d ago
 
 ---
 
@@ -90,7 +90,7 @@ Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie ch
 
 **[Meet WAAAGH-E!!!](https://www.reddit.com/r/robotics/comments/1xvkqbd/meet_waaaghe/)**
 
-28d ago
+29d ago
 
 ---
 
@@ -104,7 +104,7 @@ Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie ch
 
 Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom legs, hands or actuators, with a Mac mini M4 Pro strapped to its back running an open language model entirely offline. That seems backwards from how people usually talk about humanoid hardware, where the hard part is supposed to be the actuators and the dexterous hand, the stuff that takes years to engineer. Apple apparently skipped all of that and just bought the body. Same week, Unitree itself had a supplier deliver it a bolt-on "brain backpack" for extra compute, treating its own compute stack as a separate module you can plug onto the body after the fact. If the maker of the body thinks of the brain as removable, and an outside company can drop its own brain onto that body and get a 91 percent hit rate in unfamiliar rooms, the chassis starts to look like something you buy off a shelf rather than something you have to own end to end. Is there an engineering reason the body stays hard to copy even once this happens, or is the leg-and-hand work already commoditizing faster than the training-and-software side?
 
-28d ago
+29d ago
 
 ---
 
@@ -124,13 +124,7 @@ GeekWire • 1d ago
 
 Fauna Robotics CEO Rob Cochran said the company's "north star" is to have a robot in every home.
 
-CNBC • 7h ago
-
----
-
-**[Humanoid robot soldier wows China air show, but combat use may be years away](https://www.reuters.com/world/china/humanoid-robot-soldier-wows-china-air-show-combat-use-may-be-years-away-2026-12-10/)**
-
-Reuters • 2d ago
+CNBC • 20h ago
 
 ---
 
@@ -142,9 +136,35 @@ Al Jazeera • 1d ago
 
 ---
 
+**[Ant Group to boost frontier AI investments in Hong Kong](https://www.scmp.com/tech/big-tech/article/3377834/ant-group-boost-frontier-ai-investments-hong-kong-city-hosts-robotics-challenge)**
+
+South China Morning Post • 23h ago
+
+---
+
 **[Robot ‘Children’ Are Becoming Real Family in Aging Japan](https://www.bloomberg.com/news/features/2026-12-11/japan-s-elderly-are-turning-to-robot-companions-for-love-and-comfort)**
 
-Bloomberg.com • 1d ago
+Bloomberg.com • 2d ago
+
+---
+
+**[Bionic eyes inspired by carp could help robots see with 4 times the pixel density of an iPhone 18 Pro](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQ2FGVWpndHNtb2lEQjM3cC1Cb3dPLW5mUkhvQWN0OVc1QWlWa3M3MUNOc0E1dnJvcWxkQXR3MXFkcVZDamhvb3pTbTdQSHRreFJZcmFfaUpLMUVrbUhWMkhYVWt0WHU3OEF0TFhhTVI0TC0zaGN4VW9lYWVqTUE2Z2ZaV2pCc1hCZGNoSEh3bzlVd2JBQUFza0tJWVptRzJQaGVhQTlTY1JiTXJQRTU5eVpsbUdQMGlqVkFTYWNNWjBKOGI5ZDRWMnlfMWNqYVdvT0FkOGpkcVZUYm8wODdod1Q2UXQ?oc=5)**
+
+Live Science • 19h ago
+
+---
+
+**[Giving AI Delivery Robots Firearms Results in Terrifying Behavior](https://news.google.com/rss/articles/CBMioAFBVV95cUxOeEhLR0ExUlVZX0daWnYtU09tN3Y1SnpyTTVuWGdCbHpVcWpNRW50UDdBZjBiZkpYNDRHeExjSzZidUZZOFM2Rm9Yb09Fa1R6cW84WUV5V21vMk0xSWlHbURMZWZhOENSaWxaOXUybFNIUno2Z2FSRUlRczZlQmJXelowQmFTVGxpYUtXU0xyMlRrZXdfT0xTbXVOQk9ab2VE?oc=5)**
+
+Futurism • 13h ago
+
+---
+
+**[Agility Robotics (AGLT) Shares Suddenly Explode. Here’s Why](https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-shares-suddenly-020627359.html)**
+
+Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Showing Resilience in a Weak Market. Agility Robotics Inc. (NASDAQ:AGLT) climbed 14.07 percent on Friday to finish at $10.42 apiece, as investors repositioned their portfolios ahead of business updates next week. The company announced that it would provide a business update to discuss its commercial […]
+
+Yahoo Finance • 1d ago
 
 ---
 
@@ -156,35 +176,9 @@ Breaking Defense • 1d ago
 
 ---
 
-**[Bionic eyes inspired by carp could help robots see with 4 times the pixel density of an iPhone 18 Pro](https://www.livescience.com/technology/computing/bionic-eyes-inspired-by-carp-could-help-robots-see-with-4-times-the-pixel-density-of-an-iphone-18-pro)**
+**[Medtronic to fold Hugo, Sentire robots into one surgical platform](https://www.massdevice.com/medtronic-to-fold-hugo-sentire-robots-into-one-surgical-platform/)**
 
-The robotic peepers inspired by carp eyes boast a 160-degree field of view and can "see" some wavelengths of UV and infrared light.
-
-Live Science • 6h ago
-
----
-
-**[An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing](https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/)**
-
-Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.
-
-WIRED • 2d ago
-
----
-
-**[Amazon’s delivery robots start rolling around Austin](https://www.nbcnews.com/tech/tech-news/amazons-delivery-robots-start-rolling-austin-rcna613670)**
-
-The e-commerce giant is experimenting with four-legged robots developed by Rivr, a European company it acquired earlier this year.
-
-NBC News • 3d ago
-
----
-
-**[Ukraine Claims World First With AI-Powered Ground Robots Successfully Carrying Out Battlefield Missions](https://united24media.com/defense-tech/ukraine-claims-world-first-with-ai-powered-ground-robots-successfully-carrying-out-battlefield-missions-25146)**
-
-Ukraine's Ministry of Defense reported successfully deploying AI-enabled unmanned ground vehicles for battlefield missions lasting up to 17 hours and 20 km.
-
-UNITED24 Media • 1d ago
+MassDevice • 1d ago
 
 ---
 
@@ -192,23 +186,23 @@ UNITED24 Media • 1d ago
 
 ## YouTube Videos: "robotics"
 
-**[Marshawn Lynch Has Too Much Fun at Boston Dynamics Robotics Lab | ‘N Yo’ City](https://www.youtube.com/watch?v=LnYFcrR-L5g)**
-
-Marshawn heads to Boston to check out the robots at Boston Dynamics, one of the world's leading robotics companies, in the ...
-
-📺 Sports On Prime
-
-👁️ 51K • 👍 832 • 💬 66 • ⏱️ 15:04 • 1d ago
-
----
-
 **[China debuts humanoid military robot at Zhuhai air show](https://www.youtube.com/watch?v=jNc4R3x_3cA)**
 
 An armor-clad humanoid military robot drew crowds at China's largest air show in Zhuhai. State-backed weapons giant Norinco ...
 
 📺 Reuters
 
-👁️ 42K • 👍 302 • 💬 73 • ⏱️ 0:31 • 4d ago
+👁️ 44K • 👍 312 • 💬 73 • ⏱️ 0:31 • 4d ago
+
+---
+
+**[Marshawn Lynch Has Too Much Fun at Boston Dynamics Robotics Lab | ‘N Yo’ City](https://www.youtube.com/watch?v=LnYFcrR-L5g)**
+
+Marshawn heads to Boston to check out the robots at Boston Dynamics, one of the world's leading robotics companies, in the ...
+
+📺 Sports On Prime
+
+👁️ 76K • 👍 1K • 💬 76 • ⏱️ 15:04 • 2d ago
 
 ---
 
@@ -218,27 +212,35 @@ AI robots are advancing faster than expected, and the latest humanoid robot deve
 
 📺 NextGen Humanoids
 
-👁️ 13K • 👍 71 • 💬 7 • ⏱️ 11:36 • 5d ago
+👁️ 13K • 👍 71 • 💬 7 • ⏱️ 11:36 • 6d ago
 
 ---
 
-**[iShowSpeed KICKS A ROBOT Until It BREAKS In China 😭💀](https://www.youtube.com/watch?v=g4Pz0lcFhqI)**
+**[IShowSpeed Meets China&#39;s Fighting Robots!](https://www.youtube.com/watch?v=oTBJMvzL-GI)**
 
-IM LIVE EVERY DAY- https://www.youtube.com/channel/UCWsD... Check Out My Second Channel!
+China is turning humanoid robots into a global sensation! From IShowSpeed fighting robots to Tiangong Ultra breaking the 100m ...
 
-📺 Speedy Boykins
+📺 Aniket Choudhary
 
-👁️ 371K • 👍 3K • 💬 364 • ⏱️ 2:20 • 2d ago
+👁️ 2K • ⏱️ 0:45 • 2h ago
 
 ---
 
-**[China Unveils Humanoid Military Robot and Armed Robotic Wolves at Zhuhai Airshow | VERTEX](https://www.youtube.com/watch?v=kVU1iWBJ8u4)**
+**[The Wrong Robot Dog Got Caught!🐾🐶 #robot #robotics #robotdog #ruko #shorts  #gift](https://www.youtube.com/watch?v=8ZIiyT9173Y)**
 
-China showcased its latest unmanned military technology at the Zhuhai Airshow on December 8, including a helmeted humanoid ...
+📺 Smarttoy Ruko
 
-📺 VERTEX
+👁️ 184K • 👍 686 • 💬 1 • ⏱️ 0:18 • 1d ago
 
-👁️ 183K • 👍 371 • 💬 225 • ⏱️ 6:03 • 4d ago
+---
+
+**[ISHOWSPEED Vs. CHINA&#39;S CRAZIEST ROBOTS!](https://www.youtube.com/watch?v=-pJOBab9prc)**
+
+ISHOWSPEED Vs. ROBOTS in China! JOIN SPEED GANG - https://youtube.com/@SpeedUniverse #ishowspeed #china #robots.
+
+📺 SpeedUniverse
+
+👁️ 62K • 👍 1K • 💬 56 • ⏱️ 39:19 • 2d ago
 
 ---
 
@@ -248,27 +250,27 @@ Business Insider is a global newsroom covering business, technology, innovation,
 
 📺 Business Insider
 
-👁️ 43K • 👍 994 • 💬 169 • ⏱️ 2:05 • 4d ago
+👁️ 43K • 👍 998 • 💬 169 • ⏱️ 2:05 • 5d ago
 
 ---
 
-**[My Robot Said NO to Me… But YES to Her 😍 #shorts#diyelectronics #arduinorobot #robotkit](https://www.youtube.com/watch?v=XP3eJ7Cy178)**
+**[China Unveils Humanoid Military Robot and Armed Robotic Wolves at Zhuhai Airshow | VERTEX](https://www.youtube.com/watch?v=kVU1iWBJ8u4)**
 
-I built a little robot with an emotional face, and it has made its choice! ❤️ My hand: "NOT REQUIRED" Her hand: "YES!
+China showcased its latest unmanned military technology at the Zhuhai Airshow on December 8, including a helmeted humanoid ...
 
-📺 Nikola Tech
+📺 VERTEX
 
-👁️ 56K • 👍 277 • 💬 4 • ⏱️ 0:10 • 12h ago
+👁️ 186K • 👍 379 • 💬 230 • ⏱️ 6:03 • 4d ago
 
 ---
 
-**[🔥 How to Make a Walking Robot Using DC Motor 🤖 | Amazing DIY Jugaad #shorts #viral #project #diy](https://www.youtube.com/watch?v=UEPvPDjlE7U)**
+**[IShowSpeed FINDS a ROBOT That Copies EVERYTHING He Does! 😳🤖](https://www.youtube.com/watch?v=2bfRb_V0-Zw)**
 
-Want to learn how to make a cool walking robot at home? In this quick DIY tutorial, I'll show you how to build a simple walking ...
+BRO FOUND A REAL-LIFE MIRROR ROBOT! During his China IRL Tour, IShowSpeed encounters an insane robot that ...
 
-📺 Mr Raju Experiment
+📺 Speedyshorts
 
-👁️ 26K • 💬 2 • ⏱️ 0:49 • 21h ago
+👁️ 520K • 👍 12K • 💬 213 • ⏱️ 0:55 • 22h ago
 
 ---
 
@@ -276,17 +278,7 @@ Want to learn how to make a cool walking robot at home? In this quick DIY tutori
 
 📺 Smarttoy Ruko
 
-👁️ 43K • 👍 241 • 💬 1 • ⏱️ 0:16 • 3d ago
-
----
-
-**[Spirit v1.8 Is Now Open Source: Making Every Hour of Robot Training Data Count](https://www.youtube.com/watch?v=3ibsF03YLis)**
-
-Spirit v1.8 is an open-source embodied foundation model from Spirit AI, built to help robots learn more efficiently from real-world ...
-
-📺 Spirit AI
-
-👁️ 2.3M • 👍 1K • 💬 17 • ⏱️ 7:57 • 5d ago
+👁️ 45K • 👍 253 • 💬 1 • ⏱️ 0:16 • 4d ago
 
 ---
 
