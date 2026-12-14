@@ -5,56 +5,6 @@
   "search_query": "bitcoin",
   "articles": [
     {
-      "headline": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcVViekViNUhraUtFTHBqQUt3R29GVTJZeWI5Mlpjbm9QQ0VsaUhPR2VQcGlNekxjTFFwRDZfR1c3LUVSX3Vwcm12dXF2V0VoRlppMlJpYzNEdS1Ra0lneU5TWUVWNGpnUmpnbGJqSHlIT2RhaDd0c2hranhXazJ0MGl2alBQRndjSmk0b3FONndYNFJDOVgxbmtoYzJMYmxRU0xnM1plNTVPVEI1dGRCV2FILTFSRWN5U3BkRTNpdjVYa09lMjlCanZqX3c?oc=5",
-      "pub_date": 1797097718.0,
-      "article_url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Trump Media Bet The House On Bitcoin Just Before 'Holy Grail' Nuke Merger Closes",
-      "source": "Investor's Business Daily",
-      "source_url": "https://www.investors.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWlWUE5iclVDV0VYaV9mOHdMc0EzanJIQU5Hakl3T3ppZk5qN3Q4OHc4UnowSTBxUmR4VGpMLUl3U1BkaTZqMnJNcHQtLTZxTnFHR05KTkpQbWNtZXctLXZEb012bXRBNENXckoyNjlXR3pqMGtEM1k5dUdDOFJoUjFXMHpMdWhNcnRVMHhHbw?oc=5",
-      "pub_date": 1797081480.0,
-      "article_url": "https://www.investors.com/news/trump-media-djt-stock-nuclear-fusion-tae-bitcoin-loans/",
-      "image": "https://www.investors.com/wp-content/uploads/2025/11/Stock-Trump-chinUp-shut.jpg",
-      "description": "Trump Media just put all its cash at risk by leveraging up on bitcoin, despite nuclear fusion merger partner TAE's $1 billion funding need."
-    },
-    {
-      "headline": "Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0xUaElJRWsyVVJBSXBNejE5NUxvdUJJM2tyWDFBSDJITFVsc1dpdThOemMySlFXUDlxcmpFcjFVaUMxYnZZX1h1dklVeVF3MGYwMy0tQmFIbzV4RXotMUVXOHJyb0tZdFRFVEc0YXZ5VUlqbXBwRDN5RU1pRWtiaUtuOWhRV0Nac2RQTjd1bWZ4ZnBDcGNkYlNCZGxYbjg?oc=5",
-      "pub_date": 1797147660.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/mike-mcglone-sounds-alarm-bitcoin-074129157.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/91b054e8df8afff2d2da91c677b404de88c9a9192b673c97eb45153639f325ee/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F3f4ddde98710492f2c762a910f4c2619.jpg",
-      "description": "Mike McGlone sees Bitcoin facing sharp price reversion risks amid unlimited crypto supply."
-    },
-    {
-      "headline": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVGZFTUVJbXdkVGJETllCVjVPU3pJNkM2RmNFOXNweHd3U3hEYm1laTRBUTBMczRHOGpscTBqVlRrNU1yUFZzVXdnaGJ1Y2FYUngwN2pyakcwTU5UclhMNVI4RFN1blN6cFppelY2RFZJRVZWOFA1cUFBeV9oOWxQZ1lSWlE4a1RTU3ZyYXFOSHdoaDlNbmZfdkJmT1NXTkRCOFZydTRCU2lBajJOcVBvZ1JJVTZzbkJKWENUYTdGRVJnQW9iSzlLY1VYSQ?oc=5",
-      "pub_date": 1797004474.0,
-      "article_url": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Jordi Visser Says AI Uncertainty Has Turned The S&P 500 Into A 'Meme Coin' \u2014 Sees Bitcoin As The Future",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYkFqbTBic1l5bEI1aG9nY3FPMlo0TjREdjc1T2oycjNOYmFSdTYwcjlRNHRZR0RFclBtQkh1VGM0QnBuQk9yY3hsU3M4aFl4djJMaHhETWo0RjBTdHp6eHpkcnJ2YTgwQW54Tnd3NS03ODBaMUVLdnlrQlRkUXQ4Snk0bGpwZzJZWmZ0bVdUVzFxWTFpNGJmc1Ntcl9WaGUxRHBLY2JqempBQVhEcFJxLXBPbmRmUDRvb1FjVGtxUHZUcG5UbllYajJ3NF9WcUVyV3Vad3NPVjJWaEtWUEx6VnNCY2dkZWtWNS1UOHBtQS1nZw?oc=5",
-      "pub_date": 1797142020.0,
-      "article_url": "https://www.tradingview.com/news/stocktwits:f42d54255094b:0-jordi-visser-says-ai-uncertainty-has-turned-the-s-p-500-into-a-meme-coin-sees-bitcoin-as-the-future/",
-      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "description": "Wall Street veteran Jordi Visser said rapid advances in artificial Iintelligence have left investors unsure about the future, and the S&P 500 (SPX) now trades like a \u201cmeme coin,\u201d a shift he believes could help Bitcoin (BTC) in the long run.Speaking on The Pomp Podcast, published on Saturday, Visser\u2026"
-    },
-    {
       "headline": "AI Fears Push Bitcoin\u2019s Rebels Into an Unlikely Alliance With Wall Street",
       "source": "WSJ",
       "source_url": "https://www.wsj.com",
@@ -65,46 +15,96 @@
       "description": null
     },
     {
-      "headline": "Scaramucci Says Bitcoin Rout May Deepen Into the Low $30,000s",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOWNrRW1EWm8zejdwaERLbVFxeHlueVdWb2dWb1dOLVdCUjZ3WGVoMzNnZENOdS1WV1FMdU1nWW9qN24tZk1OWXk5WGwyRmhfUnExMkRHcURlNzhHa05XN0ZoMUs0NGFMYjh4SGZTdWVhTUZScks3dDRBSzRFbGh4R2dkeGRLY29iS05ETjVNcHl2NENaUkktdzdPbGpWMXRTeFBkRjlvNUVBQTJ5ajlWYg?oc=5",
-      "pub_date": 1797024451.0,
-      "article_url": null,
+      "headline": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcVViekViNUhraUtFTHBqQUt3R29GVTJZeWI5Mlpjbm9QQ0VsaUhPR2VQcGlNekxjTFFwRDZfR1c3LUVSX3Vwcm12dXF2V0VoRlppMlJpYzNEdS1Ra0lneU5TWUVWNGpnUmpnbGJqSHlIT2RhaDd0c2hranhXazJ0MGl2alBQRndjSmk0b3FONndYNFJDOVgxbmtoYzJMYmxRU0xnM1plNTVPVEI1dGRCV2FILTFSRWN5U3BkRTNpdjVYa09lMjlCanZqX3c?oc=5",
+      "pub_date": 1797097718.0,
+      "article_url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
       "image": null,
       "description": null
     },
     {
-      "headline": "Scaramucci says Bitcoin sell-off could reach low $30Ks: Bloomberg",
-      "source": "Seeking Alpha",
-      "source_url": "https://seekingalpha.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObnhyQ1lJbWc2VGwtcXdTcC1UVnN5VzJsbjRjYlJwRWdia2JTU3RYSnVjUXk2MGNMTV83TWlYX1VVYjlmTWpHaW43RDNIREZnbVh5amxrckRmSkotT1dVbUFnbVdxMUY0SXN3Ylg0ZHFqY1JtYURvOElwVllhZ2pTWnIwN2V1dw?oc=5",
-      "pub_date": 1797088758.0,
-      "article_url": "https://seekingalpha.com/news/4681909-scaramucci-says-bitcoin-slide-can-hit-30k",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1252711675/image_1252711675.jpg?io=getty-c-og",
-      "description": "Bitcoin (BTC-USD) could fall to the low $30,000s amid FUD after testing $40,000 and losing roughly 25% in a week, according to Anthony Scaramucci. Read more here."
+      "headline": "Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZTBsXzNlSGJLellVcWhZXzlFMURlalZrcFB2dlRVdk1JbVdESFNZaXBhXzlTM01veGVFWkJrN2t1bldXb0F0aXVPRXQzbmtpT3QxdUNuUFNnSWVoRXg3aWpXMDUtWnZfUjF3V0t5c3ltQVphN2VPN2s4VWp4YjZMNmJUVGU2MlUtV3Z1Umlhdm83a3lLVkF0Q0VCdGVTeXBKT2s5a1F2VFJhYXNjVEdFSThZaXFoUnFOUnVtMHoxRVF6MVlzdzdoWnNzRVRMSDRqVzUteGxDY0pKaTVMV2FqbFE3U0VCMVQzSXR4UWp3?oc=5",
+      "pub_date": 1797199445.0,
+      "article_url": "https://www.fool.com/coverage/stock-market-today/2026/12/13/crypto-market-today-dec-13-bitcoin-hovers-near-usd48-000-as-historic-10-week-losing-streak-looms/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7004e88014b8b0610e2fd37b9d234a4cc9c57095-8660x5773.jpg&w=1200&op=resize",
+      "description": "Bitcoin approached a pivotal weekly close as cryptocurrency prices recovered modestly, although risk appetite remains muted."
     },
     {
-      "headline": "Scaramucci says Bitcoin sell-off could reach low $30Ks: Bloomberg",
+      "headline": "The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
+      "source": "Yahoo Finance UK",
+      "source_url": "https://uk.finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNWxsb1hodTQxUnp3WXNtYU5ib0Z2bzFnVjAzUGFlV2dmZWpib1dkd1F4S1VGU2U4UWxfMW9wVjJZS1drazFicWU3Njl2Y2pqS0xxNnQzRWxmbDNBTWlHOEFiTGpPak5tclRWVjUxMHFmenV4TmNJV3M3eE0zajZSdjZIWnhOZzZhbDlwei1DUEFldGs?oc=5",
+      "pub_date": 1797084000.0,
+      "article_url": "https://uk.finance.yahoo.com/news/bitcoin-faithful-losing-religion-cashing-140000026.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/1bbb5eca81d09dac6557be05d6a71c83faf03f40a38f3f0ede462f04e19c8a42/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F26e9eb9f-3d3a-4ba4-9153-70c9c5265793",
+      "description": "Alex Boast figured selling his Bitcoin would feel like betraying a close friend."
+    },
+    {
+      "headline": "2027 Will Be Unlike Anything We\u2019ve \u2018Ever Seen\u2019\u2014Bitcoin Is Suddenly Hurtling Toward A Massive $10.8 Trillion Price \u2018Game-Changer\u2019",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVXExZS1fdjdhRWVwSWRNbXRhMjZFbEktTkJvYnlETHBXT2xkMncwOUVHazVPblhIZUtLbF9YTEhpeUVlbGF4c2xsbHFGYU1rYmh1cFIwbEdKVXNSd0x2OUhMU0d2dHNjVDhZZGRzZTZUaWhxaTlZQk1UeklmYmJ1QlhVZzd6OHdoYVZMaVZFbWhhdGVOT19LUzRQNWdrU3RET25YaWxDUTlQbVVSYmxHQ1VYbGdtV3k1TmlLNU05cEloOENSQ0FjSFR2WWwtbGZFaVpqaUVXQjB4ZjFPZExMd1pNSl9YbU5NeEN6UEY4YXlxMHNreS1rYVFBdUJxMVZkZG44cHprMTE?oc=5",
+      "pub_date": 1797164330.0,
+      "article_url": "https://www.forbes.com/sites/digital-assets/2026/12/13/2027-will-be-unlike-anything-weve-ever-seen-bitcoin-is-suddenly-hurtling-toward-a-massive-108-trillion-price-game-changer/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Companies That \"Invested\" in Bitcoin Are Learning a Grim Lesson Right Now",
+      "source": "Futurism",
+      "source_url": "https://futurism.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52d25FcW1MQVhBaVh6NzZrNDNUUFg4a3ZyLWFkdC1tbFhWS1RpX3BQaDBvRWFhN24tU0lDZGlWb3JUemEyak8yR002eGVERDJrbkhGdkJQWmlSbVZFN1RMbWtHejFzaGozWURr?oc=5",
+      "pub_date": 1797087000.0,
+      "article_url": "https://futurism.com/future-society/gamestop-bitcoin-losses",
+      "image": "https://futurism.com/wp-content/uploads/2026/12/gamestop-bitcoin-losses.jpg?quality=85&w=1200",
+      "description": "GameStop bought half a billion dollars worth of Bitcoin over a year ago, and it's now paying a steep price."
+    },
+    {
+      "headline": "Saylor hints at another bitcoin buy as Strategy's STRC buybacks top $2 billion this quarter",
+      "source": "The Block",
+      "source_url": "https://www.theblock.co",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQmFkU0RYaEVrVUJJWmxYVExEeXA5dmVTd2dkb2lTUkZfejJ3YXBoM2pkSHM0eHowVm1OMGM5U1RWVmtRdHhZXy1YLWRaM0IyT2QxUmhLaVlyLU5HeFFGRXhWVDhRWTVuUTBxN2hJRE42bEtHQlF2cWd3SlM2YlRRdGN6MmxMbEFNaFNSaVVlOTVYd0xHdlNZMDRNRE9EZWJ6azFMdWpwVnM0YS1KdXN1SzdMLWFqMF9oLWFyMUdlWlNVUlNDWGlYSXFtWFdQbG9pSDNIZ0Y1OFR2WW5wYXc?oc=5",
+      "pub_date": 1797191340.0,
+      "article_url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1239809455-1-scaled.jpg",
+      "description": "Strategy spent more than five times as much buying back its preferred stock as it did buying bitcoin from Oct. 1 through Dec. 6."
+    },
+    {
+      "headline": "Scaramucci Sees Bitcoin Capitulation Into the Low $30,000s",
+      "source": "Bitbo",
+      "source_url": "https://bitbo.io",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qVGFxRjdZVllPNllQdGNXeWR1Vzk1VWNwelY3QVFHUllWbF9jSDRiYmNHakY1S294Y1JPaXFTcFltbGVtUzl0TkNGbXRaLTcyRF9GNGZ2VW8zYWYxbkpDZkVn?oc=5",
+      "pub_date": 1797129000.0,
+      "article_url": "https://bitbo.io/news/scaramucci-bitcoin-low-30000s/",
+      "image": "https://bitbo.io/news/images/anthony-scaramucci.jpg",
+      "description": "SkyBridge Capital founder Anthony Scaramucci told Bloomberg that bitcoin could capitulate into the low-$30,000 range."
+    },
+    {
+      "headline": "Bitcoin Price Crash: What an 89% Drop in Trading Volume Really Means",
       "source": "TradingView",
       "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUERyMnJjU1RIbjVrVkdBdjU5NHFlR1BJWmFUT2h1QzcyY3JnYWFzZFIwdXZaWDlLaEdFUnB4RVBtTVg4Qk4xYnA3RTh1d01xdU9aMjF6SnZIdkZoVmRvV3RzaHVfZWpjLURxbi1TZlpxTmlhQUZObU9vVXFhLVRFWmtQeHh3VXhUWWx2TEpzeXpEUFdNVDdfb0tvMTZSZXFpaGQ2M1pZU0RmSkZHRGQwRXg5TUp1aS1DOW9fVjk0MzFGYV9C?oc=5",
-      "pub_date": 1797088758.0,
-      "article_url": "https://www.tradingview.com/news/seekingalpha:93a2f6dfc094b:0-scaramucci-says-bitcoin-sell-off-could-reach-low-30ks-bloomberg/",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdUhkanI5MmpWbTBvWGZKbFBUci1OWXhuZFBkZUlTanp1TC0zTTR4OXYtTWJLNHRiU0hjeHY0RHkwTUl5c3BRZEJLeVBjQ0Vab2VoQl9va1piR1RPSzQzdFA2X2NycXd1VXhuN3M0clRFaWJnekl3Tk5POVE3MmxfWGFqMjhva2JJWWRoWHdtajZhTnFOQ2hPcmhCam5PTlF6cmdURjh1aFNWVkd1b3V2dUJXY3pGVFp4b1NmLTE0VThUUQ?oc=5",
+      "pub_date": 1797200420.0,
+      "article_url": "https://www.tradingview.com/news/newsbtc:bc3e84d51094b:0-bitcoin-price-crash-what-an-89-drop-in-trading-volume-really-means/",
       "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "description": "Long-time cryptocurrency investor Anthony Scaramucci says that\u00a0Bitcoin CRYPTO:BTCUSD could reach\u00a0\u201clow\" $30K levels,\u00a0extending a selloff mainly attributed to\u00a0FUD\u2014a crypto abbreviation\u00a0for fear, uncertainty, and doubt.The world's largest cryptocurrency\u00a0could\u00a0reach the \u201clow 30s\u201d if past trading patter\u2026"
+      "description": "Key takeawaysThe latest Bitcoin price crash brought a surge in spot trading that was largely missing during the sell-off at the start of the year. Daily Binance BTC/USDT spot volume jumped from $1.10 billion on December 2 to $6.84 billion on December 3. Nine days later, it was back below $770 milli\u2026"
     },
     {
-      "headline": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50RHg2VExTSjEwQ3JWMS1GOGFoLW5mbGFQY0xKYVcxT0RSM0NGQ1JnbU9TR0lmeHFISnR0T2FMYW9OOHZ4UV9VaU1SaHl3TGVPUUk4azB2cGZEdWdzRTkwcjdXdnJ5SktiU1BLeUp3N1hyMVYwX2ozTVhXVjZJdEk?oc=5",
-      "pub_date": 1797076080.0,
-      "article_url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB0c1n3jza7Gj12G5r3LvSPBre5oa2CVFKTGzkEe7tDQuS7UsL5MNZgBqtm8NO4sOHS2X7QEF-Qm7SxsLS3rnVnHaMKzKS48C5kWrVzbWetJiVyBmlIFJayWiK_VeaZphL7jfJ7UOKjRq3yg3WCiSqNaO8SZpqlAQZx9je-q9eD2BvfVhroKo8i7t3DB3o/s1700-nu-rw-lo-l85-e365/leger.png",
-      "description": "Ledger says a signing flaw can expose keys for Taproot accounts that sent bitcoin with older apps; affected users should update and move funds."
+      "headline": "Prediction: What Could $2,000 in Bitcoin Be Worth by 2030?",
+      "source": "24/7 Wall St.",
+      "source_url": "https://247wallst.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYWlMQy1IQl9FMEM4Z2RhZ3ZWVXF5djBTZXZUelo0VkQyQ0NtVm12MV9OWC03S0tlaWFucFBtWk1xb2cxc1dubUJxRlozeXJyd1dUeDlHM2t3Sm9GdjhXWV9lQlVLTGVpUC1CQmlqX1o4TXVOckZNejlSVy1BbURBVWpnS2xIdzlJWFI1cER1bmxHOERyeENadXVPVy11YUpvdzcxd05RX0RtcmtwclNzR0YyMA?oc=5",
+      "pub_date": 1797196020.0,
+      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/12/13/prediction-what-could-2000-in-bitcoin-be-worth-by-2030/",
+      "image": "https://247wallst.com/wp-content/uploads/2026/12/shutterstock_1886293558-scaled.jpg",
+      "description": "Here's what a hypothetical $2,000 investment in Bitcoin could be worth by 2030 across three price scenarios and the risks behind each."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-13T09:01:04.639820+00:00"
+  "fetched_at": "2026-12-14T01:14:32.733672+00:00"
 }

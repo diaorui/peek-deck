@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-14T01:14:12.676254+00:00",
+  "data": {
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "title": "AI is writing the equivalent of the public internet every 15 days: Comparing the volumes of LLM output and human-authored text",
+    "description": "We estimate that LLMs generated an indexed public web\u2019s worth of output tokens every 15 days in 2026, and about 1.7x as many output tokens this year as humans have written across all digital sources. This paper explains the methodology.",
+    "image": "https://www.sid.ai/share.png",
+    "favicon": "https://www.sid.ai/apple-touch-icon.png",
+    "site_name": "SID AI",
+    "author": null,
+    "keywords": null
+  }
+}

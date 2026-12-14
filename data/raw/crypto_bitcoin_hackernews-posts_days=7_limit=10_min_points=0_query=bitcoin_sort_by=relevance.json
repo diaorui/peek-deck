@@ -75,18 +75,18 @@
       "site_name": "reuters.com"
     },
     {
-      "title": "Musk's Bitcoin bet at Tesla and SpaceX is starting to look like a bad idea",
-      "url": "https://electrek.co/2026/12/03/musk-bitcoin-tesla-spacex-crash-bad-idea/",
-      "hn_url": "https://news.ycombinator.com/item?id=50787500",
-      "author": "MilnerRoute",
-      "points": 14,
-      "num_comments": 3,
-      "created_at": "2026-12-06T20:40:10Z",
-      "object_id": "50787500",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2025/05/Elon-Musk-Tesla-Money-hero.png?resize=1200,628",
-      "description": "Bitcoin's crash to $51K has wiped nearly $1 billion off Tesla and SpaceX's 30,221 BTC since September, and Tesla faces a ~$371M Q4 hit.",
-      "favicon": "https://electrek.co/wp-content/uploads/sites/3/2017/03/electrek.png?w=180",
-      "site_name": "Electrek"
+      "title": "The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/the-bitcoin-faithful-are-losing-their-religion-and-cashing-out",
+      "hn_url": "https://news.ycombinator.com/item?id=50876414",
+      "author": "aghuang",
+      "points": 11,
+      "num_comments": 6,
+      "created_at": "2026-12-13T13:54:59Z",
+      "object_id": "50876414",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": "bloomberg.com"
     },
     {
       "title": "Bitcoin is down 67%, right on cycle. Is the halving/price relation still there?",
@@ -145,7 +145,7 @@
       "site_name": null
     }
   ],
-  "total_hits": 40,
+  "total_hits": 38,
   "has_metadata": true,
-  "fetched_at": "2026-12-13T09:00:52.215289+00:00"
+  "fetched_at": "2026-12-14T01:14:09.753143+00:00"
 }
