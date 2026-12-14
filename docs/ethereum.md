@@ -3,24 +3,24 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-14T01:14:45.998192+00:00'
+updated: '2026-12-14T16:06:50.475826+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
-- news
-- social
 - videos
+- news
 - cryptocurrency
+- social
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Dec 14, 2026 01:14 UTC):** Ethereum price is $1,472.93. Price change: -0.0% (24h), +2.9% (7d), -19.9% (30d), -39.2% (90d), -50.4% (1y). Market cap is $179.99B (rank #2). All-time high is $4,946.05 (-70.2% from current price). Top headline: "Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027." (The Motley Fool).
+**Summary (as of Dec 14, 2026 16:06 UTC):** Ethereum price is $1,485.13. Price change: -1.1% (24h), +2.3% (7d), -20.4% (30d), -39.6% (90d), -50.7% (1y). Market cap is $178.23B (rank #2). All-time high is $4,946.05 (-70.5% from current price). Top headline: "Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027." (The Motley Fool).
 
-**Last Updated:** December 14, 2026 at 01:14 UTC  
+**Last Updated:** December 14, 2026 at 16:06 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -38,33 +38,33 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Price
 
-### $1,472.93
+### $1,485.13
 
 ---
 
 ## Ethereum Chart
 
-**24h:** -0.0%  
-**7d:** +2.9%  
-**30d:** -19.9%  
-**90d:** -39.2%  
-**1y:** -50.4%  
+**24h:** -1.1%  
+**7d:** +2.3%  
+**30d:** -20.4%  
+**90d:** -39.6%  
+**1y:** -50.7%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $179.99B
+**Market Cap:** $178.23B
 Rank #2
 
-**Circulating Supply:** 122,299,600 ETH
+**Circulating Supply:** 122,302,542 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--70.2%
+-70.5%
 
 **All-Time Low:** $0.43
-+339805.6%
++336493.7%
 
 ---
 
@@ -74,7 +74,7 @@ No max supply
 
 Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP Bookmarking this link will always bring you to the current daily: https://old.reddit.com/r/ethereum/about/sticky/?num=2 Please use this thread to discuss Ethereum topics, news, events, and even price! Price discussion posted elsewhere in the subreddit will continue to be removed. As always, be constructive. - Subreddit Rules Want to stake? Learn more at r/ethstaker Community Links Ethereum Jobs, Twitter EVMavericks YouTube, Discord, Doots Podcast Calendar: https://dailydoots.com/events/
 
-27d ago
+28d ago
 
 ---
 
@@ -90,7 +90,7 @@ Does anybody know of any good decentralized email services?
 
 Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP Bookmarking this link will always bring you to the current daily: https://old.reddit.com/r/ethereum/about/sticky/?num=2 Please use this thread to discuss Ethereum topics, news, events, and even price! Price discussion posted elsewhere in the subreddit will continue to be removed. As always, be constructive. - Subreddit Rules Want to stake? Learn more at r/ethstaker Community Links Ethereum Jobs, Twitter EVMavericks YouTube, Discord, Doots Podcast Calendar: https://dailydoots.com/events/
 
-28d ago
+29d ago
 
 ---
 
@@ -106,7 +106,7 @@ Ethereum's Lean Ethereum and post-quantum roadmap targeting 2029 has a clear tec
 
 Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP Bookmarking this link will always bring you to the current daily: https://old.reddit.com/r/ethereum/about/sticky/?num=2 Please use this thread to discuss Ethereum topics, news, events, and even price! Price discussion posted elsewhere in the subreddit will continue to be removed. As always, be constructive. - Subreddit Rules Want to stake? Learn more at r/ethstaker Community Links Ethereum Jobs, Twitter EVMavericks YouTube, Discord, Doots Podcast Calendar: https://dailydoots.com/events/
 
-29d ago
+1mo ago
 
 ---
 
@@ -158,75 +158,67 @@ Why Ethereum should become post-quantum and post-AI in 2027, and what that means
 
 This high-flying cryptocurrency is at the forefront of two key trends: AI agents and post-quantum cryptography.
 
-The Motley Fool • 1d ago
+The Motley Fool • 2d ago
 
 ---
 
-**[Ethereum Co-Founder Vitalik Buterin Says He's 'Deeply' Disappointed With Tech Elites' Closed Doomsday Bunkers](https://tech.yahoo.com/ai/meta-ai/articles/ethereum-co-founder-vitalik-buterin-095606263.html)**
+**[Bitcoin, XRP and Ethereum Eye 2.8M Italian Crypto Investors as Bitwise Eyes January Launch](https://finance.yahoo.com/markets/crypto/articles/bitcoin-xrp-ethereum-eye-2-152716526.html)**
 
-According to Buterin, one family's push for safety could spark open technology for all of society.
+Bitwise plans to bring 10 crypto investment products to Italian retail investors on Jan. 11, 2027. Italy is home to an estimated 2.8 million crypto…
 
-Yahoo Tech • 1d ago
-
----
-
-**[Vitalik Buterin Backs ‘Prime Year’ Joke About Ethereum in 2027](https://www.tradingview.com/news/binance_news:578016a84094b:0-vitalik-buterin-backs-prime-year-joke-about-ethereum-in-2027/)**
-
-Vitalik Buterin replied “Confirmed” to Ethereum Foundation researcher Toni Wahrstätter’s post calling 2027 a “prime year” for Ethereum, and shared a screenshot of Python code. According to Odaily, the code checks whether 2027 is divisible by any integer from 2 through 45, using the expression `len…
-
-TradingView • 10h ago
+Yahoo Finance • 39m ago
 
 ---
 
-**[What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix](https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix)**
+**[Current price of Ethereum for December 14, 2026](https://fortune.com/article/price-of-ethereum-12-14-2026/)**
 
-Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.
+Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
 
-Decrypt • 10h ago
-
----
-
-**[Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years](https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704)**
-
-The transfers occurred late Thursday into early Friday, totaling about 90,293 ETH.
-
-The Block • 2d ago
+Fortune • 3h ago
 
 ---
 
-**[ETH news: Ethereum's 25-day staking wait has flipped from getting in to getting out](https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out)**
+**[Hong Kong man loses HK$15 million in Ethereum romance scam](https://www.scmp.com/news/hong-kong/law-and-crime/article/3377960/hong-kong-man-loses-hk15-million-ethereum-romance-scam)**
 
-CoinDesk • 9h ago
-
----
-
-**[Ethereum ETF Draws $86 Million as ETH’s Bearish Signal Persists](https://www.tipranks.com/news/cryptocurrencies/ethereum-etf-draws-86-million-as-eths-bearish-signal-persists)**
-
-TipRanks • 15h ago
+South China Morning Post • 10h ago
 
 ---
 
-**[Ethereum (ETH) Price Prediction: $1,484 tests support as Binance futures lean long but spot trend stays weak](https://blockchain.news/news/20261213-price-prediction-eth-1484-tests-support-as-binance-futures)**
+**[ECB, BOE and BOJ interest-rate decisions, Ethereum's Glamsterdam test: Crypto Week Ahead](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcFRibWNOTzJpTVd4WnRHN2YtNk5IY3JLbGFtc2ZIaV9CNmNqaEFESkk5WW1zT2FiaUNoSUVkQXppSVJiYURzTXdfZWJEWGVEaC1fWXJPQVV5VmJ3Wjd2TzkzbG9EUXZlUHZJY0R5dS15ZEtObTBSOGlQVHd2OTdEZk44N0tKcE1FYVUyOGZXakY4bGZsalNpWHFwWmVraTNsZHVyVUR6bzVUWDlZTGM3T0oxTzFOTmNV?oc=5)**
 
-Ethereum is trading at $1,484.28, up 1.56% on the day, but it remains well below its 20-, 50- and 200-day moving averages. Binance derivatives show a...
-
-Blockchain News • 18h ago
+CoinDesk • 5h ago
 
 ---
 
-**[Ethereum’s quantum proposal could leave smaller validators without a vote on transaction finality](https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/)**
+**[Ethereum’s $2.1B Staking Exodus — Is Another Crypto Crash Brewing?](https://www.ccn.com/news/crypto/ethereums-2-1b-staking-exodus-is-another-crypto-crash-brewing/)**
 
-PQ Orbit would let up to 6,144 Ethereum validators vote on finality. Smaller validators could still propose blocks and earn rewards.
-
-CryptoSlate • 1d ago
+CCN.com • 1h ago
 
 ---
 
-**[Gemini Predicts Bitcoin, XRP, Solana, and Ethereum Prices if the Fed Hikes Twice in 2027](https://247wallst.com/investing/cryptocurrency/2026/12/10/gemini-predicts-bitcoin-xrp-solana-and-ethereum-prices-if-the-fed-hikes-twice-in-2027/)**
+**[Vitalik Buterin Backs ‘Prime Year’ Joke About Ethereum in 2027](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbXpkaVZTRTNMb2gxVVRmYnVzVXdIZ1Z4Wk9yY2xTMTMtYjdzd1puTXJsQmhqbHctTktISEwyTEJMYlZBM3JqQk9FN0p5V09iWHRCZURqSzYyTW50RkE0QXRSSS1IS1ZTQmZfM29hNXlDNVlEdWxMdHdIX1A1cjBoX1hCR2tXQ0t2Qzg0Qzd0RzI0REFwWjBUaWVuSTFkZXdndklLMU1VdC1XLVU3YS1DV1hRaTNINU9TSENrUUYwZFQ?oc=5)**
 
-Gemini projects where Bitcoin, XRP, Solana and Ethereum could end 2027 if the Fed raises rates twice more, with bear, base and bull cases.
+TradingView • 1d ago
 
-24/7 Wall St. • 3d ago
+---
+
+**[Bitcoin, Ethereum, XRP, Dogecoin Edge Up as ‘Extreme Fear’ Persists: Analyst Highlights $2 Billion BTC Sa](https://news.google.com/rss/articles/CBMiswFBVV95cUxPQmsyaFBHZ3NPWm1KYndfS0prMnpDYXczU0xkeHpkN2p4R1JFZ0h2Q1BjbmdTenZwN1FIQ0NVTllQV1ZVNkNBOG1BSDE5V0YzazlsYVd5YWxSOEVHZGxSRGxNR3hNNEJDd0d1RURySU1fZzJkWW5CMmtHUUZESWVhYlpEU0JlRlAwMXlsRXBuaTVvMi0zMmpYNlplZkpaOGoyc3NzclpPa3pKRVNISnBoQVdSbw?oc=5)**
+
+Benzinga • 1d ago
+
+---
+
+**[Ether ETF Draws Fresh Cash as Ethereum’s Downtrend Deepens](https://www.tipranks.com/news/cryptocurrencies/ether-etf-draws-fresh-cash-as-ethereums-downtrend-deepens)**
+
+TipRanks • 1d ago
+
+---
+
+**[Vitalik Buterin Vows Not to Sell ETH as ETFs Shed $3.4B](https://financefeeds.com/vitalik-buterin-pledges-not-to-sell-eth-says-ethereum-will-survive-the-ai-cybersecurity-apocalypse/)**
+
+Vitalik Buterin reportedly pledged to keep his ETH, saying Ethereum will survive an AI security threat, as US spot ETH ETFs lost $3.4B in 10 weeks.
+
+FinanceFeeds • 8h ago
 
 ---
 
@@ -234,23 +226,23 @@ Gemini projects where Bitcoin, XRP, Solana and Ethereum could end 2027 if the Fe
 
 ## YouTube Videos: "ethereum"
 
+**[I&#39;VE NEVER BEEN MORE BULLISH! ETHEREUM CREATOR IS AT WAR WITH AI!](https://www.youtube.com/watch?v=PBhLKy5wUcU)**
+
+I'VE NEVER BEEN MORE BULLISH! ETHEREUM CREATOR IS AT WAR WITH AI! iTrustCapital (Partner) ...
+
+📺 CryptoWendyO
+
+👁️ 8K • 👍 344 • 💬 28 • ⏱️ 19:49 • 20h ago
+
+---
+
 **[Ethereum’s Cofounder on the Future of Crypto and AI | Vitalik Buterin | TED](https://www.youtube.com/watch?v=2zplQdnphJE)**
 
 In 2015, Vitalik Buterin cofounded Ethereum, one of the world's largest cryptocurrency networks — but he says it was never just ...
 
 📺 TED
 
-👁️ 5K • 👍 77 • 💬 8 • ⏱️ 14:45 • 2h ago
-
----
-
-**[I&#39;VE NEVER BEEN MORE BULLISH! ETHEREUM CREATOR IS AT WAR WITH AI!](https://www.youtube.com/watch?v=PBhLKy5wUcU)**
-
-I'VE NEVER BEEN MORE BULLISH! ETHEREUM CREATOR IS AT WAR WITH AI! Support The O Show with Ref Links: ✨ SWAP ...
-
-📺 CryptoWendyO
-
-👁️ 5K • 👍 261 • 💬 12 • ⏱️ 19:49 • 5h ago
+👁️ 58K • 👍 282 • 💬 32 • ⏱️ 14:45 • 17h ago
 
 ---
 
@@ -260,17 +252,7 @@ Even though we've been talking about blockchain for 12 years in financial servic
 
 📺 Kevin O'Leary
 
-👁️ 3K • 👍 116 • 💬 22 • ⏱️ 0:59 • 4h ago
-
----
-
-**[&quot;FINAL WARNING! I WON&#39;T Say This Again!&quot; - Tom Lee 2026 Bitcoin Prediction](https://www.youtube.com/watch?v=_45BiXFaRpk)**
-
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
-
-📺 Crypto Nutshell
-
-👁️ 8K • 👍 118 • 💬 20 • ⏱️ 23:43 • 20h ago
+👁️ 15K • 👍 299 • 💬 60 • ⏱️ 0:59 • 19h ago
 
 ---
 
@@ -280,7 +262,37 @@ Will Ethereum hold its value through 2030? One thesis says it could fade as deve
 
 📺 Jake Claver
 
-👁️ 4K • 👍 145 • 💬 3 • ⏱️ 2:29 • 13h ago
+👁️ 5K • 👍 170 • 💬 3 • ⏱️ 2:29 • 1d ago
+
+---
+
+**[&quot;FINAL WARNING! I WON&#39;T Say This Again!&quot; - Tom Lee 2026 Bitcoin Prediction](https://www.youtube.com/watch?v=_45BiXFaRpk)**
+
+My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
+
+📺 Crypto Nutshell
+
+👁️ 9K • 👍 123 • 💬 21 • ⏱️ 23:43 • 1d ago
+
+---
+
+**[MICROSOFT JUST DROPPED A NUKE ON BTC, ETH &amp; XRP HOLDERS!!!!](https://www.youtube.com/watch?v=Gn7QpYYiTCg)**
+
+iTrustCapital | Open a Crypto IRA with iTrustCapital to buy XRP, XLM, gold and silver in a tax-advantaged retirement account.
+
+📺 Crypto Sensei
+
+👁️ 15K • 👍 550 • 💬 98 • ⏱️ 19:33 • 20h ago
+
+---
+
+**[An Urgent Message to Bitcoin &amp; ETH Investors :Cathie Wood &amp; Michael Saylor](https://www.youtube.com/watch?v=9c6WM7mJWQ4)**
+
+My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
+
+📺 Crypto Nutshell
+
+👁️ 8K • 👍 157 • 💬 6 • ⏱️ 24:27 • 11h ago
 
 ---
 
@@ -290,47 +302,27 @@ ETHEREUM ETH PRICE PREDICTION 2026 Join my Premium Trading Group: https://whop.c
 
 📺 Cilinix Crypto
 
-👁️ 1K • 👍 14 • 💬 1 • ⏱️ 5:14 • 14h ago
+👁️ 2K • 👍 18 • 💬 2 • ⏱️ 5:14 • 1d ago
 
 ---
 
-**[Raoul Pal Ethereum Prediction: $20K or $250K? - New Price Update](https://www.youtube.com/watch?v=Mzt6vO5ReQo)**
+**[Ethereum gets rent: $170M in mainnet fees this year](https://www.youtube.com/watch?v=3tXFPt5AeTk)**
 
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
+Ethereum mainnet fees were about $9.9 billion in 2021 and about $170 million so far in 2026 (through Dec 10), per the slides on ...
 
-📺 Crypto Nutshell
+📺 Underground Crypto
 
-👁️ 7K • 👍 107 • 💬 15 • ⏱️ 21:52 • 2d ago
-
----
-
-**[First-Mover Advantage: The Real Reason Ethereum Still Dominates...](https://www.youtube.com/watch?v=UNSQvZP8d7s)**
-
-In tech and finance, the best technology doesn't always win—often, the first technology backed by major players does.
-
-📺 Good Evening Crypto 
-
-👁️ 150 • 👍 18 • 💬 2 • ⏱️ 1:29 • 31m ago
+👁️ 1K • 👍 4 • ⏱️ 0:28 • 2d ago
 
 ---
 
-**[IS CRYPTO GOING LOWER? BITCOIN, XRP, ETHEREUM, &amp; SOLANA ANALYSIS!](https://www.youtube.com/watch?v=V1P-nOwYNaI)**
+**[Ethereum Was Born in a Video Game. Here&#39;s the Real Story.](https://www.youtube.com/watch?v=LlYd1gmDO1g)**
 
-Brian from Santiment joined me to review the crypto market metrics for Bitcoin, Ripple XRP, Ethereum, and Solana. Have we ...
+A teenage boy plays World of Warcraft. One day the company behind the game changes his favourite spell, and there is nothing ...
 
-📺 Thinking Crypto
+📺 Counted History
 
-👁️ 9K • 👍 288 • 💬 29 • ⏱️ 27:14 • 1d ago
-
----
-
-**[What Kept Ethereum Alive?](https://www.youtube.com/watch?v=Teo6cHoe7Vk)**
-
-Coin Bureau Telegram https://t.me/+oDVuC3lXllwwMzBh Get The Hottest Crypto Deals ...
-
-📺 Coin Bureau
-
-👁️ 7K • 👍 154 • 💬 4 • ⏱️ 1:18 • 1d ago
+👁️ 1K • 👍 19 • ⏱️ 28:41 • 19h ago
 
 ---
 

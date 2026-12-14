@@ -33,6 +33,20 @@
       "site_name": "Decrypt"
     },
     {
+      "title": "Bloomberg: The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-faithful-losing-religion-cashing-140000026.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50884641",
+      "author": "MilnerRoute",
+      "points": 31,
+      "num_comments": 23,
+      "created_at": "2026-12-14T03:14:37Z",
+      "object_id": "50884641",
+      "image": "https://s.yimg.com/lo/mysterio/api/1bbb5eca81d09dac6557be05d6a71c83faf03f40a38f3f0ede462f04e19c8a42/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F26e9eb9f-3d3a-4ba4-9153-70c9c5265793",
+      "description": "Alex Boast figured selling his Bitcoin would feel like betraying a close friend.",
+      "favicon": "https://s.yimg.com/cv/apiv2/default/finance/favicon-180x180.png",
+      "site_name": "Yahoo Finance"
+    },
+    {
       "title": "Texas lost half of its $10M Bitcoin investment",
       "url": "https://www.texastribune.org/2026/12/09/texas-bitcoin-fund-loss-hacking-artificial-intelligence/",
       "hn_url": "https://news.ycombinator.com/item?id=50831549",
@@ -59,20 +73,6 @@
       "description": null,
       "favicon": null,
       "site_name": "economist.com"
-    },
-    {
-      "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption",
-      "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
-      "hn_url": "https://news.ycombinator.com/item?id=50790346",
-      "author": "gwu78",
-      "points": 19,
-      "num_comments": 10,
-      "created_at": "2026-12-07T02:37:57Z",
-      "object_id": "50790346",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": "reuters.com"
     },
     {
       "title": "The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
@@ -147,5 +147,5 @@
   ],
   "total_hits": 38,
   "has_metadata": true,
-  "fetched_at": "2026-12-14T01:14:09.753143+00:00"
+  "fetched_at": "2026-12-14T16:06:14.071623+00:00"
 }
