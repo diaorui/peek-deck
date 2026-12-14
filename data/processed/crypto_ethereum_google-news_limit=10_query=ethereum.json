@@ -15,16 +15,6 @@
       "description": "This high-flying cryptocurrency is at the forefront of two key trends: AI agents and post-quantum cryptography."
     },
     {
-      "headline": "Introducing the Ethereum Kernel",
-      "source": "ethereum.org",
-      "source_url": "https://blog.ethereum.org",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WTmJFSmFSTS1aV3FzRXJ3ZDFmUldCcExQWENmVlhSSlNHaE9IMUNFazNHWGFVWUhrQzVvT1hJdmhZcEtTZmI4T2tGSE5nQS1DQUdYT20zQWI1NTlCb2VzWnczQmgxZw?oc=5",
-      "pub_date": 1796853752.0,
-      "article_url": "https://blog.ethereum.org/2026/12/09/introducing-kernel",
-      "image": "https://storage.googleapis.com/ethereum-hackmd/upload_bd7336e8ee7dc80bd542b55747692e1d.png",
-      "description": "A map of the work Ethereum can't do without"
-    },
-    {
       "headline": "Ethereum Co-Founder Vitalik Buterin Says He's 'Deeply' Disappointed With Tech Elites' Closed Doomsday Bunkers",
       "source": "Yahoo Tech",
       "source_url": "https://tech.yahoo.com",
@@ -33,6 +23,26 @@
       "article_url": "https://tech.yahoo.com/ai/meta-ai/articles/ethereum-co-founder-vitalik-buterin-095606263.html",
       "image": "https://s.yimg.com/lo/mysterio/api/d64cd8a85db9ea2440689edb50682005ac4ad08c0c8a7104e7693b96854a390d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F47b3d42d786ee7a0caabf36d718b105d.png",
       "description": "According to Buterin, one family's push for safety could spark open technology for all of society."
+    },
+    {
+      "headline": "Vitalik Buterin Backs \u2018Prime Year\u2019 Joke About Ethereum in 2027",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbXpkaVZTRTNMb2gxVVRmYnVzVXdIZ1Z4Wk9yY2xTMTMtYjdzd1puTXJsQmhqbHctTktISEwyTEJMYlZBM3JqQk9FN0p5V09iWHRCZURqSzYyTW50RkE0QXRSSS1IS1ZTQmZfM29hNXlDNVlEdWxMdHdIX1A1cjBoX1hCR2tXQ0t2Qzg0Qzd0RzI0REFwWjBUaWVuSTFkZXdndklLMU1VdC1XLVU3YS1DV1hRaTNINU9TSENrUUYwZFQ?oc=5",
+      "pub_date": 1797171763.0,
+      "article_url": "https://www.tradingview.com/news/binance_news:578016a84094b:0-vitalik-buterin-backs-prime-year-joke-about-ethereum-in-2027/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "Vitalik Buterin replied \u201cConfirmed\u201d to Ethereum Foundation researcher Toni Wahrst\u00e4tter\u2019s post calling 2027 a \u201cprime year\u201d for Ethereum, and shared a screenshot of Python code. According to Odaily, the code checks whether 2027 is divisible by any integer from 2 through 45, using the expression `len\u2026"
+    },
+    {
+      "headline": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+      "source": "Decrypt",
+      "source_url": "https://decrypt.co",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdjVEM0FQMnY0bHp1dFhBNkVaNngxcUVSRWZ2Qk1oa2VNMFQtWUp6WllBelFFM01iSjhLWkFTclZTVEZZaEVLdHBHM1N3TWstcFdZMmNLMnBpT1o4SGVzbXZBSWpndnVmNEc2dW9HNnJWR2NoR3piUEtfcno2WkRLZERIUU5qRVdaTmFnLWJvNjRfQ0pFdkx2dktR?oc=5",
+      "pub_date": 1797174063.0,
+      "article_url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2023/11/blockchain-2-gID_1-pID_4.png",
+      "description": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them."
     },
     {
       "headline": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
@@ -45,44 +55,34 @@
       "description": "The transfers occurred late Thursday into early Friday, totaling about 90,293 ETH."
     },
     {
-      "headline": "Crypto has more blockchains than it can pay for. 2027 might close more of them",
+      "headline": "ETH news: Ethereum's 25-day staking wait has flipped from getting in to getting out",
       "source": "CoinDesk",
       "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORk5PS2dlRFVaeUJEbk5qaHVpcHdpV0hKVzVXYi1pdmlRVm1raXlsQ3kwWjhYdW5OWlZkV1lHTVBRbmtPQnZEc2NOOFVwS0JoUzVHM0tLMEZvX1NpVUsySjhON0RUT1NLcVBqMGd1VzJZdndEbFZ1LUZkdE0zVEk1V21XZk9mc1hjcEdkX05BaFdtQjhNX0JQS25uLU1BdVRsZEpnVll2LUlCX0V2S0dUWmVNRkc1MXhVTmc?oc=5",
-      "pub_date": 1796932557.0,
-      "article_url": "https://www.coindesk.com/tech/2026/12/10/crypto-has-more-blockchains-than-it-can-pay-for-2027-might-close-more-of-them",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMTBlSzhPUzJtOGlhWnRxT1JDMXdIaXRRcUNfNGtnaDBDSGZyT2N3SGtOUmdQeDlzZk5HZEJBRHVvWFl5MWRpcWphcEVwU2ZEQXY4eFhnMHk1RWFyTE80anRYUTdObmdLZTZmSDNkdjg4ZERVaG9pb1pKYzdMSDFuLWNaWFlzSnZ6el9hUTdONGVxMUxJS3pmeUVZT3EzSzNjX1B1a2ZVT2VPQUpUc1U4QnByRXo?oc=5",
+      "pub_date": 1797175782.0,
+      "article_url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
       "image": null,
       "description": null
     },
     {
-      "headline": "Ethereum ETF Takes a $39.7 Million Hit as Bearish Momentum Deepens",
+      "headline": "Ethereum ETF Draws $86 Million as ETH\u2019s Bearish Signal Persists",
       "source": "TipRanks",
       "source_url": "https://www.tipranks.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTU1jYWRxNXpBTVNkTDJVbEo3bnVpOVJ1M25Xb3RYMHlkVGpZUTB2emtkZHJoRFhmOWZVdlVqcmgtVjU0N25wWnZlNTliTEpBeTVmYUNHaTNPdmdLMnczaTBIN1ZLYlc2SC0zbl9HT0JEN3EzanNTZUQ1ajg5WnJ2RzBxOHBnMTJ3cEJqR3lqWFdIdUl3TUhPSWxGU2NGX185ZjNBYkRKNDliOU1iRFFhbE1B?oc=5",
-      "pub_date": 1797069846.0,
-      "article_url": "https://www.tipranks.com/news/cryptocurrencies/ethereum-etf-takes-a-39-7-million-hit-as-bearish-momentum-deepens",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObEc5c3FDWHZWQm9iRTlNVE1jdTB3YW1nS3VxcFZVTzdXOGVhcHYtUFpuVkY3aDRWOUhMcmgyV3RLZE82NDA0bmZVcXU4WWs2dVZsN3RaSjRsMU9hNWlJaXVScVp5aXk4emFjbEFMVTFzM3pGM3ZMSjhLQUlpNEVLS3pYZ0MyeE9STE4xOVRtZHNGX1RSdE9na0JoUkdYMkVnY3E5ODIzQjRmUW1f?oc=5",
+      "pub_date": 1797156206.0,
+      "article_url": "https://www.tipranks.com/news/cryptocurrencies/ethereum-etf-draws-86-million-as-eths-bearish-signal-persists",
       "image": null,
       "description": null
     },
     {
-      "headline": "Why Bitcoin, Ethereum, XRP Could Face \u2018Worst-Case\u2019 Targets Way Lower",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVHl2dWpOX08xdzd4N0NUeWp5T3dhbXQ3MmNsWEVSZGhQb2RhQU90NllpdVRsc0tHdEpKWWJnaFhkamlWdHlyLTFyUEl3RnVJM2dlTmE2RFFNWTY2OUdzSDJ0c0gzX3U1R3NucE4zWUZGYm05VW9mck1FMTIzYzU5VUZ1RTZ2cGN1NnQ4LXBkV1JnR3dhTFpyMmRESzkwN3U1X0o4eWkwcDRUQ19xZVJUV3lfRjZHUjljZGhHTW5OSng?oc=5",
-      "pub_date": 1796920289.0,
-      "article_url": "https://www.tradingview.com/news/benzinga:baf0b4004094b:0-why-bitcoin-ethereum-xrp-could-face-worst-case-targets-way-lower/",
-      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "description": "Bitcoin CRYPTO:BTCUSD, Ethereum CRYPTO:ETHUSD and XRP CRYPTO:XRPUSD could fall much further if their charts keep breaking down, with Ritholtz Wealth Management\u2019s Ben Carlson questioning crypto\u2019s \u201copportunity cost.\u201dWorst-Case Targets for BTC, ETH and XRPHeavily-followed technical analyst Ali Martine\u2026"
-    },
-    {
-      "headline": "Gemini Predicts Bitcoin, XRP, Solana, and Ethereum Prices if the Fed Hikes Twice in 2027",
-      "source": "24/7 Wall St.",
-      "source_url": "https://247wallst.com",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN3FjX2plVGh1cG16RXRCOXZtclpGUjdhVkFIaU4yd0w5dGhRYVhGSVFYQzRzdmd6a2VoNWQ2dmVjZVNqc2V3TzZHVVBjRjhDU3FMczhGX1h1d3hrR2c3VGJ2MzZOSXhhdjBSZWU5R3BnMVZlMUZ0ZGtUUUYzVTBkSEYtSGtKSFZWVEdLdXZyUGhONktMX1FIR2FzbXRvel9fY3E3X2JfRVRqdmZ2MzExMjR3c1cxZjdMNkEyT20tWGZWY0RLVlFVWEpjYzVsQU5OM0lfai1wYU1ad21K?oc=5",
-      "pub_date": 1796930580.0,
-      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/12/10/gemini-predicts-bitcoin-xrp-solana-and-ethereum-prices-if-the-fed-hikes-twice-in-2027/",
-      "image": "https://247wallst.com/wp-content/uploads/2026/03/shutterstock-2122180178-huge-licensed-scaled.jpg",
-      "description": "Gemini projects where Bitcoin, XRP, Solana and Ethereum could end 2027 if the Fed raises rates twice more, with bear, base and bull cases."
+      "headline": "Ethereum (ETH) Price Prediction: $1,484 tests support as Binance futures lean long but spot trend stays weak",
+      "source": "Blockchain News",
+      "source_url": "https://blockchain.news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYU9ZRG42VVE4ekYxZ2JLZ2xVV2NRQkhlbnFObFBjOFJPT1FRclE2Nm50WDZ2R2hZdjl6ZnJSUFFCZmExREIzdE9yVmdhc3R2cjRNZUh0VGRQUmRsWm5LbEJKVEprbkJKY1ZpZnlLNFJVR2lwa0RCc25xREdTRktTZ2MxSDFQMXFTNE0xR0pyby14V0lhT3BDcnlrclU?oc=5",
+      "pub_date": 1797145320.0,
+      "article_url": "https://blockchain.news/news/20261213-price-prediction-eth-1484-tests-support-as-binance-futures",
+      "image": "https://image.blockchain.news:443/image/4888C8C06C69C937D41409E0DD3C644CD29D2913F0422E39B0814B96B333883D.jpg",
+      "description": "Ethereum is trading at $1,484.28, up 1.56% on the day, but it remains well below its 20-, 50- and 200-day moving averages. Binance derivatives show a..."
     },
     {
       "headline": "Ethereum\u2019s quantum proposal could leave smaller validators without a vote on transaction finality",
@@ -95,16 +95,16 @@
       "description": "PQ Orbit would let up to 6,144 Ethereum validators vote on finality. Smaller validators could still propose blocks and earn rewards."
     },
     {
-      "headline": "Ethereum\u2019s Share of Tracked Dollar Stablecoins Falls Below Half",
-      "source": "The Defiant",
-      "source_url": "https://thedefiant.io",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMGNjcG5NSUtZVWhleXhmR1dpcnRqT2RnUWVubkNTMTdWNkRjNUk2bG5nSWNva3cwZ2ZuclpVMldWY3hNVlEzRDdfRnVxcjdJclFhbF9lclJuQTc0Z1NRQ1NpZjRkNVVGTlBvWk43OGtnaE5EN0NMTUhQMVdSWTJtYndhdUJ3a01RRlUwSWpJblhoMi1Qa3FMbGxCbERwZE0?oc=5",
-      "pub_date": 1797054093.0,
-      "article_url": "https://thedefiant.io/news/markets/ethereum-s-share-of-tracked-dollar-stablecoins-falls-below-half",
-      "image": null,
-      "description": null
+      "headline": "Gemini Predicts Bitcoin, XRP, Solana, and Ethereum Prices if the Fed Hikes Twice in 2027",
+      "source": "24/7 Wall St.",
+      "source_url": "https://247wallst.com",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN3FjX2plVGh1cG16RXRCOXZtclpGUjdhVkFIaU4yd0w5dGhRYVhGSVFYQzRzdmd6a2VoNWQ2dmVjZVNqc2V3TzZHVVBjRjhDU3FMczhGX1h1d3hrR2c3VGJ2MzZOSXhhdjBSZWU5R3BnMVZlMUZ0ZGtUUUYzVTBkSEYtSGtKSFZWVEdLdXZyUGhONktMX1FIR2FzbXRvel9fY3E3X2JfRVRqdmZ2MzExMjR3c1cxZjdMNkEyT20tWGZWY0RLVlFVWEpjYzVsQU5OM0lfai1wYU1ad21K?oc=5",
+      "pub_date": 1796930580.0,
+      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/12/10/gemini-predicts-bitcoin-xrp-solana-and-ethereum-prices-if-the-fed-hikes-twice-in-2027/",
+      "image": "https://247wallst.com/wp-content/uploads/2026/03/shutterstock-2122180178-huge-licensed-scaled.jpg",
+      "description": "Gemini projects where Bitcoin, XRP, Solana and Ethereum could end 2027 if the Fed raises rates twice more, with bear, base and bull cases."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-13T09:01:11.045576+00:00"
+  "fetched_at": "2026-12-14T01:14:38.799579+00:00"
 }
