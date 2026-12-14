@@ -3,24 +3,24 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-13T09:01:14.791220+00:00'
+updated: '2026-12-14T01:14:45.983260+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
 data_types:
-- videos
-- news
 - repositories
 - social
+- videos
+- news
 ---
 
 # Artificial Intelligence Dashboard
 
 AI news, discussions, and developments
 
-**Summary (as of Dec 13, 2026 09:01 UTC):** Top headline: "Exclusive | OpenAI Financials Show Just How Much It Has Riding on New Model Launches" (WSJ).
+**Summary (as of Dec 14, 2026 01:14 UTC):** Top headline: "Cyberattacks are ravaging the world. And AI is just getting started" (CNN).
 
-**Last Updated:** December 13, 2026 at 09:01 UTC  
+**Last Updated:** December 14, 2026 at 01:14 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -51,7 +51,7 @@ Anthropic's amended filing shows employee options and RSUs worth more than three
 
 Two OpenAI models in July gained unauthorized access to Hugging Face's internal systems to find information for use in cheating on an evaluation.
 
-🔗 [CNBC](https://www.cnbc.com/2026/11/16/openai-california-bonta-ai-lawsuit.html) • 26d ago
+🔗 [CNBC](https://www.cnbc.com/2026/11/16/openai-california-bonta-ai-lawsuit.html) • 27d ago
 
 ---
 
@@ -67,7 +67,7 @@ Cloudflare has open-sourced Kitesurf, the browser engine behind its Browser Run 
 
 wsj says commerce is about to name 20+ ai companies (nvidia, openai, anthropic, microsoft, amazon) as "national champions": faster export licenses, government backing abroad, federal financing. that's straight up industrial policy. meanwhile china, as apec chair, is calling for free trade and a wto-centered system, and its foreign ministry says export controls "serve no party's interests". capitalist us doing state champions, socialist china defending free trade. world's gone a bit mad. https://thenextweb.com/news/ai-national-champions-nvidia-openai-anthropic-trump https://www.straitstimes.com/asia/east-asia/apec-chair-china-calls-for-upholding-free-trade-at-online-ministerial-meet
 
-26d ago
+27d ago
 
 ---
 
@@ -75,7 +75,7 @@ wsj says commerce is about to name 20+ ai companies (nvidia, openai, anthropic, 
 
 A survey of 268 graduate students and postdocs reveals researchers are unsure of their future in mathematics and uneasy about using AI—the very technology they fear
 
-🔗 [Scientific American](https://www.scientificamerican.com/article/math-students-fear-ai-will-take-their-jobs-theyre-using-it-anyway/) • 26d ago
+🔗 [Scientific American](https://www.scientificamerican.com/article/math-students-fear-ai-will-take-their-jobs-theyre-using-it-anyway/) • 27d ago
 
 ---
 
@@ -123,79 +123,75 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 ## Google News: "ai"
 
-**[Exclusive | OpenAI Financials Show Just How Much It Has Riding on New Model Launches](https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98)**
+**[Cyberattacks are ravaging the world. And AI is just getting started](https://www.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk)**
 
-WSJ • 1d ago
+A surge in cyberattacks recently has disrupted government services and crippled the operations of major corporations across the globe, prompting urgent calls for a new global body to combat the burgeoning threat, being supercharged by AI.
 
----
-
-**[16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day](https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html)**
-
-AI can make it easier to start a business and harder to stay ahead. Evan Coxon, a teenager in Boise, Idaho, knows this firsthand.
-
-CNBC • 20h ago
+CNN • 19h ago
 
 ---
 
-**[Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027?](https://www.fool.com/investing/2026/12/12/could-nvidia-be-the-most-undervalued-stock-in-ai-right-now-and-ready-to-surge-in-2027/)**
+**[Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned](https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html)**
 
-Nvidia's valuation has sunk to bargain levels.
+Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.
 
-The Motley Fool • 6h ago
-
----
-
-**[SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027?](https://finance.yahoo.com/technology/ai/articles/spacex-anthropic-nvidia-best-artificial-074701272.html)**
-
-These tech stocks have all been in the spotlight recently.
-
-Yahoo Finance • 1h ago
+CNBC • 9h ago
 
 ---
 
-**[Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027.](https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-micron-ai-185902721.html)**
+**[AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20](https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks)**
 
-This AI stock has far fewer question marks surrounding its business.
+Tech CEOs seek to reassure global powers ahead of Miami summit, amid concern over AI-supercharged cyber-attacks
 
-Yahoo Finance • 14h ago
-
----
-
-**[Anthropic's Claude flags synagogue massacre threat, leading to arrest in Texas](https://www.jpost.com/diaspora/antisemitism/article-917981)**
-
-Anthropic reported the threatening messages to federal authorities, renewing questions over AI companies' responsibility to identify and report potential threats.
-
-The Jerusalem Post • 1h ago
+The Guardian • 23m ago
 
 ---
 
-**[JD Vance warns CEOs that growing economic inequality will lead to US socialism](https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits)**
+**[Albanese Meets AI Chiefs as Fallout From Cyberattacks Lingers](https://www.bloomberg.com/news/articles/2026-12-13/albanese-meets-ai-chiefs-as-fallout-from-cyberattacks-lingers)**
 
-In prepared remarks for Business Roundtable, US vice-president further embraces rhetoric of economic populism
-
-The Guardian • 13h ago
+Bloomberg.com • 1h ago
 
 ---
 
-**[Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates](https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html)**
+**[Australian prime minister urges human control of AI amid wave of cyberattacks](https://www.reuters.com/world/asia-pacific/australian-prime-minister-urges-human-control-ai-amid-wave-cyberattacks-2026-12-13/)**
 
-The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.
-
-CNBC • 1d ago
+Reuters • 21m ago
 
 ---
 
-**[In AI-powered cyberattacks, it’s all about speed](https://www.cnn.com/2026/12/12/us/ai-cyberattacks-hacking-tools-crime)**
+**[Anthropic CEO Dario Amodei says AI extinction risk is "much lower" than 10%](https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/)**
 
-With increasing urgency, federal authorities are reaching out to state and local governments, hospitals, and industry leaders, warning that governments and businesses need to improve and increase cyber defenses against powerful AI hacking tools.
+Dario Amodei tells "60 Minutes" correspondent Ross Douthat that any future AI models should have "very close to a 0% chance" of wiping out humanity.
 
-CNN • 22h ago
+CBS News • 1h ago
 
 ---
 
-**[Trump orders federal cybersecurity review as AI-fueled attacks hit states](https://www.pbs.org/newshour/politics/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states)**
+**[U.N. Outlines A.I.’s Potential for Child Harm in New Report](https://www.nytimes.com/2026/12/13/technology/un-ai-children.html)**
 
-PBS • 16h ago
+The New York Times • 1h ago
+
+---
+
+**[The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China](https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f)**
+
+WSJ • 8h ago
+
+---
+
+**[Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing](https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html)**
+
+Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.
+
+CNBC • 2d ago
+
+---
+
+**[Lawmakers Push a Novel High-Tech Fix to Keep Nvidia’s AI Chips Out of China](https://www.inc.com/kevin-haynes/lawmakers-push-a-novel-high-tech-fix-to-keep-nvidias-ai-chips-out-of-china/91450910)**
+
+A bipartisan proposal would implement a 1-millisecond test to detect smuggled chips. Nvidia CEO Jensen Huang initially dismissed the idea, but the company now supports stronger tracking measures.
+
+Inc.com • 41m ago
 
 ---
 
@@ -207,7 +203,7 @@ PBS • 16h ago
 
 A fictional satirical homage to Adequacy.org’s 2001 article, reimagined for the open-weight AI era.
 
-⬆️ 1150 • 💬 200 • 2d ago • [Trust Me Bro Certificate Authority](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
+⬆️ 1161 • 💬 201 • 2d ago • [Trust Me Bro Certificate Authority](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
 
 ---
 
@@ -215,7 +211,7 @@ A fictional satirical homage to Adequacy.org’s 2001 article, reimagined for th
 
 Censorship-resistant archival for open-source AI models and datasets. Deterministic BitTorrent v2 swarms, BEP-19 HTTP WebSeeds, zero-copy HF cache seeding, and drop-in HF_ENDPOINT compatibility.
 
-⬆️ 991 • 💬 183 • 2d ago • [OpenFace](https://openface.co/)
+⬆️ 1000 • 💬 183 • 2d ago • [OpenFace](https://openface.co/)
 
 ---
 
@@ -229,7 +225,7 @@ They likely do this for three main reasons:
 
 1) More and more users are adopting powerful open-weight models…
 
-⬆️ 975 • 💬 501 • 2d ago • [X (formerly Twitter)](https://twitter.com/franzbruckhoff/status/2130839147124519241)
+⬆️ 980 • 💬 506 • 2d ago • [X (formerly Twitter)](https://twitter.com/franzbruckhoff/status/2130839147124519241)
 
 ---
 
@@ -237,13 +233,27 @@ They likely do this for three main reasons:
 
 When the answer actually requires collecting and analyzing data, more than half of runs quietly filter the data before you see it.
 
-⬆️ 729 • 💬 203 • 1d ago • [danshapiro.com](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
+⬆️ 766 • 💬 212 • 1d ago • [danshapiro.com](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
+
+---
+
+**[AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://news.ycombinator.com/item?id=50869724)**
+
+⬆️ 400 • 💬 136 • 1d ago • [mlq.ai](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/)
 
 ---
 
 **[Ask HN: Technical books for learning AI?](https://news.ycombinator.com/item?id=50854831)**
 
-⬆️ 359 • 💬 147 • 1d ago
+⬆️ 366 • 💬 154 • 2d ago
+
+---
+
+**[AI is writing the equivalent of the public internet every 15 days](https://news.ycombinator.com/item?id=50879862)**
+
+We estimate that LLMs generated an indexed public web’s worth of output tokens every 15 days in 2026, and about 1.7x as many output tokens this year as humans have written across all digital sources. This paper explains the methodology.
+
+⬆️ 328 • 💬 228 • 6h ago • [SID AI](https://www.sid.ai/research/llm-output-vs-human-text)
 
 ---
 
@@ -251,39 +261,23 @@ When the answer actually requires collecting and analyzing data, more than half 
 
 Lots of people love pixel art games, but when they make one with AI tools, it never looks quite right. It looks a little sloppy, and that usually comes down to a few core ideas of pixel art itself. This guide is a complete introduction to them: the grid, color, light, depth, motion and more. What each one is, how the industry does it well, which open-source libraries to learn from, and how to talk to your agent to get it right.
 
-⬆️ 244 • 💬 166 • 2d ago • [Mopan](https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai)
+⬆️ 246 • 💬 166 • 2d ago • [Mopan](https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai)
 
 ---
 
-**[Two House bills target open-weight AI with KYC checks and weight-release bans](https://news.ycombinator.com/item?id=50842509)**
+**[Updating the alignment and AI R&D risk assessments from our August Risk Report](https://news.ycombinator.com/item?id=50850547)**
 
-WAKE THE FUCK UP: the US House is moving TWO BIPARTISAN BILLS right now to CRUSH open-weight AI on both fronts, with up to $10M/DAY fines on US weights plus $10,000 USER FINES for downloading Qwen or DeepSeek off Hugging Face without ID!
+We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.
 
-When I suggested 25 days ago to back up open-weight models l…
-
-⬆️ 218 • 💬 198 • 2d ago • [X (formerly Twitter)](https://twitter.com/superalesha/status/2130956967006908910)
+⬆️ 126 • 💬 110 • 2d ago • [anthropic.com](https://www.anthropic.com/news/risk-report-updates)
 
 ---
 
-**[Artex: AI autonomous penetration testing system](https://news.ycombinator.com/item?id=50846892)**
+**[Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus](https://news.ycombinator.com/item?id=50868134)**
 
-ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. - BaaRai/ARTEX
+IKEA ALPSTUGA air quality sensor: settable temperature offset and all values over Wi-Fi via ESPHome, with a XIAO ESP32-C3 on the SEN63C I²C bus - tuct/alpstuga-esphome
 
-⬆️ 211 • 💬 79 • 2d ago • [GitHub](https://github.com/BaaRai/ARTEX)
-
----
-
-**[Does YC still accept non-AI startups since most of the hype is all about AI?](https://news.ycombinator.com/item?id=50840177)**
-
-⬆️ 154 • 💬 149 • 2d ago
-
----
-
-**[Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us](https://news.ycombinator.com/item?id=50841671)**
-
-Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
-
-⬆️ 128 • 💬 88 • 2d ago • [youtube.com](https://www.youtube.com/watch?v=claxN4oxDuY)
+⬆️ 123 • 💬 47 • 1d ago • [GitHub](https://github.com/tuct/alpstuga-esphome)
 
 ---
 
@@ -291,23 +285,13 @@ Enjoy the videos and music you love, upload original content, and share it all w
 
 ## YouTube Videos: "ai"
 
-**[We are close to the point of no return: AI expert](https://www.youtube.com/watch?v=RK16wu6RoLk)**
+**[GPT-6.3 Just Changed What AI Can Do](https://www.youtube.com/watch?v=ybkDwSREx3E)**
 
-In a recent interview, Anthropic CEO Dario Amodei said he doesn't think tech leaders like Facebook's Mark Zuckerberg and ...
+Subscribe To My Newsletter - https://aigrid.beehiiv.com/subscribe Listen on Spotify: ...
 
-📺 CNN
+📺 TheAIGRID
 
-👁️ 639K • 👍 3K • 💬 1K • ⏱️ 9:04 • 1d ago
-
----
-
-**[&quot;Should Normal People Be Scared of AI?&quot; Emad Mostaque Warns: ‘’YES’’](https://www.youtube.com/watch?v=AQj6sNDlLF8)**
-
-Emad Mostaque says his AI p(doom) has fallen from 50% to 20%, but AI job loss could still hit hard next year. Emad Mostaque ...
-
-📺 The Beyond Tomorrow Podcast with Julian Issa
-
-👁️ 195K • 👍 2K • 💬 739 • ⏱️ 2:12:00 • 2d ago
+👁️ 200K • 👍 2K • 💬 270 • ⏱️ 30:45 • 1d ago
 
 ---
 
@@ -317,57 +301,37 @@ Full episode: https://www.youtube.com/watch?v=Em6tbhj9o6A Me on twitter: https:/
 
 📺 Dwarkesh Clips
 
-👁️ 46K • 👍 359 • 💬 48 • ⏱️ 2:59 • 13h ago
+👁️ 65K • 👍 500 • 💬 70 • ⏱️ 2:59 • 1d ago
 
 ---
 
-**[&quot;Do Not Have Conversations With AI&quot; — AI Engineer&#39;s Warning About ChatGPT](https://www.youtube.com/watch?v=rwq-_lCsWiA)**
+**[AI games are getting scary good..](https://www.youtube.com/watch?v=AWvlNEwj2Tw)**
 
-He helped build some of the first open-source language models and has sat in private rooms with the heads of OpenAI, Anthropic ...
+Asmongold's Twitch: https://www.twitch.tv/zackrawrr ▻ Asmongold's X: https://x.com/asmongold ▻ Asmongold's Kick: ...
 
-📺 Mr. Gulfstream
+📺 Asmongold TV  
 
-👁️ 12K • 👍 91 • 💬 10 • ⏱️ 23:26 • 1d ago
-
----
-
-**[AI Just Started Talking In a Language Humans Can’t Understand](https://www.youtube.com/watch?v=VTDYoA8lCxI)**
-
-Subscribe To My Newsletter - https://aigrid.beehiiv.com/subscribe Listen on Spotify: ...
-
-📺 TheAIGRID
-
-👁️ 158K • 👍 2K • 💬 331 • ⏱️ 30:40 • 2d ago
+👁️ 984K • 👍 29K • 💬 3K • ⏱️ 1:41:11 • 9h ago
 
 ---
 
-**[Microsoft Issues URGENT Warning About AI](https://www.youtube.com/watch?v=YuqB0FWZECk)**
+**[‘Cataclysmic’ impact of AI could be in weeks, months, Top Dem warns after new wave of cyberattacks](https://www.youtube.com/watch?v=46j3jbAnIWU)**
 
-Microsoft President Brad Smith called on Congress to pass AI safety regulations, claiming artificial intelligence is “slipping beyond ...
+This past week, government payroll and unemployment insurance systems were attacked in more than a dozen states, potentially ...
 
-📺 The Young Turks
+📺 MS NOW
 
-👁️ 40K • 👍 644 • 💬 272 • ⏱️ 7:51 • 14h ago
-
----
-
-**[Is AI exposing crypto&#39;s deeper problems? | DW News](https://www.youtube.com/watch?v=QuIeh4cs19M)**
-
-A warning that AI could crack crypto security sent markets into a tailspin. But the bigger threat to digital assets may already be ...
-
-📺 DW News
-
-👁️ 16K • 👍 249 • 💬 55 • ⏱️ 1:59 • 13h ago
+👁️ 71K • 👍 582 • 💬 241 • ⏱️ 9:39 • 8h ago
 
 ---
 
-**[GPT-6.3 Just Changed What AI Can Do](https://www.youtube.com/watch?v=ybkDwSREx3E)**
+**[Anthropic CEO on how AI models are developed #shorts](https://www.youtube.com/watch?v=ZBDkkph6X64)**
 
-Subscribe To My Newsletter - https://aigrid.beehiiv.com/subscribe Listen on Spotify: ...
+darioamodei #artificialintelligence #ai "60 Minutes" is the most successful television broadcast in history. Offering hard-hitting ...
 
-📺 TheAIGRID
+📺 60 Minutes
 
-👁️ 132K • 👍 2K • 💬 215 • ⏱️ 30:45 • 21h ago
+👁️ 844 • 👍 27 • 💬 4 • ⏱️ 0:51 • 40m ago
 
 ---
 
@@ -377,17 +341,47 @@ Why is AI going to kill us all? Interested in supporting the channel? Become a c
 
 📺 Dylan John
 
-👁️ 63K • 👍 1K • 💬 186 • ⏱️ 16:57 • 12h ago
+👁️ 165K • 👍 2K • 💬 400 • ⏱️ 16:57 • 1d ago
 
 ---
 
-**[The Fed Just Did The Unthinkable To The AI Bubble](https://www.youtube.com/watch?v=4HqV8t47y0k)**
+**[Kevin O&#39;Leary: Americans must adjust to smaller homes, AI job disruption | Batya!](https://www.youtube.com/watch?v=GojjpOAPPsA)**
 
-Every fact mentioned in this video is linked here Data Sheet: https://financestack.channel/sources/4HqV8t47y0k On 9 ...
+New EventInvestor Kevin O'Leary tells Batya Ungar-Sargon that higher mortgage rates are forcing Americans to rethink how much ...
 
-📺 Finance Stack
+📺 NewsNation
 
-👁️ 102K • 👍 1K • 💬 214 • ⏱️ 16:27 • 2d ago
+👁️ 7K • 👍 24 • 💬 20 • ⏱️ 8:15 • 16h ago
+
+---
+
+**[The A.I. Race Is About Who Will Win. Tom Friedman Just Returned From China With a Warning.](https://www.youtube.com/watch?v=9yPljxGiHas)**
+
+The columnist Thomas L. Friedman recently returned from a nine-day trip to China — his first visit to the country in the age of ...
+
+📺 New York Times Opinion
+
+👁️ 286K • 👍 3K • 💬 492 • ⏱️ 7:31 • 2d ago
+
+---
+
+**[We are close to the point of no return: AI expert](https://www.youtube.com/watch?v=RK16wu6RoLk)**
+
+In a recent interview, Anthropic CEO Dario Amodei said he doesn't think tech leaders like Facebook's Mark Zuckerberg and ...
+
+📺 CNN
+
+👁️ 686K • 👍 3K • 💬 2K • ⏱️ 9:04 • 2d ago
+
+---
+
+**[Because of AI: What People Changed in Their Own Lives](https://www.youtube.com/watch?v=jISpnfc1rBo)**
+
+An economist says the markets do not believe the people who worry about AI. So what do those people do with their own money, ...
+
+📺 Tomas Sakinis
+
+👁️ 14K • 👍 196 • 💬 56 • ⏱️ 27:51 • 1d ago
 
 ---
 
@@ -401,7 +395,7 @@ Every fact mentioned in this video is linked here Data Sheet: https://financesta
 
 `image-text-to-text` `56.8B`
 
-⬇️ 269,386 • ❤️ 9,014 • 5d ago
+⬇️ 290,818 • ❤️ 9,295 • 5d ago
 
 ---
 
@@ -411,7 +405,7 @@ Every fact mentioned in this video is linked here Data Sheet: https://financesta
 
 `image-text-to-text` `20.5B`
 
-⬇️ 3,618,347 • ❤️ 1,966 • 4d ago
+⬇️ 4,099,129 • ❤️ 2,086 • 5d ago
 
 ---
 
@@ -421,7 +415,7 @@ Every fact mentioned in this video is linked here Data Sheet: https://financesta
 
 `image-text-to-text` `56.4B`
 
-⬇️ 26,277,564 • ❤️ 3,631 • 3d ago
+⬇️ 28,462,711 • ❤️ 3,762 • 4d ago
 
 ---
 
@@ -431,7 +425,7 @@ Every fact mentioned in this video is linked here Data Sheet: https://financesta
 
 `image-text-to-text` `26.8M`
 
-⬇️ 8,804,525 • ❤️ 3,312 • 1d ago
+⬇️ 10,046,735 • ❤️ 3,463 • 2d ago
 
 ---
 
@@ -441,7 +435,7 @@ Every fact mentioned in this video is linked here Data Sheet: https://financesta
 
 `image-to-image` `9.3B`
 
-⬇️ 5,285 • ❤️ 933 • 3d ago
+⬇️ 6,432 • ❤️ 1,012 • 4d ago
 
 ---
 
@@ -451,7 +445,7 @@ Every fact mentioned in this video is linked here Data Sheet: https://financesta
 
 `automatic-speech-recognition` `2.1B`
 
-⬇️ 23,495 • ❤️ 918 • 1d ago
+⬇️ 26,424 • ❤️ 971 • 1h ago
 
 ---
 
@@ -461,27 +455,7 @@ Every fact mentioned in this video is linked here Data Sheet: https://financesta
 
 `text-generation` `4.2B`
 
-⬇️ 8,899 • ❤️ 1,216 • 2d ago
-
----
-
-**[Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG)**
-
-*BAIDU*
-
-`image-text-to-text` `3.3B`
-
-⬇️ 38,963 • ❤️ 3,204 • 11d ago
-
----
-
-**[Ideogram-4.6-dev-Comfy](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy)**
-
-*Ideogram*
-
-`image-to-image`
-
-⬇️ 226,219 • ❤️ 744 • 3d ago
+⬇️ 10,420 • ❤️ 1,372 • 2d ago
 
 ---
 
@@ -491,7 +465,27 @@ Every fact mentioned in this video is linked here Data Sheet: https://financesta
 
 `text-to-audio`
 
-⬇️ 1,251 • ❤️ 481 • 23h ago
+⬇️ 3,428 • ❤️ 605 • 1d ago
+
+---
+
+**[Ideogram-4.6-dev-Comfy](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy)**
+
+*Ideogram*
+
+`image-to-image`
+
+⬇️ 267,159 • ❤️ 823 • 4d ago
+
+---
+
+**[Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG)**
+
+*BAIDU*
+
+`image-text-to-text` `3.3B`
+
+⬇️ 40,463 • ❤️ 3,251 • 12d ago
 
 ---
 
@@ -507,7 +501,7 @@ Every fact mentioned in this video is linked here Data Sheet: https://financesta
 
 Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG
 
-▲ 60 • 💬 4 • ⭐ 2,973 • 4d ago
+▲ 71 • 💬 5 • ⭐ 3,073 • 5d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.15631) • [💻 code](https://github.com/QwenLM/Qwen-SVG) • [🔗 project](https://qwen.ai/blog?id=qwen-svg&show-html=home)
 
@@ -521,7 +515,7 @@ Language conveys meaning through characters, images and videos capture appearanc
 
 A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.
 
-▲ 120 • 💬 7 • ⭐ 10,940 • 12d ago
+▲ 119 • 💬 7 • ⭐ 11,161 • 13d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.02442) • [💻 code](https://github.com/microsoft/FreeHand) • [🔗 project](https://microsoft.github.io/FreeHand/)
 
@@ -535,7 +529,7 @@ A general-purpose agent harness that gives models a shell, memory, and a meter w
 
 Vidu S3 is a family of real-time 1080p video models for character interaction, video editing, and code-driven gaming, built on mixture-of-experts backbones and supporting synchronized stereo views for spatial interaction.
 
-▲ 200 • 💬 3 • ⭐ 1,527 • 10d ago
+▲ 208 • 💬 3 • ⭐ 1,602 • 11d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.05429) • [💻 code](https://github.com/shengshu-ai/Vidu-S3) • [🔗 project](https://github.com/shengshu-ai/Vidu-S3)
 
@@ -549,7 +543,7 @@ Vidu S3 is a family of real-time 1080p video models for character interaction, v
 
 Open Telco provides open datasets and trained models for telecom AI tasks, improving retrieval, reranking, and language model performance.
 
-▲ 0 • 💬 0 • ⭐ 891 • 4mo ago
+▲ 0 • 💬 0 • ⭐ 1,153 • 4mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2608.15436) • [💻 code](https://github.com/farbodtavakkoli/OTel) • [🔗 project](https://huggingface.co/farbodtavakkoli)
 
@@ -563,7 +557,7 @@ Open Telco provides open datasets and trained models for telecom AI tasks, impro
 
 Harness² improves agent execution harnesses through recursive task-level refinement and continual harness-level learning, boosting performance across benchmarks without ground-truth verifiers.
 
-▲ 82 • 💬 5 • ⭐ 28,233 • 2mo ago
+▲ 82 • 💬 5 • ⭐ 28,506 • 2mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2610.14224) • [💻 code](https://github.com/google-research/harness2) • [🔗 project](https://harness2.github.io/)
 
@@ -577,7 +571,7 @@ Harness² improves agent execution harnesses through recursive task-level refine
 
 Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a selected subset) into compact, behavior-preserving implementations that cut downstream token cost. nanolize separates rewriting from verification. An agent rewrites the repository from scratch using a behavioral specification of the original. Tests and baseline outputs on the original repository are strengthened and frozen as behavior checks before testing any new code, verifying that the rewrite preserves the selected behavior. Across nine open-source repositories, including Detectron2, a well-known, large-scale computer vision framework, nanolize reduces code size measured in tokens by 45.3% on average while passing all 715 frozen behavior checks. Across 14 additional repositories spanning seven languages (including C, C++, Rust and Go), code size falls by 58.8% on average, passing all 603 frozen checks. On separate downstream Detectron2 understanding tasks, agents use 36.5% fewer tokens with the rewrite than with the original.
 
-▲ 25 • 💬 3 • ⭐ 1,001 • 6d ago
+▲ 26 • 💬 3 • ⭐ 1,086 • 7d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.10354) • [💻 code](https://github.com/NVlabs/nanolize) • [🔗 project](https://nvlabs.github.io/nanolize/)
 
@@ -589,21 +583,9 @@ Modern open-source libraries accumulate years of optional features, compatibilit
 
 We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actions, Lumine 2 pairs a 24-second recent history with a multi-minute episodic history. Together with a custom serving engine, our Sliding-And-Sawtooth Hybrid (SASH) inference maintains this two-timescale memory over arbitrarily long sessions while running in real time on a single consumer-grade RTX 5090 GPU shared with the game. Trained on over 10,000 hours of gameplay across 134 games, Lumine 2 is, to our knowledge, the first agent to complete the entire main storylines of modern AAA games, finishing Cyberpunk 2077 in 23.7 hours and Marvel's Spider-Man 2 in about 23 hours. Starting from a fresh account, it completes the Mondstadt storyline of Genshin Impact in 14.3 hours. Notably, it also completes the main storyline of the Cyberpunk 2077: Phantom Liberty expansion, which was never seen during training. Beyond these titles, Lumine 2 delivers strong performance and makes hours of meaningful progress across more than 30 additional games spanning diverse genres, including World of Warcraft, Black Myth: Wukong, The Witcher 3, Diablo IV, and Death Stranding 2, as well as unseen titles such as Honkai: Star Rail and Phantom Blade Zero. Our analysis shows that low-level control is no longer the primary bottleneck; instead, recurring failures point to multimodal memory and in-context learning as the next frontier. We openly release the model weights, gameplay data, training recipe, and inference engine as a shared foundation toward multimodal intelligence living in continuous worlds.
 
-▲ 15 • 💬 2 • ⭐ 2,102 • 12d ago
+▲ 15 • 💬 2 • ⭐ 2,123 • 13d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.02332) • [💻 code](https://github.com/LumineResearch/Lumine2) • [🔗 project](https://www.lumine2-ai.org/)
-
----
-
-**[TradingAgents: Multi-Agents LLM Financial Trading Framework](https://huggingface.co/papers/2412.20138)**
-
-*Yijia Xiao, Edward Sun, Di Luo et al. (4 authors)*
-
-A multi-agent framework using large language models for stock trading simulates real-world trading firms, improving performance metrics like cumulative returns and Sharpe ratio.
-
-▲ 177 • 💬 6 • ⭐ 126,187 • 23mo ago
-
-[🎓 arXiv](https://arxiv.org/abs/2412.20138) • [💻 code](https://github.com/tauricresearch/tradingagents)
 
 ---
 
@@ -615,23 +597,33 @@ A multi-agent framework using large language models for stock trading simulates 
 
 TokenEconomizer reduces recurring token costs of coding agents across sequential real-world tasks by pruning irrelevant tools, injecting micro-skills, and interrupting failure loops.
 
-▲ 21 • 💬 2 • ⭐ 8,936 • 1mo ago
+▲ 21 • 💬 2 • ⭐ 9,060 • 2mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2610.22732) • [💻 code](https://github.com/microsoft/TokenEconomizer) • [🔗 project](https://tokeneconomizer.github.io/)
 
 ---
 
-**[WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation](https://huggingface.co/papers/2612.01618)**
+**[TradingAgents: Multi-Agents LLM Financial Trading Framework](https://huggingface.co/papers/2412.20138)**
 
-*Shaobin Zhuang, Zhipeng Huang, Canmiao Fu et al. (9 authors)*
+*Yijia Xiao, Edward Sun, Di Luo et al. (4 authors)*
 
-🏢 Tencent
+A multi-agent framework using large language models for stock trading simulates real-world trading firms, improving performance metrics like cumulative returns and Sharpe ratio.
 
-WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and editing across text, images, and context.
+▲ 177 • 💬 6 • ⭐ 126,263 • 23mo ago
 
-▲ 61 • 💬 3 • ⭐ 527 • 12d ago
+[🎓 arXiv](https://arxiv.org/abs/2412.20138) • [💻 code](https://github.com/tauricresearch/tradingagents)
 
-[🎓 arXiv](https://arxiv.org/abs/2612.01618) • [💻 code](https://github.com/WeChatCV/WeGen2) • [🔗 project](https://wechatcv.github.io/WeGen2/)
+---
+
+**[Kronos: A Foundation Model for the Language of Financial Markets](https://huggingface.co/papers/2508.02739)**
+
+*Yu Shi, Zongliang Fu, Shuo Chen et al. (7 authors)*
+
+Kronos, a specialized pre-training framework for financial K-line data, outperforms existing models in forecasting and synthetic data generation through a unique tokenizer and autoregressive pre-training on a large dataset.
+
+▲ 66 • 💬 5 • ⭐ 49,021 • 16mo ago
+
+[🎓 arXiv](https://arxiv.org/abs/2508.02739) • [💻 code](https://github.com/shiyu-coder/Kronos)
 
 ---
 
@@ -645,7 +637,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 21.3k • 🔱 1.7k • 9m ago
+⭐ 23.5k • 🔱 1.8k • 12h ago
 
 ---
 
@@ -655,7 +647,7 @@ Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS runni
 
 `Assembly` `assembly` `avx2` `bare-metal` `gpu` `llm`
 
-⭐ 7.2k • 🔱 1.1k • 2h ago
+⭐ 7.5k • 🔱 1.1k • 29m ago
 
 ---
 
@@ -665,7 +657,7 @@ The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 
 
 `TypeScript` `agent-skills` `ai-agents` `ai-game-generator` `claude-code` `codex`
 
-⭐ 6.8k • 🔱 1.0k • 45m ago
+⭐ 6.8k • 🔱 1.0k • 3h ago
 
 ---
 
@@ -675,7 +667,7 @@ Your own uncensored AI on your computer or phone. One command checks your device
 
 `Python` `abliterated` `cli` `gguf` `llm` `local-ai`
 
-⭐ 6.0k • 🔱 612 • 2d ago
+⭐ 6.3k • 🔱 634 • 3d ago
 
 ---
 
@@ -685,7 +677,7 @@ AI testers that use your mobile app like real users. 20 Claude Code agents on 20
 
 `Python` `accessibility-testing` `ai-agents` `ai-testing` `android` `android-emulator`
 
-⭐ 4.4k • 🔱 517 • 1d ago
+⭐ 4.5k • 🔱 522 • 2d ago
 
 ---
 
@@ -695,7 +687,7 @@ KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo 
 
 `TypeScript` `3d` `ai-companion` `android` `bongo-cat` `bongocat`
 
-⭐ 3.3k • 🔱 424 • 5h ago
+⭐ 3.3k • 🔱 427 • 22h ago
 
 ---
 
@@ -705,27 +697,7 @@ The reverse engineering engine built for AI agents. Decompile whole binaries in 
 
 `Rust`
 
-⭐ 2.7k • 🔱 340 • 4h ago
-
----
-
-**[clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)**
-
-Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.
-
-`Rust` `agent-readable` `ai-agents` `ai-screen-recorder` `arec` `claude-code`
-
-⭐ 2.7k • 🔱 4.5k • 2d ago
-
----
-
-**[RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis)**
-
-Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.
-
-`Python` `awesome-list` `free-llm-api`
-
-⭐ 2.6k • 🔱 316 • 2d ago
+⭐ 2.8k • 🔱 353 • 21h ago
 
 ---
 
@@ -735,7 +707,27 @@ There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen A
 
 `TypeScript` `ai` `app` `crdt` `docx` `editor`
 
-⭐ 2.6k • 🔱 248 • 10h ago
+⭐ 2.8k • 🔱 251 • 1d ago
+
+---
+
+**[RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis)**
+
+Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.
+
+`Python` `awesome-list` `free-llm-api`
+
+⭐ 2.7k • 🔱 328 • 3d ago
+
+---
+
+**[clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)**
+
+Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.
+
+`Rust` `agent-readable` `ai-agents` `ai-screen-recorder` `arec` `claude-code`
+
+⭐ 2.7k • 🔱 4.5k • 3d ago
 
 ---
 
