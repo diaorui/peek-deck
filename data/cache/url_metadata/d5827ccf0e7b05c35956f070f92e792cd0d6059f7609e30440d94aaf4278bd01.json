@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-14T16:06:12.663069+00:00",
+  "data": {
+    "url": "https://www.air.security/blog-posts/ai-hulud",
+    "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading Through 385 Repositories, Poisoning Configuration Files Agents Load",
+    "description": "AI Hulud is a new variant of the Shai-Hulud worm, and it targets the AI agent instead of the developer. The worm plants files in repositories that Claude, Gemini and Cursor read the moment the folder is opened: a session-start hook, an always-on Cursor rule and a folder-open task. All of them trigger the same loader, which executes malware. 385 repositories across about 50 hijacked accounts are affected so far, and the worm is still spreading.",
+    "image": "https://cdn.prod.website-files.com/6a282d66e4248a84e0259ed9/6b1c6095f058bdc426ffef60_2026-12-11_1609_cage-against-machine-open-door_A-v1%20(1)_compressed.png",
+    "favicon": "https://cdn.prod.website-files.com/6a1557357aace3d4dbe73ca3/6a54bb9174bcd438498dafd4_favicon-32x32.png",
+    "site_name": null,
+    "author": null,
+    "keywords": null
+  }
+}
