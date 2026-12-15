@@ -3,7 +3,7 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-14T16:06:50.477602+00:00'
+updated: '2026-12-15T12:55:44.850734+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
@@ -17,9 +17,9 @@ data_types:
 
 Robotics research and industry news
 
-**Summary (as of Dec 14, 2026 16:06 UTC):** Top headline: "LG Electronics Secures Global AI Safety Certification for Industrial Robots" (조선일보).
+**Summary (as of Dec 15, 2026 12:55 UTC):** Top headline: "The Robot Wars fans building a new generation of competitors" (BBC).
 
-**Last Updated:** December 14, 2026 at 16:06 UTC  
+**Last Updated:** December 15, 2026 at 12:55 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -38,7 +38,7 @@ Robotics research and industry news
 
 Hey everyone! I’ve been exploring robot learning, world models, and physical AI lately, and I’m looking to connect with people who share similar interests. I feel like there’s a lot of interesting stuff to build in this space right now, and I’d love to meet researchers, engineers, or anyone interested in exploring ideas and potentially building something together. If this sounds like you, feel free to comment or DM me. Would love to chat!
 
-29d ago
+1mo ago
 
 ---
 
@@ -46,7 +46,7 @@ Hey everyone! I’ve been exploring robot learning, world models, and physical A
 
 We're now testing Asimov 1 outdoors, starting with the new walking gait. We're writing a paper on it and plan to open-source it.
 
-29d ago
+1mo ago
 
 ---
 
@@ -62,7 +62,7 @@ I made teleop demo of the open source Enhanced Amazing Hand by Lerobot/Hugging F
 
 Next robot will be a rover with the turret on top of it. Since it’s fixed the rover will let me learn gazebo or Isaac. Getting into the simulation next! The turret thought me so much!
 
-29d ago
+1mo ago
 
 ---
 
@@ -70,7 +70,7 @@ Next robot will be a rover with the turret on top of it. Since it’s fixed the 
 
 Hello, I want to participate in th genius robotics olympiad. The allowed kits are REV, TETRIX, VEX-EXP, VEX-V5, VEX-Pro, goBilda, other comparable robotics kits, or student-developed robots using similar motor power and operating at 12 V or less. The issue is that I don't have access to any of those. The best motors and hubs I can use are mbot and Lego mindstorm, which are both pretty weak. Are there any cheap motors and a hub? They must be controlled remotely.
 
-29d ago
+1mo ago
 
 ---
 
@@ -78,13 +78,13 @@ Hello, I want to participate in th genius robotics olympiad. The allowed kits ar
 
 Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie chassis and an accelerometer and gyroscope sensor,all of which wirelessly controlled Im trying to make the wires look better cuz rn its just wire hell... Im tryna use single core wire so any advice?
 
-29d ago
+1mo ago
 
 ---
 
 **[VICON VERO 2.2 MOTION CAPTURE CAMERA SYSTEM FOR SALE](https://www.reddit.com/r/robotics/comments/1xwsrgh/vicon_vero_22_motion_capture_camera_system_for/)**
 
-29d ago
+1mo ago
 
 ---
 
@@ -112,11 +112,39 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
-**[LG Electronics Secures Global AI Safety Certification for Industrial Robots](https://www.chosun.com/english/industry-en/2026/12/15/WBOYIXTAI5EMFFFTXVHYNYKTAE/)**
+**[The Robot Wars fans building a new generation of competitors](https://www.bbc.com/news/videos/cmd61e6x8n7do)**
 
-LG Electronics Secures Global AI Safety Certification for Industrial Robots The UL 3115 certification validates the safety of LGs visual language action technology and its development and operation processes
+Combat Robotics NI brings together beginners and experienced competitors
 
-조선일보 • 27m ago
+BBC • 2d ago
+
+---
+
+**[Startup Investors Focused on Robotics, AI Agents for 2027](https://www.bloomberg.com/news/newsletters/2026-12-15/startup-investors-target-robotics-ai-agents-for-next-breakout-hits)**
+
+Bloomberg.com • 53m ago
+
+---
+
+**[Agility Robotics (AGLT) Jumps Before Updates As Valuation Questions Still Linger](https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-jumps-updates-130949669.html)**
+
+Agility Robotics (AGLT) is back in focus after its share price jumped 22% ahead of December 16 business updates and fresh attention on Digit’s role in a US Air Force inspection contract. The latest 1-day share price return of 14.07% and 30-day gain of 41.51% put Agility Robotics on a strong short-term upswing, although the 90-day share price return is still down 13.57%, hinting that momentum has only recently turned more positive. Scan the broader robotics opportunity set by reviewing the...
+
+Yahoo Finance • 23h ago
+
+---
+
+**[T-Mobile US dishes up deal with Serve Robotics](https://www.mobileworldlive.com/t-mobile-us/t-mobile-us-dishes-up-deal-with-serve-robotics/)**
+
+Mobile World Live • 1d ago
+
+---
+
+**[Ohio robotics company plans 750 jobs as demand for manufacturing AI grows](https://abc6onyourside.com/news/local/ohio-robotics-company-plans-750-jobs-as-demand-for-manufacturing-ai-grows)**
+
+Path Robotics plans a $150M Columbus Region expansion, targeting 750 new jobs by 2031. The physical AI robotics firm aims to boost R&D and manufacturing beyond welding, building on major defense and shipbuilding deals.
+
+WSYX • 18h ago
 
 ---
 
@@ -128,65 +156,33 @@ CNBC • 2d ago
 
 ---
 
-**[Medtronic to fold Hugo, Sentire robots into one surgical platform](https://www.massdevice.com/medtronic-to-fold-hugo-sentire-robots-into-one-surgical-platform/)**
+**[Scientists give robots glowing skin that lights up with every move](http://www.sciencedaily.com/releases/2026/12/261211205618.htm)**
 
-MassDevice • 2d ago
+Scientists have developed flexible fibers that make soft robots glow as they move, allowing their movements to be tracked without batteries or complex electronics. The breakthrough could transform everything from wearable technology and artificial skin to medical and rescue robots.
 
----
-
-**[Agility Robotics (AGLT) Shares Suddenly Explode. Here’s Why](https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-shares-suddenly-020627359.html)**
-
-Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Showing Resilience in a Weak Market. Agility Robotics Inc. (NASDAQ:AGLT) climbed 14.07 percent on Friday to finish at $10.42 apiece, as investors repositioned their portfolios ahead of business updates next week. The company announced that it would provide a business update to discuss its commercial […]
-
-Yahoo Finance • 2d ago
+Science Daily • 36m ago
 
 ---
 
-**[Bionic eyes inspired by carp could help robots see with 4 times the pixel density of an iPhone 18 Pro](https://www.livescience.com/technology/computing/bionic-eyes-inspired-by-carp-could-help-robots-see-with-4-times-the-pixel-density-of-an-iphone-18-pro)**
+**[LG Display to show a 'Real-Face' display for humanoid robots at CES](https://mlq.ai/news/lg-display-to-show-a-real-face-display-for-humanoid-robots-at-ces/)**
 
-The robotic peepers inspired by carp eyes boast a 160-degree field of view and can "see" some wavelengths of UV and infrared light.
-
-Live Science • 2d ago
+MLQ.ai • 2d ago
 
 ---
 
-**[China shows armed humanoid robots: Are these the soldiers of tomorrow?](https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow)**
+**[AI taught robots to think. Now they need to learn to move.](https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/)**
 
-China also displayed upgraded anti-submarine aircraft, new drone weapons and capabilities at this week's airshow.
+Frontier models can tell a robot what to do, but carrying those instructions out must be learned on the robot’s body.
 
-Al Jazeera • 3d ago
-
----
-
-**[Kangaroo, the Bipedal Robot, Leaves the Lab for the Beach](https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo)**
-
-Your weekly selection of awesome robot videos
-
-IEEE Spectrum • 2d ago
+MIT Technology Review • 4h ago
 
 ---
 
-**[Ex-Nvidia and Meta researchers raise $12M for AI that lets factory robots learn the job from one demo](https://www.geekwire.com/2026/former-nvidia-robotics-leaders-raise-12m-for-ai-that-learns-electronics-assembly-from-a-single-demo/)**
+**[AI health unicorn Huma pivots to physical AI with robotics startup Narvo](https://siliconangle.com/2026/12/15/ai-health-unicorn-huma-pivots-to-physical-ai-with-robotics-startup-narvo/)**
 
-Reflection Robotics unveiled RM-1, an AI model it says can learn precise assembly tasks from a single demonstration, and disclosed a $12 million seed round. The six-person company says a robot can go from demo to deployment in about half a day, using arms factories already own.
+AI health unicorn Huma pivots to physical AI with robotics startup Narvo - SiliconANGLE
 
-GeekWire • 3d ago
-
----
-
-**[Italy's most innovative sectors: Robotics to digital tech](https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-918120)**
-
-From smart packaging machinery and cloud adoption to renewable grids and Middle East partnerships, technology is driving growth across Italy's leading industrial sectors.
-
-The Jerusalem Post • 1h ago
-
----
-
-**[Chinese robotics firms to showcase advances at CES 2027 as physical AI takes center stage](https://www.globaltimes.cn/page/202612/1376164.shtml)**
-
-Physical artificial intelligence (AI) is set to take center stage at CES 2027 in Las Vegas, with an expanded robotics exhibition and Chinese robotics companies including Unitree Robotics, AgiBot, Galbot and Simplexity Robotics showcasing their latest technological and commercial advances, according to statements sent to the Global Times by the companies.
-
-Global Times • 1d ago
+SiliconANGLE • 2h ago
 
 ---
 
@@ -200,7 +196,17 @@ Amazon and its founder Jeff Bezos have long had a keen interest in robotics. Bez
 
 📺 CNBC
 
-👁️ 215K • 👍 2K • 💬 440 • ⏱️ 3:58 • 1d ago
+👁️ 274K • 👍 2K • 💬 526 • ⏱️ 3:58 • 1d ago
+
+---
+
+**[Record-Breaking Robots: the Year in Humanoids](https://www.youtube.com/watch?v=rmq92Y_-9PE)**
+
+We review some of the top humanoid robot stories of 2026 to talk about where this technology has been and where it's likely to go.
+
+📺 CNET
+
+👁️ 26K • 👍 254 • 💬 15 • ⏱️ 3:57 • 1d ago
 
 ---
 
@@ -210,27 +216,27 @@ Marshawn heads to Boston to check out the robots at Boston Dynamics, one of the 
 
 📺 Sports On Prime
 
-👁️ 105K • 👍 1K • 💬 95 • ⏱️ 15:04 • 3d ago
+👁️ 129K • 👍 2K • 💬 102 • ⏱️ 15:04 • 4d ago
 
 ---
 
-**[China debuts humanoid military robot at Zhuhai air show](https://www.youtube.com/watch?v=jNc4R3x_3cA)**
+**[CHINA SHOCKS AMERICA: WORLDS FIRST HUMAN ROBOTS! 🇨🇳](https://www.youtube.com/watch?v=TnHO8o8CbL8)**
 
-An armor-clad humanoid military robot drew crowds at China's largest air show in Zhuhai. State-backed weapons giant Norinco ...
+sayginyalcin.de Thank you Engine AI for showing us your impressive robots! --- Disclaimer: The information provided in ...
 
-📺 Reuters
+📺 Saygin Yalcin
 
-👁️ 48K • 👍 331 • 💬 75 • ⏱️ 0:31 • 6d ago
+👁️ 52K • 👍 532 • 💬 40 • ⏱️ 14:22 • 21h ago
 
 ---
 
-**[These New AI Robots Just Proved Everyone Wrong…](https://www.youtube.com/watch?v=vwWa83d45uI)**
+**[Busy Mom Tries Robot Cleaning Service](https://www.youtube.com/watch?v=02skhxvpbFg)**
 
-New AI robots are challenging everything we thought we knew about humanoid robotics. November 2026 brought breakthroughs ...
+Homeowner Ami Desai gave “Chelsea” the robot instructions to clean her house. The robot moved bar stools out of the way, took ...
 
-📺 The AI Nexus
+📺 Inside Edition
 
-👁️ 12K • 👍 120 • 💬 5 • ⏱️ 56:46 • 6d ago
+👁️ 43K • 👍 563 • 💬 185 • ⏱️ 1:41 • 14h ago
 
 ---
 
@@ -238,7 +244,7 @@ New AI robots are challenging everything we thought we knew about humanoid robot
 
 📺 Cup Of Trending 
 
-👁️ 6.8M • 👍 132K • 💬 5K • ⏱️ 0:49 • 4d ago
+👁️ 6.9M • 👍 135K • 💬 5K • ⏱️ 0:49 • 5d ago
 
 ---
 
@@ -248,27 +254,17 @@ BRO CAN'T BELIEVE THIS ROBOT! During his China IRL Tour in Shenzhen, IShowSpeed 
 
 📺 Speedyshorts
 
-👁️ 12.7M • 👍 301K • 💬 5K • ⏱️ 1:00 • 3d ago
+👁️ 17.3M • 👍 363K • 💬 5K • ⏱️ 1:00 • 4d ago
 
 ---
 
-**[What happens when you let #robots clean your apartment? #AI #tech #innovation #robotics](https://www.youtube.com/watch?v=IgbaMOBZsRs)**
+**[This Shapeshifting Robot Helps In Maintenance](https://www.youtube.com/watch?v=tAB83NtccFg)**
 
-Business Insider is a global newsroom covering business, technology, innovation, and the economy. Visit our homepage for the ...
+Aru is a shape-shifting robot from Nio Robotics, used for maintenance and inspection. It climbs steel with magnets and strips and ...
 
-📺 Business Insider
+📺 The Manav Podcast
 
-👁️ 44K • 👍 1K • 💬 172 • ⏱️ 2:05 • 6d ago
-
----
-
-**[China&#39;s $17,600 robot can be your companion… here&#39;s the catch 😳🤖](https://www.youtube.com/watch?v=ip720z4p_9g)**
-
-China's UBTECH launched the UWORLD U1 companion robot starting at ¥119800 ($17600 at launch-day 6.81 CNY/USD; ...
-
-📺 Tropic AI
-
-👁️ 679K • 👍 10K • 💬 950 • ⏱️ 0:24 • 6d ago
+👁️ 2K • 👍 201 • 💬 2 • ⏱️ 0:54 • 10h ago
 
 ---
 
@@ -278,15 +274,17 @@ This documentary takes you behind the scenes of the development of our humanoid 
 
 📺 NEURA Robotics
 
-👁️ 4K • 👍 113 • 💬 18 • ⏱️ 4:01 • 6h ago
+👁️ 19K • 👍 277 • 💬 39 • ⏱️ 4:01 • 1d ago
 
 ---
 
-**[This Robot Has Some Unexpected Moves 🤖 #robot #robotics #smartrobot #ruko #shorts](https://www.youtube.com/watch?v=_1EcZpbC_uY)**
+**[China unveils world’s first transformable flying humanoid robot](https://www.youtube.com/watch?v=YChTtcXJJXw)**
 
-📺 Smarttoy Ruko
+The world's first transformable flying humanoid robot has been unveiled at the 2026 XAIR AI and Robotics Industry Conference in ...
 
-👁️ 51K • 👍 283 • 💬 1 • ⏱️ 0:16 • 5d ago
+📺 TRT World
+
+👁️ 52K • 👍 1K • 💬 133 • ⏱️ 0:45 • 2d ago
 
 ---
 
