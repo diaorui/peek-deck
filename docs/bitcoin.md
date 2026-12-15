@@ -3,7 +3,7 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-14T16:06:50.472723+00:00'
+updated: '2026-12-15T12:55:44.839323+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
@@ -18,9 +18,9 @@ data_types:
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 14, 2026 16:06 UTC):** Bitcoin price is $46,974.67. Price change: -1.8% (24h), -0.5% (7d), -27.9% (30d), -38.2% (90d), -45.5% (1y). Market cap is $945.52B (rank #1). All-time high is $126,080.00 (-62.7% from current price). Crypto Fear & Greed Index is 6 (Extreme Fear). Top headline: "AI Fears Push Bitcoin’s Rebels Into an Unlikely Alliance With Wall Street" (WSJ).
+**Summary (as of Dec 15, 2026 12:55 UTC):** Bitcoin price is $43,750.00. Price change: -2.2% (24h), -9.1% (7d), -29.3% (30d), -40.0% (90d), -47.6% (1y). Market cap is $921.26B (rank #1). All-time high is $126,080.00 (-63.7% from current price). Crypto Fear & Greed Index is 5 (Extreme Fear). Top headline: "David Chaum Releases Q-Proof, a Post-Quantum Shadow Key for Bitcoin That Needs No Fork" (Bitcoin Magazine).
 
-**Last Updated:** December 14, 2026 at 16:06 UTC  
+**Last Updated:** December 15, 2026 at 12:55 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,39 +40,39 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $46,974.67
+### $43,750.00
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** -1.8%  
-**7d:** -0.5%  
-**30d:** -27.9%  
-**90d:** -38.2%  
-**1y:** -45.5%  
+**24h:** -2.2%  
+**7d:** -9.1%  
+**30d:** -29.3%  
+**90d:** -40.0%  
+**1y:** -47.6%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $945.52B
+**Market Cap:** $921.26B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--62.7%
+-63.7%
 
 **All-Time Low:** $67.81
-+69187.7%
++67410.7%
 
 ---
 
 ## Fear & Greed Index
 
-### 6
+### 5
 **EXTREME FEAR**
 
 ---
@@ -99,13 +99,13 @@ We’re so back! /s
 
 Congrats everyone.
 
-29d ago
+1mo ago
 
 ---
 
 **[bitcoin will be 170k-200k in sep 2029](https://www.reddit.com/r/Bitcoin/comments/1xx3wds/bitcoin_will_be_170k200k_in_sep_2029/)**
 
-28d ago
+29d ago
 
 ---
 
@@ -119,7 +119,7 @@ Trezor confirmed three Safe 5 hardware wallets sold through Southeast Asian rese
 
 **[It's so over guys!!!](https://www.reddit.com/r/Bitcoin/comments/1xwnz3q/its_so_over_guys/)**
 
-29d ago
+1mo ago
 
 ---
 
@@ -127,7 +127,7 @@ Trezor confirmed three Safe 5 hardware wallets sold through Southeast Asian rese
 
 62 > 64.5
 
-29d ago
+1mo ago
 
 ---
 
@@ -135,13 +135,13 @@ Trezor confirmed three Safe 5 hardware wallets sold through Southeast Asian rese
 
 I really have no words of hope. But I am holding on.
 
-29d ago
+1mo ago
 
 ---
 
 **[HODL](https://www.reddit.com/r/Bitcoin/comments/1xwizma/hodl/)**
 
-29d ago
+1mo ago
 
 ---
 
@@ -149,7 +149,7 @@ I really have no words of hope. But I am holding on.
 
 What is going on with Bitcoin today?
 
-29d ago
+1mo ago
 
 ---
 
@@ -157,67 +157,71 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
-**[AI Fears Push Bitcoin’s Rebels Into an Unlikely Alliance With Wall Street](https://news.google.com/rss/articles/CBMivAFBVV95cUxNX1dMTTN3OXVkNU5Jd2pCR1NMdjZ4QjNzbVc2WVZTbUdwWkoxVTVZWUp1cnY4N3hkNkFJbUNIVFJENWtOSlFnWS0xN1hlZktNZEVrRlMwaDdKNThDLXFlLWNVLXlVNVhhY181NnQzZHYtcVRsMEtTNU1taFdENGZvUF82d3RWWTR3aVQtam02NGNNX3diMGVyaUJHell1dlFlQVd1T3hYaVpCSUZWbGJGd1NJWWE5ZXNDQnJlRA?oc=5)**
+**[David Chaum Releases Q-Proof, a Post-Quantum Shadow Key for Bitcoin That Needs No Fork](https://bitcoinmagazine.com/news/david-chaum-releases-quantum-proof)**
 
-WSJ • 1d ago
+The ecash inventor released Q-Proof on Sunday, letting holders tie coins to a post-quantum key through their wallet’s Sign Message feature, and said the project has no token.
+
+Bitcoin Magazine • 22h ago
 
 ---
 
 **[A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error](https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error)**
 
-CoinDesk • 1d ago
+CoinDesk • 2d ago
 
 ---
 
-**[Strategy Buys Another 500 Bitcoin As Price Crumbles](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTEVBTmpCUFpPSzZFYWUxcVlPdDFvRTgyUWlVU2l1RzJlN3RMZzdvTDFkRFN4eFJGd3BLT1pTMThDUnNoS0dEV1NIcWhLeTV1UDlGeU5RT2podmplR2J4MDFOZzBxZE9YNzMyZ1BKMjhuSnFrUVhrTUxuNlVMZHBUT0NWcWNaWC1UVTdIM1lUOExhcUVqRzN0SF9FY193UW8?oc=5)**
+**[Bitcoin Under Pressure Again](https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/bitcoin-under-pressure-again-sP6xMJVuYDgRCeDWpQ2f)**
 
-Yahoo Finance • 2h ago
-
----
-
-**[Strategy’s Saylor Doubles Down on Bitcoin With $23.8 Million Buy](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ1M4TmRTRWdKM19aV2RaUldjQURvajlLTC14ck16eUlWMzFTUHZ1WTF3MWhPRmVTUHZxb0doOEpGYmprRFJSMnJBbmpkMk9fcGRCQkVzM3d6ZWItLVF1S29LZEMyOG0xMHRnVWdseFpyeThMY2ZTUS1OMTdwWlFzbkxueV9BZzNzNlBCaHJ3TU9UQlhBWU1XaUxjMXVrVnpHNGk2eDl5SmhWUjFIWTJoa2pzVEs?oc=5)**
-
-Bloomberg • 1h ago
+WSJ • 10m ago
 
 ---
 
-**[Saylor hints at another bitcoin buy as Strategy's STRC buybacks top $2 billion this quarter](https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068)**
+**[Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting.](https://www.marketwatch.com/story/gold-and-bitcoin-buckled-in-2026-as-bond-yields-rose-here-is-how-the-store-of-value-debate-is-shifting-291c9e52)**
 
-Strategy spent more than five times as much buying back its preferred stock as it did buying bitcoin from Oct. 1 through Dec. 6.
-
-The Block • 20h ago
+MarketWatch • 25m ago
 
 ---
 
-**[Wall Street’s Grand Bitcoin Experiment Is Showing Its Cracks](https://www.bloomberg.com/news/articles/2026-12-14/wall-street-s-grand-bitcoin-experiment-is-showing-its-cracks)**
+**[The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Rate Hikes](https://www.fool.com/investing/2026/12/15/contrarian-case-for-bitcoin-regardless-of-fed-rate-hikes/)**
 
-Bloomberg • 36m ago
+While fears about quantum and AI security are justified, they could also galvanize much-needed action.
 
----
-
-**[Mapping the Market: Bitcoin on the verge of bigger losses](https://www.reuters.com/markets/global-markets-technicals-graphic-2026-12-14/)**
-
-Reuters • 5h ago
+The Motley Fool • 11m ago
 
 ---
 
-**[Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ0VBbDlzZTRRUHZXUW55bUNyTFFicXFzQ3ZqeUphczJ3aVlqdzZZb0Q4eVlCcm9NZmtaNUVibzRjMlJTSGl5cHk5ZUFYZkdXc25YT3N6UlpWUm54Q2ZtZ2ZzZVRmdG1UZXJpbXkzdU1SQThsRDZwMm9MMjBnV2NDeUNWQXkyNnA5b0lKV2hlelVXMFZPV01TR1NxTVZWODNPWUJzUVRiTmhMRWNRV0ZNWA?oc=5)**
+**[Breaking bitcoin: Why the original cryptocurrency lost half its value in a year](https://www.cnn.com/2026/12/15/investing/bitcoin-price-falling-explained)**
 
-The Motley Fool • 2d ago
+Bitcoin is having one of its notorious tantrums: The cryptocurrency has lost half its value this year, and it has shed more than $350 billion in total market value in the past month alone.
 
----
-
-**[Most big cryptocurrencies decline as Bitcoin declines](https://www.marketwatch.com/data-news/most-big-cryptocurrencies-decline-as-bitcoin-declines-4a39a20a-9c2b802b3eda)**
-
-MarketWatch • 1h ago
+CNN • 1h ago
 
 ---
 
-**[Bitcoin Miner Takes About $1.1 Million in BTC Sent to Addresses Anyone Could Spend](https://unchainedcrypto.com/bitcoin-miner-takes-about-1-1-million-in-btc-sent-to-addresses-anyone-could-spend/)**
+**[Analyst Who Nailed Bitcoin's Drop Raises His XRP Price Target](https://finance.yahoo.com/markets/crypto/articles/analyst-nailed-bitcoins-drop-raises-200000711.html)**
 
-About $1.1 million in bitcoin sat with no spending condition for roughly 45 hours before a miner took it in an otherwise empty block, Unchained's check of the chain shows.
+An analyst who called Bitcoin's drop now sees XRP at $4 to $5 by 2029. Here is his reasoning and the key levels.
 
-unchainedcrypto.com • 4h ago
+Yahoo Finance • 16h ago
+
+---
+
+**[Watch Trump Elevates Xi to G20 Spotlight, Bitcoin Falls Below $44K](https://www.bloomberg.com/news/videos/2026-12-15/the-opening-trade-12-15-2026-video)**
+
+Bloomberg.com • 20m ago
+
+---
+
+**[Bitcoin backers get burnt as AI crushes crypto](https://news.google.com/rss/articles/CBMilgFBVV95cUxQR1hyNGxPUzMwaldLVHFmNnZ6N2IteWxuLWR3WkxyaDNEY2c1SzdjUzdXdy1PcEVQOWVsWXZ0Ym9iem05bUNRa2VYTC12R3RiTk91OTI1bzdISFo5MnpmVE9KaEE3QzVvUGVFOE94RWFxblY2LTgwWjdreTBQSV9QR0Y5X29XeGJ5cm40UVd6Q3RoUFh0TWc?oc=5)**
+
+The Telegraph • 5h ago
+
+---
+
+**[Caribbean leader alleges ‘hysteria’ over bitcoin investor’s libertarian enclave](https://www.ft.com/content/d5b1dfb6-aea2-4bda-b8f3-ec628a3b488a?syn-25a6b1a6=1)**
+
+Financial Times • 7h ago
 
 ---
 
@@ -227,7 +231,7 @@ unchainedcrypto.com • 4h ago
 
 **[GameStop exits its entire Bitcoin position at below purchase price](https://news.ycombinator.com/item?id=50816784)**
 
-⬆️ 307 • 💬 219 • 5d ago • [coindesk.com](https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price)
+⬆️ 307 • 💬 219 • 6d ago • [coindesk.com](https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price)
 
 ---
 
@@ -235,7 +239,7 @@ unchainedcrypto.com • 4h ago
 
 Google researchers estimate that networked quantum computers could break Bitcoin's cryptography before transactions are confirmed.
 
-⬆️ 87 • 💬 2 • 4d ago • [Decrypt](https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds)
+⬆️ 87 • 💬 2 • 5d ago • [Decrypt](https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds)
 
 ---
 
@@ -243,19 +247,19 @@ Google researchers estimate that networked quantum computers could break Bitcoin
 
 Alex Boast figured selling his Bitcoin would feel like betraying a close friend.
 
-⬆️ 31 • 💬 23 • 12h ago • [Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/bitcoin-faithful-losing-religion-cashing-140000026.html)
+⬆️ 32 • 💬 26 • 1d ago • [Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/bitcoin-faithful-losing-religion-cashing-140000026.html)
 
 ---
 
 **[Texas lost half of its $10M Bitcoin investment](https://news.ycombinator.com/item?id=50831549)**
 
-⬆️ 27 • 💬 5 • 4d ago • [texastribune.org](https://www.texastribune.org/2026/12/09/texas-bitcoin-fund-loss-hacking-artificial-intelligence/)
+⬆️ 27 • 💬 5 • 5d ago • [texastribune.org](https://www.texastribune.org/2026/12/09/texas-bitcoin-fund-loss-hacking-artificial-intelligence/)
 
 ---
 
 **[Is Bitcoin dead, for real this time?](https://news.ycombinator.com/item?id=50844779)**
 
-⬆️ 20 • 💬 16 • 3d ago • [economist.com](https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time)
+⬆️ 20 • 💬 16 • 4d ago • [economist.com](https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time)
 
 ---
 
@@ -269,25 +273,25 @@ Alex Boast figured selling his Bitcoin would feel like betraying a close friend.
 
 Bitcoin is down 67% from its peak of $126K, crypto analysts say it follow the predictable 4-year halvening cycle. Coincidence? It actually might be.
 
-⬆️ 9 • 💬 1 • 5d ago • [Blockchainli](https://blockchainli.com/blog/bitcoins-recent-crash-its-not-due)
+⬆️ 9 • 💬 1 • 6d ago • [Blockchainli](https://blockchainli.com/blog/bitcoins-recent-crash-its-not-due)
 
 ---
 
 **[Is Bitcoin dead, for real this time?](https://news.ycombinator.com/item?id=50813466)**
 
-⬆️ 6 • 💬 1 • 5d ago • [economist.com](https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time)
+⬆️ 6 • 💬 1 • 6d ago • [economist.com](https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time)
 
 ---
 
 **[Is Bitcoin dead, for real this time?](https://news.ycombinator.com/item?id=50820631)**
 
-⬆️ 5 • 💬 3 • 5d ago • [economist.com](https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time)
+⬆️ 5 • 💬 3 • 6d ago • [economist.com](https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time)
 
 ---
 
 **[Ask HN: Has anyone made an LLM with pre-2008 internet could rediscover Bitcoin](https://news.ycombinator.com/item?id=50810861)**
 
-⬆️ 5 • 💬 3 • 5d ago
+⬆️ 5 • 💬 3 • 6d ago
 
 ---
 
@@ -295,23 +299,83 @@ Bitcoin is down 67% from its peak of $126K, crypto analysts say it follow the pr
 
 ## YouTube Videos: "bitcoin"
 
-**[BITCOIN RALLY OR CRASH — THESE LEVELS DECIDE](https://www.youtube.com/watch?v=wWKLRWp6TxA)**
+**[Bloomberg Analyst Who Called Bitcoin’s 50% Crash: The Stock Market is Next](https://www.youtube.com/watch?v=Zvssk_32B84)**
 
-I explain the two levels I'm watching that decide whether Bitcoin rallies or crashes, after its first higher high on the hourly chart ...
+Bloomberg Intelligence strategist Mike McGlone turned bearish on Bitcoin near the top, and he still sees the price heading toward ...
 
-📺 100XClub
+📺 Bitcoin Magazine
 
-👁️ 7K • 👍 484 • 💬 63 • ⏱️ 12:25 • 6h ago
+👁️ 20K • 👍 175 • 💬 83 • ⏱️ 18:43 • 14h ago
 
 ---
 
-**[&quot;We&#39;ve Never Seen This Before in Crypto History&quot; | Bitwise Matt Hougan](https://www.youtube.com/watch?v=Js4Y8vf_TRY)**
+**[Michael Saylor &amp; BlackRock Have a Plan for Bitcoin (Best 18 Crypto Coins)](https://www.youtube.com/watch?v=9hhiHSbVZ8Y)**
 
-Bitwise CIO Matt Hougan reveals crypto outlook for bitcoin, ethereum, solana & MORE into 2027. Follow: ...
+MASSIVE CRYPTO NEWS!! (SHARE THIS WITH A FRIEND) Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as a new ...
 
 📺 Altcoin Daily
 
-👁️ 84K • 👍 2K • 💬 121 • ⏱️ 27:32 • 20h ago
+👁️ 58K • 👍 2K • 💬 119 • ⏱️ 10:49 • 12h ago
+
+---
+
+**[Bitcoin&#39;s Quantum Plan Is Here. Here&#39;s What It Means | News Block](https://www.youtube.com/watch?v=WrGuwwKPgwQ)**
+
+Do you need to move your Bitcoin? Bitcoin's developers just published a plan to protect the network from quantum computers, and ...
+
+📺 Natalie Brunell
+
+👁️ 30K • 👍 620 • 💬 67 • ⏱️ 8:06 • 22h ago
+
+---
+
+**[TRIGGERED: Bitcoin Is In The Danger Zone! [New Lows Coming?]](https://www.youtube.com/watch?v=gcghNmJ3i3E)**
+
+In today's video Kyledoops shows you why Bitcoin is in the danger zone and what it means for traders and investors alike.
+
+📺 Crypto Banter
+
+👁️ 14K • 👍 797 • 💬 21 • ⏱️ 34:50 • 5h ago
+
+---
+
+**[Bitcoin: Crashing Upward](https://www.youtube.com/watch?v=ohTHKGsBYGU)**
+
+Bitcoin's lowest closes have climbed every cycle, from $176 in 2015 to about $42000 this month. Sean Hagan charts the ...
+
+📺 Bitcoin Magazine
+
+👁️ 15K • 👍 128 • 💬 22 • ⏱️ 6:03 • 15h ago
+
+---
+
+**[BITCOIN - $10.8 TRILLION PRICE GAME CHANGER!](https://www.youtube.com/watch?v=zLhbKTWpgfo)**
+
+TRADE ON BYDFI, YUBIT, ETC! THE LINKTREE HAS ALL THE LINKS YOU NEED! https://linktr.ee/Myfinancialfriend If you want to ...
+
+📺 My Financial Friend
+
+👁️ 20K • 👍 458 • 💬 62 • ⏱️ 21:40 • 20h ago
+
+---
+
+**[BITCOIN DUMP: EXACT PRICE TARGET CONFIRMED (Warning)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=fmSFW9VnH3A)**
+
+BITCOIN DUMP: EXACT PRICE TARGET CONFIRMED (Warning)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+
+📺 Crypto World
+
+👁️ 15K • 👍 342 • 💬 40 • ⏱️ 16:54 • 10h ago
+
+---
+
+**[bitcoin is... doing something weird](https://www.youtube.com/watch?v=qkNHGGlk_lQ)**
+
+Trade on Phemex Phemex Exchange ✔️ https://phemex.com/a/k/TylerS Trade on Bitunix ...
+
+📺 Tyler S
+
+👁️ 19K • 👍 535 • 💬 55 • ⏱️ 11:59 • 19h ago
 
 ---
 
@@ -321,77 +385,17 @@ CLICK to automate your trading with GoBabyTrade (the bot I use). Captures volati
 
 📺 Crypto Casey
 
-👁️ 47K • 👍 1K • 💬 162 • ⏱️ 10:19 • 1d ago
+👁️ 56K • 👍 1K • 💬 183 • ⏱️ 10:19 • 1d ago
 
 ---
 
-**[Crypto Just Triggered Every 2018 Bottom Signal At Once (Last Time Bitcoin Did 300%)](https://www.youtube.com/watch?v=DZngXY7Silc)**
+**[Bitcoin Everyone Capitulates, AI Hack Threats Increase, and Anthropic $185?](https://www.youtube.com/watch?v=1p56WAAp-TU)**
 
-CCV Risk Models & Intelligence System — Start your free trial: https://app.cryptocapitalventure.ai/ CCV Intelligence Research ...
+BTC, SOL, SpaceX, anthropic, and altcoin updates AMERICANS LONG AND SHORT CRYPTO ON KALSHI - $25 FREE and ...
 
-📺 Crypto Capital Venture
+📺 Lark Davis
 
-👁️ 22K • 👍 691 • 💬 72 • ⏱️ 12:52 • 1d ago
-
----
-
-**[BITCOIN: THE MOST FEARED SIGNAL RETURNS...](https://www.youtube.com/watch?v=0za8FoaoQnI)**
-
-WEEX: https://www.weex.com/events/promo/cryptorover-2?vipCode=00dt&qrType=activity VIP 4 + up to 45 USDT trial fund ...
-
-📺 Crypto Rover
-
-👁️ 10K • 👍 486 • 💬 31 • ⏱️ 9:49 • 8h ago
-
----
-
-**[IM SO BULLISH ON BITCOIN AND CRYPTO IT HURTS](https://www.youtube.com/watch?v=1Vm5Zpiw514)**
-
-crypto #bitcoin #xrp.
-
-📺 CryptoWendyO
-
-👁️ 11K • 👍 633 • 💬 52 • ⏱️ 1:35 • 14h ago
-
----
-
-**[BREAKING BlackRock Just EXPOSED The TRUTH About The Bitcoin and Crypto Market!](https://www.youtube.com/watch?v=8D-sH7qn5ek)**
-
-BREAKING BlackRock Just EXPOSED The TRUTH About The Bitcoin and Crypto Market! Ledger's Taproot issue is real — I'm ...
-
-📺 CryptoWendyO
-
-👁️ 14K • 👍 451 • 💬 62 • ⏱️ 13:52 • 1d ago
-
----
-
-**[Is Bitcoin&#39;s Bounce Real Or A Bull TRAP?](https://www.youtube.com/watch?v=RSP3y3i7Ozg)**
-
-Want to learn more about developments in crypto and digital assets? Subscribe to the 21Shares newsletter for solid market ...
-
-📺 The Wolf Of All Streets
-
-👁️ 56K • 👍 1K • 💬 139 • ⏱️ 45:07 • 1d ago
-
----
-
-**[An Urgent Message to Bitcoin &amp; ETH Investors :Cathie Wood &amp; Michael Saylor](https://www.youtube.com/watch?v=9c6WM7mJWQ4)**
-
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
-
-📺 Crypto Nutshell
-
-👁️ 8K • 👍 157 • 💬 5 • ⏱️ 24:27 • 11h ago
-
----
-
-**[Bitcoin SLIPS Below $47K! Are the Bulls Being TRAPPED? | EP2215](https://www.youtube.com/watch?v=Z1BiPoligrk)**
-
-WEEX WWFC: https://www.weex.com/events/weex-trading-competition/wwfc-2026?vipCode=8six BTCC: ...
-
-📺 Crypto Lifer
-
-👁️ 1K • 👍 243 • 3h ago
+👁️ 2K • 👍 155 • 💬 8 • ⏱️ 42:41 • 39m ago
 
 ---
 
