@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-15T12:55:44.850734+00:00'
+updated: '2026-12-16T06:21:31.924665+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- news
 - videos
 - social
+- news
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 15, 2026 12:55 UTC):** Top headline: "The Robot Wars fans building a new generation of competitors" (BBC).
+**Summary (as of Dec 16, 2026 06:21 UTC):** Top headline: "Eric Trump’s Robotics Company Is in Deep Financial Trouble" (Futurism).
 
-**Last Updated:** December 15, 2026 at 12:55 UTC  
+**Last Updated:** December 16, 2026 at 06:21 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -54,7 +54,7 @@ We're now testing Asimov 1 outdoors, starting with the new walking gait. We're w
 
 I made teleop demo of the open source Enhanced Amazing Hand by Lerobot/Hugging Face/Pollen. I already made video on how to build one if you are interested: https://youtu.be/J6ybTv8J3jY The cost is around 200-300$ if you use more expensive servos and 100$ if you use cheaper ones. Next step is to integrate it with SO101 arms and do "full body" teleop. Here's this video on YT: https://youtu.be/z-As3tA0Qe4 Amazing Hand repo: https://github.com/pollen-robotics/AmazingHand
 
-29d ago
+1mo ago
 
 ---
 
@@ -112,25 +112,61 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
-**[The Robot Wars fans building a new generation of competitors](https://www.bbc.com/news/videos/cmd61e6x8n7do)**
+**[Eric Trump’s Robotics Company Is in Deep Financial Trouble](https://futurism.com/robots-and-machines/eric-trump-robotics-company-deep-financial-trouble)**
 
-Combat Robotics NI brings together beginners and experienced competitors
+The Eric Trump-backed robotics startup Foundation is in deep financial straits, Forbes reports, as it scrambles to secure funding.
+
+Futurism • 9h ago
+
+---
+
+**[Food delivery robots rolled out in city](https://www.bbc.com/news/articles/c6x2wdw70pjyo)**
+
+New self-driving robots start delivering food in Nottingham, but a sight loss charity voices concerns.
 
 BBC • 2d ago
 
 ---
 
-**[Startup Investors Focused on Robotics, AI Agents for 2027](https://www.bloomberg.com/news/newsletters/2026-12-15/startup-investors-target-robotics-ai-agents-for-next-breakout-hits)**
+**[Robots Fail All The Time. This Startup Just Raised $6 Million To Monetize That](https://www.forbes.com/sites/johnkoetsier/2026/12/15/robots-fail-all-the-time-this-startup-just-raised-6-million-to-monetize-that/)**
 
-Bloomberg.com • 53m ago
+Forbes • 6h ago
 
 ---
 
-**[Agility Robotics (AGLT) Jumps Before Updates As Valuation Questions Still Linger](https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-jumps-updates-130949669.html)**
+**[AI taught robots to think. Now they need to learn to move.](https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/)**
 
-Agility Robotics (AGLT) is back in focus after its share price jumped 22% ahead of December 16 business updates and fresh attention on Digit’s role in a US Air Force inspection contract. The latest 1-day share price return of 14.07% and 30-day gain of 41.51% put Agility Robotics on a strong short-term upswing, although the 90-day share price return is still down 13.57%, hinting that momentum has only recently turned more positive. Scan the broader robotics opportunity set by reviewing the...
+Frontier models can tell a robot what to do, but carrying those instructions out must be learned on the robot’s body.
 
-Yahoo Finance • 23h ago
+MIT Technology Review • 21h ago
+
+---
+
+**[How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors](https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots)**
+
+TARSBOT and Aptiv bring embodied AI robots to real production lines
+
+IEEE Spectrum • 21h ago
+
+---
+
+**[GM’s CEO succession plans are being shaped by AI, autonomy, and robotics](https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/)**
+
+Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra.
+
+TechCrunch • 13h ago
+
+---
+
+**[Path Robotics plans $150M expansion in Columbus area, creating 750 jobs](https://www.bizjournals.com/columbus/news/2026/12/14/path-robotics-central-ohio-expansion-jobs.html)**
+
+The Business Journals • 1d ago
+
+---
+
+**[Meet the robots helping FedEx deliver packages through the holidays](https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/)**
+
+The Robot Report • 1d ago
 
 ---
 
@@ -140,49 +176,11 @@ Mobile World Live • 1d ago
 
 ---
 
-**[Ohio robotics company plans 750 jobs as demand for manufacturing AI grows](https://abc6onyourside.com/news/local/ohio-robotics-company-plans-750-jobs-as-demand-for-manufacturing-ai-grows)**
+**[Agility Robotics (AGLT) Jumps Before Updates As Valuation Questions Still Linger](https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-jumps-updates-130949669.html)**
 
-Path Robotics plans a $150M Columbus Region expansion, targeting 750 new jobs by 2031. The physical AI robotics firm aims to boost R&D and manufacturing beyond welding, building on major defense and shipbuilding deals.
+Agility Robotics (AGLT) is back in focus after its share price jumped 22% ahead of December 16 business updates and fresh attention on Digit’s role in a US Air Force inspection contract. The latest 1-day share price return of 14.07% and 30-day gain of 41.51% put Agility Robotics on a strong short-term upswing, although the 90-day share price return is still down 13.57%, hinting that momentum has only recently turned more positive. Scan the broader robotics opportunity set by reviewing the...
 
-WSYX • 18h ago
-
----
-
-**[Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go](https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html)**
-
-Fauna Robotics CEO Rob Cochran said the company's "north star" is to have a robot in every home.
-
-CNBC • 2d ago
-
----
-
-**[Scientists give robots glowing skin that lights up with every move](http://www.sciencedaily.com/releases/2026/12/261211205618.htm)**
-
-Scientists have developed flexible fibers that make soft robots glow as they move, allowing their movements to be tracked without batteries or complex electronics. The breakthrough could transform everything from wearable technology and artificial skin to medical and rescue robots.
-
-Science Daily • 36m ago
-
----
-
-**[LG Display to show a 'Real-Face' display for humanoid robots at CES](https://mlq.ai/news/lg-display-to-show-a-real-face-display-for-humanoid-robots-at-ces/)**
-
-MLQ.ai • 2d ago
-
----
-
-**[AI taught robots to think. Now they need to learn to move.](https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/)**
-
-Frontier models can tell a robot what to do, but carrying those instructions out must be learned on the robot’s body.
-
-MIT Technology Review • 4h ago
-
----
-
-**[AI health unicorn Huma pivots to physical AI with robotics startup Narvo](https://siliconangle.com/2026/12/15/ai-health-unicorn-huma-pivots-to-physical-ai-with-robotics-startup-narvo/)**
-
-AI health unicorn Huma pivots to physical AI with robotics startup Narvo - SiliconANGLE
-
-SiliconANGLE • 2h ago
+Yahoo Finance • 1d ago
 
 ---
 
@@ -190,61 +188,33 @@ SiliconANGLE • 2h ago
 
 ## YouTube Videos: "robotics"
 
-**[Amazon’s Plan To Bring Robots To Our Homes](https://www.youtube.com/watch?v=djCVju_IQfg)**
-
-Amazon and its founder Jeff Bezos have long had a keen interest in robotics. Bezos, a sci-fi enthusiast, set his sights on ...
-
-📺 CNBC
-
-👁️ 274K • 👍 2K • 💬 526 • ⏱️ 3:58 • 1d ago
-
----
-
-**[Record-Breaking Robots: the Year in Humanoids](https://www.youtube.com/watch?v=rmq92Y_-9PE)**
-
-We review some of the top humanoid robot stories of 2026 to talk about where this technology has been and where it's likely to go.
-
-📺 CNET
-
-👁️ 26K • 👍 254 • 💬 15 • ⏱️ 3:57 • 1d ago
-
----
-
 **[Marshawn Lynch Has Too Much Fun at Boston Dynamics Robotics Lab | ‘N Yo’ City](https://www.youtube.com/watch?v=LnYFcrR-L5g)**
 
 Marshawn heads to Boston to check out the robots at Boston Dynamics, one of the world's leading robotics companies, in the ...
 
 📺 Sports On Prime
 
-👁️ 129K • 👍 2K • 💬 102 • ⏱️ 15:04 • 4d ago
+👁️ 154K • 👍 2K • 💬 119 • ⏱️ 15:04 • 5d ago
 
 ---
 
-**[CHINA SHOCKS AMERICA: WORLDS FIRST HUMAN ROBOTS! 🇨🇳](https://www.youtube.com/watch?v=TnHO8o8CbL8)**
+**[Amazon’s Plan To Bring Robots To Our Homes](https://www.youtube.com/watch?v=djCVju_IQfg)**
 
-sayginyalcin.de Thank you Engine AI for showing us your impressive robots! --- Disclaimer: The information provided in ...
+Amazon and its founder Jeff Bezos have long had a keen interest in robotics. Bezos, a sci-fi enthusiast, set his sights on ...
 
-📺 Saygin Yalcin
+📺 CNBC
 
-👁️ 52K • 👍 532 • 💬 40 • ⏱️ 14:22 • 21h ago
-
----
-
-**[Busy Mom Tries Robot Cleaning Service](https://www.youtube.com/watch?v=02skhxvpbFg)**
-
-Homeowner Ami Desai gave “Chelsea” the robot instructions to clean her house. The robot moved bar stools out of the way, took ...
-
-📺 Inside Edition
-
-👁️ 43K • 👍 563 • 💬 185 • ⏱️ 1:41 • 14h ago
+👁️ 293K • 👍 2K • 💬 555 • ⏱️ 3:58 • 2d ago
 
 ---
 
-**[SPEED Tries To KICK a ROBOT That Instantly Gets Back Up😭 #ishowspeed #shenzhen #robot #china](https://www.youtube.com/watch?v=DtZOCbbJick)**
+**[Elon Musk&#39;s New Optimus Robot FOOTAGE Is Shocking the Entire World!](https://www.youtube.com/watch?v=8MtHnJdsdQ0)**
 
-📺 Cup Of Trending 
+Tesla's new Optimus robot footage from the Battersea Power Station Christmas event in London has the entire world analyzing ...
 
-👁️ 6.9M • 👍 135K • 💬 5K • ⏱️ 0:49 • 5d ago
+📺 Williamson
+
+👁️ 205K • 👍 3K • 💬 153 • ⏱️ 29:09 • 10h ago
 
 ---
 
@@ -254,27 +224,53 @@ BRO CAN'T BELIEVE THIS ROBOT! During his China IRL Tour in Shenzhen, IShowSpeed 
 
 📺 Speedyshorts
 
-👁️ 17.3M • 👍 363K • 💬 5K • ⏱️ 1:00 • 4d ago
+👁️ 17.5M • 👍 367K • 💬 5K • ⏱️ 1:00 • 5d ago
 
 ---
 
-**[This Shapeshifting Robot Helps In Maintenance](https://www.youtube.com/watch?v=tAB83NtccFg)**
+**[CHINA SHOCKS AMERICA: WORLDS FIRST HUMAN ROBOTS! 🇨🇳](https://www.youtube.com/watch?v=TnHO8o8CbL8)**
 
-Aru is a shape-shifting robot from Nio Robotics, used for maintenance and inspection. It climbs steel with magnets and strips and ...
+sayginyalcin.de Thank you Engine AI for showing us your impressive robots! --- Disclaimer: The information provided in ...
 
-📺 The Manav Podcast
+📺 Saygin Yalcin
 
-👁️ 2K • 👍 201 • 💬 2 • ⏱️ 0:54 • 10h ago
+👁️ 76K • 👍 724 • 💬 52 • ⏱️ 14:22 • 1d ago
 
 ---
 
-**[4NE1 Gen4 documentary: Behind the scenes of building our newest humanoid robot](https://www.youtube.com/watch?v=EaRZLODHhng)**
+**[Robot Kinematics | ENGINEERING MECHANICS | ONE SHOT | Pradeep Giri Sir](https://www.youtube.com/watch?v=8QVy_2-HOVY)**
 
-This documentary takes you behind the scenes of the development of our humanoid robot 4NE1 Gen 4. Our team shows the ...
+Robot Kinematics | ENGINEERING MECHANICS | ONE SHOT | Pradeep Giri Sir #robotkinematics #alluniversity ...
 
-📺 NEURA Robotics
+📺 Pradeep Giri Academy
 
-👁️ 19K • 👍 277 • 💬 39 • ⏱️ 4:01 • 1d ago
+👁️ 35K • 👍 869 • 💬 56 • ⏱️ 1:18:15 • 1d ago
+
+---
+
+**[ISHOWSPEED Vs. CHINA&#39;S CRAZIEST ROBOTS!](https://www.youtube.com/watch?v=-pJOBab9prc)**
+
+ISHOWSPEED Vs. ROBOTS in China! JOIN SPEED GANG - https://youtube.com/@SpeedUniverse #ishowspeed #china #robots.
+
+📺 SpeedUniverse
+
+👁️ 988K • 👍 8K • 💬 372 • ⏱️ 39:19 • 5d ago
+
+---
+
+**[6&#39;9&quot; Feet Humanoid Robot 🤖🤯 #robot #humanoidrobot #project #innovation #shorts #tech](https://www.youtube.com/watch?v=hb9uJyyJWNQ)**
+
+📺 Prasadtechshorts
+
+👁️ 213K • 👍 7K • 💬 134 • ⏱️ 1:21 • 4d ago
+
+---
+
+**[SPEED Tries To KICK a ROBOT That Instantly Gets Back Up😭 #ishowspeed #shenzhen #robot #china](https://www.youtube.com/watch?v=DtZOCbbJick)**
+
+📺 Cup Of Trending 
+
+👁️ 7.1M • 👍 137K • 💬 5K • ⏱️ 0:49 • 5d ago
 
 ---
 
@@ -284,7 +280,7 @@ The world's first transformable flying humanoid robot has been unveiled at the 2
 
 📺 TRT World
 
-👁️ 52K • 👍 1K • 💬 133 • ⏱️ 0:45 • 2d ago
+👁️ 52K • 👍 1K • 💬 134 • ⏱️ 0:45 • 3d ago
 
 ---
 

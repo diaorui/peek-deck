@@ -16,7 +16,7 @@
       "num_comments": 7,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/microsoft/FreeHand",
-      "github_stars": 11837,
+      "github_stars": 12319,
       "project_page": "https://microsoft.github.io/FreeHand/"
     },
     {
@@ -31,31 +31,12 @@
       "hf_url": "https://huggingface.co/papers/2612.15631",
       "arxiv_url": "https://arxiv.org/abs/2612.15631",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15631.png",
-      "upvotes": 84,
+      "upvotes": 88,
       "num_comments": 6,
       "published_at": "2026-12-08T19:00:00.000Z",
       "github_repo": "https://github.com/QwenLM/Qwen-SVG",
-      "github_stars": 3285,
+      "github_stars": 3326,
       "project_page": "https://qwen.ai/blog?id=qwen-svg&show-html=home"
-    },
-    {
-      "id": "2608.15436",
-      "title": "OTel: Building Domain-Specialized Telecom LLM Foundations for Intelligent Networks",
-      "authors": "Farbod Tavakkoli, Roderic Paulk, Jorden Terrazas et al. (12 authors)",
-      "organization_name": "att",
-      "organization_fullname": "AT&T",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/61ac8f8a00d01045fca0ad2f/OH592ZUsPejiLVObR9GAo.png",
-      "summary": "Frontier AI models have advanced rapidly, but they still struggle with telecom-specific tasks. We present Open Telco (OTel), an open telecom AI resource with derived datasets for retrieval, reranking, instruction tuning, and safety/abstention, plus 30 full-parameter post-trained baselines across embedding, reranking, and language models. The community has already engaged substantially with the resource: as of May 3, 2026, the released models have been downloaded over 16 million times, and the project has received 157+ pieces of media coverage worldwide. Building on prior open telecom datasets and benchmarks, OTel provides documented telecom data sources, held-out evaluation partitions, trained embedding models, rerankers, context-grounded LLMs, and safety/abstention data in one unified resource. OTel post-training improves performance across all three model families: embedding retrieval reaches 93.5% NDCG@10, reranking reaches 0.952 MRR@10, and language-model correctness reaches 88.2%. We release OTel as a reproducible starting point and invite the community to expand the data, improve embedding and reranking models, and build stronger context-grounded telecom LLMs.",
-      "ai_summary": "Open Telco provides open datasets and trained models for telecom AI tasks, improving retrieval, reranking, and language model performance.",
-      "hf_url": "https://huggingface.co/papers/2608.15436",
-      "arxiv_url": "https://arxiv.org/abs/2608.15436",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2608.15436.png",
-      "upvotes": 0,
-      "num_comments": 0,
-      "published_at": "2026-08-14T20:00:00.000Z",
-      "github_repo": "https://github.com/farbodtavakkoli/OTel",
-      "github_stars": 1511,
-      "project_page": "https://huggingface.co/farbodtavakkoli"
     },
     {
       "id": "2610.14224",
@@ -73,8 +54,27 @@
       "num_comments": 5,
       "published_at": "2026-10-08T20:00:00.000Z",
       "github_repo": "https://github.com/google-research/harness2",
-      "github_stars": 28928,
+      "github_stars": 29008,
       "project_page": "https://harness2.github.io/"
+    },
+    {
+      "id": "2608.15436",
+      "title": "OTel: Building Domain-Specialized Telecom LLM Foundations for Intelligent Networks",
+      "authors": "Farbod Tavakkoli, Roderic Paulk, Jorden Terrazas et al. (12 authors)",
+      "organization_name": "att",
+      "organization_fullname": "AT&T",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/61ac8f8a00d01045fca0ad2f/OH592ZUsPejiLVObR9GAo.png",
+      "summary": "Frontier AI models have advanced rapidly, but they still struggle with telecom-specific tasks. We present Open Telco (OTel), an open telecom AI resource with derived datasets for retrieval, reranking, instruction tuning, and safety/abstention, plus 30 full-parameter post-trained baselines across embedding, reranking, and language models. The community has already engaged substantially with the resource: as of May 3, 2026, the released models have been downloaded over 16 million times, and the project has received 157+ pieces of media coverage worldwide. Building on prior open telecom datasets and benchmarks, OTel provides documented telecom data sources, held-out evaluation partitions, trained embedding models, rerankers, context-grounded LLMs, and safety/abstention data in one unified resource. OTel post-training improves performance across all three model families: embedding retrieval reaches 93.5% NDCG@10, reranking reaches 0.952 MRR@10, and language-model correctness reaches 88.2%. We release OTel as a reproducible starting point and invite the community to expand the data, improve embedding and reranking models, and build stronger context-grounded telecom LLMs.",
+      "ai_summary": "Open Telco provides open datasets and trained models for telecom AI tasks, improving retrieval, reranking, and language model performance.",
+      "hf_url": "https://huggingface.co/papers/2608.15436",
+      "arxiv_url": "https://arxiv.org/abs/2608.15436",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2608.15436.png",
+      "upvotes": 1,
+      "num_comments": 0,
+      "published_at": "2026-08-14T20:00:00.000Z",
+      "github_repo": "https://github.com/farbodtavakkoli/OTel",
+      "github_stars": 1533,
+      "project_page": "https://huggingface.co/farbodtavakkoli"
     },
     {
       "id": "2612.05429",
@@ -92,27 +92,8 @@
       "num_comments": 3,
       "published_at": "2026-12-02T19:00:00.000Z",
       "github_repo": "https://github.com/shengshu-ai/Vidu-S3",
-      "github_stars": 1721,
+      "github_stars": 1745,
       "project_page": "https://github.com/shengshu-ai/Vidu-S3"
-    },
-    {
-      "id": "2612.10354",
-      "title": "Nanolize Code with Agents",
-      "authors": "Yukang Chen, Weian Mao, Yi Ge et al. (14 authors)",
-      "organization_name": "nvidia",
-      "organization_fullname": "NVIDIA",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/65df9200dc3292a8983e5017/Vs5FPVCH-VZBipV3qKTuy.png",
-      "summary": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a selected subset) into compact, behavior-preserving implementations that cut downstream token cost. nanolize separates rewriting from verification. An agent rewrites the repository from scratch using a behavioral specification of the original. Tests and baseline outputs on the original repository are strengthened and frozen as behavior checks before testing any new code, verifying that the rewrite preserves the selected behavior. Across nine open-source repositories, including Detectron2, a well-known, large-scale computer vision framework, nanolize reduces code size measured in tokens by 45.3% on average while passing all 715 frozen behavior checks. Across 14 additional repositories spanning seven languages (including C, C++, Rust and Go), code size falls by 58.8% on average, passing all 603 frozen checks. On separate downstream Detectron2 understanding tasks, agents use 36.5% fewer tokens with the rewrite than with the original.",
-      "ai_summary": "",
-      "hf_url": "https://huggingface.co/papers/2612.10354",
-      "arxiv_url": "https://arxiv.org/abs/2612.10354",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10354.png",
-      "upvotes": 27,
-      "num_comments": 3,
-      "published_at": "2026-12-06T19:00:00.000Z",
-      "github_repo": "https://github.com/NVlabs/nanolize",
-      "github_stars": 1324,
-      "project_page": "https://nvlabs.github.io/nanolize/"
     },
     {
       "id": "2508.02739",
@@ -130,8 +111,27 @@
       "num_comments": 5,
       "published_at": "2025-08-02T09:15:59.000Z",
       "github_repo": "https://github.com/shiyu-coder/Kronos",
-      "github_stars": 49292,
+      "github_stars": 49429,
       "project_page": null
+    },
+    {
+      "id": "2612.10354",
+      "title": "Nanolize Code with Agents",
+      "authors": "Yukang Chen, Weian Mao, Yi Ge et al. (14 authors)",
+      "organization_name": "nvidia",
+      "organization_fullname": "NVIDIA",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/65df9200dc3292a8983e5017/Vs5FPVCH-VZBipV3qKTuy.png",
+      "summary": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a selected subset) into compact, behavior-preserving implementations that cut downstream token cost. nanolize separates rewriting from verification. An agent rewrites the repository from scratch using a behavioral specification of the original. Tests and baseline outputs on the original repository are strengthened and frozen as behavior checks before testing any new code, verifying that the rewrite preserves the selected behavior. Across nine open-source repositories, including Detectron2, a well-known, large-scale computer vision framework, nanolize reduces code size measured in tokens by 45.3% on average while passing all 715 frozen behavior checks. Across 14 additional repositories spanning seven languages (including C, C++, Rust and Go), code size falls by 58.8% on average, passing all 603 frozen checks. On separate downstream Detectron2 understanding tasks, agents use 36.5% fewer tokens with the rewrite than with the original.",
+      "ai_summary": "",
+      "hf_url": "https://huggingface.co/papers/2612.10354",
+      "arxiv_url": "https://arxiv.org/abs/2612.10354",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10354.png",
+      "upvotes": 29,
+      "num_comments": 3,
+      "published_at": "2026-12-06T19:00:00.000Z",
+      "github_repo": "https://github.com/NVlabs/nanolize",
+      "github_stars": 1350,
+      "project_page": "https://nvlabs.github.io/nanolize/"
     },
     {
       "id": "2610.22732",
@@ -145,11 +145,11 @@
       "hf_url": "https://huggingface.co/papers/2610.22732",
       "arxiv_url": "https://arxiv.org/abs/2610.22732",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2610.22732.png",
-      "upvotes": 24,
+      "upvotes": 25,
       "num_comments": 2,
       "published_at": "2026-10-14T20:00:00.000Z",
       "github_repo": "https://github.com/microsoft/TokenEconomizer",
-      "github_stars": 9237,
+      "github_stars": 9285,
       "project_page": "https://tokeneconomizer.github.io/"
     },
     {
@@ -168,7 +168,7 @@
       "num_comments": 6,
       "published_at": "2024-12-28T07:54:06.000Z",
       "github_repo": "https://github.com/tauricresearch/tradingagents",
-      "github_stars": 126354,
+      "github_stars": 126433,
       "project_page": null
     },
     {
@@ -193,5 +193,5 @@
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-15T12:55:11.566878+00:00"
+  "fetched_at": "2026-12-16T06:20:57.502799+00:00"
 }
