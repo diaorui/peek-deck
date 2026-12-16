@@ -5,56 +5,6 @@
   "search_query": "bitcoin",
   "articles": [
     {
-      "headline": "David Chaum Releases Q-Proof, a Post-Quantum Shadow Key for Bitcoin That Needs No Fork",
-      "source": "Bitcoin Magazine",
-      "source_url": "https://bitcoinmagazine.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WR2k0VjQ0U25jR2Q0T1VOQ3VIeVJmMm9QMkRRYmx6SlRMdXU2azJJcEVCTzg0SkxIWGVMZ3VoZDRmT0xXeDJxU3UySmc4QmZGb2FmVkVUdVlkMXhvMDd1R2wxcGhNazRQQXdWX1hpcUNoZzExaGc?oc=5",
-      "pub_date": 1797257700.0,
-      "article_url": "https://bitcoinmagazine.com/news/david-chaum-releases-quantum-proof",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/09/Pics-26.jpg",
-      "description": "The ecash inventor released Q-Proof on Sunday, letting holders tie coins to a post-quantum key through their wallet\u2019s Sign Message feature, and said the project has no token."
-    },
-    {
-      "headline": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcVViekViNUhraUtFTHBqQUt3R29GVTJZeWI5Mlpjbm9QQ0VsaUhPR2VQcGlNekxjTFFwRDZfR1c3LUVSX3Vwcm12dXF2V0VoRlppMlJpYzNEdS1Ra0lneU5TWUVWNGpnUmpnbGJqSHlIT2RhaDd0c2hranhXazJ0MGl2alBQRndjSmk0b3FONndYNFJDOVgxbmtoYzJMYmxRU0xnM1plNTVPVEI1dGRCV2FILTFSRWN5U3BkRTNpdjVYa09lMjlCanZqX3c?oc=5",
-      "pub_date": 1797097718.0,
-      "article_url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Bitcoin Under Pressure Again",
-      "source": "WSJ",
-      "source_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNFBJckc5MzU0bDR3WkZmU3FSMjNtMXlSTjJOY3JEZGtIR2lIUGI1czh6dU42ZE1fOVpCdFlWTGdxWHhMYWdnR29odVZhRXA2b2xuaFZWZXZVU3BvQW1vY3lRaGUyRXQ0ZmcyN2NISnRQeG5lRXowck9DUmJrSzd5ZjRLVTh2bU1nc1kxaXhSTGIwX0gtdllxYmlEU3lkYld2aFFFWVJ1RFZ0dFhKaHo2bl9XSXl0dmlVQTB6azhzTTFrWDV2U1FrRGIxaTJvZ3VT?oc=5",
-      "pub_date": 1797338724.0,
-      "article_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/bitcoin-under-pressure-again-sP6xMJVuYDgRCeDWpQ2f",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the \u2018store of value\u2019 debate is shifting.",
-      "source": "MarketWatch",
-      "source_url": "https://www.marketwatch.com",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOUpYS0FvTzRCWDBOVHoyXzR6LUs2S2R2cjZrMU80eDhuYjJvWnFFUk00RmhXUFhZY3pTaEw2RzdfOE5wZERiaUVTTVEzZjAzMmU1R2Q1aFVKLWhReVJMMDlnWkp4Q0FkejhPbTktdFZmb01paVBvc1prdUNlaHlRa19pU3huLUg5QVhSV1ZPVzhlTGdhRlBiaEVUOFZJdUJEdVJEVGt2SUprQ3Z1alp0V25SQmxMZVRlXzBjQmpOSnpMTi1URldLS0FOdHBOMF8tUXluYnNEelJUN0tWS3c?oc=5",
-      "pub_date": 1797337800.0,
-      "article_url": "https://www.marketwatch.com/story/gold-and-bitcoin-buckled-in-2026-as-bond-yields-rose-here-is-how-the-store-of-value-debate-is-shifting-291c9e52",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Rate Hikes",
-      "source": "The Motley Fool",
-      "source_url": "https://www.fool.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdFhFQ3c0U3VScTNMczQxVzVxTWVyRUc3MWhUd2dXaGpxU2pfNDY3cTQ5ZkdZWWhNVGFrQ29hM19kUGZ1VjVJNVB0bnNSYWRvblo4X0s5cVlFbnFLSldtRkZxNUg2VnI5OXFiWEkwRmhfVEF5bk5FRXhXel9BLVlVY1lzOEdJOHVBOWNYVWp6UjZ2cnRpalpVOWF5ZFo5ZkJG?oc=5",
-      "pub_date": 1797338642.0,
-      "article_url": "https://www.fool.com/investing/2026/12/15/contrarian-case-for-bitcoin-regardless-of-fed-rate-hikes/",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F01b9f597fcaa7e6a4d0d21496efb31a4ead91281-1280x854.jpg&w=1200&op=resize",
-      "description": "While fears about quantum and AI security are justified, they could also galvanize much-needed action."
-    },
-    {
       "headline": "Breaking bitcoin: Why the original cryptocurrency lost half its value in a year",
       "source": "CNN",
       "source_url": "https://www.cnn.com",
@@ -65,32 +15,32 @@
       "description": "Bitcoin is having one of its notorious tantrums: The cryptocurrency has lost half its value this year, and it has shed more than $350 billion in total market value in the past month alone."
     },
     {
-      "headline": "Analyst Who Nailed Bitcoin's Drop Raises His XRP Price Target",
+      "headline": "Opinion | Bitcoin\u2019s plunge shows why the \u2018digital Fort Knox\u2019 was always absurd",
+      "source": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlB6Vy02VzFrcmUzcHpTcFhaU2l3MVFCSENCUkVRblZCX0RGeURMOFZZcDFBeHh1T042bEluYXFhV0VDSlQxdjV3TjR5S25XVjFPU3lKMG9nXzdDWGVWYXZzVTktQkJ1al9Xb1hERGJJSTVSX0lDMUY2Wkk2cGlHbzZPQ1hyX1NPcHFMQlNkTTJhZGVXZUN5ZFNTZjFCMG1qdUlhcU9QWU56Z25CRmFOQ0RESlR2TmM5V2c?oc=5",
+      "pub_date": 1797392549.0,
+      "article_url": "https://www.washingtonpost.com/opinions/2026/12/15/bitcoin-price-crash-exposes-risks-strategic-cryptocurrency-reserve/",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/HVJJOKWHAYDSHOSBFRKMPSTGFQ_size-normalized.jpg&w=1440",
+      "description": "The sell-off exposes the risks of government speculation."
+    },
+    {
+      "headline": "Bloomberg Says Some Longtime Bitcoin Believers Have Had Enough",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVEZoTVZWUVBTVmRHMmpUNS1nX0l3N0ZfVXEyb1BEdXAtYmxSVDJocU9wRUlaRW9tUXpoUEJ0WmhvRnlGWFNDdWNVZFdDLWFFVWp1WGdSTHlfWUdZSnB4WG13Z1NtMXVvelJEeExMNzhQbjd2LVJkZFd0QThyRXhTcV81a3JlM05pdkNjcDk4VW90Y3hhWUVFYkFlUXlMVWRxYmc?oc=5",
-      "pub_date": 1797278400.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/analyst-nailed-bitcoins-drop-raises-200000711.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/ff5b1bf6b8c97df2cb81e33fadc63fcabe61a66fd6ab5342dca6008d438586bc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2F5017a51a9d39b91e8f1d4dd48611d587.jpg",
-      "description": "An analyst who called Bitcoin's drop now sees XRP at $4 to $5 by 2029. Here is his reasoning and the key levels."
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTDhpamhuZzBUNTlubnlEY05FV1g2UG8waTFIZHhJb0lIVEpfNFBMYU12SkNBZE11blZocDhGeUs1VG5JcnZoZy04azBLV25YZFdNLXAxb2liQllLTk01d25RRU03MUlnd2sydUFKdkU0YjJfSi1FMVpoOEFyNVVzOW5lUVFxV1ljeGQ0Ujg5Yl82Q3YwX0xZUENqeklVVmVoWEdtbEw2ZDRzZw?oc=5",
+      "pub_date": 1797397380.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bloomberg-says-longtime-bitcoin-believers-050323085.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/38c120e24d43064b950f9be2deb899cef842fe742fd6a59b824e15cf91afa725/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2F963e366eefda26649e76c1c042d9471f.jpg",
+      "description": "Bloomberg says some Bitcoin believers are selling over a failed hedge and AI fears. Coin data complicates that story."
     },
     {
-      "headline": "Watch Trump Elevates Xi to G20 Spotlight, Bitcoin Falls Below $44K",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObFhabmVSNWQ3LS1BeW9TOWlKWFZfazhaN2dxMDhMT25KM0E5VXNkaDU3b3hrMmJCekVUd3BLbDh3d0J5dUhFc2VRWU1ZZ1ZON20wRWtsUXFUZDZSMUdvLUQtLWp0TWVBdlF0TmpaYl9FOUdJTDlIcHBEY2JuakMwenRGbmU2dmx0OUVB?oc=5",
-      "pub_date": 1797338092.0,
-      "article_url": "https://www.bloomberg.com/news/videos/2026-12-15/the-opening-trade-12-15-2026-video",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Bitcoin backers get burnt as AI crushes crypto",
-      "source": "The Telegraph",
-      "source_url": "https://www.telegraph.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQR1hyNGxPUzMwaldLVHFmNnZ6N2IteWxuLWR3WkxyaDNEY2c1SzdjUzdXdy1PcEVQOWVsWXZ0Ym9iem05bUNRa2VYTC12R3RiTk91OTI1bzdISFo5MnpmVE9KaEE3QzVvUGVFOE94RWFxblY2LTgwWjdreTBQSV9QR0Y5X29XeGJ5cm40UVd6Q3RoUFh0TWc?oc=5",
-      "pub_date": 1797318000.0,
-      "article_url": null,
+      "headline": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbXlYanY3NkJRelRILWp1cnpNZXB0OTV3Nm1oSkVZOWtVNTZ0T0x2Ynd0M2dWaW41TU9IUk5sTmRfV2IwWmd6VGVGbllCbVBKTlNUVm12OWp4ZE82dG1weTZLdmV1YlBhZXZ4ajc1a3pubWpHTlJVWHdobldYdzQ4VEIySlBfOC1TaE80YmUzSHJRRFdLSmdXYmZkamlwUkduMGMwcndEZXduUURjeE9RT0Z6UWVwZw?oc=5",
+      "pub_date": 1797391200.0,
+      "article_url": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks",
       "image": null,
       "description": null
     },
@@ -99,12 +49,62 @@
       "source": "Financial Times",
       "source_url": "https://www.ft.com",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSDRVZk9pUVdpTWRCMHNzYTE2OUlpb19iZXAwM2NLd2VHN3RKNmdTNm9sRjY4aGxIU0VUazE3NEplYmRnVm53ejNsZmFnMmdINHRpN0dEME9OMmhkS0pYV1UxWVk4QmZ6U2xISnpvSnhBZC1GY2xHdGxFSW9HLVVGNXg4TVk?oc=5",
-      "pub_date": 1797311132.0,
+      "pub_date": 1797310818.0,
       "article_url": "https://www.ft.com/content/d5b1dfb6-aea2-4bda-b8f3-ec628a3b488a?syn-25a6b1a6=1",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vWVFUYktUakpHYlkxTkxyQkV2aDF2U3dkLUkzYlduZmRMcldjbHdDdGtZM3R5T2hXM0xFLTI1SXJqeF9RMC1WeEFrTTd3aEVzc2tzbnIzbTFseG5DUWVVUjlfYllTc3p3bTBRdmtmOUp3VXhlY05mREhPSEM?oc=5",
+      "pub_date": 1797351000.0,
+      "article_url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2twyvoA5J5un4Ux9nHdaa2Bgok-JKxSBV-X19OY1_6Z4rxQVCtUH_lJarI6_j2DOW4o89zORemDpGy_8eT93lVuZjSqWy8bLSJqeSJz-s3ikhgjWbMJMS7qbPj_jmTkWi3pjkA8EVakhpDjrUIy5DebSXm_c3zHtjOQOLDl7HLARwO7_IXfvwKCmNlI0/s1700-nu-rw-lo-l85-e365/bitcoin-taproot.jpg",
+      "description": "Researchers recovered 678 Bitcoin Taproot private keys from signatures with biased nonces; the keys held about 102.83 BTC in August."
+    },
+    {
+      "headline": "High Point Bitcoin mining facility could become $20 million AI data center",
+      "source": "FOX8 WGHP",
+      "source_url": "https://myfox8.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb0VmSXZpRGNDbjFGcXlaVzZBNUpJd2djZXNFU1ZEckZrOW1yQXhqT3YtckVNSEZ1SVkyeWl5aVpkOHp4b09SS2pSeWV2ckRhMHQtWVlOZU02U2tGb0JFbnEyMTFUMVpBQl9tZlQtdHIwRVo4MS1zRXgxU3dWMl9mMVpDSGcxNGRTNDZrQlV2XzZVLXg4QmZjVTl2eEotdG1PZXR5YWxzZndzQjFIOTZzQTY3aWJmNV9rZ1RtT1ZySzZNZ9IBxwFBVV95cUxNaXJoNkN0Wl9sY2ZEaTF5SUJoY3NWQjA4R25FY3RUSV9Ucno2XzlWazE2WUEtQUFBbHkwRjk5ZnBsZTJmcHlfREo4VWxDOWEtMFVMNXd5R1VQTnh5QkdTYjlfZEptYUNaR0N6c09oMWVQemtvV1VxcjlFbnJuOVdKYm1ETFUyVmZTalJDQWtBM3hEOHlkRXdLTUV0RjFhQ19SZEY4bXRESXJYODhGblUxeHhpUkMyLXJpaXJES1NEVjU1cjZpeFlz?oc=5",
+      "pub_date": 1797375896.0,
+      "article_url": "https://myfox8.com/news/north-carolina/high-point/high-point-bitcoin-mining-facility-could-become-20-million-ai-data-center/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Mapping the Market: Bitcoin on the verge of bigger losses",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOanpxRUFLUHBMZjhTWWZjYmtfbUloRUhqQWIwWXhqYXVPTTJTeG5UeDUxNUhVdEt3YVY5WkVfSy02Wks1Ni1OZUp2bzA4SVVFQlRGQW5oUEo1TmZuMmtSZXNNekxRRWlWV21VWUUyWXRsU3dxWjREaXdzbEJXTDZxemZaaw?oc=5",
+      "pub_date": 1797246349.0,
+      "article_url": "https://www.reuters.com/markets/global-markets-technicals-graphic-2026-12-14/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Yale Cryptographer Reveals New Method To Make Your Bitcoin Quantum-Safe",
+      "source": "Bitcoin Magazine",
+      "source_url": "https://bitcoinmagazine.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbzRNTFpjVjNoMllQQjNKel92TF9kQnlWTUN3WVhZRTc1a0F2SlhlX056QXkzOW5SSmNOU0h6NGJVUWV2TDlwR0xWSGJmZTI2LTY4dGVZOS1RcGlWSU5KTWdRN0hQRnRENlloWGt6WC1uRXF0Nm84b0xWVFRUeHJnb29vQnpnMnZtWVJ3RTVUbEh5UjBVcnpDRFYzYkFaaDNKQ3ZUTzg5YWRDUQ?oc=5",
+      "pub_date": 1797375652.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Ukrainian national charged with stealing $150,000 in Minnesotan via Bitcoin scam",
+      "source": "CBS News",
+      "source_url": "https://www.cbsnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1RCVEQyZUdYYmF2aXZlaGVEbkhYZi1TTXM3N2VfMDRFRXlWRlh1djZ1MS1Zb2I2SS13dE5oT3ZNZEhsd2l1V1F3MHJOQkZvM1hVMUxUUkhycHl0MG1MSU1IWC1XWTY5NGdHYkZwT0s5Z1dYVVRaNUJycmpVUnlIUHdETmVBS0twWTBhNmtqYS04NWdsR1lRVjF2eTN1ZWdkUXhCRld5aXJxNFE?oc=5",
+      "pub_date": 1797299364.0,
+      "article_url": null,
       "image": null,
       "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-15T12:55:36.252925+00:00"
+  "fetched_at": "2026-12-16T06:21:12.877242+00:00"
 }

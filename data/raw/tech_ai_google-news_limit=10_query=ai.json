@@ -5,106 +5,106 @@
   "search_query": "ai",
   "articles": [
     {
+      "headline": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yd0tDd2VUVERKd0VOYVpqNTlfZjFUS0xIbTRHTnhxU2szQnRNU01NV3hRS3dWc2VqdlFsald4VUdocUlCeFdrdU42cHVjQUFtV1FhRWRYNkZETS0weE1BcHVaWkRZdnEzRGhTU184Nl_SAXZBVV95cUxNQjNYcnJMS01NLXZsVEgxT295QlpyY3o5Y2I4cllZZmFja3VoSVUyTWs0ZHpqd0lHcm1CSW5qOW9xbzBia3dvSzNvS0ozYUVsQldEajZUMU9QY2M0WklhUkZyNFVhZGdjdzhlR09STUNZRUJhUlF3?oc=5",
+      "pub_date": 1797341401.0,
+      "article_url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108570320-1797270131642-Left_to_right-_Irregulars_founders-_Omer_Nevo_CTO_Dan_Lahav_CEO.jpeg?v=1797270225&w=1920&h=1080",
+      "description": "Irregular, a 3-year-old startup at the center of AI testing, sees a major market amid global safety push"
+    },
+    {
+      "headline": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "source": "BBC",
+      "source_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51TWFscjRZVVAxQlB0V1ZYTGZGRUZKbHROZFJ4VlVtVmZydWlJRmhFS0tFNUFneDdxaXZiWFJYRDdyanpYVE9kMUVkbG9hbjBQd3RJZVB5RVdFRVU?oc=5",
+      "pub_date": 1797357763.0,
+      "article_url": "https://www.bbc.com/news/articles/cq1436k00yvlo",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg",
+      "description": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way."
+    },
+    {
+      "headline": "AI-Fueled Deals Drive Wall Street to Brink of $5 Trillion Year",
+      "source": "Bloomberg",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTZpdUt5Nmx5YXBnTG5KcE9Hb0xaUXYtcVU5YXRoZ2QzR0pwVzlZeVBTeDNoRjQwaktCSzlybWU0TDR6aFVZYUxCUVpnWEU4ZFB0LUMtZERyV1dkM0czM3NuY3N4VzNnY1FnTE1fZVY4RlVPUXItMUNueXBQUjQtZk0xMUtnQkgtYWpaTUVobnFDck1yV3JjWGw4NUxsb0YwMHd0TE5oTFQtY1o4OWhTN2dR?oc=5",
+      "pub_date": 1797397200.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-16/ai-fueled-deals-drive-wall-street-to-brink-of-5-trillion-year",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "AI is changing life on college campuses, adding to concerns about student mental health",
+      "source": "AP News",
+      "source_url": "https://apnews.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdlo4aHRVS0JwdGpYOFFJSUUxLTlPdTNuZDRpYWQwXzE4aWY1cnB5R2hOZ1VldGNrV0tOY3gzUnFrS3ZndS1uYXVBVUs4SDhoMHNEcXRReTZDTHNKQUVVT0JJdnYtNU1CeU1hODE1MXN2cXRGYzAydkI3Sk1EbkxrYXMyQnJRc2tvRU5KNg?oc=5",
+      "pub_date": 1797397260.0,
+      "article_url": "https://apnews.com/article/ai-college-mental-health-e0bc8b4f3849b02294d5303cf2d61b85",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Trump, Xi and Europeans differ over global AI rules",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
+      "pub_date": 1797390347.0,
+      "article_url": "https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM2ZqcGhsVUF2UEF0aGIyX3FNSlhmZFg3ODVwOEo2ekJrWFN6ZVZYNEc4ZzZsU0ttdmtRbU13eVNEN3hab1Zud2NmQUlqMTc0V1ZFUFNhMEhvaGxOSnZXNHlPb1ZEWDhkTDF3Unh3ZTVYQU1KLVhtTDJjMTRFTHFOVEVBQjEtRjBaeWZOczd4ZWVUaWhiU2c?oc=5",
+      "pub_date": 1797397560.0,
+      "article_url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+      "image": "https://i.guim.co.uk/img/media/b66fe537ddf2dc842bded63d8b2bb4d56bd89c04/397_0_3729_2984/master/3729.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4518504bffbb1552b4cc16e97fce9859",
+      "description": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing"
+    },
+    {
+      "headline": "The Nvidia Scandal and A.I. Are Disrupting Trump\u2019s D\u00e9tente With China",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQnpPUzZVMzRXWnRVUU9fdVdQazhkVVdRNmNFSm9zQm4wN3h4QXlMQ3g0SjNTVVk5M0lTQnlFTzJpUU5CaExxa1I0c0d2ZF9xNFFuR1ItV2NQOWVhNzF5X190SmhzS1g0bGJ5cXkyR25wdVFzU2tRdWlzQTNNcGQzYVllZVZWNkM5NnNBbFJ4cUNjUUlPRjFleDRkbWpKQ3c?oc=5",
+      "pub_date": 1797390574.0,
+      "article_url": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Evidence from scaling agents at Anthropic",
+      "source": "Anthropic",
+      "source_url": "https://www.anthropic.com",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5",
+      "pub_date": 1797321583.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "Oracle Sits on an AI Knife-Edge",
       "source": "WSJ",
       "source_url": "https://www.wsj.com",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5adUZVdTZ6MzNzMW94T21WSXYwR0dZZGtMb2FiUURvcVgzUGluZUdZb3BDbG9MUVFpUlgySkYxMGdpWFNrbm0zZWhUa3ZydHFmLWdncVk0MFQ5YnVnbUdQYmxtRXpuemROeGFudnpOZVRiVzJXZUJF?oc=5",
       "pub_date": 1797330600.0,
-      "article_url": "https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc",
+      "article_url": null,
       "image": null,
       "description": null
     },
     {
-      "headline": "Oracle's free cash flow sinks, as cloud sales rise",
-      "source": "Axios",
-      "source_url": "https://www.axios.com",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41VTJacmoxc0tHQzlaWU9BNkMzb2JnOFVha3VkYnpidVBtYm5JTHVDdkJXOS1POHlyUlVKdmppMVV5UkJ6VUhjSkNydWp1eFFYUmxnSU9vck1iQkw0V1VGWTQ4cw?oc=5",
-      "pub_date": 1797336994.0,
-      "article_url": "https://www.axios.com/2026/12/15/oracle-ai-cash-cloud",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Breakfast News: Why AI Giants Still Need Oracle",
-      "source": "The Motley Fool",
-      "source_url": "https://www.fool.com",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40REpjcGtlazhPWWdTR3lnQTNGRjhJaXR1bEJtN1dIR0sxVTRuS0I3Z0JENmE4c2pRN1R0MXlFMzdtSGZ0ZVRSMWgyVmlnOUloUTFnOHY3QUd1aWpqN3NLM196M1dWaUxYTmxJZ19FUWZnb0dETVdzOHpMS0w?oc=5",
-      "pub_date": 1797337802.0,
-      "article_url": "https://www.fool.com/investing/breakfast-news/2026/12/15/breakfast-news/",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Fmisc-assets%2Fbn121526.png&w=1200&op=resize",
-      "description": "Oracle benefits from AI demand, Cloudflare targets long-term AI agreements, and more\u2026"
-    },
-    {
-      "headline": "The need for AI guardrails brings some early consensus among world leaders at the G20 summit",
-      "source": "AP News",
-      "source_url": "https://apnews.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdkRueHVPVTBmTlBmWEV5cl8yWlVNLW8xUXdPc3o3NFRDQjd5OTBXcC15dTNQWTZIb3NiNmhKSmlCTlFOSWQ0R01rOFZPZEliYnl3Y1ZUdThLMkRrZVVqY01FTDU0UTRiRXRXZkVQVlNXbGdKOTNoYmc3c3dFRXNjWUdrSVJRQkE?oc=5",
-      "pub_date": 1797276300.0,
-      "article_url": "https://apnews.com/article/g20-ai-stubb-warning-16f0bec01ed72b81d1e79657cd195fb4",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Trump will press G20 leaders for more energy production and make a brighter pitch for AI",
-      "source": "AP News",
-      "source_url": "https://apnews.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4?oc=5",
-      "pub_date": 1797321720.0,
-      "article_url": "https://apnews.com/article/trump-g20-energy-production-ai-352bf4ae9f84a5f7ffdd1d71f727cd84",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Dangerous AI incident could be weeks away, warns PM",
-      "source": "BBC",
-      "source_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zLTJyNWJvNldCNi0ydy1yQkV1S2VweXBSZVFuQ2thN3hMVndNNjh1SDdCekhIcEpGS3FZOUhVMEtfRllmWFhhcmpoYV9oSEVwd3E2d2pYVFpGX0U?oc=5",
-      "pub_date": 1797331798.0,
-      "article_url": "https://www.bbc.com/news/articles/cm0ev0nq0e40o",
-      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/7177/live/f68a3b50-f85c-11f1-8532-635291c868b6.jpg",
-      "description": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami."
-    },
-    {
-      "headline": "UK\u2019s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUVYxREY2cU0zSTIwNVJEZ3lWdExxYkltalRwUC1Vb0NsTXMxLUNlQ3JHYU41Sm5fRXBnd1RBTUY4MklZcE5RQjIzbDdHeVduX2h3eGxBRm41RVlqNHhqaS1vU0JuMmlLamhTWDdiMnY4bUVKc2pndmMzdnN5M083bl9leHFfMEs4ZkUwSHY0dmJpVEE2cG9Ld3dCNVowaTlzaHhUSzZSaHRJMDhSdVE?oc=5",
-      "pub_date": 1797338518.0,
-      "article_url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/02/whatsapp-iphone-icon.jpg?resize=1200,800",
-      "description": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues"
-    },
-    {
-      "headline": "Global Crime Syndicates Are Hunting Down Millions in AI and Crypto Gear",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZmdqTUZNWTI5VVRoRmNLYk1WMmZnTFNObUE2ZXBvZkdva1pwZEVUSDQwUXVHZkhQc0xFbkMxb1JLcUZRVjJnaGhONm9CVUZDWGZlVkdPcFZXNkFVbDdEdUFwNHVtaEZ1N3I1RURPeDBLc2VMVnJKMEVlU3doN1h4WGM4Tnk3em10OFV4LTRsYlNMbXh5QTdZUzBNWnNURDhhZHB1TFBKc3IyMzNFSzRhNkxTU3dtVUMwZVM0?oc=5",
-      "pub_date": 1797337808.0,
-      "article_url": "https://www.bloomberg.com/news/features/2026-12-15/us-cargo-theft-surges-as-crime-rings-target-ai-chips-and-crypto-gear",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOempUNWtCQW10SFJaNFVqU0RNSElKOXB6NnhIdk5zWTBId2ZPbWxDOFR0RHZiXzZBbmR6T1NQQU4zS0t0UHlPbUpXR0gzWHJzYkJLQTd5cVhhRllYMGpVSWUyR2R1WkMwTllrcGx1R3h1Z2w4dlM2M21jVEpfT1JMNndNUm9XZm9ZeGx0S2NnTdIBlAFBVV95cUxPa19JZDFOOVZPN0EzWEZuSG1hMzMxTXdwMGRRdGhtTlBZODZMUzl3QTluLXFQMHFPMUUxbnB6UVJvb1dBeEJHeEdDM25nTU4yVVgwaFFyRlZ5Zkc2QlV3QUc2WnBYTHhtMVo5WkRWV0hfN3lfbndwTzM3Z0dUUW5XOWlEWERVTnYxSUJXZXpOcXlMT2pw?oc=5",
-      "pub_date": 1797332401.0,
-      "article_url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108568310-1796917939025-US-POLITICS-CONGRESS-CYBER-DAVIES-2308584787-Getty.jpg?v=1796938039&w=1920&h=1080",
-      "description": "The Trump administration\u2019s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology."
-    },
-    {
-      "headline": "Opinion | I Enrolled an A.I. Agent in College. It Just Graduated.",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTkIzRnBiWEYyVnBxWWVyTmpoUEtYNm5aSl92SFN2aHZxSmxuQ3RNbkhhdGhNV0dtQ2NVTnBOa0I3aFVxM1RfVS0zeVVqX1FkamM4SlhuUEdvX250cWRSblNSU21yTVMtMWFOQnJ0b0l6WkgwZFhIRTVIVGpabE5kSWNYZ0N0R1k?oc=5",
-      "pub_date": 1797242619.0,
-      "article_url": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html",
+      "headline": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes To Find Out",
+      "source": "Simons Foundation",
+      "source_url": "https://www.simonsfoundation.org",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQckhDa1NUMVU1R3NUSFpySE1JQU4yaWE2VmV4VjBaYjNXRE9jZGxxYlVVUDR6UzNTb1pEUTdBQkdHc09KNmREVnpNWGl0X19kU3JVSkM0WVpFSXRDY2ZNUkJjUGhUNWJWLWw2QmxvcUNacTRhSFBpQWxwNmU0MXBBUlRDRm11SFZIa0w1aWlYSVBDZ2QtOEZOSzFqaldDVmU4ZG1oWlZoUWkyR0hlQzhvb184bkNVVUE?oc=5",
+      "pub_date": 1797351384.0,
+      "article_url": null,
       "image": null,
       "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-15T12:55:41.649161+00:00"
+  "fetched_at": "2026-12-16T06:21:20.503518+00:00"
 }

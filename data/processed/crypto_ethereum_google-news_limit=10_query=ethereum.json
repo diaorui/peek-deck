@@ -5,44 +5,14 @@
   "search_query": "ethereum",
   "articles": [
     {
-      "headline": "Bitmine Immersion Technologies (BMNR) Ties Ethereum Push To Institutional Tokenization Tools",
+      "headline": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZzItMk03dk9NWjgyNVhIMk92V2VYbUxkb3lMNGRGVkRJakMwbThTMHFSYUZXNlF3WkE1bUxiRVpURnFMQlYtb2tOOXlzRko1M211V1l2bGgtb0h2T2lRV3U5V1lJVXEtYVdPR0VvNVlWR1UwWFkxOTlLZVVaaGJ3TDBhdEVCU1ctUGZ3OW9pOHpBbkVsMXFSWmFMcmhPV1gxaDVUclo1UDk?oc=5",
-      "pub_date": 1797332935.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitmine-immersion-technologies-bmnr-ties-110855333.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/92b869571ca5b7ab086f3ea98c1d96ba3f25cf704f8d08d3e44d25e323a8f1b6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Ff9563a7ba9d7550a7453b52641b98e31.jpg",
-      "description": "Bitmine Immersion Technologies (NYSE:BMNR) announced a partnership with OpenZeppelin to build open source tokenization tools on Ethereum. The collaboration will focus on institutional grade solutions for tokenized deposits and money market funds on the Ethereum network. Both firms aim to address security, compliance, and integration requirements that large financial institutions face when adopting blockchain based systems. Bitmine Immersion Technologies' move into open source tokenized..."
-    },
-    {
-      "headline": "Vitalik Buterin Argues All of Ethereum Should Eventually Move to 160-Bit Security",
-      "source": "Yahoo Tech",
-      "source_url": "https://tech.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb2w1VGVIVWptVE5VT0JnY1Q3RXZZZFkyR1ZseVlHa2xEUjB3bHhSeXBRd2lSNUd3LTBzUWRRbXh2UWM0R3Q1TXpOUU1ZT1RLYmhBdUgyZUNiMDV1V3BHUi1xZ05UN2ZDeWRjM1JOTmR1N2FpSUdXTEs1NTVBV3JFM2F5c3N0MEEtTDBWY01ZVlltWkxvdEgtUkRUNE01dw?oc=5",
-      "pub_date": 1797327921.0,
-      "article_url": "https://tech.yahoo.com/science/articles/vitalik-buterin-argues-ethereum-eventually-094521099.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/5acee4ff594656812c0324e61abef7dc141ea71af5397bd9230f754fd88796e9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Funchained_510%2F751d5738d20a9221d15df91103f709a1.png",
-      "description": "The Ethereum co-founder wants a signature parameter bump to set the bar for the whole protocol over the coming years."
-    },
-    {
-      "headline": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
-      "source": "Yahoo Tech",
-      "source_url": "https://tech.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORFBZT01sWEUtWW1RdGF4RER6aXcwU1E4T3lkV0NKUUxGTjNSSXB1WG1mcVlkN0F5MnNaRXpxNm10cW5wRHZVVE11cm1ZOGNTSzVRSXplVHBNOHZEOGFtTFVzQjBwVVllbHhjRkpNVC12c3RubDdHSUdYbDBxVDl2MnhqQ1FCQlZMLXZNQzl0QXBlNEM2MGtDZFQzSQ?oc=5",
-      "pub_date": 1797335446.0,
-      "article_url": "https://tech.yahoo.com/cybersecurity/articles/vitalik-buterin-says-ethereum-move-115046045.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/5b30af46c6a5b9d2121e66b30be8478bf5dd11e4446ce737daf0ab84241111ca/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdecrypt_157%2F6d98c268afa3aa12a6b8a3402f6bac2c.png",
-      "description": "Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade."
-    },
-    {
-      "headline": "Current price of Ethereum for Dec. 15, 2026",
-      "source": "Fortune",
-      "source_url": "https://fortune.com",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4TG5SbERFVVd0OVUzS3FvX3EzRUpUWDJHRkVrcjdFcjlWRTBPQVVEMzJMYUY3YVBqYm1fakoxdEpZZjRtVGN4MlktRE1la1VfY2s2Ukc4eEhEa3JKN2hWQjVZdlItR2ph?oc=5",
-      "pub_date": 1797336000.0,
-      "article_url": "https://fortune.com/article/price-of-ethereum-12-15-2026/",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-15.jpg?resize=1200,600",
-      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR2VIM3NSLVNnWmROREcxa2dxVzZKTUEwaFBLWGFZTnZ3RkZPaUNPN3Z4dWtTRTNfOVl0a0FaelEwZlBYWlBVbkUybzZRVzlpRlM4UkxzMHUzN1NiMzM4RW9QVlBzZjc2RkZMeWhya0pDLWFVeXVkQUJkRGpnQWsyWTRpTnJTNndONEFEMmVENVhyMXM0elVJ?oc=5",
+      "pub_date": 1797276964.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitmine-one-weekly-buy-away-193604128.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/0c2d2241b63c48fbd55a055ae7e22c384d2c07c31832d0263207ad428b921631/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdecrypt_157%2F26f266e3213a240ff5bd5eed30fafd7e.jpg",
+      "description": "The firm added 7,578 ETH to reach 4.99% of supply, leaving it within a week's buy of the 5% cap Tom Lee has vowed to stop at\u2014even as a falling ETH price shrinks the dollar value of its hoard."
     },
     {
       "headline": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
@@ -55,11 +25,51 @@
       "description": "Tom Lee's Bitmine has bought Ethereum every week for a year and a half. That streak is now almost out of room to run."
     },
     {
-      "headline": "Bitcoin, Ethereum, XRP, Dogecoin Plunge as Bearish Bets Increase: Analyst Spotlights Key Signal as Fear Peaks",
+      "headline": "Ethereum Price Forecast: BitMine buys 7.5K ETH as Glamsterdam nears Hoodi testnet",
+      "source": "FXStreet",
+      "source_url": "https://www.fxstreet.com",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPajNhLUVUd3hmTE5fbnZZWS1KV2ZxeW1iRFE0VXVpNVZwUE1KLWJWTGYteG81SWs4OGlHWnZWYnNibnJDN2pSOUtlN3I1am84MVVtR21GQUtuaHItaVdrRmpRaWR0ZEQ3NTNXd1pValNSZzZLX1VaQnhDSzZuRHV5d3hTZXBkanNGck1vNHlaUktiR2ZXcWRBOXBEVDNwcWp5WE1HN1pkekhGV1NKbF96RkROb2J0RHZYZkRKdWJTUFpxMmFTOFlwaDZWX18tenBydmlFajZR?oc=5",
+      "pub_date": 1797297695.0,
+      "article_url": "https://www.fxstreet.com/cryptocurrencies/news/ethereum-price-forecast-bitmine-buys-75k-eth-as-glamsterdam-nears-hoodi-testnet-202612150121",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Bitcoin, Ethereum, XRP, Dogecoin Slip as Wholesale Inflation Runs Hot: Analyst Says BTC Correction 'Could",
       "source": "Benzinga",
       "source_url": "https://www.benzinga.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTjV3UXN3NUhFaEliVEdrRHMydHRkMENsN1NfRV9GMDdwOUtKOVRrMm1BQUhVcnFpQnNqeGRMWjhObzZfNUtUZnFjMkVCRXNkT2N2ZEx1NDJoUElPZlVmd2V0ZmltWXRjOFNscEd3SWh5aUNhZzR3WXZmc2pMVkhGLWZ4SXlQc2pCaHhhbFhaanVNcjVjRS1RbXVNOHV6NTBNNUZoSWRSRmFIRDQ?oc=5",
-      "pub_date": 1797300037.0,
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0U5Qzh2ZUM5LVNYcXAwZXZDMXdLbVpVSUVwQk1BQVFjcTNnckJDYTFNRGpIbGVXRWxJX1hoZHNid3NDdmVzbEJ3OTM4T3B4UUtBTzlHV0hBNDc4Z3Qwb0RzSTJJLVZmZ3c2S19BazAweVNTWU9QeENkT1dzelF3cHJBTE85ZHVDSE1CY1R2a1EtYzNieDc0RVp5Q0tHd1dlRTk4eUNaUlB1VTg?oc=5",
+      "pub_date": 1797386927.0,
+      "article_url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64191457/bitcoin-ethereum-xrp-dogecoin-crypto-market-9",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+      "source": "Decrypt",
+      "source_url": "https://decrypt.co",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYkdCRTZBay1zVDFNS3VHOVdBUnQtazltQzI2QThRTUdnNi11RWNYZWF5aGZndEhudHA2RDNYVzhmS1dyNlVJajRDWEp1Y1V0V0c1V2lIbFZTRWk4WGRlM2RLYjBTbUlHRm1oTlFiVXpVQkNSejAtZ0FILVYtZTY5QWFaZ1Y4ZFVzSlYwc19zLTJHYkEyeXlzTk9pZkxwb2FKeWp1RUhXT2JyUQ?oc=5",
+      "pub_date": 1797335446.0,
+      "article_url": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Ethereum-Vitalik-Buterin-decrypt-style-decrypt-source-01-gID_7.png",
+      "description": "Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade."
+    },
+    {
+      "headline": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+      "source": "Unit 42",
+      "source_url": "https://unit42.paloaltonetworks.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0ySHdwbk9FeGRKaXRPd19uSDlDOFkxQTUyUkowQmRhRmVxaThpbUVzR1RjN3FWcVZvQ2gydVNyWTlYOXJYMWlPaEltc2RDWUZfZDg1dl8tVGYtaEgwTjRwSXN3OXlTV0NvMHp4ZEg2aEhRVGo3UTZnQkdIaw?oc=5",
+      "pub_date": 1797347276.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff",
+      "source": "The Block",
+      "source_url": "https://www.theblock.co",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVy1hWTMzb0EwX0RNc2lzNjFtMGxqM0hqd29mOW1JU01Ucjdwd0Jyckd3NVdBcDA4T1NlMzVtdmFYM2F2ODBZOGxMWWIyeWJpaUVxWjFuTW96NmYydmQwVTBfc21IbmtWbzFKSlhLdmlCSHdGNnZ3THRsMXJ3VkJIb1BVWTZaV2J5YmZZQUZOSUFsenMyQW1UdF9uQkttZlh1MmE5WVg0bHVNWkFrTlBGb0JOaEprUW5Jb25ib0FLc2NuUVhrRkZlS3F2OA?oc=5",
+      "pub_date": 1797336180.0,
       "article_url": null,
       "image": null,
       "description": null
@@ -70,41 +80,31 @@
       "source_url": "https://www.fool.com",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ05oYWVNV2otQWp3ZWtMQVl5cXdxSURNbGRJS19PVERpU081bEsxd1dwcEFzVzlXdkJ6VlpCSXd2NlVrRU9ISUctME4xamhjWS1vYkRMV3hhYkxGTHNCaVJTNWk3d0dFVlBMeXVsM0lYaUNmRzRnbmhINkxZck8tZmlOeE9WQVF1aG1qdHVJd09lVWVhdUlHdlp6N0VTWkppQjFxR3Q4ODBINDF5MHpoam5XZV9XM0x2RDdjMGl4NGU1elJYZUE?oc=5",
       "pub_date": 1797156301.0,
-      "article_url": "https://www.fool.com/investing/2026/12/13/prediction-3-cryptocurrencies-that-will-be-worth-more-than-ethereum-5-years-from-now/",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F0a9188d8383d3e053c1b2f23e74ba7647de56189-2827x1485.jpg&w=1200&op=resize",
-      "description": "These cryptocurrencies are growing faster than Ethereum and deserve a closer look from investors."
+      "article_url": null,
+      "image": null,
+      "description": null
     },
     {
-      "headline": "Ethereum Analysis: Can Buyers Defend the $1,078 Region ? for BITSTAMP:ETHUSD by CoinJar",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQjVtanZUZmw0TXAyX3p1R0p3ZllIWnVSMk42Qmp0b1F5M016OG5iQzZhWENoMDlNX3BGak1seUxqbEdSSTlUU2JkX3NkM0xQOGVmMVI2UU9OcEdEdTRwc0pUMFdCQWhId2NodVphSkNCbjg1cXdSaDRWdTVvaUFYY3BkelV4QlNIbWl5LWg5S2ZuVVJka2JldjRCQUhUMmp1QVR2NG9R?oc=5",
-      "pub_date": 1797086055.0,
-      "article_url": "https://www.tradingview.com/chart/ETHUSD/3rg7KNcs-Ethereum-Analysis-Can-Buyers-Defend-the-1-078-Region/",
-      "image": "https://s3.tradingview.com/3/3rg7KNcs_big.png",
-      "description": "Ethereum continues to experience bearish price action following its rejection from the resistance region at $2,687. Since this rejection, selling pressure has increased, with price losing the current Point of Control (POC), a volume-based level that previously acted as an area of acceptance.\n\nLosing the POC has weakened the short-term market structure and opened the possibility of a deeper corrective move towards the next higher-timeframe support at $1,078.\n\nThis region has confluence with the \u2026"
+      "headline": "Current price of Ethereum for December 15, 2026",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4TG5SbERFVVd0OVUzS3FvX3EzRUpUWDJHRkVrcjdFcjlWRTBPQVVEMzJMYUY3YVBqYm1fakoxdEpZZjRtVGN4MlktRE1la1VfY2s2Ukc4eEhEa3JKN2hWQjVZdlItR2ph?oc=5",
+      "pub_date": 1797350590.0,
+      "article_url": "https://fortune.com/article/price-of-ethereum-12-15-2026/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-15.jpg?resize=1200,600",
+      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
     },
     {
-      "headline": "Etherscan confirms server exploitation as Ethereum users await answers on data exposure",
-      "source": "CryptoSlate",
-      "source_url": "https://cryptoslate.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOTFfMHQ5VS1vQ2hhUXdseUF5OWFrVk8xN2JRSTIzN0M3YzY0bWo4RGlIS2dQOEsya2xFMWxaQ1N3RjQ3d1NaX0FVaTFNX3ZGR2trRjZPbVZacmo0QUZvOGxRNUxCN1lXUjZyUXFVTWQwSXNRNGlET2RCV1hNTnJDXzFRT0VaQkxMYXpKVHJBT3Ezc0prVEtkdU9UeENrRmt2cG1qSVdaRUl0dE01ZVEzUTZR?oc=5",
-      "pub_date": 1797295200.0,
-      "article_url": "https://cryptoslate.com/etherscan-confirms-server-exploitation-as-ethereum-users-await-answers-on-data-exposure/",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/etherscan-public-viewing-window.webp",
-      "description": "Etherscan is patching servers and rotating credentials after discovering exploits, with potential user exposure under review."
-    },
-    {
-      "headline": "ECB, BOE and BOJ interest-rate decisions, Ethereum's Glamsterdam test: Crypto Week Ahead",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcFRibWNOTzJpTVd4WnRHN2YtNk5IY3JLbGFtc2ZIaV9CNmNqaEFESkk5WW1zT2FiaUNoSUVkQXppSVJiYURzTXdfZWJEWGVEaC1fWXJPQVV5VmJ3Wjd2TzkzbG9EUXZlUHZJY0R5dS15ZEtObTBSOGlQVHd2OTdEZk44N0tKcE1FYVUyOGZXakY4bGZsalNpWHFwWmVraTNsZHVyVUR6bzVUWDlZTGM3T0oxTzFOTmNV?oc=5",
-      "pub_date": 1797243362.0,
-      "article_url": "https://www.coindesk.com/markets/2026/12/14/ethereum-s-glamsterdam-test-central-bank-rate-decisions-crypto-week-ahead",
+      "headline": "What $1,000 in Bitcoin, XRP or Ethereum 5 Years Ago Is Worth Today",
+      "source": "24/7 Wall St.",
+      "source_url": "https://247wallst.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeEUwMXFmdVFMekROSGJNRGdwbTcweGozU3R2UV9Ddm9CRDdDZThTeVpsaVQzTmVLTEJYd1l1Ump3d3FxZkc4dnY4QVJiQVdIZ0dkelhLdTZ6VkRkam5VTnhJa1pHRE9pdUw5c2JtQ2hVSm5sUmlacGlvMnVHVU1BcDJSeWxHRUJ6RUdxX2ZJZ1VEVkxwUWJqLVg2aU9PWU5XUUxIcElKR0pvLXNSTm5MQWl6bDF2ZWRCZ2RDRW1Hcw?oc=5",
+      "pub_date": 1797383460.0,
+      "article_url": null,
       "image": null,
       "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-15T12:55:33.493320+00:00"
+  "fetched_at": "2026-12-16T06:21:16.764099+00:00"
 }

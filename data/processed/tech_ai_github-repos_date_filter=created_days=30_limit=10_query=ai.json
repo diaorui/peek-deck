@@ -8,10 +8,10 @@
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/sculta",
       "preview_image": "https://opengraph.githubassets.com/98f3fa1c569455f899030bf727d7202d928cfe08eafa08377605c664903a09d6/wrong-nebula/sculta",
-      "stars": 27459,
-      "stars_display": "27.5k",
-      "forks": 2129,
-      "forks_display": "2.1k",
+      "stars": 28766,
+      "stars_display": "28.8k",
+      "forks": 2211,
+      "forks_display": "2.2k",
       "language": "Rust",
       "topics": [
         "3d",
@@ -30,9 +30,9 @@
       "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "url": "https://github.com/alesha-pro/llm.asm",
       "preview_image": "https://opengraph.githubassets.com/6acae72ec815118e404735729a0b77908c961cb3420b225fc243456ae2eeef06/alesha-pro/llm.asm",
-      "stars": 8435,
-      "stars_display": "8.4k",
-      "forks": 1259,
+      "stars": 8609,
+      "stars_display": "8.6k",
+      "forks": 1286,
       "forks_display": "1.3k",
       "language": "Assembly",
       "topics": [
@@ -42,29 +42,7 @@
         "gpu",
         "llm"
       ],
-      "updated_at": "2026-12-15T07:14:56Z"
-    },
-    {
-      "full_name": "nexu-io/opengame",
-      "name": "opengame",
-      "owner": "nexu-io",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/263625318?v=4",
-      "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-      "url": "https://github.com/nexu-io/opengame",
-      "preview_image": "https://repository-images.githubusercontent.com/1471624301/e913bd79-c296-47cb-a727-ff4124bedcf2",
-      "stars": 6961,
-      "stars_display": "7.0k",
-      "forks": 1041,
-      "forks_display": "1.0k",
-      "language": "TypeScript",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-game-generator",
-        "claude-code",
-        "codex"
-      ],
-      "updated_at": "2026-12-15T12:51:30Z"
+      "updated_at": "2026-12-16T04:33:26Z"
     },
     {
       "full_name": "51bodila/all-uncensored-ai",
@@ -74,10 +52,10 @@
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "preview_image": "https://opengraph.githubassets.com/08b7fe315e23a963fe158ce3589477052b4099fa598795de591850eb452051ac/51bodila/all-uncensored-ai",
-      "stars": 6858,
-      "stars_display": "6.9k",
-      "forks": 705,
-      "forks_display": "705",
+      "stars": 7036,
+      "stars_display": "7.0k",
+      "forks": 728,
+      "forks_display": "728",
       "language": "Python",
       "topics": [
         "abliterated",
@@ -89,26 +67,26 @@
       "updated_at": "2026-12-14T08:12:37Z"
     },
     {
-      "full_name": "pierridotite/mobile-agent-testers",
-      "name": "mobile-agent-testers",
-      "owner": "pierridotite",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/132000863?v=4",
-      "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
-      "url": "https://github.com/pierridotite/mobile-agent-testers",
-      "preview_image": "https://repository-images.githubusercontent.com/1460452633/e9e71cf3-4c59-4b76-bd47-c15c7010b355",
-      "stars": 4663,
-      "stars_display": "4.7k",
-      "forks": 557,
-      "forks_display": "557",
-      "language": "Python",
+      "full_name": "nexu-io/opengame",
+      "name": "opengame",
+      "owner": "nexu-io",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/263625318?v=4",
+      "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "url": "https://github.com/nexu-io/opengame",
+      "preview_image": "https://repository-images.githubusercontent.com/1471624301/e913bd79-c296-47cb-a727-ff4124bedcf2",
+      "stars": 7009,
+      "stars_display": "7.0k",
+      "forks": 1043,
+      "forks_display": "1.0k",
+      "language": "TypeScript",
       "topics": [
-        "accessibility-testing",
+        "agent-skills",
         "ai-agents",
-        "ai-testing",
-        "android",
-        "android-emulator"
+        "ai-game-generator",
+        "claude-code",
+        "codex"
       ],
-      "updated_at": "2026-12-14T09:26:31Z"
+      "updated_at": "2026-12-16T06:14:56Z"
     },
     {
       "full_name": "clipy-recorder/clipy",
@@ -118,9 +96,9 @@
       "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
       "url": "https://github.com/clipy-recorder/clipy",
       "preview_image": "https://repository-images.githubusercontent.com/1467736489/b2536cf0-7a75-4f91-aeee-2135c3d4cf90",
-      "stars": 3936,
-      "stars_display": "3.9k",
-      "forks": 4791,
+      "stars": 3983,
+      "stars_display": "4.0k",
+      "forks": 4790,
       "forks_display": "4.8k",
       "language": "Rust",
       "topics": [
@@ -140,7 +118,7 @@
       "description": "KuroCat \u2014 Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)",
       "url": "https://github.com/qianyiai/KuroCat",
       "preview_image": "https://repository-images.githubusercontent.com/1466700014/cfce7876-d466-4cce-b898-4ad0210a51eb",
-      "stars": 3412,
+      "stars": 3442,
       "stars_display": "3.4k",
       "forks": 435,
       "forks_display": "435",
@@ -162,8 +140,8 @@
       "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
       "url": "https://github.com/mrnote-ai/MRNote",
       "preview_image": "https://opengraph.githubassets.com/ed28d401eccdce646081856e98dfa2a7c22e1f1438c7a0f14c61d3f9b2b9aab5/mrnote-ai/MRNote",
-      "stars": 3081,
-      "stars_display": "3.1k",
+      "stars": 3191,
+      "stars_display": "3.2k",
       "forks": 253,
       "forks_display": "253",
       "language": "TypeScript",
@@ -184,13 +162,13 @@
       "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "url": "https://github.com/sai2fast/zword",
       "preview_image": "https://repository-images.githubusercontent.com/1486665636/975339f9-79a4-4542-9bd7-7bb284deba36",
-      "stars": 3040,
-      "stars_display": "3.0k",
-      "forks": 379,
-      "forks_display": "379",
+      "stars": 3108,
+      "stars_display": "3.1k",
+      "forks": 385,
+      "forks_display": "385",
       "language": "Rust",
       "topics": [],
-      "updated_at": "2026-12-14T16:10:13Z"
+      "updated_at": "2026-12-16T00:51:10Z"
     },
     {
       "full_name": "RitOnchain/awesome-free-ai-apis",
@@ -200,22 +178,44 @@
       "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "preview_image": "https://opengraph.githubassets.com/a4d2ee678cf55be8eac47b5307efc2449ef88ad29a05597d201c64460ec334f7/RitOnchain/awesome-free-ai-apis",
-      "stars": 2911,
-      "stars_display": "2.9k",
-      "forks": 351,
-      "forks_display": "351",
+      "stars": 3003,
+      "stars_display": "3.0k",
+      "forks": 358,
+      "forks_display": "358",
       "language": "Python",
       "topics": [
         "awesome-list",
         "free-llm-api"
       ],
       "updated_at": "2026-12-10T21:54:21Z"
+    },
+    {
+      "full_name": "sol1560/Captae",
+      "name": "Captae",
+      "owner": "sol1560",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/128750819?v=4",
+      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "url": "https://github.com/sol1560/Captae",
+      "preview_image": "https://opengraph.githubassets.com/516bcba70fa551c496854e54e5445921c978a1b6f00d87f6d139b2998769f33b/sol1560/Captae",
+      "stars": 2474,
+      "stars_display": "2.5k",
+      "forks": 297,
+      "forks_display": "297",
+      "language": "Rust",
+      "topics": [
+        "browser-extension",
+        "downloader",
+        "mcp",
+        "media-library",
+        "rust"
+      ],
+      "updated_at": "2026-12-03T00:24:39Z"
     }
   ],
   "query": "ai",
-  "search_query": "ai created:>2026-11-15",
+  "search_query": "ai created:>2026-11-16",
   "days": 30,
   "limit": 10,
-  "total_count": 775590,
-  "fetched_at": "2026-12-15T12:54:59.192644+00:00"
+  "total_count": 773248,
+  "fetched_at": "2026-12-16T06:20:46.509872+00:00"
 }

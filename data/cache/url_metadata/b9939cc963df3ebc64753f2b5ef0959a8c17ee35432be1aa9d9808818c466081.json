@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-16T06:20:54.230417+00:00",
+  "data": {
+    "url": "https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588",
+    "title": "Why Bitcoin needs to move off secp256k1 quickly",
+    "description": "As a cryptographer who has worked in and around Bitcoin for over a decade, I am seriously concerned about the recently discovered attack on elliptic curves. This post explains why. (In cryptography, an \u201cattack\u201d is any method for breaking a scheme, such as computing a private key from a public key, whether or not it is feasible to carry out. Discovering a new attack thus does not by itself mean that anyone can break keys today.)  TL;DR: Two AI labs appear to have found a real weakness in elliptic...",
+    "image": "https://delvingbitcoin.org/uploads/default/original/1X/863d31b22a9d4d4072777bffb9b9ded86a1638bc.svg",
+    "favicon": "https://delvingbitcoin.org/uploads/default/optimized/1X/863d31b22a9d4d4072777bffb9b9ded86a1638bc_2_180x180.svg",
+    "site_name": "Delving Bitcoin",
+    "author": null,
+    "keywords": null
+  }
+}
