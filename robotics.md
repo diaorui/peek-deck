@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-16T06:21:31.924665+00:00'
+updated: '2026-12-16T17:29:14.673339+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
+- news
 - videos
 - social
-- news
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 16, 2026 06:21 UTC):** Top headline: "Eric Trump’s Robotics Company Is in Deep Financial Trouble" (Futurism).
+**Summary (as of Dec 16, 2026 17:29 UTC):** Top headline: "Eric Trump’s Robotics Company Is in Deep Financial Trouble" (Futurism).
 
-**Last Updated:** December 16, 2026 at 06:21 UTC  
+**Last Updated:** December 16, 2026 at 17:29 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -116,7 +116,7 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 The Eric Trump-backed robotics startup Foundation is in deep financial straits, Forbes reports, as it scrambles to secure funding.
 
-Futurism • 9h ago
+Futurism • 20h ago
 
 ---
 
@@ -128,9 +128,23 @@ BBC • 2d ago
 
 ---
 
-**[Robots Fail All The Time. This Startup Just Raised $6 Million To Monetize That](https://www.forbes.com/sites/johnkoetsier/2026/12/15/robots-fail-all-the-time-this-startup-just-raised-6-million-to-monetize-that/)**
+**[Why robotics could have its moment in 2027](https://finance.yahoo.com/video/why-robotics-could-have-its-moment-in-2027-160109323.html)**
 
-Forbes • 6h ago
+"In the Loop" host Ejaaz Ahamadeen discusses how OpenAi's (OPAI.PVT) latest release Skydive, can take robotics to the next level,
+
+Yahoo Finance • 1h ago
+
+---
+
+**[Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT](https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot/)**
+
+The Robot Report • 1h ago
+
+---
+
+**[Boston Dynamics and Veho Partner to Bring Advanced Robotics to Parcel Delivery](https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/)**
+
+Boston Dynamics • 23h ago
 
 ---
 
@@ -138,15 +152,7 @@ Forbes • 6h ago
 
 Frontier models can tell a robot what to do, but carrying those instructions out must be learned on the robot’s body.
 
-MIT Technology Review • 21h ago
-
----
-
-**[How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors](https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots)**
-
-TARSBOT and Aptiv bring embodied AI robots to real production lines
-
-IEEE Spectrum • 21h ago
+MIT Technology Review • 1d ago
 
 ---
 
@@ -154,33 +160,27 @@ IEEE Spectrum • 21h ago
 
 Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra.
 
-TechCrunch • 13h ago
+TechCrunch • 1d ago
 
 ---
 
-**[Path Robotics plans $150M expansion in Columbus area, creating 750 jobs](https://www.bizjournals.com/columbus/news/2026/12/14/path-robotics-central-ohio-expansion-jobs.html)**
+**[Robots Fail All The Time. This Startup Just Raised $6 Million To Monetize That](https://www.forbes.com/sites/johnkoetsier/2026/12/15/robots-fail-all-the-time-this-startup-just-raised-6-million-to-monetize-that/)**
 
-The Business Journals • 1d ago
-
----
-
-**[Meet the robots helping FedEx deliver packages through the holidays](https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/)**
-
-The Robot Report • 1d ago
+Forbes • 17h ago
 
 ---
 
-**[T-Mobile US dishes up deal with Serve Robotics](https://www.mobileworldlive.com/t-mobile-us/t-mobile-us-dishes-up-deal-with-serve-robotics/)**
+**[IDF revamps border intelligence after October 7, expands drone and robotics capabilities](https://www.jpost.com/israel-news/defense-news/article-918386)**
 
-Mobile World Live • 1d ago
+One of the most significant changes highlighted by the officer was the development of dedicated intelligence-gathering capabilities for troops maneuvering deep inside enemy territory.
+
+The Jerusalem Post • 5h ago
 
 ---
 
-**[Agility Robotics (AGLT) Jumps Before Updates As Valuation Questions Still Linger](https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-jumps-updates-130949669.html)**
+**[How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors](https://news.google.com/rss/articles/CBMibEFVX3lxTE1aZk5BWGY4RlE3cEpLRU5sVEdQTlBaTDc2MUxWNDFneElIMm5zd0lBc0pOMDZSNFlPQkdFUDdXYmVPcVlhNzl4c3Y4UVExcElzSXlkc2xsZjJENHJ2dFFwRk5UdnpOQUNZcVhpaA?oc=5)**
 
-Agility Robotics (AGLT) is back in focus after its share price jumped 22% ahead of December 16 business updates and fresh attention on Digit’s role in a US Air Force inspection contract. The latest 1-day share price return of 14.07% and 30-day gain of 41.51% put Agility Robotics on a strong short-term upswing, although the 90-day share price return is still down 13.57%, hinting that momentum has only recently turned more positive. Scan the broader robotics opportunity set by reviewing the...
-
-Yahoo Finance • 1d ago
+IEEE Spectrum • 1d ago
 
 ---
 
@@ -188,13 +188,33 @@ Yahoo Finance • 1d ago
 
 ## YouTube Videos: "robotics"
 
+**[Elon Musk&#39;s New Optimus Robot FOOTAGE Is Shocking the Entire World!](https://www.youtube.com/watch?v=8MtHnJdsdQ0)**
+
+Tesla's new Optimus robot footage from the Battersea Power Station Christmas event in London has the entire world analyzing ...
+
+📺 Williamson
+
+👁️ 262K • 👍 3K • 💬 238 • ⏱️ 29:09 • 21h ago
+
+---
+
+**[Record-Breaking Robots: the Year in Humanoids](https://www.youtube.com/watch?v=rmq92Y_-9PE)**
+
+We review some of the top humanoid robot stories of 2026 to talk about where this technology has been and where it's likely to go.
+
+📺 CNET
+
+👁️ 28K • 👍 269 • 💬 16 • ⏱️ 3:57 • 3d ago
+
+---
+
 **[Marshawn Lynch Has Too Much Fun at Boston Dynamics Robotics Lab | ‘N Yo’ City](https://www.youtube.com/watch?v=LnYFcrR-L5g)**
 
 Marshawn heads to Boston to check out the robots at Boston Dynamics, one of the world's leading robotics companies, in the ...
 
 📺 Sports On Prime
 
-👁️ 154K • 👍 2K • 💬 119 • ⏱️ 15:04 • 5d ago
+👁️ 159K • 👍 2K • 💬 124 • ⏱️ 15:04 • 5d ago
 
 ---
 
@@ -204,17 +224,35 @@ Amazon and its founder Jeff Bezos have long had a keen interest in robotics. Bez
 
 📺 CNBC
 
-👁️ 293K • 👍 2K • 💬 555 • ⏱️ 3:58 • 2d ago
+👁️ 297K • 👍 2K • 💬 557 • ⏱️ 3:58 • 3d ago
 
 ---
 
-**[Elon Musk&#39;s New Optimus Robot FOOTAGE Is Shocking the Entire World!](https://www.youtube.com/watch?v=8MtHnJdsdQ0)**
+**[CHINA SHOCKS AMERICA: WORLDS FIRST HUMAN ROBOTS! 🇨🇳](https://www.youtube.com/watch?v=TnHO8o8CbL8)**
 
-Tesla's new Optimus robot footage from the Battersea Power Station Christmas event in London has the entire world analyzing ...
+sayginyalcin.de Thank you Engine AI for showing us your impressive robots! --- Disclaimer: The information provided in ...
 
-📺 Williamson
+📺 Saygin Yalcin
 
-👁️ 205K • 👍 3K • 💬 153 • ⏱️ 29:09 • 10h ago
+👁️ 84K • 👍 792 • 💬 55 • ⏱️ 14:22 • 2d ago
+
+---
+
+**[😱 6 Sisters Brought a 50-Foot Rusty Scrapyard Robot Back to Life! 🤖⚡ | Unbelievable Victory!](https://www.youtube.com/watch?v=ncqioZeM2pU)**
+
+A Big Robot Competition Was Coming to the City, Then Six Sisters Built a Fighter Robot from Scrap! Get ready for an exciting ...
+
+📺 Girls Magic Village
+
+👁️ 116K • 👍 248 • 💬 25 • ⏱️ 22:00 • 2d ago
+
+---
+
+**[SPEED Tries To KICK a ROBOT That Instantly Gets Back Up😭 #ishowspeed #shenzhen #robot #china](https://www.youtube.com/watch?v=DtZOCbbJick)**
+
+📺 Cup Of Trending 
+
+👁️ 7.1M • 👍 139K • 💬 5K • ⏱️ 0:49 • 6d ago
 
 ---
 
@@ -228,33 +266,13 @@ BRO CAN'T BELIEVE THIS ROBOT! During his China IRL Tour in Shenzhen, IShowSpeed 
 
 ---
 
-**[CHINA SHOCKS AMERICA: WORLDS FIRST HUMAN ROBOTS! 🇨🇳](https://www.youtube.com/watch?v=TnHO8o8CbL8)**
-
-sayginyalcin.de Thank you Engine AI for showing us your impressive robots! --- Disclaimer: The information provided in ...
-
-📺 Saygin Yalcin
-
-👁️ 76K • 👍 724 • 💬 52 • ⏱️ 14:22 • 1d ago
-
----
-
-**[Robot Kinematics | ENGINEERING MECHANICS | ONE SHOT | Pradeep Giri Sir](https://www.youtube.com/watch?v=8QVy_2-HOVY)**
-
-Robot Kinematics | ENGINEERING MECHANICS | ONE SHOT | Pradeep Giri Sir #robotkinematics #alluniversity ...
-
-📺 Pradeep Giri Academy
-
-👁️ 35K • 👍 869 • 💬 56 • ⏱️ 1:18:15 • 1d ago
-
----
-
 **[ISHOWSPEED Vs. CHINA&#39;S CRAZIEST ROBOTS!](https://www.youtube.com/watch?v=-pJOBab9prc)**
 
 ISHOWSPEED Vs. ROBOTS in China! JOIN SPEED GANG - https://youtube.com/@SpeedUniverse #ishowspeed #china #robots.
 
 📺 SpeedUniverse
 
-👁️ 988K • 👍 8K • 💬 372 • ⏱️ 39:19 • 5d ago
+👁️ 1.1M • 👍 9K • 💬 410 • ⏱️ 39:19 • 6d ago
 
 ---
 
@@ -262,25 +280,7 @@ ISHOWSPEED Vs. ROBOTS in China! JOIN SPEED GANG - https://youtube.com/@SpeedUniv
 
 📺 Prasadtechshorts
 
-👁️ 213K • 👍 7K • 💬 134 • ⏱️ 1:21 • 4d ago
-
----
-
-**[SPEED Tries To KICK a ROBOT That Instantly Gets Back Up😭 #ishowspeed #shenzhen #robot #china](https://www.youtube.com/watch?v=DtZOCbbJick)**
-
-📺 Cup Of Trending 
-
-👁️ 7.1M • 👍 137K • 💬 5K • ⏱️ 0:49 • 5d ago
-
----
-
-**[China unveils world’s first transformable flying humanoid robot](https://www.youtube.com/watch?v=YChTtcXJJXw)**
-
-The world's first transformable flying humanoid robot has been unveiled at the 2026 XAIR AI and Robotics Industry Conference in ...
-
-📺 TRT World
-
-👁️ 52K • 👍 1K • 💬 134 • ⏱️ 0:45 • 3d ago
+👁️ 215K • 👍 7K • 💬 136 • ⏱️ 1:21 • 5d ago
 
 ---
 
