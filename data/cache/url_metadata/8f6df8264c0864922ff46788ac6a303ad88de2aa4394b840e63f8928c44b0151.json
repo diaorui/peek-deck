@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-16T17:28:39.306555+00:00",
+  "data": {
+    "url": "https://goldfish.getalby.com/",
+    "title": "Goldfish: less to trust",
+    "description": "A ~$20 bitcoin signer, built from off-the-shelf parts. It reads your backup with its camera, signs through QR codes, and forgets everything when you unplug it.",
+    "image": "https://goldfish.getalby.com/img/social/landing.png",
+    "favicon": "https://goldfish.getalby.com/apple-touch-icon.png",
+    "site_name": "Goldfish",
+    "author": null,
+    "keywords": null
+  }
+}

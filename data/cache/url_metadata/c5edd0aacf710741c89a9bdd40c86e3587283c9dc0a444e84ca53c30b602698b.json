@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-16T17:29:07.872067+00:00",
+  "data": {
+    "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+    "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+    "description": "Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory.",
+    "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/07_Malware_Category_1920x900-5.jpg",
+    "favicon": "https://unit42.paloaltonetworks.com/wp-content/uploads/2024/06/icon-Unit42-180x180-1.png",
+    "site_name": "Unit 42",
+    "author": "Lotan Sery",
+    "keywords": null
+  }
+}

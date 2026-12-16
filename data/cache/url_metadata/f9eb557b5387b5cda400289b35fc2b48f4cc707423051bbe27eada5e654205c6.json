@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-16T17:28:36.023346+00:00",
+  "data": {
+    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+    "title": "Are Radiologists Out of a Job? I Tested 8 AI Models to Find Out \u2014 RadAIBench",
+    "description": "Frontier AI catches 90% of limb fractures on X-ray, yet on 70 full Chest and Abdominal CTs even the strongest model wrote only 13 reports without a major clinical error.",
+    "image": "https://radaibench.org/og-card.png",
+    "favicon": "https://radaibench.org/favicon.svg",
+    "site_name": null,
+    "author": null,
+    "keywords": null
+  }
+}
