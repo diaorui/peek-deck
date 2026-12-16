@@ -3,24 +3,24 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-15T12:55:44.846881+00:00'
+updated: '2026-12-16T06:21:31.921849+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
 - videos
-- news
 - cryptocurrency
 - social
+- news
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Dec 15, 2026 12:55 UTC):** Ethereum price is $1,401.69. Price change: -3.3% (24h), -7.0% (7d), -22.9% (30d), -42.6% (90d), -52.6% (1y). Market cap is $171.47B (rank #3). All-time high is $4,946.05 (-71.6% from current price). Top headline: "Bitmine Immersion Technologies (BMNR) Ties Ethereum Push To Institutional Tokenization Tools" (Yahoo Finance).
+**Summary (as of Dec 16, 2026 06:21 UTC):** Ethereum price is $1,415.80. Price change: +2.8% (24h), -3.1% (7d), -23.1% (30d), -46.3% (90d), -50.5% (1y). Market cap is $171.42B (rank #3). All-time high is $4,946.05 (-71.7% from current price). Top headline: "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak" (Yahoo Finance).
 
-**Last Updated:** December 15, 2026 at 12:55 UTC  
+**Last Updated:** December 16, 2026 at 06:21 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -38,33 +38,33 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Price
 
-### $1,401.69
+### $1,415.80
 
 ---
 
 ## Ethereum Chart
 
-**24h:** -3.3%  
-**7d:** -7.0%  
-**30d:** -22.9%  
-**90d:** -42.6%  
-**1y:** -52.6%  
+**24h:** +2.8%  
+**7d:** -3.1%  
+**30d:** -23.1%  
+**90d:** -46.3%  
+**1y:** -50.5%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $171.47B
+**Market Cap:** $171.42B
 Rank #3
 
-**Circulating Supply:** 122,305,508 ETH
+**Circulating Supply:** 122,308,451 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--71.6%
+-71.7%
 
 **All-Time Low:** $0.43
-+323758.7%
++323599.3%
 
 ---
 
@@ -74,7 +74,7 @@ No max supply
 
 Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP Bookmarking this link will always bring you to the current daily: https://old.reddit.com/r/ethereum/about/sticky/?num=2 Please use this thread to discuss Ethereum topics, news, events, and even price! Price discussion posted elsewhere in the subreddit will continue to be removed. As always, be constructive. - Subreddit Rules Want to stake? Learn more at r/ethstaker Community Links Ethereum Jobs, Twitter EVMavericks YouTube, Discord, Doots Podcast Calendar: https://dailydoots.com/events/
 
-29d ago
+1mo ago
 
 ---
 
@@ -82,7 +82,7 @@ Welcome to the Daily General Discussion on r/ethereum https://imgur.com/3y7vezP 
 
 Does anybody know of any good decentralized email services?
 
-28d ago
+29d ago
 
 ---
 
@@ -154,35 +154,11 @@ Why Ethereum should become post-quantum and post-AI in 2027, and what that means
 
 ## Google News: "ethereum"
 
-**[Bitmine Immersion Technologies (BMNR) Ties Ethereum Push To Institutional Tokenization Tools](https://finance.yahoo.com/markets/crypto/articles/bitmine-immersion-technologies-bmnr-ties-110855333.html)**
+**[Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak](https://finance.yahoo.com/markets/crypto/articles/bitmine-one-weekly-buy-away-193604128.html)**
 
-Bitmine Immersion Technologies (NYSE:BMNR) announced a partnership with OpenZeppelin to build open source tokenization tools on Ethereum. The collaboration will focus on institutional grade solutions for tokenized deposits and money market funds on the Ethereum network. Both firms aim to address security, compliance, and integration requirements that large financial institutions face when adopting blockchain based systems. Bitmine Immersion Technologies' move into open source tokenized...
+The firm added 7,578 ETH to reach 4.99% of supply, leaving it within a week's buy of the 5% cap Tom Lee has vowed to stop at—even as a falling ETH price shrinks the dollar value of its hoard.
 
-Yahoo Finance • 1h ago
-
----
-
-**[Vitalik Buterin Argues All of Ethereum Should Eventually Move to 160-Bit Security](https://tech.yahoo.com/science/articles/vitalik-buterin-argues-ethereum-eventually-094521099.html)**
-
-The Ethereum co-founder wants a signature parameter bump to set the bar for the whole protocol over the coming years.
-
-Yahoo Tech • 3h ago
-
----
-
-**[Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms](https://tech.yahoo.com/cybersecurity/articles/vitalik-buterin-says-ethereum-move-115046045.html)**
-
-Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade.
-
-Yahoo Tech • 1h ago
-
----
-
-**[Current price of Ethereum for Dec. 15, 2026](https://fortune.com/article/price-of-ethereum-12-15-2026/)**
-
-Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
-
-Fortune • 55m ago
+Yahoo Finance • 1d ago
 
 ---
 
@@ -190,47 +166,59 @@ Fortune • 55m ago
 
 Tom Lee's Bitmine has bought Ethereum every week for a year and a half. That streak is now almost out of room to run.
 
-Decrypt • 17h ago
+Decrypt • 1d ago
 
 ---
 
-**[Bitcoin, Ethereum, XRP, Dogecoin Plunge as Bearish Bets Increase: Analyst Spotlights Key Signal as Fear Peaks](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTjV3UXN3NUhFaEliVEdrRHMydHRkMENsN1NfRV9GMDdwOUtKOVRrMm1BQUhVcnFpQnNqeGRMWjhObzZfNUtUZnFjMkVCRXNkT2N2ZEx1NDJoUElPZlVmd2V0ZmltWXRjOFNscEd3SWh5aUNhZzR3WXZmc2pMVkhGLWZ4SXlQc2pCaHhhbFhaanVNcjVjRS1RbXVNOHV6NTBNNUZoSWRSRmFIRDQ?oc=5)**
+**[Ethereum Price Forecast: BitMine buys 7.5K ETH as Glamsterdam nears Hoodi testnet](https://www.fxstreet.com/cryptocurrencies/news/ethereum-price-forecast-bitmine-buys-75k-eth-as-glamsterdam-nears-hoodi-testnet-202612150121)**
 
-Benzinga • 10h ago
+FXStreet • 1d ago
 
 ---
 
-**[Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now](https://www.fool.com/investing/2026/12/13/prediction-3-cryptocurrencies-that-will-be-worth-more-than-ethereum-5-years-from-now/)**
+**[Bitcoin, Ethereum, XRP, Dogecoin Slip as Wholesale Inflation Runs Hot: Analyst Says BTC Correction 'Could](https://www.benzinga.com/crypto/cryptocurrency/26/12/64191457/bitcoin-ethereum-xrp-dogecoin-crypto-market-9)**
 
-These cryptocurrencies are growing faster than Ethereum and deserve a closer look from investors.
+Benzinga • 4h ago
+
+---
+
+**[Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms](https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms)**
+
+Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade.
+
+Decrypt • 18h ago
+
+---
+
+**[Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2](https://news.google.com/rss/articles/CBMie0FVX3lxTE0ySHdwbk9FeGRKaXRPd19uSDlDOFkxQTUyUkowQmRhRmVxaThpbUVzR1RjN3FWcVZvQ2gydVNyWTlYOXJYMWlPaEltc2RDWUZfZDg1dl8tVGYtaEgwTjRwSXN3OXlTV0NvMHp4ZEg2aEhRVGo3UTZnQkdIaw?oc=5)**
+
+Unit 42 • 15h ago
+
+---
+
+**[Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff](https://news.google.com/rss/articles/CBMiywFBVV95cUxQVy1hWTMzb0EwX0RNc2lzNjFtMGxqM0hqd29mOW1JU01Ucjdwd0Jyckd3NVdBcDA4T1NlMzVtdmFYM2F2ODBZOGxMWWIyeWJpaUVxWjFuTW96NmYydmQwVTBfc21IbmtWbzFKSlhLdmlCSHdGNnZ3THRsMXJ3VkJIb1BVWTZaV2J5YmZZQUZOSUFsenMyQW1UdF9uQkttZlh1MmE5WVg0bHVNWkFrTlBGb0JOaEprUW5Jb25ib0FLc2NuUVhrRkZlS3F2OA?oc=5)**
+
+The Block • 18h ago
+
+---
+
+**[Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now](https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ05oYWVNV2otQWp3ZWtMQVl5cXdxSURNbGRJS19PVERpU081bEsxd1dwcEFzVzlXdkJ6VlpCSXd2NlVrRU9ISUctME4xamhjWS1vYkRMV3hhYkxGTHNCaVJTNWk3d0dFVlBMeXVsM0lYaUNmRzRnbmhINkxZck8tZmlOeE9WQVF1aG1qdHVJd09lVWVhdUlHdlp6N0VTWkppQjFxR3Q4ODBINDF5MHpoam5XZV9XM0x2RDdjMGl4NGU1elJYZUE?oc=5)**
 
 The Motley Fool • 2d ago
 
 ---
 
-**[Ethereum Analysis: Can Buyers Defend the $1,078 Region ? for BITSTAMP:ETHUSD by CoinJar](https://www.tradingview.com/chart/ETHUSD/3rg7KNcs-Ethereum-Analysis-Can-Buyers-Defend-the-1-078-Region/)**
+**[Current price of Ethereum for December 15, 2026](https://fortune.com/article/price-of-ethereum-12-15-2026/)**
 
-Ethereum continues to experience bearish price action following its rejection from the resistance region at $2,687. Since this rejection, selling pressure has increased, with price losing the current Point of Control (POC), a volume-based level that previously acted as an area of acceptance.
+Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
 
-Losing the POC has weakened the short-term market structure and opened the possibility of a deeper corrective move towards the next higher-timeframe support at $1,078.
-
-This region has confluence with the …
-
-TradingView • 2d ago
+Fortune • 14h ago
 
 ---
 
-**[Etherscan confirms server exploitation as Ethereum users await answers on data exposure](https://cryptoslate.com/etherscan-confirms-server-exploitation-as-ethereum-users-await-answers-on-data-exposure/)**
+**[What $1,000 in Bitcoin, XRP or Ethereum 5 Years Ago Is Worth Today](https://news.google.com/rss/articles/CBMivwFBVV95cUxNeEUwMXFmdVFMekROSGJNRGdwbTcweGozU3R2UV9Ddm9CRDdDZThTeVpsaVQzTmVLTEJYd1l1Ump3d3FxZkc4dnY4QVJiQVdIZ0dkelhLdTZ6VkRkam5VTnhJa1pHRE9pdUw5c2JtQ2hVSm5sUmlacGlvMnVHVU1BcDJSeWxHRUJ6RUdxX2ZJZ1VEVkxwUWJqLVg2aU9PWU5XUUxIcElKR0pvLXNSTm5MQWl6bDF2ZWRCZ2RDRW1Hcw?oc=5)**
 
-Etherscan is patching servers and rotating credentials after discovering exploits, with potential user exposure under review.
-
-CryptoSlate • 12h ago
-
----
-
-**[ECB, BOE and BOJ interest-rate decisions, Ethereum's Glamsterdam test: Crypto Week Ahead](https://www.coindesk.com/markets/2026/12/14/ethereum-s-glamsterdam-test-central-bank-rate-decisions-crypto-week-ahead)**
-
-CoinDesk • 1d ago
+24/7 Wall St. • 5h ago
 
 ---
 
@@ -244,17 +232,47 @@ My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe 
 
 📺 Crypto Nutshell
 
-👁️ 4K • 👍 92 • 💬 8 • ⏱️ 23:54 • 8h ago
+👁️ 10K • 👍 173 • 💬 14 • ⏱️ 23:54 • 1d ago
 
 ---
 
-**[Everyone Gave Up on Ethereum - Why Is BlackRock Buying RIGHT NOW?](https://www.youtube.com/watch?v=V4FMy-vkK3o)**
+**[MICROSOFT JUST DROPPED A NUKE ON BTC, ETH &amp; XRP HOLDERS!!!!](https://www.youtube.com/watch?v=Gn7QpYYiTCg)**
 
-Everyone on social media is acting like Ethereum is dying after a brutal 70% drop, yet money quietly flowed into BlackRock's spot ...
+iTrustCapital | Open a Crypto IRA with iTrustCapital to buy XRP, XLM, gold and silver in a tax-advantaged retirement account.
 
-📺 No Bs Crypto
+📺 Crypto Sensei
 
-👁️ 14K • 👍 390 • 💬 21 • ⏱️ 15:38 • 19h ago
+👁️ 16K • 👍 575 • 💬 74 • ⏱️ 19:33 • 2d ago
+
+---
+
+**[Live Crypto &amp; Gold Psychological Trading 15 Dec ||  #bitcoin #ethereum #cryptotrading #gold](https://www.youtube.com/watch?v=0EIjkjg66Zo)**
+
+TRADE IN CRYPTO AND GOLD SAFELY Online Trade war :-https://forms.gle/GsSchivuYX3heByh6 ...
+
+📺 Vibe With Sahil
+
+👁️ 7K • 👍 226 • 💬 4 • ⏱️ 46:03 • 13h ago
+
+---
+
+**[Bitcoin &amp; Ethereum Price Analysis Today | Market Trend &amp; Next Move | BTC &amp; ETH Price Prediction 2026](https://www.youtube.com/watch?v=LgTxzK4Uovc)**
+
+Bitcoin & Ethereum Price Analysis Today | Market Trend & Next Move | BTC & ETH Price Prediction 2026 Premium on Telegram ...
+
+📺 Crypto Gyan
+
+👁️ 2K • 👍 67 • ⏱️ 7:01 • 1d ago
+
+---
+
+**[&quot;Nobody Will Believe my LATEST PREDICTION for Bitcoin &amp; Ethereum&quot; - Raoul Pal Bitcoin Interview](https://www.youtube.com/watch?v=gFFlXtL8clc)**
+
+"Nobody Will Believe my LATEST PREDICTION for Bitcoin & Ethereum" - Raoul Pal Bitcoin Interview Raoul Pal was co-manager ...
+
+📺 EVERYDAY FINANCE
+
+👁️ 2K • 👍 22 • 💬 4 • ⏱️ 16:10 • 14h ago
 
 ---
 
@@ -264,7 +282,17 @@ I'VE NEVER BEEN MORE BULLISH! ETHEREUM CREATOR IS AT WAR WITH AI! iTrustCapital 
 
 📺 CryptoWendyO
 
-👁️ 9K • 👍 364 • 💬 29 • ⏱️ 19:49 • 1d ago
+👁️ 10K • 👍 368 • 💬 37 • ⏱️ 19:49 • 2d ago
+
+---
+
+**[WOW BITCOIN IS GETTING DESTROYED! WHILE BLACKROCK PREPARES FOR QUANTUM WITH ETHEREUM?!](https://www.youtube.com/watch?v=d5NxFq1E0NI)**
+
+WOW BITCOIN IS GETTING DESTROYED! WHILE BLACKROCK IS PREPARING FOR QUANTUM WITH ETHEREUM?! Bitbase ...
+
+📺 CryptoWendyO
+
+👁️ 11K • 👍 305 • 💬 25 • ⏱️ 42:00 • 9h ago
 
 ---
 
@@ -274,67 +302,27 @@ In 2015, Vitalik Buterin cofounded Ethereum, one of the world's largest cryptocu
 
 📺 TED
 
-👁️ 96K • 👍 487 • 💬 63 • ⏱️ 14:45 • 1d ago
+👁️ 111K • 👍 605 • 💬 73 • ⏱️ 14:45 • 2d ago
 
 ---
 
-**[Ethereum won&#39;t become the standard blockchain](https://www.youtube.com/watch?v=7-063tckj0k)**
+**[BITCOIN DUMP REPEATING: PRICE TARGET REVEALED (Urgent)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=ONKqbUzdi44)**
 
-Even though we've been talking about blockchain for 12 years in financial services, no one has adopted it yet. There's talk of it ...
-
-📺 Kevin O'Leary
-
-👁️ 24K • 👍 372 • 💬 78 • ⏱️ 0:59 • 1d ago
-
----
-
-**[BITCOIN DUMP: EXACT PRICE TARGET CONFIRMED (Warning)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=fmSFW9VnH3A)**
-
-BITCOIN DUMP: EXACT PRICE TARGET CONFIRMED (Warning)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+BITCOIN DUMP REPEATING: PRICE TARGET REVEALED (Urgent)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
 
 📺 Crypto World
 
-👁️ 15K • 👍 342 • 💬 40 • ⏱️ 16:54 • 10h ago
+👁️ 7K • 👍 254 • 💬 78 • ⏱️ 19:39 • 6h ago
 
 ---
 
-**[An Urgent Message to Bitcoin &amp; ETH Investors :Cathie Wood &amp; Michael Saylor](https://www.youtube.com/watch?v=9c6WM7mJWQ4)**
+**[Crypto Gold Live Trading 🔴 Bitcoin, Ethereum &amp; XAUUSD | 15 DEC | #goldtrading #cryptotrading](https://www.youtube.com/watch?v=tLIXmrlsj0M)**
 
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
+NEW YOUTUBE CHANNEL LINK https://www.youtube.com/@tradewithpawanlive Live Crypto and Gold Analysis | Trade like ...
 
-📺 Crypto Nutshell
+📺 Wealth By Trading
 
-👁️ 11K • 👍 193 • 💬 1 • ⏱️ 24:27 • 1d ago
-
----
-
-**[Bear Flags Across Crypto: Key Support Levels on Bitcoin, Ethereum, and XRP](https://www.youtube.com/watch?v=hWzguf9ZtKc)**
-
-Verified Investing's Lawton Ho breaks down the bear flags forming across crypto, with key support levels on Bitcoin, Ethereum, ...
-
-📺 Verified Investing
-
-👁️ 7K • 👍 143 • 💬 9 • ⏱️ 9:17 • 13h ago
-
----
-
-**[&quot;FINAL WARNING! I WON&#39;T Say This Again!&quot; - Tom Lee 2026 Bitcoin Prediction](https://www.youtube.com/watch?v=_45BiXFaRpk)**
-
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
-
-📺 Crypto Nutshell
-
-👁️ 10K • 👍 125 • 💬 21 • ⏱️ 23:43 • 2d ago
-
----
-
-**[Bitcoin &amp; Ethereum. Ziel FAST erreicht, langsam aus den Shorts skalieren und in Longs wechseln!!??](https://www.youtube.com/watch?v=WhKkR7LTbGU)**
-
-DIE BESTE EXCHANGE AUF DEM KRYPTOMARKT!! OKX!! Bei mir bekommt ihr 400€ +8% Bonus auf eure Einzahlung + ...
-
-📺 Krypto Trading & Investing
-
-👁️ 5K • 👍 578 • 💬 122 • ⏱️ 15:05 • 10h ago
+👁️ 11K • 👍 244 • ⏱️ 2:19:32 • 10h ago
 
 ---
 
