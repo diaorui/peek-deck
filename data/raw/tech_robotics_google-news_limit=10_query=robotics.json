@@ -5,82 +5,32 @@
   "search_query": "robotics",
   "articles": [
     {
-      "headline": "The Robot Wars fans building a new generation of competitors",
+      "headline": "Eric Trump\u2019s Robotics Company Is in Deep Financial Trouble",
+      "source": "Futurism",
+      "source_url": "https://futurism.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUzBmck5ZV1dqTGFlSDAzV3ZlNHZmTTZWZ2ZmWE9tS1pTSTJQbjV3bGxpemFvaXdKN21UNTRhOUNfeFV5VVNSNWJ3dWNmZjBTWFlHd0xrX2xNZ3dwZ1gyVXVrSkZMNHZleVN0VXdhamVHNmRYbnZ6d0FQVHZJRU10Q0ltOVhlZlJQVnNkQkZVLWUwR1FoZmc?oc=5",
+      "pub_date": 1797368374.0,
+      "article_url": "https://futurism.com/robots-and-machines/eric-trump-robotics-company-deep-financial-trouble",
+      "image": "https://futurism.com/wp-content/uploads/2026/12/eric-trump-robotics-company-deep-financial-trouble.jpg?w=1200",
+      "description": "The Eric Trump-backed robotics startup Foundation is in deep financial straits, Forbes reports, as it scrambles to secure funding."
+    },
+    {
+      "headline": "Food delivery robots rolled out in city",
       "source": "BBC",
       "source_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yeGNfOXpnb2dLWFlmVDZ4MDB1cmsycmpCRGlSQ3VpQXFXVGZaVHkxWTZST0paeVpYY0tiTldaN1ZHcGpUeWxXS0ZOekZoOU5jZ2hTX0txZzM?oc=5",
-      "pub_date": 1797147937.0,
-      "article_url": "https://www.bbc.com/news/videos/cmd61e6x8n7do",
-      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/263b/live/12faeb60-f57c-11f1-9aeb-93c1e64a38f2.jpg",
-      "description": "Combat Robotics NI brings together beginners and experienced competitors"
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RSklPYWVqZlRCZ0JETGY0Y1pzdUN3VW5lTk5XVk1KRS1zX0R5VmY0OS1CVkVWTWxSSy0zYmRIYzJVbWZqUmhOb2dlQ25GR1ZqclBFalJEU2d5WEU?oc=5",
+      "pub_date": 1797228731.0,
+      "article_url": "https://www.bbc.com/news/articles/c6x2wdw70pjyo",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/4789/live/1b5a6110-f576-11f1-bfbb-f7af3aca34ba.jpg",
+      "description": "New self-driving robots start delivering food in Nottingham, but a sight loss charity voices concerns."
     },
     {
-      "headline": "Startup Investors Focused on Robotics, AI Agents for 2027",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeVlGOEpwdWhjWkJhVXgzT0dtWjlhOXhndXNmczRtekFnblZYdG5MRGZySXdvWHlMUU8xREtZT3hfc1FHVERUSkFuYmlLM05wbzZraDNGSzFfUUI0OFlWNk80WjNFV1N5LXQ4WXZ4SFZGbFpYRmQ3cWtxeVBFV0w5MG9LTVFMUXdoWjdYT2lEb3lHTGh4bXlMbTVIWndNQVJHWi1iX2hHMmVTNDVpRnl2cVpSdXlqdnctWnozQg?oc=5",
-      "pub_date": 1797336121.0,
-      "article_url": "https://www.bloomberg.com/news/newsletters/2026-12-15/startup-investors-target-robotics-ai-agents-for-next-breakout-hits",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Agility Robotics (AGLT) Jumps Before Updates As Valuation Questions Still Linger",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcEdVRlVsdXBIUW50YWx0YW1sQTJvMWJvQWNMS0tYZ1JPb2ZScnJiVEVOeWN2b1FWV09fd1JiYXlRVkxNNVJaejRiWnZDZUIxZGZmVlJ6RzhUcFFmNDI4dU1NVkF4ZWN3U2dOUGVuNXUwVW4ybVFDQXJZdzR4SHRyWHpTYktMRW9pOTQ3X3pJQ1BxRGlNQndHMFA1UDZqQzFVc3c?oc=5",
-      "pub_date": 1797253789.0,
-      "article_url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-jumps-updates-130949669.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/63716565ebb160136948d580006923133638709010c1ad8a23ec99841e72d121/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Ff3fe598c37375f317d411f77b6895621.jpg",
-      "description": "Agility Robotics (AGLT) is back in focus after its share price jumped 22% ahead of December 16 business updates and fresh attention on Digit\u2019s role in a US Air Force inspection contract. The latest 1-day share price return of 14.07% and 30-day gain of 41.51% put Agility Robotics on a strong short-term upswing, although the 90-day share price return is still down 13.57%, hinting that momentum has only recently turned more positive. Scan the broader robotics opportunity set by reviewing the..."
-    },
-    {
-      "headline": "T-Mobile US dishes up deal with Serve Robotics",
-      "source": "Mobile World Live",
-      "source_url": "https://www.mobileworldlive.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWE9BYVdTWlB1QXF4TjB5dW1CdHZQTTdWZVd6UEZMUzhLNFNybkVuZDFadlpidWpGZlhUbnZqNUg0alJqck9ZZngxRGdqVFp3U2NDWE1HcGdGZnFqTDRHNWxxMVNuaXZLTElWX1ZVYVFQMzJ2SUtUbEpzcldBbW0xNlZvZDBkbzZ0Y0VGSDh1eE9iMzJTa2c?oc=5",
-      "pub_date": 1797242615.0,
-      "article_url": "https://www.mobileworldlive.com/t-mobile-us/t-mobile-us-dishes-up-deal-with-serve-robotics/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Ohio robotics company plans 750 jobs as demand for manufacturing AI grows",
-      "source": "WSYX",
-      "source_url": "https://abc6onyourside.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM1dDTE9BeDFrSl8yNm4xelJ2Mjg3ZVhLdnFFRXdmY3JwZnl6RXM4OXM2T1BueGVFWHZ3YVlMaW81V0Z6T3NlbTlEam9JOGVLaEdmZlNkYlp3NVdnZDZFQUNtOGt3dUVITGxLZmhHUU1CM214ZElPLVk3eEN0TVpuY0VWY1hJSVNOOFBCd2Y0a3ltM1ZuZldQeXR2R1A2MnhQcTNycWwxREp3NU9FMmJCeg?oc=5",
-      "pub_date": 1797271806.0,
-      "article_url": "https://abc6onyourside.com/news/local/ohio-robotics-company-plans-750-jobs-as-demand-for-manufacturing-ai-grows",
-      "image": "https://abc6onyourside.com/resources/media2/16x9/4734/1320/0x1/90/36f10276-9972-4924-a94c-d565e71df14d-WeldingCell.jpg",
-      "description": "Path Robotics plans a $150M Columbus Region expansion, targeting 750 new jobs by 2031. The physical AI robotics firm aims to boost R&D and manufacturing beyond welding, building on major defense and shipbuilding deals."
-    },
-    {
-      "headline": "Amazon\u2019s Fauna wants to build \u2018robots for everyone.\u2019 Its humanoids still have a way to go",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2ZTRmpPM0tfVkxfYXROdXI1RDlOdE9vbU5QblJDUG5Qbk1YZXpKY0RMLWYtdWpyRUozY0twdjM0UFpjXzdHN2F6SjJZOWp4ZUp3emFLRXJCOWRqZUdrZXlzdUY2N19yTDk1NmZ0RVlTR28yTWtoUXdYSFN1QmlWd0V5bUhZT3k1MUhVM1IwUWVFLVViZUNBUVBTTmhIX0XSAaQBQVVfeXFMTzQ1Q2FFWXMtZl94MDZITzk0bi1mWHlRQXhRQW54NE5vOEtTMjByN18tSnVjRVlWMV9Fc0hDd09BbWRKcWNJVUlEOE13VnlQR21EaEpFOXphRnAyU1Q5WTcybkZoWEhwU2pNMUlCeHIyak9DQV9IOHl4V2wwVnpwX0x5YTV6SUlwR0tfVlJwYWxmQmNYX1NhWWxLUDBTbDJrZDVYRVE?oc=5",
-      "pub_date": 1797080401.0,
-      "article_url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108569663-1797025585125-FAUNA_ROBOTICS_Dance.jpeg?v=1797025659&w=1920&h=1080",
-      "description": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home."
-    },
-    {
-      "headline": "Scientists give robots glowing skin that lights up with every move",
-      "source": "Science Daily",
-      "source_url": "http://www.sciencedaily.com",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QNVV4aTlYQjRnVTZTcGJLVkh1OW16Z1FLRGVQbjdIUmZBM2taLUtPYUpmMmRDbFdYNWg0ZWRoeWx1SXNGSXhNbG1lMXpCVjEwWUFCRlJUS2p0TGVzWWxXY3Fsa3BRQXpZOVVIQ0RR?oc=5",
-      "pub_date": 1797337157.0,
-      "article_url": "http://www.sciencedaily.com/releases/2026/12/261211205618.htm",
-      "image": "https://www.sciencedaily.com/images/1920/battery-free-self-illuminating-soft-robot.webp",
-      "description": "Scientists have developed flexible fibers that make soft robots glow as they move, allowing their movements to be tracked without batteries or complex electronics. The breakthrough could transform everything from wearable technology and artificial skin to medical and rescue robots."
-    },
-    {
-      "headline": "LG Display to show a 'Real-Face' display for humanoid robots at CES",
-      "source": "MLQ.ai",
-      "source_url": "https://mlq.ai",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSkZXdk9kYlctWGZvR2pILXRqNXJKS1FQemhjajgyVEZweHFSRVYzUUVtYV9ZS0Nad2dXWGZmdGVMZ01JUGhaeERHSUtJQVNTUjhxanNqUVlIa1M2dlZWeGVyZjhfUmxXc3A1YkVhbkp5RkhfTTRKZFhmcDVNUU5sTXpGbG5lSlhjeGhNclVZQQ?oc=5",
-      "pub_date": 1797160958.0,
-      "article_url": "https://mlq.ai/news/lg-display-to-show-a-real-face-display-for-humanoid-robots-at-ces/",
+      "headline": "Robots Fail All The Time. This Startup Just Raised $6 Million To Monetize That",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORjdDOHRTR1k5WTg3Q0RxOVBXbElQOTVfQUhEOGMtdGFtVGMzaGZ0azhOUm5xWnc4b3BWSi15Nkx5OFJucmdEZEFyUjVmWV9wYlRoQTFxVWM2ZjFDc05HRnd5eG5TTGl6NE92UzU4c3M1U19OMUVMNG8zU1R5NEVZaTB0Q0IwQnUtVGZEU05wUVVrMXJTOHR3cFUtQWE1S3hHZmY3UEExMjI4VkVObFhNakZVdDdQTXVGOEoweENOTExFdnpzZjd0Mkh3?oc=5",
+      "pub_date": 1797378799.0,
+      "article_url": "https://www.forbes.com/sites/johnkoetsier/2026/12/15/robots-fail-all-the-time-this-startup-just-raised-6-million-to-monetize-that/",
       "image": null,
       "description": null
     },
@@ -95,16 +45,66 @@
       "description": "Frontier models can tell a robot what to do, but carrying those instructions out must be learned on the robot\u2019s body."
     },
     {
-      "headline": "AI health unicorn Huma pivots to physical AI with robotics startup Narvo",
-      "source": "SiliconANGLE",
-      "source_url": "https://siliconangle.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQXzNpdnNnM1FlN0owVzBCb2hqZW42a2d5S05FVGNha3pfdG1aYld2bEg3U0VfaFFSSkdRUFRGV1FRajE1MjcxdWlBQTJOM3RjdGwzR1Q4RDBMZUluVExZbHh6ejZNcm1XeFBWQzFyVWs0Uk5WWVdYVGFkblQwZzJ1a3p5VnE4bklTVTctVk1Ta0xfTFgxS3JjOHZ2MjZSclVrcnhzS05PNVliNHMtZmc?oc=5",
-      "pub_date": 1797330600.0,
-      "article_url": "https://siliconangle.com/2026/12/15/ai-health-unicorn-huma-pivots-to-physical-ai-with-robotics-startup-narvo/",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-14-08-49-07.png",
-      "description": "AI health unicorn Huma pivots to physical AI with robotics startup Narvo - SiliconANGLE"
+      "headline": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+      "source": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aZk5BWGY4RlE3cEpLRU5sVEdQTlBaTDc2MUxWNDFneElIMm5zd0lBc0pOMDZSNFlPQkdFUDdXYmVPcVlhNzl4c3Y4UVExcElzSXlkc2xsZjJENHJ2dFFwRk5UdnpOQUNZcVhpaA?oc=5",
+      "pub_date": 1797325379.0,
+      "article_url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+      "image": "https://spectrum.ieee.org/media-library/humanoid-robots-with-multi-jointed-arms-assembling-components-in-a-high-tech-factory.png?id=68721547&width=1200&height=600&coordinates=0%2C106%2C0%2C107",
+      "description": "TARSBOT and Aptiv bring embodied AI robots to real production lines"
+    },
+    {
+      "headline": "GM\u2019s CEO succession plans are being shaped by AI, autonomy, and robotics",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORzhNNFRTdXhfZm5OcEkyUjNSbXFfd2RfdjFSa0R1czJKVXlhYXlNcVZUUm9MUVBOWXNRbWU1VmxpNXNOa0FfU3lTMjZDbkUwQTlKeUFucWR3YnBRM2x1ZGs1SWxyTVNjcDlGQkUtMmkxVEtmVEV5SFAtQU5BU1UwTUEzaC0yY242X0RoeG9NdWxicW9rMGl2QURoQ3cyUWI1VkVmTWw2NA?oc=5",
+      "pub_date": 1797353453.0,
+      "article_url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/05/sterling-anderson-gm.jpg?resize=1081,1200",
+      "description": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra."
+    },
+    {
+      "headline": "Path Robotics plans $150M expansion in Columbus area, creating 750 jobs",
+      "source": "The Business Journals",
+      "source_url": "https://www.bizjournals.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRm4tQWYwWXBLZEt3NGQzdTBWTnZJNkotUE5MMk5pV2dYeF92SHlQOVltLVZQc1VPRVVUQnc5dkpOXzNhVUZzNUVXZ0NaNzIteHBhcWFwaXlBdWYtZ2dSZXpReVoycGRVNEN2cnJyc0l3Wm9NZXFXMmlla2hFdHhjTVM5bm1KSl96aHVkR2RNQUlhYXVkaXJ3N29YTDRFQkRY?oc=5",
+      "pub_date": 1797267060.0,
+      "article_url": "https://www.bizjournals.com/columbus/news/2026/12/14/path-robotics-central-ohio-expansion-jobs.html",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Meet the robots helping FedEx deliver packages through the holidays",
+      "source": "The Robot Report",
+      "source_url": "https://www.therobotreport.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeWdWWE9lNzkwUDJDWlAxMEF3SmxQZlVxOEJfWExUUGMtRk1WMUhCUmhMSjdmRXZLZ29EakhxMTR2SFExQzdqZlFNSnozaXB0T2lOT1JyVmozdnZqS2NUb0Z1Z1VqaHVxN3RtdGpjQmNpcnNzWjZPTjFYNVdYbHo4cllyRGZQdDVBaGxFeTFzTWI2anRjNmswUnlsbEFtMnBB?oc=5",
+      "pub_date": 1797282684.0,
+      "article_url": "https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "T-Mobile US dishes up deal with Serve Robotics",
+      "source": "Mobile World Live",
+      "source_url": "https://www.mobileworldlive.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWE9BYVdTWlB1QXF4TjB5dW1CdHZQTTdWZVd6UEZMUzhLNFNybkVuZDFadlpidWpGZlhUbnZqNUg0alJqck9ZZngxRGdqVFp3U2NDWE1HcGdGZnFqTDRHNWxxMVNuaXZLTElWX1ZVYVFQMzJ2SUtUbEpzcldBbW0xNlZvZDBkbzZ0Y0VGSDh1eE9iMzJTa2c?oc=5",
+      "pub_date": 1797242586.0,
+      "article_url": "https://www.mobileworldlive.com/t-mobile-us/t-mobile-us-dishes-up-deal-with-serve-robotics/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Agility Robotics (AGLT) Jumps Before Updates As Valuation Questions Still Linger",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcEdVRlVsdXBIUW50YWx0YW1sQTJvMWJvQWNMS0tYZ1JPb2ZScnJiVEVOeWN2b1FWV09fd1JiYXlRVkxNNVJaejRiWnZDZUIxZGZmVlJ6RzhUcFFmNDI4dU1NVkF4ZWN3U2dOUGVuNXUwVW4ybVFDQXJZdzR4SHRyWHpTYktMRW9pOTQ3X3pJQ1BxRGlNQndHMFA1UDZqQzFVc3c?oc=5",
+      "pub_date": 1797253789.0,
+      "article_url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-jumps-updates-130949669.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/63716565ebb160136948d580006923133638709010c1ad8a23ec99841e72d121/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Ff3fe598c37375f317d411f77b6895621.jpg",
+      "description": "Agility Robotics (AGLT) is back in focus after its share price jumped 22% ahead of December 16 business updates and fresh attention on Digit\u2019s role in a US Air Force inspection contract. The latest 1-day share price return of 14.07% and 30-day gain of 41.51% put Agility Robotics on a strong short-term upswing, although the 90-day share price return is still down 13.57%, hinting that momentum has only recently turned more positive. Scan the broader robotics opportunity set by reviewing the..."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-15T12:55:42.444925+00:00"
+  "fetched_at": "2026-12-16T06:21:29.509890+00:00"
 }
