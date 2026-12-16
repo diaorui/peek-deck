@@ -25,12 +25,32 @@
       "description": "New self-driving robots start delivering food in Nottingham, but a sight loss charity voices concerns."
     },
     {
-      "headline": "Robots Fail All The Time. This Startup Just Raised $6 Million To Monetize That",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORjdDOHRTR1k5WTg3Q0RxOVBXbElQOTVfQUhEOGMtdGFtVGMzaGZ0azhOUm5xWnc4b3BWSi15Nkx5OFJucmdEZEFyUjVmWV9wYlRoQTFxVWM2ZjFDc05HRnd5eG5TTGl6NE92UzU4c3M1U19OMUVMNG8zU1R5NEVZaTB0Q0IwQnUtVGZEU05wUVVrMXJTOHR3cFUtQWE1S3hHZmY3UEExMjI4VkVObFhNakZVdDdQTXVGOEoweENOTExFdnpzZjd0Mkh3?oc=5",
-      "pub_date": 1797378799.0,
-      "article_url": "https://www.forbes.com/sites/johnkoetsier/2026/12/15/robots-fail-all-the-time-this-startup-just-raised-6-million-to-monetize-that/",
+      "headline": "Why robotics could have its moment in 2027",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUWZDbkNsQTd3NHNEQVllMGFMZkxIRE9kdDFEd2psU2FoMmxCSEtqUGZUQTJvWjNnSzBMcUxGcW45UkFtcTllRGlIZXJuS3VsMGQwVDZRYmN6RW5lWTNpa1JES3RWZ2dmc3pVTmNtNzFPWXZVNkhZblpMN3JSQUgyX3pHT2JXM0ViYTlOWDgwb2RhUHc?oc=5",
+      "pub_date": 1797436869.0,
+      "article_url": "https://finance.yahoo.com/video/why-robotics-could-have-its-moment-in-2027-160109323.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/eb0f131f80c55455a3357b8fe055176094cf21b950171235e94b66a1b6009d11/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1797436873886_7346.jpg",
+      "description": "\"In the Loop\" host Ejaaz Ahamadeen discusses how OpenAi's (OPAI.PVT) latest release Skydive, can take robotics to the next level,"
+    },
+    {
+      "headline": "Inside Siemens\u2019 humanoid robot tests with PIA Automation and AGIBOT",
+      "source": "The Robot Report",
+      "source_url": "https://www.therobotreport.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ0dwRE9FUWp2cnNRQkliRnJ1WUdJMm9XQXZ6d2pDTE1mUm91bjFxU19YQTBjeWhZTnFGUl9XcHEyUFN5Ukh2UmhTVVIyYmpmOTgtZUxHMlJkclZONEdadmZUbTFYUmc3aU8tQkFfOS1OVUk5elhpcEZUOWhPdjlKYmpaYkVEQ1hTajAzeHpoVW1XdnlaRmFhWmZfbHV4RjQ?oc=5",
+      "pub_date": 1797437265.0,
+      "article_url": "https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Boston Dynamics and Veho Partner to Bring Advanced Robotics to Parcel Delivery",
+      "source": "Boston Dynamics",
+      "source_url": "https://bostondynamics.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTXR4cjRlaVlOV3VTUkJ5MjE1cHVIOXZCTkR5YUg2TVFTbVFFTjdyMi1oY2JYRXVpVWl6M05qeFJTYjEtWmdBdFZXRmZyQ2oybmdnU0tja0lkSkFjRjVCUHV4LUMweExSLU1xMFpKQ0stZjMyYng2OWpQQVBhd3ZkNnBRUUhoVEJmanU3STd2eHE0VXZ4VDkxaVo0amJnTy05UFd1TDhwQnVBZk5LY2d6Sw?oc=5",
+      "pub_date": 1797355771.0,
+      "article_url": "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/",
       "image": null,
       "description": null
     },
@@ -45,16 +65,6 @@
       "description": "Frontier models can tell a robot what to do, but carrying those instructions out must be learned on the robot\u2019s body."
     },
     {
-      "headline": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
-      "source": "IEEE Spectrum",
-      "source_url": "https://spectrum.ieee.org",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aZk5BWGY4RlE3cEpLRU5sVEdQTlBaTDc2MUxWNDFneElIMm5zd0lBc0pOMDZSNFlPQkdFUDdXYmVPcVlhNzl4c3Y4UVExcElzSXlkc2xsZjJENHJ2dFFwRk5UdnpOQUNZcVhpaA?oc=5",
-      "pub_date": 1797325379.0,
-      "article_url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
-      "image": "https://spectrum.ieee.org/media-library/humanoid-robots-with-multi-jointed-arms-assembling-components-in-a-high-tech-factory.png?id=68721547&width=1200&height=600&coordinates=0%2C106%2C0%2C107",
-      "description": "TARSBOT and Aptiv bring embodied AI robots to real production lines"
-    },
-    {
       "headline": "GM\u2019s CEO succession plans are being shaped by AI, autonomy, and robotics",
       "source": "TechCrunch",
       "source_url": "https://techcrunch.com",
@@ -65,46 +75,36 @@
       "description": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra."
     },
     {
-      "headline": "Path Robotics plans $150M expansion in Columbus area, creating 750 jobs",
-      "source": "The Business Journals",
-      "source_url": "https://www.bizjournals.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRm4tQWYwWXBLZEt3NGQzdTBWTnZJNkotUE5MMk5pV2dYeF92SHlQOVltLVZQc1VPRVVUQnc5dkpOXzNhVUZzNUVXZ0NaNzIteHBhcWFwaXlBdWYtZ2dSZXpReVoycGRVNEN2cnJyc0l3Wm9NZXFXMmlla2hFdHhjTVM5bm1KSl96aHVkR2RNQUlhYXVkaXJ3N29YTDRFQkRY?oc=5",
-      "pub_date": 1797267060.0,
-      "article_url": "https://www.bizjournals.com/columbus/news/2026/12/14/path-robotics-central-ohio-expansion-jobs.html",
+      "headline": "Robots Fail All The Time. This Startup Just Raised $6 Million To Monetize That",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORjdDOHRTR1k5WTg3Q0RxOVBXbElQOTVfQUhEOGMtdGFtVGMzaGZ0azhOUm5xWnc4b3BWSi15Nkx5OFJucmdEZEFyUjVmWV9wYlRoQTFxVWM2ZjFDc05HRnd5eG5TTGl6NE92UzU4c3M1U19OMUVMNG8zU1R5NEVZaTB0Q0IwQnUtVGZEU05wUVVrMXJTOHR3cFUtQWE1S3hHZmY3UEExMjI4VkVObFhNakZVdDdQTXVGOEoweENOTExFdnpzZjd0Mkh3?oc=5",
+      "pub_date": 1797378799.0,
+      "article_url": "https://www.forbes.com/sites/johnkoetsier/2026/12/15/robots-fail-all-the-time-this-startup-just-raised-6-million-to-monetize-that/",
       "image": null,
       "description": null
     },
     {
-      "headline": "Meet the robots helping FedEx deliver packages through the holidays",
-      "source": "The Robot Report",
-      "source_url": "https://www.therobotreport.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeWdWWE9lNzkwUDJDWlAxMEF3SmxQZlVxOEJfWExUUGMtRk1WMUhCUmhMSjdmRXZLZ29EakhxMTR2SFExQzdqZlFNSnozaXB0T2lOT1JyVmozdnZqS2NUb0Z1Z1VqaHVxN3RtdGpjQmNpcnNzWjZPTjFYNVdYbHo4cllyRGZQdDVBaGxFeTFzTWI2anRjNmswUnlsbEFtMnBB?oc=5",
-      "pub_date": 1797282684.0,
-      "article_url": "https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/",
-      "image": null,
-      "description": null
+      "headline": "IDF revamps border intelligence after October 7, expands drone and robotics capabilities",
+      "source": "The Jerusalem Post",
+      "source_url": "https://www.jpost.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SeXo4ZDl0TmdNR2IzbzFrOTZZRnpUcUw4OFVvVU1LaXJVWmFPdXhEcTQ1eGJlb3IyQjg0WFZ5TFh2RUpfeFhZTFBBTWx0bmhObHI4MXRJYi1UeFJDWHJTczNyQ0U5SXh5LUw2bWpn?oc=5",
+      "pub_date": 1797421329.0,
+      "article_url": "https://www.jpost.com/israel-news/defense-news/article-918386",
+      "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751080",
+      "description": "One of the most significant changes highlighted by the officer was the development of dedicated intelligence-gathering capabilities for troops maneuvering deep inside enemy territory."
     },
     {
-      "headline": "T-Mobile US dishes up deal with Serve Robotics",
-      "source": "Mobile World Live",
-      "source_url": "https://www.mobileworldlive.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWE9BYVdTWlB1QXF4TjB5dW1CdHZQTTdWZVd6UEZMUzhLNFNybkVuZDFadlpidWpGZlhUbnZqNUg0alJqck9ZZngxRGdqVFp3U2NDWE1HcGdGZnFqTDRHNWxxMVNuaXZLTElWX1ZVYVFQMzJ2SUtUbEpzcldBbW0xNlZvZDBkbzZ0Y0VGSDh1eE9iMzJTa2c?oc=5",
-      "pub_date": 1797242586.0,
-      "article_url": "https://www.mobileworldlive.com/t-mobile-us/t-mobile-us-dishes-up-deal-with-serve-robotics/",
+      "headline": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+      "source": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aZk5BWGY4RlE3cEpLRU5sVEdQTlBaTDc2MUxWNDFneElIMm5zd0lBc0pOMDZSNFlPQkdFUDdXYmVPcVlhNzl4c3Y4UVExcElzSXlkc2xsZjJENHJ2dFFwRk5UdnpOQUNZcVhpaA?oc=5",
+      "pub_date": 1797325379.0,
+      "article_url": null,
       "image": null,
       "description": null
-    },
-    {
-      "headline": "Agility Robotics (AGLT) Jumps Before Updates As Valuation Questions Still Linger",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcEdVRlVsdXBIUW50YWx0YW1sQTJvMWJvQWNMS0tYZ1JPb2ZScnJiVEVOeWN2b1FWV09fd1JiYXlRVkxNNVJaejRiWnZDZUIxZGZmVlJ6RzhUcFFmNDI4dU1NVkF4ZWN3U2dOUGVuNXUwVW4ybVFDQXJZdzR4SHRyWHpTYktMRW9pOTQ3X3pJQ1BxRGlNQndHMFA1UDZqQzFVc3c?oc=5",
-      "pub_date": 1797253789.0,
-      "article_url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-jumps-updates-130949669.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/63716565ebb160136948d580006923133638709010c1ad8a23ec99841e72d121/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Ff3fe598c37375f317d411f77b6895621.jpg",
-      "description": "Agility Robotics (AGLT) is back in focus after its share price jumped 22% ahead of December 16 business updates and fresh attention on Digit\u2019s role in a US Air Force inspection contract. The latest 1-day share price return of 14.07% and 30-day gain of 41.51% put Agility Robotics on a strong short-term upswing, although the 90-day share price return is still down 13.57%, hinting that momentum has only recently turned more positive. Scan the broader robotics opportunity set by reviewing the..."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-16T06:21:29.509890+00:00"
+  "fetched_at": "2026-12-16T17:29:03.730361+00:00"
 }

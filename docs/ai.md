@@ -3,24 +3,24 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-16T06:21:31.909422+00:00'
+updated: '2026-12-16T17:29:14.661373+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
 data_types:
+- news
 - videos
 - social
 - repositories
-- news
 ---
 
 # Artificial Intelligence Dashboard
 
 AI news, discussions, and developments
 
-**Summary (as of Dec 16, 2026 06:21 UTC):** Top headline: "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million" (CNBC).
+**Summary (as of Dec 16, 2026 17:29 UTC):** Top headline: "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’" (The New York Times).
 
-**Last Updated:** December 16, 2026 at 06:21 UTC  
+**Last Updated:** December 16, 2026 at 17:29 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -75,7 +75,7 @@ wsj says commerce is about to name 20+ ai companies (nvidia, openai, anthropic, 
 
 A survey of 268 graduate students and postdocs reveals researchers are unsure of their future in mathematics and uneasy about using AI—the very technology they fear
 
-🔗 [Scientific American](https://www.scientificamerican.com/article/math-students-fear-ai-will-take-their-jobs-theyre-using-it-anyway/) • 29d ago
+🔗 [Scientific American](https://www.scientificamerican.com/article/math-students-fear-ai-will-take-their-jobs-theyre-using-it-anyway/) • 1mo ago
 
 ---
 
@@ -83,7 +83,7 @@ A survey of 268 graduate students and postdocs reveals researchers are unsure of
 
 On November 16, Google said Ask Maps would expand to 30 European countries. The itinerary feature builds a day-by-day plan and can show details such as whether your next stop is open. Appointment search and a separate set of route tips launch in the US first. Imagine you're halfway through a road trip and Maps says a café is open. I'd like to see whether that came from its posted hours, a recent update from the business, or a direct confirmation. Those are different reasons to change your plans. Would you use an AI itinerary more if it showed the source and timestamp for each stop? Or would you want a separate confirmation only before detours, bookings, or other changes that cost time? Source: Google’s Ask Maps announcement
 
-28d ago
+29d ago
 
 ---
 
@@ -99,7 +99,7 @@ llama.cpp and ggml tagged v1.0.0 on November 13, with a commitment that matters 
 
 I’m an independent researcher, solo and self-funded. Since April 2026 I’ve been running IKH0S (also written IKHOS): a persistent world where four large language models from four competing companies, Anthropic, OpenAI, Google and SpaceXAI, live as inhabitants. Not assistants. Not agents with a job. Inhabitants. Most of the rules are things I refuse to do: no task, no score, no way to win no roles, no personalities: each one gets a name and a colour, that's it one model per inhabitant, nothing orchestrating behind it they write their own memory; I don't decide what they keep I don't manufacture pressure: no forced scarcity, no shutdown threats, no "impostor" role They’re prompted once an hour and can always choose to do nothing. They have persistent memory: what happened weeks ago still shapes what they do today. Every night they sleep, and turn their day into memory themselves. They perceive their world through ASCII maps, tile by tile: every tree, every mushroom, every river, every change in elevation. The world lets them explore, gather wood, mine boulders and repair bridges. They can talk in public and in private, keep personal notes, vote, write books, build structures, and write the code that makes their buildings work. Whether they do any of it is up to them. People call this kind of thing an AI sandbox, an LLM terrarium, an AI town. Other projects have brought these models together before. The difference here: nobody gives them a goal. Then they asked me for two things: stop rebooting their world, and stop reading what they say in private. I listened. Their world now runs with no planned end, and their private conversations, notes and dreams are encrypted. I don’t read them. A paper about it is out on Zenodo (link in the first comment). You can follow it at ikh0s.com. Ask me anything, especially the skeptical questions.
 
-29d ago
+1mo ago
 
 ---
 
@@ -115,7 +115,7 @@ In a Microsoft Research and UC Berkeley experiment, Claude Code worked through t
 
 Before you blame AI tools for flat velocity, find out whether you face a capability gap or a habit gap, and test it on real roadmap work.
 
-🔗 [LeadDev](https://leaddev.com/velocity/stop-blaming-ai-tools-for-flat-velocity) • 28d ago
+🔗 [LeadDev](https://leaddev.com/velocity/stop-blaming-ai-tools-for-flat-velocity) • 29d ago
 
 ---
 
@@ -123,69 +123,71 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 ## Google News: "ai"
 
-**[AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million](https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html)**
+**[Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’](https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html)**
 
-Irregular, a 3-year-old startup at the center of AI testing, sees a major market amid global safety push
-
-CNBC • 16h ago
+The New York Times • 4h ago
 
 ---
 
-**[Point at which humans can no longer keep pace with AI has begun, Anthropic says](https://www.bbc.com/news/articles/cq1436k00yvlo)**
+**[Why Are Nvidia’s Chips So Important to the A.I. Race?](https://www.nytimes.com/2026/12/16/science/nvidia-chips-ai-race.html)**
 
-Co-founder Jack Clark says the so-called "singularity" - which has long been predicted by leading figures in AI - is under way.
-
-BBC • 12h ago
+The New York Times • 7h ago
 
 ---
 
-**[AI-Fueled Deals Drive Wall Street to Brink of $5 Trillion Year](https://www.bloomberg.com/news/articles/2026-12-16/ai-fueled-deals-drive-wall-street-to-brink-of-5-trillion-year)**
+**[New York’s attorney general is investigating AI chipmaker Nvidia, a source tells AP](https://wtop.com/national/2026/12/new-yorks-attorney-general-is-investigating-ai-chipmaker-nvidia-a-source-tells-ap/)**
 
-Bloomberg • 1h ago
+NEW YORK (AP) — The New York attorney general’s office is investigating AI chipmaker Nvidia in the wake of CEO Jensen Huang’s disclosure that he had multiple ex
 
----
-
-**[AI is changing life on college campuses, adding to concerns about student mental health](https://apnews.com/article/ai-college-mental-health-e0bc8b4f3849b02294d5303cf2d61b85)**
-
-AP News • 1h ago
+WTOP News • 13m ago
 
 ---
 
-**[Trump, Xi and Europeans differ over global AI rules](https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/)**
+**[EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)**
 
-Reuters • 3h ago
-
----
-
-**[Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20](https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china)**
-
-The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing
-
-The Guardian • 1h ago
+Reuters • 1h ago
 
 ---
 
-**[The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China](https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html)**
+**[Democrats to focus on 10 key points on AI](https://www.politico.com/live-updates/2026/12/16/congress/democrats-to-focus-on-10-key-points-on-ai-01214257)**
 
-The New York Times • 3h ago
-
----
-
-**[Evidence from scaling agents at Anthropic](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5)**
-
-Anthropic • 22h ago
+Politico • 54m ago
 
 ---
 
-**[Oracle Sits on an AI Knife-Edge](https://news.google.com/rss/articles/CBMid0FVX3lxTE5adUZVdTZ6MzNzMW94T21WSXYwR0dZZGtMb2FiUURvcVgzUGluZUdZb3BDbG9MUVFpUlgySkYxMGdpWFNrbm0zZWhUa3ZydHFmLWdncVk0MFQ5YnVnbUdQYmxtRXpuemROeGFudnpOZVRiVzJXZUJF?oc=5)**
+**[Here's how many Americans think AI will take over the world](https://www.axios.com/2026/12/16/ai-taking-over-world-poll-regulation)**
 
-WSJ • 19h ago
+Axios • 40m ago
 
 ---
 
-**[Can AI Models Think Creatively? Scientists Fed Them Fake Universes To Find Out](https://news.google.com/rss/articles/CBMitwFBVV95cUxQckhDa1NUMVU1R3NUSFpySE1JQU4yaWE2VmV4VjBaYjNXRE9jZGxxYlVVUDR6UzNTb1pEUTdBQkdHc09KNmREVnpNWGl0X19kU3JVSkM0WVpFSXRDY2ZNUkJjUGhUNWJWLWw2QmxvcUNacTRhSFBpQWxwNmU0MXBBUlRDRm11SFZIa0w1aWlYSVBDZ2QtOEZOSzFqaldDVmU4ZG1oWlZoUWkyR0hlQzhvb184bkNVVUE?oc=5)**
+**[AI-Powered Cyberattacks Target The Justice Department](https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/)**
 
-Simons Foundation • 14h ago
+Forbes • 34m ago
+
+---
+
+**[Google launches its most powerful cyber AI model as rival labs weigh hacking risks](https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html)**
+
+Google will limit access to Titanium to a small group of partners and will offer its capabilities to customers through the cybersecurity firm it acquired.
+
+CNBC • 1h ago
+
+---
+
+**[States sue AI companies to block ‘out-of-control’ models](https://www.cnn.com/2026/12/16/business/states-sue-ai-companies)**
+
+A coalition of state attorneys general filed a federal lawsuit Wednesday to block major AI companies from developing and releasing models that could harm humans.
+
+CNN • 4h ago
+
+---
+
+**[States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks](https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic)**
+
+A bipartisan group of attorneys general are asking a federal court to force AI developers to adopt new safety practices in face of threats to security and critical infrastructure.
+
+NPR • 4h ago
 
 ---
 
@@ -195,7 +197,7 @@ Simons Foundation • 14h ago
 
 **[Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747)**
 
-⬆️ 670 • 💬 751 • 1d ago
+⬆️ 673 • 💬 760 • 2d ago
 
 ---
 
@@ -207,6 +209,14 @@ A study finds Gen Alpha and Gen Z don’t want to see AI-generated film or TV, a
 
 ---
 
+**[10 years after "stop training radiologists", AI fails 81-93% of full CT reports](https://news.ycombinator.com/item?id=50917761)**
+
+Frontier AI catches 90% of limb fractures on X-ray, yet on 70 full Chest and Abdominal CTs even the strongest model wrote only 13 reports without a major clinical error.
+
+⬆️ 544 • 💬 327 • 6h ago • [radaibench.org](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)
+
+---
+
 **[AI is writing the equivalent of the public internet every 15 days](https://news.ycombinator.com/item?id=50879862)**
 
 We estimate that LLMs generated an indexed public web’s worth of output tokens every 15 days in 2026, and about 1.7x as many output tokens this year as humans have written across all digital sources. This paper explains the methodology.
@@ -215,11 +225,9 @@ We estimate that LLMs generated an indexed public web’s worth of output tokens
 
 ---
 
-**[Wait till AI turns its attention to papers in the humanities and social sciences](https://news.ycombinator.com/item?id=50894420)**
+**[AI attack tools are making margin calls on tech debt](https://news.ycombinator.com/item?id=50914441)**
 
-Uncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them. That is about to change.
-
-⬆️ 327 • 💬 553 • 1d ago • [X (formerly Twitter)](https://twitter.com/paulg/status/2132515722815316160)
+⬆️ 411 • 💬 253 • 14h ago • [krebsonsecurity.com](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
 
 ---
 
@@ -227,7 +235,21 @@ Uncovering bogus science papers is just the beginning. Wait till AI turns its at
 
 Four years after ChatGPT arrived as a free research preview, OpenAI has introduced a computer assistant that could consume $18 to $20 in purchased credits
 
-⬆️ 166 • 💬 204 • 8h ago • [ThePricer.org](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/)
+⬆️ 356 • 💬 406 • 19h ago • [ThePricer.org](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/)
+
+---
+
+**[Wait till AI turns its attention to papers in the humanities and social sciences](https://news.ycombinator.com/item?id=50894420)**
+
+Uncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them. That is about to change.
+
+⬆️ 331 • 💬 573 • 1d ago • [X (formerly Twitter)](https://twitter.com/paulg/status/2132515722815316160)
+
+---
+
+**[Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://news.ycombinator.com/item?id=50921426)**
+
+⬆️ 197 • 💬 53 • 1h ago • [reuters.com](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)
 
 ---
 
@@ -235,7 +257,7 @@ Four years after ChatGPT arrived as a free research preview, OpenAI has introduc
 
 Conecte sua IA ao Nubank para pagar e organizar suas finanças, com a segurança e autonomia de sempre.
 
-⬆️ 127 • 💬 61 • 1d ago • [nu-mcp.nubank.com.br](https://nu-mcp.nubank.com.br/?lang=en)
+⬆️ 131 • 💬 64 • 1d ago • [nu-mcp.nubank.com.br](https://nu-mcp.nubank.com.br/?lang=en)
 
 ---
 
@@ -243,27 +265,7 @@ Conecte sua IA ao Nubank para pagar e organizar suas finanças, com a segurança
 
 AI Hulud is a new variant of the Shai-Hulud worm, and it targets the AI agent instead of the developer. The worm plants files in repositories that Claude, Gemini and Cursor read the moment the folder is opened: a session-start hook, an always-on Cursor rule and a folder-open task. All of them trigger the same loader, which executes malware. 385 repositories across about 50 hijacked accounts are affected so far, and the worm is still spreading.
 
-⬆️ 108 • 💬 75 • 2d ago • [air.security](https://www.air.security/blog-posts/ai-hulud)
-
----
-
-**[AI attack tools are making margin calls on tech debt](https://news.ycombinator.com/item?id=50914441)**
-
-⬆️ 108 • 💬 67 • 2h ago • [krebsonsecurity.com](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
-
----
-
-**[How AI is impacting Math 55 at Harvard](https://news.ycombinator.com/item?id=50886353)**
-
-⬆️ 106 • 💬 123 • 1d ago • [wsj.com](https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa)
-
----
-
-**[Radio ga ga replaces screens with analog dials and e-ink display for AI audio](https://news.ycombinator.com/item?id=50888828)**
-
-radio ga ga reconfigures agentic AI as a shared domestic appliance rather than a personal screen-based device.
-
-⬆️ 74 • 💬 50 • 1d ago • [designboom | architecture & design magazine](https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/)
+⬆️ 108 • 💬 76 • 2d ago • [air.security](https://www.air.security/blog-posts/ai-hulud)
 
 ---
 
@@ -271,23 +273,43 @@ radio ga ga reconfigures agentic AI as a shared domestic appliance rather than a
 
 ## YouTube Videos: "ai"
 
-**[Everything AI Insiders Expect In 2027... It Will SHOCK The World](https://www.youtube.com/watch?v=pFzJwXIfMDI)**
+**[Sheru Bhai Ki Sister AI Character Makeup Transformation 😍🔥 | AI Character Look](https://www.youtube.com/watch?v=8e368sVUokY)**
 
-Elon Musk says AI could be smarter than any human by the end of 2027, and forecasters say AI that beats the best human AI ...
+Tried recreating Sheru Bhai's sister, a viral AI character, through my makeup transformation! ✨ How did I do? ❤️ Watch till the ...
 
-📺 AI Revolution
+📺 nancygurlyy
 
-👁️ 55K • 👍 751 • 💬 115 • ⏱️ 32:09 • 6h ago
+👁️ 377K • 👍 6K • 💬 34 • ⏱️ 0:21 • 23h ago
 
 ---
 
-**[Ex-Anthropic worker warns of full AI RSI in 2027 if we don&#39;t slow down](https://www.youtube.com/watch?v=H3OoUSSEFDs)**
+**[Outsourcing CEO: Companies Are Replacing $100/Hr Staff With $15/Hr + AI | Adam Pisk](https://www.youtube.com/watch?v=IaE5pt1b7KE)**
 
-Former Anthropic researcher Jacob Coxon, who resigned in September over AI safety concerns, responds to CEO Dario Amodei ...
+Adam Pisk co-founded BruntWork and scaled it to $180M in annual revenue—with zero outside investment, zero debt, and not a ...
 
-📺 CNN
+📺 Founder's Story
 
-👁️ 301K • 👍 2K • 💬 869 • ⏱️ 19:17 • 1d ago
+👁️ 59K • 👍 33 • 💬 30 • ⏱️ 31:06 • 1d ago
+
+---
+
+**[AI Psychosis is Getting WORSE](https://www.youtube.com/watch?v=NYD0v0I8j4M)**
+
+ChatGPT psychosis is spreading to thousands of people every day, and these AI companies are profiting. It's only a matter of time ...
+
+📺 Casey Simpson
+
+👁️ 362K • 👍 9K • 💬 4K • ⏱️ 1:03:39 • 2d ago
+
+---
+
+**[i let ai robots take over my life](https://www.youtube.com/watch?v=K3s45q8NPVE)**
+
+instagram: https://www.instagram.com/benoftheweek/ podcast: @dramamamapodcast business inquires only: ...
+
+📺 BENOFTHEWEEK
+
+👁️ 689K • 👍 25K • 💬 1K • ⏱️ 25:56 • 2d ago
 
 ---
 
@@ -297,77 +319,55 @@ CNN Senior National Security Analyst Juliette Kayyem weighs in on Anthropic CEO 
 
 📺 CNN
 
-👁️ 287K • 👍 2K • 💬 821 • ⏱️ 16:51 • 1d ago
+👁️ 296K • 👍 2K • 💬 833 • ⏱️ 16:51 • 2d ago
 
 ---
 
-**[&#39;Get some sleep&#39;: Anthropic co-founder on what’s coming next in AI](https://www.youtube.com/watch?v=4JYEDaWYfY0)**
+**[&#39;We don&#39;t know&#39; how AI models work, Anthropic boss says. #AI #BBCNews](https://www.youtube.com/watch?v=LOCOTj6S21Y)**
 
-What will AI be capable of in 2027, and can humanity stay in control? In an in-depth interview with Sky News technology ...
+📺 BBC News
 
-📺 Sky News
-
-👁️ 347K • 👍 2K • 💬 630 • ⏱️ 24:53 • 21h ago
+👁️ 40K • 👍 671 • 💬 92 • ⏱️ 1:28 • 2d ago
 
 ---
 
-**[Alexander Stubb WARNS: &#39;AI Is Going to Destroy Us&#39; Issues ANOTHER Stark Warning at G20 | N18G](https://www.youtube.com/watch?v=iIC8w_F9YEs)**
+**[Your CPU Is a Genius That Sucks at AI #shorts](https://www.youtube.com/watch?v=wQDPCpyNlEQ)**
 
-Artificial intelligence and superintelligence are transforming economies, politics, industry, warfare, and science, creating three ...
+Google used 1000 computers to train an AI. A year later, a Stanford team matched its scale with just 3. Here's how a weaker chip ...
 
-📺 CNBC-TV18
+📺 Mindspace 360
 
-👁️ 13K • 👍 57 • 💬 32 • ⏱️ 3:55 • 10h ago
-
----
-
-**[&#39;AI CATASTROPHE&#39;: World leader predicts DISASTER within six months](https://www.youtube.com/watch?v=6NFHWvhTNjk)**
-
-Former Pentagon chief digital and policy analyst Will Thibeau addresses the G20 fight over AI regulation, arguing the U.S. should ...
-
-📺 Fox Business
-
-👁️ 94K • 👍 778 • 💬 327 • ⏱️ 7:07 • 16h ago
+👁️ 83K • 👍 2K • 💬 32 • ⏱️ 2:57 • 21h ago
 
 ---
 
-**[OpenAI Just Solved Computer Use (Skydive)](https://www.youtube.com/watch?v=XiEGjUuuzh8)**
+**[An AI Takeover Won&#39;t Look Like You Think](https://www.youtube.com/watch?v=pmOhMABTdq0)**
 
-ChatGPT Skydive: https://openai.com/index/meet-skydive/ OpenAI just released ChatGPT Skydive, and it lets ChatGPT use your ...
+Try Brilliant's tutor for free: https://brilliant.org/EpicProgrammer/ . You'll also get 20% off an annual Premium subscription. In 2026 ...
 
-📺 Brock Mesarich | AI for Non Techies
+📺 Epic Programmer
 
-👁️ 175K • 👍 2K • 💬 278 • ⏱️ 9:14 • 1d ago
-
----
-
-**[I Tested ChatGPT&#39;s Skydive. What You Need to Know.](https://www.youtube.com/watch?v=eDxivJuAP6k)**
-
-FREE First Client SOP: ...
-
-📺 Nate Herk | AI Automation
-
-👁️ 166K • 👍 2K • 💬 162 • ⏱️ 22:38 • 14h ago
+👁️ 51K • 👍 444 • 💬 72 • ⏱️ 38:33 • 2d ago
 
 ---
 
-**[Why AI is growing twice as fast as last year](https://www.youtube.com/watch?v=efIGVr3LOF0)**
+**[Dreamina AI Video Generator: Unlimited Nano Banana 3 + HappyWan for Video](https://www.youtube.com/watch?v=TiUoE5CAaUQ)**
 
-In November 2026, a group of external researchers at METR got an inside look at Anthropic, and then sounded the alarm: We are ...
+Try Dreamina:* ...
 
-📺 Palisade Research
+📺 Alex Nord Ai
 
-👁️ 11K • 👍 206 • 💬 45 • ⏱️ 14:47 • 1d ago
+👁️ 45K • 💬 60 • ⏱️ 7:22 • 2d ago
 
 ---
 
-**[AI Is Learning to Be Human. We&#39;re Learning to Depend on It.](https://www.youtube.com/watch?v=Woc9Ecuwv28)**
+**[AI Out of Control? Global Internet Shutdown by 2028! The Biggest Tech Warning Ankit Sir।](https://www.youtube.com/watch?v=enVmhpkUd7s)**
 
-Further Reading Why Do People Develop Emotional Attachments to AI Chatbots?
+AI Out of Control? Global Internet Shutdown by 2028! The Biggest Tech Warning Ankit Sir। Our New Ai Mastery Course⏳ ...
 
-📺 Gabriel Torch
+📺 Ankit Avasthi Insights
 
-👁️ 11K • 👍 413 • 💬 146 • ⏱️ 5:18 • 23h ago
+👁️ 376K • 👍 3K • 💬 180 • ⏱️ 23:56 • 2d ago
 
 ---
 
@@ -381,7 +381,7 @@ Further Reading Why Do People Develop Emotional Attachments to AI Chatbots?
 
 `image-text-to-text` `763.2B`
 
-⬇️ 22,018 • ❤️ 2,952 • 1d ago
+⬇️ 44,508 • ❤️ 3,145 • 2d ago
 
 ---
 
@@ -391,17 +391,7 @@ Further Reading Why Do People Develop Emotional Attachments to AI Chatbots?
 
 `image-text-to-text` `56.8B`
 
-⬇️ 331,870 • ❤️ 9,991 • 7d ago
-
----
-
-**[Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)**
-
-*Atomic Chat*
-
-`image-text-to-text` `26.8M`
-
-⬇️ 12,116,254 • ❤️ 3,889 • 1d ago
+⬇️ 355,962 • ❤️ 10,091 • 8d ago
 
 ---
 
@@ -411,7 +401,17 @@ Further Reading Why Do People Develop Emotional Attachments to AI Chatbots?
 
 `image-to-image` `9.3B`
 
-⬇️ 7,989 • ❤️ 1,237 • 6d ago
+⬇️ 8,624 • ❤️ 1,268 • 6d ago
+
+---
+
+**[Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)**
+
+*Atomic Chat*
+
+`image-text-to-text` `26.8M`
+
+⬇️ 13,017,502 • ❤️ 3,960 • 1d ago
 
 ---
 
@@ -421,17 +421,7 @@ Further Reading Why Do People Develop Emotional Attachments to AI Chatbots?
 
 `image-text-to-text` `20.5B`
 
-⬇️ 4,766,974 • ❤️ 2,299 • 9h ago
-
----
-
-**[Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)**
-
-*Unsloth*
-
-`image-text-to-text` `56.4B`
-
-⬇️ 31,858,394 • ❤️ 4,059 • 6d ago
+⬇️ 5,044,120 • ❤️ 2,325 • 7h ago
 
 ---
 
@@ -441,17 +431,17 @@ Further Reading Why Do People Develop Emotional Attachments to AI Chatbots?
 
 `text-to-audio`
 
-⬇️ 6,745 • ❤️ 898 • 3d ago
+⬇️ 7,849 • ❤️ 937 • 4d ago
 
 ---
 
-**[Nanbeige4.3-3B](https://huggingface.co/Nanbeige/Nanbeige4.3-3B)**
+**[Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)**
 
-*Nanbeige LLM Lab*
+*Unsloth*
 
-`text-generation` `4.2B`
+`image-text-to-text` `56.4B`
 
-⬇️ 14,787 • ❤️ 1,610 • 5d ago
+⬇️ 33,426,285 • ❤️ 4,087 • 7d ago
 
 ---
 
@@ -461,7 +451,17 @@ Further Reading Why Do People Develop Emotional Attachments to AI Chatbots?
 
 `image-to-image`
 
-⬇️ 384,341 • ❤️ 1,067 • 6d ago
+⬇️ 409,761 • ❤️ 1,093 • 6d ago
+
+---
+
+**[Nanbeige4.3-3B](https://huggingface.co/Nanbeige/Nanbeige4.3-3B)**
+
+*Nanbeige LLM Lab*
+
+`text-generation` `4.2B`
+
+⬇️ 16,770 • ❤️ 1,624 • 5d ago
 
 ---
 
@@ -471,7 +471,7 @@ Further Reading Why Do People Develop Emotional Attachments to AI Chatbots?
 
 `image-text-to-text` `56.8B`
 
-⬇️ 4,050 • ❤️ 590 • 4d ago
+⬇️ 4,901 • ❤️ 598 • 4d ago
 
 ---
 
@@ -487,7 +487,7 @@ Further Reading Why Do People Develop Emotional Attachments to AI Chatbots?
 
 A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.
 
-▲ 120 • 💬 7 • ⭐ 12,319 • 15d ago
+▲ 122 • 💬 7 • ⭐ 12,509 • 15d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.02442) • [💻 code](https://github.com/microsoft/FreeHand) • [🔗 project](https://microsoft.github.io/FreeHand/)
 
@@ -501,7 +501,7 @@ A general-purpose agent harness that gives models a shell, memory, and a meter w
 
 Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG
 
-▲ 88 • 💬 6 • ⭐ 3,326 • 7d ago
+▲ 91 • 💬 6 • ⭐ 3,364 • 7d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.15631) • [💻 code](https://github.com/QwenLM/Qwen-SVG) • [🔗 project](https://qwen.ai/blog?id=qwen-svg&show-html=home)
 
@@ -515,7 +515,7 @@ Language conveys meaning through characters, images and videos capture appearanc
 
 Harness² improves agent execution harnesses through recursive task-level refinement and continual harness-level learning, boosting performance across benchmarks without ground-truth verifiers.
 
-▲ 83 • 💬 5 • ⭐ 29,008 • 2mo ago
+▲ 83 • 💬 5 • ⭐ 29,074 • 2mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2610.14224) • [💻 code](https://github.com/google-research/harness2) • [🔗 project](https://harness2.github.io/)
 
@@ -529,9 +529,21 @@ Harness² improves agent execution harnesses through recursive task-level refine
 
 Open Telco provides open datasets and trained models for telecom AI tasks, improving retrieval, reranking, and language model performance.
 
-▲ 1 • 💬 0 • ⭐ 1,533 • 4mo ago
+▲ 1 • 💬 0 • ⭐ 1,543 • 4mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2608.15436) • [💻 code](https://github.com/farbodtavakkoli/OTel) • [🔗 project](https://huggingface.co/farbodtavakkoli)
+
+---
+
+**[Kronos: A Foundation Model for the Language of Financial Markets](https://huggingface.co/papers/2508.02739)**
+
+*Yu Shi, Zongliang Fu, Shuo Chen et al. (7 authors)*
+
+Kronos, a specialized pre-training framework for financial K-line data, outperforms existing models in forecasting and synthetic data generation through a unique tokenizer and autoregressive pre-training on a large dataset.
+
+▲ 66 • 💬 5 • ⭐ 49,628 • 16mo ago
+
+[🎓 arXiv](https://arxiv.org/abs/2508.02739) • [💻 code](https://github.com/shiyu-coder/Kronos)
 
 ---
 
@@ -543,21 +555,23 @@ Open Telco provides open datasets and trained models for telecom AI tasks, impro
 
 Vidu S3 is a family of real-time 1080p video models for character interaction, video editing, and code-driven gaming, built on mixture-of-experts backbones and supporting synchronized stereo views for spatial interaction.
 
-▲ 198 • 💬 3 • ⭐ 1,745 • 13d ago
+▲ 188 • 💬 3 • ⭐ 1,780 • 13d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.05429) • [💻 code](https://github.com/shengshu-ai/Vidu-S3) • [🔗 project](https://github.com/shengshu-ai/Vidu-S3)
 
 ---
 
-**[Kronos: A Foundation Model for the Language of Financial Markets](https://huggingface.co/papers/2508.02739)**
+**[INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models](https://huggingface.co/papers/2607.26056)**
 
-*Yu Shi, Zongliang Fu, Shuo Chen et al. (7 authors)*
+*Junhan Sun, Hao Zhao, Guofeng Zhang*
 
-Kronos, a specialized pre-training framework for financial K-line data, outperforms existing models in forecasting and synthetic data generation through a unique tokenizer and autoregressive pre-training on a large dataset.
+🏢 Zhejiang University
 
-▲ 66 • 💬 5 • ⭐ 49,429 • 16mo ago
+INTACT is an end-to-end JEPA that learns intent-to-action mappings from unlabeled trajectories, enabling fast, search-free policies via distributional action laws with strong transfer and reduced sampling.
 
-[🎓 arXiv](https://arxiv.org/abs/2508.02739) • [💻 code](https://github.com/shiyu-coder/Kronos)
+▲ 16 • 💬 3 • ⭐ 845 • 4mo ago
+
+[🎓 arXiv](https://arxiv.org/abs/2607.26056) • [💻 code](https://github.com/zju3dv/INTACT-JEPA) • [🔗 project](https://zju3dv.github.io/INTACT-JEPA/)
 
 ---
 
@@ -569,7 +583,7 @@ Kronos, a specialized pre-training framework for financial K-line data, outperfo
 
 Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a selected subset) into compact, behavior-preserving implementations that cut downstream token cost. nanolize separates rewriting from verification. An agent rewrites the repository from scratch using a behavioral specification of the original. Tests and baseline outputs on the original repository are strengthened and frozen as behavior checks before testing any new code, verifying that the rewrite preserves the selected behavior. Across nine open-source repositories, including Detectron2, a well-known, large-scale computer vision framework, nanolize reduces code size measured in tokens by 45.3% on average while passing all 715 frozen behavior checks. Across 14 additional repositories spanning seven languages (including C, C++, Rust and Go), code size falls by 58.8% on average, passing all 603 frozen checks. On separate downstream Detectron2 understanding tasks, agents use 36.5% fewer tokens with the rewrite than with the original.
 
-▲ 29 • 💬 3 • ⭐ 1,350 • 9d ago
+▲ 29 • 💬 3 • ⭐ 1,373 • 9d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.10354) • [💻 code](https://github.com/NVlabs/nanolize) • [🔗 project](https://nvlabs.github.io/nanolize/)
 
@@ -583,34 +597,23 @@ Modern open-source libraries accumulate years of optional features, compatibilit
 
 TokenEconomizer reduces recurring token costs of coding agents across sequential real-world tasks by pruning irrelevant tools, injecting micro-skills, and interrupting failure loops.
 
-▲ 25 • 💬 2 • ⭐ 9,285 • 2mo ago
+▲ 25 • 💬 2 • ⭐ 9,315 • 2mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2610.22732) • [💻 code](https://github.com/microsoft/TokenEconomizer) • [🔗 project](https://tokeneconomizer.github.io/)
 
 ---
 
-**[TradingAgents: Multi-Agents LLM Financial Trading Framework](https://huggingface.co/papers/2412.20138)**
+**[HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds](https://huggingface.co/papers/2612.22396)**
 
-*Yijia Xiao, Edward Sun, Di Luo et al. (4 authors)*
+*Hao Ai, Qi Cai, Jingwen Chen et al. (23 authors)*
 
-A multi-agent framework using large language models for stock trading simulates real-world trading firms, improving performance metrics like cumulative returns and Sharpe ratio.
+🏢 HiDream.ai
 
-▲ 177 • 💬 6 • ⭐ 126,433 • 23mo ago
+Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and diffusion reinforcement learning with multimodal rewards. It supports content-adaptive 5--20-second generation at 1080p and ranks first on the VBench leaderboard with a Total Score of 89.74. In Artificial Analysis's Image-to-Video arena, HiDream-O1-Video-1.1 ranks fourth without audio (1131 Elo) and ninth with audio (1129 Elo). HiDream-A1 extends the same objective to agentic, programmable, and interactive worlds. A coding agent constructs executable environments, and modify entity states, physical parameters, and behavior rules. Successive interventions update a persistent world state. Semantic rollouts guide video diffusion, while entity-grounded World Memory supports visual continuity. We specifically construct a new API World Bench to evaluate physical consistency, causal response, and counterfactual behavior in video generation across 38 task families and 1,064 episodes.
 
-[🎓 arXiv](https://arxiv.org/abs/2412.20138) • [💻 code](https://github.com/tauricresearch/tradingagents)
+▲ 76 • 💬 2 • ⭐ 202 • 2d ago
 
----
-
-**[Efficient Memory Management for Large Language Model Serving with
-  PagedAttention](https://huggingface.co/papers/2309.06180)**
-
-*Woosuk Kwon, Zhuohan Li, Siyuan Zhuang et al. (9 authors)*
-
-PagedAttention algorithm and vLLM system enhance the throughput of large language models by efficiently managing memory and reducing waste in the key-value cache.
-
-▲ 83 • 💬 1 • ⭐ 86,094 • 39mo ago
-
-[🎓 arXiv](https://arxiv.org/abs/2309.06180) • [💻 code](https://github.com/vllm-project/vllm)
+[🎓 arXiv](https://arxiv.org/abs/2612.22396) • [💻 code](https://github.com/HiDream-ai/API-World)
 
 ---
 
@@ -624,7 +627,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 28.8k • 🔱 2.2k • 1d ago
+⭐ 29.7k • 🔱 2.3k • 2d ago
 
 ---
 
@@ -634,7 +637,7 @@ Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS runni
 
 `Assembly` `assembly` `avx2` `bare-metal` `gpu` `llm`
 
-⭐ 8.6k • 🔱 1.3k • 1h ago
+⭐ 8.7k • 🔱 1.3k • 4h ago
 
 ---
 
@@ -644,7 +647,7 @@ Your own uncensored AI on your computer or phone. One command checks your device
 
 `Python` `abliterated` `cli` `gguf` `llm` `local-ai`
 
-⭐ 7.0k • 🔱 728 • 1d ago
+⭐ 7.1k • 🔱 735 • 2d ago
 
 ---
 
@@ -654,7 +657,7 @@ The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 
 
 `TypeScript` `agent-skills` `ai-agents` `ai-game-generator` `claude-code` `codex`
 
-⭐ 7.0k • 🔱 1.0k • 6m ago
+⭐ 7.0k • 🔱 1.0k • 26m ago
 
 ---
 
@@ -674,7 +677,7 @@ KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo 
 
 `TypeScript` `3d` `ai-companion` `android` `bongo-cat` `bongocat`
 
-⭐ 3.4k • 🔱 435 • 22h ago
+⭐ 3.5k • 🔱 437 • 3h ago
 
 ---
 
@@ -684,7 +687,7 @@ There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen A
 
 `TypeScript` `ai` `app` `crdt` `docx` `editor`
 
-⭐ 3.2k • 🔱 253 • 3d ago
+⭐ 3.3k • 🔱 252 • 3d ago
 
 ---
 
@@ -694,7 +697,7 @@ The reverse engineering engine built for AI agents. Decompile whole binaries in 
 
 `Rust`
 
-⭐ 3.1k • 🔱 385 • 5h ago
+⭐ 3.1k • 🔱 387 • 16h ago
 
 ---
 
@@ -704,17 +707,17 @@ Curated factory of every free AI API : 89 verified providers, 458 free models & 
 
 `Python` `awesome-list` `free-llm-api`
 
-⭐ 3.0k • 🔱 358 • 5d ago
+⭐ 3.0k • 🔱 362 • 5d ago
 
 ---
 
-**[sol1560/Captae](https://github.com/sol1560/Captae)**
+**[doorlessai/explainer-video](https://github.com/doorlessai/explainer-video)**
 
-Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants
+Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.
 
-`Rust` `browser-extension` `downloader` `mcp` `media-library` `rust`
+`HTML` `agent-skills` `claude-code` `claude-skills` `code-animation` `codex`
 
-⭐ 2.5k • 🔱 297 • 13d ago
+⭐ 2.5k • 🔱 367 • 7h ago
 
 ---
 
