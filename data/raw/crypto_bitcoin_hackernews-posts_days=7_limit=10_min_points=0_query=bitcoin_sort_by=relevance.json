@@ -5,20 +5,6 @@
   "days": 7,
   "posts": [
     {
-      "title": "13 Quantum Computers with 1450 Qubits Could Crack a Bitcoin Key in 21 Seconds",
-      "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
-      "hn_url": "https://news.ycombinator.com/item?id=50828826",
-      "author": "kristianp",
-      "points": 87,
-      "num_comments": 2,
-      "created_at": "2026-12-09T21:04:49Z",
-      "object_id": "50828826",
-      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg",
-      "description": "Google researchers estimate that networked quantum computers could break Bitcoin's cryptography before transactions are confirmed.",
-      "favicon": "https://cdn.decrypt.co/wp-content/themes/decrypt-media/assets/images/favicon-96x96.png",
-      "site_name": "Decrypt"
-    },
-    {
       "title": "Bloomberg: The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
       "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-faithful-losing-religion-cashing-140000026.html",
       "hn_url": "https://news.ycombinator.com/item?id=50884641",
@@ -143,9 +129,23 @@
       "description": "As a cryptographer who has worked in and around Bitcoin for over a decade, I am seriously concerned about the recently discovered attack on elliptic curves. This post explains why. (In cryptography, an \u201cattack\u201d is any method for breaking a scheme, such as computing a private key from a public key, whether or not it is feasible to carry out. Discovering a new attack thus does not by itself mean that anyone can break keys today.)  TL;DR: Two AI labs appear to have found a real weakness in elliptic...",
       "favicon": "https://delvingbitcoin.org/uploads/default/optimized/1X/863d31b22a9d4d4072777bffb9b9ded86a1638bc_2_180x180.svg",
       "site_name": "Delving Bitcoin"
+    },
+    {
+      "title": "Caribbean leader alleges 'hysteria' over Bitcoin investor's libertarian enclave",
+      "url": "https://www.ft.com/content/d5b1dfb6-aea2-4bda-b8f3-ec628a3b488a",
+      "hn_url": "https://news.ycombinator.com/item?id=50909706",
+      "author": "JumpCrisscross",
+      "points": 3,
+      "num_comments": 0,
+      "created_at": "2026-12-15T19:44:49Z",
+      "object_id": "50909706",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": "ft.com"
     }
   ],
-  "total_hits": 25,
+  "total_hits": 24,
   "has_metadata": true,
-  "fetched_at": "2026-12-16T17:28:39.306982+00:00"
+  "fetched_at": "2026-12-16T23:30:50.765829+00:00"
 }
