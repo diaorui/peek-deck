@@ -5,6 +5,46 @@
   "search_query": "ethereum",
   "articles": [
     {
+      "headline": "Ethereum leads way as large cryptocurrencies fall",
+      "source": "MarketWatch",
+      "source_url": "https://www.marketwatch.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVzh1dFRLSFVDaHF0Um5ESUZDYUE1ckk2dVZrWExhYWdqeEg0dVFYUmo0b3JFWV9FM0dxYUVpcDhrREtXOGdBSVEtR3h4dUpGbEF2NFdnTHlMMkl1WTVWM1NpcTJ3T2hvYlNzcnNmQmRLa3ZQcHhXOV9mbEFIMTh3eUl0dE5yRUQyZzdZdGRTdm4zckVEWTBkZXlXb3pwYUtHRjZzWnI5OGVCRlZzZHc?oc=5",
+      "pub_date": 1797433200.0,
+      "article_url": "https://www.marketwatch.com/data-news/ethereum-leads-way-as-large-cryptocurrencies-fall-a437c326-52ec25b57b6f",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Tether Overtakes Ethereum To Become Second Biggest Crypto",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcnNTT1Rsd3p3cmlXNmpnY3NmTGhSWTBXOGJIQWh5V3gwY0wyazdKSU9PaEJicDdNZU12LXdoSHROR25jVzlLYnZxVzl4NlEzZnl6WkFqSklURXdHWTEtcVBBRFIxQlpYV3lJVmNSN3lMOEtsbURaRE5yOWtIZ1FZSHp2UzlKcDNXQ0d4VnBrRTRhR1dhdXZiREJHWmpYQUF5RHlyVWh6dw?oc=5",
+      "pub_date": 1797430920.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/tether-overtakes-ethereum-become-second-142200073.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/b718b51997a442a009dd190541a9551015338ce7ca75c0ad63e31a2f1be50c17/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcryptoprowl_304%2F32cbbc8f36323a7886540a815ac753a8.jpg_up.jpg",
+      "description": "The stablecoin issued by Tether (CRYPTO: $USDT) has overtaken Ethereum (CRYPTO: $ETH) to become the second largest ..."
+    },
+    {
+      "headline": "Ethereum\u2019s Glamsterdam Goes Live on Final Testnet",
+      "source": "The Defiant",
+      "source_url": "https://thedefiant.io",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYVlvanRseXBhZGFtWGV6SFFxRkVaaDVVazNCRUtla294bXE1WHVieGVvMzZtQ2VTY3p2RUtVZ1lseXh2dW0welgyc0FyY2g0eDJWRkhIT2d2Ri1adWRjTjRkSmRVWURDd1VpYjdQT3o2d3dNZ0R1c04zeDhfZ3VxNVR3NzJ5VXZqLUp4dXZJQ0hidw?oc=5",
+      "pub_date": 1797397462.0,
+      "article_url": "https://thedefiant.io/news/blockchains/ethereum-s-glamsterdam-goes-live-on-final-testnet",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "BitMine stock at risk of a steep crash as Tom Lee\u2019s Ethereum bet unravels",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTEd3c1VlbVRnazdHVTNmUi1FZmY5bVgtY01SYlZDNGJDNXNMeVVNWVdmcUNoVFpjTlBGUXFkOGM2Tm9xQTdYRVNWZHF3amMwMkxiQTVxSjZFU2NHbW1LN3dIY0Ftam9CbDNOdkRyVkdPaGdrTXFRaDhxcXRsdWI5aW9CdVFvQmlVQXgzNllHVVU5cENIU0hPV0huNXF3eEMyajZQZnpsc19YUHdkZkIzWGVkdm83cUIyYW5mSTBGUkVYMzM2MXpkVTF3?oc=5",
+      "pub_date": 1797346500.0,
+      "article_url": "https://www.tradingview.com/news/invezz:b83c2a2ad094b:0-bitmine-stock-at-risk-of-a-steep-crash-as-tom-lee-s-ethereum-bet-unravels/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "BitMine stock has continued its strong sell-off and is now hovering at its lowest level since June last year. BMNR has fallen for eight consecutive weeks, with its market capitalization plunging to $7.09 billion from a peak of $16.7 billion. This drop has coincided with the ongoing Ethereum and BMN\u2026"
+    },
+    {
       "headline": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com",
@@ -25,34 +65,24 @@
       "description": "Tom Lee's Bitmine has bought Ethereum every week for a year and a half. That streak is now almost out of room to run."
     },
     {
-      "headline": "Ethereum Price Forecast: BitMine buys 7.5K ETH as Glamsterdam nears Hoodi testnet",
-      "source": "FXStreet",
-      "source_url": "https://www.fxstreet.com",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPajNhLUVUd3hmTE5fbnZZWS1KV2ZxeW1iRFE0VXVpNVZwUE1KLWJWTGYteG81SWs4OGlHWnZWYnNibnJDN2pSOUtlN3I1am84MVVtR21GQUtuaHItaVdrRmpRaWR0ZEQ3NTNXd1pValNSZzZLX1VaQnhDSzZuRHV5d3hTZXBkanNGck1vNHlaUktiR2ZXcWRBOXBEVDNwcWp5WE1HN1pkekhGV1NKbF96RkROb2J0RHZYZkRKdWJTUFpxMmFTOFlwaDZWX18tenBydmlFajZR?oc=5",
-      "pub_date": 1797297695.0,
-      "article_url": "https://www.fxstreet.com/cryptocurrencies/news/ethereum-price-forecast-bitmine-buys-75k-eth-as-glamsterdam-nears-hoodi-testnet-202612150121",
-      "image": null,
-      "description": null
+      "headline": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
+      "source": "The Block",
+      "source_url": "https://www.theblock.co",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTGNzcnlJVWtiYVNqUjRVckh0TVNKOWdTQ2I5TC1BX3d2aUFKaC10T3dJOXdnY2RGMUNwLXhqWTZNa3hnNkMtTUI1QkNsUklxZ1JNQ24wT2ZMOXRSc19sRGVyZVh3UlA4ZlRPcWNOdG9fcERoeE9VSUM3azJxUHBFUFVnTllWZ0o1eWpYRWQ1ak8xS2Z4Vmc0eGd1UXRxVVhoMEZOeQ?oc=5",
+      "pub_date": 1797319200.0,
+      "article_url": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/getty-buterin-scaled-e1797318205728.jpg",
+      "description": "Buterin noted that upgrading beyond a 160-bit width would be 'overkill' that would require the network to change its address format."
     },
     {
-      "headline": "Bitcoin, Ethereum, XRP, Dogecoin Slip as Wholesale Inflation Runs Hot: Analyst Says BTC Correction 'Could",
-      "source": "Benzinga",
-      "source_url": "https://www.benzinga.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0U5Qzh2ZUM5LVNYcXAwZXZDMXdLbVpVSUVwQk1BQVFjcTNnckJDYTFNRGpIbGVXRWxJX1hoZHNid3NDdmVzbEJ3OTM4T3B4UUtBTzlHV0hBNDc4Z3Qwb0RzSTJJLVZmZ3c2S19BazAweVNTWU9QeENkT1dzelF3cHJBTE85ZHVDSE1CY1R2a1EtYzNieDc0RVp5Q0tHd1dlRTk4eUNaUlB1VTg?oc=5",
-      "pub_date": 1797386927.0,
-      "article_url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64191457/bitcoin-ethereum-xrp-dogecoin-crypto-market-9",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
-      "source": "Decrypt",
-      "source_url": "https://decrypt.co",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYkdCRTZBay1zVDFNS3VHOVdBUnQtazltQzI2QThRTUdnNi11RWNYZWF5aGZndEhudHA2RDNYVzhmS1dyNlVJajRDWEp1Y1V0V0c1V2lIbFZTRWk4WGRlM2RLYjBTbUlHRm1oTlFiVXpVQkNSejAtZ0FILVYtZTY5QWFaZ1Y4ZFVzSlYwc19zLTJHYkEyeXlzTk9pZkxwb2FKeWp1RUhXT2JyUQ?oc=5",
-      "pub_date": 1797335446.0,
-      "article_url": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
-      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Ethereum-Vitalik-Buterin-decrypt-style-decrypt-source-01-gID_7.png",
-      "description": "Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade."
+      "headline": "Binance, 3iQ and Ethereum Institutional add momentum to Abu Dhabi\u2019s digital finance ambitions",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQczl5UU44ZWwtMHRQNjUxQXRfN29sQno5VGlnSEZubjIzbWZFVjd5bVp4MnNZWlZSMzhJeUFPaFdXOVRhd1NUQmZfVVZRQzJKODcxVWxMY0NEV0Vva2pieHBRcVlKVUZfMVJXXzZRNnlLNThVRXZxajZXbjFKWjYzUzhfb3pnR0EwM3BpZHZ1elVBUEFRSDBHTlhIRk9Iem9MYnNYUUZlUEZQZEJBUnAwZGgwcUQycGtuQmkxZW1WSEY?oc=5",
+      "pub_date": 1797421680.0,
+      "article_url": "https://fortune.com/2026/12/16/binance-3iq-and-ethereum-institutional-add-momentum-to-abu-dhabis-digital-finance-ambitions/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/ADGM.jpg?resize=1200,600",
+      "description": "Ethereum Institutional\u2019s arrival, a Binance tokenization partnership, and regulatory advances for digital assets underscore Abu Dhabi\u2019s growing ambition to establish itself as a leader in the digital finance landscape."
     },
     {
       "headline": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
@@ -60,51 +90,21 @@
       "source_url": "https://unit42.paloaltonetworks.com",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0ySHdwbk9FeGRKaXRPd19uSDlDOFkxQTUyUkowQmRhRmVxaThpbUVzR1RjN3FWcVZvQ2gydVNyWTlYOXJYMWlPaEltc2RDWUZfZDg1dl8tVGYtaEgwTjRwSXN3OXlTV0NvMHp4ZEg2aEhRVGo3UTZnQkdIaw?oc=5",
       "pub_date": 1797347276.0,
-      "article_url": null,
-      "image": null,
-      "description": null
+      "article_url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+      "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/07_Malware_Category_1920x900-5.jpg",
+      "description": "Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory."
     },
     {
-      "headline": "Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff",
-      "source": "The Block",
-      "source_url": "https://www.theblock.co",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVy1hWTMzb0EwX0RNc2lzNjFtMGxqM0hqd29mOW1JU01Ucjdwd0Jyckd3NVdBcDA4T1NlMzVtdmFYM2F2ODBZOGxMWWIyeWJpaUVxWjFuTW96NmYydmQwVTBfc21IbmtWbzFKSlhLdmlCSHdGNnZ3THRsMXJ3VkJIb1BVWTZaV2J5YmZZQUZOSUFsenMyQW1UdF9uQkttZlh1MmE5WVg0bHVNWkFrTlBGb0JOaEprUW5Jb25ib0FLc2NuUVhrRkZlS3F2OA?oc=5",
-      "pub_date": 1797336180.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now",
-      "source": "The Motley Fool",
-      "source_url": "https://www.fool.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ05oYWVNV2otQWp3ZWtMQVl5cXdxSURNbGRJS19PVERpU081bEsxd1dwcEFzVzlXdkJ6VlpCSXd2NlVrRU9ISUctME4xamhjWS1vYkRMV3hhYkxGTHNCaVJTNWk3d0dFVlBMeXVsM0lYaUNmRzRnbmhINkxZck8tZmlOeE9WQVF1aG1qdHVJd09lVWVhdUlHdlp6N0VTWkppQjFxR3Q4ODBINDF5MHpoam5XZV9XM0x2RDdjMGl4NGU1elJYZUE?oc=5",
-      "pub_date": 1797156301.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Current price of Ethereum for December 15, 2026",
-      "source": "Fortune",
-      "source_url": "https://fortune.com",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4TG5SbERFVVd0OVUzS3FvX3EzRUpUWDJHRkVrcjdFcjlWRTBPQVVEMzJMYUY3YVBqYm1fakoxdEpZZjRtVGN4MlktRE1la1VfY2s2Ukc4eEhEa3JKN2hWQjVZdlItR2ph?oc=5",
-      "pub_date": 1797350590.0,
-      "article_url": "https://fortune.com/article/price-of-ethereum-12-15-2026/",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-15.jpg?resize=1200,600",
-      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
-    },
-    {
-      "headline": "What $1,000 in Bitcoin, XRP or Ethereum 5 Years Ago Is Worth Today",
-      "source": "24/7 Wall St.",
-      "source_url": "https://247wallst.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeEUwMXFmdVFMekROSGJNRGdwbTcweGozU3R2UV9Ddm9CRDdDZThTeVpsaVQzTmVLTEJYd1l1Ump3d3FxZkc4dnY4QVJiQVdIZ0dkelhLdTZ6VkRkam5VTnhJa1pHRE9pdUw5c2JtQ2hVSm5sUmlacGlvMnVHVU1BcDJSeWxHRUJ6RUdxX2ZJZ1VEVkxwUWJqLVg2aU9PWU5XUUxIcElKR0pvLXNSTm5MQWl6bDF2ZWRCZ2RDRW1Hcw?oc=5",
-      "pub_date": 1797383460.0,
-      "article_url": null,
+      "headline": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple \u2013 BTC, ETH and XRP steady but remain vulnerable after recent crypto downturn",
+      "source": "FXStreet",
+      "source_url": "https://www.fxstreet.com",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNM2JKcloxZnRwTVRzcTUyZGhpaWFGeEs1ZDFrQW5QUDZUUFNKdzZlMHBKS3lLdmhTcVpqSDZLdVhrZlBzVlJzRklob0VfUW9KQXFudGh4Z1M3X085VEtXRzBnalNmV0VzM3FDOHF0aXJxSHVaNk9JNkJ1Y2RiajFWZC1NY2ZHc3phVzd2cTgzMnRuU1RKanlCOVI1Y2VJUDlkQUR1R1ctTnVlX1JFTDAxQWozNnEyV2x2RGhPUEhHVDRZNDBBVkJnSUpOVFdNZE5MN2F6cjJYSmhiTEM4RnJSSzZodzVUTklobUgzMV9wUmVLTkhJWlpmNHNVbEZlN3BYWC1IWWgwajlWZkRR?oc=5",
+      "pub_date": 1797392153.0,
+      "article_url": "https://www.fxstreet.com/cryptocurrencies/news/top-3-price-prediction-bitcoin-ethereum-ripple-btc-eth-and-xrp-steady-but-remain-vulnerable-after-recent-crypto-downturn-202612160335",
       "image": null,
       "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-16T06:21:16.764099+00:00"
+  "fetched_at": "2026-12-16T17:29:11.985769+00:00"
 }
