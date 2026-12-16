@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-16T17:29:14.673339+00:00'
+updated: '2026-12-16T23:31:17.847150+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
+- social
 - news
 - videos
-- social
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 16, 2026 17:29 UTC):** Top headline: "Eric Trump’s Robotics Company Is in Deep Financial Trouble" (Futurism).
+**Summary (as of Dec 16, 2026 23:31 UTC):** Top headline: "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics" (Fortune).
 
-**Last Updated:** December 16, 2026 at 17:29 UTC  
+**Last Updated:** December 16, 2026 at 23:31 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -112,47 +112,39 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
+**[Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics](https://fortune.com/2026/12/16/physical-intelligence-unveils-a-new-robot-brain-as-openais-skydive-fuels-talk-of-a-chatgpt-moment-for-robotics/)**
+
+The new Physical Intelligence model combines language, reasoning, and motor skills
+
+Fortune • 8h ago
+
+---
+
 **[Eric Trump’s Robotics Company Is in Deep Financial Trouble](https://futurism.com/robots-and-machines/eric-trump-robotics-company-deep-financial-trouble)**
 
 The Eric Trump-backed robotics startup Foundation is in deep financial straits, Forbes reports, as it scrambles to secure funding.
 
-Futurism • 20h ago
+Futurism • 1d ago
 
 ---
 
-**[Food delivery robots rolled out in city](https://www.bbc.com/news/articles/c6x2wdw70pjyo)**
+**[Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation](https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/)**
 
-New self-driving robots start delivering food in Nottingham, but a sight loss charity voices concerns.
-
-BBC • 2d ago
+Forbes • 4h ago
 
 ---
 
-**[Why robotics could have its moment in 2027](https://finance.yahoo.com/video/why-robotics-could-have-its-moment-in-2027-160109323.html)**
+**[Faraday Future To Exit Vehicle Manufacturing To Bet on Robotics](https://finance.yahoo.com/technology/ai/articles/faraday-future-exit-vehicle-manufacturing-233008105.html)**
 
-"In the Loop" host Ejaaz Ahamadeen discusses how OpenAi's (OPAI.PVT) latest release Skydive, can take robotics to the next level,
+Quick Read Faraday Future (NASDAQ:FFAI) plans to sell its automotive business and exit vehicle manufacturing, redirecting resources toward Physical AI, robotics and AI VisiCabin technology. The company says it has received interest from potential buyers and will pursue a global...
 
-Yahoo Finance • 1h ago
-
----
-
-**[Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT](https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot/)**
-
-The Robot Report • 1h ago
+Yahoo Finance • 1d ago
 
 ---
 
-**[Boston Dynamics and Veho Partner to Bring Advanced Robotics to Parcel Delivery](https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/)**
+**[Boston Dynamics and Veho Partner to Bring Advanced Robotics to Parcel Delivery](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTXR4cjRlaVlOV3VTUkJ5MjE1cHVIOXZCTkR5YUg2TVFTbVFFTjdyMi1oY2JYRXVpVWl6M05qeFJTYjEtWmdBdFZXRmZyQ2oybmdnU0tja0lkSkFjRjVCUHV4LUMweExSLU1xMFpKQ0stZjMyYng2OWpQQVBhd3ZkNnBRUUhoVEJmanU3STd2eHE0VXZ4VDkxaVo0amJnTy05UFd1TDhwQnVBZk5LY2d6Sw?oc=5)**
 
-Boston Dynamics • 23h ago
-
----
-
-**[AI taught robots to think. Now they need to learn to move.](https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/)**
-
-Frontier models can tell a robot what to do, but carrying those instructions out must be learned on the robot’s body.
-
-MIT Technology Review • 1d ago
+Boston Dynamics • 1d ago
 
 ---
 
@@ -164,9 +156,19 @@ TechCrunch • 1d ago
 
 ---
 
-**[Robots Fail All The Time. This Startup Just Raised $6 Million To Monetize That](https://www.forbes.com/sites/johnkoetsier/2026/12/15/robots-fail-all-the-time-this-startup-just-raised-6-million-to-monetize-that/)**
+**[Ping-Pong Robot Is a Breakthrough for Humanoids](https://spectrum.ieee.org/ping-pong-humanoid-robot)**
 
-Forbes • 17h ago
+Handling a fast, tiny ball tests real-world humanoid robots
+
+IEEE Spectrum • 1d ago
+
+---
+
+**[AI taught robots to think. Now they need to learn to move.](https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/)**
+
+Frontier models can tell a robot what to do, but carrying those instructions out must be learned on the robot’s body.
+
+MIT Technology Review • 1d ago
 
 ---
 
@@ -174,13 +176,15 @@ Forbes • 17h ago
 
 One of the most significant changes highlighted by the officer was the development of dedicated intelligence-gathering capabilities for troops maneuvering deep inside enemy territory.
 
-The Jerusalem Post • 5h ago
+The Jerusalem Post • 11h ago
 
 ---
 
-**[How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors](https://news.google.com/rss/articles/CBMibEFVX3lxTE1aZk5BWGY4RlE3cEpLRU5sVEdQTlBaTDc2MUxWNDFneElIMm5zd0lBc0pOMDZSNFlPQkdFUDdXYmVPcVlhNzl4c3Y4UVExcElzSXlkc2xsZjJENHJ2dFFwRk5UdnpOQUNZcVhpaA?oc=5)**
+**[How AI and robotics are speeding up crop breeding in China](https://news.cgtn.com/news/2026-12-16/How-AI-and-robotics-are-speeding-up-crop-breeding-in-China-1SVrPzsFXsQ/p.html)**
 
-IEEE Spectrum • 1d ago
+In a greenhouse in Beijing, a robot gently pushes aside tomato leaves with one arm and uses a fine brush attached to the other to transfer pollen from one plant to another. The entire process takes about 10 seconds.In Shanghai, researchers can simulate
+
+CGTN • 10h ago
 
 ---
 
@@ -194,7 +198,7 @@ Tesla's new Optimus robot footage from the Battersea Power Station Christmas eve
 
 📺 Williamson
 
-👁️ 262K • 👍 3K • 💬 238 • ⏱️ 29:09 • 21h ago
+👁️ 267K • 👍 3K • 💬 290 • ⏱️ 29:09 • 1d ago
 
 ---
 
@@ -204,17 +208,7 @@ We review some of the top humanoid robot stories of 2026 to talk about where thi
 
 📺 CNET
 
-👁️ 28K • 👍 269 • 💬 16 • ⏱️ 3:57 • 3d ago
-
----
-
-**[Marshawn Lynch Has Too Much Fun at Boston Dynamics Robotics Lab | ‘N Yo’ City](https://www.youtube.com/watch?v=LnYFcrR-L5g)**
-
-Marshawn heads to Boston to check out the robots at Boston Dynamics, one of the world's leading robotics companies, in the ...
-
-📺 Sports On Prime
-
-👁️ 159K • 👍 2K • 💬 124 • ⏱️ 15:04 • 5d ago
+👁️ 28K • 👍 270 • 💬 16 • ⏱️ 3:57 • 3d ago
 
 ---
 
@@ -224,7 +218,7 @@ Amazon and its founder Jeff Bezos have long had a keen interest in robotics. Bez
 
 📺 CNBC
 
-👁️ 297K • 👍 2K • 💬 557 • ⏱️ 3:58 • 3d ago
+👁️ 300K • 👍 2K • 💬 562 • ⏱️ 3:58 • 3d ago
 
 ---
 
@@ -234,7 +228,17 @@ sayginyalcin.de Thank you Engine AI for showing us your impressive robots! --- D
 
 📺 Saygin Yalcin
 
-👁️ 84K • 👍 792 • 💬 55 • ⏱️ 14:22 • 2d ago
+👁️ 88K • 👍 812 • 💬 56 • ⏱️ 14:22 • 2d ago
+
+---
+
+**[Marshawn Lynch Has Too Much Fun at Boston Dynamics Robotics Lab | ‘N Yo’ City](https://www.youtube.com/watch?v=LnYFcrR-L5g)**
+
+Marshawn heads to Boston to check out the robots at Boston Dynamics, one of the world's leading robotics companies, in the ...
+
+📺 Sports On Prime
+
+👁️ 165K • 👍 2K • 💬 130 • ⏱️ 15:04 • 5d ago
 
 ---
 
@@ -248,14 +252,6 @@ A Big Robot Competition Was Coming to the City, Then Six Sisters Built a Fighter
 
 ---
 
-**[SPEED Tries To KICK a ROBOT That Instantly Gets Back Up😭 #ishowspeed #shenzhen #robot #china](https://www.youtube.com/watch?v=DtZOCbbJick)**
-
-📺 Cup Of Trending 
-
-👁️ 7.1M • 👍 139K • 💬 5K • ⏱️ 0:49 • 6d ago
-
----
-
 **[IShowSpeed KICKS a Chinese Robot… BUT IT WON&#39;T STAY DOWN! 😭🤖](https://www.youtube.com/watch?v=UvpDGsvwyX8)**
 
 BRO CAN'T BELIEVE THIS ROBOT! During his China IRL Tour in Shenzhen, IShowSpeed gets permission to kick a ...
@@ -266,13 +262,11 @@ BRO CAN'T BELIEVE THIS ROBOT! During his China IRL Tour in Shenzhen, IShowSpeed 
 
 ---
 
-**[ISHOWSPEED Vs. CHINA&#39;S CRAZIEST ROBOTS!](https://www.youtube.com/watch?v=-pJOBab9prc)**
+**[Robots Rise Up Against Their Oppressors #shorts #edit #video #MovieClips #DramaRecap #robot](https://www.youtube.com/watch?v=-twi22Yg9r4)**
 
-ISHOWSPEED Vs. ROBOTS in China! JOIN SPEED GANG - https://youtube.com/@SpeedUniverse #ishowspeed #china #robots.
+📺 Vorythix Mode
 
-📺 SpeedUniverse
-
-👁️ 1.1M • 👍 9K • 💬 410 • ⏱️ 39:19 • 6d ago
+👁️ 596K • 👍 12K • 💬 170 • ⏱️ 0:49 • 4d ago
 
 ---
 
@@ -280,7 +274,17 @@ ISHOWSPEED Vs. ROBOTS in China! JOIN SPEED GANG - https://youtube.com/@SpeedUniv
 
 📺 Prasadtechshorts
 
-👁️ 215K • 👍 7K • 💬 136 • ⏱️ 1:21 • 5d ago
+👁️ 217K • 👍 7K • 💬 137 • ⏱️ 1:21 • 5d ago
+
+---
+
+**[IShowSpeed FINDS a ROBOT That Copies EVERYTHING He Does! 😳🤖](https://www.youtube.com/watch?v=2bfRb_V0-Zw)**
+
+BRO FOUND A REAL-LIFE MIRROR ROBOT! During his China IRL Tour, IShowSpeed encounters an insane robot that ...
+
+📺 Speedyshorts
+
+👁️ 958K • 👍 21K • 💬 379 • ⏱️ 0:55 • 4d ago
 
 ---
 

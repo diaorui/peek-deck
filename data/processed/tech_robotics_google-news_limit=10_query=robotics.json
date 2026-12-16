@@ -5,6 +5,16 @@
   "search_query": "robotics",
   "articles": [
     {
+      "headline": "Physical Intelligence unveils a new robot brain as OpenAI\u2019s Skydive fuels talk of a \u2018ChatGPT moment\u2019 for robotics",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRkVPZVNBbklBa1JYN0lxSldjeG1FVmx2RjQ4c2FURFphUng0UjRXSFhDSXJrMkJ0MFE0OElDZDB1TG5KZ0ZueW1YRGJtUmc2WEljc0pwcW5OZ0MtR2N4RHk0UlNIRUlyRUl6SG1yUUZjOUJ3VjJVYU51Q2ZOZFk5elpZS095ZW9mZWlEM0w4REtaY3dDVGpNc2hvRzFJajhZc1NOOUJaRE1nRURyY1pibEpTemFmNzY5ZjZWXzg2UEhRZEFwX3Y1MHRyUDVGTDRKMUR2N082RVlfdw?oc=5",
+      "pub_date": 1797433200.0,
+      "article_url": "https://fortune.com/2026/12/16/physical-intelligence-unveils-a-new-robot-brain-as-openais-skydive-fuels-talk-of-a-chatgpt-moment-for-robotics/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2291650144_5cd2d5-e1797419000473.jpg?resize=1200,600",
+      "description": "The new Physical Intelligence model combines language, reasoning, and motor skills"
+    },
+    {
       "headline": "Eric Trump\u2019s Robotics Company Is in Deep Financial Trouble",
       "source": "Futurism",
       "source_url": "https://futurism.com",
@@ -15,34 +25,24 @@
       "description": "The Eric Trump-backed robotics startup Foundation is in deep financial straits, Forbes reports, as it scrambles to secure funding."
     },
     {
-      "headline": "Food delivery robots rolled out in city",
-      "source": "BBC",
-      "source_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RSklPYWVqZlRCZ0JETGY0Y1pzdUN3VW5lTk5XVk1KRS1zX0R5VmY0OS1CVkVWTWxSSy0zYmRIYzJVbWZqUmhOb2dlQ25GR1ZqclBFalJEU2d5WEU?oc=5",
-      "pub_date": 1797228731.0,
-      "article_url": "https://www.bbc.com/news/articles/c6x2wdw70pjyo",
-      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/4789/live/1b5a6110-f576-11f1-bfbb-f7af3aca34ba.jpg",
-      "description": "New self-driving robots start delivering food in Nottingham, but a sight loss charity voices concerns."
-    },
-    {
-      "headline": "Why robotics could have its moment in 2027",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUWZDbkNsQTd3NHNEQVllMGFMZkxIRE9kdDFEd2psU2FoMmxCSEtqUGZUQTJvWjNnSzBMcUxGcW45UkFtcTllRGlIZXJuS3VsMGQwVDZRYmN6RW5lWTNpa1JES3RWZ2dmc3pVTmNtNzFPWXZVNkhZblpMN3JSQUgyX3pHT2JXM0ViYTlOWDgwb2RhUHc?oc=5",
-      "pub_date": 1797436869.0,
-      "article_url": "https://finance.yahoo.com/video/why-robotics-could-have-its-moment-in-2027-160109323.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/eb0f131f80c55455a3357b8fe055176094cf21b950171235e94b66a1b6009d11/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1797436873886_7346.jpg",
-      "description": "\"In the Loop\" host Ejaaz Ahamadeen discusses how OpenAi's (OPAI.PVT) latest release Skydive, can take robotics to the next level,"
-    },
-    {
-      "headline": "Inside Siemens\u2019 humanoid robot tests with PIA Automation and AGIBOT",
-      "source": "The Robot Report",
-      "source_url": "https://www.therobotreport.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ0dwRE9FUWp2cnNRQkliRnJ1WUdJMm9XQXZ6d2pDTE1mUm91bjFxU19YQTBjeWhZTnFGUl9XcHEyUFN5Ukh2UmhTVVIyYmpmOTgtZUxHMlJkclZONEdadmZUbTFYUmc3aU8tQkFfOS1OVUk5elhpcEZUOWhPdjlKYmpaYkVEQ1hTajAzeHpoVW1XdnlaRmFhWmZfbHV4RjQ?oc=5",
-      "pub_date": 1797437265.0,
-      "article_url": "https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot/",
+      "headline": "Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUU9CNnJqMXhya3haM1FqMnNhRGNBUERnWmFGbXc3Nm4yaXVpRWZ4cEwyeUI1WEFjVjdwT3pYaElBckViSUpUTTdZRWszUmM2U1VaVFhnN0dfLTFnVXljX0haODBGMkZQLWUwalRTcDN4ZEs1RC11QUtmMTBudDJWRkc3V1lzTERBNnNRSTZuWjNNM243YmwtOFR1OWc5RnNCUzlEOXVESmE0emt4cWthUk8tWEtENmhqSHBjOW5RblYtRHFJcTJr?oc=5",
+      "pub_date": 1797447886.0,
+      "article_url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Faraday Future To Exit Vehicle Manufacturing To Bet on Robotics",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR0c4Q3ItZENVODZ5MUlrMGc4T1RQeTRielJBQnh1MVg0RFc1dzBCbUhQcDhVX1BCVzBLU0puTlk3UFRwSHU1WkI0UnhPZHdOblYya2dMNDBIZ1dtX2JPRUpSUDdyWkU3SEpYeWRrVC1OZFpxekhnTU9uVk9nZ1MwUWM3aGhNSUozQzdnNW1XM19tbHVYVmhQNndtY3lnaWlkN2x4eUs3dWc?oc=5",
+      "pub_date": 1797377408.0,
+      "article_url": "https://finance.yahoo.com/technology/ai/articles/faraday-future-exit-vehicle-manufacturing-233008105.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/f79f50e1d769402d0df96a1caf47842cd5d7765ccef246edb29bd127e2246734/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2F3ba9233b997255660989a47da6419d80.jpg",
+      "description": "Quick Read Faraday Future (NASDAQ:FFAI) plans to sell its automotive business and exit vehicle manufacturing, redirecting resources toward Physical AI, robotics and AI VisiCabin technology. The company says it has received interest from potential buyers and will pursue a global..."
     },
     {
       "headline": "Boston Dynamics and Veho Partner to Bring Advanced Robotics to Parcel Delivery",
@@ -50,19 +50,9 @@
       "source_url": "https://bostondynamics.com",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTXR4cjRlaVlOV3VTUkJ5MjE1cHVIOXZCTkR5YUg2TVFTbVFFTjdyMi1oY2JYRXVpVWl6M05qeFJTYjEtWmdBdFZXRmZyQ2oybmdnU0tja0lkSkFjRjVCUHV4LUMweExSLU1xMFpKQ0stZjMyYng2OWpQQVBhd3ZkNnBRUUhoVEJmanU3STd2eHE0VXZ4VDkxaVo0amJnTy05UFd1TDhwQnVBZk5LY2d6Sw?oc=5",
       "pub_date": 1797355771.0,
-      "article_url": "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/",
+      "article_url": null,
       "image": null,
       "description": null
-    },
-    {
-      "headline": "AI taught robots to think. Now they need to learn to move.",
-      "source": "MIT Technology Review",
-      "source_url": "https://www.technologyreview.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fUDlkbjl2SkNzVkdtN3k2RFhBbmI4Uzd2b3lRQllfQXlyUFdrS2RJVWxQeG5YZ1YxbEN3Yi11c2RpYUJXU1hCVXRTbmM3LUVEaTBhWVRXMU9wRi1kVEZNT01pYVpEdXhabkthSUd6M2cwR1ZFall3MlNNRVdsUdIBgwFBVV95cUxPOTR6RTRQdTNiaExFaEJUdktuOHJFOUxGLVNDajdkQkJsQ3RHUWE1RHhXbHROWndsTVNQNnBVMkkxS0tXRzVTdDI2cW1tTlQtLUpRcGh6WnB2N2Zja2tZT3dYeWttSGRNMlZUelhZcnhjLTJxUWhuUGFwUVJsUnpZbzNNNA?oc=5",
-      "pub_date": 1797323063.0,
-      "article_url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600",
-      "description": "Frontier models can tell a robot what to do, but carrying those instructions out must be learned on the robot\u2019s body."
     },
     {
       "headline": "GM\u2019s CEO succession plans are being shaped by AI, autonomy, and robotics",
@@ -75,14 +65,24 @@
       "description": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra."
     },
     {
-      "headline": "Robots Fail All The Time. This Startup Just Raised $6 Million To Monetize That",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORjdDOHRTR1k5WTg3Q0RxOVBXbElQOTVfQUhEOGMtdGFtVGMzaGZ0azhOUm5xWnc4b3BWSi15Nkx5OFJucmdEZEFyUjVmWV9wYlRoQTFxVWM2ZjFDc05HRnd5eG5TTGl6NE92UzU4c3M1U19OMUVMNG8zU1R5NEVZaTB0Q0IwQnUtVGZEU05wUVVrMXJTOHR3cFUtQWE1S3hHZmY3UEExMjI4VkVObFhNakZVdDdQTXVGOEoweENOTExFdnpzZjd0Mkh3?oc=5",
-      "pub_date": 1797378799.0,
-      "article_url": "https://www.forbes.com/sites/johnkoetsier/2026/12/15/robots-fail-all-the-time-this-startup-just-raised-6-million-to-monetize-that/",
-      "image": null,
-      "description": null
+      "headline": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+      "source": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82MnBOMXFnOVhac2VrUUxxSTd6SFpucW15N2xtNlo5ZVJMZmd3b2FoMmZZQk1lSHJwcXJrYWhNWU81eFBlbXBodWowY2lHN216aENET1JYdmREUzdzRTJr?oc=5",
+      "pub_date": 1797321600.0,
+      "article_url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+      "image": "https://spectrum.ieee.org/media-library/a-humanoid-robot-with-several-head-mounted-cameras-holding-a-ping-pong-paddle-in-its-hand.jpg?id=68888098&width=1200&height=600&coordinates=0%2C1032%2C0%2C218",
+      "description": "Handling a fast, tiny ball tests real-world humanoid robots"
+    },
+    {
+      "headline": "AI taught robots to think. Now they need to learn to move.",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fUDlkbjl2SkNzVkdtN3k2RFhBbmI4Uzd2b3lRQllfQXlyUFdrS2RJVWxQeG5YZ1YxbEN3Yi11c2RpYUJXU1hCVXRTbmM3LUVEaTBhWVRXMU9wRi1kVEZNT01pYVpEdXhabkthSUd6M2cwR1ZFall3MlNNRVdsUdIBgwFBVV95cUxPOTR6RTRQdTNiaExFaEJUdktuOHJFOUxGLVNDajdkQkJsQ3RHUWE1RHhXbHROWndsTVNQNnBVMkkxS0tXRzVTdDI2cW1tTlQtLUpRcGh6WnB2N2Zja2tZT3dYeWttSGRNMlZUelhZcnhjLTJxUWhuUGFwUVJsUnpZbzNNNA?oc=5",
+      "pub_date": 1797323063.0,
+      "article_url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600",
+      "description": "Frontier models can tell a robot what to do, but carrying those instructions out must be learned on the robot\u2019s body."
     },
     {
       "headline": "IDF revamps border intelligence after October 7, expands drone and robotics capabilities",
@@ -95,16 +95,16 @@
       "description": "One of the most significant changes highlighted by the officer was the development of dedicated intelligence-gathering capabilities for troops maneuvering deep inside enemy territory."
     },
     {
-      "headline": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
-      "source": "IEEE Spectrum",
-      "source_url": "https://spectrum.ieee.org",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aZk5BWGY4RlE3cEpLRU5sVEdQTlBaTDc2MUxWNDFneElIMm5zd0lBc0pOMDZSNFlPQkdFUDdXYmVPcVlhNzl4c3Y4UVExcElzSXlkc2xsZjJENHJ2dFFwRk5UdnpOQUNZcVhpaA?oc=5",
-      "pub_date": 1797325379.0,
-      "article_url": null,
-      "image": null,
-      "description": null
+      "headline": "How AI and robotics are speeding up crop breeding in China",
+      "source": "CGTN",
+      "source_url": "https://news.cgtn.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc3FHYzRQSUd6TFZkOFgzenVjb0RKTGszSFBMVWV5NmYwd3JDQnU5RDhDRE5ueW1HTXlEbmpKWmNfNlJPa2ZPYWlELVROcTdaNTUzTUJlR2VpUmk0S2gzaWNORGtoZk9RTG5mUlBSM3VwejdYZDBXa3NHWTM2OXlhd2ZsM0JPbFlsMGZDS0xiM09NVktTY3dBdmlTMkUxTDZlQXZtZFVvcjQ0SWstZEo3bzBIbkppUQ?oc=5",
+      "pub_date": 1797425366.0,
+      "article_url": "https://news.cgtn.com/news/2026-12-16/How-AI-and-robotics-are-speeding-up-crop-breeding-in-China-1SVrPzsFXsQ/p.html",
+      "image": "https://news.cgtn.com/news/2026-12-16/How-AI-and-robotics-are-speeding-up-crop-breeding-in-China-1SVrPzsFXsQ/img/a4cb751468bf4de3973ebc60d7034899/a4cb751468bf4de3973ebc60d7034899-750.png",
+      "description": "In a greenhouse in Beijing, a robot gently pushes aside tomato leaves with one arm and uses a fine brush attached to the other to transfer pollen from one plant to another. The entire process takes about 10 seconds.In Shanghai, researchers can simulate"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-16T17:29:03.730361+00:00"
+  "fetched_at": "2026-12-16T23:31:14.098954+00:00"
 }
