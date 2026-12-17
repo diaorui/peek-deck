@@ -12,7 +12,7 @@
       "hf_url": "https://huggingface.co/papers/2612.02442",
       "arxiv_url": "https://arxiv.org/abs/2612.02442",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02442.png",
-      "upvotes": 123,
+      "upvotes": 124,
       "num_comments": 7,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/microsoft/FreeHand",
@@ -35,7 +35,7 @@
       "num_comments": 6,
       "published_at": "2026-12-08T19:00:00.000Z",
       "github_repo": "https://github.com/QwenLM/Qwen-SVG",
-      "github_stars": 3420,
+      "github_stars": 3447,
       "project_page": "https://qwen.ai/blog?id=qwen-svg&show-html=home"
     },
     {
@@ -54,7 +54,7 @@
       "num_comments": 3,
       "published_at": "2026-07-27T20:00:00.000Z",
       "github_repo": "https://github.com/zju3dv/INTACT-JEPA",
-      "github_stars": 1105,
+      "github_stars": 1256,
       "project_page": "https://zju3dv.github.io/INTACT-JEPA/"
     },
     {
@@ -126,11 +126,11 @@
       "hf_url": "https://huggingface.co/papers/2612.05429",
       "arxiv_url": "https://arxiv.org/abs/2612.05429",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05429.png",
-      "upvotes": 188,
+      "upvotes": 189,
       "num_comments": 3,
       "published_at": "2026-12-02T19:00:00.000Z",
       "github_repo": "https://github.com/shengshu-ai/Vidu-S3",
-      "github_stars": 1794,
+      "github_stars": 1817,
       "project_page": "https://github.com/shengshu-ai/Vidu-S3"
     },
     {
@@ -149,7 +149,7 @@
       "num_comments": 2,
       "published_at": "2026-12-14T19:00:00.000Z",
       "github_repo": "https://github.com/baidu/Unlimited-SVG",
-      "github_stars": 5471,
+      "github_stars": 5514,
       "project_page": "https://unlimited-svg.github.io"
     },
     {
@@ -193,5 +193,5 @@
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-17T04:53:32.268958+00:00"
+  "fetched_at": "2026-12-17T11:28:24.532997+00:00"
 }

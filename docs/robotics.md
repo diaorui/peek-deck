@@ -3,7 +3,7 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-17T04:54:02.134308+00:00'
+updated: '2026-12-17T11:28:56.367278+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
@@ -17,9 +17,9 @@ data_types:
 
 Robotics research and industry news
 
-**Summary (as of Dec 17, 2026 04:53 UTC):** Top headline: "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics" (Fortune).
+**Summary (as of Dec 17, 2026 11:28 UTC):** Top headline: "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics" (Fortune).
 
-**Last Updated:** December 17, 2026 at 04:54 UTC  
+**Last Updated:** December 17, 2026 at 11:28 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -116,7 +116,23 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 The new Physical Intelligence model combines language, reasoning, and motor skills
 
-Fortune • 13h ago
+Fortune • 20h ago
+
+---
+
+**[Ping-Pong Robot Is a Breakthrough for Humanoids](https://spectrum.ieee.org/ping-pong-humanoid-robot)**
+
+Handling a fast, tiny ball tests real-world humanoid robots
+
+IEEE Spectrum • 2d ago
+
+---
+
+**[Humanoid Robots Could Go Mainstream in 2027: 2 Robotics ETFs to Watch as Factory Automation Takes Off](https://finance.yahoo.com/technology/ai/articles/humanoid-robots-could-mainstream-2027-163006879.html)**
+
+Quick Read Humanoid robots could go from dozens of units to hundreds or thousands in 2027, and some major players could reach tens of thousands, according to RoboStrategy founder Andrew Kang. Factories and warehouses are likely to adopt them first,...
+
+Yahoo Finance • 18h ago
 
 ---
 
@@ -128,27 +144,23 @@ Futurism • 1d ago
 
 ---
 
+**[Arm Race: Inside the Labs Trying to Build Intelligent Robots](https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html)**
+
+The New York Times • 1h ago
+
+---
+
 **[Beyond the hype: The race to bring robots into everyday life in Asia](https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html)**
 
 Singapore’s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China’s robotics industry faces a shakeout.
 
-CNBC • 2h ago
+CNBC • 9h ago
 
 ---
 
-**[Ping-Pong Robot Is a Breakthrough for Humanoids](https://spectrum.ieee.org/ping-pong-humanoid-robot)**
+**[Qualcomm Wants To Do For Robots What It Did For Smartphones](https://www.forbes.com/sites/johnkoetsier/2026/12/16/qualcomm-wants-to-do-for-robots-what-it-did-for-smartphones/)**
 
-Handling a fast, tiny ball tests real-world humanoid robots
-
-IEEE Spectrum • 1d ago
-
----
-
-**[Why robotics could have its moment in 2027](https://finance.yahoo.com/video/why-robotics-could-have-its-moment-in-2027-160109323.html)**
-
-"In the Loop" host Ejaaz Ahamadeen discusses how OpenAi's (OPAI.PVT) latest release Skydive, can take robotics to the next level,
-
-Yahoo Finance • 12h ago
+Forbes • 10h ago
 
 ---
 
@@ -158,33 +170,17 @@ Boston Dynamics • 1d ago
 
 ---
 
-**[UK’s first robotic stone carving factory aims to revive dwindling craft | Technology](https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory)**
+**[GM’s CEO succession plans are being shaped by AI, autonomy, and robotics](https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/)**
 
-Founder says making decorative stone an option again in construction is ‘how beautiful cities get built’
+Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra.
 
-The Guardian • 18h ago
-
----
-
-**[AI taught robots to think. Now they need to learn to move.](https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/)**
-
-Frontier models can tell a robot what to do, but carrying those instructions out must be learned on the robot’s body.
-
-MIT Technology Review • 1d ago
+TechCrunch • 1d ago
 
 ---
 
-**[FedEx’s peak season operations receive a helping hand from robots](https://www.supplychaindive.com/news/fedexs-peak-season-operations-receive-a-helping-hand-from-robots/885927/)**
+**[Soft yet effective robots via holistic co-design](https://www.nature.com/articles/s42256-026-01357-y)**
 
-The carrier is looking to scale its trailer loading and unloading systems after the holiday shipping rush, an executive told Supply Chain Dive.
-
-Supply Chain Dive • 13h ago
-
----
-
-**[Robots Fail All The Time. This Startup Just Raised $6 Million To Monetize That](https://www.forbes.com/sites/johnkoetsier/2026/12/15/robots-fail-all-the-time-this-startup-just-raised-6-million-to-monetize-that/)**
-
-Forbes • 1d ago
+Nature • 1d ago
 
 ---
 
@@ -198,7 +194,15 @@ Tesla's new Optimus robot footage from the Battersea Power Station Christmas eve
 
 📺 Williamson
 
-👁️ 271K • 👍 3K • 💬 314 • ⏱️ 29:09 • 1d ago
+👁️ 275K • 👍 3K • 💬 317 • ⏱️ 29:09 • 1d ago
+
+---
+
+**[The Robot Dinosaur Escaped the Box 🦖 #robot #robotics #dinosaur #toys #ruko #unboxing #shorts](https://www.youtube.com/watch?v=6FlyLnqw7iE)**
+
+📺 Smarttoy Ruko
+
+👁️ 2K • 👍 17 • ⏱️ 0:24 • 53m ago
 
 ---
 
@@ -208,7 +212,7 @@ Bianca Censori recently unveiled a 10ft AI robot in New York as part of her BIO 
 
 📺 The Truth IS
 
-👁️ 119K • 👍 3K • 💬 809 • ⏱️ 11:38 • 6h ago
+👁️ 171K • 👍 3K • 💬 1K • ⏱️ 11:38 • 13h ago
 
 ---
 
@@ -218,7 +222,7 @@ We review some of the top humanoid robot stories of 2026 to talk about where thi
 
 📺 CNET
 
-👁️ 28K • 👍 274 • 💬 18 • ⏱️ 3:57 • 3d ago
+👁️ 28K • 👍 275 • 💬 18 • ⏱️ 3:57 • 3d ago
 
 ---
 
@@ -228,7 +232,7 @@ Amazon and its founder Jeff Bezos have long had a keen interest in robotics. Bez
 
 📺 CNBC
 
-👁️ 305K • 👍 2K • 💬 563 • ⏱️ 3:58 • 3d ago
+👁️ 308K • 👍 2K • 💬 563 • ⏱️ 3:58 • 3d ago
 
 ---
 
@@ -238,35 +242,7 @@ sayginyalcin.de Thank you Engine AI for showing us your impressive robots! --- D
 
 📺 Saygin Yalcin
 
-👁️ 90K • 👍 823 • 💬 57 • ⏱️ 14:22 • 2d ago
-
----
-
-**[IShowSpeed KICKS a Chinese Robot… BUT IT WON&#39;T STAY DOWN! 😭🤖](https://www.youtube.com/watch?v=UvpDGsvwyX8)**
-
-BRO CAN'T BELIEVE THIS ROBOT! During his China IRL Tour in Shenzhen, IShowSpeed gets permission to kick a ...
-
-📺 Speedyshorts
-
-👁️ 17.5M • 👍 367K • 💬 5K • ⏱️ 1:00 • 5d ago
-
----
-
-**[ISHOWSPEED Vs. CHINA&#39;S CRAZIEST ROBOTS!](https://www.youtube.com/watch?v=-pJOBab9prc)**
-
-ISHOWSPEED Vs. ROBOTS in China! JOIN SPEED GANG - https://youtube.com/@SpeedUniverse #ishowspeed #china #robots.
-
-📺 SpeedUniverse
-
-👁️ 1.3M • 👍 10K • 💬 432 • ⏱️ 39:19 • 6d ago
-
----
-
-**[Robots Rise Up Against Their Oppressors #shorts #edit #video #MovieClips #DramaRecap #robot](https://www.youtube.com/watch?v=-twi22Yg9r4)**
-
-📺 Vorythix Mode
-
-👁️ 608K • 👍 13K • 💬 171 • ⏱️ 0:49 • 4d ago
+👁️ 92K • 👍 837 • 💬 58 • ⏱️ 14:22 • 2d ago
 
 ---
 
@@ -274,15 +250,35 @@ ISHOWSPEED Vs. ROBOTS in China! JOIN SPEED GANG - https://youtube.com/@SpeedUniv
 
 📺 Prasadtechshorts
 
-👁️ 217K • 👍 7K • 💬 137 • ⏱️ 1:21 • 5d ago
+👁️ 218K • 👍 7K • 💬 140 • ⏱️ 1:21 • 6d ago
 
 ---
 
-**[SPEED Tries To KICK a ROBOT That Instantly Gets Back Up😭 #ishowspeed #shenzhen #robot #china](https://www.youtube.com/watch?v=DtZOCbbJick)**
+**[Robots Rise Up Against Their Oppressors #shorts #edit #video #MovieClips #DramaRecap #robot](https://www.youtube.com/watch?v=-twi22Yg9r4)**
 
-📺 Cup Of Trending 
+📺 Vorythix Mode
 
-👁️ 7.2M • 👍 141K • 💬 5K • ⏱️ 0:49 • 6d ago
+👁️ 622K • 👍 13K • 💬 173 • ⏱️ 0:49 • 5d ago
+
+---
+
+**[IShowSpeed Tests Humanoid Robot in China That Mimics #shorts #ishowspeed](https://www.youtube.com/watch?v=evDnT6uCpMU)**
+
+IShowSpeed couldn't believe his eyes when a humanoid robot in China started copying his every move! From boxing and ...
+
+📺 Telugu Visual Facts
+
+👁️ 7K • 👍 141 • 💬 3 • ⏱️ 0:33 • 21h ago
+
+---
+
+**[i bought every ai robot](https://www.youtube.com/watch?v=K3s45q8NPVE)**
+
+wall-e was a documentary instagram: https://www.instagram.com/benoftheweek/ podcast: @dramamamapodcast business ...
+
+📺 BENOFTHEWEEK
+
+👁️ 758K • 👍 26K • 💬 1K • ⏱️ 25:56 • 3d ago
 
 ---
 
