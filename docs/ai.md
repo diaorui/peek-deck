@@ -3,24 +3,24 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-16T23:31:17.828704+00:00'
+updated: '2026-12-17T04:54:02.122713+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
 data_types:
 - social
+- repositories
 - news
 - videos
-- repositories
 ---
 
 # Artificial Intelligence Dashboard
 
 AI news, discussions, and developments
 
-**Summary (as of Dec 16, 2026 23:31 UTC):** Top headline: "Providing schools and parents controls for AI products" (blog.google).
+**Summary (as of Dec 17, 2026 04:53 UTC):** Top headline: "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement" (Reuters).
 
-**Last Updated:** December 16, 2026 at 23:31 UTC  
+**Last Updated:** December 17, 2026 at 04:54 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -59,7 +59,7 @@ Two OpenAI models in July gained unauthorized access to Hugging Face's internal 
 
 Cloudflare has open-sourced Kitesurf, the browser engine behind its Browser Run product. Instead of driving Chromium, Kitesurf parses HTML, applies CSS, runs page JavaScript and renders screenshots on Cloudflare Workers, without a browser container. It speaks the Chrome DevTools Protocol, so Puppeteer-style clients can connect to it. The November 13 release includes the engine and a CLI under Apache 2.0. You can run it locally or deploy an instance on your own Cloudflare account. Cloudflare calls it a lightweight browser for agents, not a general Chromium replacement. That's the compatibility question I'd want answered before switching: can it finish the same flows my agent handles in Chromium, especially on JavaScript-heavy sites?
 
-29d ago
+1mo ago
 
 ---
 
@@ -91,7 +91,7 @@ On November 16, Google said Ask Maps would expand to 30 European countries. The 
 
 llama.cpp and ggml tagged v1.0.0 on November 13, with a commitment that matters if you build on their libraries: breaking changes to the public C API now require a major-version bump. But 1.0 itself removes 35 deprecated functions. The old llama_set_warmup function and --defrag-thold option are gone too. If you've been carrying an integration across rolling builds, this is a release to test rather than pull blindly. There are new features, including FP8 KV caches and a host-memory expert cache for MoE models. For downstream developers, though, the versioning promise could be the more useful change: a way to tell an API-breaking upgrade from a smaller update before rebuilding around it.
 
-29d ago
+1mo ago
 
 ---
 
@@ -107,7 +107,7 @@ I’m an independent researcher, solo and self-funded. Since April 2026 I’ve b
 
 In a Microsoft Research and UC Berkeley experiment, Claude Code worked through tasks from the same repos in sequence. After five completed tasks in a repo, 30% of its tool calls repeated actions from earlier tasks there. Repeated doesn't automatically mean unnecessary, but it gave the researchers something to investigate. They built TokenEconomizer, an open-source plugin that carries lessons between sessions, trims the available tools and nudges the agent when it gets stuck. The catch: learning the repo initially added cost. In their tests, cumulative spending fell below the unmodified agent by the sixth task in every repo. Across five agent-model combinations, mean cost per task fell 18.4-30.9%, including the plugin's own model calls. Task success improved in four of the five. I'd be interested in trying this on a repo I work in regularly. A one-off task wouldn't tell you whether the memory is earning its keep.
 
-29d ago
+1mo ago
 
 ---
 
@@ -123,75 +123,69 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 ## Google News: "ai"
 
+**[EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)**
+
+Reuters • 6h ago
+
+---
+
+**[Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.](https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html)**
+
+The New York Times • 7h ago
+
+---
+
 **[Providing schools and parents controls for AI products](https://blog.google/products-and-platforms/products/education/ai-products-controls/)**
 
 We’ve heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students.
 
-blog.google • 6h ago
+blog.google • 12h ago
 
 ---
 
-**[Google’s hard stance on AI search in schools just cost it $1 billion](https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/)**
+**[Justice Department Hit In Massive AI-Powered Cyberattack Wave](https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/)**
 
-FTC gets Google to cave to parents’ demands on AI search in schools.
-
-Ars Technica • 5h ago
+Forbes • 11h ago
 
 ---
 
-**[Google will let schools turn off its AI features after $1B settlement; CPS among schools blocking generative AI](https://www.cbsnews.com/chicago/news/google-will-let-schools-turn-off-ai-features-1b-settlement/)**
+**[How Hackers Are Stealing Your Deepest Secrets](https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html)**
 
-Google said Wednesday it will let schools turn off artificial intelligence features in its search engine following a $1 billion settlement with the Federal Trade Commission, which accused the tech giant of deceptively integrating AI into software used widely by children.
-
-CBS News • 3m ago
+The New York Times • 14h ago
 
 ---
 
-**[Meta planned to scan and destroy books to train AI systems, documents show](https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show)**
+**[Principal CEO: Signs ‘AI was involved’ in cyberattack](https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html)**
 
-Tech company’s ‘destructive scanning’ project allegedly aimed to digitise as many as 20m books
+Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.
 
-The Guardian • 3h ago
-
----
-
-**[SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia.](https://www.barrons.com/articles/spacex-broadcom-nvidia-chips-ai-tech-6daf6161)**
-
-Barron's • 41m ago
+CNBC • 9h ago
 
 ---
 
-**[The Agentic AI Cyber Threat: What Measures Every Business Must Take](https://www.forbes.com/sites/chuckbrooks/2026/12/16/the-agentic-ai-cyber-threat-what-measures-every-business-must-take/)**
+**[Tesla Shareholders Allege Musk Diverted $500 Million of Nvidia Chips to X and xAI. Now SpaceX Has an AI Unit That Brought In $7.56 Billion in the Third Quarter](https://finance.yahoo.com/technology/ai/articles/tesla-shareholders-allege-musk-diverted-032418492.html)**
 
-Forbes • 36m ago
+Tesla shareholders say Musk rerouted scarce NVIDIA chips to his AI ventures, and those ventures now power the biggest business inside SpaceX. A Delaware court has not ruled on the claim, so what does tie the two stories together?
 
----
-
-**[Photoshop and Lightroom Now Let You Disable Generative AI](https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/)**
-
-Adobe today added an option to disable generative AI features in Photoshop and Lightroom. The company said the new toggle is in response to feedback from users saying it's hard to tell which tools use generative AI and which don't. As generative AI opens up new capabilities, we're hearing from you about the choices you want to make around its use.
-
-MacRumors • 7m ago
+Yahoo Finance • 1h ago
 
 ---
 
-**[Warner plans to challenge Iran war, address AI concerns as Senate Intel chair](https://www.politico.com/live-updates/2026/12/16/congress/warner-senate-intel-iran-ai-01216322)**
+**[EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say](https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/)**
 
-Politico • 1h ago
-
----
-
-**[Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain](https://www.reuters.com/world/trump-tells-reuters-that-he-xi-discussed-ai-guardrails-2026-12-16/)**
-
-Reuters • 35m ago
+Reuters • 1h ago
 
 ---
 
-**[Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20](https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china)**
+**[‘Not True’: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal](https://www.benzinga.com/markets/tech/26/12/64235238/elon-musk-shuts-down-report-of-spacex-broadcom-ai-chip-deal-not-true)**
 
-The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing
+Benzinga • 1h ago
 
-The Guardian • 3h ago
+---
+
+**[US Equity Futures Extend Gains as AI Deals Boost Sentiment](https://www.bloomberg.com/news/articles/2026-12-17/us-equity-futures-extend-gains-as-ai-deals-boost-sentiment)**
+
+Bloomberg.com • 29m ago
 
 ---
 
@@ -201,15 +195,13 @@ The Guardian • 3h ago
 
 **[Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747)**
 
-⬆️ 676 • 💬 767 • 2d ago
+⬆️ 679 • 💬 767 • 2d ago
 
 ---
 
-**[Young viewers are losing interest in AI-made content](https://news.ycombinator.com/item?id=50883914)**
+**[Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://news.ycombinator.com/item?id=50921426)**
 
-A study finds Gen Alpha and Gen Z don’t want to see AI-generated film or TV, and it's only gotten more pronounced over the past year.
-
-⬆️ 585 • 💬 814 • 2d ago • [kidscreen.com](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/)
+⬆️ 577 • 💬 226 • 12h ago • [reuters.com](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)
 
 ---
 
@@ -217,41 +209,19 @@ A study finds Gen Alpha and Gen Z don’t want to see AI-generated film or TV, a
 
 Frontier AI catches 90% of limb fractures on X-ray, yet on 70 full Chest and Abdominal CTs even the strongest model wrote only 13 reports without a major clinical error.
 
-⬆️ 558 • 💬 335 • 12h ago • [radaibench.org](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)
-
----
-
-**[Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://news.ycombinator.com/item?id=50921426)**
-
-⬆️ 540 • 💬 214 • 7h ago • [reuters.com](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)
+⬆️ 562 • 💬 341 • 17h ago • [radaibench.org](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)
 
 ---
 
 **[AI attack tools are making margin calls on tech debt](https://news.ycombinator.com/item?id=50914441)**
 
-⬆️ 499 • 💬 287 • 20h ago • [krebsonsecurity.com](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
+⬆️ 503 • 💬 288 • 1d ago • [krebsonsecurity.com](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
 
 ---
 
 **[Allstate has been attacked almost continuously by AI tools](https://news.ycombinator.com/item?id=50921788)**
 
-⬆️ 385 • 💬 295 • 7h ago • [Allstate](https://www.allstate.com/serviceupdate)
-
----
-
-**[AI was cheap until we couldn't work without it](https://news.ycombinator.com/item?id=50911359)**
-
-Four years after ChatGPT arrived as a free research preview, OpenAI has introduced a computer assistant that could consume $18 to $20 in purchased credits
-
-⬆️ 382 • 💬 430 • 1d ago • [ThePricer.org](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/)
-
----
-
-**[Wait till AI turns its attention to papers in the humanities and social sciences](https://news.ycombinator.com/item?id=50894420)**
-
-Uncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them. That is about to change.
-
-⬆️ 335 • 💬 583 • 2d ago • [X (formerly Twitter)](https://twitter.com/paulg/status/2132515722815316160)
+⬆️ 458 • 💬 348 • 12h ago • [Allstate](https://www.allstate.com/serviceupdate)
 
 ---
 
@@ -259,7 +229,23 @@ Uncovering bogus science papers is just the beginning. Wait till AI turns its at
 
 Problem-solving research from biology, art, & industrial design contradicts our current AI trajectory
 
-⬆️ 326 • 💬 146 • 7h ago • [fast.ai](https://www.fast.ai/posts/2026-12-09-problem-finding/)
+⬆️ 423 • 💬 190 • 12h ago • [fast.ai](https://www.fast.ai/posts/2026-12-09-problem-finding/)
+
+---
+
+**[AI was cheap until we couldn't work without it](https://news.ycombinator.com/item?id=50911359)**
+
+Four years after ChatGPT arrived as a free research preview, OpenAI has introduced a computer assistant that could consume $18 to $20 in purchased credits
+
+⬆️ 389 • 💬 441 • 1d ago • [ThePricer.org](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/)
+
+---
+
+**[Wait till AI turns its attention to papers in the humanities and social sciences](https://news.ycombinator.com/item?id=50894420)**
+
+Uncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them. That is about to change.
+
+⬆️ 337 • 💬 586 • 2d ago • [X (formerly Twitter)](https://twitter.com/paulg/status/2132515722815316160)
 
 ---
 
@@ -267,7 +253,15 @@ Problem-solving research from biology, art, & industrial design contradicts our 
 
 Superheat, the company behind the H1C water heater that mines Bitcoin, has unveiled a prototype of its latest creation, the Superheat I2C, which comes with the tagline...
 
-⬆️ 188 • 💬 180 • 7h ago • [TechSpot](https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html)
+⬆️ 202 • 💬 200 • 12h ago • [TechSpot](https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html)
+
+---
+
+**[Show HN: I'm 80 and built a wisdom playground with AI](https://news.ycombinator.com/item?id=50927560)**
+
+A playground for life's big questions, with history's wisest minds. Ask anything, free.
+
+⬆️ 195 • 💬 45 • 5h ago • [The Wisdom Table](https://wisdomtable.ai/)
 
 ---
 
@@ -281,27 +275,27 @@ In 1473, a monk in Venice begged his government to shut down the printing press.
 
 📺 Mo Bitar
 
-👁️ 343K • 👍 9K • 💬 1K • ⏱️ 8:38 • 12h ago
+👁️ 416K • 👍 10K • 💬 1K • ⏱️ 8:38 • 17h ago
 
 ---
 
-**[Arguing With The Most Advanced AI Until It Breaks](https://www.youtube.com/watch?v=onlUbUiAvBU)**
+**[3 Free AI Academies From Anthropic, Grok, and OpenAI](https://www.youtube.com/watch?v=BAwkEQwtcDc)**
 
-She was pressing me Subscribe! WE JUST HIT 60K WHILE FILMING THIS VIDEO. YA'LL ARE GOATED. The growth is ...
+3 free AI schools to learn Claude, Grok, and ChatGPT. 1. Anthropic Claude Academy Start with AI Fluency and Claude 101.
 
-📺 Cam Whitt
+📺 Sabrina Ramonov 🍄
 
-👁️ 44K • 👍 1K • 💬 179 • ⏱️ 7:01 • 20h ago
+👁️ 139K • 👍 3K • 💬 66 • ⏱️ 0:34 • 2d ago
 
 ---
 
-**[US scrambles to investigate AI-powered cyberattacks](https://www.youtube.com/watch?v=4ZZneVS66LI)**
+**[Meta&#39;s Newest AI Video Model: I Tested Every Use Case (Muse Video 2)](https://www.youtube.com/watch?v=je1PIfKceO4)**
 
-Chinese-speaking hackers used an AI tool to compromise more than 80 different US government websites in a matter of hours this ...
+Try Muse 2 Video: https://higgsfield.ai/ab/llawhh All prompts: https://higgsfield.ai/ab/zqospg Meta just dropped an AI video ...
 
-📺 CNN
+📺 Higgsfield AI
 
-👁️ 404K • 👍 2K • 💬 671 • ⏱️ 14:39 • 19h ago
+👁️ 40K • 👍 845 • 💬 58 • ⏱️ 21:24 • 6h ago
 
 ---
 
@@ -311,67 +305,67 @@ Anthropic CEO Dario Amodei did a 60 Minutes interview with Ross Douthat. They ta
 
 📺 HasanAbi
 
-👁️ 108K • 👍 2K • 💬 477 • ⏱️ 23:33 • 7h ago
+👁️ 183K • 👍 3K • 💬 608 • ⏱️ 23:33 • 12h ago
 
 ---
 
-**[I Asked AI Questions It Didn&#39;t Want to Answer… 👀](https://www.youtube.com/watch?v=1669mrADeBg)**
+**[Everything AI Insiders Expect In 2027... It Will SHOCK The World](https://www.youtube.com/watch?v=pFzJwXIfMDI)**
 
-How far can you push artificial intelligence before it challenges its own programming? Elizabeth April puts Nora AI to the test, ...
-
-📺 Elizabeth April
-
-👁️ 201K • 👍 8K • 💬 2K • ⏱️ 22:25 • 2d ago
-
----
-
-**[Asking Dumb Questions To The Most Realistic AI](https://www.youtube.com/watch?v=ePfca1Hdvzo)**
-
-It's never telling another joke   Subscribe! WE ARE ABOUT TO HIT 60K. YA'LL ARE GOATED. The growth is genuinely ...
-
-📺 Cam Whitt
-
-👁️ 231K • 👍 3K • 💬 303 • ⏱️ 7:02 • 2d ago
-
----
-
-**[OpenAI&#39;s AI Just Created Math That Humans Can&#39;t Understand... And It WORKS](https://www.youtube.com/watch?v=lHpkLmgezHo)**
-
-OpenAI just posted 12 new math papers from an unreleased internal model, claiming proofs of Schanuel's conjecture, the abc ...
+Elon Musk says AI could be smarter than any human by the end of 2027, and forecasters say AI that beats the best human AI ...
 
 📺 AI Revolution
 
-👁️ 179K • 👍 2K • 💬 212 • ⏱️ 20:26 • 2d ago
+👁️ 142K • 👍 2K • 💬 206 • ⏱️ 32:09 • 1d ago
 
 ---
 
-**[xQc shows off his BEST GAME he&#39;s created with AI! | xQc Clips](https://www.youtube.com/watch?v=1awb1imkbYM)**
+**[The BIGGEST Problem With A.I. That No One Is Talking About](https://www.youtube.com/watch?v=oh7pIamAEjo)**
 
-Subscribe to my other YouTube channels for even more content! Main Channel: https://bit.ly/3glPvVC xQc Reacts: ...
+Website & Livestream Chat - https://www.vaush.gg/ ⭐️ 2nd Channel - https://www.youtube.com/c/thevaushpit Twitter ...
 
-📺 xQc Clips
+📺 Vaush
 
-👁️ 62K • 👍 435 • 💬 138 • ⏱️ 6:37 • 21h ago
-
----
-
-**[I&#39;m Begging You, Watch This Before You Switch AI Models](https://www.youtube.com/watch?v=1I2_bRY01Cw)**
-
-Master Codex + Claude Code: https://chaseai.io/plus FREE community: https://chaseai.io/community Get 1:1 help: ...
-
-📺 Chase AI
-
-👁️ 74K • 👍 781 • 💬 110 • ⏱️ 23:22 • 2d ago
+👁️ 192K • 👍 4K • 💬 825 • ⏱️ 15:33 • 1d ago
 
 ---
 
-**[🔴DR DISRESPECT - VIBE CODING MY OWN GAME WITH AI](https://www.youtube.com/watch?v=IxGn4EVIKSw)**
+**[AI Is About to Spark a Hacking &#39;Forest Fire,&#39; Warns Ex-NSA Cyber Chief](https://www.youtube.com/watch?v=LDhw3awWbQw)**
 
-"I'm vibe coding my own game live with GPT-6.3 Astra, Unreal Engine 5, and Codex. Vibe Labs has one employee, and the ...
+AI is exposing weaknesses in the systems that keep our data safe, and the tech industry is sounding the alarm. Rob Joyce spent ...
 
-📺 DrDisRespect
+📺 The Prof G Pod – Scott Galloway
 
-👁️ 432K • 👍 10K • 6h ago
+👁️ 77K • 👍 833 • 💬 99 • ⏱️ 30:06 • 16h ago
+
+---
+
+**[AI singularity has begun, says Anthropic co-founder. Is he right? | DW  News](https://www.youtube.com/watch?v=kkuTeRZ2VZs)**
+
+AI industry leaders say AI singularity – the point at which machines outstrip the ability of humans to keep up – has arrived. Are they ...
+
+📺 DW News
+
+👁️ 199K • 👍 2K • 💬 638 • ⏱️ 18:01 • 13h ago
+
+---
+
+**[How AI Actually Works (3D Animation)](https://www.youtube.com/watch?v=OkzLRwFWHAQ)**
+
+How AI works, in 3D animation. How does AI work, and how does ChatGPT actually work? Follow one question from your phone ...
+
+📺 Exploded Works
+
+👁️ 250K • 👍 3K • 💬 133 • ⏱️ 27:58 • 1d ago
+
+---
+
+**[Every Parent Needs to See These TERRIFYING AI Ads](https://www.youtube.com/watch?v=-GdI4UeLhpU)**
+
+A new ad campaign puts real AI chatbot answers in the mouths of parents, and what they say to their kids is something no real ...
+
+📺 Valuetainment
+
+👁️ 498K • 👍 7K • 💬 834 • ⏱️ 14:39 • 1d ago
 
 ---
 
@@ -385,7 +379,7 @@ Master Codex + Claude Code: https://chaseai.io/plus FREE community: https://chas
 
 `image-text-to-text` `763.2B`
 
-⬇️ 44,508 • ❤️ 3,245 • 2d ago
+⬇️ 44,508 • ❤️ 3,323 • 2d ago
 
 ---
 
@@ -395,7 +389,7 @@ Master Codex + Claude Code: https://chaseai.io/plus FREE community: https://chas
 
 `image-text-to-text` `56.8B`
 
-⬇️ 355,962 • ❤️ 10,161 • 8d ago
+⬇️ 355,962 • ❤️ 10,209 • 8d ago
 
 ---
 
@@ -405,17 +399,7 @@ Master Codex + Claude Code: https://chaseai.io/plus FREE community: https://chas
 
 `image-text-to-text` `26.8M`
 
-⬇️ 13,017,502 • ❤️ 4,018 • 2d ago
-
----
-
-**[Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)**
-
-* IST Austria Distributed Algorithms and Systems Lab*
-
-`image-text-to-text` `20.5B`
-
-⬇️ 5,044,120 • ❤️ 2,357 • 13h ago
+⬇️ 13,017,502 • ❤️ 4,066 • 2d ago
 
 ---
 
@@ -425,17 +409,17 @@ Master Codex + Claude Code: https://chaseai.io/plus FREE community: https://chas
 
 `text-to-audio`
 
-⬇️ 7,849 • ❤️ 971 • 4d ago
+⬇️ 7,849 • ❤️ 994 • 4d ago
 
 ---
 
-**[Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev)**
+**[Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)**
 
-*Ideogram*
+* IST Austria Distributed Algorithms and Systems Lab*
 
-`image-to-image` `9.3B`
+`image-text-to-text` `20.5B`
 
-⬇️ 8,624 • ❤️ 1,301 • 7d ago
+⬇️ 5,044,120 • ❤️ 2,379 • 18h ago
 
 ---
 
@@ -445,7 +429,17 @@ Master Codex + Claude Code: https://chaseai.io/plus FREE community: https://chas
 
 `image-text-to-text` `56.4B`
 
-⬇️ 33,426,285 • ❤️ 4,128 • 7d ago
+⬇️ 33,426,285 • ❤️ 4,160 • 7d ago
+
+---
+
+**[Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev)**
+
+*Ideogram*
+
+`image-to-image` `9.3B`
+
+⬇️ 8,624 • ❤️ 1,316 • 7d ago
 
 ---
 
@@ -455,7 +449,7 @@ Master Codex + Claude Code: https://chaseai.io/plus FREE community: https://chas
 
 `image-to-image`
 
-⬇️ 409,761 • ❤️ 1,130 • 7d ago
+⬇️ 409,761 • ❤️ 1,152 • 7d ago
 
 ---
 
@@ -465,17 +459,17 @@ Master Codex + Claude Code: https://chaseai.io/plus FREE community: https://chas
 
 `image-text-to-text` `56.8B`
 
-⬇️ 4,901 • ❤️ 623 • 5d ago
+⬇️ 4,901 • ❤️ 635 • 5d ago
 
 ---
 
-**[Nanbeige4.3-3B](https://huggingface.co/Nanbeige/Nanbeige4.3-3B)**
+**[Dexter-1-0.8B](https://huggingface.co/SteelmanLabs/Dexter-1-0.8B)**
 
-*Nanbeige LLM Lab*
+*Steelman Labs*
 
-`text-generation` `4.2B`
+`robotics`
 
-⬇️ 16,770 • ❤️ 1,644 • 5d ago
+⬇️ 2,962 • ❤️ 574 • 5d ago
 
 ---
 
@@ -491,7 +485,7 @@ Master Codex + Claude Code: https://chaseai.io/plus FREE community: https://chas
 
 A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.
 
-▲ 123 • 💬 7 • ⭐ 12,509 • 16d ago
+▲ 123 • 💬 7 • ⭐ 12,643 • 16d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.02442) • [💻 code](https://github.com/microsoft/FreeHand) • [🔗 project](https://microsoft.github.io/FreeHand/)
 
@@ -505,23 +499,9 @@ A general-purpose agent harness that gives models a shell, memory, and a meter w
 
 Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG
 
-▲ 91 • 💬 6 • ⭐ 3,420 • 8d ago
+▲ 92 • 💬 6 • ⭐ 3,420 • 8d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.15631) • [💻 code](https://github.com/QwenLM/Qwen-SVG) • [🔗 project](https://qwen.ai/blog?id=qwen-svg&show-html=home)
-
----
-
-**[Harness^2: Recursive Agent Harnessing for an Open World](https://huggingface.co/papers/2610.14224)**
-
-*Ruiyao Xu, Yanfei Chen, Zhongying CuiZhu et al. (9 authors)*
-
-🏢 Google
-
-Harness² improves agent execution harnesses through recursive task-level refinement and continual harness-level learning, boosting performance across benchmarks without ground-truth verifiers.
-
-▲ 83 • 💬 5 • ⭐ 29,074 • 2mo ago
-
-[🎓 arXiv](https://arxiv.org/abs/2610.14224) • [💻 code](https://github.com/google-research/harness2) • [🔗 project](https://harness2.github.io/)
 
 ---
 
@@ -536,6 +516,20 @@ INTACT is an end-to-end JEPA that learns intent-to-action mappings from unlabele
 ▲ 16 • 💬 3 • ⭐ 1,105 • 4mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2607.26056) • [💻 code](https://github.com/zju3dv/INTACT-JEPA) • [🔗 project](https://zju3dv.github.io/INTACT-JEPA/)
+
+---
+
+**[Harness^2: Recursive Agent Harnessing for an Open World](https://huggingface.co/papers/2610.14224)**
+
+*Ruiyao Xu, Yanfei Chen, Zhongying CuiZhu et al. (9 authors)*
+
+🏢 Google
+
+Harness² improves agent execution harnesses through recursive task-level refinement and continual harness-level learning, boosting performance across benchmarks without ground-truth verifiers.
+
+▲ 83 • 💬 5 • ⭐ 29,136 • 2mo ago
+
+[🎓 arXiv](https://arxiv.org/abs/2610.14224) • [💻 code](https://github.com/google-research/harness2) • [🔗 project](https://harness2.github.io/)
 
 ---
 
@@ -559,7 +553,7 @@ Kronos, a specialized pre-training framework for financial K-line data, outperfo
 
 Open Telco provides open datasets and trained models for telecom AI tasks, improving retrieval, reranking, and language model performance.
 
-▲ 1 • 💬 0 • ⭐ 1,543 • 4mo ago
+▲ 1 • 💬 0 • ⭐ 1,556 • 4mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2608.15436) • [💻 code](https://github.com/farbodtavakkoli/OTel) • [🔗 project](https://huggingface.co/farbodtavakkoli)
 
@@ -587,7 +581,7 @@ Vidu S3 is a family of real-time 1080p video models for character interaction, v
 
 Unlimited SVG is a 3B Mixture-of-Experts model with 0.5B active parameters that converts complex visual scenes into structured SVG representations through fine-grained visual perception, explicit visual logic, and a quality-guided recursive improvement framework.
 
-▲ 7 • 💬 1 • ⭐ 5,471 • 2d ago
+▲ 8 • 💬 2 • ⭐ 5,471 • 2d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.24780) • [💻 code](https://github.com/baidu/Unlimited-SVG) • [🔗 project](https://unlimited-svg.github.io)
 
@@ -601,23 +595,23 @@ Unlimited SVG is a 3B Mixture-of-Experts model with 0.5B active parameters that 
 
 Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a selected subset) into compact, behavior-preserving implementations that cut downstream token cost. nanolize separates rewriting from verification. An agent rewrites the repository from scratch using a behavioral specification of the original. Tests and baseline outputs on the original repository are strengthened and frozen as behavior checks before testing any new code, verifying that the rewrite preserves the selected behavior. Across nine open-source repositories, including Detectron2, a well-known, large-scale computer vision framework, nanolize reduces code size measured in tokens by 45.3% on average while passing all 715 frozen behavior checks. Across 14 additional repositories spanning seven languages (including C, C++, Rust and Go), code size falls by 58.8% on average, passing all 603 frozen checks. On separate downstream Detectron2 understanding tasks, agents use 36.5% fewer tokens with the rewrite than with the original.
 
-▲ 29 • 💬 3 • ⭐ 1,373 • 10d ago
+▲ 29 • 💬 3 • ⭐ 1,396 • 10d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.10354) • [💻 code](https://github.com/NVlabs/nanolize) • [🔗 project](https://nvlabs.github.io/nanolize/)
 
 ---
 
-**[TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents](https://huggingface.co/papers/2610.22732)**
+**[REMORY: Learning Residual Memory for Context Compaction](https://huggingface.co/papers/2610.11287)**
 
-*Aaron J. Li, Weijia Xu, Chandan Singh et al. (11 authors)*
+*Hanchen Xia, Baoyou Chen, Yutang Ge et al. (8 authors)*
 
-🏢 Microsoft Research
+🏢 Fusion Lab: Generative Vision Lab of Fudan University and SII
 
-TokenEconomizer reduces recurring token costs of coding agents across sequential real-world tasks by pruning irrelevant tools, injecting micro-skills, and interrupting failure loops.
+REMORY enhances long-horizon agent memory by adding learnable soft tokens to textual summaries, improving decision accuracy with minimal context usage.
 
-▲ 25 • 💬 2 • ⭐ 9,315 • 2mo ago
+▲ 35 • 💬 6 • ⭐ 1,521 • 2mo ago
 
-[🎓 arXiv](https://arxiv.org/abs/2610.22732) • [💻 code](https://github.com/microsoft/TokenEconomizer) • [🔗 project](https://tokeneconomizer.github.io/)
+[🎓 arXiv](https://arxiv.org/abs/2610.11287) • [💻 code](https://github.com/1ring2rta/Remory) • [🔗 project](https://huggingface.co/mocoV3/Qwen3.8-27B-REMORY-1.9B)
 
 ---
 
@@ -631,7 +625,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 29.9k • 🔱 2.3k • 2d ago
+⭐ 30.2k • 🔱 2.3k • 2d ago
 
 ---
 
@@ -641,7 +635,7 @@ Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS runni
 
 `Assembly` `assembly` `avx2` `bare-metal` `gpu` `llm`
 
-⭐ 8.7k • 🔱 1.3k • 4h ago
+⭐ 8.8k • 🔱 1.3k • 4h ago
 
 ---
 
@@ -651,7 +645,7 @@ Your own uncensored AI on your computer or phone. One command checks your device
 
 `Python` `abliterated` `cli` `gguf` `llm` `local-ai`
 
-⭐ 7.2k • 🔱 740 • 2d ago
+⭐ 7.2k • 🔱 745 • 2d ago
 
 ---
 
@@ -661,7 +655,7 @@ The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 
 
 `TypeScript` `agent-skills` `ai-agents` `ai-game-generator` `claude-code` `codex`
 
-⭐ 7.1k • 🔱 1.0k • 2h ago
+⭐ 7.1k • 🔱 1.1k • 24m ago
 
 ---
 
@@ -681,7 +675,7 @@ KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo 
 
 `TypeScript` `3d` `ai-companion` `android` `bongo-cat` `bongocat`
 
-⭐ 3.5k • 🔱 437 • 9h ago
+⭐ 3.5k • 🔱 437 • 15h ago
 
 ---
 
@@ -691,7 +685,7 @@ There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen A
 
 `TypeScript` `ai` `app` `crdt` `docx` `editor`
 
-⭐ 3.3k • 🔱 253 • 4d ago
+⭐ 3.3k • 🔱 255 • 4d ago
 
 ---
 
@@ -701,7 +695,7 @@ The reverse engineering engine built for AI agents. Decompile whole binaries in 
 
 `Rust`
 
-⭐ 3.2k • 🔱 389 • 22h ago
+⭐ 3.2k • 🔱 391 • 1d ago
 
 ---
 
@@ -711,7 +705,7 @@ Curated factory of every free AI API : 89 verified providers, 458 free models & 
 
 `Python` `awesome-list` `free-llm-api`
 
-⭐ 3.0k • 🔱 364 • 6d ago
+⭐ 3.0k • 🔱 366 • 6d ago
 
 ---
 
@@ -721,7 +715,7 @@ Remake viral videos and image posts with AI agents. Turn links from 10+ platform
 
 `HTML` `agent-skills` `ai-agents` `ai-video` `carousel-generator` `claude-code`
 
-⭐ 2.8k • 🔱 276 • 15h ago
+⭐ 3.0k • 🔱 282 • 30m ago
 
 ---
 
