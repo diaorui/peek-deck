@@ -3,24 +3,24 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-17T17:18:59.772007+00:00'
+updated: '2026-12-17T21:26:28.107101+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- videos
-- cryptocurrency
-- social
 - news
+- cryptocurrency
+- videos
+- social
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 17, 2026 17:18 UTC):** Bitcoin price is $45,471.79. Price change: +6.5% (24h), -1.6% (7d), -26.7% (30d), -43.1% (90d), -45.8% (1y). Market cap is $927.23B (rank #1). All-time high is $126,080.00 (-63.5% from current price). Crypto Fear & Greed Index is 8 (Extreme Fear). Top headline: "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000" (CNBC).
+**Summary (as of Dec 17, 2026 21:26 UTC):** Bitcoin price is $46,064.59. Price change: +4.7% (24h), -2.1% (7d), -27.1% (30d), -43.4% (90d), -46.1% (1y). Market cap is $924.02B (rank #1). All-time high is $126,080.00 (-63.6% from current price). Crypto Fear & Greed Index is 8 (Extreme Fear). Top headline: "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets" (Reuters).
 
-**Last Updated:** December 17, 2026 at 17:18 UTC  
+**Last Updated:** December 17, 2026 at 21:26 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,33 +40,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $45,471.79
+### $46,064.59
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** +6.5%  
-**7d:** -1.6%  
-**30d:** -26.7%  
-**90d:** -43.1%  
-**1y:** -45.8%  
+**24h:** +4.7%  
+**7d:** -2.1%  
+**30d:** -27.1%  
+**90d:** -43.4%  
+**1y:** -46.1%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $927.23B
+**Market Cap:** $924.02B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--63.5%
+-63.6%
 
 **All-Time Low:** $67.81
-+67847.2%
++67612.7%
 
 ---
 
@@ -157,102 +157,51 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
-**[Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000](https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html)**
-
-After a federal agency's early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000.
-
-CNBC • 20h ago
-
----
-
 **[Crypto crash punishes Trump-backed firms over aggressive bitcoin bets](https://www.reuters.com/business/crypto-crash-punishes-trump-backed-firms-over-aggressive-bitcoin-bets-2026-12-17/)**
 
-Reuters • 4h ago
+Reuters • 8h ago
 
 ---
 
-**[Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday](https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally)**
+**[AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical](https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html)**
 
-CoinDesk • 46m ago
+An AI-generated algorithm claims subexponential time against elliptic curve cryptography but remains impractical for 256-bit keys.
 
----
-
-**[Onramp’s 2026 ‘The Repricing’ Reveals What Drove Bitcoin Price Choppiness](https://finance.yahoo.com/video/onramp-2026-repricing-reveals-drove-164047057.html)**
-
-What drove Bitcoin's sharp price decline in 2026, and how are growing cybersecurity concerns changing the way investors protect their digital assets?
-
-In this NYSE Live interview, Kristen Scholer spoke with Brian Cubellis, Chief Strategy Officer at Onramp, and Jackson Mikalic, Head of Business Development at Onramp, about the company's year-end report, "The Repricing: 2026 in Review and the 2027 Outlook," Bitcoin market volatility, artificial intelligence, and the growing importance of secure digital asset custody.
-
-A major theme throughout the conversation is Bitcoin's changing market environment. Brian Cubellis discusses the factors contributing to Bitcoin's decline of approximately 68% from its 2025 high, including shifting investor sentiment, institutional activity, and concerns about emerging technological risks.
-
-The interview explores why Onramp describes 2026 as a year of "repricing," extending beyond Bitcoin to the broader impact of artificial intelligence on technology, infrastructure, and cybersecurity.
-
-Another key topic is Bitcoin security.
-
-Jackson Mikalic explains how investors are increasingly concerned about single points of failure in traditional Bitcoin custody arrangements.
-
-The discussion highlights how vulnerabilities involving hardware wallets, exchanges, and other custody solutions can expose investors to the possibility of permanent asset loss.
-
-A significant focus is changing investor behavior.
-
-According to Onramp, seven in 10 new clients already held their own Bitcoin keys, while August marked the company's strongest month for new client activity.
-
-The conversation examines why experienced Bitcoin holders are reconsidering how they store and protect their assets.
-Another major theme is cybersecurity.
-
-Cubellis discusses how advances in artificial intelligence could lower the cost of sophisticated cyberattacks, potentially creating new challenges for digital asset security.
-
-The interview explores how AI-driven threats are influencing conversations about encryption, wallet protection, and the long-term resilience of cryptocurrency infrastructure.
-
-Another key topic is multi-institution custody.
-
-Mikalic explains how Onramp's custody model is designed to reduce reliance on a single institution or individual holding complete control over digital assets.
-
-The company's approach uses multiple institutions to protect client assets while incorporating safeguards intended to reduce the risk of unauthorized transfers or permanent losses.
-
-A significant focus is the growing demand for custody solutions.
-
-Onramp reports that concerns about single points of failure appeared in 38% of client conversations in 2026, compared with 14% the previous year.
-
-The discussion highlights how changing perceptions of digital asset security are influencing custody decisions.
-Another important theme is inheritance and estate planning.
-
-Mikalic explains why Bitcoin ownership presents unique challenges when assets must be transferred to family members or beneficiaries.
-
-The conversation examines how custody arrangements can incorporate inheritance planning to help ensure digital assets remain accessible to intended recipients.
-
-Another major theme is Bitcoin's long-term fundamentals.
-
-Cubellis distinguishes between short-term market narratives and Bitcoin's underlying monetary characteristics.
-
-He argues that while political developments, institutional selling, cybersecurity concerns, and changing investor sentiment can influence short-term prices, Bitcoin's fundamental monetary properties remain unchanged.
-
-The interview also explores the potential implications of advanced AI for cryptocurrency encryption and the importance of adapting security practices as technology evolves.
-
-A significant focus is risk management.
-
-Mikalic emphasizes that Bitcoin holders must periodically evaluate not only their investment thesis but also the methods they use to secure their assets.
-
-The discussion highlights why security practices that may have been sufficient several years ago could require reassessment as digital threats become more sophisticated.
-
-Looking ahead, Brian Cubellis, Chief Strategy Officer at Onramp, and Jackson Mikalic, Head of Business Development at Onramp, expect digital asset security, custody innovation, artificial intelligence, and institutional participation to remain important themes throughout 2027.
-
-Throughout the discussion, Cubellis and Mikalic share insights on Bitcoin, cryptocurrency volatility, digital asset custody, artificial intelligence, cybersecurity, self-custody, institutional security, inheritance planning, and the future of Bitcoin ownership.
-
-
-
-Disclaimer: Informational content only. NYSE does not endorse or recommend investments, securities, companies, products, services, digital assets, cryptocurrencies, or strategies discussed.
-
-
-#NYSE #NYSELive #Onramp #BrianCubellis #JacksonMikalic #KristenScholer #Bitcoin #Cryptocurrency #DigitalAssets #BitcoinSecurity #Cybersecurity #Artific
-
-Yahoo Finance • 38m ago
+The Hacker News • 7h ago
 
 ---
 
-**[Is Bitcoin’s Elliptic Curve Really Exempt From the New Cryptography Threat?](https://finance.yahoo.com/video/bitcoin-elliptic-curve-really-exempt-161500297.html)**
+**[Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher](https://news.google.com/rss/articles/CBMiugFBVV95cUxOSzJLU1JMMW0zS2VOdktCZEdTbm11WURzdTUyTEN6YlhvS2pCazE2Y01UZXpUZ2hMdVQtdXpldEQ0eTlySFVEWVhSd2loOHlSaGZNdDFJVlhjZHY3QXJYeVNKa3dKMW9mbWI5TDJXY0FFRlZSR0hqQk52N0x1ZWh6MlZJM2Vxc1pMUGxxX0RYdUtsU3Q1YnR0UVljVDJaMUNLMDVRbEVmZFN1d05JaGZQOWhDbUhtMFh6WUE?oc=5)**
 
-Aztec Foundation CEO Zac Williamson says experts warning that elliptic curves will break should prove it by breaking a 220-bit curve. Zcash co-inventor Ian Miers says that kind of proof could help attackers. From Unchained, the no-hype resource for all things crypto.
+CoinDesk • 9m ago
+
+---
+
+**[Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million](https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966)**
+
+LMAX Group's Joel Kruger said a break above $51,000 would confirm a double bottom on bitcoin's daily chart and could pave the way for a rally past $60,000.
+
+The Block • 5h ago
+
+---
+
+**[Why Bitcoin Is Up Today](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNUd3a3RUaEd2VGx6aXhSblVsYTlEcUphT1Y0clFEaXZTVG42R05pYlVIYVE0SzEzVDBGS1BWNDJNdFR2Rk1GVS1UWWhldGtCMjRuM3VjdGsyR1JDaXJUeEtDbXZxbS1QUnVtcWV6ZU5EQmRUY3hTUUtOSXpRUndyR2I2SlhnMTBUV1E?oc=5)**
+
+Yahoo Finance • 3h ago
+
+---
+
+**[GameStop Just Sold All Its Bitcoin. Should You?](https://www.fool.com/investing/2026/12/17/gamestop-just-sold-all-its-bitcoin-should-you/)**
+
+GameStop's sale of Bitcoin is rattling some of the coin's holders.
+
+The Motley Fool • 1h ago
+
+---
+
+**[Prediction: Where Could Bitcoin End 2026?](https://finance.yahoo.com/markets/crypto/articles/prediction-where-could-bitcoin-end-195855062.html)**
+
+Bitcoin has shed nearly half its value since January, and one support level has survived two brutal tests. With ETF outflows, central bank meetings, and a quantum scare still looming, can buyers hold the line through December 31?
 
 Yahoo Finance • 1h ago
 
@@ -260,7 +209,15 @@ Yahoo Finance • 1h ago
 
 **[Bitcoin Faces a Familiar Foe as Playing It Safe Pays Nearly 5%](https://www.bloomberg.com/news/articles/2026-12-17/bitcoin-faces-a-familiar-foe-as-playing-it-safe-pays-nearly-5)**
 
-Bloomberg • 4h ago
+Bloomberg.com • 4h ago
+
+---
+
+**[Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000](https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html)**
+
+After a federal agency's early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000.
+
+CNBC • 1d ago
 
 ---
 
@@ -269,28 +226,6 @@ Bloomberg • 4h ago
 The sell-off exposes the risks of government speculation.
 
 The Washington Post • 1d ago
-
----
-
-**[AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical](https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html)**
-
-An AI-generated algorithm claims subexponential time against elliptic curve cryptography but remains impractical for 256-bit keys.
-
-The Hacker News • 2h ago
-
----
-
-**[Gemini Flags Bitcoin Sales to Back $50M Yield Note Offering](https://bitbo.io/news/gemini-bitcoin-sales-yield-notes/)**
-
-Gemini said in an amended SEC filing that it could sell bitcoin to repay holders of a proposed $50 million yield note product that would mainly fund margin loans.
-
-Bitbo • 10h ago
-
----
-
-**[Coinbase Puts S&P 500, Gold and Bitcoin ETF Exposure on Base With Tokens Tied to 11 iShares ETFs](https://unchainedcrypto.com/coinbase-puts-sp-500-gold-and-bitcoin-etf-exposure-on-base-with-tokens-tied-to-11-ishares-etfs/)**
-
-unchainedcrypto.com • 7h ago
 
 ---
 
@@ -328,7 +263,7 @@ A ~$20 bitcoin signer, built from off-the-shelf parts. It reads your backup with
 
 **[Bitcoin miner scoops up $1.1M in misplaced BTC after transfer error](https://news.ycombinator.com/item?id=50879011)**
 
-⬆️ 5 • 💬 0 • 3d ago • [coindesk.com](https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error)
+⬆️ 5 • 💬 0 • 4d ago • [coindesk.com](https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error)
 
 ---
 
@@ -350,7 +285,7 @@ As a cryptographer who has worked in and around Bitcoin for over a decade, I am 
 
 **[Caribbean leader alleges 'hysteria' over Bitcoin investor's libertarian enclave](https://news.ycombinator.com/item?id=50909706)**
 
-⬆️ 3 • 💬 0 • 1d ago • [ft.com](https://www.ft.com/content/d5b1dfb6-aea2-4bda-b8f3-ec628a3b488a)
+⬆️ 3 • 💬 0 • 2d ago • [ft.com](https://www.ft.com/content/d5b1dfb6-aea2-4bda-b8f3-ec628a3b488a)
 
 ---
 
@@ -376,7 +311,7 @@ Could Bitcoin rally 10x in 2027? Rustin counts down ten catalysts that could set
 
 📺 Simply Bitcoin
 
-👁️ 35K • 👍 2K • 💬 163 • ⏱️ 18:56 • 17h ago
+👁️ 39K • 👍 2K • 💬 169 • ⏱️ 18:56 • 22h ago
 
 ---
 
@@ -386,17 +321,27 @@ After that brutal Bitcoin sweep to $42.5k, the market just delivered a mastercla
 
 📺 Crypto Banter
 
-👁️ 17K • 👍 722 • 💬 20 • ⏱️ 38:14 • 4h ago
+👁️ 26K • 👍 896 • 💬 24 • ⏱️ 38:14 • 9h ago
 
 ---
 
-**[🚨 WHY I&#39;M BUYING BITCOIN NOW BEFORE THE FED PIVOTS](https://www.youtube.com/watch?v=WQLqRtQe47M)**
+**[Strategy INSIDER Just CONFIRMED What Comes Next For Bitcoin | EP 1657](https://www.youtube.com/watch?v=ds4sCcp8zZc)**
 
-Disclaimer: none of this is financial advice. Follow me on X for updates: http://www.X.com/AdamBLiv If you're waiting for the Fed to ...
+Bitcoin may have found a bottom yesterday, at the same time that Strategy's Insider went on national TV to explain that there is no ...
 
-📺 Adam Livingston
+📺 Simply Bitcoin
 
-👁️ 19K • 👍 729 • 💬 115 • ⏱️ 13:56 • 20h ago
+👁️ 7K • 👍 227 • 💬 31 • ⏱️ 1:21:09 • 2h ago
+
+---
+
+**[Caught RED HANDED - Bitcoin Price MANIPULATION!](https://www.youtube.com/watch?v=74K__409PJc)**
+
+Is Bitcoin Being Manipulated? Something Doesn't Add Up Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as a new ...
+
+📺 Altcoin Daily
+
+👁️ 27K • 👍 1K • 💬 115 • ⏱️ 11:03 • 22h ago
 
 ---
 
@@ -406,17 +351,17 @@ Research, Direct Access & Speaking Engagements Explore my free research reports,
 
 📺 Benjamin Cowen
 
-👁️ 153K • 👍 5K • 💬 202 • ⏱️ 14:35 • 16h ago
+👁️ 174K • 👍 6K • 💬 216 • ⏱️ 14:35 • 20h ago
 
 ---
 
-**[Bitcoin Bottom or $37K Next? Watch These Signals](https://www.youtube.com/watch?v=oFr7FDnaaxQ)**
+**[Bitcoin Secret Bullish Signal EVERYONE Is Missing](https://www.youtube.com/watch?v=g1oUBPJg0j0)**
 
-Has Bitcoin found its bottom, or could another drop towards $37K be next? In today's Bitcoin analysis, I explain why the latest ...
+Bitcoin is flashing a signal that has come before rallies of 13% to 25% since March. Nick Valdez, Chief Crypto Strategist for ...
 
-📺 Trade Travel Chill
+📺 Verified Investing
 
-👁️ 8K • 👍 727 • 💬 87 • ⏱️ 21:17 • 5h ago
+👁️ 8K • 👍 469 • 💬 13 • ⏱️ 16:48 • 56m ago
 
 ---
 
@@ -426,27 +371,17 @@ Bitcoin and the rest of crypto have been crashing. And for good reasons! However
 
 📺 Thomas Kralow
 
-👁️ 32K • 👍 2K • 💬 72 • ⏱️ 9:04 • 1d ago
+👁️ 34K • 👍 2K • 💬 73 • ⏱️ 9:04 • 1d ago
 
 ---
 
-**[Buy 1 Bitcoin Before It&#39;s Too Late](https://www.youtube.com/watch?v=xdOnlN3xOPo)**
+**[🚨 WHY I&#39;M BUYING BITCOIN NOW BEFORE THE FED PIVOTS](https://www.youtube.com/watch?v=WQLqRtQe47M)**
 
-The Brand-New Crypto Kid website! https://cryptokid.com Purchase BTC with Debit or Credit Card: https://cryptokid.io/BYBIT ...
+Disclaimer: none of this is financial advice. Follow me on X for updates: http://www.X.com/AdamBLiv If you're waiting for the Fed to ...
 
-📺 Crypto Kid
+📺 Adam Livingston
 
-👁️ 926 • 👍 104 • 💬 8 • ⏱️ 10:11 • 2h ago
-
----
-
-**[Traders Getting LIQUIDATED Live in the Bitcoin Crash](https://www.youtube.com/watch?v=5OkU1_xPPFA)**
-
-Try TradingView FREE here ➡️ https://bit.ly/mc-tradingview On December 4, 2026, roughly one billion dollars in leveraged ...
-
-📺 MarginCall
-
-👁️ 21K • 👍 101 • 💬 49 • ⏱️ 20:09 • 1d ago
+👁️ 21K • 👍 757 • 💬 115 • ⏱️ 13:56 • 1d ago
 
 ---
 
@@ -456,17 +391,17 @@ AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/
 
 📺 CryptosRUs
 
-👁️ 27K • 👍 753 • 💬 101 • ⏱️ 46:53 • 1d ago
+👁️ 27K • 👍 754 • 💬 101 • ⏱️ 46:53 • 1d ago
 
 ---
 
-**[THIS Is What They&#39;re Hiding About Bitcoin Crash - Lyn Alden Bitcoin Prediction](https://www.youtube.com/watch?v=YGoK8dQM9sc)**
+**[Bitcoin is building the range!!](https://www.youtube.com/watch?v=2ZxKb2-4Orc)**
 
-Banks are getting hacked, asset managers are going offline, and Bitcoin is the one being blamed. Lyn Alden calls that a massive ...
+Bitcoin is building the range!! Yellow squiggles in control DXY and rates - everyone is wrong imo TA & Live Trades Become a ...
 
-📺 Re Ta
+📺 Camel Finance
 
-👁️ 7K • 👍 41 • 💬 3 • ⏱️ 25:48 • 18h ago
+👁️ 16K • 👍 739 • ⏱️ 17:02 • 11h ago
 
 ---
 

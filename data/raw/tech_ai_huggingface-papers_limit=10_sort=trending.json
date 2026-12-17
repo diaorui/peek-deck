@@ -115,6 +115,25 @@
       "project_page": "https://huggingface.co/farbodtavakkoli"
     },
     {
+      "id": "2612.24780",
+      "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+      "authors": "Fanfan Liu, Youyang Yin, Mingxin Huang et al. (11 authors)",
+      "organization_name": "baidu",
+      "organization_fullname": "BAIDU",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/64f187a2cc1c03340ac30498/TYYUxK8xD1AxExFMWqbZD.png",
+      "summary": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabilities: fine-grained visual perception and explicit visual logic. Through fine-grained visual perception, Unlimited SVG accurately localizes visual elements even in crowded scenes, capturing shapes, colors, text, and fine lines across the canvas. Building on this perception, explicit visual logic organizes visual elements into interpretable graphical primitives and compositional layers, making their attributes and spatial relationships explicit. To develop these capabilities, we employ a quality-guided recursive improvement framework that combines rendering-based verification, positive-negative feedback learning, and reinforcement learning. We further introduce Unlimited SVG Bench, covering 500 images across 15 visual categories with 22,796 fine-grained evaluation questions. Unlimited SVG achieves an overall score of 68.6, outperforming Claude Opus 5.5 (46.6) and Qwen4 Max (45.8) and ranking behind only GPT-6.2 Astra (77.7) and Gemini 4 Carbon (76.4). The project page is available at~https://unlimited-svg.github.io.",
+      "ai_summary": "Unlimited SVG is a 3B Mixture-of-Experts model with 0.5B active parameters that converts complex visual scenes into structured SVG representations through fine-grained visual perception, explicit visual logic, and a quality-guided recursive improvement framework.",
+      "hf_url": "https://huggingface.co/papers/2612.24780",
+      "arxiv_url": "https://arxiv.org/abs/2612.24780",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.24780.png",
+      "upvotes": 8,
+      "num_comments": 2,
+      "published_at": "2026-12-14T19:00:00.000Z",
+      "github_repo": "https://github.com/baidu/Unlimited-SVG",
+      "github_stars": 5584,
+      "project_page": "https://unlimited-svg.github.io"
+    },
+    {
       "id": "2612.05429",
       "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
       "authors": "Jintao Zhang, Kai Jiang, Jintao Chen et al. (38 authors)",
@@ -132,25 +151,6 @@
       "github_repo": "https://github.com/shengshu-ai/Vidu-S3",
       "github_stars": 1817,
       "project_page": "https://github.com/shengshu-ai/Vidu-S3"
-    },
-    {
-      "id": "2612.24780",
-      "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
-      "authors": "Fanfan Liu, Youyang Yin, Mingxin Huang et al. (11 authors)",
-      "organization_name": "baidu",
-      "organization_fullname": "BAIDU",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/64f187a2cc1c03340ac30498/TYYUxK8xD1AxExFMWqbZD.png",
-      "summary": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabilities: fine-grained visual perception and explicit visual logic. Through fine-grained visual perception, Unlimited SVG accurately localizes visual elements even in crowded scenes, capturing shapes, colors, text, and fine lines across the canvas. Building on this perception, explicit visual logic organizes visual elements into interpretable graphical primitives and compositional layers, making their attributes and spatial relationships explicit. To develop these capabilities, we employ a quality-guided recursive improvement framework that combines rendering-based verification, positive-negative feedback learning, and reinforcement learning. We further introduce Unlimited SVG Bench, covering 500 images across 15 visual categories with 22,796 fine-grained evaluation questions. Unlimited SVG achieves an overall score of 68.6, outperforming Claude Opus 5.5 (46.6) and Qwen4 Max (45.8) and ranking behind only GPT-6.2 Astra (77.7) and Gemini 4 Carbon (76.4). The project page is available at~https://unlimited-svg.github.io.",
-      "ai_summary": "Unlimited SVG is a 3B Mixture-of-Experts model with 0.5B active parameters that converts complex visual scenes into structured SVG representations through fine-grained visual perception, explicit visual logic, and a quality-guided recursive improvement framework.",
-      "hf_url": "https://huggingface.co/papers/2612.24780",
-      "arxiv_url": "https://arxiv.org/abs/2612.24780",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.24780.png",
-      "upvotes": 8,
-      "num_comments": 2,
-      "published_at": "2026-12-14T19:00:00.000Z",
-      "github_repo": "https://github.com/baidu/Unlimited-SVG",
-      "github_stars": 5514,
-      "project_page": "https://unlimited-svg.github.io"
     },
     {
       "id": "2612.10354",
@@ -193,5 +193,5 @@
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-17T17:18:35.528227+00:00"
+  "fetched_at": "2026-12-17T21:25:52.500853+00:00"
 }

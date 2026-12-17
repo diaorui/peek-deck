@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-17T17:18:59.778228+00:00'
+updated: '2026-12-17T21:26:28.117471+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
+- news
 - videos
 - social
-- news
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 17, 2026 17:18 UTC):** Top headline: "Arm Race: Inside the Labs Trying to Build Intelligent Robots" (The New York Times).
+**Summary (as of Dec 17, 2026 21:26 UTC):** Top headline: "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics" (Fortune).
 
-**Last Updated:** December 17, 2026 at 17:18 UTC  
+**Last Updated:** December 17, 2026 at 21:26 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -112,12 +112,6 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
-**[Arm Race: Inside the Labs Trying to Build Intelligent Robots](https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html)**
-
-The New York Times • 7h ago
-
----
-
 **[Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics](https://fortune.com/2026/12/16/physical-intelligence-unveils-a-new-robot-brain-as-openais-skydive-fuels-talk-of-a-chatgpt-moment-for-robotics/)**
 
 The new Physical Intelligence model combines language, reasoning, and motor skills
@@ -126,17 +120,17 @@ Fortune • 1d ago
 
 ---
 
-**[AI’s next frontier is the factory floor](https://www.ft.com/content/f52c7fca-9a64-40e5-a237-71c60d5e36ba?syn-25a6b1a6=1)**
+**[Ping-Pong Robot Is a Breakthrough for Humanoids](https://spectrum.ieee.org/ping-pong-humanoid-robot)**
 
-Financial Times • 18m ago
+Handling a fast, tiny ball tests real-world humanoid robots
+
+IEEE Spectrum • 1d ago
 
 ---
 
-**[Can TXN's Robotics & Energy Exposure Fuel Industrial Revenue Growth?](https://finance.yahoo.com/technology/articles/txns-robotics-energy-exposure-fuel-154800416.html)**
+**[Arm Race: Inside the Labs Trying to Build Intelligent Robots](https://news.google.com/rss/articles/CBMieEFVX3lxTE44TVAtNWRZcFMxQ1hUZ2pjM3hFcXhPZGdMVHQ0R3dSaUNJSHdjeml0eFZvYzlxWTVKOXZFSy1CR0NabEdJejQtc0FmRnp5dHlGSzVOeGlicHd4NklJc09tdml0SVVOTzJydjVZSGJGMmZzTlMyYnY2aQ?oc=5)**
 
-Texas Instruments' industrial revenues are surging as energy infrastructure expands. Could grid upgrades and robotics create more room for growth?
-
-Yahoo Finance • 1h ago
+The New York Times • 11h ago
 
 ---
 
@@ -144,7 +138,13 @@ Yahoo Finance • 1h ago
 
 Humanoid and dog-like military robots, stealth jets and swarming drones were all on display at China’s International Aviation and Aerospace Exhibition in Zhuhai. But questions still remain about what’s inside the cutting-edge tech as the United States tries to limit Nvidia chips entering the country. NBC News’ Janis Mackey Frayer reports.
 
-NBC News • 16h ago
+NBC News • 20h ago
+
+---
+
+**[Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AI](https://news.google.com/rss/articles/CBMirwFBVV95cUxQYVlHeHhFYnVQN0ZVRl96ZXREMlVZaVN1alk1eUU1bm5jOUhEb3N0LW1hT2cwTlZLYThBTVpZWE5LdzBUREpGbllMM3RkNW1rUUdOc25QSkllQWtQQjZEZV9ESzExYW5qVDhteW1FNUZFaFhNT1VVYmdWeW8tUzNKZ3B3WUM1M0FEOTZtekkyTU5iX1c3dC1YR1VjN2JHR1liaDFYVTRIa3VrU0h0a01J?oc=5)**
+
+Yahoo Finance • 1d ago
 
 ---
 
@@ -152,21 +152,19 @@ NBC News • 16h ago
 
 Singapore’s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China’s robotics industry faces a shakeout.
 
-CNBC • 15h ago
+CNBC • 19h ago
+
+---
+
+**[The best of times, the worst of times: robotics investing in 2026](https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/)**
+
+The Robot Report • 1d ago
 
 ---
 
 **[Qualcomm Wants To Do For Robots What It Did For Smartphones](https://www.forbes.com/sites/johnkoetsier/2026/12/16/qualcomm-wants-to-do-for-robots-what-it-did-for-smartphones/)**
 
-Forbes • 16h ago
-
----
-
-**[Ping-Pong Robot Is a Breakthrough for Humanoids](https://spectrum.ieee.org/ping-pong-humanoid-robot)**
-
-Handling a fast, tiny ball tests real-world humanoid robots
-
-IEEE Spectrum • 2d ago
+Forbes • 20h ago
 
 ---
 
@@ -178,9 +176,11 @@ MIT Technology Review • 2d ago
 
 ---
 
-**[SS Innovations International (NASDAQ: SSII) Signs MOU for Planned $108M Surgical Robotics Manufacturing Facility in India](https://www.usatoday.com/press-release/story/62813/ss-innovations-international-nasdaq-ssii-signs-mou-for-planned-108m-surgical-robotics-manufacturing-facility-in-india/)**
+**[Eric Trump’s Robotics Company Is in Deep Financial Trouble](https://futurism.com/robots-and-machines/eric-trump-robotics-company-deep-financial-trouble)**
 
-USA Today • 29m ago
+The Eric Trump-backed robotics startup Foundation is in deep financial straits, Forbes reports, as it scrambles to secure funding.
+
+Futurism • 2d ago
 
 ---
 
@@ -188,71 +188,69 @@ USA Today • 29m ago
 
 ## YouTube Videos: "robotics"
 
-**[Record-Breaking Robots: the Year in Humanoids](https://www.youtube.com/watch?v=rmq92Y_-9PE)**
+**[The Saw Bounced Off… So He Hit It Again 😳 #Shorts #battlebots #robotcombat #robotfight #robots](https://www.youtube.com/watch?v=wbHUbBuPRSg)**
 
-We review some of the top humanoid robot stories of 2026 to talk about where this technology has been and where it's likely to go.
+The giant came back with an armor plate over its fuel tank. The little saw bot didn't care. Who wins? Drop your pick below ...
 
-📺 CNET
+📺 Robot Wreck Arena
 
-👁️ 28K • 👍 278 • 💬 18 • ⏱️ 3:57 • 4d ago
-
----
-
-**[Marshawn Lynch Has Too Much Fun at Boston Dynamics Robotics Lab | ‘N Yo’ City](https://www.youtube.com/watch?v=LnYFcrR-L5g)**
-
-Marshawn heads to Boston to check out the robots at Boston Dynamics, one of the world's leading robotics companies, in the ...
-
-📺 Sports On Prime
-
-👁️ 176K • 👍 2K • 💬 133 • ⏱️ 15:04 • 6d ago
+👁️ 1.8M • 👍 6K • 💬 4 • ⏱️ 0:16 • 2d ago
 
 ---
 
-**[Amazon’s Plan To Bring Robots To Our Homes](https://www.youtube.com/watch?v=djCVju_IQfg)**
+**[This Robot Follows You Automatically! 🤯🤖 | Arduino Robotics Project #Shorts #robotics #arduino](https://www.youtube.com/watch?v=OWubhReDfOc)**
 
-Amazon and its founder Jeff Bezos have long had a keen interest in robotics. Bezos, a sci-fi enthusiast, set his sights on ...
+WHAT IF A ROBOT COULD FOLLOW YOU AUTOMATICALLY? Introducing an amazing Arduino Object-Following Robot!
 
-📺 CNBC
+📺 Mini Bot AI
 
-👁️ 309K • 👍 2K • 💬 566 • ⏱️ 3:58 • 4d ago
-
----
-
-**[The Robot Dinosaur Escaped the Box 🦖 #robot #robotics #dinosaur #toys #ruko #unboxing #shorts](https://www.youtube.com/watch?v=6FlyLnqw7iE)**
-
-📺 Smarttoy Ruko
-
-👁️ 343K • 👍 2K • 💬 1 • ⏱️ 0:24 • 6h ago
+👁️ 29K • 👍 300 • 💬 2 • ⏱️ 0:21 • 5d ago
 
 ---
 
-**[This 10ft AI Robot Just Convinced Everyone It&#39;s Too Late](https://www.youtube.com/watch?v=t79mFckpJSQ)**
+**[THUNDER DRUM vs WHITE BROADAXE #robocombatcenter #arena #robot #battle #viral](https://www.youtube.com/watch?v=U5l--Peyxw0)**
 
-Bianca Censori recently unveiled a 10ft AI robot in New York as part of her BIO POP 02 exhibit titled Bianca Is My Baby Doll (The ...
+📺 War Bots Stage
 
-📺 The Truth IS
-
-👁️ 195K • 👍 4K • 💬 1K • ⏱️ 11:38 • 19h ago
+👁️ 1.7M • 👍 5K • 💬 7 • ⏱️ 0:11 • 1d ago
 
 ---
 
-**[Elon Musk&#39;s New Optimus Robot FOOTAGE Is Shocking the Entire World!](https://www.youtube.com/watch?v=8MtHnJdsdQ0)**
+**[China Built a Robot Boat That Cleans Rivers All by Itself 🤖🚤 #shortvideo](https://www.youtube.com/watch?v=vR9371c7xQY)**
 
-Tesla's new Optimus robot footage from the Battersea Power Station Christmas event in London has the entire world analyzing ...
+China Built a Robot Boat That Cleans Rivers All by Itself #shortvideo What if rivers could clean themselves without any ...
 
-📺 Williamson
+📺 Kamdev Explainer
 
-👁️ 277K • 👍 4K • 💬 321 • ⏱️ 29:09 • 1d ago
+👁️ 81K • ⏱️ 0:27 • 1d ago
 
 ---
 
-**[CHINA SHOCKS AMERICA: WORLDS FIRST HUMAN ROBOTS! 🇨🇳](https://www.youtube.com/watch?v=TnHO8o8CbL8)**
+**[IShowSpeed Just Fought REAL Humanoid Robots in China?! This Is Insane! #IShowSpeed #Robots #China](https://www.youtube.com/watch?v=mTesCTq88XM)**
 
-sayginyalcin.de Thank you Engine AI for showing us your impressive robots! --- Disclaimer: The information provided in ...
+IShowSpeed just fought real humanoid robots in China! Watch what happens when the famous YouTube streamer goes up ...
 
-📺 Saygin Yalcin
+📺 Custom Adventurist
 
-👁️ 94K • 👍 861 • 💬 58 • ⏱️ 14:22 • 3d ago
+👁️ 81K • 👍 4K • 💬 94 • ⏱️ 1:01 • 5d ago
+
+---
+
+**[Robots Rise Up Against Their Oppressors #shorts #edit #video #MovieClips #DramaRecap #robot](https://www.youtube.com/watch?v=-twi22Yg9r4)**
+
+📺 Vorythix Mode
+
+👁️ 650K • 👍 14K • 💬 178 • ⏱️ 0:49 • 5d ago
+
+---
+
+**[Humanoid Robot Is READY! It Copies Your FACE! Human Like Face, Voice &amp; Memories SHOCK Everyone](https://www.youtube.com/watch?v=VsJpKCHhiB8)**
+
+Inside this video: a robot built from a scan of your face, a professor who made a robot twin of himself, and a company that says its ...
+
+📺 Robot Uncut
+
+👁️ 42K • 👍 291 • 💬 26 • ⏱️ 10:43 • 2d ago
 
 ---
 
@@ -262,27 +260,27 @@ Also read: ...
 
 📺 AIM Network
 
-👁️ 25K • 👍 329 • 💬 180 • ⏱️ 5:40 • 1d ago
+👁️ 27K • 👍 337 • 💬 186 • ⏱️ 5:40 • 1d ago
 
 ---
 
-**[China shows off military robots, drones and fighter jets as U.S. tightens grip on chips](https://www.youtube.com/watch?v=whxnadLOYPY)**
+**[Tesla&#39;s New Optimus Robot FOOTAGE Is Shocking the Entire World!](https://www.youtube.com/watch?v=ou5igUTr81Y)**
 
-Humanoid and dog-like military robots, stealth jets and swarming drones were all on display at China's International Aviation and ...
+On December 5th and 6th, Tesla's Optimus robot stood in a golden Christmas display at Battersea Power Station in London, ...
 
-📺 NBC News
+📺 Tesla Insider Economics
 
-👁️ 80K • 👍 257 • 💬 220 • ⏱️ 3:58 • 16h ago
+👁️ 268K • 👍 3K • 💬 240 • ⏱️ 18:43 • 5d ago
 
 ---
 
-**[IShowSpeed KICKS a Chinese Robot… BUT IT WON&#39;T STAY DOWN! 😭🤖](https://www.youtube.com/watch?v=UvpDGsvwyX8)**
+**[The Robot Revolution Has Already Started !](https://www.youtube.com/watch?v=WzR-RpOAkT8)**
 
-BRO CAN'T BELIEVE THIS ROBOT! During his China IRL Tour in Shenzhen, IShowSpeed gets permission to kick a ...
+What happens when robots stop looking like machines… and start becoming more like humans? Artificial Intelligence was just the ...
 
-📺 Speedyshorts
+📺 Imtinan Ahmad Reloaded
 
-👁️ 17.5M • 👍 367K • 💬 5K • ⏱️ 1:00 • 6d ago
+👁️ 458K • 👍 8K • 💬 447 • ⏱️ 16:06 • 3d ago
 
 ---
 
