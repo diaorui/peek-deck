@@ -5,6 +5,26 @@
   "search_query": "ai",
   "articles": [
     {
+      "headline": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
+      "pub_date": 1797459103.0,
+      "article_url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5",
+      "pub_date": 1797454562.0,
+      "article_url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "Providing schools and parents controls for AI products",
       "source": "blog.google",
       "source_url": "https://blog.google",
@@ -15,96 +35,76 @@
       "description": "We\u2019ve heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students."
     },
     {
-      "headline": "Google\u2019s hard stance on AI search in schools just cost it $1 billion",
-      "source": "Ars Technica",
-      "source_url": "https://arstechnica.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQekh2ZEUxQ0ZqdlJzc0JkUmhlZUpTa0FtOVF5eXl1eHYyX1VZYThrT01zd1pXMHRiSkF0X01VX0tNZUlZeU5ZdUpDUkVHUWpWZ0RhOGMyYjdlcmxxX0ZGYnFOSW1oVGNtbWI2c0R2eVhvekZXZ05uQU9JSFRnSy1FeWNSeGhsdUJ1cjllRVZxT0VEakZ1TnZLVjNmaFU1dF9fZzBwT256dmpPbFJtV3Vjb1Fn?oc=5",
-      "pub_date": 1797443350.0,
-      "article_url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
-      "description": "FTC gets Google to cave to parents\u2019 demands on AI search in schools."
-    },
-    {
-      "headline": "Google will let schools turn off its AI features after $1B settlement; CPS among schools blocking generative AI",
-      "source": "CBS News",
-      "source_url": "https://www.cbsnews.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRjhlYkY4c0N6ajVTVGh5cFNBQlJfTFZLWmhfLUo3QzN1ZERrZWpxcVZpbGVYeGo0Nm84R0luTk0zM2kwM1BBVTFOd2hVNVhqQmxTOUJrQUg4a01TU3k0YVZKR3E4VkwzX1BBT3VhbWFZNlhyR1MyOGZQbUI0OVBoZTNMeW1WNXF6Z1Z2ZUo0ZF9md3BiRWNxQkFwelo?oc=5",
-      "pub_date": 1797463665.0,
-      "article_url": "https://www.cbsnews.com/chicago/news/google-will-let-schools-turn-off-ai-features-1b-settlement/",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/10/08/7acbad97-043c-49a1-87f6-412c868f6597/thumbnail/1200x630/0d2f71b7c8bb5b54c25f04f9b7534698/gettyimages-2296621119.jpg",
-      "description": "Google said Wednesday it will let schools turn off artificial intelligence features in its search engine following a $1 billion settlement with the Federal Trade Commission, which accused the tech giant of deceptively integrating AI into software used widely by children."
-    },
-    {
-      "headline": "Meta planned to scan and destroy books to train AI systems, documents show",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONEhpZC1uWm14R2szQVBEMFc2akRadlNTV0NlZURKdGpSWkYyNFFKQTMtTFREb05tb1lXa3Byb3VBLThZaWdMZkJGbzhTZUl3bERuVl9YMV9PVkt1WVZ4Q2diTTZfSVVJUWFodjJwSTF6NHNfTmJteVlPQU9DNzdQRzNrWHVxWjhQTkFyZFpMNFRxQVpwUFRzOUV0SVFQSlBlajZvQmVkV3R5Z1o0RkhEeUVVNFM5c2hkSnRLLXBEWWUzQQ?oc=5",
-      "pub_date": 1797450480.0,
-      "article_url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
-      "image": "https://i.guim.co.uk/img/media/f08bc69f7c287bc38d47c342528b604b2f0d869b/178_0_1875_1500/master/1875.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=73b74d57cc5546ba4e3e9e83de517d4e",
-      "description": "Tech company\u2019s \u2018destructive scanning\u2019 project allegedly aimed to digitise as many as 20m books"
-    },
-    {
-      "headline": "SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia.",
-      "source": "Barron's",
-      "source_url": "https://www.barrons.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVlvcUNoaTI4dU5hSVVQaG5YZTgzMm9Gd0RESW9fRGF4ZTVoY0FwNDlEbEhpMlFZSDVyQjhYRlNUdEhMa3BUTElLMkJtckI5WDM1M2JnZ1o2RHE2S0Q2R1g1VTdnNGp3b3B0NFhvMnNURGJkY1RqWDlrQ3BaZExUOHZPVTM?oc=5",
-      "pub_date": 1797461400.0,
-      "article_url": "https://www.barrons.com/articles/spacex-broadcom-nvidia-chips-ai-tech-6daf6161",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "The Agentic AI Cyber Threat: What Measures Every Business Must Take",
+      "headline": "Justice Department Hit In Massive AI-Powered Cyberattack Wave",
       "source": "Forbes",
       "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd1d2RkhnMUR4SkRrckZFdDRwajg3dlRTQy1ZMTl1NkIzc0VIV3VtZkQxY2xjbzZuY3U5dFhwR0dGbUtxRUxXTDdhVTc1TXQ5TkRZVEg2QTdsQ25vZFdtcWluMzR2SlNvLVhuLVhaUmh0N1UxTG82cEFxWV9YWHNRTTcyRG5UclJBRVkya0QtSEZiQm5Ta3FZa0lzTzA5Nno3S3pOMl9JSXVjZi1xLUZUMGJRU0NVMDFlYTZz?oc=5",
-      "pub_date": 1797461690.0,
-      "article_url": "https://www.forbes.com/sites/chuckbrooks/2026/12/16/the-agentic-ai-cyber-threat-what-measures-every-business-must-take/",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS0hCb2hEZktZYmFYZXFKRjF4TE5aek03a3EtUjdxdG1ua1JQOU9OSVQ2WkV0TEpmZmpwNGhnckN5Rkt4dmVWeU53WlcyajlpUjYwdGdKS0FySjNDOTJQekcwTkZKYjZ4TlBDT1RDV2FEb2EtTUZKM0pYTlA1T01Ha0V5Vi1EN2lwU3JTV1dCZW54QnV1SGdEU0hPdG5tb3RIMVM5MTJCY0c0UG5YX0NJamI0dlhUaXhX?oc=5",
+      "pub_date": 1797440071.0,
+      "article_url": "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/",
       "image": null,
       "description": null
     },
     {
-      "headline": "Photoshop and Lightroom Now Let You Disable Generative AI",
-      "source": "MacRumors",
-      "source_url": "https://www.macrumors.com",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xOURZY1pLRnRrOU9qenlQYWowWGY3OGh1QjFhb3EwTWdXUC1qMy1vX2lfaGc1RFJnekw2T1VxbDlYT1NidVlIcS1YSGxzY1FZXzBWazJHd3N2eU5Ua1lvaU1LaVBOQWRLQUxJLWxNV3dRMGM?oc=5",
-      "pub_date": 1797463445.0,
-      "article_url": "https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/",
-      "image": "https://images.macrumors.com/t/S5GgYVcBKcSHOm0hiynj8voBVeE=/2000x/article-new/2026/12/adobe-generative-ai-toggle.jpg",
-      "description": "Adobe today added an option to disable generative AI features in Photoshop and Lightroom. The company said the new toggle is in response to feedback from users saying it's hard to tell which tools use generative AI and which don't. As generative AI opens up new capabilities, we're hearing from you about the choices you want to make around its use."
-    },
-    {
-      "headline": "Warner plans to challenge Iran war, address AI concerns as Senate Intel chair",
-      "source": "Politico",
-      "source_url": "https://www.politico.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZUdDUUtMNEh5aHZENTFGd2g1YXBPX2NiaEd2Y0xkaFRteVQ2QXMtNlJycTlQQkNkMVg0SENEVmNhWXNsdFZocnhGVDZ4YWhBalQta01waWx4R3QxMjdwRHpNbGM2bmJNSmxVS1hyVC04STJhQ25LTUxGN0VCakJtaF82NG5Zbml0cGhnd1lsSUFObVRKem54U3Fn?oc=5",
-      "pub_date": 1797458075.0,
-      "article_url": "https://www.politico.com/live-updates/2026/12/16/congress/warner-senate-intel-iran-ai-01216322",
+      "headline": "How Hackers Are Stealing Your Deepest Secrets",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQzM3UGFweVpsRDRmbUxPY0RzQmZONXdVX0VWZWQ2VEp3OGtTUGt6WEh4aTFFMUlEekc5enVOaGU4US1vWUMtd1pnVU5WY2NYMUVLa0pWUU1wZ1VvM0JiQjY5X0xKNzIwYzVkbVBaY1FVcGRaUkpKWnR5WTd3R29XT3ppaDc0UU0?oc=5",
+      "pub_date": 1797430531.0,
+      "article_url": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
       "image": null,
       "description": null
     },
     {
-      "headline": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
+      "headline": "Principal CEO: Signs \u2018AI was involved\u2019 in cyberattack",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpa2JzUmJaYkVTei1TTlA3dy1QSUdxanRucllWTDlZc3FramVHT0xMR1ZtZTVSY1ZQNVNMYjkyVWRDeGNkamt2TlpqSDVhVk5QeE9xcGQ2MjNUYTByaGo1V25hMVg3WGdMcFZoblRMX1ZjX0XSAXhBVV95cUxPWHBscDRsTk0yN2YtWmU2VHNBd0ZWRUNTd2JIaXB2TFZMeE9sWWlpdzRlS25rZ1p5VzdrZnRtYW1vU3h6cGhLckhEakcySUp6R2liLXlSMWpPSmR4aHUtbFpYNXZaenI4RGk3eXNweENUQ3JXMkV4Ykg?oc=5",
+      "pub_date": 1797448044.0,
+      "article_url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108572489-1797450480336-17_29_Deanna_Strable_Power_Lunch_RTR_RSA_2_13_261216-j125mxf.png?v=1797450608&w=1920&h=1080",
+      "description": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage."
+    },
+    {
+      "headline": "Tesla Shareholders Allege Musk Diverted $500 Million of Nvidia Chips to X and xAI. Now SpaceX Has an AI Unit That Brought In $7.56 Billion in the Third Quarter",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRW95T2l2ejNha00tX2N1ZkF0RTBPeVdmblVxZVM4czBHVzlIdGdsd0dKWmpfVl9TbXhpNXRKUm1XTXZuS0VCejZoQUx2MHAxdm84ZFhsZk1iZlNPRVpVeUVnUlFHNGt3VGFud19oVEo4M25jRGdNWktnUkIyb2pVanFiR3l1RlhmaVVKUE9pWG5iOFh0WnM0dm9QdThRM215Q2h0S2JR?oc=5",
+      "pub_date": 1797477840.0,
+      "article_url": "https://finance.yahoo.com/technology/ai/articles/tesla-shareholders-allege-musk-diverted-032418492.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/aafaf9addedc6e4e3c1255ffcc0e0bb994e65bd81df7dea5ac9b98f6e49bbb53/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F728649af3f60cb8e1bc68323bc430385.jpg",
+      "description": "Tesla shareholders say Musk rerouted scarce NVIDIA chips to his AI ventures, and those ventures now power the biggest business inside SpaceX. A Delaware court has not ruled on the claim, so what does tie the two stories together?"
+    },
+    {
+      "headline": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say",
       "source": "Reuters",
       "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
-      "pub_date": 1797461761.0,
-      "article_url": "https://www.reuters.com/world/trump-tells-reuters-that-he-xi-discussed-ai-guardrails-2026-12-16/",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5",
+      "pub_date": 1797476905.0,
+      "article_url": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/",
       "image": null,
       "description": null
     },
     {
-      "headline": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM2ZqcGhsVUF2UEF0aGIyX3FNSlhmZFg3ODVwOEo2ekJrWFN6ZVZYNEc4ZzZsU0ttdmtRbU13eVNEN3hab1Zud2NmQUlqMTc0V1ZFUFNhMEhvaGxOSnZXNHlPb1ZEWDhkTDF3Unh3ZTVYQU1KLVhtTDJjMTRFTHFOVEVBQjEtRjBaeWZOczd4ZWVUaWhiU2c?oc=5",
-      "pub_date": 1797452040.0,
-      "article_url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
-      "image": "https://i.guim.co.uk/img/media/b66fe537ddf2dc842bded63d8b2bb4d56bd89c04/397_0_3729_2984/master/3729.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4518504bffbb1552b4cc16e97fce9859",
-      "description": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing"
+      "headline": "\u2018Not True\u2019: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal",
+      "source": "Benzinga",
+      "source_url": "https://www.benzinga.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdU1oYjY3ZlRodFFRZGo1OWd3aWpXbXpUN0NpNm9EZ0lsaHNEeUdqU0I0MVYzMklCM0Ywa1M0ZDgwVFVWWWFyVnFCaEtUd0NaSVNnWGtoT2dXcFhxRkR1RldReFp3NlY3RlZfMzJvYVhWX0lWNGF1OXZHWDM2eEZmRFl0c3lQUXFqWW5aNzhXM196ZWUtNkw0c01La2pydU1RYTdSNUhxNHFrOERXNENrRE1oVU9ablo3X21JUU1R?oc=5",
+      "pub_date": 1797478601.0,
+      "article_url": "https://www.benzinga.com/markets/tech/26/12/64235238/elon-musk-shuts-down-report-of-spacex-broadcom-ai-chip-deal-not-true",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "US Equity Futures Extend Gains as AI Deals Boost Sentiment",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRnpVNGhNVUpvSVdMNHhadU5PbHdLaEhmRmxFdWJOY09kamZqQ3Nvd0pGQjBZMkRySHBScEx0N0w5bG5HNGhqaTEyZGR1Y193NEdwazhFNHZUZFB5UlBnY21oNXhNX1M0OTVUQ1JDOExDWHdJTWpiRGV1VDROWHlqRy0zckpjQjNWOVdvVkFaOFB1TzJIQzJPam5Va0xBVzRBRnVmQm8wdllCbWcxdXc?oc=5",
+      "pub_date": 1797481500.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-17/us-equity-futures-extend-gains-as-ai-deals-boost-sentiment",
+      "image": null,
+      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-16T23:31:15.430521+00:00"
+  "fetched_at": "2026-12-17T04:53:59.851875+00:00"
 }

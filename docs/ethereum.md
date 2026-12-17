@@ -3,13 +3,13 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-16T23:31:17.843737+00:00'
+updated: '2026-12-17T04:54:02.132140+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
-- cryptocurrency
 - social
+- cryptocurrency
 - news
 - videos
 ---
@@ -18,9 +18,9 @@ data_types:
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Dec 16, 2026 23:31 UTC):** Ethereum price is $1,351.31. Price change: -2.4% (24h), -6.5% (7d), -25.7% (30d), -48.1% (90d), -52.2% (1y). Market cap is $165.99B (rank #3). All-time high is $4,946.05 (-72.6% from current price). Top headline: "Bitmine Immersion Technologies (BMNR) Ties Ethereum Push To Institutional Tokenization Tools" (Yahoo Finance).
+**Summary (as of Dec 17, 2026 04:53 UTC):** Ethereum price is $1,351.31. Price change: -0.5% (24h), -3.5% (7d), -21.3% (30d), -46.9% (90d), -50.5% (1y). Market cap is $170.87B (rank #3). All-time high is $4,946.05 (-71.8% from current price). Top headline: "‘Talk Is Cheap’: Kevin O’Leary Doubts Ethereum Will Become the ‘Standard’ as ‘Shark Tank’ Star Breaks Down His Blockchain Investment Thesis" (Yahoo Finance).
 
-**Last Updated:** December 16, 2026 at 23:31 UTC  
+**Last Updated:** December 17, 2026 at 04:54 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -44,27 +44,27 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Chart
 
-**24h:** -2.4%  
-**7d:** -6.5%  
-**30d:** -25.7%  
-**90d:** -48.1%  
-**1y:** -52.2%  
+**24h:** -0.5%  
+**7d:** -3.5%  
+**30d:** -21.3%  
+**90d:** -46.9%  
+**1y:** -50.5%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $165.99B
+**Market Cap:** $170.87B
 Rank #3
 
 **Circulating Supply:** 122,308,451 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--72.6%
+-71.8%
 
 **All-Time Low:** $0.43
-+313296.3%
++322564.6%
 
 ---
 
@@ -154,17 +154,17 @@ Why Ethereum should become post-quantum and post-AI in 2027, and what that means
 
 ## Google News: "ethereum"
 
-**[Bitmine Immersion Technologies (BMNR) Ties Ethereum Push To Institutional Tokenization Tools](https://finance.yahoo.com/markets/crypto/articles/bitmine-immersion-technologies-bmnr-ties-110855333.html)**
+**[‘Talk Is Cheap’: Kevin O’Leary Doubts Ethereum Will Become the ‘Standard’ as ‘Shark Tank’ Star Breaks Down His Blockchain Investment Thesis](https://finance.yahoo.com/markets/crypto/articles/talk-cheap-kevin-o-leary-023005145.html)**
 
-Bitmine Immersion Technologies (NYSE:BMNR) announced a partnership with OpenZeppelin to build open source tokenization tools on Ethereum. The collaboration will focus on institutional grade solutions for tokenized deposits and money market funds on the Ethereum network. Both firms aim to address security, compliance, and integration requirements that large financial institutions face when adopting blockchain based systems. Bitmine Immersion Technologies' move into open source tokenized...
+Quick Read Kevin O’Leary says investors should wait for companies to show which blockchains they actually use before investing. He blames too much talk for the current “crypto winter.” He again argued that Ethereum is too slow to become the...
 
-Yahoo Finance • 1d ago
+Yahoo Finance • 2h ago
 
 ---
 
-**[Bitcoin, Ethereum, XRP, Dogecoin Slip as Wholesale Inflation Runs Hot: Analyst Says BTC Correction 'Could](https://www.benzinga.com/crypto/cryptocurrency/26/12/64191457/bitcoin-ethereum-xrp-dogecoin-crypto-market-9)**
+**[Ether's (ETH) slump leaves USDT stablecoin with crypto's second-largest market cap: Crypto Daily](https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token)**
 
-Benzinga • 21h ago
+CoinDesk • 16h ago
 
 ---
 
@@ -192,18 +192,6 @@ Decrypt • 2d ago
 
 ---
 
-**[Ether's (ETH) slump leaves USDT stablecoin with crypto's second-largest market cap: Crypto Daily](https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token)**
-
-CoinDesk • 11h ago
-
----
-
-**[Ethereum’s Glamsterdam Goes Live on Final Testnet](https://thedefiant.io/news/blockchains/ethereum-s-glamsterdam-goes-live-on-final-testnet)**
-
-The Defiant • 10h ago
-
----
-
 **[Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof](https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403)**
 
 Buterin noted that upgrading beyond a 160-bit width would be 'overkill' that would require the network to change its address format.
@@ -212,17 +200,31 @@ The Block • 1d ago
 
 ---
 
+**[Bitcoin, Ethereum, XRP, Dogecoin Slip as Wholesale Inflation Runs Hot: Analyst Says BTC Correction 'Could](https://www.benzinga.com/crypto/cryptocurrency/26/12/64191457/bitcoin-ethereum-xrp-dogecoin-crypto-market-9)**
+
+Benzinga • 1d ago
+
+---
+
+**[Ethereum’s Glamsterdam Goes Live on Final Testnet](https://thedefiant.io/news/blockchains/ethereum-s-glamsterdam-goes-live-on-final-testnet)**
+
+The Defiant • 15h ago
+
+---
+
 **[Current price of Ethereum for December 16, 2026](https://fortune.com/article/price-of-ethereum-12-16-2026/)**
 
 Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
 
-Fortune • 6h ago
+Fortune • 12h ago
 
 ---
 
-**[Ethereum leads way as large cryptocurrencies fall](https://www.marketwatch.com/data-news/ethereum-leads-way-as-large-cryptocurrencies-fall-a437c326-52ec25b57b6f)**
+**[Does Ethereum Have a Future? Claude Weighs the Case After ETH’s 73% Fall](https://247wallst.com/investing/cryptocurrency/2026/12/16/does-ethereum-have-a-future-claude-weighs-the-case-after-eths-73-fall/)**
 
-MarketWatch • 8h ago
+Claude AI says Ethereum's network has a credible future, but ETH's price is another question. Here are its 2030 ranges.
+
+24/7 Wall St. • 4h ago
 
 ---
 
@@ -236,17 +238,7 @@ Automatic Copy Trading: https://the-bitcoin-strategy.com/r/dREosge4 Clips: Tom L
 
 📺 Bitcoin Strategy
 
-👁️ 2K • 👍 36 • 💬 2 • ⏱️ 8:38 • 8h ago
-
----
-
-**[URGENT: Everyone Is Wrong About Ethereum… Here&#39;s Why I&#39;m Buying ETH!](https://www.youtube.com/watch?v=LoE8XGQhl1o)**
-
-Trade Crypto & Stocks with Bitbase (today's sponsor) – NO KYC, works in the UK & US ✓ Crypto + stocks in one account Up to ...
-
-📺 Investor Jordan
-
-👁️ 139 • 👍 5 • 💬 1 • ⏱️ 10:12 • 3h ago
+👁️ 3K • 👍 37 • 💬 2 • ⏱️ 8:38 • 14h ago
 
 ---
 
@@ -256,7 +248,17 @@ Our newest crypto analyst just started building his portfolio. With the market d
 
 📺 Milk Road
 
-👁️ 7K • 👍 308 • 💬 69 • ⏱️ 1:06:43 • 3h ago
+👁️ 23K • 👍 577 • 💬 89 • ⏱️ 1:06:43 • 9h ago
+
+---
+
+**[BITCOIN PREDICTION CONFIRMED: THIS IS NEXT (new signal)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=H31NgotloKs)**
+
+BITCOIN PREDICTION CONFIRMED: THIS IS NEXT (new signal)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+
+📺 Crypto World
+
+👁️ 283 • 👍 31 • 💬 3 • ⏱️ 22:24 • 19m ago
 
 ---
 
@@ -266,7 +268,17 @@ Joseph Chalom, CEO of Sharplink, joins Isabelle Lee and Tim Stenovec on “Bloom
 
 📺 Bloomberg Television
 
-👁️ 9K • 👍 58 • 💬 30 • ⏱️ 5:46 • 1d ago
+👁️ 11K • 👍 69 • 💬 32 • ⏱️ 5:46 • 1d ago
+
+---
+
+**[URGENT: Everyone Is Wrong About Ethereum… Here&#39;s Why I&#39;m Buying ETH!](https://www.youtube.com/watch?v=LoE8XGQhl1o)**
+
+Trade Crypto & Stocks with Bitbase (today's sponsor) – NO KYC, works in the UK & US ✓ Crypto + stocks in one account Up to ...
+
+📺 Investor Jordan
+
+👁️ 242 • 👍 5 • 💬 1 • ⏱️ 10:12 • 8h ago
 
 ---
 
@@ -276,7 +288,7 @@ My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe 
 
 📺 Crypto Nutshell
 
-👁️ 12K • 👍 190 • 💬 16 • ⏱️ 23:54 • 1d ago
+👁️ 13K • 👍 199 • 💬 16 • ⏱️ 23:54 • 2d ago
 
 ---
 
@@ -286,7 +298,7 @@ Everyone on social media is acting like Ethereum is dying after a brutal 70% dro
 
 📺 No Bs Crypto
 
-👁️ 19K • 👍 476 • 💬 29 • ⏱️ 15:38 • 2d ago
+👁️ 20K • 👍 483 • 💬 29 • ⏱️ 15:38 • 2d ago
 
 ---
 
@@ -296,7 +308,7 @@ WOW BITCOIN IS GETTING DESTROYED! WHILE BLACKROCK IS PREPARING FOR QUANTUM WITH 
 
 📺 CryptoWendyO
 
-👁️ 12K • 👍 330 • 💬 27 • ⏱️ 42:00 • 1d ago
+👁️ 13K • 👍 330 • 💬 27 • ⏱️ 42:00 • 1d ago
 
 ---
 
@@ -306,27 +318,17 @@ Bitbase - where my Ethereum trade is open https://marzell.org/bb-v137 CoinGPT - 
 
 📺 Marzell Crypto
 
-👁️ 1K • 👍 14 • 💬 5 • ⏱️ 3:41 • 1d ago
+👁️ 2K • 👍 14 • 💬 5 • ⏱️ 3:41 • 1d ago
 
 ---
 
-**[Ethereum Price Analysis: Why $1,800 Could Be a DCA Zone](https://www.youtube.com/watch?v=t__vA4VAgGI)**
+**[XRP XLM THE LATEST PLUS ETH EXIT QUE IS GROWING](https://www.youtube.com/watch?v=gsQdt0YnOz8)**
 
-Ethereum trading activity shows where buying and selling have been strongest, with a fair market value estimate near $1800.
+WANT TO SUPPORT THE CHANNEL WITH MERCH EMAIL ME   info.cwkmedia@gmail.com VOTE HERE   ...
 
-📺 Hack Your Crypto - Brian Longest
+📺 CRYPTO with KLAUS
 
-⏱️ 0:38 • 2m ago
-
----
-
-**[BITCOIN DUMP REPEATING: PRICE TARGET REVEALED (Urgent)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=ONKqbUzdi44)**
-
-BITCOIN DUMP REPEATING: PRICE TARGET REVEALED (Urgent)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
-
-📺 Crypto World
-
-👁️ 17K • 👍 374 • 💬 81 • ⏱️ 19:39 • 23h ago
+👁️ 6K • 👍 221 • 💬 39 • ⏱️ 14:00 • 2d ago
 
 ---
 

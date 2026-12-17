@@ -3,7 +3,7 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-16T23:31:17.847150+00:00'
+updated: '2026-12-17T04:54:02.134308+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
@@ -17,9 +17,9 @@ data_types:
 
 Robotics research and industry news
 
-**Summary (as of Dec 16, 2026 23:31 UTC):** Top headline: "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics" (Fortune).
+**Summary (as of Dec 17, 2026 04:53 UTC):** Top headline: "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics" (Fortune).
 
-**Last Updated:** December 16, 2026 at 23:31 UTC  
+**Last Updated:** December 17, 2026 at 04:54 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -116,7 +116,7 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 The new Physical Intelligence model combines language, reasoning, and motor skills
 
-Fortune • 8h ago
+Fortune • 13h ago
 
 ---
 
@@ -128,31 +128,11 @@ Futurism • 1d ago
 
 ---
 
-**[Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation](https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/)**
+**[Beyond the hype: The race to bring robots into everyday life in Asia](https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html)**
 
-Forbes • 4h ago
+Singapore’s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China’s robotics industry faces a shakeout.
 
----
-
-**[Faraday Future To Exit Vehicle Manufacturing To Bet on Robotics](https://finance.yahoo.com/technology/ai/articles/faraday-future-exit-vehicle-manufacturing-233008105.html)**
-
-Quick Read Faraday Future (NASDAQ:FFAI) plans to sell its automotive business and exit vehicle manufacturing, redirecting resources toward Physical AI, robotics and AI VisiCabin technology. The company says it has received interest from potential buyers and will pursue a global...
-
-Yahoo Finance • 1d ago
-
----
-
-**[Boston Dynamics and Veho Partner to Bring Advanced Robotics to Parcel Delivery](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTXR4cjRlaVlOV3VTUkJ5MjE1cHVIOXZCTkR5YUg2TVFTbVFFTjdyMi1oY2JYRXVpVWl6M05qeFJTYjEtWmdBdFZXRmZyQ2oybmdnU0tja0lkSkFjRjVCUHV4LUMweExSLU1xMFpKQ0stZjMyYng2OWpQQVBhd3ZkNnBRUUhoVEJmanU3STd2eHE0VXZ4VDkxaVo0amJnTy05UFd1TDhwQnVBZk5LY2d6Sw?oc=5)**
-
-Boston Dynamics • 1d ago
-
----
-
-**[GM’s CEO succession plans are being shaped by AI, autonomy, and robotics](https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/)**
-
-Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra.
-
-TechCrunch • 1d ago
+CNBC • 2h ago
 
 ---
 
@@ -164,6 +144,28 @@ IEEE Spectrum • 1d ago
 
 ---
 
+**[Why robotics could have its moment in 2027](https://finance.yahoo.com/video/why-robotics-could-have-its-moment-in-2027-160109323.html)**
+
+"In the Loop" host Ejaaz Ahamadeen discusses how OpenAi's (OPAI.PVT) latest release Skydive, can take robotics to the next level,
+
+Yahoo Finance • 12h ago
+
+---
+
+**[Boston Dynamics and Veho Partner to Bring Advanced Robotics to Parcel Delivery](https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/)**
+
+Boston Dynamics • 1d ago
+
+---
+
+**[UK’s first robotic stone carving factory aims to revive dwindling craft | Technology](https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory)**
+
+Founder says making decorative stone an option again in construction is ‘how beautiful cities get built’
+
+The Guardian • 18h ago
+
+---
+
 **[AI taught robots to think. Now they need to learn to move.](https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/)**
 
 Frontier models can tell a robot what to do, but carrying those instructions out must be learned on the robot’s body.
@@ -172,19 +174,17 @@ MIT Technology Review • 1d ago
 
 ---
 
-**[IDF revamps border intelligence after October 7, expands drone and robotics capabilities](https://www.jpost.com/israel-news/defense-news/article-918386)**
+**[FedEx’s peak season operations receive a helping hand from robots](https://www.supplychaindive.com/news/fedexs-peak-season-operations-receive-a-helping-hand-from-robots/885927/)**
 
-One of the most significant changes highlighted by the officer was the development of dedicated intelligence-gathering capabilities for troops maneuvering deep inside enemy territory.
+The carrier is looking to scale its trailer loading and unloading systems after the holiday shipping rush, an executive told Supply Chain Dive.
 
-The Jerusalem Post • 11h ago
+Supply Chain Dive • 13h ago
 
 ---
 
-**[How AI and robotics are speeding up crop breeding in China](https://news.cgtn.com/news/2026-12-16/How-AI-and-robotics-are-speeding-up-crop-breeding-in-China-1SVrPzsFXsQ/p.html)**
+**[Robots Fail All The Time. This Startup Just Raised $6 Million To Monetize That](https://www.forbes.com/sites/johnkoetsier/2026/12/15/robots-fail-all-the-time-this-startup-just-raised-6-million-to-monetize-that/)**
 
-In a greenhouse in Beijing, a robot gently pushes aside tomato leaves with one arm and uses a fine brush attached to the other to transfer pollen from one plant to another. The entire process takes about 10 seconds.In Shanghai, researchers can simulate
-
-CGTN • 10h ago
+Forbes • 1d ago
 
 ---
 
@@ -198,7 +198,17 @@ Tesla's new Optimus robot footage from the Battersea Power Station Christmas eve
 
 📺 Williamson
 
-👁️ 267K • 👍 3K • 💬 290 • ⏱️ 29:09 • 1d ago
+👁️ 271K • 👍 3K • 💬 314 • ⏱️ 29:09 • 1d ago
+
+---
+
+**[This 10ft AI Robot Just Convinced Everyone It&#39;s Too Late](https://www.youtube.com/watch?v=t79mFckpJSQ)**
+
+Bianca Censori recently unveiled a 10ft AI robot in New York as part of her BIO POP 02 exhibit titled Bianca Is My Baby Doll (The ...
+
+📺 The Truth IS
+
+👁️ 119K • 👍 3K • 💬 809 • ⏱️ 11:38 • 6h ago
 
 ---
 
@@ -208,7 +218,7 @@ We review some of the top humanoid robot stories of 2026 to talk about where thi
 
 📺 CNET
 
-👁️ 28K • 👍 270 • 💬 16 • ⏱️ 3:57 • 3d ago
+👁️ 28K • 👍 274 • 💬 18 • ⏱️ 3:57 • 3d ago
 
 ---
 
@@ -218,7 +228,7 @@ Amazon and its founder Jeff Bezos have long had a keen interest in robotics. Bez
 
 📺 CNBC
 
-👁️ 300K • 👍 2K • 💬 562 • ⏱️ 3:58 • 3d ago
+👁️ 305K • 👍 2K • 💬 563 • ⏱️ 3:58 • 3d ago
 
 ---
 
@@ -228,27 +238,7 @@ sayginyalcin.de Thank you Engine AI for showing us your impressive robots! --- D
 
 📺 Saygin Yalcin
 
-👁️ 88K • 👍 812 • 💬 56 • ⏱️ 14:22 • 2d ago
-
----
-
-**[Marshawn Lynch Has Too Much Fun at Boston Dynamics Robotics Lab | ‘N Yo’ City](https://www.youtube.com/watch?v=LnYFcrR-L5g)**
-
-Marshawn heads to Boston to check out the robots at Boston Dynamics, one of the world's leading robotics companies, in the ...
-
-📺 Sports On Prime
-
-👁️ 165K • 👍 2K • 💬 130 • ⏱️ 15:04 • 5d ago
-
----
-
-**[😱 6 Sisters Brought a 50-Foot Rusty Scrapyard Robot Back to Life! 🤖⚡ | Unbelievable Victory!](https://www.youtube.com/watch?v=ncqioZeM2pU)**
-
-A Big Robot Competition Was Coming to the City, Then Six Sisters Built a Fighter Robot from Scrap! Get ready for an exciting ...
-
-📺 Girls Magic Village
-
-👁️ 116K • 👍 248 • 💬 25 • ⏱️ 22:00 • 2d ago
+👁️ 90K • 👍 823 • 💬 57 • ⏱️ 14:22 • 2d ago
 
 ---
 
@@ -262,11 +252,21 @@ BRO CAN'T BELIEVE THIS ROBOT! During his China IRL Tour in Shenzhen, IShowSpeed 
 
 ---
 
+**[ISHOWSPEED Vs. CHINA&#39;S CRAZIEST ROBOTS!](https://www.youtube.com/watch?v=-pJOBab9prc)**
+
+ISHOWSPEED Vs. ROBOTS in China! JOIN SPEED GANG - https://youtube.com/@SpeedUniverse #ishowspeed #china #robots.
+
+📺 SpeedUniverse
+
+👁️ 1.3M • 👍 10K • 💬 432 • ⏱️ 39:19 • 6d ago
+
+---
+
 **[Robots Rise Up Against Their Oppressors #shorts #edit #video #MovieClips #DramaRecap #robot](https://www.youtube.com/watch?v=-twi22Yg9r4)**
 
 📺 Vorythix Mode
 
-👁️ 596K • 👍 12K • 💬 170 • ⏱️ 0:49 • 4d ago
+👁️ 608K • 👍 13K • 💬 171 • ⏱️ 0:49 • 4d ago
 
 ---
 
@@ -278,13 +278,11 @@ BRO CAN'T BELIEVE THIS ROBOT! During his China IRL Tour in Shenzhen, IShowSpeed 
 
 ---
 
-**[IShowSpeed FINDS a ROBOT That Copies EVERYTHING He Does! 😳🤖](https://www.youtube.com/watch?v=2bfRb_V0-Zw)**
+**[SPEED Tries To KICK a ROBOT That Instantly Gets Back Up😭 #ishowspeed #shenzhen #robot #china](https://www.youtube.com/watch?v=DtZOCbbJick)**
 
-BRO FOUND A REAL-LIFE MIRROR ROBOT! During his China IRL Tour, IShowSpeed encounters an insane robot that ...
+📺 Cup Of Trending 
 
-📺 Speedyshorts
-
-👁️ 958K • 👍 21K • 💬 379 • ⏱️ 0:55 • 4d ago
+👁️ 7.2M • 👍 141K • 💬 5K • ⏱️ 0:49 • 6d ago
 
 ---
 
