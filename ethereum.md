@@ -3,24 +3,24 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-17T11:28:56.365050+00:00'
+updated: '2026-12-17T17:18:59.776026+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
+- videos
 - cryptocurrency
 - social
 - news
-- videos
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Dec 17, 2026 11:28 UTC):** Ethereum price is $1,424.12. Price change: +4.1% (24h), -1.1% (7d), -19.4% (30d), -45.6% (90d), -49.2% (1y). Market cap is $175.50B (rank #2). All-time high is $4,946.05 (-71.0% from current price). Top headline: "Tacit Opens Its Starfish Privacy Pool on Ethereum" (Yahoo Tech).
+**Summary (as of Dec 17, 2026 17:18 UTC):** Ethereum price is $1,463.84. Price change: +11.7% (24h), +3.4% (7d), -15.6% (30d), -43.1% (90d), -46.9% (1y). Market cap is $182.74B (rank #2). All-time high is $4,946.05 (-69.8% from current price). Top headline: "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical" (The Hacker News).
 
-**Last Updated:** December 17, 2026 at 11:28 UTC  
+**Last Updated:** December 17, 2026 at 17:18 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -38,33 +38,33 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Price
 
-### $1,424.12
+### $1,463.84
 
 ---
 
 ## Ethereum Chart
 
-**24h:** +4.1%  
-**7d:** -1.1%  
-**30d:** -19.4%  
-**90d:** -45.6%  
-**1y:** -49.2%  
+**24h:** +11.7%  
+**7d:** +3.4%  
+**30d:** -15.6%  
+**90d:** -43.1%  
+**1y:** -46.9%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $175.50B
+**Market Cap:** $182.74B
 Rank #2
 
 **Circulating Supply:** 122,311,402 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--71.0%
+-69.8%
 
 **All-Time Low:** $0.43
-+331290.2%
++344967.5%
 
 ---
 
@@ -154,23 +154,57 @@ Why Ethereum should become post-quantum and post-AI in 2027, and what that means
 
 ## Google News: "ethereum"
 
-**[Tacit Opens Its Starfish Privacy Pool on Ethereum](https://tech.yahoo.com/cybersecurity/articles/tacit-opens-starfish-privacy-pool-090751517.html)**
+**[AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical](https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html)**
 
-The V2 privacy chain pays depositors from usage fees, not lending, and starts with capped deposits and some quantum caveats.
+An AI-generated algorithm claims subexponential time against elliptic curve cryptography but remains impractical for 256-bit keys.
 
-Yahoo Tech • 2h ago
+The Hacker News • 2h ago
 
 ---
 
 **[Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears](https://www.bloomberg.com/news/articles/2026-12-17/languishing-ether-finds-rare-edge-over-bitcoin-on-quantum-fears)**
 
-Bloomberg.com • 3h ago
+Bloomberg • 9h ago
 
 ---
 
-**[Bitcoin, Ethereum, XRP, Dogecoin Slip as Wholesale Inflation Runs Hot: Analyst Says BTC Correction 'Could](https://www.benzinga.com/crypto/cryptocurrency/26/12/64191457/bitcoin-ethereum-xrp-dogecoin-crypto-market-9)**
+**[Ethereum Foundation researchers found a 'much more devastating' attack on elliptic curve cryptography, Justin Drake says](https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926)**
 
-Benzinga • 1d ago
+While urging listeners not to panic, Drake advised large institutions holding client funds with exposed public keys to move those assets "relatively soon."
+
+The Block • 3h ago
+
+---
+
+**[Ethereum leads way as large cryptocurrencies post increases](https://www.marketwatch.com/data-news/ethereum-leads-way-as-large-cryptocurrencies-post-increases-d330f3b0-f572f03b1251)**
+
+MarketWatch • 2h ago
+
+---
+
+**[Exchanges move coins off exposed keys, Ethereum's Drake warns of a worse attack](https://finance.yahoo.com/video/exchanges-move-coins-off-exposed-keys-ethereums-drake-warns-of-a-worse-attack-165223846.html)**
+
+The anti-crypto army is back: Sherrod Brown, the senator the industry spent $63 million trying to defeat, will now chair the committee overseeing crypto exchanges, prediction markets, and derivatives. Host Scott Melker breaks down what that means alongside Elizabeth Warren and Maxine Waters' return, plus 919,000 bitcoin fleeing quantum-exposed addresses, an urgent Tornado Cash warning, Howard Lutnick's fiery Senate testimony, Coinbase (COIN) tokenizing BlackRock (BLK) ETFs, and Robinhood's (HOOD) bid for a national trust bank charter.
+
+Disclosure: Yahoo Finance has a partnership with Coinbase.
+
+Yahoo Finance • 26m ago
+
+---
+
+**[Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography](https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin)**
+
+Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days.
+
+Decrypt • 52m ago
+
+---
+
+**[Current price of Ethereum for December 17, 2026](https://fortune.com/article/price-of-ethereum-12-17-2026/)**
+
+Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
+
+Fortune • 5h ago
 
 ---
 
@@ -178,49 +212,23 @@ Benzinga • 1d ago
 
 Claude AI says Ethereum's network has a credible future, but ETH's price is another question. Here are its 2030 ranges.
 
-24/7 Wall St. • 11h ago
+24/7 Wall St. • 17h ago
 
 ---
 
-**[Ether's (ETH) slump leaves USDT stablecoin with crypto's second-largest market cap: Crypto Daily](https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token)**
+**[Ethereum Price Jumps 11%, Retakes No. 2 Spot From USDT](https://coinmarketcap.com/academy/article/ethereum-price-jumps-retakes-no-2-from-usdt)**
 
-CoinDesk • 23h ago
+ETH hit 0.032 BTC, its highest since late September, with far less leverage than Bitcoin's market, while Vitalik Buterin said quantum safety is coming soon.
+
+CoinMarketCap • 44m ago
 
 ---
 
-**[BitMine stock at risk of a steep crash as Tom Lee’s Ethereum bet unravels](https://www.tradingview.com/news/invezz:b83c2a2ad094b:0-bitmine-stock-at-risk-of-a-steep-crash-as-tom-lee-s-ethereum-bet-unravels/)**
+**[Ethereum staking holds up despite 1.5M ETH exit queue: Figment](https://www.tradingview.com/news/cointelegraph:194190795094b:0-ethereum-staking-holds-up-despite-1-5m-eth-exit-queue-figment/)**
 
-BitMine stock has continued its strong sell-off and is now hovering at its lowest level since June last year. BMNR has fallen for eight consecutive weeks, with its market capitalization plunging to $7.09 billion from a peak of $16.7 billion. This drop has coincided with the ongoing Ethereum and BMN…
+Ethereum’s growing staking exit queue may not signal a broader decline in demand for staking, according to cryptocurrency staking infrastructure provider Figment.Figment has seen its clients stake more Ether (ETH) despite mounting staking exit requests across the Ethereum network, the company’s hea…
 
 TradingView • 1d ago
-
----
-
-**[Ethereum’s Glamsterdam Goes Live on Final Testnet](https://thedefiant.io/news/blockchains/ethereum-s-glamsterdam-goes-live-on-final-testnet)**
-
-The Defiant • 22h ago
-
----
-
-**[Cryptocurrencies Price Prediction: Ripple, Pepe & Ethereum – Asian Wrap 17 December](https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ripple-pepe-ethereum-asian-wrap-17-december-202612170600)**
-
-FXStreet • 5h ago
-
----
-
-**[Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff](https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432)**
-
-Ethereum validators face a 26-day wait to exit staking as the gap between pending exits and deposits widens to 1.1 million ETH.
-
-The Block • 1d ago
-
----
-
-**[Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms](https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms)**
-
-Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade.
-
-Decrypt • 1d ago
 
 ---
 
@@ -228,23 +236,13 @@ Decrypt • 1d ago
 
 ## YouTube Videos: "ethereum"
 
-**[Will Ethereum Drop Below $1,000?](https://www.youtube.com/watch?v=pSb2GKfQMrQ)**
+**[Wall Street, Layer 2s and Ethereum&#39;s ENDGAME](https://www.youtube.com/watch?v=2WvyOmQ1zzQ)**
 
-Ethereum remains under pressure and is trying to stabilize between its previous swing lows from 2023 and March 2025. Overall ...
+Coin Bureau Telegram https://t.me/+oDVuC3lXllwwMzBh Get The Hottest Crypto Deals ...
 
-📺 More Crypto Online
+📺 Coin Bureau
 
-👁️ 4K • 👍 140 • 💬 13 • ⏱️ 8:20 • 6h ago
-
----
-
-**[🚀 An Ethereum Giant Buys This - ETH Crypto Analysis](https://www.youtube.com/watch?v=GGXUZpyopuU)**
-
-Try Premium for 7 days: https://the-bitcoin-strategy.com/r/LEHYwVPq Clips: Tom Lee (BitMine chairman) and a Bankless host on ...
-
-📺 Bitcoin Strategy
-
-👁️ 3K • 👍 43 • 💬 3 • ⏱️ 8:38 • 20h ago
+👁️ 7K • 👍 275 • 💬 44 • ⏱️ 25:11 • 3h ago
 
 ---
 
@@ -254,21 +252,21 @@ BITCOIN PREDICTION CONFIRMED: THIS IS NEXT (new signal)!!! - Bitcoin News Today,
 
 📺 Crypto World
 
-👁️ 8K • 👍 258 • 💬 63 • ⏱️ 22:24 • 6h ago
+👁️ 13K • 👍 330 • 💬 63 • ⏱️ 22:24 • 12h ago
 
 ---
 
-**[The AI Threat Could Turn Bitcoin and Ethereum Into the World&#39;s Most Valuable Assets](https://www.youtube.com/watch?v=s5j4959z61M)**
+**[🚀 An Ethereum Giant Buys This - ETH Crypto Analysis](https://www.youtube.com/watch?v=GGXUZpyopuU)**
 
-Our newest crypto analyst just started building his portfolio. With the market down, which tokens is he buying first? You can see his ...
+Try Premium for 7 days: https://the-bitcoin-strategy.com/r/LEHYwVPq Clips: Tom Lee (BitMine chairman) and a Bankless host on ...
 
-📺 Milk Road
+📺 Bitcoin Strategy
 
-👁️ 36K • 👍 777 • 💬 102 • ⏱️ 1:06:43 • 15h ago
+👁️ 3K • 👍 44 • 💬 3 • ⏱️ 8:38 • 1d ago
 
 ---
 
-**[Tom Lee :&quot;This is Why ETH Is Going To $62,000 Per Coin, 1 ETH Will Be Huge!&quot;](https://www.youtube.com/watch?v=zMSzPl8-e-0)**
+**[Can Ethereum Still Go 50X? Tom Lee Reveals His MASSIVE ETH Price Target!](https://www.youtube.com/watch?v=zMSzPl8-e-0)**
 
 My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
 
@@ -278,13 +276,13 @@ My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe 
 
 ---
 
-**[Everyone Gave Up on Ethereum - Why Is BlackRock Buying RIGHT NOW?](https://www.youtube.com/watch?v=V4FMy-vkK3o)**
+**[The AI Threat Could Turn Bitcoin and Ethereum Into the World&#39;s Most Valuable Assets](https://www.youtube.com/watch?v=s5j4959z61M)**
 
-Everyone on social media is acting like Ethereum is dying after a brutal 70% drop, yet money quietly flowed into BlackRock's spot ...
+Our newest crypto analyst just started building his portfolio. With the market down, which tokens is he buying first? You can see his ...
 
-📺 No Bs Crypto
+📺 Milk Road
 
-👁️ 20K • 👍 487 • 💬 29 • ⏱️ 15:38 • 2d ago
+👁️ 44K • 👍 938 • 💬 127 • ⏱️ 1:06:43 • 21h ago
 
 ---
 
@@ -294,7 +292,17 @@ Trade Crypto & Stocks with Bitbase (today's sponsor) – NO KYC, works in the UK
 
 📺 Investor Jordan
 
-👁️ 556 • 👍 7 • 💬 2 • ⏱️ 10:12 • 15h ago
+👁️ 705 • 👍 8 • 💬 2 • ⏱️ 10:12 • 21h ago
+
+---
+
+**[Will Ethereum Drop Below $1,000?](https://www.youtube.com/watch?v=pSb2GKfQMrQ)**
+
+Ethereum remains under pressure and is trying to stabilize between its previous swing lows from 2023 and March 2025. Overall ...
+
+📺 More Crypto Online
+
+👁️ 6K • 👍 187 • 💬 18 • ⏱️ 8:20 • 12h ago
 
 ---
 
@@ -308,23 +316,23 @@ Bitbase - where my Ethereum trade is open now https://marzell.org/bb-v136 CoinGP
 
 ---
 
+**[Vitalik Just Teased &#39;Ethereum 3.0.&#39; No Date Though](https://www.youtube.com/watch?v=tKcYsh0V5Gg)**
+
+Vitalik Buterin says he's "extremely confident" Ethereum becomes quantum-safe very soon, and that the upgrades could be called ...
+
+📺 Satoshi Bro
+
+👁️ 16 • 💬 1 • ⏱️ 0:37 • 4h ago
+
+---
+
 **[WOW BITCOIN IS GETTING DESTROYED! WHILE BLACKROCK PREPARES FOR QUANTUM WITH ETHEREUM?!](https://www.youtube.com/watch?v=d5NxFq1E0NI)**
 
 WOW BITCOIN IS GETTING DESTROYED! WHILE BLACKROCK IS PREPARING FOR QUANTUM WITH ETHEREUM?! Bitbase ...
 
 📺 CryptoWendyO
 
-👁️ 13K • 👍 330 • 💬 27 • ⏱️ 42:00 • 1d ago
-
----
-
-**[Crypto Depressed, Conviction Still Holds: Sharplink CEO](https://www.youtube.com/watch?v=oZ91zVVWkhY)**
-
-Joseph Chalom, CEO of Sharplink, joins Isabelle Lee and Tim Stenovec on “Bloomberg Crypto.” Bitcoin fell back below $45000 ...
-
-📺 Bloomberg Television
-
-👁️ 11K • 👍 72 • 💬 32 • ⏱️ 5:46 • 1d ago
+👁️ 13K • 👍 331 • 💬 28 • ⏱️ 42:00 • 1d ago
 
 ---
 
