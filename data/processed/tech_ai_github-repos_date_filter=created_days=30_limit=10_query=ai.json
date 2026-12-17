@@ -8,10 +8,10 @@
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/sculta",
       "preview_image": "https://opengraph.githubassets.com/98f3fa1c569455f899030bf727d7202d928cfe08eafa08377605c664903a09d6/wrong-nebula/sculta",
-      "stars": 30703,
-      "stars_display": "30.7k",
-      "forks": 2340,
-      "forks_display": "2.3k",
+      "stars": 31056,
+      "stars_display": "31.1k",
+      "forks": 2371,
+      "forks_display": "2.4k",
       "language": "Rust",
       "topics": [
         "3d",
@@ -30,9 +30,9 @@
       "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "url": "https://github.com/alesha-pro/llm.asm",
       "preview_image": "https://opengraph.githubassets.com/6acae72ec815118e404735729a0b77908c961cb3420b225fc243456ae2eeef06/alesha-pro/llm.asm",
-      "stars": 8794,
+      "stars": 8826,
       "stars_display": "8.8k",
-      "forks": 1319,
+      "forks": 1325,
       "forks_display": "1.3k",
       "language": "Assembly",
       "topics": [
@@ -42,7 +42,7 @@
         "gpu",
         "llm"
       ],
-      "updated_at": "2026-12-17T06:46:45Z"
+      "updated_at": "2026-12-17T12:38:56Z"
     },
     {
       "full_name": "51bodila/all-uncensored-ai",
@@ -52,10 +52,10 @@
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "preview_image": "https://opengraph.githubassets.com/08b7fe315e23a963fe158ce3589477052b4099fa598795de591850eb452051ac/51bodila/all-uncensored-ai",
-      "stars": 7227,
-      "stars_display": "7.2k",
-      "forks": 751,
-      "forks_display": "751",
+      "stars": 7338,
+      "stars_display": "7.3k",
+      "forks": 766,
+      "forks_display": "766",
       "language": "Python",
       "topics": [
         "abliterated",
@@ -64,7 +64,7 @@
         "llm",
         "local-ai"
       ],
-      "updated_at": "2026-12-14T08:12:37Z"
+      "updated_at": "2026-12-17T15:14:11Z"
     },
     {
       "full_name": "nexu-io/opengame",
@@ -74,9 +74,9 @@
       "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
       "url": "https://github.com/nexu-io/opengame",
       "preview_image": "https://repository-images.githubusercontent.com/1471624301/e913bd79-c296-47cb-a727-ff4124bedcf2",
-      "stars": 7094,
+      "stars": 7109,
       "stars_display": "7.1k",
-      "forks": 1053,
+      "forks": 1057,
       "forks_display": "1.1k",
       "language": "TypeScript",
       "topics": [
@@ -86,7 +86,7 @@
         "claude-code",
         "codex"
       ],
-      "updated_at": "2026-12-17T11:26:33Z"
+      "updated_at": "2026-12-17T15:34:02Z"
     },
     {
       "full_name": "clipy-recorder/clipy",
@@ -96,7 +96,7 @@
       "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
       "url": "https://github.com/clipy-recorder/clipy",
       "preview_image": "https://repository-images.githubusercontent.com/1467736489/b2536cf0-7a75-4f91-aeee-2135c3d4cf90",
-      "stars": 4004,
+      "stars": 4012,
       "stars_display": "4.0k",
       "forks": 4789,
       "forks_display": "4.8k",
@@ -111,6 +111,28 @@
       "updated_at": "2026-12-10T23:04:33Z"
     },
     {
+      "full_name": "PopostAI/popost",
+      "name": "popost",
+      "owner": "PopostAI",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/357261964?v=4",
+      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+      "url": "https://github.com/PopostAI/popost",
+      "preview_image": "https://opengraph.githubassets.com/132516bde08a91a867793fd7a279d3593db95af4bd81d529df0359859096082c/PopostAI/popost",
+      "stars": 3547,
+      "stars_display": "3.5k",
+      "forks": 337,
+      "forks_display": "337",
+      "language": "HTML",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "carousel-generator",
+        "claude-code"
+      ],
+      "updated_at": "2026-12-17T06:17:11Z"
+    },
+    {
       "full_name": "qianyiai/KuroCat",
       "name": "KuroCat",
       "owner": "qianyiai",
@@ -118,7 +140,7 @@
       "description": "KuroCat \u2014 Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)",
       "url": "https://github.com/qianyiai/KuroCat",
       "preview_image": "https://repository-images.githubusercontent.com/1466700014/cfce7876-d466-4cce-b898-4ad0210a51eb",
-      "stars": 3482,
+      "stars": 3487,
       "stars_display": "3.5k",
       "forks": 438,
       "forks_display": "438",
@@ -140,8 +162,8 @@
       "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
       "url": "https://github.com/mrnote-ai/MRNote",
       "preview_image": "https://opengraph.githubassets.com/ed28d401eccdce646081856e98dfa2a7c22e1f1438c7a0f14c61d3f9b2b9aab5/mrnote-ai/MRNote",
-      "stars": 3343,
-      "stars_display": "3.3k",
+      "stars": 3399,
+      "stars_display": "3.4k",
       "forks": 256,
       "forks_display": "256",
       "language": "TypeScript",
@@ -155,28 +177,6 @@
       "updated_at": "2026-12-12T22:49:07Z"
     },
     {
-      "full_name": "PopostAI/popost",
-      "name": "popost",
-      "owner": "PopostAI",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/357261964?v=4",
-      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
-      "url": "https://github.com/PopostAI/popost",
-      "preview_image": "https://opengraph.githubassets.com/132516bde08a91a867793fd7a279d3593db95af4bd81d529df0359859096082c/PopostAI/popost",
-      "stars": 3257,
-      "stars_display": "3.3k",
-      "forks": 311,
-      "forks_display": "311",
-      "language": "HTML",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-video",
-        "carousel-generator",
-        "claude-code"
-      ],
-      "updated_at": "2026-12-17T06:17:11Z"
-    },
-    {
       "full_name": "sai2fast/zword",
       "name": "zword",
       "owner": "sai2fast",
@@ -184,10 +184,10 @@
       "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "url": "https://github.com/sai2fast/zword",
       "preview_image": "https://repository-images.githubusercontent.com/1486665636/975339f9-79a4-4542-9bd7-7bb284deba36",
-      "stars": 3199,
+      "stars": 3215,
       "stars_display": "3.2k",
-      "forks": 394,
-      "forks_display": "394",
+      "forks": 396,
+      "forks_display": "396",
       "language": "Rust",
       "topics": [],
       "updated_at": "2026-12-16T00:51:10Z"
@@ -200,10 +200,10 @@
       "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "preview_image": "https://opengraph.githubassets.com/a4d2ee678cf55be8eac47b5307efc2449ef88ad29a05597d201c64460ec334f7/RitOnchain/awesome-free-ai-apis",
-      "stars": 3086,
+      "stars": 3117,
       "stars_display": "3.1k",
-      "forks": 369,
-      "forks_display": "369",
+      "forks": 376,
+      "forks_display": "376",
       "language": "Python",
       "topics": [
         "awesome-list",
@@ -216,6 +216,6 @@
   "search_query": "ai created:>2026-11-17",
   "days": 30,
   "limit": 10,
-  "total_count": 786203,
-  "fetched_at": "2026-12-17T11:28:24.920528+00:00"
+  "total_count": 793280,
+  "fetched_at": "2026-12-17T17:18:23.568914+00:00"
 }
