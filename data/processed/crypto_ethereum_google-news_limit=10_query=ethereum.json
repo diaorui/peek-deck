@@ -15,14 +15,44 @@
       "description": "An AI-generated algorithm claims subexponential time against elliptic curve cryptography but remains impractical for 256-bit keys."
     },
     {
+      "headline": "\u2018Talk Is Cheap\u2019: Kevin O\u2019Leary Doubts Ethereum Will Become the \u2018Standard\u2019 as \u2018Shark Tank\u2019 Star Breaks Down His Blockchain Investment Thesis",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORUJTdmItbDVRMTVoOW9SRGpXOVdFZTBwRS03cE01eHpSMENCZjhfSlBqMHoxSWNpWXdTS1VxLTNLVHB0UlZ5MlExR3U0RlBvSzduV1FzSTBWZGgtWkdDVzZwZ3M1MmxlYXZBSHhKSDJscE04NDVGc0lXSF9BZW9vb05VYzQyWE1YTndjMnpFX2dGTFU?oc=5",
+      "pub_date": 1797474600.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/talk-cheap-kevin-o-leary-023005145.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/1753520629642186babdd39073032cf7c87875a61e027f425832a07072384ec4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2Fceb246e28fd96f724bd5fe01447b86e5.jpg",
+      "description": "Quick Read Kevin O\u2019Leary says investors should wait for companies to show which blockchains they actually use before investing. He blames too much talk for the current \u201ccrypto winter.\u201d He again argued that Ethereum is too slow to become the..."
+    },
+    {
+      "headline": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+      "source": "Decrypt",
+      "source_url": "https://decrypt.co",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1JnR0pDQUcwWWJnWFJSX05lMnZKOGJqWVNtdlVfVklISzNIbzlHSXZYYVhLVTRQN2IxMGpfZFRXanlXd1VjYi1ndk1MQkZKX0YyQy1hTXlOY0U2SWVHdnFDb2dWOFZvWEV5X1NYUl8yVmtaZ001anFXbnVfV1BXUER0MTRVQVJmZVRpWExIZC1yTkh1ZGFYQTRqUQ?oc=5",
+      "pub_date": 1797524818.0,
+      "article_url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/01/bitcoin-ethereum-decrypt-style-new-01-1-gID_7.jpg",
+      "description": "Justin Drake said Binance was moving into \u201cbunker mode\u201d and urged Tornado Cash users to withdraw within days."
+    },
+    {
       "headline": "Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "source_url": "https://www.bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZGhzUllfR2UxLW5SWU81TzY2UUM0bHI4YWItUWNUX2dJdnNMelpEbzZlaEpBUTd5Z0FVUDc1QkRhNkdLajBieXFmcnktRXFCN3RjTThTbHZzRWlZZ2xGNXI5eDlQOUptLVZ5bDdtSHNHV3ZTTVlkUFBQb1ZyUkpiRE1ZdWtsT1hMMVZnX3JtYkxNX0ZYYXVkMnNkVm1MN3IzOHpndDg1Zl9TYU4xNURTVDNLWW8?oc=5",
-      "pub_date": 1797492780.0,
+      "pub_date": 1797534391.0,
       "article_url": "https://www.bloomberg.com/news/articles/2026-12-17/languishing-ether-finds-rare-edge-over-bitcoin-on-quantum-fears",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Ethereum Beats Solana and Base in S&P\u2019s Risk Test, Scoring 12 Out of 12",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSmpWajYzNWFDa3BGZ2VnR2x3cldmdGN1T3E3QVluNHBnMW9fcl9pVVh5M0ZIUUlJVVVGY3hFZFIxbjZXbk9CMThiT0JlaW9mZEtFN09IdURVUkg1WF9xdEJQYjJ4VU1wTWxYcG5iX3AyR0lQQnVqUWFpQlcyOGowMzVoSEdFWkpieWlYTVF5b0JxOEZibDZ1ZUROME5neVRXTG9GRDQ3X3FHYkN5RFE4bTVGMkZKZlk0b0hjWWgzdGQ0Z0JyZVRr?oc=5",
+      "pub_date": 1797516276.0,
+      "article_url": "https://www.tradingview.com/news/newsbtc:a83090b2b094b:0-ethereum-beats-solana-and-base-in-s-p-s-risk-test-scoring-12-out-of-12/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "Key takeawaysEthereum has come out on top in a blockchain risk assessment by S&P Global Ratings, beating Solana, Arbitrum and Base. The network received the best possible overall score of 1 on a scale of 1 to 6, with low risk in all 12 areas examined in the December 16 blockchain risk assessment.Th\u2026"
     },
     {
       "headline": "Ethereum Foundation researchers found a 'much more devastating' attack on elliptic curve cryptography, Justin Drake says",
@@ -45,66 +75,36 @@
       "description": null
     },
     {
-      "headline": "Exchanges move coins off exposed keys, Ethereum's Drake warns of a worse attack",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdzEwRkJlbUo0aVpqZzZQUUUxY1VjRl9LcExfcFBmYlNDNk5fRnRzcGIzQ1hrdm1Ca0VJaEEyRHVzX2JBTTJUSV9ZU0FiNnB4dHJ6VlIxZmw4LXJrQjNtaFcyV3Nsa0o2YnhKNWI1QVd5WExNYTVWTVota2g1Z2M0MVZEM1M3TXJmZ0JVRFc0Y3Q5VEdlc0MyUnVCTk1QeF8yQm5LVE01Rlo1VkwwZThjRk9DczZYemNDRDdSVVlUTWZLZw?oc=5",
-      "pub_date": 1797526343.0,
-      "article_url": "https://finance.yahoo.com/video/exchanges-move-coins-off-exposed-keys-ethereums-drake-warns-of-a-worse-attack-165223846.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/cf4aeb07f74d7cc87a77beead42dd4555a58829049823ebbc7dac273ed0e30ee/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fdailywolf-thumbnail-website-1217_9607.png",
-      "description": "The anti-crypto army is back: Sherrod Brown, the senator the industry spent $63 million trying to defeat, will now chair the committee overseeing crypto exchanges, prediction markets, and derivatives. Host Scott Melker breaks down what that means alongside Elizabeth Warren and Maxine Waters' return, plus 919,000 bitcoin fleeing quantum-exposed addresses, an urgent Tornado Cash warning, Howard Lutnick's fiery Senate testimony, Coinbase (COIN) tokenizing BlackRock (BLK) ETFs, and Robinhood's (HOOD) bid for a national trust bank charter.\n\nDisclosure: Yahoo Finance has a partnership with Coinbase."
-    },
-    {
-      "headline": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
-      "source": "Decrypt",
-      "source_url": "https://decrypt.co",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1JnR0pDQUcwWWJnWFJSX05lMnZKOGJqWVNtdlVfVklISzNIbzlHSXZYYVhLVTRQN2IxMGpfZFRXanlXd1VjYi1ndk1MQkZKX0YyQy1hTXlOY0U2SWVHdnFDb2dWOFZvWEV5X1NYUl8yVmtaZ001anFXbnVfV1BXUER0MTRVQVJmZVRpWExIZC1yTkh1ZGFYQTRqUQ?oc=5",
-      "pub_date": 1797524818.0,
-      "article_url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
-      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/01/bitcoin-ethereum-decrypt-style-new-01-1-gID_7.jpg",
-      "description": "Justin Drake said Binance was moving into \u201cbunker mode\u201d and urged Tornado Cash users to withdraw within days."
+      "headline": "Does Ethereum Have a Future? Claude Weighs the Case After ETH\u2019s 73% Fall",
+      "source": "24/7 Wall St.",
+      "source_url": "https://247wallst.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdU94RDlxZV9CeEU1ZUxUQ2VLTUFZQzlUcS1NSTdXS2dKLWxITVRaQ3R2eHJlUi1nZjBaeGF1aFNYVlF2Z3BpZWd0WUdveGZQb0VCWnI5MzI5aDR1ZjBkMHB0TGdfMkdiQXNwUTBwWW1Cd3ZIZWJuU0xJUmVsM0tpM0s2ODR0SThoTGMxOFZ6UUZxckt2aDBqbi1MOHhQdnNiRzNjVEJGQ0Z1MHROMlNWM0VwSk9fWE9kY3dlbGF0TUJHMDY2RzA4?oc=5",
+      "pub_date": 1797466020.0,
+      "article_url": null,
+      "image": null,
+      "description": null
     },
     {
       "headline": "Current price of Ethereum for December 17, 2026",
       "source": "Fortune",
       "source_url": "https://fortune.com",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01cExUaHB6eGpsdjJMcDRwaldYM1pTNV8yWXBHaTNvMEdkVUp0WnhiOEo2Y0x5LVAwV21BbElJaUU2VFlzdW1JWGlOZm4telEyWXhraUdZeDdiZVNFS0MweXJrZ3pudF9o?oc=5",
-      "pub_date": 1797508915.0,
-      "article_url": "https://fortune.com/article/price-of-ethereum-12-17-2026/",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-17.jpg?resize=1200,600",
-      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
+      "pub_date": 1797508800.0,
+      "article_url": null,
+      "image": null,
+      "description": null
     },
     {
-      "headline": "Does Ethereum Have a Future? Claude Weighs the Case After ETH\u2019s 73% Fall",
-      "source": "24/7 Wall St.",
-      "source_url": "https://247wallst.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdU94RDlxZV9CeEU1ZUxUQ2VLTUFZQzlUcS1NSTdXS2dKLWxITVRaQ3R2eHJlUi1nZjBaeGF1aFNYVlF2Z3BpZWd0WUdveGZQb0VCWnI5MzI5aDR1ZjBkMHB0TGdfMkdiQXNwUTBwWW1Cd3ZIZWJuU0xJUmVsM0tpM0s2ODR0SThoTGMxOFZ6UUZxckt2aDBqbi1MOHhQdnNiRzNjVEJGQ0Z1MHROMlNWM0VwSk9fWE9kY3dlbGF0TUJHMDY2RzA4?oc=5",
-      "pub_date": 1797466020.0,
-      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/12/16/does-ethereum-have-a-future-claude-weighs-the-case-after-eths-73-fall/",
-      "image": "https://247wallst.com/wp-content/uploads/2022/03/imageForEntry1-ybv.jpg",
-      "description": "Claude AI says Ethereum's network has a credible future, but ETH's price is another question. Here are its 2030 ranges."
-    },
-    {
-      "headline": "Ethereum Price Jumps 11%, Retakes No. 2 Spot From USDT",
-      "source": "CoinMarketCap",
-      "source_url": "https://coinmarketcap.com",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMkhaVVFITzhlTGo5ZW9EbkZjRHBRV0VfWk0xR1JUbDlxcDljWGVfaVVYRVRsRTZOZ3lfcEpYVkJ4blg1b0pFWFdDOC1tWlA5c3BCVHFTUWYtVzdqSzVWQlJHWFJEWFliMEwwMGJEU0o0eXRBcDlwcG9xcm83SS1Cd2ZJRUtrVlNLdG5FVkF3?oc=5",
-      "pub_date": 1797525279.0,
-      "article_url": "https://coinmarketcap.com/academy/article/ethereum-price-jumps-retakes-no-2-from-usdt",
-      "image": "https://academy-public.coinmarketcap.com/optimized-uploads/88470df038bd4a9aaaa23b5b7606f5ed.jpeg",
-      "description": "ETH hit 0.032 BTC, its highest since late September, with far less leverage than Bitcoin's market, while Vitalik Buterin said quantum safety is coming soon."
-    },
-    {
-      "headline": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMWZxSUUyTWJ3Zm9pbHp4MWJiZExuUHdxT2pYRmV1UVlkQVVYalJscmh6TmwxRlZwdlhXWGllVlBXZGdlVDk0WFZ4ZlpCR05EbHQtTzU0bG9yMDAwMlV3UFpvSG91VWhEOHl5d1I2RnFiMmZDTm9zeWJVTHR1dFBjaG81VjdFMThyUXdoYXo1aXQ5OUMxTWVzR3d2LVIzcG1CaC1QMjVVMVMzU2RWU1Q5YnRXSk1xVlV1NW9HakExSmJVYUU?oc=5",
-      "pub_date": 1797426900.0,
-      "article_url": "https://www.tradingview.com/news/cointelegraph:194190795094b:0-ethereum-staking-holds-up-despite-1-5m-eth-exit-queue-figment/",
-      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "description": "Ethereum\u2019s growing staking exit queue may not signal a broader decline in demand for staking, according to cryptocurrency staking infrastructure provider Figment.Figment has seen its clients stake more Ether (ETH) despite mounting staking exit requests across the Ethereum network, the company\u2019s hea\u2026"
+      "headline": "What's driving crypto recovery?",
+      "source": "FXStreet",
+      "source_url": "https://www.fxstreet.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPajI1aFhiUENLU1Nzd1YxTks1bFhBSGEyMW5hMk8xR1VDazNrb3F6M1U3d0l1eVVHSXNnNkRBQ1JfSnFhZENDS3g4ZUJ4cjFCSkZXNHFhYkprUFVBZm1QeE5UTVMwQTZJcXdVT1FlR2VuZDRTNFQ4UFUxYk9FRFhiX09PRURHM3hDbFJiVjhHaGZGc0luRFF3am01bi1aTUlhTC1sN2lZSmpTa3BvQmowUHZvZi1EQjRWd1d2Q0R6d1lWUEkw?oc=5",
+      "pub_date": 1797502957.0,
+      "article_url": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-rebound-despite-capital-outflows-202612171022",
+      "image": null,
+      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-17T17:18:52.698920+00:00"
+  "fetched_at": "2026-12-17T21:26:14.814253+00:00"
 }

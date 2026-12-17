@@ -5,16 +5,6 @@
   "search_query": "robotics",
   "articles": [
     {
-      "headline": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44TVAtNWRZcFMxQ1hUZ2pjM3hFcXhPZGdMVHQ0R3dSaUNJSHdjeml0eFZvYzlxWTVKOXZFSy1CR0NabEdJejQtc0FmRnp5dHlGSzVOeGlicHd4NklJc09tdml0SVVOTzJydjVZSGJGMmZzTlMyYnY2aQ?oc=5",
-      "pub_date": 1797501756.0,
-      "article_url": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
-      "image": null,
-      "description": null
-    },
-    {
       "headline": "Physical Intelligence unveils a new robot brain as OpenAI\u2019s Skydive fuels talk of a \u2018ChatGPT moment\u2019 for robotics",
       "source": "Fortune",
       "source_url": "https://fortune.com",
@@ -25,24 +15,24 @@
       "description": "The new Physical Intelligence model combines language, reasoning, and motor skills"
     },
     {
-      "headline": "AI\u2019s next frontier is the factory floor",
-      "source": "Financial Times",
-      "source_url": "https://www.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM1FBQzlpZlVRNmdBNFNXV3RJd1BHTFRzbm5XanNzQW9LeVdPU25tWG9jMEp3TjBIdXA0SUEzd3BfbzZlR3Q3LTU2eFFRSkR4WUdKNzBqZTZEbWpDMDk2Mi03M3VydzRwTFZOOFM4TE90YVdrb3paRlhhcWNBRWcxbzdRc2k?oc=5",
-      "pub_date": 1797526820.0,
-      "article_url": "https://www.ft.com/content/f52c7fca-9a64-40e5-a237-71c60d5e36ba?syn-25a6b1a6=1",
-      "image": null,
-      "description": null
+      "headline": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+      "source": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82MnBOMXFnOVhac2VrUUxxSTd6SFpucW15N2xtNlo5ZVJMZmd3b2FoMmZZQk1lSHJwcXJrYWhNWU81eFBlbXBodWowY2lHN216aENET1JYdmREUzdzRTJr?oc=5",
+      "pub_date": 1797433379.0,
+      "article_url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+      "image": "https://spectrum.ieee.org/media-library/a-humanoid-robot-with-several-head-mounted-cameras-holding-a-ping-pong-paddle-in-its-hand.jpg?id=68888098&width=1200&height=600&coordinates=0%2C1032%2C0%2C218",
+      "description": "Handling a fast, tiny ball tests real-world humanoid robots"
     },
     {
-      "headline": "Can TXN's Robotics & Energy Exposure Fuel Industrial Revenue Growth?",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdWdZMGc1NnRXVmRZalQtRDdYVWloQ3JINTdmeXhLQXVLSUFXTW5TSmIxb1dpLVVDaVM0Z05vTS00M3RwcXpZTmJ6WWZ0SFlGd1FlcW9Pc1ROREwxMTFONHl4MVNEcDZDOGZ4LWJ2a2ctXzhnRjc5TU84cURuU0hDa0lJUzdfYlYtbzBHMUlmUHlCU05oeWJYU2xDbw?oc=5",
-      "pub_date": 1797522480.0,
-      "article_url": "https://finance.yahoo.com/technology/articles/txns-robotics-energy-exposure-fuel-154800416.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/e7e8a77b9484e8fcdf04525f729fae3575ab820f6e9a7c5af57392e778a09dd1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2Fe36e669904190a3ca7fab225874fa74f.jpg_up.jpg",
-      "description": "Texas Instruments' industrial revenues are surging as energy infrastructure expands. Could grid upgrades and robotics create more room for growth?"
+      "headline": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44TVAtNWRZcFMxQ1hUZ2pjM3hFcXhPZGdMVHQ0R3dSaUNJSHdjeml0eFZvYzlxWTVKOXZFSy1CR0NabEdJejQtc0FmRnp5dHlGSzVOeGlicHd4NklJc09tdml0SVVOTzJydjVZSGJGMmZzTlMyYnY2aQ?oc=5",
+      "pub_date": 1797501756.0,
+      "article_url": null,
+      "image": null,
+      "description": null
     },
     {
       "headline": "China shows off military robots, drones and fighter jets as U.S. tightens grip on chips",
@@ -55,6 +45,16 @@
       "description": "Humanoid and dog-like military robots, stealth jets and swarming drones were all on display at China\u2019s International Aviation and Aerospace Exhibition in Zhuhai. But questions still remain about what\u2019s inside the cutting-edge tech as the United States tries to limit Nvidia chips entering the country. NBC News\u2019 Janis Mackey Frayer reports."
     },
     {
+      "headline": "Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AI",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYVlHeHhFYnVQN0ZVRl96ZXREMlVZaVN1alk1eUU1bm5jOUhEb3N0LW1hT2cwTlZLYThBTVpZWE5LdzBUREpGbllMM3RkNW1rUUdOc25QSkllQWtQQjZEZV9ESzExYW5qVDhteW1FNUZFaFhNT1VVYmdWeW8tUzNKZ3B3WUM1M0FEOTZtekkyTU5iX1c3dC1YR1VjN2JHR1liaDFYVTRIa3VrU0h0a01J?oc=5",
+      "pub_date": 1797455100.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "Beyond the hype: The race to bring robots into everyday life in Asia",
       "source": "CNBC",
       "source_url": "https://www.cnbc.com",
@@ -63,6 +63,16 @@
       "article_url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
       "image": "https://image.cnbcfm.com/api/v1/image/108241113-1765539884437-gettyimages-2250716809-vcg111608459171.jpeg?v=1765539957&w=1920&h=1080",
       "description": "Singapore\u2019s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China\u2019s robotics industry faces a shakeout."
+    },
+    {
+      "headline": "The best of times, the worst of times: robotics investing in 2026",
+      "source": "The Robot Report",
+      "source_url": "https://www.therobotreport.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRTdlSmdRcGdyUWV1bTl3QWoyZU11LWRKLW5JNl9HZEtiUmI2ZUVxS0MtbF8zb3YwaU90MzV5cERkeU9nQkFQb0F4bUVCZGVjZlB4bkQwRlh3azVZcFduZFd2bmVEMlFGbWc5WEpKVU1PVWZ5RjVmWGpoZ2EwSHV1TTAteV9zMU5XTjBqelp5ZHJlbHZWc2hqZ1hlYw?oc=5",
+      "pub_date": 1797453771.0,
+      "article_url": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
+      "image": null,
+      "description": null
     },
     {
       "headline": "Qualcomm Wants To Do For Robots What It Did For Smartphones",
@@ -75,16 +85,6 @@
       "description": null
     },
     {
-      "headline": "Ping-Pong Robot Is a Breakthrough for Humanoids",
-      "source": "IEEE Spectrum",
-      "source_url": "https://spectrum.ieee.org",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82MnBOMXFnOVhac2VrUUxxSTd6SFpucW15N2xtNlo5ZVJMZmd3b2FoMmZZQk1lSHJwcXJrYWhNWU81eFBlbXBodWowY2lHN216aENET1JYdmREUzdzRTJr?oc=5",
-      "pub_date": 1797321600.0,
-      "article_url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
-      "image": "https://spectrum.ieee.org/media-library/a-humanoid-robot-with-several-head-mounted-cameras-holding-a-ping-pong-paddle-in-its-hand.jpg?id=68888098&width=1200&height=600&coordinates=0%2C1032%2C0%2C218",
-      "description": "Handling a fast, tiny ball tests real-world humanoid robots"
-    },
-    {
       "headline": "AI taught robots to think. Now they need to learn to move.",
       "source": "MIT Technology Review",
       "source_url": "https://www.technologyreview.com",
@@ -95,16 +95,16 @@
       "description": "Frontier models can tell a robot what to do, but carrying those instructions out must be learned on the robot\u2019s body."
     },
     {
-      "headline": "SS Innovations International (NASDAQ: SSII) Signs MOU for Planned $108M Surgical Robotics Manufacturing Facility in India",
-      "source": "USA Today",
-      "source_url": "https://www.usatoday.com",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNOWFjUUg0amVwSEZIdzJpWkp3YWNtQ2k0cDl4MGhmTm5Hb01Kci1vOUhjU3JYS3B3UE5ZNGx0UFJWdjI3cnZBNjZ3dWJ2QjdoWngxTGVVTUpyRzd0dGhOWGE0ZE04RjFteGduZDRYLXRtQUxmMnZ3WjJQQTdFYkZPaVNUS2EwZC1TUlFyMzl2YTYxV3pMaXdXdG9SQlo0Ym5PUkd4cmY5WHNaTS0zd3U1VVpQdXZ5d3UtVFlGSmNld3FCN2F2d3o5U3U1UHVqZzdoU0JrQ0hvS243Q2xFWHBwZWp2TGFwakZ0SmZYRVhWSUxSMndNZjNnX21sTnA4QQ?oc=5",
-      "pub_date": 1797526147.0,
-      "article_url": "https://www.usatoday.com/press-release/story/62813/ss-innovations-international-nasdaq-ssii-signs-mou-for-planned-108m-surgical-robotics-manufacturing-facility-in-india/",
-      "image": null,
-      "description": null
+      "headline": "Eric Trump\u2019s Robotics Company Is in Deep Financial Trouble",
+      "source": "Futurism",
+      "source_url": "https://futurism.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUzBmck5ZV1dqTGFlSDAzV3ZlNHZmTTZWZ2ZmWE9tS1pTSTJQbjV3bGxpemFvaXdKN21UNTRhOUNfeFV5VVNSNWJ3dWNmZjBTWFlHd0xrX2xNZ3dwZ1gyVXVrSkZMNHZleVN0VXdhamVHNmRYbnZ6d0FQVHZJRU10Q0ltOVhlZlJQVnNkQkZVLWUwR1FoZmc?oc=5",
+      "pub_date": 1797368374.0,
+      "article_url": "https://futurism.com/robots-and-machines/eric-trump-robotics-company-deep-financial-trouble",
+      "image": "https://futurism.com/wp-content/uploads/2026/12/eric-trump-robotics-company-deep-financial-trouble.jpg?w=1200",
+      "description": "The Eric Trump-backed robotics startup Foundation is in deep financial straits, Forbes reports, as it scrambles to secure funding."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-17T17:18:57.030833+00:00"
+  "fetched_at": "2026-12-17T21:26:21.326596+00:00"
 }

@@ -5,96 +5,6 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
-      "pub_date": 1797459103.0,
-      "article_url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5",
-      "pub_date": 1797447416.0,
-      "article_url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Google reverses course on controversial AI feature after backlash",
-      "source": "AL.com",
-      "source_url": "https://www.al.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON05FcnJna3VVQWpXVVJjMVkxcGxQUFpBYzFxQmhhUnVFVzRyZ2xLSVJxUXhxa0VfQjc5VTkxSWFaV3JaQ2tRQWRqb2w5UU1tNWVJaG9WMWlSWGZCZXpkeFZjaHBrSVhRYkFrbE9LWERQVU84RURsWFB6MkFDZFVaS0NWOVB3RFE1SGZFeHhQUmJwaW1SN18wSW01czd5ckRUUU9oYdIBuAFBVV95cUxOakF5aUxFWmRwd3l3ZzNsd2pWS1Jab1oycVVBSjlaWmdhdzhJU1pOV0x1OTlSMWRKc1RLcVR6Ul9qY2N6RU9EbUV0Z3pVRTJBN0UtVHVGd0lMeWM5MEFhRDVhMmhiS1JYQThYeVZTVGlabkY3MVZlMEtKSWlmNFBSTTVYckp4M0dYMzZVQWFnUWIyc3NCajhmTk10ZWdIT2MyUlBBUE84Vm1mcHdDd3Q4eTcwb3JsLU80?oc=5",
-      "pub_date": 1797525480.0,
-      "article_url": "https://www.al.com/news/2026/12/google-reverses-course-on-controversial-ai-feature-after-backlash.html",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Four states are suing AI giants. New Mexico's attorney general explains why",
-      "source": "NPR",
-      "source_url": "https://www.npr.org",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTROaHVfZ0R5R1FZbzFrUzlMX3owb1EwM2pKNWwxQWZTUVNGQTZGaWdtTi11WWkydDBoeGFCNElURzRURDhuTWdiMVFUM3lZSlFJUkVBQkFVVlZ5YUtnR3BLMWVJMUNxdGJQRUhIdng5aGc1eDdjWmVMR1R6azZBUTJaU2dvaHBZVno2azBRQ1NqUzZSWmVLbno1Sm5Cd0NfN09na3RtVzNxRUk5YWFsTFNKMVo?oc=5",
-      "pub_date": 1797525000.0,
-      "article_url": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x4608+0+428/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F57%2Fb82eea52491a98a4789443119c5f%2Fgettyimages-1976218479.jpg",
-      "description": "Four states are invoking longstanding law to address the risks of advanced AI. New Mexico Attorney General Ra\u00fal Torrez explains their legal strategy."
-    },
-    {
-      "headline": "States Sue A.I. Companies Over \u2018Ultrahazardous Activity\u2019",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcUtvcEswNWthWFdZWFVwVGloT2VLMHVsc3QtVGZOOThDd2loMDlQb2R1Tl9Jd2JnODZVVE9fMTN1TFVZX21UZ1dKTG4wSTV4STFpeDAySDFuanl5RHF5a1pkenJkWFE3THZMZVR4Wi14MUpNNDhmOU1vVWNSVWxxVWYzNkh5Zw?oc=5",
-      "pub_date": 1797421076.0,
-      "article_url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "4 State Attorneys General Want a Federal Judge In Rhode Island To Set America's AI Policy",
-      "source": "Yahoo",
-      "source_url": "https://www.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN2QzZ0d2alFPV0VrekdCVTNrcGY2aWNKazkwdmdncXZSTTdSMHhSNktkYmh3ZTlseTdzYnlaQTRhVXp4Y01wU28xbVd3ZjY1VFJwWmtLbWVVTlZGVjNnbFBGbEI2ZVhTY182WWV4U3lGSWVQeWN0SnFsM1NkQW0taVo5cFprYi10RWpSMWhzZ09RdnV0?oc=5",
-      "pub_date": 1797525545.0,
-      "article_url": "https://www.yahoo.com/news/politics/articles/4-state-attorneys-general-want-163905007.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/ddaf26c4c5ddf384a3ec54e51a4545cd5fafdc372cdf77c074b927265cb41bc0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freason_com_245%2F083152a9d18ec1bcc19a4d1746f76177.jpg",
-      "description": "A new multistate lawsuit against American and Chinese AI companies leans on child privacy law to demand a pause on frontier model development."
-    },
-    {
-      "headline": "How to protect your money and data from AI threats \u2014 and prepare for outages",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRFhQYk40Z2lnMWZ0SWpyQWVWbmYtMy1WTEZoWVFvbzUxYWx1QUh6RXlmUXYwQk1LcTZ0MXhxUlJabFFacHExTVk0M0kzN3R1TV9LOXZpLVk2TEhzNnFqRUpiM2ZpZVBWSVhKd0JJcktSUGVlM1RhcGpYdmYtNndZMW04M29zQ0FsbnJBRTdTQkY4Z9IBlwFBVV95cUxQQVNuVU95YkVqdi1jTXpLdmdYQjViMGlqaVNseWdTUm9NMl9kVHpUQ0JuU19LNHNTSlRobTNSRnlLMkZTLU9YU3ROM0ZKS1ZOaTJQSEQzODhrWW1FR1NNS3Qxei1HWmlmWmVBcl9tTmJLWHNHTk9VZXpVb013RmZObndReUR5bUdNVW9RUmhKYkNhUFZ1b0ZF?oc=5",
-      "pub_date": 1797524782.0,
-      "article_url": "https://www.cnbc.com/2026/12/17/how-to-protect-financial-accounts-from-cyberattacks.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/102257047-dark-web.jpg?v=1563905082&w=1920&h=1080",
-      "description": "Cybersecurity experts say a few simple steps can help protect your money if hackers strike. Start by securing your accounts and keeping some cash on hand."
-    },
-    {
-      "headline": "OpenAI Is using AI to build its own Nvidia rival",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM05mb0NHcDhNc2twZU4zRE5MSXBSUE5DcXJNQnNNcEZWdkhNRFlaZElBOHlaLU42Nzg2Z2JkY044UzN4UDc3Yk1jcEFjZHV2bnc2ZlZPQnZKNWlTNVp4VVFTWUlKbWppMFpqWEdOOHYySWRsS3lQNmtkWW9YcFh6a21ySGtyUTZBdVhlNmlTbjVSXzNqcHBDOTFzYw?oc=5",
-      "pub_date": 1797526052.0,
-      "article_url": "https://finance.yahoo.com/video/openai-is-using-ai-to-build-its-own-nvidia-rival-164732612.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/465475cb2279cd5129a009b9595cafea7aee73bed638228b202f4e711898af2b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1797526003527_2622.jpg",
-      "description": "In the Loop Host Ejaaz Ahamadeen breaks down the latest development in the AI race as OpenAI (OPAI.PVT) has used AI to train its internal models to design and build an AI chip to compete with Nvidia (NVDA), which reports claim is seventeen times better performance per watt than Nvidia's latest GPUs, Vera Rubin."
-    },
-    {
-      "headline": "AI threat to privacy attracts scrutiny in Senate",
-      "source": "Politico",
-      "source_url": "https://www.politico.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPei02ZnVfeUxJM2QxZ1gwSHJZOXMxZDVoc0RrX3gwaFlLNFR2dHE3VVVHUXhRNl91ZUdKVG5WaUFzcUFkTlRjb3BDOFNHY0Y1d1NzY0RMRUdOcXJlcTRNVU1OelhfNFA3ckhKWU4tcFdicTh0d1Bxb21CU29yV2hjVUpsZTllTF9sUzhIM1ZuaTBjWU9hS21BMlp3QzlGR1k?oc=5",
-      "pub_date": 1797526800.0,
-      "article_url": "https://www.politico.com/news/2026/12/17/ai-threat-to-privacy-attracts-scrutiny-in-senate-01217202",
-      "image": null,
-      "description": null
-    },
-    {
       "headline": "If AI takes all the jobs, what will people do all day?",
       "source": "The Economist",
       "source_url": "https://www.economist.com",
@@ -103,8 +13,98 @@
       "article_url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I.",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUVPWGExa0ExTS1nbEhIWTNqUkgtZFUzaFV4NDcwMS11aFRwSkRWZEtPY21fRXVOY0thaU1JMjZJTTN3elJaNzFkSVgxT2JMZDZWWFIyem1RSGx6QzlxWTdZQ0RFR1hwUVhPNkNXckJDX0JQQkJ1dEZqSkhCT01qVkctUFhnQkk?oc=5",
+      "pub_date": 1797526807.0,
+      "article_url": "https://www.nytimes.com/2026/12/17/science/anthropic-conjectures-biology-ai.html",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "This Browser Extension Blocks Google's AI Overviews for Good",
+      "source": "Lifehacker",
+      "source_url": "https://lifehacker.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUFR2UnB0TEllY3g0VW9HSDM4dUZVa0tqOWFJQjlHV0F3eGpIWlNZRnZFb0RoR0pHb2dRaWE4NkNuem9LVHVzRWUxQzRKelZSaHU0aTBVUVg0Vi1VYW9GTElOYjlORWttb0sxU0FJcnRCVkl6QmhRbmZGOHpnUGlub2Nn?oc=5",
+      "pub_date": 1797539400.0,
+      "article_url": "https://lifehacker.com/tech/eff-browser-extension-blocks-google-ai-overviews",
+      "image": "https://lifehacker.com/imagery/articles/01MA2R7G0G5WF77TPSPFWQ3WXW/hero-image.fill.size_1200x675.jpg",
+      "description": "EEF (Electronic Frontier Foundation) just released a new extension that blocks AI Overviews from your search results in both Google and Bing."
+    },
+    {
+      "headline": "Micron Outlook Underwhelms Investors After AI-Fueled Stock Rally",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbTVGSXNERTVZNDJTRnk1S2o1bnlBQWNUYWNMMDdEbjhLZVBhRDhEMVZvR2YtZWMteGVTMUh0MEd2VUF5TzVtbW9KaVgtQWJpd2Qza09EblBRUk1ydEJxbG1iQk1sYThQOUhGV3JvVEZSMVNuNFpDUXFZdUZBU2JFQ3lLQkdsTnhHTmpEZXlyOTBkdUNqTUwyWUVfaFVtS200Ny1iZ3AyUGhiSFZhVWtDbVpra2kzZw?oc=5",
+      "pub_date": 1797541688.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Faraday Future Is Selling Its EV Business To Focus On 'Physical AI'",
+      "source": "Engadget",
+      "source_url": "https://www.engadget.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd09uRDQ3RGVNODFHcFM2RXUxelZEM2tUM2lrdDBQMmdiSmhwOTIwMUZjRHd0aWhsSFprNlc2dkl2cVdibXVEbHNLdU1McTloZDdSc3VKLWpvODFRRVBSVnRkbHd5OEhhYklDa0dsZ3NFUnVlNFZTVEN4RzlqOVVlS25OVXRFSFdvOENaMjFhU01DR1J1QUtQTk9lTWJsUkZX?oc=5",
+      "pub_date": 1797538678.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
+      "source": "AP News",
+      "source_url": "https://apnews.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
+      "pub_date": 1797539700.0,
+      "article_url": "https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQlNnbW15RjhJNXBUNm8zX3ZWNDJLd0pOMU03OWU4M1NQanhvbXc2VnNQZFlwbTNLRHU0MWJ2WHNDRTVxODkyU0QwdWpDbXRNVjJQcDRnMF9VRjQ1cDlYbEJ5UEFhc1BoMUhtUXZNQW5yUElfdnFUVXkwQ1lHYlBDQ2lzcE5YZ1B5Nk9TUkVRMC1Ocl9OZklhM2xxWjBUV0pocG45N1VmZXZIcTdHbUZicUdQanp6dW8?oc=5",
+      "pub_date": 1797503400.0,
+      "article_url": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Could There Be Just Six Months Before the AI Takeover Begins?",
+      "source": "The Atlantic",
+      "source_url": "https://www.theatlantic.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYnRMNEFZNWs5clhXdTl2Q3BmSzhrbHRFaEFfc2FJX2szVW5wT0NJTDNFQVctd3BNeGtrNEtadEhScXRHaklzTzFWS3NlZ21reTR3YUVEUUl1TFd4WlBsX1k1M2w0aHJ5eU5uRlJXN3dpMy1vSmlRVlFtTlRSOWtvQXhxVEhSdw?oc=5",
+      "pub_date": 1797529044.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbGtmSmFiVHNxdXk3Y211ZGlidjFJNHRFVmdpRi1BQmZ4UlAybzkxdWJWelhzWnY4UUFVQnl5OThSTXZINEdrdGpPOVdzN1AzYS1CWVNCYzVzVlBkWDdJdjlZMXhsa193MjJBLTgtaE1mWkVNOUtCaVNzd0dLT2FVR1JZVHdxUdIBiwFBVV95cUxQXzlzbmE0TnpIQ2Njd2F0bEJELTVaVGtyeXpNY3ZOUklBbmZKNzVXcnlTQlJhaF80Q3JLMnVNLWxaMDJoNks4Y2dmbDRsWDJQaTVCSVVKUWJ1SDhTS0o3YTVFQTZHcVdqaS1rMHFWZEctSklHd2tBTzR1bmI3TmYzMlNGcGdKWkVFNW9R?oc=5",
+      "pub_date": 1797508801.0,
+      "article_url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108572569-1797454869692-gettyimages-2263696116-1e76faf7-14a9-4b25-941f-951b1c895c76.jpeg?v=1797454944&w=1920&h=1080",
+      "description": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?"
+    },
+    {
+      "headline": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5",
+      "pub_date": 1797541623.0,
+      "article_url": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/67312772d842d4e63e2c96cad111ae8f05e5b818232056374de0d99c68d6d5f6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2Fd69ee08d-1efa-4e34-a1b9-2b9f3496a60c",
+      "description": "Chip stocks rallied on Thursday, with Nvidia leading the sector higher."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-17T17:18:57.902842+00:00"
+  "fetched_at": "2026-12-17T21:26:25.632592+00:00"
 }
