@@ -5,18 +5,18 @@
   "search_query": "ethereum",
   "articles": [
     {
-      "headline": "Tacit Opens Its Starfish Privacy Pool on Ethereum",
-      "source": "Yahoo Tech",
-      "source_url": "https://tech.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU1p0eVNIcE52aVgybUM3WGd3cEE3ME9YeHJYdlJYV2ZHTnJ5RVFqNzJwZTQwMHBnTWJHUS1zTXJ3NEV2V285SnEyUC1XSWJWQXJCQjNpbTB4SWU4Rk9KUVhxaGJYekplM2tvdXhobUNHa3c5UVFpNnVJcWdvRk1MNUNWU3NCckk4eW1TZ1ZScUxnQTBBeGFpUGxn?oc=5",
-      "pub_date": 1797498471.0,
-      "article_url": "https://tech.yahoo.com/cybersecurity/articles/tacit-opens-starfish-privacy-pool-090751517.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/8c6f79d7ca8591951867fb8e1789b5bd1620286e271fa814b26e44c559b9a2ac/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbankless_325%2F7e45349cc19003430e61db663104ff61.png",
-      "description": "The V2 privacy chain pays depositors from usage fees, not lending, and starts with capped deposits and some quantum caveats."
+      "headline": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xVDhFQnpTY0hoNUhQU1dRelNlRzBURW5mZ3FQeXFBOHpaeWZad3NxT1RFY0lSVTQtY0RTZjBtRFpSN2tHV2l4VjVyRmlUWExZTU5kRU42bGxaVm41eVZON002RlVPZVVVc0pvLWh1WmNWYnd3WEs5VFpyTjgwUQ?oc=5",
+      "pub_date": 1797517440.0,
+      "article_url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1700-nu-rw-lo-l85-e365/crypto.jpg",
+      "description": "An AI-generated algorithm claims subexponential time against elliptic curve cryptography but remains impractical for 256-bit keys."
     },
     {
       "headline": "Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "source_url": "https://www.bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZGhzUllfR2UxLW5SWU81TzY2UUM0bHI4YWItUWNUX2dJdnNMelpEbzZlaEpBUTd5Z0FVUDc1QkRhNkdLajBieXFmcnktRXFCN3RjTThTbHZzRWlZZ2xGNXI5eDlQOUptLVZ5bDdtSHNHV3ZTTVlkUFBQb1ZyUkpiRE1ZdWtsT1hMMVZnX3JtYkxNX0ZYYXVkMnNkVm1MN3IzOHpndDg1Zl9TYU4xNURTVDNLWW8?oc=5",
       "pub_date": 1797492780.0,
@@ -25,14 +25,54 @@
       "description": null
     },
     {
-      "headline": "Bitcoin, Ethereum, XRP, Dogecoin Slip as Wholesale Inflation Runs Hot: Analyst Says BTC Correction 'Could",
-      "source": "Benzinga",
-      "source_url": "https://www.benzinga.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0U5Qzh2ZUM5LVNYcXAwZXZDMXdLbVpVSUVwQk1BQVFjcTNnckJDYTFNRGpIbGVXRWxJX1hoZHNid3NDdmVzbEJ3OTM4T3B4UUtBTzlHV0hBNDc4Z3Qwb0RzSTJJLVZmZ3c2S19BazAweVNTWU9QeENkT1dzelF3cHJBTE85ZHVDSE1CY1R2a1EtYzNieDc0RVp5Q0tHd1dlRTk4eUNaUlB1VTg?oc=5",
-      "pub_date": 1797386927.0,
-      "article_url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64191457/bitcoin-ethereum-xrp-dogecoin-crypto-market-9",
+      "headline": "Ethereum Foundation researchers found a 'much more devastating' attack on elliptic curve cryptography, Justin Drake says",
+      "source": "The Block",
+      "source_url": "https://www.theblock.co",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOXzBvcGJSZzlnMG1GRUZLQm1lUmZvanNWNl9tQlFLVFdmeWNUT0szU2EwMWV1SUpMQWp5anhuRXgtYkdTSTJwQ1ZRNl9jUUFWLVVLLU1RQUZDTzkwblRLQXhMamJRc2VFbHBKdTZEQ3ZxdzEzSEZBb0RDSG9sQ2pNaV85U3RUUWZULTZ6QVZfT1JjT0tnSTZfR0F3N2xoT0Y1VFZjaFM4bDIyeVN0QkFaWHE4VmNPZFgzWXVOcDRiN1BIbllMSG5YZ2ZhUWFkTXpyV21nVEE5NUJwSDZxSXBMLXMwdDNuY0h1ZEp2Ni1LV0o4SDNoUlV4VVJrYzhQbUNzeU9SYzJR?oc=5",
+      "pub_date": 1797514260.0,
+      "article_url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-908436480-scaled.jpg",
+      "description": "While urging listeners not to panic, Drake advised large institutions holding client funds with exposed public keys to move those assets \"relatively soon.\""
+    },
+    {
+      "headline": "Ethereum leads way as large cryptocurrencies post increases",
+      "source": "MarketWatch",
+      "source_url": "https://www.marketwatch.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQURsTFZCeUw3SXB1OTRkU0hpTWV1SnZSQ3pZekktTElwSkRtOEVHazQ4OFI3dVdnSE5fMjVRYkc4Z3dBbWNyMjhEZ2g3U0xWWkhxNktOU3VadlBUb0NuZGF3U0hLR092VjV1eW5pdmV5SllKbENncFdTRktCeU82RWJXTmd1d294ZmtFMlVvQUxiQ0gzR3BQNkxQNVo2MGcyaWRlVlZIeXRzMmhIMTIxU0RCN3c3cDNqYzdj?oc=5",
+      "pub_date": 1797519600.0,
+      "article_url": "https://www.marketwatch.com/data-news/ethereum-leads-way-as-large-cryptocurrencies-post-increases-d330f3b0-f572f03b1251",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Exchanges move coins off exposed keys, Ethereum's Drake warns of a worse attack",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdzEwRkJlbUo0aVpqZzZQUUUxY1VjRl9LcExfcFBmYlNDNk5fRnRzcGIzQ1hrdm1Ca0VJaEEyRHVzX2JBTTJUSV9ZU0FiNnB4dHJ6VlIxZmw4LXJrQjNtaFcyV3Nsa0o2YnhKNWI1QVd5WExNYTVWTVota2g1Z2M0MVZEM1M3TXJmZ0JVRFc0Y3Q5VEdlc0MyUnVCTk1QeF8yQm5LVE01Rlo1VkwwZThjRk9DczZYemNDRDdSVVlUTWZLZw?oc=5",
+      "pub_date": 1797526343.0,
+      "article_url": "https://finance.yahoo.com/video/exchanges-move-coins-off-exposed-keys-ethereums-drake-warns-of-a-worse-attack-165223846.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/cf4aeb07f74d7cc87a77beead42dd4555a58829049823ebbc7dac273ed0e30ee/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fdailywolf-thumbnail-website-1217_9607.png",
+      "description": "The anti-crypto army is back: Sherrod Brown, the senator the industry spent $63 million trying to defeat, will now chair the committee overseeing crypto exchanges, prediction markets, and derivatives. Host Scott Melker breaks down what that means alongside Elizabeth Warren and Maxine Waters' return, plus 919,000 bitcoin fleeing quantum-exposed addresses, an urgent Tornado Cash warning, Howard Lutnick's fiery Senate testimony, Coinbase (COIN) tokenizing BlackRock (BLK) ETFs, and Robinhood's (HOOD) bid for a national trust bank charter.\n\nDisclosure: Yahoo Finance has a partnership with Coinbase."
+    },
+    {
+      "headline": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+      "source": "Decrypt",
+      "source_url": "https://decrypt.co",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1JnR0pDQUcwWWJnWFJSX05lMnZKOGJqWVNtdlVfVklISzNIbzlHSXZYYVhLVTRQN2IxMGpfZFRXanlXd1VjYi1ndk1MQkZKX0YyQy1hTXlOY0U2SWVHdnFDb2dWOFZvWEV5X1NYUl8yVmtaZ001anFXbnVfV1BXUER0MTRVQVJmZVRpWExIZC1yTkh1ZGFYQTRqUQ?oc=5",
+      "pub_date": 1797524818.0,
+      "article_url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/01/bitcoin-ethereum-decrypt-style-new-01-1-gID_7.jpg",
+      "description": "Justin Drake said Binance was moving into \u201cbunker mode\u201d and urged Tornado Cash users to withdraw within days."
+    },
+    {
+      "headline": "Current price of Ethereum for December 17, 2026",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01cExUaHB6eGpsdjJMcDRwaldYM1pTNV8yWXBHaTNvMEdkVUp0WnhiOEo2Y0x5LVAwV21BbElJaUU2VFlzdW1JWGlOZm4telEyWXhraUdZeDdiZVNFS0MweXJrZ3pudF9o?oc=5",
+      "pub_date": 1797508915.0,
+      "article_url": "https://fortune.com/article/price-of-ethereum-12-17-2026/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-17.jpg?resize=1200,600",
+      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
     },
     {
       "headline": "Does Ethereum Have a Future? Claude Weighs the Case After ETH\u2019s 73% Fall",
@@ -45,66 +85,26 @@
       "description": "Claude AI says Ethereum's network has a credible future, but ETH's price is another question. Here are its 2030 ranges."
     },
     {
-      "headline": "Ether's (ETH) slump leaves USDT stablecoin with crypto's second-largest market cap: Crypto Daily",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONXByNWl3dGFic29HNm9fNHRBOWkwOFVOdG9OU0ZFejlUalJJWERoNFdJdkVCX2lwaTYyS08xNER2RnlWRmZ2djB3eWM0WlVtX21sN2NTNEdYRGhLRWplaFFjaFg1LWJUdlU0N2dXZS1kemtfLXNmZUJ1Yi01dWtOeURUSTBRb0RBcmgwYXpyZzBRWHJ4d0o5X01ocFlaMUp2eVJjd3c2ZF9JOC1EQWtxbk5LUTg?oc=5",
-      "pub_date": 1797423704.0,
-      "article_url": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
-      "image": null,
-      "description": null
+      "headline": "Ethereum Price Jumps 11%, Retakes No. 2 Spot From USDT",
+      "source": "CoinMarketCap",
+      "source_url": "https://coinmarketcap.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMkhaVVFITzhlTGo5ZW9EbkZjRHBRV0VfWk0xR1JUbDlxcDljWGVfaVVYRVRsRTZOZ3lfcEpYVkJ4blg1b0pFWFdDOC1tWlA5c3BCVHFTUWYtVzdqSzVWQlJHWFJEWFliMEwwMGJEU0o0eXRBcDlwcG9xcm83SS1Cd2ZJRUtrVlNLdG5FVkF3?oc=5",
+      "pub_date": 1797525279.0,
+      "article_url": "https://coinmarketcap.com/academy/article/ethereum-price-jumps-retakes-no-2-from-usdt",
+      "image": "https://academy-public.coinmarketcap.com/optimized-uploads/88470df038bd4a9aaaa23b5b7606f5ed.jpeg",
+      "description": "ETH hit 0.032 BTC, its highest since late September, with far less leverage than Bitcoin's market, while Vitalik Buterin said quantum safety is coming soon."
     },
     {
-      "headline": "BitMine stock at risk of a steep crash as Tom Lee\u2019s Ethereum bet unravels",
+      "headline": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
       "source": "TradingView",
       "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTEd3c1VlbVRnazdHVTNmUi1FZmY5bVgtY01SYlZDNGJDNXNMeVVNWVdmcUNoVFpjTlBGUXFkOGM2Tm9xQTdYRVNWZHF3amMwMkxiQTVxSjZFU2NHbW1LN3dIY0Ftam9CbDNOdkRyVkdPaGdrTXFRaDhxcXRsdWI5aW9CdVFvQmlVQXgzNllHVVU5cENIU0hPV0huNXF3eEMyajZQZnpsc19YUHdkZkIzWGVkdm83cUIyYW5mSTBGUkVYMzM2MXpkVTF3?oc=5",
-      "pub_date": 1797346500.0,
-      "article_url": "https://www.tradingview.com/news/invezz:b83c2a2ad094b:0-bitmine-stock-at-risk-of-a-steep-crash-as-tom-lee-s-ethereum-bet-unravels/",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMWZxSUUyTWJ3Zm9pbHp4MWJiZExuUHdxT2pYRmV1UVlkQVVYalJscmh6TmwxRlZwdlhXWGllVlBXZGdlVDk0WFZ4ZlpCR05EbHQtTzU0bG9yMDAwMlV3UFpvSG91VWhEOHl5d1I2RnFiMmZDTm9zeWJVTHR1dFBjaG81VjdFMThyUXdoYXo1aXQ5OUMxTWVzR3d2LVIzcG1CaC1QMjVVMVMzU2RWU1Q5YnRXSk1xVlV1NW9HakExSmJVYUU?oc=5",
+      "pub_date": 1797426900.0,
+      "article_url": "https://www.tradingview.com/news/cointelegraph:194190795094b:0-ethereum-staking-holds-up-despite-1-5m-eth-exit-queue-figment/",
       "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "description": "BitMine stock has continued its strong sell-off and is now hovering at its lowest level since June last year. BMNR has fallen for eight consecutive weeks, with its market capitalization plunging to $7.09 billion from a peak of $16.7 billion. This drop has coincided with the ongoing Ethereum and BMN\u2026"
-    },
-    {
-      "headline": "Ethereum\u2019s Glamsterdam Goes Live on Final Testnet",
-      "source": "The Defiant",
-      "source_url": "https://thedefiant.io",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYVlvanRseXBhZGFtWGV6SFFxRkVaaDVVazNCRUtla294bXE1WHVieGVvMzZtQ2VTY3p2RUtVZ1lseXh2dW0welgyc0FyY2g0eDJWRkhIT2d2Ri1adWRjTjRkSmRVWURDd1VpYjdQT3o2d3dNZ0R1c04zeDhfZ3VxNVR3NzJ5VXZqLUp4dXZJQ0hidw?oc=5",
-      "pub_date": 1797426292.0,
-      "article_url": "https://thedefiant.io/news/blockchains/ethereum-s-glamsterdam-goes-live-on-final-testnet",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Cryptocurrencies Price Prediction: Ripple, Pepe & Ethereum \u2013 Asian Wrap 17 December",
-      "source": "FXStreet",
-      "source_url": "https://www.fxstreet.com",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQnJZOVZHVnB6Rm5LaG9idUwxc0ppNVZ0TW5zQUxEZHhnekU3ZXJqNHpaRzdEYXBTMXVpWjNKOW9mNEQ1d01XZXhxckVZa3hmMkxDejRyMkFBeTY5VkdxVGpIWlVUVG9nVnR4R012OV9sQ1dvY3hUVTMyVDZtOTRhc0JJYTFjZ1NjcWszYmgwU2tGM2xhOXp6UHN0c19qUTNzN0toLVJaN1FTX0FYSHBHX3dMTV9pR2Jka3FRMl9KUGdueEYyYTRpRy1OS3gwNW5YTFVJ?oc=5",
-      "pub_date": 1797487259.0,
-      "article_url": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ripple-pepe-ethereum-asian-wrap-17-december-202612170600",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff",
-      "source": "The Block",
-      "source_url": "https://www.theblock.co",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVy1hWTMzb0EwX0RNc2lzNjFtMGxqM0hqd29mOW1JU01Ucjdwd0Jyckd3NVdBcDA4T1NlMzVtdmFYM2F2ODBZOGxMWWIyeWJpaUVxWjFuTW96NmYydmQwVTBfc21IbmtWbzFKSlhLdmlCSHdGNnZ3THRsMXJ3VkJIb1BVWTZaV2J5YmZZQUZOSUFsenMyQW1UdF9uQkttZlh1MmE5WVg0bHVNWkFrTlBGb0JOaEprUW5Jb25ib0FLc2NuUVhrRkZlS3F2OA?oc=5",
-      "pub_date": 1797336180.0,
-      "article_url": "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1238606977-scaled.jpg",
-      "description": "Ethereum validators face a 26-day wait to exit staking as the gap between pending exits and deposits widens to 1.1 million ETH."
-    },
-    {
-      "headline": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
-      "source": "Decrypt",
-      "source_url": "https://decrypt.co",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYkdCRTZBay1zVDFNS3VHOVdBUnQtazltQzI2QThRTUdnNi11RWNYZWF5aGZndEhudHA2RDNYVzhmS1dyNlVJajRDWEp1Y1V0V0c1V2lIbFZTRWk4WGRlM2RLYjBTbUlHRm1oTlFiVXpVQkNSejAtZ0FILVYtZTY5QWFaZ1Y4ZFVzSlYwc19zLTJHYkEyeXlzTk9pZkxwb2FKeWp1RUhXT2JyUQ?oc=5",
-      "pub_date": 1797335446.0,
-      "article_url": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
-      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Ethereum-Vitalik-Buterin-decrypt-style-decrypt-source-01-gID_7.png",
-      "description": "Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade."
+      "description": "Ethereum\u2019s growing staking exit queue may not signal a broader decline in demand for staking, according to cryptocurrency staking infrastructure provider Figment.Figment has seen its clients stake more Ether (ETH) despite mounting staking exit requests across the Ethereum network, the company\u2019s hea\u2026"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-17T11:28:51.971463+00:00"
+  "fetched_at": "2026-12-17T17:18:52.698920+00:00"
 }
