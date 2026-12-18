@@ -3,24 +3,24 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-18T00:54:41.258995+00:00'
+updated: '2026-12-18T06:17:23.651789+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
+- cryptocurrency
+- videos
 - news
 - social
-- videos
-- cryptocurrency
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 18, 2026 00:54 UTC):** Bitcoin price is $45,216.00. Price change: +0.4% (24h), -5.0% (7d), -27.0% (30d), -44.3% (90d), -48.7% (1y). Market cap is $908.23B (rank #1). All-time high is $126,080.00 (-64.2% from current price). Crypto Fear & Greed Index is 8 (Extreme Fear). Top headline: "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets" (Reuters).
+**Summary (as of Dec 18, 2026 06:17 UTC):** Bitcoin price is $44,561.20. Price change: -0.5% (24h), -5.5% (7d), -27.4% (30d), -44.6% (90d), -49.0% (1y). Market cap is $902.45B (rank #1). All-time high is $126,080.00 (-64.4% from current price). Crypto Fear & Greed Index is 8 (Extreme Fear). Top headline: "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets" (Reuters).
 
-**Last Updated:** December 18, 2026 at 00:54 UTC  
+**Last Updated:** December 18, 2026 at 06:17 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,33 +40,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $45,216.00
+### $44,561.20
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** +0.4%  
-**7d:** -5.0%  
-**30d:** -27.0%  
-**90d:** -44.3%  
-**1y:** -48.7%  
+**24h:** -0.5%  
+**7d:** -5.5%  
+**30d:** -27.4%  
+**90d:** -44.6%  
+**1y:** -49.0%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $908.23B
+**Market Cap:** $902.45B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--64.2%
+-64.4%
 
 **All-Time Low:** $67.81
-+66452.1%
++66023.0%
 
 ---
 
@@ -159,7 +159,7 @@ What is going on with Bitcoin today?
 
 **[Crypto crash punishes Trump-backed firms over aggressive bitcoin bets](https://www.reuters.com/business/crypto-crash-punishes-trump-backed-firms-over-aggressive-bitcoin-bets-2026-12-17/)**
 
-Reuters • 11h ago
+Reuters • 17h ago
 
 ---
 
@@ -167,39 +167,41 @@ Reuters • 11h ago
 
 An AI-generated algorithm claims subexponential time against elliptic curve cryptography but remains impractical for 256-bit keys.
 
-The Hacker News • 10h ago
+The Hacker News • 15h ago
 
 ---
 
-**[Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development](https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-17-230406006.html)**
+**[Bitcoin developers pitch 'Waystone' to guard against quantum computers](https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers)**
 
-A favorable SEC development and a sharp rebound in technology stocks helped lift cryptocurrency prices, although persistent institutional outflows raise questions about the rally's staying power.
+CoinDesk • 46m ago
+
+---
+
+**[Fidelity's Timmer Says Bitcoin and Bonds Have Swapped Places in 3-Month Returns](https://finance.yahoo.com/markets/crypto/articles/fidelitys-timmer-says-bitcoin-bonds-050000483.html)**
+
+Fidelity's Jurrien Timmer says bonds now top his 3-month ranking while Bitcoin sits last, a flip from 3 months ago.
 
 Yahoo Finance • 1h ago
 
 ---
 
-**[Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor](https://tech.yahoo.com/cybersecurity/articles/ledger-customer-data-exposed-again-225941325.html)**
+**[Crypto thefts soar past $9bn to new high, researchers say](https://www.bbc.com/news/articles/cr15ee24ll50o)**
 
-Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff.
+A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.
 
-Yahoo Tech • 1h ago
-
----
-
-**[Opinion | Bitcoin’s plunge shows why the ‘digital Fort Knox’ was always absurd](https://www.washingtonpost.com/opinions/2026/12/15/bitcoin-price-crash-exposes-risks-strategic-cryptocurrency-reserve/)**
-
-The sell-off exposes the risks of government speculation.
-
-The Washington Post • 1d ago
+BBC • 4h ago
 
 ---
 
-**[Maine victims lost millions in Bitcoin ATM scam. Here’s how much they’re getting back](https://wgme.com/news/i-team/maine-victims-lost-millions-in-bitcoin-atm-scam-heres-how-much-theyre-getting-back)**
+**[Bitcoin Faces a Familiar Foe as Playing It Safe Pays Nearly 5%](https://www.bloomberg.com/news/articles/2026-12-17/bitcoin-faces-a-familiar-foe-as-playing-it-safe-pays-nearly-5)**
 
-WGME CBS 13 provides news, sports, weather and local event coverage in the Portland, Maine area including Lewiston, Augusta, Brunswick, Westbrook, Biddeford, Saco, Sanford, South Portland, Kennebunk, Bangor, Freeport, Buxton, Windham, Auburn, Waterville, Scarborough, Gorham, Yarmouth, Standish, Falmouth, Poland, Rockland, Bath.
+Bloomberg.com • 6h ago
 
-WGME • 4h ago
+---
+
+**[2 scammed of $18K in Westmoreland bitcoin scheme](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRTVsVDRYVm9LcHJvc1oxdjE0SkxjSGRuY2dDanBOc0l2cGYwQWtMZjVYU0I3OHhUblBQMzBQNlFyMFF4SEVidTFXdm9GMk9aSDZFLXE5NVRDRVBnbVNFOWRlLXR4T0pNRHRYN0VNU2xNRUxJWjlRNVhTZ213ckgxVThIMXN2akVBZGg3Uy1uMGctNFU3NWd4UlVkbFM?oc=5)**
+
+TribLIVE.com • 8h ago
 
 ---
 
@@ -207,7 +209,7 @@ WGME • 4h ago
 
 Bitcoin runs on a P2P network instead of being controlled by the government, a bank, etc. It lets you send value directly to someone else without a middleman.
 
-Fortune • 12h ago
+Fortune • 14h ago
 
 ---
 
@@ -219,17 +221,11 @@ CNBC • 1d ago
 
 ---
 
-**[Bitcoin Faces a Familiar Foe as Playing It Safe Pays Nearly 5%](https://www.bloomberg.com/news/articles/2026-12-17/bitcoin-faces-a-familiar-foe-as-playing-it-safe-pays-nearly-5)**
+**[Maine victims lost millions in a Bitcoin ATM scam. Here’s how much they’re getting back](https://wgme.com/news/i-team/maine-victims-lost-millions-in-bitcoin-atm-scam-heres-how-much-theyre-getting-back)**
 
-Bloomberg.com • 3h ago
+WGME CBS 13 provides news, sports, weather and local event coverage in the Portland, Maine area including Lewiston, Augusta, Brunswick, Westbrook, Biddeford, Saco, Sanford, South Portland, Kennebunk, Bangor, Freeport, Buxton, Windham, Auburn, Waterville, Scarborough, Gorham, Yarmouth, Standish, Falmouth, Poland, Rockland, Bath.
 
----
-
-**[Bitcoin's 50% Rout in 2026 Deals Blow to Its Hedging Credentials](https://finance.yahoo.com/markets/crypto/articles/bitcoin-50-rout-2026-deals-062051502.html)**
-
-Bitcoin is ending a tumultuous year in much worse condition than traditional assets, dealing a blow to its billing as a hedge against uncertainty.
-
-Yahoo Finance • 1d ago
+WGME • 10h ago
 
 ---
 
@@ -241,7 +237,7 @@ Yahoo Finance • 1d ago
 
 Alex Boast figured selling his Bitcoin would feel like betraying a close friend.
 
-⬆️ 32 • 💬 27 • 3d ago • [Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/bitcoin-faithful-losing-religion-cashing-140000026.html)
+⬆️ 32 • 💬 27 • 4d ago • [Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/bitcoin-faithful-losing-religion-cashing-140000026.html)
 
 ---
 
@@ -277,7 +273,7 @@ Ledger advised users who sent bitcoin from Taproot addresses using Bitcoin app v
 
 As a cryptographer who has worked in and around Bitcoin for over a decade, I am seriously concerned about the recently discovered attack on elliptic curves. This post explains why. (In cryptography, an “attack” is any method for breaking a scheme, such as computing a private key from a public key, whether or not it is feasible to carry out. Discovering a new attack thus does not by itself mean that anyone can break keys today.)  TL;DR: Two AI labs appear to have found a real weakness in elliptic...
 
-⬆️ 4 • 💬 0 • 4d ago • [Delving Bitcoin](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588)
+⬆️ 4 • 💬 0 • 5d ago • [Delving Bitcoin](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588)
 
 ---
 
@@ -311,13 +307,13 @@ Acompanhe os indicadores do Bitcoin, da criptografia e da computação quântica
 
 ## YouTube Videos: "bitcoin"
 
-**[Give Me 19 Minutes and You&#39;ll See Why Bitcoin RIPS To $435K in 2027](https://www.youtube.com/watch?v=OTy3g219tvg)**
+**[You Won&#39;t Believe What Just Happened To Michael Saylors Bitcoin Plan...](https://www.youtube.com/watch?v=I1zdfi__WYU)**
 
-Could Bitcoin rally 10x in 2027? Rustin counts down ten catalysts that could set the stage for a $435K Bitcoin, from financial ...
+Bitcoin's brutal bear market has pushed Michael Saylor's Strategy (MSTR) into a multibillion-dollar Bitcoin loss, sparking fears of a ...
 
 📺 Simply Bitcoin
 
-👁️ 41K • 👍 2K • 💬 176 • ⏱️ 18:56 • 1d ago
+👁️ 35K • 👍 1K • 💬 202 • ⏱️ 17:54 • 8h ago
 
 ---
 
@@ -327,37 +323,17 @@ Bitcoin may have found a bottom yesterday, at the same time that Strategy's Insi
 
 📺 Simply Bitcoin
 
-👁️ 11K • 👍 277 • 💬 31 • ⏱️ 1:21:09 • 5h ago
+👁️ 13K • 👍 299 • 💬 27 • ⏱️ 1:21:09 • 11h ago
 
 ---
 
-**[Adam Back: Is Bitcoin Really in Danger? The Truth About AI &amp; Quantum Computing](https://www.youtube.com/watch?v=lBSZig89pfE)**
+**[Give Me 19 Minutes and You&#39;ll See Why Bitcoin RIPS To $435K in 2027](https://www.youtube.com/watch?v=OTy3g219tvg)**
 
-Can AI break Bitcoin without a quantum computer? And if Bitcoin needs a security upgrade, are we running out of time?
+Could Bitcoin rally 10x in 2027? Rustin counts down ten catalysts that could set the stage for a $435K Bitcoin, from financial ...
 
-📺 Natalie Brunell
+📺 Simply Bitcoin
 
-👁️ 29K • 👍 682 • 💬 94 • ⏱️ 1:06:20 • 9h ago
-
----
-
-**[URGENT! There&#39;s a Rally Imminent on Bitcoin!](https://www.youtube.com/watch?v=NutwD9qFSiQ)**
-
-After that brutal Bitcoin sweep to $42.5k, the market just delivered a masterclass in why you front-run Wall Street panic. Whales ...
-
-📺 Crypto Banter
-
-👁️ 31K • 👍 949 • 💬 28 • ⏱️ 38:14 • 12h ago
-
----
-
-**[Why I&#39;m Done With Bitcoin](https://www.youtube.com/watch?v=Jhndrz2jz_M)**
-
-I sold all my Bitcoin at $82000 before the crash. Here's why, and why your kid might already own SpaceX stock for free. This week ...
-
-📺 Jake Paul Biz
-
-👁️ 14K • 👍 496 • 💬 29 • ⏱️ 20:47 • 6h ago
+👁️ 42K • 👍 2K • 💬 178 • ⏱️ 18:56 • 1d ago
 
 ---
 
@@ -367,17 +343,27 @@ Strategy is sitting on a $27 billion paper loss on its Bitcoin, and $1.18 billio
 
 📺 The Wolf Of All Streets
 
-👁️ 21K • 👍 703 • 💬 93 • ⏱️ 1:04:06 • 9h ago
+👁️ 24K • 👍 769 • 💬 106 • ⏱️ 1:04:06 • 15h ago
 
 ---
 
-**[Caught RED HANDED - Bitcoin Price MANIPULATION!](https://www.youtube.com/watch?v=74K__409PJc)**
+**[Bitcoin Secret Bullish Signal EVERYONE Is Missing](https://www.youtube.com/watch?v=g1oUBPJg0j0)**
 
-Is Bitcoin Being Manipulated? Something Doesn't Add Up Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as a new ...
+Bitcoin is flashing a signal that has come before rallies of 13% to 25% since March. Nick Valdez, Chief Crypto Strategist for ...
 
-📺 Altcoin Daily
+📺 Verified Investing
 
-👁️ 28K • 👍 1K • 💬 116 • ⏱️ 11:03 • 1d ago
+👁️ 19K • 👍 620 • 💬 17 • ⏱️ 16:48 • 9h ago
+
+---
+
+**[Adam Back: Is Bitcoin Really in Danger? The Truth About AI &amp; Quantum Computing](https://www.youtube.com/watch?v=lBSZig89pfE)**
+
+Can AI break Bitcoin without a quantum computer? And if Bitcoin needs a security upgrade, are we running out of time?
+
+📺 Natalie Brunell
+
+👁️ 38K • 👍 801 • 💬 117 • ⏱️ 1:06:20 • 14h ago
 
 ---
 
@@ -387,7 +373,17 @@ Research, Direct Access & Speaking Engagements Explore my free research reports,
 
 📺 Benjamin Cowen
 
-👁️ 186K • 👍 6K • 💬 221 • ⏱️ 14:35 • 23h ago
+👁️ 194K • 👍 6K • 💬 226 • ⏱️ 14:35 • 1d ago
+
+---
+
+**[Caught RED HANDED - Bitcoin Price MANIPULATION!](https://www.youtube.com/watch?v=74K__409PJc)**
+
+Is Bitcoin Being Manipulated? Something Doesn't Add Up Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as a new ...
+
+📺 Altcoin Daily
+
+👁️ 30K • 👍 1K • 💬 116 • ⏱️ 11:03 • 1d ago
 
 ---
 
@@ -397,17 +393,17 @@ Disclaimer: none of this is financial advice. Follow me on X for updates: http:/
 
 📺 Adam Livingston
 
-👁️ 21K • 👍 769 • 💬 116 • ⏱️ 13:56 • 1d ago
+👁️ 22K • 👍 785 • 💬 120 • ⏱️ 13:56 • 1d ago
 
 ---
 
-**[They Just Raised Their Bitcoin Price Prediction And It&#39;s Going To Change Crypto Forever](https://www.youtube.com/watch?v=yuazcuXUlV8)**
+**[URGENT! There&#39;s a Rally Imminent on Bitcoin!](https://www.youtube.com/watch?v=NutwD9qFSiQ)**
 
-Heard about how the worlds economy is about to collapse and how the stock market is about to go to zero? What about the AI ...
+After that brutal Bitcoin sweep to $42.5k, the market just delivered a masterclass in why you front-run Wall Street panic. Whales ...
 
-📺 Money Rules - Investing Tips 
+📺 Crypto Banter
 
-👁️ 21K • 👍 1K • 💬 186 • ⏱️ 15:51 • 12h ago
+👁️ 34K • 👍 1K • 💬 31 • ⏱️ 38:14 • 17h ago
 
 ---
 

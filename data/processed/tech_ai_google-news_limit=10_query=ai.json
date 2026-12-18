@@ -5,14 +5,34 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "Student reassembles shredded Epstein documents with AI: what do they show?",
-      "source": "Yahoo",
-      "source_url": "https://www.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONGJLQkFOaDN0RlU4OHJZUjBvdF9KU2RsUlctcXdqMjV1c1owaF9lRWp0dDMxYnJQU0pWbDNPSmlkeGNRQ1lSTV9LV0d1WnRJWUdWTFZrZ2hkSk9jeXdMZFdUUHZnZHJkQXlFd3hFYzIwUVh0TDdMeFo5OUxYX2kyZ0tRbklDM3JOOXE0VS1nZXdpLXVvWElQT3NSLW9wWHRJRVB2aDhpc1Zfdw?oc=5",
-      "pub_date": 1797492648.0,
-      "article_url": "https://www.yahoo.com/news/politics/articles/student-reassembles-shredded-epstein-documents-073048422.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/f02a3cbf52cd059696ffab8889caefc3dc534f1e583ca2c1caf1d56315ed6178/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnewsweek_sports_200%2F6f5730912b90677e3a8bc46fa5d3cca7.jpg",
-      "description": "The FBI discovered shredded documents on Jeffrey Epstein's private island two days after his death."
+      "headline": "Exclusive | Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFZXb0UzM28teTBIUzRQUllPVF9QOElEbXhNck5WWkhkcU5Va0oyaXdYTW0teGxKbXQzVmFyeHRnckh6MUxPSkZaVmV0Y3N0d0NKWHBjVW5DdlJmSy1va0RPTXh2SEdLNUVpMXZPV09PS2l5VlZJWUJlQ3R6RFZoMXV3N1MzR01fNnVIc3ZRRUV3Z2c3dWJENlVObmpRdDIwbVJJWEJXWUhUSTMwdkh6Tl9hcFA?oc=5",
+      "pub_date": 1797552960.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbGtmSmFiVHNxdXk3Y211ZGlidjFJNHRFVmdpRi1BQmZ4UlAybzkxdWJWelhzWnY4UUFVQnl5OThSTXZINEdrdGpPOVdzN1AzYS1CWVNCYzVzVlBkWDdJdjlZMXhsa193MjJBLTgtaE1mWkVNOUtCaVNzd0dLT2FVR1JZVHdxUdIBiwFBVV95cUxQXzlzbmE0TnpIQ2Njd2F0bEJELTVaVGtyeXpNY3ZOUklBbmZKNzVXcnlTQlJhaF80Q3JLMnVNLWxaMDJoNks4Y2dmbDRsWDJQaTVCSVVKUWJ1SDhTS0o3YTVFQTZHcVdqaS1rMHFWZEctSklHd2tBTzR1bmI3TmYzMlNGcGdKWkVFNW9R?oc=5",
+      "pub_date": 1797508801.0,
+      "article_url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108572569-1797454869692-gettyimages-2263696116-1e76faf7-14a9-4b25-941f-951b1c895c76.jpeg?v=1797454944&w=1920&h=1080",
+      "description": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?"
+    },
+    {
+      "headline": "Singapore Banks Suffer $44 Billion Rout as AI Lending Fears Grow",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUx5Q3lWZFFvRnJpeHJjRlNSNWI4eF8yci1uQU9lZzRTRFpHeE9KVkJmMmhMbk5rSlIyaklYR1BhU040U0RHeTgwd0R6bW5OR3lXNDl1c0FVX3lycDZtQllxZ2haY2dTcl90X1RuSlgxUm44X1NsT1E4am5jUzJzN2VITFh1LThNUVpKUkRVOVVoNTBMTjdJRzJVU2VLNHVSUl9mTm1lb1p2MktSSU5FcUZHb2M?oc=5",
+      "pub_date": 1797571320.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow",
+      "image": null,
+      "description": null
     },
     {
       "headline": "A new AI model solved an enduring Epstein mystery, and maybe killed a century-old home privacy tool",
@@ -25,77 +45,57 @@
       "description": "The latest ChatGPT model was able to transform some 109 pages of shredded Epstein files into 182 reconstructed panels."
     },
     {
-      "headline": "Hundreds of Shredded Epstein Documents Reassembled Using AI",
-      "source": "Futurism",
-      "source_url": "https://futurism.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1Y5ekw1VUs1STNpYktaanduOXlhTC1JS0hfUDZsNXZIUWZDZk9Uc1M1UnJFTjE2T3I1Sl90MHROdEp3eE5NV0pPVnRGVm5fVmtOVlJMVDgzX2t1UUpwTzEzY0ZSODc2T2tTaWZuTE1POVJtOUkzNFVvRUJmMlFLYUY3bG1vNUhvVDQyLXNFQlhBOGdYejVEeUVzRQ?oc=5",
-      "pub_date": 1797530857.0,
-      "article_url": "https://futurism.com/artificial-intelligence/hundreds-shredded-epstein-documents-reassembled-ai",
-      "image": "https://futurism.com/wp-content/uploads/2026/12/hundreds-shredded-epstein-documents-reassembled-ai.jpg?w=1200",
-      "description": "Stanford student Thijs Simonian used OpenAI's Astra AI agent to reconstruct shredded Epstein files found on his island in 2019."
+      "headline": "Six takeaways from Howard Lutnick\u2019s Senate hearing on Nvidia AI chips",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQWFjb3ZWTjFMbm9CeVoxSmVTUnFPTFRqUnN1aFJ0WXhBS1hJU0RRTmFnY0xoTEtpNTdnUDBYWjBvelRIaDRveGwwVmVOdmg1TzdLd19JSmxud2o2WV9TdE9HeXpCdUczTmo5dmFrMi1USmpGaWFEY1hJTWM5eVJCMFl0dV8zWExWcVpKOA?oc=5",
+      "pub_date": 1797552355.0,
+      "article_url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-hearing-nvidia",
+      "image": "https://i.guim.co.uk/img/media/087de53e9d1bc7a439bd18c52812cb6754d7373a/418_0_4164_3333/master/4164.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5c2108494988f0478b7f14144ebf95ed",
+      "description": "Senators took commerce secretary to task over China\u2019s access to Nvidia chips and Trump\u2019s investment in company"
     },
     {
-      "headline": "If AI takes all the jobs, what will people do all day?",
-      "source": "The Economist",
-      "source_url": "https://www.economist.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWExYM2p1VG8waHZRSjUyZTVyczM5aVFzWXAyV1ZnZm9WOFpUcHNtTG5sYm5IRThwdEVsaWhVcWdac3FGVi0yUTFYU1pPSklpNFpDa3d6VHNUMzdyMm9LSmIyMkVtY1VSVlh6OVdORUtReXgxQmF2ZDBQS2t4bldyalBWTkhWVDFBRDdSdnJwUXUzUVZoRHQzb2ZkcjBETTE5emhPUXA2Umk5LVlQRjBIOFpQak9oc2dudFBzUg?oc=5",
-      "pub_date": 1797505127.0,
-      "article_url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "headline": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
+      "source": "AP News",
+      "source_url": "https://apnews.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
+      "pub_date": 1797539700.0,
+      "article_url": "https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57",
       "image": null,
       "description": null
     },
     {
-      "headline": "Exclusive | Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
-      "source": "WSJ",
-      "source_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFZXb0UzM28teTBIUzRQUllPVF9QOElEbXhNck5WWkhkcU5Va0oyaXdYTW0teGxKbXQzVmFyeHRnckh6MUxPSkZaVmV0Y3N0d0NKWHBjVW5DdlJmSy1va0RPTXh2SEdLNUVpMXZPV09PS2l5VlZJWUJlQ3R6RFZoMXV3N1MzR01fNnVIc3ZRRUV3Z2c3dWJENlVObmpRdDIwbVJJWEJXWUhUSTMwdkh6Tl9hcFA?oc=5",
-      "pub_date": 1797552960.0,
-      "article_url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
+      "headline": "EXCLUSIVE Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5",
+      "pub_date": 1797573255.0,
+      "article_url": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/",
       "image": null,
       "description": null
     },
     {
-      "headline": "How Hackers Are Stealing Your Deepest Secrets",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQzM3UGFweVpsRDRmbUxPY0RzQmZONXdVX0VWZWQ2VEp3OGtTUGt6WEh4aTFFMUlEekc5enVOaGU4US1vWUMtd1pnVU5WY2NYMUVLa0pWUU1wZ1VvM0JiQjY5X0xKNzIwYzVkbVBaY1FVcGRaUkpKWnR5WTd3R29XT3ppaDc0UU0?oc=5",
-      "pub_date": 1797430531.0,
-      "article_url": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Canada issues emergency checklist as it warns of AI-enabled cyberattacks",
-      "source": "CNN",
-      "source_url": "https://www.cnn.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa3V4YlZBVDYxUGFIR2JHWVVXd1hobl9RbVlINzN3YnFVamwxVi1xRGtuX3hIUXZnOVVyVHlHMjhRTHZ2Nnh5QmRYNU5yaUZfSER3ajNHOVEybmhmWGVIdElSREU5REcyOTN4WDFOY3k2MkN4OWMzWWUyX3M3eG5KbkpXaE9ReHpfVWZtUVIxZGFTZW1aZ09CMWY1NmJLY0s3YzYydA?oc=5",
-      "pub_date": 1797546204.0,
-      "article_url": "https://www.cnn.com/2026/12/17/americas/canada-digital-disruption-checklist-ai-cyberattacks-latam-intl",
-      "image": "https://media.cnn.com/api/v1/images/stellar/prod/ap26350685691040.jpg?c=16x9&q=w_800,c_fill",
-      "description": "Canada is the latest country to urge its citizens to prepare for AI-enabled cyberattacks that could disrupt banking, communications, power, and other national infrastructure."
-    },
-    {
-      "headline": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-      "source": "BBC",
-      "source_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SNFhmRmpLZFVEZEZ4YWJCQk5TVFJiUmU1dDRNSnNFMDJQWTNvZzUtWTQ1cWtRS0NNZGw5cWktVEZfQWJWVjlCMHROSGVvalE2MDM4M21GZWhaZWM?oc=5",
-      "pub_date": 1797553968.0,
-      "article_url": "https://www.bbc.com/news/articles/cm879zv1v791o",
-      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-      "description": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
-    },
-    {
-      "headline": "Canada\u2019s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+      "headline": "Can AI Break the Locks Protecting Your Data?",
       "source": "Al Jazeera",
       "source_url": "https://www.aljazeera.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdTVUWllzdmFVenJWRktKZ0tWM25FOWEtRnlHekZabUpGUWg1TGNidFRhZzNLTEpYTy1XSDBvcDJWQkxpWlBGdzFKQmdKbjVacThjeU9aWGNwNU5EdGJrRTBiT3RGcVhEN2cxUnJ6X0FpekYxUVAyYm8zRHlyWXFzQTdBRWFsTHNKVHNvYUNpVy1tVDJhU2NIdmI2cnN0amk2dUR4bkdaTGVqb0p2NXVtY2dLcTJod9IBuwFBVV95cUxPNFIzVmxmcnpfTjZpR2xQaF9DekpFTWdJdVNxMnNSczdvdXdScDY4SWNORkI3Y1dWWkZHUzNYYVRxSjVxd3N4dnBESXA2SjRZTVNqY1RrWmEwS19WZ0NlcWc4d3VyY053SXdzSDZaYkFZSlBTeXRkbnk4TEt0NWdVWUxfLWVab3V1ZjlOUnc5cmVabF9ITFNZR0lQZ2tycFBmdjRTWGkwVUVhNV9JM2ZUWHJISmFOMk9ObkdR?oc=5",
-      "pub_date": 1797550235.0,
-      "article_url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2458fe-1797544190.jpg?resize=1920%2C1440",
-      "description": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'."
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSGpidjNXVXJtc1MtQjZRZFViZDFpbWVPQ1FFb1dlS2xFYzlFNlJwS0RzWThHOHRkd3ZpUXpzTWR0alhzbmJoTW5oR3cwMjRleTVNMTBEbUVUNWN4T090STFXbDFIdHJRd0thbGE5bEZZRmk2T1BrZTNUZVhBbjE1cUMyUEFnNHhuUTU2Y2dTdng0MVZ5MmZ5eFR1ONIBoAFBVV95cUxQblp1WDZOamFmRWFGeHhyNFI0QWNmQ2R0dHZwLTVjZ0NEbmo4anZYRGliQ3VDWXQybHJtUWR2dzc1V3hCNnYxSWd4NkRveW5vVUNPdDJhVnp2aFE1cHdVdENTbTRmSEk2b2xZS0JYNWtVZDBkNEJ5b2d1eGJ2clBBVl92TGs0LXhod2NYUVZuY0dxQlM2Nm01YU5xRnI3Vkdq?oc=5",
+      "pub_date": 1797573849.0,
+      "article_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/can-ai-break-the-locks-protecting-your-data",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-1797573265.png?resize=1920%2C1080&quality=80",
+      "description": "AI labs say they've found weaknesses in some of the cryptography that protects the internet."
     },
     {
-      "headline": "She Made $120 Million on OnlyFans. Will A.I. Take Her Job?",
+      "headline": "How managers can coach their teams as AI changes the job",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1zY0FOQVIyRGZscTg3UmNxWkJyZ2NnVEYzUnRHaDRUWGM0TlZ6bzhRUllVUlFtMFRIVDF4SldZMU4yc1pnNEYxVmpqVUUzbXFMQ1A3RGpMbFNjejkwUkRyMWl5SkNyVzVMMmVzc2lWQ0dfeW8weHZMeTNsMNIBgAFBVV95cUxQd1dubEFFYjlQd1ctSmVzY0tkcU9XUHhsbnRfVGxHWVRKSUZibHQ3cWxLcmRxSEQtVU9XZ0R0TFR6NkNwYzdFaHdDT1pKY0ROYTJvYm1IVTc0YmthdHBVWDhRM0NBM2hocjhDa3NuTkwzXzQ0UGlyRUQ2SE9PWHloTg?oc=5",
+      "pub_date": 1797570061.0,
+      "article_url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108285456-1774970532579-Senior_business_leader_mentoring_a_Gen_Z_colleague-2254921240-Getty.jpg?v=1774970568&w=1920&h=1080",
+      "description": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts."
+    },
+    {
+      "headline": "Sophie Rain Made $120 Million on OnlyFans. Will AI Take Her Job?",
       "source": "The New York Times",
       "source_url": "https://www.nytimes.com",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZE16XzEzekFYcmZMbmR6STh0NVBjdkUwVmxsdG9QWERMSGl2NWFWeHZEVFU5RF9OOTUzbjl1T2tiSGxTLXNpWDI5ck5jX0VFZjFJcXJMRXlXQ0tEVmFSeGxXNGhfWF9NN1k3TXV0ZG5Kbm9JY3Z6OU5ZdjhLQWNKYlpNUQ?oc=5",
@@ -106,5 +106,5 @@
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-18T00:54:39.142335+00:00"
+  "fetched_at": "2026-12-18T06:17:19.137072+00:00"
 }
