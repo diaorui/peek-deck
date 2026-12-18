@@ -3,14 +3,14 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-18T18:17:00.536054+00:00'
+updated: '2026-12-18T22:18:18.022779+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- news
 - cryptocurrency
 - social
+- news
 - videos
 ---
 
@@ -18,9 +18,9 @@ data_types:
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 18, 2026 18:16 UTC):** Bitcoin price is $43,875.00. Price change: -0.1% (24h), -3.7% (7d), -26.0% (30d), -43.5% (90d), -48.0% (1y). Market cap is $920.15B (rank #1). All-time high is $126,080.00 (-63.7% from current price). Crypto Fear & Greed Index is 10 (Extreme Fear). Top headline: "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets" (Reuters).
+**Summary (as of Dec 18, 2026 22:18 UTC):** Bitcoin price is $45,926.40. Price change: +2.5% (24h), -3.5% (7d), -25.8% (30d), -43.4% (90d), -47.9% (1y). Market cap is $923.45B (rank #1). All-time high is $126,080.00 (-63.6% from current price). Crypto Fear & Greed Index is 10 (Extreme Fear). Top headline: "Bitcoin likely to remain subdued next year after a painful 2026" (Reuters).
 
-**Last Updated:** December 18, 2026 at 18:17 UTC  
+**Last Updated:** December 18, 2026 at 22:18 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,33 +40,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $43,875.00
+### $45,926.40
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** -0.1%  
-**7d:** -3.7%  
-**30d:** -26.0%  
-**90d:** -43.5%  
-**1y:** -48.0%  
+**24h:** +2.5%  
+**7d:** -3.5%  
+**30d:** -25.8%  
+**90d:** -43.4%  
+**1y:** -47.9%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $920.15B
+**Market Cap:** $923.45B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--63.7%
+-63.6%
 
 **All-Time Low:** $67.81
-+67328.1%
++67570.0%
 
 ---
 
@@ -157,9 +157,9 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
-**[Crypto crash punishes Trump-backed firms over aggressive bitcoin bets](https://www.reuters.com/business/crypto-crash-punishes-trump-backed-firms-over-aggressive-bitcoin-bets-2026-12-17/)**
+**[Bitcoin likely to remain subdued next year after a painful 2026](https://www.reuters.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-2026-12-18/)**
 
-Reuters • 1d ago
+Reuters • 1h ago
 
 ---
 
@@ -171,63 +171,63 @@ The Hacker News • 1d ago
 
 ---
 
-**[Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy](https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy)**
+**[Watch Bitcoin Paper Losses Top $400 Billion After Painful Rout](https://www.bloomberg.com/news/videos/2026-12-18/bitcoin-paper-losses-top-400-billion-after-painful-rout-video)**
 
-The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders.
-
-Decrypt • 1h ago
+Bloomberg.com • 30m ago
 
 ---
 
-**[Calls of the day: Bitcoin, Kinetik Holdings and Viper Energy](https://www.cnbc.com/video/2026/12/18/calls-of-the-day-bitcoin-kinetik-holdings-and-viper-energy.html)**
+**[Jack Dorsey has one-word response on Bitcoin’s security](https://finance.yahoo.com/markets/crypto/articles/jack-dorsey-one-word-response-203826160.html)**
 
-The Investment Committee debate the latest Calls of the Day.
+Twitter co-founder Jack Dorsey backs a claim about Bitcoin’s security as major U.S. banks face increasingly sophisticated cyberattacks.
 
-CNBC • 23m ago
-
----
-
-**[Live updates: Bitcoin pulls off worst levels as stocks edge higher](https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains)**
-
-CoinDesk • 1h ago
+Yahoo Finance • 1h ago
 
 ---
 
-**[2 scammed of $18K in Westmoreland bitcoin scheme](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRTVsVDRYVm9LcHJvc1oxdjE0SkxjSGRuY2dDanBOc0l2cGYwQWtMZjVYU0I3OHhUblBQMzBQNlFyMFF4SEVidTFXdm9GMk9aSDZFLXE5NVRDRVBnbVNFOWRlLXR4T0pNRHRYN0VNU2xNRUxJWjlRNVhTZ213ckgxVThIMXN2akVBZGg3Uy1uMGctNFU3NWd4UlVkbFM?oc=5)**
+**[2 scammed of $18K in Westmoreland bitcoin scheme](https://triblive.com/local/valley-news-dispatch/2-scammed-of-18k-in-westmoreland-bitcoin-scheme/)**
 
-TribLIVE.com • 20h ago
+Two cases involving bitcoin scams are under investigation by Westmoreland County detectives. Two people were scammed out of almost $18,500 total, according to information released Thursday by the Westmoreland County District Attorney&rsquo;s Office. The cash will likely not be recovered, detectives said. A 75-year-old Ligonier woman reported being contacted Dec.
 
----
-
-**[Crypto stocks slide as bitcoin falls back below $45,000](https://finance.yahoo.com/markets/crypto/article/crypto-stocks-slide-as-bitcoin-falls-back-below-45000-145958420.html)**
-
-Shares of Michael Saylor's Strategy fell roughly 4% Friday in early trading.
-
-Yahoo Finance • 3h ago
+TribLIVE.com • 1d ago
 
 ---
 
-**[Bitcoin’s year in summary: More pain, less gain](https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain)**
+**[Live updates: Bitcoin pulls off worst levels as stocks move higher](https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains)**
 
-CoinDesk • 5h ago
-
----
-
-**[Bitcoin developer revises quantum defense, new plan dubbed Waystone](https://finance.yahoo.com/video/bitcoin-developer-revises-quantum-defense-180000472.html)**
-
-Scott Melker breaks down Waystone, a revised bitcoin (BTC-USD) security proposal aimed at addressing quantum computing threats following criticism of its earlier design.
-
-Melker explores the latest developments in bitcoin's push toward quantum resistance as Binance's reported January 31 deadline for quantum readiness approaches.
-
-"The Daily Wolf with Scott Melker" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.
-
-Yahoo Finance • 17m ago
+CoinDesk • 2h ago
 
 ---
 
-**[Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop](https://www.bloomberg.com/news/articles/2026-12-18/bitcoin-struggles-near-45-000-as-traders-brace-for-another-drop)**
+**[Crypto thefts soar past $9bn to new high, researchers say](https://www.bbc.com/news/articles/cr15ee24ll50o)**
 
-Bloomberg • 24m ago
+A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.
+
+BBC • 20h ago
+
+---
+
+**[Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000](https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html)**
+
+After a federal agency's early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000.
+
+CNBC • 2d ago
+
+---
+
+**[Breakfast News: Time to Freeze Satoshi’s Bitcoin?](https://www.fool.com/investing/breakfast-news/2026/12/18/breakfast-news/)**
+
+What you need to do now depends on where you keep your bitcoin, and more…
+
+The Motley Fool • 9h ago
+
+---
+
+**[Breaking bitcoin: Why the original cryptocurrency lost half its value in a year](https://www.cnn.com/2026/12/15/investing/bitcoin-price-falling-explained)**
+
+Bitcoin is having one of its notorious tantrums: The cryptocurrency has lost half its value this year, and it has shed more than $350 billion in total market value in the past month alone.
+
+CNN • 3d ago
 
 ---
 
@@ -273,7 +273,7 @@ As a cryptographer who has worked in and around Bitcoin for over a decade, I am 
 
 **[Caribbean leader alleges 'hysteria' over Bitcoin investor's libertarian enclave](https://news.ycombinator.com/item?id=50909706)**
 
-⬆️ 3 • 💬 0 • 2d ago • [ft.com](https://www.ft.com/content/d5b1dfb6-aea2-4bda-b8f3-ec628a3b488a)
+⬆️ 3 • 💬 0 • 3d ago • [ft.com](https://www.ft.com/content/d5b1dfb6-aea2-4bda-b8f3-ec628a3b488a)
 
 ---
 
@@ -315,7 +315,17 @@ Bitcoin is moving against extreme bearish positioning as Benjamin Cowen of Into 
 
 📺 The Wolf Of All Streets
 
-👁️ 20K • 👍 1K • 💬 96 • ⏱️ 55:16 • 3h ago
+👁️ 55K • 👍 2K • 💬 177 • ⏱️ 55:16 • 7h ago
+
+---
+
+**[We finally know why Bitcoin kept falling](https://www.youtube.com/watch?v=658zjdcPblM)**
+
+CleanSpark sold about 7442 Bitcoin since September 30 for roughly $372 million, averaging close to $49990 a coin, and put the ...
+
+📺 Yahoo Finance
+
+👁️ 16K • 👍 451 • 💬 52 • ⏱️ 14:54 • 4h ago
 
 ---
 
@@ -325,7 +335,7 @@ Northwest Registered Agent: Level Up Your Business's Online Presence Today at ..
 
 📺 The Iced Coffee Hour Clips
 
-👁️ 18K • 👍 267 • 💬 62 • ⏱️ 14:01 • 4h ago
+👁️ 48K • 👍 415 • 💬 132 • ⏱️ 14:01 • 8h ago
 
 ---
 
@@ -335,7 +345,17 @@ AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/
 
 📺 CryptosRUs
 
-👁️ 13K • 👍 672 • 💬 165 • ⏱️ 49:36 • 2h ago
+👁️ 27K • 👍 907 • 💬 100 • ⏱️ 49:36 • 6h ago
+
+---
+
+**[Bitcoin About To Rip? Volume Signals &quot;Major Low&quot;...New Solana Buy](https://www.youtube.com/watch?v=3m5b5cJqUeI)**
+
+Bitcoin is bouncing off the $40000 to $41000 zone on volume Gareth Soloway calls capitulation, the heaviest since the 2022 bear ...
+
+📺 Gareth Soloway
+
+👁️ 40K • 👍 2K • 💬 111 • ⏱️ 16:10 • 4h ago
 
 ---
 
@@ -345,67 +365,47 @@ Bitcoin's brutal bear market has pushed Michael Saylor's Strategy (MSTR) into a 
 
 📺 Simply Bitcoin
 
-👁️ 57K • 👍 2K • 💬 237 • ⏱️ 17:54 • 20h ago
+👁️ 63K • 👍 2K • 💬 249 • ⏱️ 17:54 • 1d ago
 
 ---
 
-**[Uh Oh, Jim Cramer just said this about crypto](https://www.youtube.com/watch?v=4L9IKPKEVEE)**
+**[Anthony Scaramucci Says Both Extremes Are on the Table for Bitcoin Price in 2027](https://www.youtube.com/watch?v=zsgqpKfxKww)**
 
-Unlock Cashback On Trading Fees (first 100 sign ups): ...
+Where does Bitcoin go by December 2027? Anthony Scaramucci joins Natalie Brunell to share his blunt outlook, explaining why ...
 
-📺 Altcoin Daily
+📺 Natalie Brunell
 
-👁️ 51K • 👍 1K • 💬 107 • ⏱️ 10:59 • 17h ago
-
----
-
-**[$74.3 Billion in Bitcoin Hits Exchanges as Panic Spreads](https://www.youtube.com/watch?v=MK9Wy31a1Bo)**
-
-AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/ Play FPS Frontline ...
-
-📺 CryptosRus Extra
-
-👁️ 6K • 👍 73 • 💬 12 • ⏱️ 8:20 • 17h ago
+👁️ 3K • 👍 29 • 💬 36 • ⏱️ 0:39 • 8h ago
 
 ---
 
-**[Give Me 19 Minutes and You&#39;ll See Why Bitcoin RIPS To $435K in 2027](https://www.youtube.com/watch?v=OTy3g219tvg)**
+**[Even Bitcoin Believers Are Losing Faith](https://www.youtube.com/watch?v=nJi4D35lAtM)**
 
-Could Bitcoin rally 10x in 2027? Rustin counts down ten catalysts that could set the stage for a $435K Bitcoin, from financial ...
+NEAR | PRIVATE MONEY SUMMIT https://bankless.cc/private-money --- Bitcoin is showing signs of a bottom, even as its biggest ...
 
-📺 Simply Bitcoin
+📺 Bankless
 
-👁️ 44K • 👍 2K • 💬 166 • ⏱️ 18:56 • 1d ago
-
----
-
-**[Bitcoin Crashed. Here&#39;s What I&#39;m Doing Before 2027](https://www.youtube.com/watch?v=OGnC0E9Bluk)**
-
-Make your last-minute tax moves now, and start planning 2027 in January with me LIVE to keep more of your money in your ...
-
-📺 Mark Moss
-
-👁️ 63K • 👍 1K • 💬 100 • ⏱️ 25:25 • 21h ago
+👁️ 7K • 👍 143 • 💬 31 • ⏱️ 1:11:24 • 10h ago
 
 ---
 
-**[Strategy INSIDER Just CONFIRMED What Comes Next For Bitcoin | EP 1657](https://www.youtube.com/watch?v=ds4sCcp8zZc)**
+**[Bitcoin: The Nature of Capitulations](https://www.youtube.com/watch?v=-3PlpRFHHnY)**
 
-Bitcoin may have found a bottom yesterday, at the same time that Strategy's Insider went on national TV to explain that there is no ...
+Research, Direct Access & Speaking Engagements Explore my free research reports, schedule a one-on-one discussion, ...
 
-📺 Simply Bitcoin
+📺 Benjamin Cowen
 
-👁️ 15K • 👍 316 • 💬 32 • ⏱️ 1:21:09 • 23h ago
+👁️ 212K • 👍 7K • 💬 235 • ⏱️ 14:35 • 1d ago
 
 ---
 
-**[Benjamin Cowen: Bitcoin’s Road to New All-Time Highs](https://www.youtube.com/watch?v=OLXOQCVrMVE)**
+**[My $1 Million Bitcoin Target (And Why I&#39;m Revisiting It)](https://www.youtube.com/watch?v=orGkcnRZbQY)**
 
-The last time Benjamin Cowen joined me, Bitcoin had just pushed to $87K and everyone was turning bullish. Now he's back to ...
+Book a call with us so we can help you break into finance (investment banking, hedge funds, venture capital, private equity jobs ...
 
-📺 Crux of Crypto
+📺 Chris Haroun
 
-👁️ 12K • 👍 325 • 💬 60 • ⏱️ 25:29 • 23h ago
+👁️ 552 • 👍 11 • 💬 1 • ⏱️ 0:54 • 2h ago
 
 ---
 
