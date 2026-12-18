@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-18T00:54:41.265817+00:00'
+updated: '2026-12-18T06:17:23.660478+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
+- videos
 - news
 - social
-- videos
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 18, 2026 00:54 UTC):** Top headline: "Beyond the hype: The race to bring robots into everyday life in Asia" (CNBC).
+**Summary (as of Dec 18, 2026 06:17 UTC):** Top headline: "Beyond the hype: The race to bring robots into everyday life in Asia" (CNBC).
 
-**Last Updated:** December 18, 2026 at 00:54 UTC  
+**Last Updated:** December 18, 2026 at 06:17 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -116,15 +116,15 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 Singapore’s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China’s robotics industry faces a shakeout.
 
-CNBC • 22h ago
+CNBC • 1d ago
 
 ---
 
-**[Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics](https://fortune.com/2026/12/16/physical-intelligence-unveils-a-new-robot-brain-as-openais-skydive-fuels-talk-of-a-chatgpt-moment-for-robotics/)**
+**['This thing is not going to Mars': Inside the chaos at a billion-dollar robotics startup](https://www.businessinsider.com/foundation-humanoid-robot-startup-eric-trump-2026-12)**
 
-The new Physical Intelligence model combines language, reasoning, and motor skills
+Twelve former Foundation workers detail financial crunches, exhausting shifts, and product delays at the high-flying robotics venture advised by Eric Trump.
 
-Fortune • 1d ago
+Business Insider • 6h ago
 
 ---
 
@@ -136,19 +136,9 @@ Yahoo Finance • 1d ago
 
 ---
 
-**[Humanoid Robots Could Go Mainstream in 2027: 2 Robotics ETFs to Watch as Factory Automation Takes Off](https://finance.yahoo.com/technology/ai/articles/humanoid-robots-could-mainstream-2027-163006879.html)**
+**[Ping-Pong Robot Is a Breakthrough for Humanoids](https://news.google.com/rss/articles/CBMiX0FVX3lxTE82MnBOMXFnOVhac2VrUUxxSTd6SFpucW15N2xtNlo5ZVJMZmd3b2FoMmZZQk1lSHJwcXJrYWhNWU81eFBlbXBodWowY2lHN216aENET1JYdmREUzdzRTJr?oc=5)**
 
-Quick Read Humanoid robots could go from dozens of units to hundreds or thousands in 2027, and some major players could reach tens of thousands, according to RoboStrategy founder Andrew Kang. Factories and warehouses are likely to adopt them first,...
-
-Yahoo Finance • 1d ago
-
----
-
-**['This thing is not going to Mars': Inside the chaos at a billion-dollar robotics startup](https://www.businessinsider.com/foundation-humanoid-robot-startup-eric-trump-2026-12)**
-
-Twelve former Foundation workers detail financial crunches, exhausting shifts, and product delays at the high-flying robotics venture advised by Eric Trump.
-
-Business Insider • 1h ago
+IEEE Spectrum • 1d ago
 
 ---
 
@@ -160,27 +150,37 @@ NBC News • 1d ago
 
 ---
 
+**[Robotics giant Kuka eyes major expansion, 700 jobs in Sterling Heights](https://www.crainsdetroit.com/manufacturing-logistics/an-kuka-big-expansion-20261217/)**
+
+Robotics giant Kuka is planning a $110 million investment and 700 new jobs near Detroit.
+
+Crain's Detroit Business • 11h ago
+
+---
+
 **[Arm Race: Inside the Labs Trying to Build Intelligent Robots](https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html)**
 
-The New York Times • 2h ago
-
----
-
-**[The best of times, the worst of times: robotics investing in 2026](https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/)**
-
-The Robot Report • 1d ago
-
----
-
-**[York Space bets on military robots to boost satellite demand](https://spacenews.com/york-space-bets-on-military-robots-to-boost-satellite-demand/)**
-
-SpaceNews • 13h ago
+The New York Times • 7h ago
 
 ---
 
 **[AI’s next frontier is the factory floor](https://www.ft.com/content/f52c7fca-9a64-40e5-a237-71c60d5e36ba?syn-25a6b1a6=1)**
 
-Financial Times • 7h ago
+Financial Times • 13h ago
+
+---
+
+**[Agility Robotics expects $183M in expenses in 2026, with "negligible" revenue](https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/)**
+
+The Robot Report • 1d ago
+
+---
+
+**[Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics](https://fortune.com/2026/12/16/physical-intelligence-unveils-a-new-robot-brain-as-openais-skydive-fuels-talk-of-a-chatgpt-moment-for-robotics/)**
+
+The new Physical Intelligence model combines language, reasoning, and motor skills
+
+Fortune • 1d ago
 
 ---
 
@@ -188,87 +188,33 @@ Financial Times • 7h ago
 
 ## YouTube Videos: "robotics"
 
-**[You Won&#39;t Believe What This Robot Can Do… 🤯#robot #shorts](https://www.youtube.com/watch?v=Vu8jKEr-7d4)**
+**[Man vs robot…](https://www.youtube.com/watch?v=HmUdZZayka0)**
 
-iShowSpeed thought this humanoid robot was just copying his moves… until things got REAL! From perfectly mimicking his ...
+My COMPLETE KICKER program: https://nathearn.com/products/digital-product HFC NEXT EVENT IN MELBOURNE: ...
 
-📺 VisionX Lab
+📺 Nat Hearn
 
-👁️ 31K • 👍 1K • 💬 53 • ⏱️ 1:19 • 2d ago
-
----
-
-**[Amazon’s Plan To Bring Robots To Our Homes](https://www.youtube.com/watch?v=djCVju_IQfg)**
-
-Amazon and its founder Jeff Bezos have long had a keen interest in robotics. Bezos, a sci-fi enthusiast, set his sights on ...
-
-📺 CNBC
-
-👁️ 311K • 👍 2K • 💬 567 • ⏱️ 3:58 • 4d ago
+👁️ 13.0M • 👍 98K • 💬 635 • ⏱️ 0:16 • 5d ago
 
 ---
 
-**[Record-Breaking Robots: the Year in Humanoids](https://www.youtube.com/watch?v=rmq92Y_-9PE)**
+**[Human vs Humanoid Robot Boxing Match! 🤖🥊](https://www.youtube.com/watch?v=BTxUe6wm7Ps)**
 
-We review some of the top humanoid robot stories of 2026 to talk about where this technology has been and where it's likely to go.
+Human vs Humanoid Robot Boxing Match! Credit:- hfcmain (ig) #shorts #robotics #ai #boxing #humanoidrobot #tech.
 
-📺 CNET
+📺 Neural Stack
 
-👁️ 29K • 👍 279 • 💬 18 • ⏱️ 3:57 • 4d ago
-
----
-
-**[The Robot Dinosaur Escaped the Box 🦖 #robot #robotics #dinosaur #toys #ruko #unboxing #shorts](https://www.youtube.com/watch?v=6FlyLnqw7iE)**
-
-📺 Smarttoy Ruko
-
-👁️ 602K • 👍 3K • 💬 1 • ⏱️ 0:24 • 14h ago
+👁️ 172K • 💬 57 • ⏱️ 0:13 • 3d ago
 
 ---
 
-**[CHINA SHOCKS AMERICA: WORLDS FIRST HUMAN ROBOTS! 🇨🇳](https://www.youtube.com/watch?v=TnHO8o8CbL8)**
+**[IShowSpeed vs China&#39;s Crazy Robots 🤖 #Shorts](https://www.youtube.com/watch?v=owb98TpvPLI)**
 
-sayginyalcin.de Thank you Engine AI for showing us your impressive robots! --- Disclaimer: The information provided in ...
+IShowSpeed vs China's Crazy Robots #Shorts IShowSpeed takes on China's futuristic robots, and the results are unbelievable!
 
-📺 Saygin Yalcin
+📺 World Inside Out 
 
-👁️ 98K • 👍 888 • 💬 58 • ⏱️ 14:22 • 3d ago
-
----
-
-**[Robots Rise Up Against Their Oppressors #shorts #edit #video #MovieClips #DramaRecap #robot](https://www.youtube.com/watch?v=-twi22Yg9r4)**
-
-📺 Vorythix Mode
-
-👁️ 673K • 👍 14K • 💬 184 • ⏱️ 0:49 • 5d ago
-
----
-
-**[BREAKING: ShareChat&#39;s Founders Built Taara - The Humanoid Robot the Indian Army Just Showcased](https://www.youtube.com/watch?v=InMXhR8ChWE)**
-
-Also read: ...
-
-📺 AIM Network
-
-👁️ 27K • 👍 338 • 💬 186 • ⏱️ 5:40 • 1d ago
-
----
-
-**[This 10ft AI Robot Just Convinced Everyone It&#39;s Too Late](https://www.youtube.com/watch?v=t79mFckpJSQ)**
-
-Bianca Censori recently unveiled a 10ft AI robot in New York as part of her BIO POP 02 exhibit titled Bianca Is My Baby Doll (The ...
-
-📺 The Truth IS
-
-👁️ 223K • 👍 5K • 💬 1K • ⏱️ 11:38 • 1d ago
-
----
-
-**[6&#39;9&quot; Feet Humanoid Robot 🤖🤯 #robot #humanoidrobot #project #innovation #shorts #tech](https://www.youtube.com/watch?v=hb9uJyyJWNQ)**
-
-📺 Prasadtechshorts
-
-👁️ 220K • 👍 7K • 💬 140 • ⏱️ 1:21 • 6d ago
+👁️ 399K • 👍 6K • 💬 40 • ⏱️ 0:36 • 5d ago
 
 ---
 
@@ -279,6 +225,62 @@ The world's first transformable flying humanoid robot has been unveiled at the 2
 📺 TRT World
 
 👁️ 53K • 👍 1K • 💬 135 • ⏱️ 0:45 • 5d ago
+
+---
+
+**[Robots Rise Up Against Their Oppressors #shorts #edit #video #MovieClips #DramaRecap #robot](https://www.youtube.com/watch?v=-twi22Yg9r4)**
+
+📺 Vorythix Mode
+
+👁️ 703K • 👍 14K • 💬 186 • ⏱️ 0:49 • 5d ago
+
+---
+
+**[IShowSpeed Tried to DESTROY a Chinese Robot... And Gave Up! 🤖💀#ishowspeed](https://www.youtube.com/watch?v=L3RPR6ogy2A)**
+
+IShowSpeed tried to knock out a real-life humanoid robot with full-force flying kicks during his Shenzhen, China livestream—and ...
+
+📺 SOY 
+
+👁️ 10K • 💬 1 • ⏱️ 0:39 • 16h ago
+
+---
+
+**[The Robot Revolution Has Already Started !](https://www.youtube.com/watch?v=WzR-RpOAkT8)**
+
+What happens when robots stop looking like machines… and start becoming more like humans? Artificial Intelligence was just the ...
+
+📺 Imtinan Ahmad Reloaded
+
+👁️ 466K • 👍 8K • 💬 448 • ⏱️ 16:06 • 3d ago
+
+---
+
+**[Over 50 robots to clean, patrol, help with assisted mobility in Punggol Digital District in 2027](https://www.youtube.com/watch?v=lycqA-j34v0)**
+
+JTC, IMDA, the National Robotics Programme and Singapore Institute of Technology are the collaborators spearheading Robot ...
+
+📺 The Straits Times
+
+👁️ 7K • 👍 98 • 💬 7 • ⏱️ 1:51 • 6d ago
+
+---
+
+**[GOLDEN CLEAVER vs TOXIC LAUNCHER #robocombatcenter #arena #robot #battle #viral](https://www.youtube.com/watch?v=ventlJNdkE4)**
+
+📺 War Bots Stage
+
+👁️ 79K • 👍 286 • 💬 1 • ⏱️ 0:11 • 4d ago
+
+---
+
+**[Meet Beni, my new camera filming robot!🤖](https://www.youtube.com/watch?v=-JRHoNJtIHY)**
+
+Meet Beni This lil guy is a game-changer when it comes to filming my running content. Usually I need a second person, but not ...
+
+📺 Ben Is Running
+
+👁️ 79K • 👍 1K • 💬 54 • ⏱️ 1:00 • 2d ago
 
 ---
 

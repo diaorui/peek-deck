@@ -3,24 +3,24 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-18T00:54:41.252785+00:00'
+updated: '2026-12-18T06:17:23.643724+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
 data_types:
+- repositories
+- videos
 - news
 - social
-- videos
-- repositories
 ---
 
 # Artificial Intelligence Dashboard
 
 AI news, discussions, and developments
 
-**Summary (as of Dec 18, 2026 00:54 UTC):** Top headline: "Student reassembles shredded Epstein documents with AI: what do they show?" (Yahoo).
+**Summary (as of Dec 18, 2026 06:17 UTC):** Top headline: "Exclusive | Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors" (WSJ).
 
-**Last Updated:** December 18, 2026 at 00:54 UTC  
+**Last Updated:** December 18, 2026 at 06:17 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -123,11 +123,23 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 ## Google News: "ai"
 
-**[Student reassembles shredded Epstein documents with AI: what do they show?](https://www.yahoo.com/news/politics/articles/student-reassembles-shredded-epstein-documents-073048422.html)**
+**[Exclusive | Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFZXb0UzM28teTBIUzRQUllPVF9QOElEbXhNck5WWkhkcU5Va0oyaXdYTW0teGxKbXQzVmFyeHRnckh6MUxPSkZaVmV0Y3N0d0NKWHBjVW5DdlJmSy1va0RPTXh2SEdLNUVpMXZPV09PS2l5VlZJWUJlQ3R6RFZoMXV3N1MzR01fNnVIc3ZRRUV3Z2c3dWJENlVObmpRdDIwbVJJWEJXWUhUSTMwdkh6Tl9hcFA?oc=5)**
 
-The FBI discovered shredded documents on Jeffrey Epstein's private island two days after his death.
+WSJ • 6h ago
 
-Yahoo • 17h ago
+---
+
+**[Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids](https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html)**
+
+Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?
+
+CNBC • 18h ago
+
+---
+
+**[Singapore Banks Suffer $44 Billion Rout as AI Lending Fears Grow](https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow)**
+
+Bloomberg.com • 55m ago
 
 ---
 
@@ -135,63 +147,49 @@ Yahoo • 17h ago
 
 The latest ChatGPT model was able to transform some 109 pages of shredded Epstein files into 182 reconstructed panels.
 
-CBS News • 2h ago
+CBS News • 8h ago
 
 ---
 
-**[Hundreds of Shredded Epstein Documents Reassembled Using AI](https://futurism.com/artificial-intelligence/hundreds-shredded-epstein-documents-reassembled-ai)**
+**[Six takeaways from Howard Lutnick’s Senate hearing on Nvidia AI chips](https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-hearing-nvidia)**
 
-Stanford student Thijs Simonian used OpenAI's Astra AI agent to reconstruct shredded Epstein files found on his island in 2019.
+Senators took commerce secretary to task over China’s access to Nvidia chips and Trump’s investment in company
 
-Futurism • 6h ago
-
----
-
-**[If AI takes all the jobs, what will people do all day?](https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day)**
-
-The Economist • 13h ago
+The Guardian • 6h ago
 
 ---
 
-**[Exclusive | Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors](https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930)**
+**[Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing](https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57)**
 
-WSJ • 38m ago
-
----
-
-**[How Hackers Are Stealing Your Deepest Secrets](https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html)**
-
-The New York Times • 1d ago
+AP News • 9h ago
 
 ---
 
-**[Canada issues emergency checklist as it warns of AI-enabled cyberattacks](https://www.cnn.com/2026/12/17/americas/canada-digital-disruption-checklist-ai-cyberattacks-latam-intl)**
+**[EXCLUSIVE Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say](https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/)**
 
-Canada is the latest country to urge its citizens to prepare for AI-enabled cyberattacks that could disrupt banking, communications, power, and other national infrastructure.
-
-CNN • 2h ago
+Reuters • 23m ago
 
 ---
 
-**['Chaos phase of cyber security is here' - how one AI tool is supercharging hacking](https://www.bbc.com/news/articles/cm879zv1v791o)**
+**[Can AI Break the Locks Protecting Your Data?](https://www.aljazeera.com/video/newsfeed/2026/12/18/can-ai-break-the-locks-protecting-your-data)**
 
-There has been an explosion in hacking in the last two months, hitting services and big brands alike.
+AI labs say they've found weaknesses in some of the cryptography that protects the internet.
 
-BBC • 21m ago
-
----
-
-**[Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks](https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks)**
-
-In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.
-
-Al Jazeera • 1h ago
+Al Jazeera • 13m ago
 
 ---
 
-**[She Made $120 Million on OnlyFans. Will A.I. Take Her Job?](https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html)**
+**[How managers can coach their teams as AI changes the job](https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html)**
 
-The New York Times • 14h ago
+Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.
+
+CNBC • 1h ago
+
+---
+
+**[Sophie Rain Made $120 Million on OnlyFans. Will AI Take Her Job?](https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html)**
+
+The New York Times • 20h ago
 
 ---
 
@@ -199,17 +197,17 @@ The New York Times • 14h ago
 
 ## HackerNews: "ai"
 
-**[Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://news.ycombinator.com/item?id=50921426)**
-
-⬆️ 617 • 💬 260 • 1d ago • [reuters.com](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)
-
----
-
 **[AI undermines decades of research on effective problem solving](https://news.ycombinator.com/item?id=50921804)**
 
 Problem-solving research from biology, art, & industrial design contradicts our current AI trajectory
 
-⬆️ 610 • 💬 260 • 1d ago • [fast.ai](https://www.fast.ai/posts/2026-12-09-problem-finding/)
+⬆️ 620 • 💬 262 • 1d ago • [fast.ai](https://www.fast.ai/posts/2026-12-09-problem-finding/)
+
+---
+
+**[Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://news.ycombinator.com/item?id=50921426)**
+
+⬆️ 620 • 💬 261 • 1d ago • [reuters.com](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)
 
 ---
 
@@ -217,19 +215,19 @@ Problem-solving research from biology, art, & industrial design contradicts our 
 
 Frontier AI catches 90% of limb fractures on X-ray, yet on 70 full Chest and Abdominal CTs even the strongest model wrote only 13 reports without a major clinical error.
 
-⬆️ 576 • 💬 347 • 1d ago • [radaibench.org](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)
+⬆️ 576 • 💬 348 • 1d ago • [radaibench.org](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)
 
 ---
 
 **[Allstate has been attacked almost continuously by AI tools](https://news.ycombinator.com/item?id=50921788)**
 
-⬆️ 548 • 💬 403 • 1d ago • [Allstate](https://www.allstate.com/serviceupdate)
+⬆️ 550 • 💬 406 • 1d ago • [Allstate](https://www.allstate.com/serviceupdate)
 
 ---
 
 **[AI attack tools are making margin calls on tech debt](https://news.ycombinator.com/item?id=50914441)**
 
-⬆️ 518 • 💬 296 • 1d ago • [krebsonsecurity.com](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
+⬆️ 518 • 💬 296 • 2d ago • [krebsonsecurity.com](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
 
 ---
 
@@ -237,7 +235,7 @@ Frontier AI catches 90% of limb fractures on X-ray, yet on 70 full Chest and Abd
 
 A playground for life's big questions, with history's wisest minds. Ask anything, free.
 
-⬆️ 475 • 💬 141 • 1d ago • [The Wisdom Table](https://wisdomtable.ai/)
+⬆️ 487 • 💬 146 • 1d ago • [The Wisdom Table](https://wisdomtable.ai/)
 
 ---
 
@@ -245,7 +243,7 @@ A playground for life's big questions, with history's wisest minds. Ask anything
 
 Four years after ChatGPT arrived as a free research preview, OpenAI has introduced a computer assistant that could consume $18 to $20 in purchased credits
 
-⬆️ 403 • 💬 456 • 2d ago • [ThePricer.org](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/)
+⬆️ 404 • 💬 457 • 2d ago • [ThePricer.org](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/)
 
 ---
 
@@ -253,21 +251,21 @@ Four years after ChatGPT arrived as a free research preview, OpenAI has introduc
 
 Superheat, the company behind the H1C water heater that mines Bitcoin, has unveiled a prototype of its latest creation, the Superheat I2C, which comes with the tagline...
 
-⬆️ 219 • 💬 226 • 1d ago • [TechSpot](https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html)
+⬆️ 219 • 💬 227 • 1d ago • [TechSpot](https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html)
 
 ---
 
 **[Ask HN: Why is there such glee for AI subsuming humanity?](https://news.ycombinator.com/item?id=50922488)**
 
-⬆️ 166 • 💬 271 • 1d ago
+⬆️ 168 • 💬 278 • 1d ago
 
 ---
 
-**[Brazil's Nubank will provide an MCP server for AI agents](https://news.ycombinator.com/item?id=50899739)**
+**[AI companies said the quiet part out loud](https://news.ycombinator.com/item?id=50943084)**
 
-Conecte sua IA ao Nubank para pagar e organizar suas finanças, com a segurança e autonomia de sempre.
+Why AI leaders keep promising an AI supergod, and what their talk of merging into one company reveals about their business model.
 
-⬆️ 133 • 💬 64 • 2d ago • [nu-mcp.nubank.com.br](https://nu-mcp.nubank.com.br/?lang=en)
+⬆️ 131 • 💬 178 • 8h ago • [coryalthoff.com](https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud)
 
 ---
 
@@ -275,99 +273,103 @@ Conecte sua IA ao Nubank para pagar e organizar suas finanças, com a segurança
 
 ## YouTube Videos: "ai"
 
-**[🔥 Dreamina’s NEW MCP &amp; CLI Changes AI Video Creation FOREVER! (Seedance, HappyWan &amp; PixVerse)](https://www.youtube.com/watch?v=Do_l7J4eH3U)**
+**[No one sees how bad this is about to get](https://www.youtube.com/watch?v=IH68Qi0nZb8)**
 
-Try Dreamina & Claim Your Exclusive Benefits: https://dreamina.capcut.com/sv2/ZSGNXDD3w/ EXCLUSIVE DREAMINA ...
+Why we're spending 2027 digging into AI OpenAI just released an off-the-shelf model that can do in a few seconds what it used to ...
 
-📺 𝘉𝘭𝘰𝘤𝘬𝘝𝘦𝘳𝘴𝘦 𝘈𝘐
+📺 Max Fisher
 
-👁️ 31K • 👍 1K • 💬 112 • ⏱️ 8:12 • 2d ago
-
----
-
-**[Ranking ways to use AI (it’s not what you think)](https://www.youtube.com/watch?v=rpCBlWi_ykY)**
-
-📺 Rahul Hinduja
-
-👁️ 40K • 👍 2K • 💬 117 • ⏱️ 2:45 • 1d ago
+👁️ 547K • 👍 17K • 💬 2K • ⏱️ 8:10 • 9h ago
 
 ---
 
-**[An AI game just blew up on Steam..](https://www.youtube.com/watch?v=tKg6ab54hhI)**
+**[Big New Announcement with Dario Amodei (EXCLUSIVE)](https://www.youtube.com/watch?v=GZ5yON9Bhpk)**
 
-Asmongold's Twitch: https://www.twitch.tv/zackrawrr ▻ Asmongold's X: https://x.com/asmongold ▻ Asmongold's Kick: ...
+The HUGE* Conversation with Anthropic CEO Dario Amodei Subscribe for more conversations with the biggest leaders in science ...
 
-📺 Asmongold TV  
+📺 Cleo Abram
 
-👁️ 1.1M • 👍 40K • 💬 3K • ⏱️ 13:01 • 6h ago
-
----
-
-**[Are AI Chatbots Gr00ming Your Kids??](https://www.youtube.com/watch?v=KzXfU4C1eoQ)**
-
-Are parents really giving their kids unmonitored access to AI chatbots like this? How much do you think this will impact the next ...
-
-📺 Isabel Brown
-
-👁️ 375K • 👍 21K • 💬 1K • ⏱️ 2:12 • 1d ago
+👁️ 474K • 👍 10K • 💬 1K • ⏱️ 59:57 • 13h ago
 
 ---
 
-**[xQc&#39;s AI Horror Game is Getting SCARY](https://www.youtube.com/watch?v=B9m5DKtjirI)**
+**[AI Panic Is a Cover-Up for Something Much Worse](https://www.youtube.com/watch?v=2sFXxsxYx3M)**
 
-Subscribe to my other Youtube channels for even more content! xQc Reacts: https://bit.ly/3FJk2Il xQc Gaming: ...
+In this episode of 51/49, James exposes the real reason tech billionaires want you terrified of AI — breaking down how Anthropic ...
 
-📺 xQc
+📺 51-49 with James Li
 
-👁️ 116K • 👍 1K • 💬 179 • ⏱️ 1:25:17 • 18h ago
-
----
-
-**[AI Consciousness Expert: The Terrifying Problem We Can&#39;t Solve - And an Uncertain Future](https://www.youtube.com/watch?v=6J0Lea1RgyM)**
-
-Dr. Robert Lawrence Kuhn is a renowned public intellectual, author, neuroscientist, and creator and host of Closer to Truth, the ...
-
-📺 The Roman Forum with Roman Yampolskiy
-
-👁️ 64K • 👍 844 • 💬 204 • ⏱️ 1:49:54 • 1d ago
+👁️ 117K • 👍 7K • 💬 1K • ⏱️ 10:04 • 1d ago
 
 ---
 
-**[Zuckerberg Just Released a FREE AI Agent (10 Features You Need to See)](https://www.youtube.com/watch?v=jyEgUPzSzA0)**
+**[This 10ft AI Robot Just Convinced Everyone It&#39;s Too Late](https://www.youtube.com/watch?v=t79mFckpJSQ)**
 
-I handed Meta's new AI agent, Muse, my real life: a trip, my money, a game, a short film, my Instagram and a real phone call to a ...
+Bianca Censori recently unveiled a 10ft AI robot in New York as part of her BIO POP 02 exhibit titled Bianca Is My Baby Doll (The ...
 
-📺 Vaibhav Sisinty
+📺 The Truth IS
 
-👁️ 89K • 👍 1K • 💬 86 • ⏱️ 16:36 • 1d ago
-
----
-
-**[How To Make INSANE AI Animation with Claude + Muse Video 2](https://www.youtube.com/watch?v=STYagLc6Hh8)**
-
-How To Make INSANE AI Animation with Claude + Meta Muse Video 2. Try Claude x Higgsfield (69% OFF): ...
-
-📺 Zinho Automates
-
-👁️ 9K • 💬 1 • ⏱️ 13:46 • 7h ago
+👁️ 234K • 👍 5K • 💬 1K • ⏱️ 11:38 • 1d ago
 
 ---
 
-**[Strictly Come Dancing Interrupted By AI Apocalypse](https://www.youtube.com/watch?v=zpeiaCG-ejY)**
+**[Google&#39;s New AI Is Too Dangerous To Release](https://www.youtube.com/watch?v=N5IF_eai8fA)**
 
-Support our work: http://novara.media/support Buy Novara Media merch: https://shop.novaramedia.com/
+Subscribe To My Newsletter - https://theaigrid.com Listen on Spotify: https://creators.spotify.com/pod/profile/TheAIGRID/ ...
 
-📺 Novara Media
+📺 TheAIGRID
 
-👁️ 69K • 👍 869 • 💬 364 • ⏱️ 17:42 • 1d ago
+👁️ 51K • 👍 540 • 💬 77 • ⏱️ 33:59 • 15h ago
 
 ---
 
-**[every ai company right now](https://www.youtube.com/watch?v=T3Nglyf36TI)**
+**[AI Expert WARNS: AI Won&#39;t Just Replace Humans; It&#39;s Actually Much Worse](https://www.youtube.com/watch?v=5O--zMOUKx4)**
 
-📺 Thechrisbarnett
+The latest AI warnings, leaks and insider fights, in one free email every weekday: https://meerkatexplains.com/subscribe Dr.
 
-👁️ 451K • 👍 32K • 💬 771 • ⏱️ 2:57 • 2d ago
+📺 Neural Nutshell
+
+👁️ 232K • 👍 2K • 💬 608 • ⏱️ 24:30 • 2d ago
+
+---
+
+**[Destiny LOSES IT Watching This AI Interview](https://www.youtube.com/watch?v=bVVBnPwIDiM)**
+
+Original video:https://www.youtube.com/watch?v=owfR2IAV-dk Support Destiny: ▻ Destiny's Official Site: ...
+
+📺 Tiny Rewind
+
+👁️ 46K • 👍 408 • 💬 137 • ⏱️ 48:18 • 2d ago
+
+---
+
+**[A New AI (Muse) Has Been Added to WhatsApp – Turn It Off!](https://www.youtube.com/watch?v=qsjBc63Qr2k)**
+
+WhatsApp has added a new AI called Muse. But what information can it access, and what does this mean for your privacy? In this ...
+
+📺 Useful Things
+
+👁️ 196K • 👍 1K • 💬 90 • ⏱️ 3:16 • 2d ago
+
+---
+
+**[REPORT: AI WORKERS BUYING GUNS AND STOCKPILING FOOD, FEARS OF 2027 ‘BLACK SKY’ EVENT w/ Jason Hanson](https://www.youtube.com/watch?v=AQ5sqypJnTU)**
+
+Join this channel to get access to perks: https://www.youtube.com/channel/UCTWBp-39z6tvz4-LQB-Z_åçQA/join ...
+
+📺 Mario Nawfal
+
+👁️ 88K • 👍 2K • 💬 544 • ⏱️ 22:08 • 1d ago
+
+---
+
+**[US scrambles to investigate AI-powered cyberattacks](https://www.youtube.com/watch?v=4ZZneVS66LI)**
+
+Chinese-speaking hackers used an AI tool to compromise more than 80 different US government websites in a matter of hours this ...
+
+📺 CNN
+
+👁️ 474K • 👍 2K • 💬 731 • ⏱️ 14:39 • 2d ago
 
 ---
 
@@ -381,7 +383,7 @@ Support our work: http://novara.media/support Buy Novara Media merch: https://sh
 
 `image-text-to-text` `763.2B`
 
-⬇️ 66,827 • ❤️ 3,594 • 3d ago
+⬇️ 66,827 • ❤️ 3,664 • 3d ago
 
 ---
 
@@ -391,7 +393,15 @@ Support our work: http://novara.media/support Buy Novara Media merch: https://sh
 
 `image-text-to-text` `56.8B`
 
-⬇️ 378,565 • ❤️ 10,428 • 9d ago
+⬇️ 378,565 • ❤️ 10,485 • 9d ago
+
+---
+
+**[NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)**
+
+*Mistral*
+
+⬇️ 0 • ❤️ 983 • 8h ago
 
 ---
 
@@ -401,25 +411,7 @@ Support our work: http://novara.media/support Buy Novara Media merch: https://sh
 
 `text-to-audio`
 
-⬇️ 9,008 • ❤️ 1,087 • 5d ago
-
----
-
-**[NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)**
-
-*Mistral*
-
-⬇️ 0 • ❤️ 794 • 2h ago
-
----
-
-**[Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)**
-
-*Atomic Chat*
-
-`image-text-to-text` `26.8M`
-
-⬇️ 13,846,172 • ❤️ 4,215 • 16h ago
+⬇️ 9,008 • ❤️ 1,103 • 5d ago
 
 ---
 
@@ -429,7 +421,17 @@ Support our work: http://novara.media/support Buy Novara Media merch: https://sh
 
 `image-text-to-text` `20.5B`
 
-⬇️ 5,480,647 • ❤️ 2,462 • 1d ago
+⬇️ 5,480,647 • ❤️ 2,474 • 1d ago
+
+---
+
+**[Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)**
+
+*Atomic Chat*
+
+`image-text-to-text` `26.8M`
+
+⬇️ 13,846,172 • ❤️ 4,235 • 22h ago
 
 ---
 
@@ -439,7 +441,7 @@ Support our work: http://novara.media/support Buy Novara Media merch: https://sh
 
 `image-text-to-text` `56.4B`
 
-⬇️ 34,959,868 • ❤️ 4,273 • 8d ago
+⬇️ 34,959,868 • ❤️ 4,290 • 8d ago
 
 ---
 
@@ -449,7 +451,7 @@ Support our work: http://novara.media/support Buy Novara Media merch: https://sh
 
 `image-text-to-text` `56.8B`
 
-⬇️ 5,602 • ❤️ 690 • 6d ago
+⬇️ 5,602 • ❤️ 699 • 6d ago
 
 ---
 
@@ -459,7 +461,7 @@ Support our work: http://novara.media/support Buy Novara Media merch: https://sh
 
 `image-to-image`
 
-⬇️ 431,816 • ❤️ 1,246 • 8d ago
+⬇️ 431,816 • ❤️ 1,266 • 8d ago
 
 ---
 
@@ -469,7 +471,7 @@ Support our work: http://novara.media/support Buy Novara Media merch: https://sh
 
 `image-to-image` `9.3B`
 
-⬇️ 9,175 • ❤️ 1,358 • 8d ago
+⬇️ 9,175 • ❤️ 1,365 • 8d ago
 
 ---
 
@@ -485,7 +487,7 @@ Support our work: http://novara.media/support Buy Novara Media merch: https://sh
 
 A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.
 
-▲ 124 • 💬 7 • ⭐ 12,882 • 17d ago
+▲ 124 • 💬 7 • ⭐ 13,092 • 17d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.02442) • [💻 code](https://github.com/microsoft/FreeHand) • [🔗 project](https://microsoft.github.io/FreeHand/)
 
@@ -502,6 +504,20 @@ Language conveys meaning through characters, images and videos capture appearanc
 ▲ 95 • 💬 6 • ⭐ 3,465 • 9d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.15631) • [💻 code](https://github.com/QwenLM/Qwen-SVG) • [🔗 project](https://qwen.ai/blog?id=qwen-svg&show-html=home)
+
+---
+
+**[DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://huggingface.co/papers/2612.27220)**
+
+*Or Tal, Yossi Adi*
+
+🏢 Meta Llama
+
+DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supervision.
+
+▲ 15 • 💬 2 • ⭐ 132 • 2d ago
+
+[🎓 arXiv](https://arxiv.org/abs/2612.27220) • [💻 code](https://github.com/facebookresearch/DeFormer) • [🔗 project](https://facebookresearch.github.io/DeFormer)
 
 ---
 
@@ -539,7 +555,7 @@ INTACT is an end-to-end JEPA that learns intent-to-action mappings from unlabele
 
 Harness² improves agent execution harnesses through recursive task-level refinement and continual harness-level learning, boosting performance across benchmarks without ground-truth verifiers.
 
-▲ 83 • 💬 5 • ⭐ 29,219 • 2mo ago
+▲ 83 • 💬 5 • ⭐ 29,251 • 2mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2610.14224) • [💻 code](https://github.com/google-research/harness2) • [🔗 project](https://harness2.github.io/)
 
@@ -553,7 +569,7 @@ Harness² improves agent execution harnesses through recursive task-level refine
 
 Open Telco provides open datasets and trained models for telecom AI tasks, improving retrieval, reranking, and language model performance.
 
-▲ 1 • 💬 0 • ⭐ 1,632 • 4mo ago
+▲ 1 • 💬 0 • ⭐ 1,690 • 4mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2608.15436) • [💻 code](https://github.com/farbodtavakkoli/OTel) • [🔗 project](https://huggingface.co/farbodtavakkoli)
 
@@ -595,21 +611,9 @@ Vidu S3 is a family of real-time 1080p video models for character interaction, v
 
 Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a selected subset) into compact, behavior-preserving implementations that cut downstream token cost. nanolize separates rewriting from verification. An agent rewrites the repository from scratch using a behavioral specification of the original. Tests and baseline outputs on the original repository are strengthened and frozen as behavior checks before testing any new code, verifying that the rewrite preserves the selected behavior. Across nine open-source repositories, including Detectron2, a well-known, large-scale computer vision framework, nanolize reduces code size measured in tokens by 45.3% on average while passing all 715 frozen behavior checks. Across 14 additional repositories spanning seven languages (including C, C++, Rust and Go), code size falls by 58.8% on average, passing all 603 frozen checks. On separate downstream Detectron2 understanding tasks, agents use 36.5% fewer tokens with the rewrite than with the original.
 
-▲ 29 • 💬 3 • ⭐ 1,440 • 11d ago
+▲ 29 • 💬 3 • ⭐ 1,451 • 11d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.10354) • [💻 code](https://github.com/NVlabs/nanolize) • [🔗 project](https://nvlabs.github.io/nanolize/)
-
----
-
-**[What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction](https://huggingface.co/papers/2612.11568)**
-
-*Yang Liu, Bo Wang, Enxi Wang et al. (13 authors)*
-
-Anticipating the user's immediate focus within assistant replies remains difficult for current LLMs and related methods, though front-loading predicted focus can reduce dialogue turns and improve task completion.
-
-▲ 98 • 💬 2 • ⭐ 55 • 11d ago
-
-[🎓 arXiv](https://arxiv.org/abs/2612.11568) • [💻 code](https://github.com/Linxi000/attention-misalignment)
 
 ---
 
@@ -623,7 +627,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 31.3k • 🔱 2.4k • 3d ago
+⭐ 31.6k • 🔱 2.4k • 3d ago
 
 ---
 
@@ -633,7 +637,7 @@ Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS runni
 
 `Assembly` `assembly` `avx2` `bare-metal` `gpu` `llm`
 
-⭐ 8.9k • 🔱 1.3k • 6h ago
+⭐ 8.9k • 🔱 1.3k • 11h ago
 
 ---
 
@@ -643,7 +647,7 @@ Your own uncensored AI on your computer or phone. One command checks your device
 
 `Python` `abliterated` `cli` `gguf` `llm` `local-ai`
 
-⭐ 7.4k • 🔱 780 • 9h ago
+⭐ 7.6k • 🔱 795 • 15h ago
 
 ---
 
@@ -653,7 +657,7 @@ The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 
 
 `TypeScript` `agent-skills` `ai-agents` `ai-game-generator` `claude-code` `codex`
 
-⭐ 7.1k • 🔱 1.1k • 2h ago
+⭐ 7.2k • 🔱 1.1k • 48s ago
 
 ---
 
@@ -673,7 +677,7 @@ Remake viral videos and image posts with AI agents. Turn links from 10+ platform
 
 `HTML` `agent-skills` `ai-agents` `ai-video` `carousel-generator` `claude-code`
 
-⭐ 3.7k • 🔱 346 • 18h ago
+⭐ 3.8k • 🔱 357 • 1d ago
 
 ---
 
@@ -683,7 +687,7 @@ KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo 
 
 `TypeScript` `3d` `ai-companion` `android` `bongo-cat` `bongocat`
 
-⭐ 3.5k • 🔱 439 • 7h ago
+⭐ 3.5k • 🔱 442 • 12h ago
 
 ---
 
@@ -693,17 +697,7 @@ There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen A
 
 `TypeScript` `ai` `app` `crdt` `docx` `editor`
 
-⭐ 3.4k • 🔱 256 • 5d ago
-
----
-
-**[sai2fast/zword](https://github.com/sai2fast/zword)**
-
-The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
-
-`Rust`
-
-⭐ 3.2k • 🔱 398 • 2d ago
+⭐ 3.5k • 🔱 256 • 5d ago
 
 ---
 
@@ -713,7 +707,17 @@ Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, K
 
 `HTML` `agent-skills` `claude-code` `claude-skills` `code-animation` `codex`
 
-⭐ 3.2k • 🔱 484 • 12h ago
+⭐ 3.3k • 🔱 506 • 53m ago
+
+---
+
+**[sai2fast/zword](https://github.com/sai2fast/zword)**
+
+The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
+
+`Rust`
+
+⭐ 3.3k • 🔱 400 • 2d ago
 
 ---
 
