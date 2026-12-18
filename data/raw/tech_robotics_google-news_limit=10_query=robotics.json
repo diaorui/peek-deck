@@ -15,6 +15,16 @@
       "description": "Twelve former Foundation workers detail financial crunches, exhausting shifts, and product delays at the high-flying robotics venture advised by Eric Trump."
     },
     {
+      "headline": "Amazon\u2019s Robot Built For Household Chores Is Clumsy But Charming",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa1F5ZDVTbG9IaDVkaEdndU82M2ZKX0o0eXEyMHFfVzlvMWNZMzhIbC1HaVo5Q1ZYaHdrNEhPRTF0VjUzQUlKZE1pZVNiNHVmUjBqVkpuVnRLbmJLeGhxTnNtSkpjMFVqWGpYeXN2eU1MUlNER2JfS0FxanM0VjlhLUpWc0FCaGs0R1VsN3N3cWpfVjM0N1ZTTEVvd2F1eFlOdklLbXhIMldjS2U0TE5WQzJsQW9jQW5y?oc=5",
+      "pub_date": 1797603309.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "Ping-Pong Robot Is a Breakthrough for Humanoids",
       "source": "IEEE Spectrum",
       "source_url": "https://spectrum.ieee.org",
@@ -23,16 +33,6 @@
       "article_url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
       "image": "https://spectrum.ieee.org/media-library/a-humanoid-robot-with-several-head-mounted-cameras-holding-a-ping-pong-paddle-in-its-hand.jpg?id=68888098&width=1200&height=600&coordinates=0%2C1032%2C0%2C218",
       "description": "Handling a fast, tiny ball tests real-world humanoid robots"
-    },
-    {
-      "headline": "Humanoid Robots Could Go Mainstream in 2027: 2 Robotics ETFs to Watch as Factory Automation Takes Off",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXFoczFMVEJlM1NkSWplQm9fVk9VX1RtcUx2M01XbVlvZkJYWFJqUi1kZlVfS0EtX1oxWkJjVWo0T3dJd3lLMnNCOUMwY0N4QUt6NVY2MEFsaXNWdWd6cmJCa21fcWVKb1JYSmE3SXYwOHUtT0NfYms0dUFjOS1nZVFmRUtWMXlTN1lEWHBQSV83S0xLUGFJd3VPM0xrc2M4NWlF?oc=5",
-      "pub_date": 1797438606.0,
-      "article_url": "https://finance.yahoo.com/technology/ai/articles/humanoid-robots-could-mainstream-2027-163006879.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/21fa508de9f881f599e3bbf85101563a4b9978bad793f0e361df7a3522c151c2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2F5335e92a04b2b4afc06be6bd6eda9019.jpg",
-      "description": "Quick Read Humanoid robots could go from dozens of units to hundreds or thousands in 2027, and some major players could reach tens of thousands, according to RoboStrategy founder Andrew Kang. Factories and warehouses are likely to adopt them first,..."
     },
     {
       "headline": "Beyond the hype: The race to bring robots into everyday life in Asia",
@@ -45,14 +45,14 @@
       "description": "Singapore\u2019s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China\u2019s robotics industry faces a shakeout."
     },
     {
-      "headline": "New Jersey\u2019s First Robotics Engineering Major Launches at NJIT in 2027",
-      "source": "NJIT News",
-      "source_url": "https://news.njit.edu",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRExhV1Q3cVIzMHNJZmplNWlCUC1sUGlncV9zNGdjRFlpcDFoN3I3OEVqNnBaVVVnaURXUzFhVkRLTmkyRlJWQlFzbjZqNmF4QUhveERrR3k2VERibDBnUFNOeGJwU2FjUFBwVmxnOU1mSUR1TGdNRmNQT2FKMkxUQXBZTlphOTUxejJvUkp3?oc=5",
-      "pub_date": 1797525214.0,
-      "article_url": "https://news.njit.edu/new-jerseys-first-robotics-engineering-major-launches-njit-2027",
-      "image": "https://news.njit.edu/sites/news/files/2026-12/final_20260914-DroneLab-200_RESIZE-121726.jpeg",
-      "description": "Robots of all shapes and sizes are now a common sight in healthcare, entertainment, agriculture, manufacturing, space exploration and even on city streets. They operate in homes and industrial settings, improving safety, efficiency and productivity. With demand growing worldwide for a workforce skilled in robotics, New Jersey Institute of Technology is responding by introducing a new major: a Bachelor's of Science (B.S.) in robotics engineering."
+      "headline": "Exoskeletons and Sock Robots to Aid Japan\u2019s 100,000 Centenarians",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY1Q1dXcydW5wdjIwWll0dlB3MU94V0d0ZFpXNm5BZVZ3TWJwLWtINldsMWlqVWdpUnJUcm4xNFV2VWloMHBUZ3N0RG0wYmNvdExpZ2NodVNBbmFndEtaQnEzQnJFdm9ILVRKNE5WZWR0dy12ME11dW81TUpITGViWmc5aE5OdTdVMGFmV2FZVGxEemZnY0Zabml2aHFJdw?oc=5",
+      "pub_date": 1797612900.0,
+      "article_url": "https://www.wsj.com/tech/exoskeletons-and-sock-robots-to-aid-japans-100-000-centenarians-f34ca598",
+      "image": null,
+      "description": null
     },
     {
       "headline": "Robotics giant Kuka eyes major expansion, 700 jobs in Sterling Heights",
@@ -65,46 +65,46 @@
       "description": "Robotics giant Kuka is planning a $110 million investment and 700 new jobs near Detroit."
     },
     {
-      "headline": "Robots powered by advanced AIs are becoming a reality sooner than expected",
+      "headline": "Robots just had their ChatGPT moment",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeVBwZGRidGl3MVpmd3NWcF9rUTdQTHhWNE5pMWcyMGlPSC1uMUlhc1Z4VlF1Q3RYbE52MnBfQkF1ZUxzVFFOZ3JISGpfYmYzMUNEUWNoMS00ZkV1bV9Qald5QTJUUEh5c0lCazd3eUQ0Z0xTaHh2TFBJdmNHeDdKNGpWMzRYdVNGRS0xTXVrZHdSSklyNlQwelliX0xKXzNmVTFBNXhMMS1vTjBvcnlqRDJpbkZFUFlidDFEbFZ3?oc=5",
-      "pub_date": 1797605711.0,
-      "article_url": "https://finance.yahoo.com/video/robots-powered-by-advanced-ais-are-becoming-a-reality-sooner-than-expected-145511379.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/3336c877456fee5b081a520c1390b27cf568e918221d943ab7e5a7efbf2390f9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1797605655800_5175.jpg_2f8dd7ad938e6d9c02aca256c8f51bfdc59a78b43a5d84653370e4f638b35676.jpg",
-      "description": "In the Loop Host Ejaaz Ahamadeen recounts the latest robotics demonstration that showcased the technology's rapid advancement \u2014 the robot powered by an AI model created by Physical Intelligence \u2014 and its ability to engage with more complex tasks."
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa0xoQk12OWJBNXdFdEw4b1ZyTWFOeEhDS1ZDOWNGU0RQU3BfeDFqcHlYSGZkSHctZGc1N1N1akozUW13dnFxMnVucDhSQlFrSDU5dWR4b3FhYTA3NHlTSzVkOGpGNG9ZM0lCdDh5V2M5QXVGTWNGemUwaUpRTlFHV2U2QQ?oc=5",
+      "pub_date": 1797595200.0,
+      "article_url": "https://finance.yahoo.com/video/robots-just-had-chatgpt-moment-120000090.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/be78ff71bcf35e91d0b6b35dfcdc9175b8aab7f337372189337610c95be4ac49/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fcf-images.us-east-1.prod.boltdns.net%2Fv1%2Fjit%2F6415665815001%2Fe95bb63d-ab45-4dcc-97c4-ed202c817ee3%2Fmain%2F1280x720%2F8m25s962ms%2Fmatch%2Fimage.jpg",
+      "description": "Robots are suddenly getting practical. Host Ejaaz Ahamadeen breaks down a new robot brain from Physical Intelligence, why labs, chips and machines are racing to build robots, and why he thinks robotics could break out in 2027, from lab work to the home."
     },
     {
-      "headline": "Amazon\u2019s Robot Built For Household Chores Is Clumsy But Charming",
-      "source": "Bloomberg",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa1F5ZDVTbG9IaDVkaEdndU82M2ZKX0o0eXEyMHFfVzlvMWNZMzhIbC1HaVo5Q1ZYaHdrNEhPRTF0VjUzQUlKZE1pZVNiNHVmUjBqVkpuVnRLbmJLeGhxTnNtSkpjMFVqWGpYeXN2eU1MUlNER2JfS0FxanM0VjlhLUpWc0FCaGs0R1VsN3N3cWpfVjM0N1ZTTEVvd2F1eFlOdklLbXhIMldjS2U0TE5WQzJsQW9jQW5y?oc=5",
-      "pub_date": 1797603309.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming",
-      "image": null,
-      "description": null
+      "headline": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+      "source": "Google for Developers Blog",
+      "source_url": "https://developers.googleblog.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaEZsZ0xOaFJGX280Uk5NWnJqOHc3b3NQNTJsbzZfRC13aGJza29MS293OW5zdm9Xd2lYZnJadWFaQmQ2MUV3TWxRdXkxV2hnSXVYZmdNb0I3RmxlN0pQRlBwSlJOVGQxUktQRXktWG1kS3V1NkJJVW5tbUYyUWRIWFpTWjdFVnFYSHEtd3ZteHhYMGRiTktqNkVJNHRWaHE1T3dId2NCeDkza3BLREdkeA?oc=5",
+      "pub_date": 1797613393.0,
+      "article_url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+      "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner_robotics_helium.2e16d0ba.fill-1200x600.png",
+      "description": "Go agentic across robotics domains in Google Antigravity with plugins for interactive control, calibration, SysID, simulation, hardware design, and HRI gesture curations."
     },
     {
-      "headline": "China shows off military robots, drones and fighter jets as U.S. tightens grip on chips",
-      "source": "NBC News",
-      "source_url": "https://www.nbcnews.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSExXQ1lsVmRLYmN6NlNFTndqTnRYekJBNkN3UGxTdV85QlhCMjFsQ25aTW5QSWFxVUo4RDQzZ3h3ZUtoZWtIYW5aTkQ2ODZpcWdVSVlOdlg3ajdZMzhlS2U4a3dBNXBtWnUyM2lmcGVQNlVvZnA4WGpCTTBWU3piMTZweWNxdWRjRmQ2X0hFYTZvbjhfRWJEdHg0X25fQUc3alZ3R09sb2VkdU9PTmNRTUwyZzA1N0NDOVluZDhDcVVVdlNBc1hB?oc=5",
-      "pub_date": 1797468478.0,
-      "article_url": "https://www.nbcnews.com/video/china-shows-off-military-robots-drones-and-fighter-jets-as-u-s-tightens-grip-on-chips-275411525684",
-      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/1797468203357_now_hallie_china_drones_chips_261216_S3_1920x1080-9vt6dw.jpg",
-      "description": "Humanoid and dog-like military robots, stealth jets and swarming drones were all on display at China\u2019s International Aviation and Aerospace Exhibition in Zhuhai. But questions still remain about what\u2019s inside the cutting-edge tech as the United States tries to limit Nvidia chips entering the country. NBC News\u2019 Janis Mackey Frayer reports."
+      "headline": "New Jersey\u2019s First Robotics Engineering Major Launches at NJIT in 2027",
+      "source": "NJIT News",
+      "source_url": "https://news.njit.edu",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRExhV1Q3cVIzMHNJZmplNWlCUC1sUGlncV9zNGdjRFlpcDFoN3I3OEVqNnBaVVVnaURXUzFhVkRLTmkyRlJWQlFzbjZqNmF4QUhveERrR3k2VERibDBnUFNOeGJwU2FjUFBwVmxnOU1mSUR1TGdNRmNQT2FKMkxUQXBZTlphOTUxejJvUkp3?oc=5",
+      "pub_date": 1797525214.0,
+      "article_url": "https://news.njit.edu/new-jerseys-first-robotics-engineering-major-launches-njit-2027",
+      "image": "https://news.njit.edu/sites/news/files/2026-12/final_20260914-DroneLab-200_RESIZE-121726.jpeg",
+      "description": "Robots of all shapes and sizes are now a common sight in healthcare, entertainment, agriculture, manufacturing, space exploration and even on city streets. They operate in homes and industrial settings, improving safety, efficiency and productivity. With demand growing worldwide for a workforce skilled in robotics, New Jersey Institute of Technology is responding by introducing a new major: a Bachelor's of Science (B.S.) in robotics engineering."
     },
     {
       "headline": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
       "source": "The New York Times",
       "source_url": "https://www.nytimes.com",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44TVAtNWRZcFMxQ1hUZ2pjM3hFcXhPZGdMVHQ0R3dSaUNJSHdjeml0eFZvYzlxWTVKOXZFSy1CR0NabEdJejQtc0FmRnp5dHlGSzVOeGlicHd4NklJc09tdml0SVVOTzJydjVZSGJGMmZzTlMyYnY2aQ?oc=5",
-      "pub_date": 1797547953.0,
+      "pub_date": 1797501756.0,
       "article_url": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
       "image": null,
       "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-18T18:16:54.178032+00:00"
+  "fetched_at": "2026-12-18T22:18:12.649020+00:00"
 }
