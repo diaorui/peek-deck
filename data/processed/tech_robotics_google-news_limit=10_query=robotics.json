@@ -20,9 +20,9 @@
       "source_url": "https://spectrum.ieee.org",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82MnBOMXFnOVhac2VrUUxxSTd6SFpucW15N2xtNlo5ZVJMZmd3b2FoMmZZQk1lSHJwcXJrYWhNWU81eFBlbXBodWowY2lHN216aENET1JYdmREUzdzRTJr?oc=5",
       "pub_date": 1797433379.0,
-      "article_url": null,
-      "image": null,
-      "description": null
+      "article_url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+      "image": "https://spectrum.ieee.org/media-library/a-humanoid-robot-with-several-head-mounted-cameras-holding-a-ping-pong-paddle-in-its-hand.jpg?id=68888098&width=1200&height=600&coordinates=0%2C1032%2C0%2C218",
+      "description": "Handling a fast, tiny ball tests real-world humanoid robots"
     },
     {
       "headline": "Humanoid Robots Could Go Mainstream in 2027: 2 Robotics ETFs to Watch as Factory Automation Takes Off",
@@ -45,6 +45,16 @@
       "description": "Singapore\u2019s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China\u2019s robotics industry faces a shakeout."
     },
     {
+      "headline": "New Jersey\u2019s First Robotics Engineering Major Launches at NJIT in 2027",
+      "source": "NJIT News",
+      "source_url": "https://news.njit.edu",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRExhV1Q3cVIzMHNJZmplNWlCUC1sUGlncV9zNGdjRFlpcDFoN3I3OEVqNnBaVVVnaURXUzFhVkRLTmkyRlJWQlFzbjZqNmF4QUhveERrR3k2VERibDBnUFNOeGJwU2FjUFBwVmxnOU1mSUR1TGdNRmNQT2FKMkxUQXBZTlphOTUxejJvUkp3?oc=5",
+      "pub_date": 1797525214.0,
+      "article_url": "https://news.njit.edu/new-jerseys-first-robotics-engineering-major-launches-njit-2027",
+      "image": "https://news.njit.edu/sites/news/files/2026-12/final_20260914-DroneLab-200_RESIZE-121726.jpeg",
+      "description": "Robots of all shapes and sizes are now a common sight in healthcare, entertainment, agriculture, manufacturing, space exploration and even on city streets. They operate in homes and industrial settings, improving safety, efficiency and productivity. With demand growing worldwide for a workforce skilled in robotics, New Jersey Institute of Technology is responding by introducing a new major: a Bachelor's of Science (B.S.) in robotics engineering."
+    },
+    {
       "headline": "Robotics giant Kuka eyes major expansion, 700 jobs in Sterling Heights",
       "source": "Crain's Detroit Business",
       "source_url": "https://www.crainsdetroit.com",
@@ -55,12 +65,22 @@
       "description": "Robotics giant Kuka is planning a $110 million investment and 700 new jobs near Detroit."
     },
     {
-      "headline": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44TVAtNWRZcFMxQ1hUZ2pjM3hFcXhPZGdMVHQ0R3dSaUNJSHdjeml0eFZvYzlxWTVKOXZFSy1CR0NabEdJejQtc0FmRnp5dHlGSzVOeGlicHd4NklJc09tdml0SVVOTzJydjVZSGJGMmZzTlMyYnY2aQ?oc=5",
-      "pub_date": 1797501756.0,
-      "article_url": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
+      "headline": "Robots powered by advanced AIs are becoming a reality sooner than expected",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeVBwZGRidGl3MVpmd3NWcF9rUTdQTHhWNE5pMWcyMGlPSC1uMUlhc1Z4VlF1Q3RYbE52MnBfQkF1ZUxzVFFOZ3JISGpfYmYzMUNEUWNoMS00ZkV1bV9Qald5QTJUUEh5c0lCazd3eUQ0Z0xTaHh2TFBJdmNHeDdKNGpWMzRYdVNGRS0xTXVrZHdSSklyNlQwelliX0xKXzNmVTFBNXhMMS1vTjBvcnlqRDJpbkZFUFlidDFEbFZ3?oc=5",
+      "pub_date": 1797605711.0,
+      "article_url": "https://finance.yahoo.com/video/robots-powered-by-advanced-ais-are-becoming-a-reality-sooner-than-expected-145511379.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/3336c877456fee5b081a520c1390b27cf568e918221d943ab7e5a7efbf2390f9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1797605655800_5175.jpg_2f8dd7ad938e6d9c02aca256c8f51bfdc59a78b43a5d84653370e4f638b35676.jpg",
+      "description": "In the Loop Host Ejaaz Ahamadeen recounts the latest robotics demonstration that showcased the technology's rapid advancement \u2014 the robot powered by an AI model created by Physical Intelligence \u2014 and its ability to engage with more complex tasks."
+    },
+    {
+      "headline": "Amazon\u2019s Robot Built For Household Chores Is Clumsy But Charming",
+      "source": "Bloomberg",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa1F5ZDVTbG9IaDVkaEdndU82M2ZKX0o0eXEyMHFfVzlvMWNZMzhIbC1HaVo5Q1ZYaHdrNEhPRTF0VjUzQUlKZE1pZVNiNHVmUjBqVkpuVnRLbmJLeGhxTnNtSkpjMFVqWGpYeXN2eU1MUlNER2JfS0FxanM0VjlhLUpWc0FCaGs0R1VsN3N3cWpfVjM0N1ZTTEVvd2F1eFlOdklLbXhIMldjS2U0TE5WQzJsQW9jQW5y?oc=5",
+      "pub_date": 1797603309.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming",
       "image": null,
       "description": null
     },
@@ -75,36 +95,16 @@
       "description": "Humanoid and dog-like military robots, stealth jets and swarming drones were all on display at China\u2019s International Aviation and Aerospace Exhibition in Zhuhai. But questions still remain about what\u2019s inside the cutting-edge tech as the United States tries to limit Nvidia chips entering the country. NBC News\u2019 Janis Mackey Frayer reports."
     },
     {
-      "headline": "Agility Robotics expects $183M in expenses in 2026, with \"negligible\" revenue",
-      "source": "The Robot Report",
-      "source_url": "https://www.therobotreport.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV3dEZmpXZHZhN2h1NmFzbG9WTzZKNmRrVGcwSTVENTJtcE5YQkxWQ0dTckYzWVlUd084OHRkdEdPbU1HZVhZRUlfUnNibjlOYlhqSTF2YjZaYWQ1dlh3dTNnX2lmcGdwV2RJdTZqRGdJelYtRVNla3U4R0xpbjZPRmdud1ZDY0s0RElEVzcwU2gtSE1HLTE1SnM5UWozVGJZdFlaVmFfVDc?oc=5",
-      "pub_date": 1797464615.0,
-      "article_url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "AI\u2019s next frontier is the factory floor",
-      "source": "Financial Times",
-      "source_url": "https://www.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM1FBQzlpZlVRNmdBNFNXV3RJd1BHTFRzbm5XanNzQW9LeVdPU25tWG9jMEp3TjBIdXA0SUEzd3BfbzZlR3Q3LTU2eFFRSkR4WUdKNzBqZTZEbWpDMDk2Mi03M3VydzRwTFZOOFM4TE90YVdrb3paRlhhcWNBRWcxbzdRc2k?oc=5",
-      "pub_date": 1797526820.0,
-      "article_url": "https://www.ft.com/content/f52c7fca-9a64-40e5-a237-71c60d5e36ba?syn-25a6b1a6=1",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "An automated robotic platform for wafer-scale two-dimensional material integration",
-      "source": "Nature",
-      "source_url": "https://www.nature.com",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLd2ZHSHZvenV6STZZaWJ4SE95QmtncFI1blgxckdabFdzTUhkeWYtdzRFN002TElkcElQMENoOEZyY0pzcTFRZTFTY3QwNXhUbTRTc2hTcklOcVlvZUY0?oc=5",
-      "pub_date": 1797513452.0,
-      "article_url": "https://www.nature.com/articles/s41928-026-01747-5",
+      "headline": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44TVAtNWRZcFMxQ1hUZ2pjM3hFcXhPZGdMVHQ0R3dSaUNJSHdjeml0eFZvYzlxWTVKOXZFSy1CR0NabEdJejQtc0FmRnp5dHlGSzVOeGlicHd4NklJc09tdml0SVVOTzJydjVZSGJGMmZzTlMyYnY2aQ?oc=5",
+      "pub_date": 1797547953.0,
+      "article_url": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
       "image": null,
       "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-18T13:11:36.125904+00:00"
+  "fetched_at": "2026-12-18T18:16:54.178032+00:00"
 }

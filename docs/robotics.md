@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-18T13:11:47.174662+00:00'
+updated: '2026-12-18T18:17:00.541751+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- videos
 - news
 - social
+- videos
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 18, 2026 13:11 UTC):** Top headline: ""This thing is not going to Mars": Inside the turmoil at humanoid robotics startup Foundation" (Business Insider).
+**Summary (as of Dec 18, 2026 18:16 UTC):** Top headline: ""This thing is not going to Mars": Inside the turmoil at humanoid robotics startup Foundation" (Business Insider).
 
-**Last Updated:** December 18, 2026 at 13:11 UTC  
+**Last Updated:** December 18, 2026 at 18:17 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -116,13 +116,15 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 Twelve former Foundation workers detail financial crunches, exhausting shifts, and product delays at the high-flying robotics venture advised by Eric Trump.
 
-Business Insider • 13h ago
+Business Insider • 18h ago
 
 ---
 
-**[Ping-Pong Robot Is a Breakthrough for Humanoids](https://news.google.com/rss/articles/CBMiX0FVX3lxTE82MnBOMXFnOVhac2VrUUxxSTd6SFpucW15N2xtNlo5ZVJMZmd3b2FoMmZZQk1lSHJwcXJrYWhNWU81eFBlbXBodWowY2lHN216aENET1JYdmREUzdzRTJr?oc=5)**
+**[Ping-Pong Robot Is a Breakthrough for Humanoids](https://spectrum.ieee.org/ping-pong-humanoid-robot)**
 
-IEEE Spectrum • 1d ago
+Handling a fast, tiny ball tests real-world humanoid robots
+
+IEEE Spectrum • 2d ago
 
 ---
 
@@ -130,7 +132,7 @@ IEEE Spectrum • 1d ago
 
 Quick Read Humanoid robots could go from dozens of units to hundreds or thousands in 2027, and some major players could reach tens of thousands, according to RoboStrategy founder Andrew Kang. Factories and warehouses are likely to adopt them first,...
 
-Yahoo Finance • 1d ago
+Yahoo Finance • 2d ago
 
 ---
 
@@ -142,17 +144,33 @@ CNBC • 1d ago
 
 ---
 
+**[New Jersey’s First Robotics Engineering Major Launches at NJIT in 2027](https://news.njit.edu/new-jerseys-first-robotics-engineering-major-launches-njit-2027)**
+
+Robots of all shapes and sizes are now a common sight in healthcare, entertainment, agriculture, manufacturing, space exploration and even on city streets. They operate in homes and industrial settings, improving safety, efficiency and productivity. With demand growing worldwide for a workforce skilled in robotics, New Jersey Institute of Technology is responding by introducing a new major: a Bachelor's of Science (B.S.) in robotics engineering.
+
+NJIT News • 1d ago
+
+---
+
 **[Robotics giant Kuka eyes major expansion, 700 jobs in Sterling Heights](https://www.crainsdetroit.com/manufacturing-logistics/an-kuka-big-expansion-20261217/)**
 
 Robotics giant Kuka is planning a $110 million investment and 700 new jobs near Detroit.
 
-Crain's Detroit Business • 18h ago
+Crain's Detroit Business • 23h ago
 
 ---
 
-**[Arm Race: Inside the Labs Trying to Build Intelligent Robots](https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html)**
+**[Robots powered by advanced AIs are becoming a reality sooner than expected](https://finance.yahoo.com/video/robots-powered-by-advanced-ais-are-becoming-a-reality-sooner-than-expected-145511379.html)**
 
-The New York Times • 1d ago
+In the Loop Host Ejaaz Ahamadeen recounts the latest robotics demonstration that showcased the technology's rapid advancement — the robot powered by an AI model created by Physical Intelligence — and its ability to engage with more complex tasks.
+
+Yahoo Finance • 3h ago
+
+---
+
+**[Amazon’s Robot Built For Household Chores Is Clumsy But Charming](https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming)**
+
+Bloomberg • 4h ago
 
 ---
 
@@ -164,21 +182,9 @@ NBC News • 1d ago
 
 ---
 
-**[Agility Robotics expects $183M in expenses in 2026, with "negligible" revenue](https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/)**
+**[Arm Race: Inside the Labs Trying to Build Intelligent Robots](https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html)**
 
-The Robot Report • 1d ago
-
----
-
-**[AI’s next frontier is the factory floor](https://www.ft.com/content/f52c7fca-9a64-40e5-a237-71c60d5e36ba?syn-25a6b1a6=1)**
-
-Financial Times • 20h ago
-
----
-
-**[An automated robotic platform for wafer-scale two-dimensional material integration](https://www.nature.com/articles/s41928-026-01747-5)**
-
-Nature • 23h ago
+The New York Times • 19h ago
 
 ---
 
@@ -186,95 +192,97 @@ Nature • 23h ago
 
 ## YouTube Videos: "robotics"
 
-**[IShowSpeed vs China&#39;s Crazy Robots 🤖 #Shorts](https://www.youtube.com/watch?v=owb98TpvPLI)**
+**[😱 SHERU BHAI ROBOT 🤖 vs CITY GIRLS&#39; GIANT GORILLA ROBOT! 😱🔥 | Epic Robot Challenge!](https://www.youtube.com/watch?v=XyYc4iIPQWc)**
 
-IShowSpeed vs China's Crazy Robots #Shorts IShowSpeed takes on China's futuristic robots, and the results are unbelievable!
+SHERU BHAI ROBOT vs CITY GIRLS' GIANT GORILLA ROBOT! | Epic Robot Challenge! What happens when 5 village girls ...
 
-📺 World Inside Out 
+📺 Kahanizyn
 
-👁️ 399K • 👍 6K • 💬 42 • ⏱️ 0:36 • 5d ago
-
----
-
-**[The Robot Dinosaur Escaped the Box 🦖 #robot #robotics #dinosaur #toys #ruko #unboxing #shorts](https://www.youtube.com/watch?v=6FlyLnqw7iE)**
-
-📺 Smarttoy Ruko
-
-👁️ 761K • 👍 4K • 💬 1 • ⏱️ 0:24 • 1d ago
+👁️ 217K • 💬 3 • ⏱️ 7:07 • 2d ago
 
 ---
 
-**[Humanoid Robot Is READY! It Copies Your FACE! Human Like Face, Voice &amp; Memories SHOCK Everyone](https://www.youtube.com/watch?v=VsJpKCHhiB8)**
+**[Scrap Magnet picked the wrong ball to catch](https://www.youtube.com/watch?v=L5U819TNJRs)**
 
-Inside this video: a robot built from a scan of your face, a professor who made a robot twin of himself, and a company that says its ...
+Demo Day vs Scrap Magnet. Round two for the magnet. Last time it lifted a whole hammer robot off the floor. This time it pulled in a ...
 
-📺 Robot Uncut
+📺 Metal Smash Bots
 
-👁️ 48K • 👍 329 • 💬 28 • ⏱️ 10:43 • 2d ago
-
----
-
-**[Robot without a microcontroller in school #robotics #robot #viral #shorts #tech #youtubeshorts #diy](https://www.youtube.com/watch?v=c0cuDlSyYlU)**
-
-📺 Technical Hut
-
-👁️ 726 • 👍 5 • ⏱️ 0:40 • 1h ago
+👁️ 2.7M • 👍 9K • 💬 6 • ⏱️ 0:15 • 2d ago
 
 ---
 
-**[IShowSpeed Tried to DESTROY a Chinese Robot... And Gave Up! 🤖💀#ishowspeed](https://www.youtube.com/watch?v=L3RPR6ogy2A)**
+**[Humanoid Robot Fighting Is Insane – IShowSpeed vs. Robots](https://www.youtube.com/watch?v=BbDQUWoP_U0)**
 
-IShowSpeed tried to knock out a real-life humanoid robot with full-force flying kicks during his Shenzhen, China livestream—and ...
+Humanoid robot fighting is turning science fiction into reality. From Frankie LaPenna taking on fighting robots in a cage to ...
 
-📺 SOY 
+📺 TechUnhidden
 
-👁️ 12K • 💬 1 • ⏱️ 0:39 • 23h ago
-
----
-
-**[R1 Robot Dog Has Moves of Its Own🐾 #robot #robotics #robotdog #R1RobotDog #ruko #giftideas #foryou](https://www.youtube.com/watch?v=bDPUZRqSbgg)**
-
-📺 Smarttoy Ruko
-
-👁️ 1.7M • 👍 8K • 💬 4 • ⏱️ 0:22 • 2d ago
+👁️ 19K • 👍 273 • 💬 4 • ⏱️ 0:33 • 3d ago
 
 ---
 
-**[Speed&#39;s Robot Son Gets Beat Up](https://www.youtube.com/watch?v=_nA5oVGPBEU)**
+**[First-Ever Robotics Olympiad Gold For India🏆🇮🇳 #vishalogy_95 #olympiad #robotics #shorts](https://www.youtube.com/watch?v=6DJDZZ6Uijo)**
 
-shorts #ishowspeed #streamer.
+First-Ever Robotics Olympiad Gold For India       Indian Students Script History In The Future Engineers Category At WRO 2026 ...
 
-📺 Clipt
+📺 Vishalogy
 
-👁️ 270K • 👍 2K • 💬 9 • ⏱️ 0:22 • 3d ago
-
----
-
-**[Check out my latest video! #robot #robotics #technology #engineering #robots](https://www.youtube.com/watch?v=MiXtl_nK1DQ)**
-
-📺 ChaldeanLabs
-
-👁️ 3K • 👍 85 • ⏱️ 0:17 • 7h ago
+👁️ 161K • 👍 4K • 💬 17 • ⏱️ 0:12 • 2d ago
 
 ---
 
-**[IShowSpeed FINDS a ROBOT That Copies EVERYTHING He Does! 😳🤖](https://www.youtube.com/watch?v=2bfRb_V0-Zw)**
+**[FORKLIFT FURY vs RED BROADAXE #axebotkingdom #arena #battle #robot #viral](https://www.youtube.com/watch?v=yaBtP-ONNLc)**
 
-BRO FOUND A REAL-LIFE MIRROR ROBOT! During his China IRL Tour, IShowSpeed encounters an insane robot that ...
+📺 War Bots Stage
 
-📺 Speedyshorts
-
-👁️ 977K • 👍 21K • 💬 387 • ⏱️ 0:55 • 6d ago
+👁️ 176K • 👍 698 • 💬 5 • ⏱️ 0:11 • 1d ago
 
 ---
 
-**[China&#39;s Robots Are Getting TOO SMART! 😱 iShowSpeed vs Robot 🤖🔥 | FactoVixHQ](https://www.youtube.com/watch?v=i_c6bzJS0vA)**
+**[Record-Breaking Robots: the Year in Humanoids](https://www.youtube.com/watch?v=rmq92Y_-9PE)**
 
-China's Robots Are Getting TOO SMART! iShowSpeed vs Robot | FactoVixHQ Are Chinese robots really smarter and ...
+We review some of the top humanoid robot stories of 2026 to talk about where this technology has been and where it's likely to go.
 
-📺 FactoVixHQ
+📺 CNET
 
-👁️ 203K • 💬 1 • ⏱️ 0:36 • 1d ago
+👁️ 29K • 👍 283 • 💬 19 • ⏱️ 3:57 • 5d ago
+
+---
+
+**[China unveils world’s first transformable flying humanoid robot](https://www.youtube.com/watch?v=YChTtcXJJXw)**
+
+The world's first transformable flying humanoid robot has been unveiled at the 2026 XAIR AI and Robotics Industry Conference in ...
+
+📺 TRT World
+
+👁️ 54K • 👍 1K • 💬 137 • ⏱️ 0:45 • 6d ago
+
+---
+
+**[These Robots iShowSpeed Found Are INSANE 🤖😱](https://www.youtube.com/watch?v=_kkW6V_Cna4)**
+
+Creator Credits: @ Please Note: The clips featured in this video originate from real creators, but the narratives, pacing, and details ...
+
+📺 Storington
+
+👁️ 500K • 👍 10K • 💬 169 • ⏱️ 0:43 • 6d ago
+
+---
+
+**[China Unveils Terrifying Humanoid Robots](https://www.youtube.com/watch?v=NaAUXXkqiuk)**
+
+📺 Interval
+
+👁️ 28K • 👍 1K • 💬 129 • ⏱️ 1:00 • 6d ago
+
+---
+
+**[Valentines new Hex-Plates. Thanks again to @pcbwaycom #animatronic #robotics #prop #3dprinting #diy](https://www.youtube.com/watch?v=975IV-Z60UI)**
+
+📺 Alexander Baird
+
+👁️ 2K • 👍 522 • 💬 31 • ⏱️ 0:55 • 2h ago
 
 ---
 

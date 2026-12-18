@@ -8,10 +8,10 @@
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/sculta",
       "preview_image": "https://opengraph.githubassets.com/98f3fa1c569455f899030bf727d7202d928cfe08eafa08377605c664903a09d6/wrong-nebula/sculta",
-      "stars": 31928,
-      "stars_display": "31.9k",
-      "forks": 2436,
-      "forks_display": "2.4k",
+      "stars": 32152,
+      "stars_display": "32.2k",
+      "forks": 2450,
+      "forks_display": "2.5k",
       "language": "Rust",
       "topics": [
         "3d",
@@ -30,9 +30,9 @@
       "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "url": "https://github.com/alesha-pro/llm.asm",
       "preview_image": "https://opengraph.githubassets.com/6acae72ec815118e404735729a0b77908c961cb3420b225fc243456ae2eeef06/alesha-pro/llm.asm",
-      "stars": 8890,
+      "stars": 8909,
       "stars_display": "8.9k",
-      "forks": 1335,
+      "forks": 1337,
       "forks_display": "1.3k",
       "language": "Assembly",
       "topics": [
@@ -52,10 +52,10 @@
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "preview_image": "https://opengraph.githubassets.com/08b7fe315e23a963fe158ce3589477052b4099fa598795de591850eb452051ac/51bodila/all-uncensored-ai",
-      "stars": 7783,
-      "stars_display": "7.8k",
-      "forks": 815,
-      "forks_display": "815",
+      "stars": 7892,
+      "stars_display": "7.9k",
+      "forks": 832,
+      "forks_display": "832",
       "language": "Python",
       "topics": [
         "abliterated",
@@ -74,9 +74,9 @@
       "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
       "url": "https://github.com/nexu-io/opengame",
       "preview_image": "https://repository-images.githubusercontent.com/1471624301/e913bd79-c296-47cb-a727-ff4124bedcf2",
-      "stars": 7186,
+      "stars": 7201,
       "stars_display": "7.2k",
-      "forks": 1072,
+      "forks": 1084,
       "forks_display": "1.1k",
       "language": "TypeScript",
       "topics": [
@@ -86,7 +86,29 @@
         "claude-code",
         "codex"
       ],
-      "updated_at": "2026-12-18T13:10:08Z"
+      "updated_at": "2026-12-18T17:39:50Z"
+    },
+    {
+      "full_name": "PopostAI/popost",
+      "name": "popost",
+      "owner": "PopostAI",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/357261964?v=4",
+      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+      "url": "https://github.com/PopostAI/popost",
+      "preview_image": "https://opengraph.githubassets.com/132516bde08a91a867793fd7a279d3593db95af4bd81d529df0359859096082c/PopostAI/popost",
+      "stars": 4499,
+      "stars_display": "4.5k",
+      "forks": 392,
+      "forks_display": "392",
+      "language": "HTML",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "carousel-generator",
+        "claude-code"
+      ],
+      "updated_at": "2026-12-17T06:17:11Z"
     },
     {
       "full_name": "clipy-recorder/clipy",
@@ -96,9 +118,9 @@
       "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
       "url": "https://github.com/clipy-recorder/clipy",
       "preview_image": "https://repository-images.githubusercontent.com/1467736489/b2536cf0-7a75-4f91-aeee-2135c3d4cf90",
-      "stars": 4106,
+      "stars": 4137,
       "stars_display": "4.1k",
-      "forks": 4806,
+      "forks": 4817,
       "forks_display": "4.8k",
       "language": "Rust",
       "topics": [
@@ -111,48 +133,26 @@
       "updated_at": "2026-12-10T23:04:33Z"
     },
     {
-      "full_name": "PopostAI/popost",
-      "name": "popost",
-      "owner": "PopostAI",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/357261964?v=4",
-      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
-      "url": "https://github.com/PopostAI/popost",
-      "preview_image": "https://opengraph.githubassets.com/132516bde08a91a867793fd7a279d3593db95af4bd81d529df0359859096082c/PopostAI/popost",
-      "stars": 4034,
-      "stars_display": "4.0k",
-      "forks": 373,
-      "forks_display": "373",
+      "full_name": "doorlessai/explainer-video",
+      "name": "explainer-video",
+      "owner": "doorlessai",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/368850227?v=4",
+      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code \u2014 $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "preview_image": "https://opengraph.githubassets.com/01c22ae54a1e75900f6aca8ec2d40fdb01ec278a71d9e06cd3e749e9232d585e/doorlessai/explainer-video",
+      "stars": 3548,
+      "stars_display": "3.5k",
+      "forks": 536,
+      "forks_display": "536",
       "language": "HTML",
       "topics": [
         "agent-skills",
-        "ai-agents",
-        "ai-video",
-        "carousel-generator",
-        "claude-code"
+        "claude-code",
+        "claude-skills",
+        "code-animation",
+        "codex"
       ],
-      "updated_at": "2026-12-17T06:17:11Z"
-    },
-    {
-      "full_name": "qianyiai/KuroCat",
-      "name": "KuroCat",
-      "owner": "qianyiai",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/77205788?v=4",
-      "description": "KuroCat \u2014 Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)",
-      "url": "https://github.com/qianyiai/KuroCat",
-      "preview_image": "https://repository-images.githubusercontent.com/1466700014/cfce7876-d466-4cce-b898-4ad0210a51eb",
-      "stars": 3507,
-      "stars_display": "3.5k",
-      "forks": 444,
-      "forks_display": "444",
-      "language": "TypeScript",
-      "topics": [
-        "3d",
-        "ai-companion",
-        "android",
-        "bongo-cat",
-        "bongocat"
-      ],
-      "updated_at": "2026-12-18T10:51:10Z"
+      "updated_at": "2026-12-18T05:23:44Z"
     },
     {
       "full_name": "mrnote-ai/MRNote",
@@ -162,7 +162,7 @@
       "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
       "url": "https://github.com/mrnote-ai/MRNote",
       "preview_image": "https://opengraph.githubassets.com/ed28d401eccdce646081856e98dfa2a7c22e1f1438c7a0f14c61d3f9b2b9aab5/mrnote-ai/MRNote",
-      "stars": 3504,
+      "stars": 3533,
       "stars_display": "3.5k",
       "forks": 257,
       "forks_display": "257",
@@ -177,26 +177,26 @@
       "updated_at": "2026-12-12T22:49:07Z"
     },
     {
-      "full_name": "doorlessai/explainer-video",
-      "name": "explainer-video",
-      "owner": "doorlessai",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/368850227?v=4",
-      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code \u2014 $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-      "url": "https://github.com/doorlessai/explainer-video",
-      "preview_image": "https://opengraph.githubassets.com/01c22ae54a1e75900f6aca8ec2d40fdb01ec278a71d9e06cd3e749e9232d585e/doorlessai/explainer-video",
-      "stars": 3452,
+      "full_name": "qianyiai/KuroCat",
+      "name": "KuroCat",
+      "owner": "qianyiai",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/77205788?v=4",
+      "description": "KuroCat \u2014 Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)",
+      "url": "https://github.com/qianyiai/KuroCat",
+      "preview_image": "https://repository-images.githubusercontent.com/1466700014/cfce7876-d466-4cce-b898-4ad0210a51eb",
+      "stars": 3512,
       "stars_display": "3.5k",
-      "forks": 525,
-      "forks_display": "525",
-      "language": "HTML",
+      "forks": 445,
+      "forks_display": "445",
+      "language": "TypeScript",
       "topics": [
-        "agent-skills",
-        "claude-code",
-        "claude-skills",
-        "code-animation",
-        "codex"
+        "3d",
+        "ai-companion",
+        "android",
+        "bongo-cat",
+        "bongocat"
       ],
-      "updated_at": "2026-12-18T05:23:44Z"
+      "updated_at": "2026-12-18T14:40:33Z"
     },
     {
       "full_name": "sai2fast/zword",
@@ -206,7 +206,7 @@
       "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "url": "https://github.com/sai2fast/zword",
       "preview_image": "https://repository-images.githubusercontent.com/1486665636/975339f9-79a4-4542-9bd7-7bb284deba36",
-      "stars": 3268,
+      "stars": 3274,
       "stars_display": "3.3k",
       "forks": 401,
       "forks_display": "401",
@@ -219,6 +219,6 @@
   "search_query": "ai created:>2026-11-18",
   "days": 30,
   "limit": 10,
-  "total_count": 790058,
-  "fetched_at": "2026-12-18T13:11:12.794952+00:00"
+  "total_count": 795125,
+  "fetched_at": "2026-12-18T18:16:25.414963+00:00"
 }
