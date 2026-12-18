@@ -25,51 +25,61 @@
       "description": "An AI-generated algorithm claims subexponential time against elliptic curve cryptography but remains impractical for 256-bit keys."
     },
     {
-      "headline": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development",
+      "headline": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRjRLZFl0dWpYZW9oS2l5RkR0YU9rUWR5aHpoSWViZkN0VktrSFZfd1hQdlh1T1E2enduZEdkZHhfbFktRXp1REcxRE8xYnBQTThKQjJzLTZtVlpwTkdFaGtsUFh2cnJYX05fSlAtRVd6MGVZdFg2VmptYzZ6UWtmbzJHVGQwVTR0S1ZLWjdMUmF2dXJlNC10TVZUbF9US19KX2d1T0t6UDdldXQ0Q3c?oc=5",
+      "pub_date": 1797571856.0,
+      "article_url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Fidelity's Timmer Says Bitcoin and Bonds Have Swapped Places in 3-Month Returns",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21rbUY0aWZwbEpIMnhBeHdxeS0zMlVVbXVMTHBwTFBpa1FSS055N05JY3h4WGhKbFhsa0xWczBpakplNUhDN3loMlUyWE1QZElZMlNkcGhwNnFXQTB2QlNyMTZldDlKZUN4YmNNX3cyd1JUakkxaXFEVFAtR1hZZUVzNzJ6YjJXWWFVVUtfZlV5VXRGcHc?oc=5",
-      "pub_date": 1797548646.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-17-230406006.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/f93ef6fc0300c7f1a20b89e91b1227090a262a24b22cc10e8037a24c2083193b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Ff99be53a8fda2c797bf1ef2cb9986534.jpg",
-      "description": "A favorable SEC development and a sharp rebound in technology stocks helped lift cryptocurrency prices, although persistent institutional outflows raise questions about the rally's staying power."
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVGxza2kyelRQTUl2aTI4cGZ1Y3Itek5XZUZWTVlxWFJzTFdUM0paaDM1azktRmpkUjAtMXVzcVpKZ0kyLXJDUHJMQW5acTVveFJ3dWFvRUJVS1NqRTFLamJ4a21mSDdEUnp0ZGdHSlFSaVFhTEc4VjZRX2FRa3VjSnhqdXBiLXFNYW5rQlZ4SFp6UlhNVk9rLUpGblBPZEhQSXc?oc=5",
+      "pub_date": 1797570000.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/fidelitys-timmer-says-bitcoin-bonds-050000483.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/5117dea92e01ff287a579eb3e9249886956e503511ed47bf455e0bd6556de197/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2F9ed4890e8c10ba86a2bcc33bb1ffdeba.jpg",
+      "description": "Fidelity's Jurrien Timmer says bonds now top his 3-month ranking while Bitcoin sits last, a flip from 3 months ago."
     },
     {
-      "headline": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker\u2019s Reviews Vendor",
-      "source": "Yahoo Tech",
-      "source_url": "https://tech.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMjV6eGZ0dlBQcmU1VGZNeDZreGk0RTN4eldja1VjR1A2Qm5veEhFZDlZQ2VoUVNDZkV0dzd1ZGtFTVBGQk9Od0VobTMyd1hQYUZYVENJWm11RHZaXzcyWkRVWVYwb2dCYjFVNzcycGNtRUhsaDRiWXJLaUtZaVJ1Y3JBaWNCVVIyVkJOdjEyY0o0Z0thZmZ3eDFIOA?oc=5",
-      "pub_date": 1797548381.0,
-      "article_url": "https://tech.yahoo.com/cybersecurity/articles/ledger-customer-data-exposed-again-225941325.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/3e645a78f7fa2a806ecf7013aa4b3e85eb2d8c738817e13425931100a2690dfc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdecrypt_157%2Fb81f59373ab8efef87e434e1cba310f1.jpg",
-      "description": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company\u2019s support staff."
+      "headline": "Crypto thefts soar past $9bn to new high, researchers say",
+      "source": "BBC",
+      "source_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jRzdMX0oxTkg5MDNWSk85VE9DMktuVzNYM1FEOUxWNUNSXzJseXJjQVJNNEt3TFlzSUZMSjNQSFI0bGFVWW9hREtZU1JOZy1DS25FOFU5WlpjSWM?oc=5",
+      "pub_date": 1797560008.0,
+      "article_url": "https://www.bbc.com/news/articles/cr15ee24ll50o",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
+      "description": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange."
     },
     {
-      "headline": "Opinion | Bitcoin\u2019s plunge shows why the \u2018digital Fort Knox\u2019 was always absurd",
-      "source": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlB6Vy02VzFrcmUzcHpTcFhaU2l3MVFCSENCUkVRblZCX0RGeURMOFZZcDFBeHh1T042bEluYXFhV0VDSlQxdjV3TjR5S25XVjFPU3lKMG9nXzdDWGVWYXZzVTktQkJ1al9Xb1hERGJJSTVSX0lDMUY2Wkk2cGlHbzZPQ1hyX1NPcHFMQlNkTTJhZGVXZUN5ZFNTZjFCMG1qdUlhcU9QWU56Z25CRmFOQ0RESlR2TmM5V2c?oc=5",
-      "pub_date": 1797392549.0,
-      "article_url": "https://www.washingtonpost.com/opinions/2026/12/15/bitcoin-price-crash-exposes-risks-strategic-cryptocurrency-reserve/",
-      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/HVJJOKWHAYDSHOSBFRKMPSTGFQ_size-normalized.jpg&w=1440",
-      "description": "The sell-off exposes the risks of government speculation."
+      "headline": "Bitcoin Faces a Familiar Foe as Playing It Safe Pays Nearly 5%",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbHNEWTVaUVY5Mk5qZERPdDhPVXVXalN4NWNTem5odGVkVFJ5MXBtVVMxdS1PQmdUb2JjZ0l0cHQwR3pCV281TkdoejhnMGlPVnNsYlNFc2hXay12QnNnQmR4Qy1BVWNaTE5SVTZFSUJ6ZFN2aEIwT2xOakZUbmlJN09YU1NtZXZUNlR4Ml80V3Y0azZ4SnQ0NHlDLXNibHFhSWk4dnJKU1pDR3A5U2VkT3BB?oc=5",
+      "pub_date": 1797552420.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-17/bitcoin-faces-a-familiar-foe-as-playing-it-safe-pays-nearly-5",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "Maine victims lost millions in Bitcoin ATM scam. Here\u2019s how much they\u2019re getting back",
-      "source": "WGME",
-      "source_url": "https://wgme.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRXBhV2VuMmptUEZta1RIS2pRcW1Tb2htcUVIUHdRTnNJZW5KeWRrRUd6Y1k2cFhyN3FoTzZQbTZua2JHREpyVHA4aTRrS3Jsb3pJNUhUX1hwQTIzN0NidXN2d096NWtKVXhOd3ZCVzJHWERCcFdWRS1YVUFDMnNYZXRoZVZPSHRoS1Q4cFBibzgzbzJHYjJQZVh5b2wzNHI2Y2NoT2ViMlp4OFNqQk9XMA?oc=5",
-      "pub_date": 1797537883.0,
-      "article_url": "https://wgme.com/news/i-team/maine-victims-lost-millions-in-bitcoin-atm-scam-heres-how-much-theyre-getting-back",
-      "image": "https://wgme.com/resources/media2/16x9/1280/1320/center/90/0a1b2a1f-3938-49ab-b516-10ed3f94224a-IMG_2633.MOV_frame_8.jpeg",
-      "description": "WGME CBS 13 provides news, sports, weather and local event coverage in the Portland, Maine area including Lewiston, Augusta, Brunswick, Westbrook, Biddeford, Saco, Sanford, South Portland, Kennebunk, Bangor, Freeport, Buxton, Windham, Auburn, Waterville, Scarborough, Gorham, Yarmouth, Standish, Falmouth, Poland, Rockland, Bath."
+      "headline": "2 scammed of $18K in Westmoreland bitcoin scheme",
+      "source": "TribLIVE.com",
+      "source_url": "https://triblive.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRTVsVDRYVm9LcHJvc1oxdjE0SkxjSGRuY2dDanBOc0l2cGYwQWtMZjVYU0I3OHhUblBQMzBQNlFyMFF4SEVidTFXdm9GMk9aSDZFLXE5NVRDRVBnbVNFOWRlLXR4T0pNRHRYN0VNU2xNRUxJWjlRNVhTZ213ckgxVThIMXN2akVBZGg3Uy1uMGctNFU3NWd4UlVkbFM?oc=5",
+      "pub_date": 1797544719.0,
+      "article_url": null,
+      "image": null,
+      "description": null
     },
     {
       "headline": "Current price of Bitcoin for December 17, 2026",
       "source": "Fortune",
       "source_url": "https://fortune.com",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1N3QyX1pzRC1NVVMzbmZvNXlya3NINXY1RkUxU29OeGFJcWtlVjR4b3NDTmQ0a0I1RjZXV1N4R2NaTjBtTW42eUtseFVtdlNmbHdBSVp6ZHludnV2MVJmdVpuQXUzeHc?oc=5",
-      "pub_date": 1797508914.0,
+      "pub_date": 1797523264.0,
       "article_url": "https://fortune.com/article/price-of-bitcoin-12-17-2026/",
       "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Bitcoin-Dec-17.jpg?resize=1200,600",
       "description": "Bitcoin runs on a P2P network instead of being controlled by the government, a bank, etc. It lets you send value directly to someone else without a middleman."
@@ -85,26 +95,16 @@
       "description": "After a federal agency's early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000."
     },
     {
-      "headline": "Bitcoin Faces a Familiar Foe as Playing It Safe Pays Nearly 5%",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbHNEWTVaUVY5Mk5qZERPdDhPVXVXalN4NWNTem5odGVkVFJ5MXBtVVMxdS1PQmdUb2JjZ0l0cHQwR3pCV281TkdoejhnMGlPVnNsYlNFc2hXay12QnNnQmR4Qy1BVWNaTE5SVTZFSUJ6ZFN2aEIwT2xOakZUbmlJN09YU1NtZXZUNlR4Ml80V3Y0azZ4SnQ0NHlDLXNibHFhSWk4dnJKU1pDR3A5U2VkT3BB?oc=5",
-      "pub_date": 1797543269.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-17/bitcoin-faces-a-familiar-foe-as-playing-it-safe-pays-nearly-5",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Bitcoin's 50% Rout in 2026 Deals Blow to Its Hedging Credentials",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVUMzSVVKcTVJbUd5REdOaFNHQXByY3JWLWlPTnZhNlMyRm9hVm9xbFpFRTZaT0ZDZXNCZjFYdjFfQjM1eUJrZTdXQTdIWWdndTV0MjNDV0Z3VGhMa0dWZUZWRGRVVHVaRkNDMHp4UzIyUGZLczhKcF9Wel9KbGdYVU5XeS1fLUE1Wm9BTHlHMDkwcHR2NXc?oc=5",
-      "pub_date": 1797415994.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-50-rout-2026-deals-062051502.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/16f12edcc19c657a351c2dd08a35ce0fd650551b668ba48306658a4e8243c6c0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_holding_pen_162%2F0ac28edf7e9948fb96739bf29e46a6d7.jpg",
-      "description": "Bitcoin is ending a tumultuous year in much worse condition than traditional assets, dealing a blow to its billing as a hedge against uncertainty."
+      "headline": "Maine victims lost millions in a Bitcoin ATM scam. Here\u2019s how much they\u2019re getting back",
+      "source": "WGME",
+      "source_url": "https://wgme.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRXBhV2VuMmptUEZta1RIS2pRcW1Tb2htcUVIUHdRTnNJZW5KeWRrRUd6Y1k2cFhyN3FoTzZQbTZua2JHREpyVHA4aTRrS3Jsb3pJNUhUX1hwQTIzN0NidXN2d096NWtKVXhOd3ZCVzJHWERCcFdWRS1YVUFDMnNYZXRoZVZPSHRoS1Q4cFBibzgzbzJHYjJQZVh5b2wzNHI2Y2NoT2ViMlp4OFNqQk9XMA?oc=5",
+      "pub_date": 1797538306.0,
+      "article_url": "https://wgme.com/news/i-team/maine-victims-lost-millions-in-bitcoin-atm-scam-heres-how-much-theyre-getting-back",
+      "image": "https://wgme.com/resources/media2/16x9/1280/1320/center/90/0a1b2a1f-3938-49ab-b516-10ed3f94224a-IMG_2633.MOV_frame_8.jpeg",
+      "description": "WGME CBS 13 provides news, sports, weather and local event coverage in the Portland, Maine area including Lewiston, Augusta, Brunswick, Westbrook, Biddeford, Saco, Sanford, South Portland, Kennebunk, Bangor, Freeport, Buxton, Windham, Auburn, Waterville, Scarborough, Gorham, Yarmouth, Standish, Falmouth, Poland, Rockland, Bath."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-18T00:54:31.231046+00:00"
+  "fetched_at": "2026-12-18T06:17:15.083803+00:00"
 }

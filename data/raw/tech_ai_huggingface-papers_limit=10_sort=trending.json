@@ -16,7 +16,7 @@
       "num_comments": 7,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/microsoft/FreeHand",
-      "github_stars": 12882,
+      "github_stars": 13092,
       "project_page": "https://microsoft.github.io/FreeHand/"
     },
     {
@@ -37,6 +37,25 @@
       "github_repo": "https://github.com/QwenLM/Qwen-SVG",
       "github_stars": 3465,
       "project_page": "https://qwen.ai/blog?id=qwen-svg&show-html=home"
+    },
+    {
+      "id": "2612.27220",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "authors": "Or Tal, Yossi Adi",
+      "organization_name": "meta-llama",
+      "organization_fullname": "Meta Llama",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/646cf8084eefb026fb8fd8bc/oCTqufkdTkjyGodsx1vo1.png",
+      "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of separating a given mixture to 12 instrument group tracks (stems). Expanding the task from 4 to 12 demands greater sensitivity to instrument-specific cues due to finer distinctions in the target distribution, e.g., sparsity, spectral (or timbral) entanglement, etc. DeFormer addresses these challenges by combining an architecture that extends cross-source interaction during separation with a training recipe adapted to sparse and skewed supervision. On our held-out set, DeFormer reaches 6.59 dB mean cSDR over 12 targets, 1.06 dB ahead of the closest of four baselines we retrain at the same target count. DeFormer also demonstrates a notable gap in subjective performance on both general audio quality and adjacent source bleeding, measured in a conducted human study involving domain-expert annotators with professional music production backgrounds.",
+      "ai_summary": "DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supervision.",
+      "hf_url": "https://huggingface.co/papers/2612.27220",
+      "arxiv_url": "https://arxiv.org/abs/2612.27220",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27220.png",
+      "upvotes": 15,
+      "num_comments": 2,
+      "published_at": "2026-12-15T19:00:00.000Z",
+      "github_repo": "https://github.com/facebookresearch/DeFormer",
+      "github_stars": 132,
+      "project_page": "https://facebookresearch.github.io/DeFormer"
     },
     {
       "id": "2508.02739",
@@ -92,7 +111,7 @@
       "num_comments": 5,
       "published_at": "2026-10-08T20:00:00.000Z",
       "github_repo": "https://github.com/google-research/harness2",
-      "github_stars": 29219,
+      "github_stars": 29251,
       "project_page": "https://harness2.github.io/"
     },
     {
@@ -111,7 +130,7 @@
       "num_comments": 0,
       "published_at": "2026-08-14T20:00:00.000Z",
       "github_repo": "https://github.com/farbodtavakkoli/OTel",
-      "github_stars": 1632,
+      "github_stars": 1690,
       "project_page": "https://huggingface.co/farbodtavakkoli"
     },
     {
@@ -168,30 +187,11 @@
       "num_comments": 3,
       "published_at": "2026-12-06T19:00:00.000Z",
       "github_repo": "https://github.com/NVlabs/nanolize",
-      "github_stars": 1440,
+      "github_stars": 1451,
       "project_page": "https://nvlabs.github.io/nanolize/"
-    },
-    {
-      "id": "2612.11568",
-      "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
-      "authors": "Yang Liu, Bo Wang, Enxi Wang et al. (13 authors)",
-      "organization_name": null,
-      "organization_fullname": null,
-      "organization_avatar": null,
-      "summary": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against the explicit focus in each follow-up reply. This focus falls before the end of the reply in nearly half of all turns, concentrating interaction friction while new post-focus content sees under 1% proactive uptake. Controlled multi-turn experiments further show that limiting per-turn reception degrades task success and can collapse collaboration, whereas front-loading precisely predicted focus without altering reply text cuts dialogue turns and restores completion. Yet current methods struggle to predict user focus accurately. All evaluated LLMs score below 46% in top-1 hit rate on such mid-response turns, where accuracy does not reliably scale with general capability. User profiling, long-term memory, and personal agent frameworks likewise yield limited gains. Supervised fine-tuning captures partial signal, yet introduces position shortcuts and catastrophic forgetting. Together, these findings show that anticipating what matters to users right now remains a key challenge for attention-aligned interactive AI.",
-      "ai_summary": "Anticipating the user's immediate focus within assistant replies remains difficult for current LLMs and related methods, though front-loading predicted focus can reduce dialogue turns and improve task completion.",
-      "hf_url": "https://huggingface.co/papers/2612.11568",
-      "arxiv_url": "https://arxiv.org/abs/2612.11568",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11568.png",
-      "upvotes": 98,
-      "num_comments": 2,
-      "published_at": "2026-12-06T19:00:00.000Z",
-      "github_repo": "https://github.com/Linxi000/attention-misalignment",
-      "github_stars": 55,
-      "project_page": null
     }
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-18T00:54:09.309320+00:00"
+  "fetched_at": "2026-12-18T06:17:04.158874+00:00"
 }
