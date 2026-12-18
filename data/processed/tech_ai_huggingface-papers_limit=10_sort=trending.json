@@ -12,7 +12,7 @@
       "hf_url": "https://huggingface.co/papers/2612.02442",
       "arxiv_url": "https://arxiv.org/abs/2612.02442",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02442.png",
-      "upvotes": 124,
+      "upvotes": 111,
       "num_comments": 7,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/microsoft/FreeHand",
@@ -31,11 +31,11 @@
       "hf_url": "https://huggingface.co/papers/2612.15631",
       "arxiv_url": "https://arxiv.org/abs/2612.15631",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15631.png",
-      "upvotes": 95,
+      "upvotes": 97,
       "num_comments": 6,
       "published_at": "2026-12-08T19:00:00.000Z",
       "github_repo": "https://github.com/QwenLM/Qwen-SVG",
-      "github_stars": 3465,
+      "github_stars": 3486,
       "project_page": "https://qwen.ai/blog?id=qwen-svg&show-html=home"
     },
     {
@@ -92,7 +92,7 @@
       "num_comments": 3,
       "published_at": "2026-07-27T20:00:00.000Z",
       "github_repo": "https://github.com/zju3dv/INTACT-JEPA",
-      "github_stars": 1293,
+      "github_stars": 1346,
       "project_page": "https://zju3dv.github.io/INTACT-JEPA/"
     },
     {
@@ -149,7 +149,7 @@
       "num_comments": 2,
       "published_at": "2026-12-14T19:00:00.000Z",
       "github_repo": "https://github.com/baidu/Unlimited-SVG",
-      "github_stars": 5584,
+      "github_stars": 5649,
       "project_page": "https://unlimited-svg.github.io"
     },
     {
@@ -164,11 +164,11 @@
       "hf_url": "https://huggingface.co/papers/2612.05429",
       "arxiv_url": "https://arxiv.org/abs/2612.05429",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05429.png",
-      "upvotes": 190,
+      "upvotes": 184,
       "num_comments": 3,
       "published_at": "2026-12-02T19:00:00.000Z",
       "github_repo": "https://github.com/shengshu-ai/Vidu-S3",
-      "github_stars": 1830,
+      "github_stars": 1844,
       "project_page": "https://github.com/shengshu-ai/Vidu-S3"
     },
     {
@@ -193,5 +193,5 @@
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-18T06:17:04.158874+00:00"
+  "fetched_at": "2026-12-18T13:11:24.606786+00:00"
 }
