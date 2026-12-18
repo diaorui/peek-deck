@@ -5,6 +5,16 @@
   "search_query": "robotics",
   "articles": [
     {
+      "headline": "Beyond the hype: The race to bring robots into everyday life in Asia",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrWVVvT3UtQnEySFRoSEpGZ3VFN0xnZzNVbTR3Wmk5cHFjbEE2UVhaR3RLdlNZdThSWHdJRlhFU3ZYWndRR1pmTHRqd1NkLWsxTDNyV2dPTnNuZjJQNjZmYUJnTkYyR1o0allKU2Vn0gFzQVVfeXFMTVBycVN4OFZOOE9BN2djNmVEcW9nSmp3ZVlIWWVzRmx0RVE2Yk1lRk1jQldJaXlUVWpxWmpNc09GODNsemRVaE1XOVF2d2owcmVxSEFTWjZQRU9hYTNGUlJ1bFQ2dWttVW5HdlJwUl9SRmJ3NA?oc=5",
+      "pub_date": 1797473340.0,
+      "article_url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108241113-1765539884437-gettyimages-2250716809-vcg111608459171.jpeg?v=1765539957&w=1920&h=1080",
+      "description": "Singapore\u2019s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China\u2019s robotics industry faces a shakeout."
+    },
+    {
       "headline": "Physical Intelligence unveils a new robot brain as OpenAI\u2019s Skydive fuels talk of a \u2018ChatGPT moment\u2019 for robotics",
       "source": "Fortune",
       "source_url": "https://fortune.com",
@@ -15,24 +25,34 @@
       "description": "The new Physical Intelligence model combines language, reasoning, and motor skills"
     },
     {
-      "headline": "Ping-Pong Robot Is a Breakthrough for Humanoids",
-      "source": "IEEE Spectrum",
-      "source_url": "https://spectrum.ieee.org",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82MnBOMXFnOVhac2VrUUxxSTd6SFpucW15N2xtNlo5ZVJMZmd3b2FoMmZZQk1lSHJwcXJrYWhNWU81eFBlbXBodWowY2lHN216aENET1JYdmREUzdzRTJr?oc=5",
-      "pub_date": 1797433379.0,
-      "article_url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
-      "image": "https://spectrum.ieee.org/media-library/a-humanoid-robot-with-several-head-mounted-cameras-holding-a-ping-pong-paddle-in-its-hand.jpg?id=68888098&width=1200&height=600&coordinates=0%2C1032%2C0%2C218",
-      "description": "Handling a fast, tiny ball tests real-world humanoid robots"
+      "headline": "Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AI",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYVlHeHhFYnVQN0ZVRl96ZXREMlVZaVN1alk1eUU1bm5jOUhEb3N0LW1hT2cwTlZLYThBTVpZWE5LdzBUREpGbllMM3RkNW1rUUdOc25QSkllQWtQQjZEZV9ESzExYW5qVDhteW1FNUZFaFhNT1VVYmdWeW8tUzNKZ3B3WUM1M0FEOTZtekkyTU5iX1c3dC1YR1VjN2JHR1liaDFYVTRIa3VrU0h0a01J?oc=5",
+      "pub_date": 1797455100.0,
+      "article_url": "https://finance.yahoo.com/technology/ai/articles/agility-robotics-highlights-growing-commercial-210500694.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/3cd9fda61775698dae159f9fa6634820f47b4bd3180afe927d7ca7d506fad48f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2Fd01df7041b2ffc2b398006999f342b03.jpg",
+      "description": "Expanded Enterprise Customer Pipeline, Entry into New Market Verticals and Progress on Digit 5 Support Next Phase of Growth Company Management to Host Business Update Call Today at 4:30 p.m. ET SALEM, Ore., Dec. 16, 2026 (GLOBE NEWSWIRE) -- Agility\u2122 (Nasdaq: AGLT), a leading humanoid robotics and physical AI company, today provided an update on its business, highlighting growing enterprise demand, continued advances in physical AI and next-generation product development, and progress against the"
     },
     {
-      "headline": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44TVAtNWRZcFMxQ1hUZ2pjM3hFcXhPZGdMVHQ0R3dSaUNJSHdjeml0eFZvYzlxWTVKOXZFSy1CR0NabEdJejQtc0FmRnp5dHlGSzVOeGlicHd4NklJc09tdml0SVVOTzJydjVZSGJGMmZzTlMyYnY2aQ?oc=5",
-      "pub_date": 1797501756.0,
-      "article_url": null,
-      "image": null,
-      "description": null
+      "headline": "Humanoid Robots Could Go Mainstream in 2027: 2 Robotics ETFs to Watch as Factory Automation Takes Off",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXFoczFMVEJlM1NkSWplQm9fVk9VX1RtcUx2M01XbVlvZkJYWFJqUi1kZlVfS0EtX1oxWkJjVWo0T3dJd3lLMnNCOUMwY0N4QUt6NVY2MEFsaXNWdWd6cmJCa21fcWVKb1JYSmE3SXYwOHUtT0NfYms0dUFjOS1nZVFmRUtWMXlTN1lEWHBQSV83S0xLUGFJd3VPM0xrc2M4NWlF?oc=5",
+      "pub_date": 1797438606.0,
+      "article_url": "https://finance.yahoo.com/technology/ai/articles/humanoid-robots-could-mainstream-2027-163006879.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/21fa508de9f881f599e3bbf85101563a4b9978bad793f0e361df7a3522c151c2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2F5335e92a04b2b4afc06be6bd6eda9019.jpg",
+      "description": "Quick Read Humanoid robots could go from dozens of units to hundreds or thousands in 2027, and some major players could reach tens of thousands, according to RoboStrategy founder Andrew Kang. Factories and warehouses are likely to adopt them first,..."
+    },
+    {
+      "headline": "'This thing is not going to Mars': Inside the chaos at a billion-dollar robotics startup",
+      "source": "Business Insider",
+      "source_url": "https://www.businessinsider.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSHhiQU1DVndwYWtsQllzSHpVbGhzbFdSSVlHYnNvMFdqSGtVS0VPUUVVWkFRbnR2RkMtN1Y4ekZJeDhRWEpBdVFMbmxxNGtoUkdfdW5WdTN6dXptQWNxSDYyRExfTGFaWEtrYTRlM3NsblBmY24tYWR3cmxUYUFzSkpXSlZEdlVQTkhKLQ?oc=5",
+      "pub_date": 1797549600.0,
+      "article_url": "https://www.businessinsider.com/foundation-humanoid-robot-startup-eric-trump-2026-12",
+      "image": "https://i.insider.com/6b230317332880fa2c3ad592?width=1200&format=jpeg",
+      "description": "Twelve former Foundation workers detail financial crunches, exhausting shifts, and product delays at the high-flying robotics venture advised by Eric Trump."
     },
     {
       "headline": "China shows off military robots, drones and fighter jets as U.S. tightens grip on chips",
@@ -45,24 +65,14 @@
       "description": "Humanoid and dog-like military robots, stealth jets and swarming drones were all on display at China\u2019s International Aviation and Aerospace Exhibition in Zhuhai. But questions still remain about what\u2019s inside the cutting-edge tech as the United States tries to limit Nvidia chips entering the country. NBC News\u2019 Janis Mackey Frayer reports."
     },
     {
-      "headline": "Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AI",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYVlHeHhFYnVQN0ZVRl96ZXREMlVZaVN1alk1eUU1bm5jOUhEb3N0LW1hT2cwTlZLYThBTVpZWE5LdzBUREpGbllMM3RkNW1rUUdOc25QSkllQWtQQjZEZV9ESzExYW5qVDhteW1FNUZFaFhNT1VVYmdWeW8tUzNKZ3B3WUM1M0FEOTZtekkyTU5iX1c3dC1YR1VjN2JHR1liaDFYVTRIa3VrU0h0a01J?oc=5",
-      "pub_date": 1797455100.0,
-      "article_url": null,
+      "headline": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44TVAtNWRZcFMxQ1hUZ2pjM3hFcXhPZGdMVHQ0R3dSaUNJSHdjeml0eFZvYzlxWTVKOXZFSy1CR0NabEdJejQtc0FmRnp5dHlGSzVOeGlicHd4NklJc09tdml0SVVOTzJydjVZSGJGMmZzTlMyYnY2aQ?oc=5",
+      "pub_date": 1797547953.0,
+      "article_url": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
       "image": null,
       "description": null
-    },
-    {
-      "headline": "Beyond the hype: The race to bring robots into everyday life in Asia",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrWVVvT3UtQnEySFRoSEpGZ3VFN0xnZzNVbTR3Wmk5cHFjbEE2UVhaR3RLdlNZdThSWHdJRlhFU3ZYWndRR1pmTHRqd1NkLWsxTDNyV2dPTnNuZjJQNjZmYUJnTkYyR1o0allKU2Vn0gFzQVVfeXFMTVBycVN4OFZOOE9BN2djNmVEcW9nSmp3ZVlIWWVzRmx0RVE2Yk1lRk1jQldJaXlUVWpxWmpNc09GODNsemRVaE1XOVF2d2owcmVxSEFTWjZQRU9hYTNGUlJ1bFQ2dWttVW5HdlJwUl9SRmJ3NA?oc=5",
-      "pub_date": 1797473340.0,
-      "article_url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108241113-1765539884437-gettyimages-2250716809-vcg111608459171.jpeg?v=1765539957&w=1920&h=1080",
-      "description": "Singapore\u2019s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China\u2019s robotics industry faces a shakeout."
     },
     {
       "headline": "The best of times, the worst of times: robotics investing in 2026",
@@ -75,36 +85,26 @@
       "description": null
     },
     {
-      "headline": "Qualcomm Wants To Do For Robots What It Did For Smartphones",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcm1Zd1ZKWGlUU2pfclBTdzQtSVl3M2N0enNXN0dLUFpWN2wyM2ptN0k3TUlrU3JhUXFFVVRHRlB4TEcybjdLcHZyaFpOQ19VWWx1aTlWYl93UXlCTXoxV0t0a3ZPekx2My1tS0pmQUxXQ1BoMEh1R3A4Q092R0Jsblo2SkdFNjJLdjFzQnVOTE84TEg2ZDFuSW1RaFh2Q3ZrLVUwcGRoU05BcnotVDhKdl8tVQ?oc=5",
-      "pub_date": 1797469438.0,
-      "article_url": "https://www.forbes.com/sites/johnkoetsier/2026/12/16/qualcomm-wants-to-do-for-robots-what-it-did-for-smartphones/",
+      "headline": "York Space bets on military robots to boost satellite demand",
+      "source": "SpaceNews",
+      "source_url": "https://spacenews.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1RZa0tSSUgxa252aEk0eXhiZHZvcW5WTmlMX3FaVHd4UTUxdUFfQU9sQUV2cmh0MWVjNlVmVkJGQ2FMR2VSRHV4M2F2REdCR0pfQmJmbW01OFFRY0N4dWppUi1aUDh5b1BRLUZhbExDcGlOR0pIVDBVMlhTV0JDR05QblBYbHJFeGtF?oc=5",
+      "pub_date": 1797507000.0,
+      "article_url": "https://spacenews.com/york-space-bets-on-military-robots-to-boost-satellite-demand/",
       "image": null,
       "description": null
     },
     {
-      "headline": "AI taught robots to think. Now they need to learn to move.",
-      "source": "MIT Technology Review",
-      "source_url": "https://www.technologyreview.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fUDlkbjl2SkNzVkdtN3k2RFhBbmI4Uzd2b3lRQllfQXlyUFdrS2RJVWxQeG5YZ1YxbEN3Yi11c2RpYUJXU1hCVXRTbmM3LUVEaTBhWVRXMU9wRi1kVEZNT01pYVpEdXhabkthSUd6M2cwR1ZFall3MlNNRVdsUdIBgwFBVV95cUxPOTR6RTRQdTNiaExFaEJUdktuOHJFOUxGLVNDajdkQkJsQ3RHUWE1RHhXbHROWndsTVNQNnBVMkkxS0tXRzVTdDI2cW1tTlQtLUpRcGh6WnB2N2Zja2tZT3dYeWttSGRNMlZUelhZcnhjLTJxUWhuUGFwUVJsUnpZbzNNNA?oc=5",
-      "pub_date": 1797323063.0,
-      "article_url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600",
-      "description": "Frontier models can tell a robot what to do, but carrying those instructions out must be learned on the robot\u2019s body."
-    },
-    {
-      "headline": "Eric Trump\u2019s Robotics Company Is in Deep Financial Trouble",
-      "source": "Futurism",
-      "source_url": "https://futurism.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUzBmck5ZV1dqTGFlSDAzV3ZlNHZmTTZWZ2ZmWE9tS1pTSTJQbjV3bGxpemFvaXdKN21UNTRhOUNfeFV5VVNSNWJ3dWNmZjBTWFlHd0xrX2xNZ3dwZ1gyVXVrSkZMNHZleVN0VXdhamVHNmRYbnZ6d0FQVHZJRU10Q0ltOVhlZlJQVnNkQkZVLWUwR1FoZmc?oc=5",
-      "pub_date": 1797368374.0,
-      "article_url": "https://futurism.com/robots-and-machines/eric-trump-robotics-company-deep-financial-trouble",
-      "image": "https://futurism.com/wp-content/uploads/2026/12/eric-trump-robotics-company-deep-financial-trouble.jpg?w=1200",
-      "description": "The Eric Trump-backed robotics startup Foundation is in deep financial straits, Forbes reports, as it scrambles to secure funding."
+      "headline": "AI\u2019s next frontier is the factory floor",
+      "source": "Financial Times",
+      "source_url": "https://www.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM1FBQzlpZlVRNmdBNFNXV3RJd1BHTFRzbm5XanNzQW9LeVdPU25tWG9jMEp3TjBIdXA0SUEzd3BfbzZlR3Q3LTU2eFFRSkR4WUdKNzBqZTZEbWpDMDk2Mi03M3VydzRwTFZOOFM4TE90YVdrb3paRlhhcWNBRWcxbzdRc2k?oc=5",
+      "pub_date": 1797526820.0,
+      "article_url": "https://www.ft.com/content/f52c7fca-9a64-40e5-a237-71c60d5e36ba?syn-25a6b1a6=1",
+      "image": null,
+      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-17T21:26:21.326596+00:00"
+  "fetched_at": "2026-12-18T00:54:38.141746+00:00"
 }

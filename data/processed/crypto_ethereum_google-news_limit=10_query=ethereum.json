@@ -15,6 +15,16 @@
       "description": "An AI-generated algorithm claims subexponential time against elliptic curve cryptography but remains impractical for 256-bit keys."
     },
     {
+      "headline": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcjJHTGpwanJ4eGpUU2hKYk56Yk9ZQ2lwQ090X19FalM2QXo1WkN6S0Q2bExlVVhPWm1WNHhrTWJZeG15SklIZFFadlRORTlGSElseFpzX1o5eXZiNkZqT3VJSXdOUXVPMjNBTDhYck44a2JNZnZwZWxxQ0p5UlJLSlFyUzl0ZFZJVVRPN1VaakhSUV9iRmptUnVsbUJUQ05GcXh1T3k1SWhBbHNtY2Z2WDBtT0ViTTFSUUFibDF0R2NrZndKTmswQTdOeTVGc0NvZWxzOXFn?oc=5",
+      "pub_date": 1797547446.0,
+      "article_url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/crypto-market-today-dec-17-crypto-rebounds-as-sec-clarifies-defi-lending-rules/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F134c26a468c3f3b6587f13c11dc9855393c31419-2386x1256.jpg&w=1200&op=resize",
+      "description": "A favorable SEC development and a sharp rebound in technology stocks helped lift cryptocurrency prices, although persistent institutional outflows raise questions about the rally's staying power."
+    },
+    {
       "headline": "\u2018Talk Is Cheap\u2019: Kevin O\u2019Leary Doubts Ethereum Will Become the \u2018Standard\u2019 as \u2018Shark Tank\u2019 Star Breaks Down His Blockchain Investment Thesis",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com",
@@ -25,14 +35,14 @@
       "description": "Quick Read Kevin O\u2019Leary says investors should wait for companies to show which blockchains they actually use before investing. He blames too much talk for the current \u201ccrypto winter.\u201d He again argued that Ethereum is too slow to become the..."
     },
     {
-      "headline": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
-      "source": "Decrypt",
-      "source_url": "https://decrypt.co",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1JnR0pDQUcwWWJnWFJSX05lMnZKOGJqWVNtdlVfVklISzNIbzlHSXZYYVhLVTRQN2IxMGpfZFRXanlXd1VjYi1ndk1MQkZKX0YyQy1hTXlOY0U2SWVHdnFDb2dWOFZvWEV5X1NYUl8yVmtaZ001anFXbnVfV1BXUER0MTRVQVJmZVRpWExIZC1yTkh1ZGFYQTRqUQ?oc=5",
-      "pub_date": 1797524818.0,
-      "article_url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
-      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/01/bitcoin-ethereum-decrypt-style-new-01-1-gID_7.jpg",
-      "description": "Justin Drake said Binance was moving into \u201cbunker mode\u201d and urged Tornado Cash users to withdraw within days."
+      "headline": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
+      "source": "The Block",
+      "source_url": "https://www.theblock.co",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPck5xbjRaVm90NmsyUktLWk05blpjcGZIRllNWS1tMmZLMmd5eXo2ejJNRWY3WlI2VGNwMjEwalgxWWY2Qml5bk5IWHVldDQ4MWtSS2lvTnJxQUpHYnJ6TFRhOGVrZHBqX3RnR2MyQVpnVUFGRTk0OVhGS1YzYU9wODZBdkNmU0xhOGc2cHAzTHRXZDZaZlItbWtTLVo4MnFWVGhQaEltUWdWTy1JdFhhZF9WV3BUMjd5MXpUSU5XRHZiYjBQMms4YWttZw?oc=5",
+      "pub_date": 1797524880.0,
+      "article_url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2182159386-scaled.jpg",
+      "description": "S&P Global highlighted Ethereum's operational resilience while flagging Base's centralized dependencies and uptime risks."
     },
     {
       "headline": "Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears",
@@ -45,24 +55,44 @@
       "description": null
     },
     {
-      "headline": "Ethereum Beats Solana and Base in S&P\u2019s Risk Test, Scoring 12 Out of 12",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSmpWajYzNWFDa3BGZ2VnR2x3cldmdGN1T3E3QVluNHBnMW9fcl9pVVh5M0ZIUUlJVVVGY3hFZFIxbjZXbk9CMThiT0JlaW9mZEtFN09IdURVUkg1WF9xdEJQYjJ4VU1wTWxYcG5iX3AyR0lQQnVqUWFpQlcyOGowMzVoSEdFWkpieWlYTVF5b0JxOEZibDZ1ZUROME5neVRXTG9GRDQ3X3FHYkN5RFE4bTVGMkZKZlk0b0hjWWgzdGQ0Z0JyZVRr?oc=5",
-      "pub_date": 1797516276.0,
-      "article_url": "https://www.tradingview.com/news/newsbtc:a83090b2b094b:0-ethereum-beats-solana-and-base-in-s-p-s-risk-test-scoring-12-out-of-12/",
-      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "description": "Key takeawaysEthereum has come out on top in a blockchain risk assessment by S&P Global Ratings, beating Solana, Arbitrum and Base. The network received the best possible overall score of 1 on a scale of 1 to 6, with low risk in all 12 areas examined in the December 16 blockchain risk assessment.Th\u2026"
+      "headline": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+      "source": "Decrypt",
+      "source_url": "https://decrypt.co",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1JnR0pDQUcwWWJnWFJSX05lMnZKOGJqWVNtdlVfVklISzNIbzlHSXZYYVhLVTRQN2IxMGpfZFRXanlXd1VjYi1ndk1MQkZKX0YyQy1hTXlOY0U2SWVHdnFDb2dWOFZvWEV5X1NYUl8yVmtaZ001anFXbnVfV1BXUER0MTRVQVJmZVRpWExIZC1yTkh1ZGFYQTRqUQ?oc=5",
+      "pub_date": 1797524818.0,
+      "article_url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/01/bitcoin-ethereum-decrypt-style-new-01-1-gID_7.jpg",
+      "description": "Justin Drake said Binance was moving into \u201cbunker mode\u201d and urged Tornado Cash users to withdraw within days."
     },
     {
-      "headline": "Ethereum Foundation researchers found a 'much more devastating' attack on elliptic curve cryptography, Justin Drake says",
-      "source": "The Block",
-      "source_url": "https://www.theblock.co",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOXzBvcGJSZzlnMG1GRUZLQm1lUmZvanNWNl9tQlFLVFdmeWNUT0szU2EwMWV1SUpMQWp5anhuRXgtYkdTSTJwQ1ZRNl9jUUFWLVVLLU1RQUZDTzkwblRLQXhMamJRc2VFbHBKdTZEQ3ZxdzEzSEZBb0RDSG9sQ2pNaV85U3RUUWZULTZ6QVZfT1JjT0tnSTZfR0F3N2xoT0Y1VFZjaFM4bDIyeVN0QkFaWHE4VmNPZFgzWXVOcDRiN1BIbllMSG5YZ2ZhUWFkTXpyV21nVEE5NUJwSDZxSXBMLXMwdDNuY0h1ZEp2Ni1LV0o4SDNoUlV4VVJrYzhQbUNzeU9SYzJR?oc=5",
-      "pub_date": 1797514260.0,
-      "article_url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-908436480-scaled.jpg",
-      "description": "While urging listeners not to panic, Drake advised large institutions holding client funds with exposed public keys to move those assets \"relatively soon.\""
+      "headline": "Ether's (ETH) slump leaves USDT stablecoin with crypto's second-largest market cap: Crypto Daily",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONXByNWl3dGFic29HNm9fNHRBOWkwOFVOdG9OU0ZFejlUalJJWERoNFdJdkVCX2lwaTYyS08xNER2RnlWRmZ2djB3eWM0WlVtX21sN2NTNEdYRGhLRWplaFFjaFg1LWJUdlU0N2dXZS1kemtfLXNmZUJ1Yi01dWtOeURUSTBRb0RBcmgwYXpyZzBRWHJ4d0o5X01ocFlaMUp2eVJjd3c2ZF9JOC1EQWtxbk5LUTg?oc=5",
+      "pub_date": 1797423704.0,
+      "article_url": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Ethereum and Solana Handle Billions in Activity. How Much Value Reaches ETH and SOL?",
+      "source": "24/7 Wall St.",
+      "source_url": "https://247wallst.com",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVGgtaUszcklJTTFDUG5TYlBnMGlGd2ZaUEdOUms3WFhVTlVfbk5NcDZuWG5SaFprOTFVZGxvMWZHdTM1WU1PSjY1NmdqaWR5bUdyYk1WTGRFazlGWDg1SktQS2QxX0pkTk1CVVZMTlJGRFNxa3pXa3dERF8zbVJOXzVzbkZKZzlfVE5IOEtfVWNQQ0FaN0hSbWoxY19VNEM2VzJ6X09oNldHSDFzd29RbFgtazFURWVrd1lING54UGVydThFMGVYblVrc09hN29pWWotbWxDV2U?oc=5",
+      "pub_date": 1797549060.0,
+      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/12/17/ethereum-and-solana-handle-billions-in-activity-how-much-value-reaches-eth-and-sol/",
+      "image": "https://247wallst.com/wp-content/uploads/2026/01/shutterstock-2141060909-huge-licensed-scaled.jpg",
+      "description": "Ethereum and Solana host billions in assets and activity. Compare network fees, token issuance, and who benefits from the value."
+    },
+    {
+      "headline": "Current price of Ethereum for December 17, 2026",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01cExUaHB6eGpsdjJMcDRwaldYM1pTNV8yWXBHaTNvMEdkVUp0WnhiOEo2Y0x5LVAwV21BbElJaUU2VFlzdW1JWGlOZm4telEyWXhraUdZeDdiZVNFS0MweXJrZ3pudF9o?oc=5",
+      "pub_date": 1797503516.0,
+      "article_url": "https://fortune.com/article/price-of-ethereum-12-17-2026/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-17.jpg?resize=1200,600",
+      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
     },
     {
       "headline": "Ethereum leads way as large cryptocurrencies post increases",
@@ -73,38 +103,8 @@
       "article_url": "https://www.marketwatch.com/data-news/ethereum-leads-way-as-large-cryptocurrencies-post-increases-d330f3b0-f572f03b1251",
       "image": null,
       "description": null
-    },
-    {
-      "headline": "Does Ethereum Have a Future? Claude Weighs the Case After ETH\u2019s 73% Fall",
-      "source": "24/7 Wall St.",
-      "source_url": "https://247wallst.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdU94RDlxZV9CeEU1ZUxUQ2VLTUFZQzlUcS1NSTdXS2dKLWxITVRaQ3R2eHJlUi1nZjBaeGF1aFNYVlF2Z3BpZWd0WUdveGZQb0VCWnI5MzI5aDR1ZjBkMHB0TGdfMkdiQXNwUTBwWW1Cd3ZIZWJuU0xJUmVsM0tpM0s2ODR0SThoTGMxOFZ6UUZxckt2aDBqbi1MOHhQdnNiRzNjVEJGQ0Z1MHROMlNWM0VwSk9fWE9kY3dlbGF0TUJHMDY2RzA4?oc=5",
-      "pub_date": 1797466020.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Current price of Ethereum for December 17, 2026",
-      "source": "Fortune",
-      "source_url": "https://fortune.com",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01cExUaHB6eGpsdjJMcDRwaldYM1pTNV8yWXBHaTNvMEdkVUp0WnhiOEo2Y0x5LVAwV21BbElJaUU2VFlzdW1JWGlOZm4telEyWXhraUdZeDdiZVNFS0MweXJrZ3pudF9o?oc=5",
-      "pub_date": 1797508800.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "What's driving crypto recovery?",
-      "source": "FXStreet",
-      "source_url": "https://www.fxstreet.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPajI1aFhiUENLU1Nzd1YxTks1bFhBSGEyMW5hMk8xR1VDazNrb3F6M1U3d0l1eVVHSXNnNkRBQ1JfSnFhZENDS3g4ZUJ4cjFCSkZXNHFhYkprUFVBZm1QeE5UTVMwQTZJcXdVT1FlR2VuZDRTNFQ4UFUxYk9FRFhiX09PRURHM3hDbFJiVjhHaGZGc0luRFF3am01bi1aTUlhTC1sN2lZSmpTa3BvQmowUHZvZi1EQjRWd1d2Q0R6d1lWUEkw?oc=5",
-      "pub_date": 1797502957.0,
-      "article_url": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-rebound-despite-capital-outflows-202612171022",
-      "image": null,
-      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-17T21:26:14.814253+00:00"
+  "fetched_at": "2026-12-18T00:54:30.779166+00:00"
 }

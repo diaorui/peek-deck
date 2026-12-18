@@ -3,24 +3,24 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-17T21:26:28.107101+00:00'
+updated: '2026-12-18T00:54:41.258995+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
 - news
-- cryptocurrency
-- videos
 - social
+- videos
+- cryptocurrency
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 17, 2026 21:26 UTC):** Bitcoin price is $46,064.59. Price change: +4.7% (24h), -2.1% (7d), -27.1% (30d), -43.4% (90d), -46.1% (1y). Market cap is $924.02B (rank #1). All-time high is $126,080.00 (-63.6% from current price). Crypto Fear & Greed Index is 8 (Extreme Fear). Top headline: "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets" (Reuters).
+**Summary (as of Dec 18, 2026 00:54 UTC):** Bitcoin price is $45,216.00. Price change: +0.4% (24h), -5.0% (7d), -27.0% (30d), -44.3% (90d), -48.7% (1y). Market cap is $908.23B (rank #1). All-time high is $126,080.00 (-64.2% from current price). Crypto Fear & Greed Index is 8 (Extreme Fear). Top headline: "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets" (Reuters).
 
-**Last Updated:** December 17, 2026 at 21:26 UTC  
+**Last Updated:** December 18, 2026 at 00:54 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,33 +40,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $46,064.59
+### $45,216.00
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** +4.7%  
-**7d:** -2.1%  
-**30d:** -27.1%  
-**90d:** -43.4%  
-**1y:** -46.1%  
+**24h:** +0.4%  
+**7d:** -5.0%  
+**30d:** -27.0%  
+**90d:** -44.3%  
+**1y:** -48.7%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $924.02B
+**Market Cap:** $908.23B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--63.6%
+-64.2%
 
 **All-Time Low:** $67.81
-+67612.7%
++66452.1%
 
 ---
 
@@ -159,7 +159,7 @@ What is going on with Bitcoin today?
 
 **[Crypto crash punishes Trump-backed firms over aggressive bitcoin bets](https://www.reuters.com/business/crypto-crash-punishes-trump-backed-firms-over-aggressive-bitcoin-bets-2026-12-17/)**
 
-Reuters • 8h ago
+Reuters • 11h ago
 
 ---
 
@@ -167,49 +167,47 @@ Reuters • 8h ago
 
 An AI-generated algorithm claims subexponential time against elliptic curve cryptography but remains impractical for 256-bit keys.
 
-The Hacker News • 7h ago
+The Hacker News • 10h ago
 
 ---
 
-**[Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher](https://news.google.com/rss/articles/CBMiugFBVV95cUxOSzJLU1JMMW0zS2VOdktCZEdTbm11WURzdTUyTEN6YlhvS2pCazE2Y01UZXpUZ2hMdVQtdXpldEQ0eTlySFVEWVhSd2loOHlSaGZNdDFJVlhjZHY3QXJYeVNKa3dKMW9mbWI5TDJXY0FFRlZSR0hqQk52N0x1ZWh6MlZJM2Vxc1pMUGxxX0RYdUtsU3Q1YnR0UVljVDJaMUNLMDVRbEVmZFN1d05JaGZQOWhDbUhtMFh6WUE?oc=5)**
+**[Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development](https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-17-230406006.html)**
 
-CoinDesk • 9m ago
-
----
-
-**[Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million](https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966)**
-
-LMAX Group's Joel Kruger said a break above $51,000 would confirm a double bottom on bitcoin's daily chart and could pave the way for a rally past $60,000.
-
-The Block • 5h ago
-
----
-
-**[Why Bitcoin Is Up Today](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNUd3a3RUaEd2VGx6aXhSblVsYTlEcUphT1Y0clFEaXZTVG42R05pYlVIYVE0SzEzVDBGS1BWNDJNdFR2Rk1GVS1UWWhldGtCMjRuM3VjdGsyR1JDaXJUeEtDbXZxbS1QUnVtcWV6ZU5EQmRUY3hTUUtOSXpRUndyR2I2SlhnMTBUV1E?oc=5)**
-
-Yahoo Finance • 3h ago
-
----
-
-**[GameStop Just Sold All Its Bitcoin. Should You?](https://www.fool.com/investing/2026/12/17/gamestop-just-sold-all-its-bitcoin-should-you/)**
-
-GameStop's sale of Bitcoin is rattling some of the coin's holders.
-
-The Motley Fool • 1h ago
-
----
-
-**[Prediction: Where Could Bitcoin End 2026?](https://finance.yahoo.com/markets/crypto/articles/prediction-where-could-bitcoin-end-195855062.html)**
-
-Bitcoin has shed nearly half its value since January, and one support level has survived two brutal tests. With ETF outflows, central bank meetings, and a quantum scare still looming, can buyers hold the line through December 31?
+A favorable SEC development and a sharp rebound in technology stocks helped lift cryptocurrency prices, although persistent institutional outflows raise questions about the rally's staying power.
 
 Yahoo Finance • 1h ago
 
 ---
 
-**[Bitcoin Faces a Familiar Foe as Playing It Safe Pays Nearly 5%](https://www.bloomberg.com/news/articles/2026-12-17/bitcoin-faces-a-familiar-foe-as-playing-it-safe-pays-nearly-5)**
+**[Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor](https://tech.yahoo.com/cybersecurity/articles/ledger-customer-data-exposed-again-225941325.html)**
 
-Bloomberg.com • 4h ago
+Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff.
+
+Yahoo Tech • 1h ago
+
+---
+
+**[Opinion | Bitcoin’s plunge shows why the ‘digital Fort Knox’ was always absurd](https://www.washingtonpost.com/opinions/2026/12/15/bitcoin-price-crash-exposes-risks-strategic-cryptocurrency-reserve/)**
+
+The sell-off exposes the risks of government speculation.
+
+The Washington Post • 1d ago
+
+---
+
+**[Maine victims lost millions in Bitcoin ATM scam. Here’s how much they’re getting back](https://wgme.com/news/i-team/maine-victims-lost-millions-in-bitcoin-atm-scam-heres-how-much-theyre-getting-back)**
+
+WGME CBS 13 provides news, sports, weather and local event coverage in the Portland, Maine area including Lewiston, Augusta, Brunswick, Westbrook, Biddeford, Saco, Sanford, South Portland, Kennebunk, Bangor, Freeport, Buxton, Windham, Auburn, Waterville, Scarborough, Gorham, Yarmouth, Standish, Falmouth, Poland, Rockland, Bath.
+
+WGME • 4h ago
+
+---
+
+**[Current price of Bitcoin for December 17, 2026](https://fortune.com/article/price-of-bitcoin-12-17-2026/)**
+
+Bitcoin runs on a P2P network instead of being controlled by the government, a bank, etc. It lets you send value directly to someone else without a middleman.
+
+Fortune • 12h ago
 
 ---
 
@@ -221,11 +219,17 @@ CNBC • 1d ago
 
 ---
 
-**[Opinion | Bitcoin’s plunge shows why the ‘digital Fort Knox’ was always absurd](https://www.washingtonpost.com/opinions/2026/12/15/bitcoin-price-crash-exposes-risks-strategic-cryptocurrency-reserve/)**
+**[Bitcoin Faces a Familiar Foe as Playing It Safe Pays Nearly 5%](https://www.bloomberg.com/news/articles/2026-12-17/bitcoin-faces-a-familiar-foe-as-playing-it-safe-pays-nearly-5)**
 
-The sell-off exposes the risks of government speculation.
+Bloomberg.com • 3h ago
 
-The Washington Post • 1d ago
+---
+
+**[Bitcoin's 50% Rout in 2026 Deals Blow to Its Hedging Credentials](https://finance.yahoo.com/markets/crypto/articles/bitcoin-50-rout-2026-deals-062051502.html)**
+
+Bitcoin is ending a tumultuous year in much worse condition than traditional assets, dealing a blow to its billing as a hedge against uncertainty.
+
+Yahoo Finance • 1d ago
 
 ---
 
@@ -238,12 +242,6 @@ The Washington Post • 1d ago
 Alex Boast figured selling his Bitcoin would feel like betraying a close friend.
 
 ⬆️ 32 • 💬 27 • 3d ago • [Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/bitcoin-faithful-losing-religion-cashing-140000026.html)
-
----
-
-**[Is Bitcoin dead, for real this time?](https://news.ycombinator.com/item?id=50844779)**
-
-⬆️ 20 • 💬 16 • 6d ago • [economist.com](https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time)
 
 ---
 
@@ -297,7 +295,15 @@ As a cryptographer who has worked in and around Bitcoin for over a decade, I am 
 
 **[Is Bitcoin Going to Zero?](https://news.ycombinator.com/item?id=50898562)**
 
-⬆️ 2 • 💬 3 • 2d ago
+⬆️ 2 • 💬 3 • 3d ago
+
+---
+
+**[Show HN: EOTW – Tracking quantum computing risks to Bitcoin signatures](https://news.ycombinator.com/item?id=50908257)**
+
+Acompanhe os indicadores do Bitcoin, da criptografia e da computação quântica. Confira as fontes e o histórico dos alertas.
+
+⬆️ 2 • 💬 0 • 2d ago • [proof-and-cipher.plainchili3.chatgpt.site](https://proof-and-cipher.plainchili3.chatgpt.site/alarms)
 
 ---
 
@@ -311,17 +317,7 @@ Could Bitcoin rally 10x in 2027? Rustin counts down ten catalysts that could set
 
 📺 Simply Bitcoin
 
-👁️ 39K • 👍 2K • 💬 169 • ⏱️ 18:56 • 22h ago
-
----
-
-**[URGENT! There&#39;s a Rally Imminent on Bitcoin!](https://www.youtube.com/watch?v=NutwD9qFSiQ)**
-
-After that brutal Bitcoin sweep to $42.5k, the market just delivered a masterclass in why you front-run Wall Street panic. Whales ...
-
-📺 Crypto Banter
-
-👁️ 26K • 👍 896 • 💬 24 • ⏱️ 38:14 • 9h ago
+👁️ 41K • 👍 2K • 💬 176 • ⏱️ 18:56 • 1d ago
 
 ---
 
@@ -331,7 +327,47 @@ Bitcoin may have found a bottom yesterday, at the same time that Strategy's Insi
 
 📺 Simply Bitcoin
 
-👁️ 7K • 👍 227 • 💬 31 • ⏱️ 1:21:09 • 2h ago
+👁️ 11K • 👍 277 • 💬 31 • ⏱️ 1:21:09 • 5h ago
+
+---
+
+**[Adam Back: Is Bitcoin Really in Danger? The Truth About AI &amp; Quantum Computing](https://www.youtube.com/watch?v=lBSZig89pfE)**
+
+Can AI break Bitcoin without a quantum computer? And if Bitcoin needs a security upgrade, are we running out of time?
+
+📺 Natalie Brunell
+
+👁️ 29K • 👍 682 • 💬 94 • ⏱️ 1:06:20 • 9h ago
+
+---
+
+**[URGENT! There&#39;s a Rally Imminent on Bitcoin!](https://www.youtube.com/watch?v=NutwD9qFSiQ)**
+
+After that brutal Bitcoin sweep to $42.5k, the market just delivered a masterclass in why you front-run Wall Street panic. Whales ...
+
+📺 Crypto Banter
+
+👁️ 31K • 👍 949 • 💬 28 • ⏱️ 38:14 • 12h ago
+
+---
+
+**[Why I&#39;m Done With Bitcoin](https://www.youtube.com/watch?v=Jhndrz2jz_M)**
+
+I sold all my Bitcoin at $82000 before the crash. Here's why, and why your kid might already own SpaceX stock for free. This week ...
+
+📺 Jake Paul Biz
+
+👁️ 14K • 👍 496 • 💬 29 • ⏱️ 20:47 • 6h ago
+
+---
+
+**[Is Strategy SELLING Its Bitcoin? | Mark Yusko](https://www.youtube.com/watch?v=LwE0n3rQrdU)**
+
+Strategy is sitting on a $27 billion paper loss on its Bitcoin, and $1.18 billion in BTC just moved out of Strategy-labeled wallets.
+
+📺 The Wolf Of All Streets
+
+👁️ 21K • 👍 703 • 💬 93 • ⏱️ 1:04:06 • 9h ago
 
 ---
 
@@ -341,7 +377,7 @@ Is Bitcoin Being Manipulated? Something Doesn't Add Up Unlock 15% Deposit Bonus 
 
 📺 Altcoin Daily
 
-👁️ 27K • 👍 1K • 💬 115 • ⏱️ 11:03 • 22h ago
+👁️ 28K • 👍 1K • 💬 116 • ⏱️ 11:03 • 1d ago
 
 ---
 
@@ -351,27 +387,7 @@ Research, Direct Access & Speaking Engagements Explore my free research reports,
 
 📺 Benjamin Cowen
 
-👁️ 174K • 👍 6K • 💬 216 • ⏱️ 14:35 • 20h ago
-
----
-
-**[Bitcoin Secret Bullish Signal EVERYONE Is Missing](https://www.youtube.com/watch?v=g1oUBPJg0j0)**
-
-Bitcoin is flashing a signal that has come before rallies of 13% to 25% since March. Nick Valdez, Chief Crypto Strategist for ...
-
-📺 Verified Investing
-
-👁️ 8K • 👍 469 • 💬 13 • ⏱️ 16:48 • 56m ago
-
----
-
-**[🚨 URGENT: Bitcoin Reversal To $200,000 Incoming! My Unpopular Yet FACTUAL Opinion!](https://www.youtube.com/watch?v=IfI3ec5qTCE)**
-
-Bitcoin and the rest of crypto have been crashing. And for good reasons! However, here is my opinion that could shift your market ...
-
-📺 Thomas Kralow
-
-👁️ 34K • 👍 2K • 💬 73 • ⏱️ 9:04 • 1d ago
+👁️ 186K • 👍 6K • 💬 221 • ⏱️ 14:35 • 23h ago
 
 ---
 
@@ -381,27 +397,17 @@ Disclaimer: none of this is financial advice. Follow me on X for updates: http:/
 
 📺 Adam Livingston
 
-👁️ 21K • 👍 757 • 💬 115 • ⏱️ 13:56 • 1d ago
+👁️ 21K • 👍 769 • 💬 116 • ⏱️ 13:56 • 1d ago
 
 ---
 
-**[Bitcoin Bottom Signal Amid Global AI Panic](https://www.youtube.com/watch?v=B15KOQvzhZQ)**
+**[They Just Raised Their Bitcoin Price Prediction And It&#39;s Going To Change Crypto Forever](https://www.youtube.com/watch?v=yuazcuXUlV8)**
 
-AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/ Clashpad.Fun - *Launch a Token. Reward the ...
+Heard about how the worlds economy is about to collapse and how the stock market is about to go to zero? What about the AI ...
 
-📺 CryptosRUs
+📺 Money Rules - Investing Tips 
 
-👁️ 27K • 👍 754 • 💬 101 • ⏱️ 46:53 • 1d ago
-
----
-
-**[Bitcoin is building the range!!](https://www.youtube.com/watch?v=2ZxKb2-4Orc)**
-
-Bitcoin is building the range!! Yellow squiggles in control DXY and rates - everyone is wrong imo TA & Live Trades Become a ...
-
-📺 Camel Finance
-
-👁️ 16K • 👍 739 • ⏱️ 17:02 • 11h ago
+👁️ 21K • 👍 1K • 💬 186 • ⏱️ 15:51 • 12h ago
 
 ---
 
