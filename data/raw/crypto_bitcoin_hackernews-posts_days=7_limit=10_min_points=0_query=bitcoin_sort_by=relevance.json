@@ -117,6 +117,20 @@
       "site_name": null
     },
     {
+      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Plan Dubbed 'Waystone'",
+      "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+      "hn_url": "https://news.ycombinator.com/item?id=50953025",
+      "author": "robrain",
+      "points": 2,
+      "num_comments": 1,
+      "created_at": "2026-12-18T15:51:48Z",
+      "object_id": "50953025",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/Bitcoin-B2-decrypt-style-gID_7.png",
+      "description": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
+      "favicon": "https://cdn.decrypt.co/wp-content/themes/decrypt-media/assets/images/favicon-96x96.png",
+      "site_name": "Decrypt"
+    },
+    {
       "title": "Show HN: EOTW \u2013 Tracking quantum computing risks to Bitcoin signatures",
       "url": "https://proof-and-cipher.plainchili3.chatgpt.site/alarms",
       "hn_url": "https://news.ycombinator.com/item?id=50908257",
@@ -129,23 +143,9 @@
       "description": "Acompanhe os indicadores do Bitcoin, da criptografia e da computa\u00e7\u00e3o qu\u00e2ntica. Confira as fontes e o hist\u00f3rico dos alertas.",
       "favicon": "https://proof-and-cipher.plainchili3.chatgpt.site/apple-touch-icon.png?v=eotw",
       "site_name": "proof-and-cipher.plainchili3.chatgpt.site"
-    },
-    {
-      "title": "What Happens If AI Breaks the Math Behind Bitcoin? [video]",
-      "url": "https://www.youtube.com/watch?v=Y75duRIVflM",
-      "hn_url": "https://news.ycombinator.com/item?id=50867665",
-      "author": "thm",
-      "points": 2,
-      "num_comments": 0,
-      "created_at": "2026-12-12T17:51:12Z",
-      "object_id": "50867665",
-      "image": null,
-      "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "favicon": "https://www.youtube.com/s/desktop/42be73cb/img/favicon.ico",
-      "site_name": "youtube.com"
     }
   ],
-  "total_hits": 18,
+  "total_hits": 20,
   "has_metadata": true,
-  "fetched_at": "2026-12-19T01:30:37.111381+00:00"
+  "fetched_at": "2026-12-19T06:53:18.405755+00:00"
 }

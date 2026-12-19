@@ -3,14 +3,14 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-19T01:30:39.826331+00:00'
+updated: '2026-12-19T06:53:44.148568+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
-- cryptocurrency
-- news
 - videos
+- news
+- cryptocurrency
 - social
 ---
 
@@ -18,9 +18,9 @@ data_types:
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Dec 19, 2026 01:30 UTC):** Ethereum price is $1,486.05. Price change: +9.4% (24h), +5.9% (7d), -4.0% (30d), -43.9% (90d), -47.7% (1y). Market cap is $189.40B (rank #2). All-time high is $4,946.05 (-68.7% from current price). Top headline: "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography" (Decrypt).
+**Summary (as of Dec 19, 2026 06:53 UTC):** Ethereum price is $1,564.06. Price change: +9.4% (24h), +6.5% (7d), -3.5% (30d), -43.6% (90d), -47.5% (1y). Market cap is $191.35B (rank #2). All-time high is $4,946.05 (-68.4% from current price). Top headline: "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical" (The Hacker News).
 
-**Last Updated:** December 19, 2026 at 01:30 UTC  
+**Last Updated:** December 19, 2026 at 06:53 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -38,33 +38,33 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Price
 
-### $1,486.05
+### $1,564.06
 
 ---
 
 ## Ethereum Chart
 
 **24h:** +9.4%  
-**7d:** +5.9%  
-**30d:** -4.0%  
-**90d:** -43.9%  
-**1y:** -47.7%  
+**7d:** +6.5%  
+**30d:** -3.5%  
+**90d:** -43.6%  
+**1y:** -47.5%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $189.40B
+**Market Cap:** $191.35B
 Rank #2
 
-**Circulating Supply:** 122,314,364 ETH
+**Circulating Supply:** 122,317,330 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--68.7%
+-68.4%
 
 **All-Time Low:** $0.43
-+357612.5%
++361213.1%
 
 ---
 
@@ -154,19 +154,19 @@ Why Ethereum should become post-quantum and post-AI in 2027, and what that means
 
 ## Google News: "ethereum"
 
-**[Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography](https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin)**
-
-Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days.
-
-Decrypt • 1d ago
-
----
-
 **[AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical](https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html)**
 
 An AI-generated algorithm claims subexponential time against elliptic curve cryptography but remains impractical for 256-bit keys.
 
 The Hacker News • 1d ago
+
+---
+
+**[Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography](https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin)**
+
+Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days.
+
+Decrypt • 1d ago
 
 ---
 
@@ -186,29 +186,29 @@ The Block • 1d ago
 
 ---
 
+**[Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears](https://finance.yahoo.com/markets/crypto/articles/languishing-ether-finds-rare-edge-190631234.html)**
+
+Bitcoin’s resistance to change has long been one of its selling points. In the face of the most recent security scares, though, it’s the second-largest cryptocurrency that looks more resilient.
+
+Yahoo Finance • 1d ago
+
+---
+
 **[Coinbase’s Base forms 33-member group to ready wallets for quantum threats](https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats)**
 
 CoinDesk • 1d ago
 
 ---
 
+**[Ethereum Just Overtook USDT Again, But There’s a Bigger Story Hiding in ETF Flows](https://www.benzinga.com/etfs/specialty-etfs/26/12/64298886/ethereum-just-overtook-usdt-again-but-theres-a-bigger-story-hiding-in-etf-flows)**
+
+Benzinga • 14h ago
+
+---
+
 **[Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP pause after mild rebound as risks persist](https://www.fxstreet.com/cryptocurrencies/news/top-3-price-prediction-bitcoin-ethereum-ripple-btc-eth-and-xrp-pause-after-mild-rebound-as-risks-persist-202612180408)**
 
-FXStreet • 21h ago
-
----
-
-**[Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears](https://www.bloomberg.com/news/articles/2026-12-17/languishing-ether-finds-rare-edge-over-bitcoin-on-quantum-fears)**
-
-Bloomberg • 1d ago
-
----
-
-**[‘Talk Is Cheap’: Kevin O’Leary Doubts Ethereum Will Become the ‘Standard’ as ‘Shark Tank’ Star Breaks Down His Blockchain Investment Thesis](https://finance.yahoo.com/markets/crypto/articles/talk-cheap-kevin-o-leary-023005145.html)**
-
-Quick Read Kevin O’Leary says investors should wait for companies to show which blockchains they actually use before investing. He blames too much talk for the current “crypto winter.” He again argued that Ethereum is too slow to become the...
-
-Yahoo Finance • 1d ago
+FXStreet • 1d ago
 
 ---
 
@@ -216,15 +216,15 @@ Yahoo Finance • 1d ago
 
 How much Cardano, Solana or Ethereum it would take to generate $500 a month in staking rewards at current rates, and the risks.
 
-24/7 Wall St. • 1h ago
+24/7 Wall St. • 6h ago
 
 ---
 
-**[What's Moving in Crypto: Bitcoin Reclaims $45,000, Ethereum Powers Up on SEC Clarity](https://www.tradingview.com/news/tradingview:574bc369f094b:0-what-s-moving-in-crypto-bitcoin-reclaims-45-000-ethereum-powers-up-on-sec-clarity/)**
+**[Current price of Ethereum for December 18, 2026](https://fortune.com/article/price-of-ethereum-12-18-2026/)**
 
-Digital assets join Wall Street's technology-led recovery, but persistent ETF outflows and fragile investor confidence threaten to undermine the rebound.🪙 Bitcoin and major cryptocurrenciesBTCUSD — Bitcoin stages 4.5% comebackBitcoin climbed toward $46,000 Thursday as renewed risk appetite across g…
+Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
 
-TradingView • 16h ago
+Fortune • 18h ago
 
 ---
 
@@ -238,7 +238,7 @@ Why does Wall Street need Ethereum? Major financial institutions are turning to 
 
 📺 Discover Crypto
 
-👁️ 276 • 👍 29 • 💬 4 • ⏱️ 8:41 • 1h ago
+👁️ 3K • 👍 66 • 💬 5 • ⏱️ 8:41 • 6h ago
 
 ---
 
@@ -248,7 +248,7 @@ Bitbase - where my Ethereum trade is open https://marzell.org/bb-v140 CoinGPT - 
 
 📺 Marzell Crypto
 
-👁️ 207 • 👍 10 • 💬 2 • ⏱️ 3:36 • 3h ago
+👁️ 626 • 👍 14 • 💬 2 • ⏱️ 3:36 • 9h ago
 
 ---
 
@@ -258,7 +258,17 @@ Ethereum is recovering and outperforming Bitcoin, helped by the rally in the sto
 
 📺 More Crypto Online
 
-👁️ 4K • 👍 116 • 💬 23 • ⏱️ 8:39 • 6h ago
+👁️ 5K • 👍 141 • 💬 25 • ⏱️ 8:39 • 11h ago
+
+---
+
+**[BITCOIN SIGNAL CONFIRMED: EXACT PREDICTION REVEALED!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=2G6-BypEXHw)**
+
+BITCOIN SIGNAL CONFIRMED: EXACT PREDICTION REVEALED!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+
+📺 Crypto World
+
+👁️ 2K • 👍 172 • 💬 42 • ⏱️ 21:21 • 2h ago
 
 ---
 
@@ -268,7 +278,7 @@ ETH, BTC, SOL, HYPE, MU, ANT, and more today AMERICANS LONG AND SHORT CRYPTO ON 
 
 📺 Lark Davis
 
-👁️ 11K • 👍 334 • 💬 24 • ⏱️ 45:57 • 13h ago
+👁️ 11K • 👍 343 • 💬 28 • ⏱️ 45:57 • 18h ago
 
 ---
 
@@ -278,17 +288,7 @@ Coin Bureau Telegram https://t.me/+oDVuC3lXllwwMzBh Get The Hottest Crypto Deals
 
 📺 Coin Bureau
 
-👁️ 62K • 👍 851 • 💬 61 • ⏱️ 25:11 • 1d ago
-
----
-
-**[ETHEREUM 3.0 IS COMING! Vitalik’s MASSIVE Plan to Transform ETH!](https://www.youtube.com/watch?v=9pkN-BKjHAk)**
-
-ETHEREUM 3.0 IS COMING! The entire crypto market narrative could be about to change as Vitalik Buterin outlines a future for ...
-
-📺 Big Time Trades
-
-👁️ 4K • 👍 83 • 💬 4 • ⏱️ 20:02 • 1d ago
+👁️ 65K • 👍 886 • 💬 62 • ⏱️ 25:11 • 1d ago
 
 ---
 
@@ -298,17 +298,17 @@ The outlook on Bitcoin and the crypto market at the moment. Today, we will discu
 
 📺 Jordan Camirand
 
-👁️ 7K • 👍 216 • 💬 91 • ⏱️ 18:15 • 1d ago
+👁️ 7K • 👍 227 • 💬 97 • ⏱️ 18:15 • 1d ago
 
 ---
 
-**[Christmas Rally for Crypto led by Ethereum?!](https://www.youtube.com/watch?v=q12nK7bh28U)**
+**[ETHEREUM 3.0 IS COMING! Vitalik’s MASSIVE Plan to Transform ETH!](https://www.youtube.com/watch?v=9pkN-BKjHAk)**
 
-Bitcoin had the wick. Ethereum had the follow-through. ETH tagged its TBO Fast Line while BTC still has ground to make up.
+ETHEREUM 3.0 IS COMING! The entire crypto market narrative could be about to change as Vitalik Buterin outlines a future for ...
 
-📺 Aaron Dishner aka Moonin Papa
+📺 Big Time Trades
 
-👁️ 2K • 👍 121 • 💬 12 • ⏱️ 18:15 • 7h ago
+👁️ 4K • 👍 87 • 💬 5 • ⏱️ 20:02 • 1d ago
 
 ---
 
@@ -318,7 +318,7 @@ I mean... who could have guessed it right? Its almost like the richest people on
 
 📺 The Modern Investor
 
-👁️ 8K • 👍 601 • 💬 53 • ⏱️ 31:23 • 15h ago
+👁️ 8K • 👍 612 • 💬 53 • ⏱️ 31:23 • 20h ago
 
 ---
 
@@ -326,7 +326,7 @@ I mean... who could have guessed it right? Its almost like the richest people on
 
 📺 Brian Jung
 
-👁️ 908 • 👍 20 • 💬 5 • ⏱️ 0:56 • 2h ago
+👁️ 2K • 👍 38 • 💬 3 • ⏱️ 0:56 • 8h ago
 
 ---
 
