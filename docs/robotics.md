@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-19T20:56:28.497766+00:00'
+updated: '2026-12-19T23:45:36.597320+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
 - videos
-- news
 - social
+- news
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 19, 2026 20:56 UTC):** Top headline: "Go agentic across robotics domains with Gemini Helium and Google Antigravity" (Google for Developers Blog).
+**Summary (as of Dec 19, 2026 23:45 UTC):** Top headline: "Go agentic across robotics domains with Gemini Helium and Google Antigravity" (Google for Developers Blog).
 
-**Last Updated:** December 19, 2026 at 20:56 UTC  
+**Last Updated:** December 19, 2026 at 23:45 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -120,14 +120,6 @@ Google for Developers Blog • 1d ago
 
 ---
 
-**[Boston Dynamics targets 2x speed improvement after Atlas pilot](https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/)**
-
-Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help.
-
-The Robot Report • 1d ago
-
----
-
 **[Amazon’s Robot Built For Household Chores Is Clumsy But Charming](https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming)**
 
 Bloomberg • 1d ago
@@ -138,13 +130,29 @@ Bloomberg • 1d ago
 
 Twelve former Foundation workers detail financial crunches, exhausting shifts, and product delays at the high-flying robotics venture advised by Eric Trump.
 
-Business Insider • 1d ago
+Business Insider • 2d ago
+
+---
+
+**[Beyond the hype: The race to bring robots into everyday life in Asia](https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html)**
+
+Singapore’s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China’s robotics industry faces a shakeout.
+
+CNBC • 2d ago
 
 ---
 
 **[The Steel City's future may belong to robots](https://www.axios.com/local/pittsburgh/2026/12/19/pittsburgh-robotics-economic-renaissance)**
 
-Axios • 1h ago
+Axios • 4h ago
+
+---
+
+**[Boston Dynamics targets 2x speed improvement after Atlas pilot](https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/)**
+
+Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help.
+
+The Robot Report • 1d ago
 
 ---
 
@@ -160,14 +168,6 @@ The New York Times • 2d ago
 
 ---
 
-**[Robots powered by advanced AIs are becoming a reality sooner than expected](https://finance.yahoo.com/video/robots-powered-by-advanced-ais-are-becoming-a-reality-sooner-than-expected-145511379.html)**
-
-In the Loop Host Ejaaz Ahamadeen recounts the latest robotics demonstration that showcased the technology's rapid advancement — the robot powered by an AI model created by Physical Intelligence — and its ability to engage with more complex tasks.
-
-Yahoo Finance • 1d ago
-
----
-
 **[Ping-Pong Robot Is a Breakthrough for Humanoids](https://spectrum.ieee.org/ping-pong-humanoid-robot)**
 
 Handling a fast, tiny ball tests real-world humanoid robots
@@ -176,11 +176,11 @@ IEEE Spectrum • 3d ago
 
 ---
 
-**[China shows off military robots, drones and fighter jets as U.S. tightens grip on chips](https://www.nbcnews.com/video/china-shows-off-military-robots-drones-and-fighter-jets-as-u-s-tightens-grip-on-chips-275411525684)**
+**[Robots powered by advanced AIs are becoming a reality sooner than expected](https://finance.yahoo.com/video/robots-powered-by-advanced-ais-are-becoming-a-reality-sooner-than-expected-145511379.html)**
 
-Humanoid and dog-like military robots, stealth jets and swarming drones were all on display at China’s International Aviation and Aerospace Exhibition in Zhuhai. But questions still remain about what’s inside the cutting-edge tech as the United States tries to limit Nvidia chips entering the country. NBC News’ Janis Mackey Frayer reports.
+In the Loop Host Ejaaz Ahamadeen recounts the latest robotics demonstration that showcased the technology's rapid advancement — the robot powered by an AI model created by Physical Intelligence — and its ability to engage with more complex tasks.
 
-NBC News • 2d ago
+Yahoo Finance • 1d ago
 
 ---
 
@@ -188,53 +188,21 @@ NBC News • 2d ago
 
 ## YouTube Videos: "robotics"
 
-**[You Won&#39;t Believe What This Robot Can Do… 🤯#robot #shorts](https://www.youtube.com/watch?v=Vu8jKEr-7d4)**
-
-iShowSpeed thought this humanoid robot was just copying his moves… until things got REAL! From perfectly mimicking his ...
-
-📺 VisionX Lab
-
-👁️ 32K • 👍 1K • 💬 55 • ⏱️ 1:19 • 4d ago
-
----
-
 **[AI Just Solved Robotics.](https://www.youtube.com/watch?v=IrGmvFWh3MU)**
 
 AI just brought Robots into the future - they're suddenly good at real work. Ejaaz breaks down a new AI model from Physical ...
 
 📺 In the Loop AI
 
-👁️ 98K • 👍 1K • 💬 223 • ⏱️ 16:52 • 1d ago
+👁️ 100K • 👍 1K • 💬 228 • ⏱️ 16:52 • 1d ago
 
 ---
 
-**[Every AI Robot Coming in 2027 (Breaking All Limits)](https://www.youtube.com/watch?v=TGAC0Bwj2YU)**
+**[The Robot Dinosaur Escaped the Box 🦖 #robot #robotics #dinosaur #toys #ruko #unboxing #shorts](https://www.youtube.com/watch?v=6FlyLnqw7iE)**
 
-Elon Musk says Optimus will be made at scale by late 2027, and that to these robots, "we are the gods." A US startup with ...
+📺 Smarttoy Ruko
 
-📺 MACHINEKIND
-
-👁️ 104K • 👍 748 • 💬 84 • ⏱️ 20:38 • 1d ago
-
----
-
-**[Humanoid Robot Is READY! It Copies Your FACE! Human Like Face, Voice &amp; Memories SHOCK Everyone](https://www.youtube.com/watch?v=VsJpKCHhiB8)**
-
-Inside this video: a robot built from a scan of your face, a professor who made a robot twin of himself, and a company that says its ...
-
-📺 Robot Uncut
-
-👁️ 57K • 👍 375 • 💬 33 • ⏱️ 10:43 • 4d ago
-
----
-
-**[This Robot Pet Is Too Real 🤯 #shorts](https://www.youtube.com/watch?v=hwUDT9dPKZg)**
-
-Funny Cat Moments, Cute Kittens, Hilarious Cat Fails, Crazy Cat Antics, Adorable Reactions & Unbelievable Cat Behaviors!
-
-📺 Riyad Surur
-
-👁️ 1.7M • 👍 70K • 💬 775 • ⏱️ 0:20 • 3d ago
+👁️ 860K • 👍 4K • 💬 1 • ⏱️ 0:24 • 2d ago
 
 ---
 
@@ -244,7 +212,17 @@ Elon Musk's new Optimus robot upgrade is shocking the entire world as Tesla show
 
 📺 Giga Foundry
 
-👁️ 105K • 👍 848 • 💬 135 • ⏱️ 11:38 • 3d ago
+👁️ 107K • 👍 851 • 💬 140 • ⏱️ 11:38 • 3d ago
+
+---
+
+**[Humanoid Robot Is READY! It Copies Your FACE! Human Like Face, Voice &amp; Memories SHOCK Everyone](https://www.youtube.com/watch?v=VsJpKCHhiB8)**
+
+Inside this video: a robot built from a scan of your face, a professor who made a robot twin of himself, and a company that says its ...
+
+📺 Robot Uncut
+
+👁️ 57K • 👍 376 • 💬 34 • ⏱️ 10:43 • 4d ago
 
 ---
 
@@ -254,7 +232,7 @@ Amazon and its founder Jeff Bezos have long had a keen interest in robotics. Bez
 
 📺 CNBC
 
-👁️ 323K • 👍 2K • 💬 584 • ⏱️ 3:58 • 6d ago
+👁️ 324K • 👍 2K • 💬 584 • ⏱️ 3:58 • 6d ago
 
 ---
 
@@ -268,14 +246,6 @@ Tesla's new Optimus robot footage from the Battersea Power Station Christmas eve
 
 ---
 
-**[The Robot Dinosaur Escaped the Box 🦖 #robot #robotics #dinosaur #toys #ruko #unboxing #shorts](https://www.youtube.com/watch?v=6FlyLnqw7iE)**
-
-📺 Smarttoy Ruko
-
-👁️ 860K • 👍 4K • 💬 1 • ⏱️ 0:24 • 2d ago
-
----
-
 **[China Already Living In 2050 🥶 #ishowspeed #robot #edit](https://www.youtube.com/watch?v=plxJymU6L9I)**
 
 China Already Living In 2050 Subscribe to Speed's Official YouTube channels: ➡️ https://www.youtube.com/@IShowSpeed ...
@@ -283,6 +253,32 @@ China Already Living In 2050 Subscribe to Speed's Official YouTube channels: ➡
 📺 Twitch Clipe
 
 👁️ 1.0M • 👍 11K • 💬 37 • ⏱️ 0:56 • 6d ago
+
+---
+
+**[What’s That Sound? Meet the R1 Robot Dog🐾 #robot #robotics #robotdog #R1RobotDog #ruko #unboxing](https://www.youtube.com/watch?v=CS6Q7R93Jng)**
+
+📺 Smarttoy Ruko
+
+👁️ 2K • 👍 28 • ⏱️ 0:29 • 1h ago
+
+---
+
+**[ROBOT BUS 😍](https://www.youtube.com/watch?v=5mhF8aUdaiA)**
+
+📺 Sethu
+
+👁️ 1.9M • 👍 78K • 💬 345 • ⏱️ 2:59 • 3d ago
+
+---
+
+**[Official Launch | LYNX P50 – The New Flagship from DEEP Robotics](https://www.youtube.com/watch?v=O081qypcrVI)**
+
+Meet LYNX P50, the new flagship wheeled-legged robot from DEEP Robotics! Engineered for heavy-duty operations and ...
+
+📺 DEEP Robotics
+
+👁️ 87K • 👍 709 • 💬 118 • ⏱️ 0:55 • 3d ago
 
 ---
 

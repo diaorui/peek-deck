@@ -15,16 +15,6 @@
       "description": "Go agentic across robotics domains in Google Antigravity with plugins for interactive control, calibration, SysID, simulation, hardware design, and HRI gesture curations."
     },
     {
-      "headline": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
-      "source": "The Robot Report",
-      "source_url": "https://www.therobotreport.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYXRJMm14V0xzckszUlJ3cjBnZmtFZUNMcjZzZVdrblcwaFp1VkN5TkFfS0l6TnhzR1VlMlRNelRRaGtIRUJYSHh4Z1ZPMWp6dUpiZHNqSXhxczVSajVXU1JFR2NVUDVoc19aUDM1c21iWUNnUkNpZ2hSSmVCRS1WYXN5cXVZeEM5b2ZEZWp5ZG1pZC1SSnhiRUhR?oc=5",
-      "pub_date": 1797627282.0,
-      "article_url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
-      "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/boston-dynamics-atlas-HMGMA-featured.jpg",
-      "description": "Boston Dynamics\u2019 Atlas reached 98% parts-sequencing completion at Hyundai\u2019s Georgia plant, though it ran twice too slowly and needed human help."
-    },
-    {
       "headline": "Amazon\u2019s Robot Built For Household Chores Is Clumsy But Charming",
       "source": "Bloomberg",
       "source_url": "https://www.bloomberg.com",
@@ -45,14 +35,34 @@
       "description": "Twelve former Foundation workers detail financial crunches, exhausting shifts, and product delays at the high-flying robotics venture advised by Eric Trump."
     },
     {
+      "headline": "Beyond the hype: The race to bring robots into everyday life in Asia",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrWVVvT3UtQnEySFRoSEpGZ3VFN0xnZzNVbTR3Wmk5cHFjbEE2UVhaR3RLdlNZdThSWHdJRlhFU3ZYWndRR1pmTHRqd1NkLWsxTDNyV2dPTnNuZjJQNjZmYUJnTkYyR1o0allKU2Vn0gFzQVVfeXFMTVBycVN4OFZOOE9BN2djNmVEcW9nSmp3ZVlIWWVzRmx0RVE2Yk1lRk1jQldJaXlUVWpxWmpNc09GODNsemRVaE1XOVF2d2owcmVxSEFTWjZQRU9hYTNGUlJ1bFQ2dWttVW5HdlJwUl9SRmJ3NA?oc=5",
+      "pub_date": 1797473340.0,
+      "article_url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108241113-1765539884437-gettyimages-2250716809-vcg111608459171.jpeg?v=1765539957&w=1920&h=1080",
+      "description": "Singapore\u2019s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China\u2019s robotics industry faces a shakeout."
+    },
+    {
       "headline": "The Steel City's future may belong to robots",
       "source": "Axios",
       "source_url": "https://www.axios.com",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUWQxM2ZmV2xyNUZWSFVlMjczZnJWXzQwNzg2eFpmMkp2N0lWU0tyYTFEeERLS3RZU20xT2E2SDA2MlNjbS0zelRyS01hZjlJazVoZUkwTW12M1MyMzNhVjhFa0h6ZmtFZzNRNmROWkZ5amJGUGd4bDgyVm9vMU54N09rekZENjk4VVR4dzdtSWh3R3FB?oc=5",
-      "pub_date": 1797707773.0,
+      "pub_date": 1797708474.0,
       "article_url": "https://www.axios.com/local/pittsburgh/2026/12/19/pittsburgh-robotics-economic-renaissance",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+      "source": "The Robot Report",
+      "source_url": "https://www.therobotreport.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYXRJMm14V0xzckszUlJ3cjBnZmtFZUNMcjZzZVdrblcwaFp1VkN5TkFfS0l6TnhzR1VlMlRNelRRaGtIRUJYSHh4Z1ZPMWp6dUpiZHNqSXhxczVSajVXU1JFR2NVUDVoc19aUDM1c21iWUNnUkNpZ2hSSmVCRS1WYXN5cXVZeEM5b2ZEZWp5ZG1pZC1SSnhiRUhR?oc=5",
+      "pub_date": 1797627282.0,
+      "article_url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+      "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/boston-dynamics-atlas-HMGMA-featured.jpg",
+      "description": "Boston Dynamics\u2019 Atlas reached 98% parts-sequencing completion at Hyundai\u2019s Georgia plant, though it ran twice too slowly and needed human help."
     },
     {
       "headline": "Exoskeletons and Sock Robots to Aid Japan\u2019s 100,000 Centenarians",
@@ -75,16 +85,6 @@
       "description": null
     },
     {
-      "headline": "Robots powered by advanced AIs are becoming a reality sooner than expected",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeVBwZGRidGl3MVpmd3NWcF9rUTdQTHhWNE5pMWcyMGlPSC1uMUlhc1Z4VlF1Q3RYbE52MnBfQkF1ZUxzVFFOZ3JISGpfYmYzMUNEUWNoMS00ZkV1bV9Qald5QTJUUEh5c0lCazd3eUQ0Z0xTaHh2TFBJdmNHeDdKNGpWMzRYdVNGRS0xTXVrZHdSSklyNlQwelliX0xKXzNmVTFBNXhMMS1vTjBvcnlqRDJpbkZFUFlidDFEbFZ3?oc=5",
-      "pub_date": 1797605711.0,
-      "article_url": "https://finance.yahoo.com/video/robots-powered-by-advanced-ais-are-becoming-a-reality-sooner-than-expected-145511379.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/3336c877456fee5b081a520c1390b27cf568e918221d943ab7e5a7efbf2390f9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1797605655800_5175.jpg_2f8dd7ad938e6d9c02aca256c8f51bfdc59a78b43a5d84653370e4f638b35676.jpg",
-      "description": "In the Loop Host Ejaaz Ahamadeen recounts the latest robotics demonstration that showcased the technology's rapid advancement \u2014 the robot powered by an AI model created by Physical Intelligence \u2014 and its ability to engage with more complex tasks."
-    },
-    {
       "headline": "Ping-Pong Robot Is a Breakthrough for Humanoids",
       "source": "IEEE Spectrum",
       "source_url": "https://spectrum.ieee.org",
@@ -95,16 +95,16 @@
       "description": "Handling a fast, tiny ball tests real-world humanoid robots"
     },
     {
-      "headline": "China shows off military robots, drones and fighter jets as U.S. tightens grip on chips",
-      "source": "NBC News",
-      "source_url": "https://www.nbcnews.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSExXQ1lsVmRLYmN6NlNFTndqTnRYekJBNkN3UGxTdV85QlhCMjFsQ25aTW5QSWFxVUo4RDQzZ3h3ZUtoZWtIYW5aTkQ2ODZpcWdVSVlOdlg3ajdZMzhlS2U4a3dBNXBtWnUyM2lmcGVQNlVvZnA4WGpCTTBWU3piMTZweWNxdWRjRmQ2X0hFYTZvbjhfRWJEdHg0X25fQUc3alZ3R09sb2VkdU9PTmNRTUwyZzA1N0NDOVluZDhDcVVVdlNBc1hB?oc=5",
-      "pub_date": 1797468478.0,
-      "article_url": "https://www.nbcnews.com/video/china-shows-off-military-robots-drones-and-fighter-jets-as-u-s-tightens-grip-on-chips-275411525684",
-      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/1797468203357_now_hallie_china_drones_chips_261216_S3_1920x1080-9vt6dw.jpg",
-      "description": "Humanoid and dog-like military robots, stealth jets and swarming drones were all on display at China\u2019s International Aviation and Aerospace Exhibition in Zhuhai. But questions still remain about what\u2019s inside the cutting-edge tech as the United States tries to limit Nvidia chips entering the country. NBC News\u2019 Janis Mackey Frayer reports."
+      "headline": "Robots powered by advanced AIs are becoming a reality sooner than expected",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeVBwZGRidGl3MVpmd3NWcF9rUTdQTHhWNE5pMWcyMGlPSC1uMUlhc1Z4VlF1Q3RYbE52MnBfQkF1ZUxzVFFOZ3JISGpfYmYzMUNEUWNoMS00ZkV1bV9Qald5QTJUUEh5c0lCazd3eUQ0Z0xTaHh2TFBJdmNHeDdKNGpWMzRYdVNGRS0xTXVrZHdSSklyNlQwelliX0xKXzNmVTFBNXhMMS1vTjBvcnlqRDJpbkZFUFlidDFEbFZ3?oc=5",
+      "pub_date": 1797605711.0,
+      "article_url": "https://finance.yahoo.com/video/robots-powered-by-advanced-ais-are-becoming-a-reality-sooner-than-expected-145511379.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/3336c877456fee5b081a520c1390b27cf568e918221d943ab7e5a7efbf2390f9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1797605655800_5175.jpg_2f8dd7ad938e6d9c02aca256c8f51bfdc59a78b43a5d84653370e4f638b35676.jpg",
+      "description": "In the Loop Host Ejaaz Ahamadeen recounts the latest robotics demonstration that showcased the technology's rapid advancement \u2014 the robot powered by an AI model created by Physical Intelligence \u2014 and its ability to engage with more complex tasks."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-19T20:56:26.278702+00:00"
+  "fetched_at": "2026-12-19T23:45:31.106722+00:00"
 }
