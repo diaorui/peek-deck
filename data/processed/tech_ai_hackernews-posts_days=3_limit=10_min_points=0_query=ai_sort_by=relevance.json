@@ -23,7 +23,7 @@
       "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "hn_url": "https://news.ycombinator.com/item?id=50921426",
       "author": "malshe",
-      "points": 624,
+      "points": 625,
       "num_comments": 264,
       "created_at": "2026-12-16T15:54:59Z",
       "object_id": "50921426",
@@ -93,8 +93,8 @@
       "url": "https://hamel.dev/blog/posts/benchmarks/",
       "hn_url": "https://news.ycombinator.com/item?id=50948647",
       "author": "matt_d",
-      "points": 436,
-      "num_comments": 165,
+      "points": 482,
+      "num_comments": 175,
       "created_at": "2026-12-18T08:44:07Z",
       "object_id": "50948647",
       "image": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png",
@@ -117,35 +117,35 @@
       "site_name": "TechSpot"
     },
     {
-      "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
-      "url": "https://news.ycombinator.com/item?id=50922488",
-      "hn_url": "https://news.ycombinator.com/item?id=50922488",
-      "author": "bubblegumcrisis",
-      "points": 169,
-      "num_comments": 279,
-      "created_at": "2026-12-16T17:10:35Z",
-      "object_id": "50922488",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": null
-    },
-    {
       "title": "If AI takes all the jobs, what will people do all day?",
       "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "hn_url": "https://news.ycombinator.com/item?id=50935626",
       "author": "tosh",
-      "points": 166,
-      "num_comments": 467,
+      "points": 171,
+      "num_comments": 478,
       "created_at": "2026-12-17T13:40:46Z",
       "object_id": "50935626",
       "image": null,
       "description": null,
       "favicon": null,
       "site_name": "economist.com"
+    },
+    {
+      "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+      "url": "https://news.ycombinator.com/item?id=50922488",
+      "hn_url": "https://news.ycombinator.com/item?id=50922488",
+      "author": "bubblegumcrisis",
+      "points": 170,
+      "num_comments": 280,
+      "created_at": "2026-12-16T17:10:35Z",
+      "object_id": "50922488",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": null
     }
   ],
-  "total_hits": 783,
+  "total_hits": 780,
   "has_metadata": true,
-  "fetched_at": "2026-12-18T22:17:45.568597+00:00"
+  "fetched_at": "2026-12-19T01:30:15.077635+00:00"
 }

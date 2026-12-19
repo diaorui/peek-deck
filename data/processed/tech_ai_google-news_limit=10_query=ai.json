@@ -15,46 +15,6 @@
       "description": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate"
     },
     {
-      "headline": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iTFBTVUVtYy1XYm4tSHg2ODE2bVg2X3NkMEg2cUhBbTB2WFNUUUljOXBVdy04QVY3TXZXSHFuQ0V2Tkt1dm1QcWdJcVU3RnQ3ZjRMMTFldk5LRXdzcTRKLWk1TVg5S1dxNDVub1J3ckF1SjFx?oc=5",
-      "pub_date": 1797594842.0,
-      "article_url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Meta Connect 2026 Summary: VR Glasses, New AI Glasses, AI Agent \"Muse\"",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc2VaQnlpX0JYdlh2OGhiV1ptdGpkNVI5RFpqUktRS2NvODh6MVVWZm9GWVF1cWRmeEk5NllpbkM2a01NRWZkc3EtSEtSb0N6ZWp4U1NVQ3YwSkkycVZQZllHX0JUcFlIRTdleS1UZl96X0N2eWJ3QlFBYUNRcF9fUDBadVRQMWd4WE4tQ0ZSejB4TTQ2eVpxeWpQcmtXQ3NLWHdVM2VIWkhRRzJjVl9KQXNDZno1UlV1RHBNZjF3?oc=5",
-      "pub_date": 1797630943.0,
-      "article_url": "https://www.hollywoodreporter.com/lifestyle/shopping/meta-connect-2026-news-vr-glasses-personal-ai-agent-muse-1236780401/",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Heres-What-Meta-Unveiled-at-the-2026-Connect-Conference-VR-Glasses-New-AI-Glasses-Styles-and-Personal-AI-Agent-22Muse22-MAIN.jpg?w=1296&h=730&crop=1",
-      "description": "Meta\u2019s annual two-day event recently concluded its 13th iteration."
-    },
-    {
-      "headline": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment",
-      "source": "WSJ",
-      "source_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUxuSE9FMFo1UFZlT0NyNk10WUMtQ0Z1ZjY1RDJObFhLWERWZEc0aFppYUl3eS1UMmJ5aVpwS0hVdDdLMUdaRm9UbExpVlNzLVdud3g5WmhCZWljWFFoejJ0SVpTaGtnTVdpYjZwU2JCQVA1U2FaNXdxQmxidUhEelhPZXo2RDZKcXF1bkxaUTM1R2RCM3ZYbzdwVHc0azZlUEk1U3ZEVHRENUk4?oc=5",
-      "pub_date": 1797629520.0,
-      "article_url": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Stellantis to Raise US Prices With AI Driving Chip Costs Higher",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRHI2cnFWZXpFeE4xTF9WZEhkak4tMmhXMGhsSzRlckxyYmI4MEc4czR6OGQwS19ZNWN0MGwwaVRiQ25aUGdnX2RUa0lfT2FXd3BVZ0pIbXVBOHJSME0wVjJJODlsSTdCM1dlZC1kTHlOLTNTTVBGbFdlVVNnbTFnQ1VRcWJCcnFGbUx5cjBIOVFEaklNdzNfWnlxUWNKVlFzYjlsWm9aMFRBeVE2S1lpeVpKa2k?oc=5",
-      "pub_date": 1797631095.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-18/stellantis-to-raise-us-prices-with-ai-driving-chip-costs-higher",
-      "image": null,
-      "description": null
-    },
-    {
       "headline": "Whistleblower warns FAA\u2019s \u2018hasty\u2019 rollout of AI tool puts flying public at risk",
       "source": "NPR",
       "source_url": "https://www.npr.org",
@@ -65,46 +25,86 @@
       "description": "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today."
     },
     {
-      "headline": "Exclusive | Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
-      "source": "WSJ",
-      "source_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFZXb0UzM28teTBIUzRQUllPVF9QOElEbXhNck5WWkhkcU5Va0oyaXdYTW0teGxKbXQzVmFyeHRnckh6MUxPSkZaVmV0Y3N0d0NKWHBjVW5DdlJmSy1va0RPTXh2SEdLNUVpMXZPV09PS2l5VlZJWUJlQ3R6RFZoMXV3N1MzR01fNnVIc3ZRRUV3Z2c3dWJENlVObmpRdDIwbVJJWEJXWUhUSTMwdkh6Tl9hcFA?oc=5",
-      "pub_date": 1797552960.0,
-      "article_url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
+      "headline": "Trump says \u2018good chance\u2019 he\u2019ll create AI guardrails with China",
+      "source": "NBC News",
+      "source_url": "https://www.nbcnews.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNWNnTFZYWFlEU3MwV05NRlQwMTRsaDYxeW55dWpfaGh3OFI2UVlXTlRkbldJX3dhd2Y5WExMUXlaZkR2WjNuM3o2dFYxbG1NaXJhUGRyZ1AyS204M0FCemFnaG5pVmJtcDJJTWQzbVhjRFRBd2VCZ2w5dEE4UEctNWFnX1RhaEotVzItazlqRkxNYll2LW80VGIzbjdBTEZJYmtaUjhtZDdCeUJJZkVv?oc=5",
+      "pub_date": 1797641169.0,
+      "article_url": "https://www.nbcnews.com/video/shorts/trump-says-good-chance-he-ll-create-ai-guardrails-with-china-275557957972",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/vert_social.00_00_27_29.Still002-ew4awb.jpg",
+      "description": "President Donald Trump said that there\u2019s \u201ca good chance we\u2019ll do [AI] guardrails with China,\u201d but said he doesnt \u201creally want to do them\u201d if \u201cChina doesn\u2019t want to do them.\u201d"
+    },
+    {
+      "headline": "Watch Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI\u2019s Year in Review",
+      "source": "Bloomberg",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTGc4aF9KdEIteHNlZktscFMwUXhwUmJnUXZGZi1hVTl0ODgwNGdqWlhzSllQTndDcnlzNHZHTkREX1YzT1ZRQjNpQS1ia2tzT0llVU9tQU5RZXBVMU9aektjaXJEWW85NlBLRTE0TmZ4VmlBeXp1Zzk3LWRGbko4MEpJVnUzcUtXSkxFbWxWdnJTV095dkJKUUE0c0E4SDRYdnp6dGxEUmx1WHM?oc=5",
+      "pub_date": 1797640881.0,
+      "article_url": "https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video",
       "image": null,
       "description": null
     },
     {
-      "headline": "How one AI tool is fuelling the 'chaos phase of cyber-security'",
+      "headline": "Scott Clark Law Leaders Discuss AI in the Courtroom on the \u2018Property Law at Scale\u2019 Podcast",
+      "source": "The Detroit News",
+      "source_url": "https://www.detroitnews.com",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVUpKSWk4S290cEt3RFMzWC1fMlotTXAxcE11enJnZnZyZ0hrZWNrNkJOYWhKcVBTX3R1cy1zVGxIMWp3ZU5pdVRWQU01Mk54Wk9LeVRUNjMxZE1vb1BGQS1VTlVXQjhGNU9SellTRnNLVWRYVWFkWENJVUdjZ2xmRmVOcWJVMXZJcTk4RlhYdXF0eXhMbFFmNDhXYUh3RlRkcFZqQW1xWWx1aDBLdkNwYVdDbnhSQnlPQ0lOSF9OUVRSNnRTWHhOSGNWb3VXUVV0ZGV4V0gxTURFM2xt?oc=5",
+      "pub_date": 1797641523.0,
+      "article_url": "https://www.detroitnews.com/press-release/story/212677/scott-clark-law-leaders-discuss-ai-in-the-courtroom-on-the-property-law-at-scale-podcast/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iTFBTVUVtYy1XYm4tSHg2ODE2bVg2X3NkMEg2cUhBbTB2WFNUUUljOXBVdy04QVY3TXZXSHFuQ0V2Tkt1dm1QcWdJcVU3RnQ3ZjRMMTFldk5LRXdzcTRKLWk1TVg5S1dxNDVub1J3ckF1SjFx?oc=5",
+      "pub_date": 1797594842.0,
+      "article_url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Meta's AI ambitions circle back to advertising",
+      "source": "Axios",
+      "source_url": "https://www.axios.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FbEtFOWVUWkxSWWJHSUpTanNyTm91VnhwRzlSVUhsZnJxdTZLV0c3bUNUWWg2dTFoUWtaemVTT3NfWi1fTmV3eDhjcHVFNTE4OWszVWE3TFFISWlLSUJwMEw5RnpwZmFMcW1qX042ejU2X0Q2?oc=5",
+      "pub_date": 1797639234.0,
+      "article_url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Anthropic offers $100m in grants to test AI-generated biology",
       "source": "BBC",
       "source_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SNFhmRmpLZFVEZEZ4YWJCQk5TVFJiUmU1dDRNSnNFMDJQWTNvZzUtWTQ1cWtRS0NNZGw5cWktVEZfQWJWVjlCMHROSGVvalE2MDM4M21GZWhaZWM?oc=5",
-      "pub_date": 1797611148.0,
-      "article_url": "https://www.bbc.com/news/articles/cm879zv1v791o",
-      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-      "description": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1M01pbWVpYWM4YnlPZUstbjQ3WHpkSFRqcTU0UUlveS1NbUg3aEx4VXVLUlJFMXJGSjEtWjk4OW00SXliRlRybEtpZHdvOFYxajZqY3I0RnBweTg?oc=5",
+      "pub_date": 1797577564.0,
+      "article_url": "https://www.bbc.com/news/articles/cq8e00j065nro",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg",
+      "description": "The tech giant is offering scientists up to $100m in grants to investigate its findings."
     },
     {
-      "headline": "Beset by cyberattacks, 'outgunned' states brace for AI crisis",
-      "source": "The Sumter Item",
-      "source_url": "http://www.theitem.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaE1hOTZtMlFJaGlHRVYyVXZxQXY0OHhKT3JZS0lqUlZlNE5JUU1GazRfQzU4b1JzS3ZSUldtTkZ0S1B5cWFWMTNUT3JPWkxxZkRqM0VmS0FOM3U1a3JpYmJ0WmlTUm1vOWU1VnpmNmdqVWdBc3dzSEZQdDh0SmhzU3JTRDlfSUhzUG0zSlZqZS1abkRjWGVrYXlLamo?oc=5",
-      "pub_date": 1797630983.0,
-      "article_url": "http://www.theitem.com/stories/beset-by-cyberattacks-outgunned-states-brace-for-ai-crisis,449666",
-      "image": "https://cdn7.creativecirclemedia.com/sumter/original/20261218-165349-7c2-AI%20hacker.jpeg",
-      "description": "After a spree of artificial intelligence cyberattacks that took down dozens of critical state systems this month, experts say the episode is likely just the beginning of a fast-unfurling crisis that could threaten core government functions and  \u2026"
+      "headline": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I.",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUVPWGExa0ExTS1nbEhIWTNqUkgtZFUzaFV4NDcwMS11aFRwSkRWZEtPY21fRXVOY0thaU1JMjZJTTN3elJaNzFkSVgxT2JMZDZWWFIyem1RSGx6QzlxWTdZQ0RFR1hwUVhPNkNXckJDX0JQQkJ1dEZqSkhCT01qVkctUFhnQkk?oc=5",
+      "pub_date": 1797526807.0,
+      "article_url": "https://www.nytimes.com/2026/12/17/science/anthropic-conjectures-biology-ai.html",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "A new AI model solved an enduring Epstein mystery, and maybe killed a century-old home privacy tool",
-      "source": "CBS News",
-      "source_url": "https://www.cbsnews.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ05MTEpSNHYyT0FuNzQxS3p1WTBtUnNMckNUWm96akpBWmx3ZWdteGFlTm9nTnU3UXhpa2ZBbUtBcmpMYUdfdzE5UUVmYzNQOE5wSEFuWUd0ZmdVREZDWDZmYXlTQWZqQTZ0d1lxUlNzR2ROajhDVDdKSFZ6eHVjVHRn?oc=5",
-      "pub_date": 1797545460.0,
-      "article_url": "https://www.cbsnews.com/news/ai-chatgpt-reconstructs-shredded-epstein-files/",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/17/c5a18d32-95e5-408e-ae6b-d8945dbe463b/thumbnail/1200x630/d8b3d700dd199dbf3b5a4fbe2609ce17/screenshot-2026-12-17-at-1-38-24-pm.png",
-      "description": "The latest ChatGPT model was able to transform some 109 pages of shredded Epstein files into 182 reconstructed panels."
+      "headline": "Anthropic cofounder says \u2018get some sleep over Christmas\u2019 because 2027 will be 10 times as hard",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUxvRkJlWldLNDI3aGVDYUxQNmQ3c1JIS2RTb0ZQbVdSNDBveGxuOHI2V2dIbUw4UDJtNkJaZHNSekVpeVRybVNRQUdzU2lydkJ4ajMwRy1Ub1ZHN2pKMUpqUk44TXQ2aUtsVXVGVDFNN1BIbTk2Ql93YnYzTVBtODU1QjdnWC1kaUNyV3RjTE9jYkpqVDZPelRJdGFORjJkQ0U2VDQ3VGFUT1JjSDVWX2VMSUhYc21Cay02d1BYeEh4am5kUk9lZ3owc25KcWFPWUxhZkhtNW96RzVHVko5UmsyRGFSb2dIM2VzM0VGd0c?oc=5",
+      "pub_date": 1797494520.0,
+      "article_url": "https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2300241752-e1797439574313.jpg?resize=1200,600",
+      "description": "If AI-fueled productivity demands and layoffs left you winded this year, buckle up. Anthropic cofounder Jack Clark says it\u2019s about to get 10X worse."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-18T22:18:15.579600+00:00"
+  "fetched_at": "2026-12-19T01:30:37.530437+00:00"
 }
