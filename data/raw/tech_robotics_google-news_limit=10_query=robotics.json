@@ -10,9 +10,9 @@
       "source_url": "https://developers.googleblog.com",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaEZsZ0xOaFJGX280Uk5NWnJqOHc3b3NQNTJsbzZfRC13aGJza29MS293OW5zdm9Xd2lYZnJadWFaQmQ2MUV3TWxRdXkxV2hnSXVYZmdNb0I3RmxlN0pQRlBwSlJOVGQxUktQRXktWG1kS3V1NkJJVW5tbUYyUWRIWFpTWjdFVnFYSHEtd3ZteHhYMGRiTktqNkVJNHRWaHE1T3dId2NCeDkza3BLREdkeA?oc=5",
       "pub_date": 1797613393.0,
-      "article_url": null,
-      "image": null,
-      "description": null
+      "article_url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+      "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner_robotics_helium.2e16d0ba.fill-1200x600.png",
+      "description": "Go agentic across robotics domains in Google Antigravity with plugins for interactive control, calibration, SysID, simulation, hardware design, and HRI gesture curations."
     },
     {
       "headline": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -25,32 +25,32 @@
       "description": "Boston Dynamics\u2019 Atlas reached 98% parts-sequencing completion at Hyundai\u2019s Georgia plant, though it ran twice too slowly and needed human help."
     },
     {
-      "headline": "Quadrupeds! Kyon Rocks Arms, Mini Pupper 4 on Offer, and Lynx P50 Zips",
-      "source": "IEEE Spectrum",
-      "source_url": "https://spectrum.ieee.org",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3WUxGbGxlT3U4VUc3T3ZmaDlVbDdKdUxfZ3V4VHJ1bF9RUFo1aEFTb3IwU1p5N1VkcVJSYnJNTzBicFNtcVFsWkJJdEhRNFZ3QnBVVEFpRzF1VnZmRDhnRkpEYVlYcUlJTGc4?oc=5",
-      "pub_date": 1797615185.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
       "headline": "Amazon\u2019s Robot Built For Household Chores Is Clumsy But Charming",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLU0tRFJMVUlMb3M4YWhIWTNuclRZYUdDRW5qdzFfOHV2N3AzU0VDWW1BalVMdHNwOTd0ZE5Ra004bGIyZTVKbjJIdEZscTYxSmVPaDB4TUYyLWtieGl6dS00N0hqMFp6RGhFQ2JsQ0o4TzgwNlhaTTZUcllMVU1DT0hwYUtUNUVmY25vTWxkVlZoeGJJeFVsWUVvWjE4SDdG?oc=5",
+      "source": "Bloomberg",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa1F5ZDVTbG9IaDVkaEdndU82M2ZKX0o0eXEyMHFfVzlvMWNZMzhIbC1HaVo5Q1ZYaHdrNEhPRTF0VjUzQUlKZE1pZVNiNHVmUjBqVkpuVnRLbmJLeGhxTnNtSkpjMFVqWGpYeXN2eU1MUlNER2JfS0FxanM0VjlhLUpWc0FCaGs0R1VsN3N3cWpfVjM0N1ZTTEVvd2F1eFlOdklLbXhIMldjS2U0TE5WQzJsQW9jQW5y?oc=5",
       "pub_date": 1797603309.0,
-      "article_url": null,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming",
       "image": null,
       "description": null
     },
     {
-      "headline": "China may lose the lead in humanoid robot race against US, industry experts warn",
-      "source": "South China Morning Post",
-      "source_url": "https://www.scmp.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWUQzRENvcHFaZDhGRmZXRWdkTHFndnh0N0xvZV9GSmxPYzM3RnkzTDJjaTVXa3VBTmRvOWxwbmxmVmdQeWFnWkV2ZGJtQU9sQUg4RjlMSW15UDMybjJ0UGRCdUllQXZ1M2pTdWpMeTF1QVJINkhXTC01Q2JuZk9LcE1pZW10VXRtb3dFdW0wTHdWVTd3RnB3c1l6QXdaQmU1THA1Yk9OcW9aZ1NRN25VMWdhVG5DcW1mN2hIRWNJVlRwMy1nenF0bGhR0gHKAUFVX3lxTE9UQUY5VTU4UEdXaldoZ3BSS0U4SmZGVUV1NFgzZ3I0SzFKRlpnX09aVENteDVLb1NoaG1paUE3WGt0bjE0bk1OeWVrcnBTaXdlT1ZlUXBtLXFJWXV5LXVpOE0zb3FvaVZOQjZ5aklUM1o2LXJGZG1FXzlYVWE5UUQzQW5kd0RrVTBDcFdiOW1NVG5fZXJTeEFuVlo4eVktZXR0ZFZqR1k2M096dTAwby1pbGx1VzJ0ei1mNk5ONTZqTnQwc0hSSnV6SEE?oc=5",
-      "pub_date": 1797681605.0,
-      "article_url": null,
+      "headline": "\"This thing is not going to Mars\": Inside the turmoil at humanoid robotics startup Foundation",
+      "source": "Business Insider",
+      "source_url": "https://www.businessinsider.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSHhiQU1DVndwYWtsQllzSHpVbGhzbFdSSVlHYnNvMFdqSGtVS0VPUUVVWkFRbnR2RkMtN1Y4ekZJeDhRWEpBdVFMbmxxNGtoUkdfdW5WdTN6dXptQWNxSDYyRExfTGFaWEtrYTRlM3NsblBmY24tYWR3cmxUYUFzSkpXSlZEdlVQTkhKLQ?oc=5",
+      "pub_date": 1797549600.0,
+      "article_url": "https://www.businessinsider.com/foundation-humanoid-robot-startup-eric-trump-2026-12",
+      "image": "https://i.insider.com/6b230317332880fa2c3ad592?width=1200&format=jpeg",
+      "description": "Twelve former Foundation workers detail financial crunches, exhausting shifts, and product delays at the high-flying robotics venture advised by Eric Trump."
+    },
+    {
+      "headline": "The Steel City's future may belong to robots",
+      "source": "Axios",
+      "source_url": "https://www.axios.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUWQxM2ZmV2xyNUZWSFVlMjczZnJWXzQwNzg2eFpmMkp2N0lWU0tyYTFEeERLS3RZU20xT2E2SDA2MlNjbS0zelRyS01hZjlJazVoZUkwTW12M1MyMzNhVjhFa0h6ZmtFZzNRNmROWkZ5amJGUGd4bDgyVm9vMU54N09rekZENjk4VVR4dzdtSWh3R3FB?oc=5",
+      "pub_date": 1797707773.0,
+      "article_url": "https://www.axios.com/local/pittsburgh/2026/12/19/pittsburgh-robotics-economic-renaissance",
       "image": null,
       "description": null
     },
@@ -65,16 +65,6 @@
       "description": null
     },
     {
-      "headline": "Faster than a snap: Robot leg reacts up to 1,000 times faster than nature",
-      "source": "Tech Xplore",
-      "source_url": "https://techxplore.com",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ob1haUGlOUGFHMnZodlJDZmlKdmVpMkNxdmtnb09uc2wwVGV3Q1hSVy1jRXBDMUdSMDFRc2xOZ0VNSUFPbVBuaDcxMEUtLTJjb3pia0NWUklnelNMZGRaT1d0ZVlOVVdTS28yUzNaTW9pSGRVQm9YTA?oc=5",
-      "pub_date": 1797614408.0,
-      "article_url": "https://techxplore.com/news/2026-12-faster-snap-robot-leg-reacts.html",
-      "image": null,
-      "description": null
-    },
-    {
       "headline": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
       "source": "The New York Times",
       "source_url": "https://www.nytimes.com",
@@ -85,26 +75,36 @@
       "description": null
     },
     {
-      "headline": "US robots will outshine Chinese droids in 2027",
-      "source": "Breakingviews",
-      "source_url": "https://www.breakingviews.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON3paYloyWl9zT1JsRUdFa1lwakRSQllXQnRzYmJ5UXpBcGNjX2h1SFNiQ3ZOWWE2aWZCREY1dVhSdk1PMXYyNU1QSXRtZWxzdUQyWGlmSzlqdHM0Qk1VZ2pvS0M5dGhneDFqY0VxSF9wNEN3YVU2SEFtOGVNSlZSbW1lVWlfcWlXSDNheksxNzlWWWhOUGszbUsycE41c1N4NmtEdHRDd2FXdGxRMGc?oc=5",
-      "pub_date": 1797577475.0,
-      "article_url": null,
-      "image": null,
-      "description": null
+      "headline": "Robots powered by advanced AIs are becoming a reality sooner than expected",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeVBwZGRidGl3MVpmd3NWcF9rUTdQTHhWNE5pMWcyMGlPSC1uMUlhc1Z4VlF1Q3RYbE52MnBfQkF1ZUxzVFFOZ3JISGpfYmYzMUNEUWNoMS00ZkV1bV9Qald5QTJUUEh5c0lCazd3eUQ0Z0xTaHh2TFBJdmNHeDdKNGpWMzRYdVNGRS0xTXVrZHdSSklyNlQwelliX0xKXzNmVTFBNXhMMS1vTjBvcnlqRDJpbkZFUFlidDFEbFZ3?oc=5",
+      "pub_date": 1797605711.0,
+      "article_url": "https://finance.yahoo.com/video/robots-powered-by-advanced-ais-are-becoming-a-reality-sooner-than-expected-145511379.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/3336c877456fee5b081a520c1390b27cf568e918221d943ab7e5a7efbf2390f9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1797605655800_5175.jpg_2f8dd7ad938e6d9c02aca256c8f51bfdc59a78b43a5d84653370e4f638b35676.jpg",
+      "description": "In the Loop Host Ejaaz Ahamadeen recounts the latest robotics demonstration that showcased the technology's rapid advancement \u2014 the robot powered by an AI model created by Physical Intelligence \u2014 and its ability to engage with more complex tasks."
     },
     {
-      "headline": "An automated robotic platform for wafer-scale two-dimensional material integration",
-      "source": "Nature",
-      "source_url": "https://www.nature.com",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLd2ZHSHZvenV6STZZaWJ4SE95QmtncFI1blgxckdabFdzTUhkeWYtdzRFN002TElkcElQMENoOEZyY0pzcTFRZTFTY3QwNXhUbTRTc2hTcklOcVlvZUY0?oc=5",
-      "pub_date": 1797513452.0,
-      "article_url": null,
-      "image": null,
-      "description": null
+      "headline": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+      "source": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82MnBOMXFnOVhac2VrUUxxSTd6SFpucW15N2xtNlo5ZVJMZmd3b2FoMmZZQk1lSHJwcXJrYWhNWU81eFBlbXBodWowY2lHN216aENET1JYdmREUzdzRTJr?oc=5",
+      "pub_date": 1797433379.0,
+      "article_url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+      "image": "https://spectrum.ieee.org/media-library/a-humanoid-robot-with-several-head-mounted-cameras-holding-a-ping-pong-paddle-in-its-hand.jpg?id=68888098&width=1200&height=600&coordinates=0%2C1032%2C0%2C218",
+      "description": "Handling a fast, tiny ball tests real-world humanoid robots"
+    },
+    {
+      "headline": "China shows off military robots, drones and fighter jets as U.S. tightens grip on chips",
+      "source": "NBC News",
+      "source_url": "https://www.nbcnews.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSExXQ1lsVmRLYmN6NlNFTndqTnRYekJBNkN3UGxTdV85QlhCMjFsQ25aTW5QSWFxVUo4RDQzZ3h3ZUtoZWtIYW5aTkQ2ODZpcWdVSVlOdlg3ajdZMzhlS2U4a3dBNXBtWnUyM2lmcGVQNlVvZnA4WGpCTTBWU3piMTZweWNxdWRjRmQ2X0hFYTZvbjhfRWJEdHg0X25fQUc3alZ3R09sb2VkdU9PTmNRTUwyZzA1N0NDOVluZDhDcVVVdlNBc1hB?oc=5",
+      "pub_date": 1797468478.0,
+      "article_url": "https://www.nbcnews.com/video/china-shows-off-military-robots-drones-and-fighter-jets-as-u-s-tightens-grip-on-chips-275411525684",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/1797468203357_now_hallie_china_drones_chips_261216_S3_1920x1080-9vt6dw.jpg",
+      "description": "Humanoid and dog-like military robots, stealth jets and swarming drones were all on display at China\u2019s International Aviation and Aerospace Exhibition in Zhuhai. But questions still remain about what\u2019s inside the cutting-edge tech as the United States tries to limit Nvidia chips entering the country. NBC News\u2019 Janis Mackey Frayer reports."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-19T17:31:12.327833+00:00"
+  "fetched_at": "2026-12-19T20:56:26.278702+00:00"
 }
