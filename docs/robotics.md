@@ -3,7 +3,7 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-19T01:30:39.829093+00:00'
+updated: '2026-12-19T06:53:44.150913+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
@@ -17,9 +17,9 @@ data_types:
 
 Robotics research and industry news
 
-**Summary (as of Dec 19, 2026 01:30 UTC):** Top headline: ""This thing is not going to Mars": Inside the turmoil at humanoid robotics startup Foundation" (Business Insider).
+**Summary (as of Dec 19, 2026 06:53 UTC):** Top headline: ""This thing is not going to Mars": Inside the turmoil at humanoid robotics startup Foundation" (Business Insider).
 
-**Last Updated:** December 19, 2026 at 01:30 UTC  
+**Last Updated:** December 19, 2026 at 06:53 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -122,15 +122,15 @@ Business Insider • 1d ago
 
 **[Amazon’s Robot Built For Household Chores Is Clumsy But Charming](https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming)**
 
-Bloomberg • 11h ago
+Bloomberg • 16h ago
 
 ---
 
-**[Quadrupeds! Kyon Rocks Arms, Mini Pupper 4 on Offer, and Lynx P50 Zips](https://spectrum.ieee.org/video-friday-quadruped-robot-arms)**
+**[Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AI](https://finance.yahoo.com/technology/ai/articles/agility-robotics-highlights-growing-commercial-210500694.html)**
 
-Your weekly selection of awesome robot videos
+Expanded Enterprise Customer Pipeline, Entry into New Market Verticals and Progress on Digit 5 Support Next Phase of Growth Company Management to Host Business Update Call Today at 4:30 p.m. ET SALEM, Ore., Dec. 16, 2026 (GLOBE NEWSWIRE) -- Agility™ (Nasdaq: AGLT), a leading humanoid robotics and physical AI company, today provided an update on its business, highlighting growing enterprise demand, continued advances in physical AI and next-generation product development, and progress against the
 
-IEEE Spectrum • 7h ago
+Yahoo Finance • 2d ago
 
 ---
 
@@ -142,7 +142,7 @@ The New York Times • 1d ago
 
 **[Exoskeletons and Sock Robots to Aid Japan’s 100,000 Centenarians](https://www.wsj.com/tech/exoskeletons-and-sock-robots-to-aid-japans-100-000-centenarians-f34ca598)**
 
-WSJ • 8h ago
+WSJ • 13h ago
 
 ---
 
@@ -154,19 +154,11 @@ Crain's Detroit Business • 1d ago
 
 ---
 
-**[Go agentic across robotics domains with Gemini Helium and Google Antigravity](https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/)**
-
-Go agentic across robotics domains in Google Antigravity with plugins for interactive control, calibration, SysID, simulation, hardware design, and HRI gesture curations.
-
-Google for Developers Blog • 8h ago
-
----
-
 **[Agility Robotics (AGLT) Shares On Fire After $9B Market Opportunity](https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-shares-fire-023750175.html)**
 
 Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks With Eye-Popping Gains. Agility climbed by 23.83 percent on Thursday to finish at $12.73 apiece after posting a highly optimistic outlook for its business, underscoring a $9 billion market opportunity in robotics over the next five years. The amount was based on internal estimates and […]
 
-Yahoo Finance • 22h ago
+Yahoo Finance • 1d ago
 
 ---
 
@@ -178,17 +170,35 @@ NJIT News • 1d ago
 
 ---
 
-**[Beyond the hype: The race to bring robots into everyday life in Asia](https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html)**
+**[Go agentic across robotics domains with Gemini Helium and Google Antigravity](https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/)**
 
-Singapore’s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China’s robotics industry faces a shakeout.
+Go agentic across robotics domains in Google Antigravity with plugins for interactive control, calibration, SysID, simulation, hardware design, and HRI gesture curations.
 
-CNBC • 1d ago
+Google for Developers Blog • 13h ago
+
+---
+
+**[China shows off military robots, drones and fighter jets as U.S. tightens grip on chips](https://www.nbcnews.com/video/china-shows-off-military-robots-drones-and-fighter-jets-as-u-s-tightens-grip-on-chips-275411525684)**
+
+Humanoid and dog-like military robots, stealth jets and swarming drones were all on display at China’s International Aviation and Aerospace Exhibition in Zhuhai. But questions still remain about what’s inside the cutting-edge tech as the United States tries to limit Nvidia chips entering the country. NBC News’ Janis Mackey Frayer reports.
+
+NBC News • 2d ago
 
 ---
 
 ---
 
 ## YouTube Videos: "robotics"
+
+**[AI Just Solved Robotics.](https://www.youtube.com/watch?v=IrGmvFWh3MU)**
+
+AI just brought Robots into the future - they're suddenly good at real work. Ejaaz breaks down a new AI model from Physical ...
+
+📺 In the Loop AI
+
+👁️ 85K • 👍 1K • 💬 198 • ⏱️ 16:52 • 18h ago
+
+---
 
 **[You Won&#39;t Believe What This Robot Can Do… 🤯#robot #shorts](https://www.youtube.com/watch?v=Vu8jKEr-7d4)**
 
@@ -206,15 +216,7 @@ Tesla's new Optimus robot footage from the Battersea Power Station Christmas eve
 
 📺 Williamson
 
-👁️ 286K • 👍 4K • 💬 308 • ⏱️ 29:09 • 3d ago
-
----
-
-**[The Robot Dinosaur Escaped the Box 🦖 #robot #robotics #dinosaur #toys #ruko #unboxing #shorts](https://www.youtube.com/watch?v=6FlyLnqw7iE)**
-
-📺 Smarttoy Ruko
-
-👁️ 824K • 👍 4K • 💬 1 • ⏱️ 0:24 • 1d ago
+👁️ 289K • 👍 4K • 💬 311 • ⏱️ 29:09 • 3d ago
 
 ---
 
@@ -224,7 +226,15 @@ Amazon and its founder Jeff Bezos have long had a keen interest in robotics. Bez
 
 📺 CNBC
 
-👁️ 318K • 👍 2K • 💬 576 • ⏱️ 3:58 • 5d ago
+👁️ 320K • 👍 2K • 💬 577 • ⏱️ 3:58 • 5d ago
+
+---
+
+**[The Robot Dinosaur Escaped the Box 🦖 #robot #robotics #dinosaur #toys #ruko #unboxing #shorts](https://www.youtube.com/watch?v=6FlyLnqw7iE)**
+
+📺 Smarttoy Ruko
+
+👁️ 839K • 👍 4K • 💬 1 • ⏱️ 0:24 • 1d ago
 
 ---
 
@@ -234,17 +244,15 @@ Tesla's Optimus robot got 30% faster. But that number was only the first tick of
 
 📺 Tesla Insider Economics
 
-👁️ 75K • 👍 865 • 💬 72 • ⏱️ 20:38 • 1d ago
+👁️ 77K • 👍 908 • 💬 75 • ⏱️ 20:38 • 1d ago
 
 ---
 
-**[Every AI Robot Coming in 2027 (Breaking All Limits)](https://www.youtube.com/watch?v=TGAC0Bwj2YU)**
+**[Robots Rise Up Against Their Oppressors #shorts #edit #video #MovieClips #DramaRecap #robot](https://www.youtube.com/watch?v=-twi22Yg9r4)**
 
-Elon Musk says Optimus will be made at scale by late 2027, and that to these robots, "we are the gods." A US startup with ...
+📺 Vorythix Mode
 
-📺 MACHINEKIND
-
-👁️ 48K • 👍 393 • 💬 40 • ⏱️ 20:38 • 23h ago
+👁️ 800K • 👍 16K • 💬 207 • ⏱️ 0:49 • 6d ago
 
 ---
 
@@ -254,35 +262,27 @@ China Already Living In 2050 Subscribe to Speed's Official YouTube channels: ➡
 
 📺 Twitch Clipe
 
-👁️ 989K • 👍 10K • 💬 35 • ⏱️ 0:56 • 5d ago
+👁️ 1.0M • 👍 10K • 💬 36 • ⏱️ 0:56 • 5d ago
 
 ---
 
-**[Official Launch | LYNX P50 – The New Flagship from DEEP Robotics](https://www.youtube.com/watch?v=O081qypcrVI)**
+**[BREAKING: ShareChat&#39;s Founders Built Taara - The Humanoid Robot the Indian Army Just Showcased](https://www.youtube.com/watch?v=InMXhR8ChWE)**
 
-Meet LYNX P50, the new flagship wheeled-legged robot from DEEP Robotics! Engineered for heavy-duty operations and ...
+Also read: ...
 
-📺 DEEP Robotics
+📺 AIM Network
 
-👁️ 66K • 👍 646 • 💬 110 • ⏱️ 0:55 • 2d ago
-
----
-
-**[ROBOT BUS 😍](https://www.youtube.com/watch?v=5mhF8aUdaiA)**
-
-📺 Sethu
-
-👁️ 1.6M • 👍 67K • 💬 309 • ⏱️ 2:59 • 2d ago
+👁️ 31K • 👍 371 • 💬 225 • ⏱️ 5:40 • 2d ago
 
 ---
 
-**[IShowSpeed FINDS a ROBOT That Copies EVERYTHING He Does! 😳🤖](https://www.youtube.com/watch?v=2bfRb_V0-Zw)**
+**[This 10ft AI Robot Just Convinced Everyone It&#39;s Too Late](https://www.youtube.com/watch?v=t79mFckpJSQ)**
 
-BRO FOUND A REAL-LIFE MIRROR ROBOT! During his China IRL Tour, IShowSpeed encounters an insane robot that ...
+Bianca Censori recently unveiled a 10ft AI robot in New York as part of her BIO POP 02 exhibit titled Bianca Is My Baby Doll (The ...
 
-📺 Speedyshorts
+📺 The Truth IS
 
-👁️ 981K • 👍 21K • 💬 387 • ⏱️ 0:55 • 6d ago
+👁️ 266K • 👍 5K • 💬 2K • ⏱️ 11:38 • 2d ago
 
 ---
 

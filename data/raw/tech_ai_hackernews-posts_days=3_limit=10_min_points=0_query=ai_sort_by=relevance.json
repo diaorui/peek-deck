@@ -61,25 +61,25 @@
       "site_name": "Allstate"
     },
     {
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "hn_url": "https://news.ycombinator.com/item?id=50914441",
-      "author": "notfried",
-      "points": 523,
-      "num_comments": 298,
-      "created_at": "2026-12-16T03:26:39Z",
-      "object_id": "50914441",
-      "image": null,
-      "description": null,
-      "favicon": "https://krebsonsecurity.com/favicon.ico",
-      "site_name": "krebsonsecurity.com"
+      "title": "Lies, damned lies, and AI benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "hn_url": "https://news.ycombinator.com/item?id=50948647",
+      "author": "matt_d",
+      "points": 518,
+      "num_comments": 183,
+      "created_at": "2026-12-18T08:44:07Z",
+      "object_id": "50948647",
+      "image": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png",
+      "description": "Don\u2019t use somebody else\u2019s score to choose a model.",
+      "favicon": "https://hamel.dev/favicon.ico",
+      "site_name": "Hamel\u2019s Blog"
     },
     {
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "url": "https://wisdomtable.ai/",
       "hn_url": "https://news.ycombinator.com/item?id=50927560",
       "author": "pmandelstein",
-      "points": 502,
+      "points": 504,
       "num_comments": 152,
       "created_at": "2026-12-16T23:02:25Z",
       "object_id": "50927560",
@@ -89,18 +89,18 @@
       "site_name": "The Wisdom Table"
     },
     {
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "hn_url": "https://news.ycombinator.com/item?id=50948647",
-      "author": "matt_d",
-      "points": 482,
-      "num_comments": 175,
-      "created_at": "2026-12-18T08:44:07Z",
-      "object_id": "50948647",
-      "image": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png",
-      "description": "Don\u2019t use somebody else\u2019s score to choose a model.",
-      "favicon": "https://hamel.dev/favicon.ico",
-      "site_name": "Hamel\u2019s Blog"
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "hn_url": "https://news.ycombinator.com/item?id=50960304",
+      "author": "surprisetalk",
+      "points": 386,
+      "num_comments": 369,
+      "created_at": "2026-12-19T01:45:19Z",
+      "object_id": "50960304",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "description": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+      "favicon": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
+      "site_name": "anthropic.com"
     },
     {
       "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
@@ -108,7 +108,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50921838",
       "author": "speckx",
       "points": 222,
-      "num_comments": 230,
+      "num_comments": 231,
       "created_at": "2026-12-16T16:24:50Z",
       "object_id": "50921838",
       "image": "https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-16-image-10.jpg",
@@ -121,8 +121,8 @@
       "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "hn_url": "https://news.ycombinator.com/item?id=50935626",
       "author": "tosh",
-      "points": 171,
-      "num_comments": 478,
+      "points": 172,
+      "num_comments": 492,
       "created_at": "2026-12-17T13:40:46Z",
       "object_id": "50935626",
       "image": null,
@@ -145,7 +145,7 @@
       "site_name": null
     }
   ],
-  "total_hits": 780,
+  "total_hits": 765,
   "has_metadata": true,
-  "fetched_at": "2026-12-19T01:30:15.077635+00:00"
+  "fetched_at": "2026-12-19T06:53:16.934654+00:00"
 }

@@ -5,84 +5,24 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "Leading Google AI researcher resigns, warning of \u2018AI Chernobyl\u2019 and calling for slowdown",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5",
-      "pub_date": 1797630120.0,
-      "article_url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-      "image": "https://i.guim.co.uk/img/media/fdf5bbe4cc6fe819c0f9b399a501a2411cc3c174/238_0_3781_3024/master/3781.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f0d8378a19b1f61e3d5c450d04da3bfd",
-      "description": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate"
+      "headline": "Expanding our safeguards on AI research",
+      "source": "Anthropic",
+      "source_url": "https://www.anthropic.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+      "pub_date": 1797644719.0,
+      "article_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "description": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
     },
     {
-      "headline": "Whistleblower warns FAA\u2019s \u2018hasty\u2019 rollout of AI tool puts flying public at risk",
-      "source": "NPR",
-      "source_url": "https://www.npr.org",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaFN3amV4ZmNnWVZjQjhZM0ctYjJ3ZUVrSGhwU0FMZU1LS2NheG9xYmFZOXhBTWwzNEFyZHB5YzFGOXVRUXFselV4VlllT1IwaU5QUjdtVXlZblFrMDcxVmtSQk9xMnQwaDFFOHVFQTV0ejIyLXBmcE5LaWl4YVVQNE1mcw?oc=5",
-      "pub_date": 1797603336.0,
-      "article_url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x576+0+54/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F87%2Fc3%2F4917b815415c8da5a3cd826fe4ad%2Fgettyimages-2306835412.jpg",
-      "description": "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today."
-    },
-    {
-      "headline": "Trump says \u2018good chance\u2019 he\u2019ll create AI guardrails with China",
-      "source": "NBC News",
-      "source_url": "https://www.nbcnews.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNWNnTFZYWFlEU3MwV05NRlQwMTRsaDYxeW55dWpfaGh3OFI2UVlXTlRkbldJX3dhd2Y5WExMUXlaZkR2WjNuM3o2dFYxbG1NaXJhUGRyZ1AyS204M0FCemFnaG5pVmJtcDJJTWQzbVhjRFRBd2VCZ2w5dEE4UEctNWFnX1RhaEotVzItazlqRkxNYll2LW80VGIzbjdBTEZJYmtaUjhtZDdCeUJJZkVv?oc=5",
-      "pub_date": 1797641169.0,
-      "article_url": "https://www.nbcnews.com/video/shorts/trump-says-good-chance-he-ll-create-ai-guardrails-with-china-275557957972",
-      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/vert_social.00_00_27_29.Still002-ew4awb.jpg",
-      "description": "President Donald Trump said that there\u2019s \u201ca good chance we\u2019ll do [AI] guardrails with China,\u201d but said he doesnt \u201creally want to do them\u201d if \u201cChina doesn\u2019t want to do them.\u201d"
-    },
-    {
-      "headline": "Watch Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI\u2019s Year in Review",
-      "source": "Bloomberg",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTGc4aF9KdEIteHNlZktscFMwUXhwUmJnUXZGZi1hVTl0ODgwNGdqWlhzSllQTndDcnlzNHZHTkREX1YzT1ZRQjNpQS1ia2tzT0llVU9tQU5RZXBVMU9aektjaXJEWW85NlBLRTE0TmZ4VmlBeXp1Zzk3LWRGbko4MEpJVnUzcUtXSkxFbWxWdnJTV095dkJKUUE0c0E4SDRYdnp6dGxEUmx1WHM?oc=5",
-      "pub_date": 1797640881.0,
-      "article_url": "https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Scott Clark Law Leaders Discuss AI in the Courtroom on the \u2018Property Law at Scale\u2019 Podcast",
-      "source": "The Detroit News",
-      "source_url": "https://www.detroitnews.com",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVUpKSWk4S290cEt3RFMzWC1fMlotTXAxcE11enJnZnZyZ0hrZWNrNkJOYWhKcVBTX3R1cy1zVGxIMWp3ZU5pdVRWQU01Mk54Wk9LeVRUNjMxZE1vb1BGQS1VTlVXQjhGNU9SellTRnNLVWRYVWFkWENJVUdjZ2xmRmVOcWJVMXZJcTk4RlhYdXF0eXhMbFFmNDhXYUh3RlRkcFZqQW1xWWx1aDBLdkNwYVdDbnhSQnlPQ0lOSF9OUVRSNnRTWHhOSGNWb3VXUVV0ZGV4V0gxTURFM2xt?oc=5",
-      "pub_date": 1797641523.0,
-      "article_url": "https://www.detroitnews.com/press-release/story/212677/scott-clark-law-leaders-discuss-ai-in-the-courtroom-on-the-property-law-at-scale-podcast/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iTFBTVUVtYy1XYm4tSHg2ODE2bVg2X3NkMEg2cUhBbTB2WFNUUUljOXBVdy04QVY3TXZXSHFuQ0V2Tkt1dm1QcWdJcVU3RnQ3ZjRMMTFldk5LRXdzcTRKLWk1TVg5S1dxNDVub1J3ckF1SjFx?oc=5",
-      "pub_date": 1797594842.0,
-      "article_url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Meta's AI ambitions circle back to advertising",
-      "source": "Axios",
-      "source_url": "https://www.axios.com",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FbEtFOWVUWkxSWWJHSUpTanNyTm91VnhwRzlSVUhsZnJxdTZLV0c3bUNUWWg2dTFoUWtaemVTT3NfWi1fTmV3eDhjcHVFNTE4OWszVWE3TFFISWlLSUJwMEw5RnpwZmFMcW1qX042ejU2X0Q2?oc=5",
-      "pub_date": 1797639234.0,
-      "article_url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Anthropic offers $100m in grants to test AI-generated biology",
-      "source": "BBC",
-      "source_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1M01pbWVpYWM4YnlPZUstbjQ3WHpkSFRqcTU0UUlveS1NbUg3aEx4VXVLUlJFMXJGSjEtWjk4OW00SXliRlRybEtpZHdvOFYxajZqY3I0RnBweTg?oc=5",
-      "pub_date": 1797577564.0,
-      "article_url": "https://www.bbc.com/news/articles/cq8e00j065nro",
-      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg",
-      "description": "The tech giant is offering scientists up to $100m in grants to investigate its findings."
+      "headline": "Anthropic cofounder says \u2018get some sleep over Christmas\u2019 because 2027 will be 10 times as hard",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUxvRkJlWldLNDI3aGVDYUxQNmQ3c1JIS2RTb0ZQbVdSNDBveGxuOHI2V2dIbUw4UDJtNkJaZHNSekVpeVRybVNRQUdzU2lydkJ4ajMwRy1Ub1ZHN2pKMUpqUk44TXQ2aUtsVXVGVDFNN1BIbTk2Ql93YnYzTVBtODU1QjdnWC1kaUNyV3RjTE9jYkpqVDZPelRJdGFORjJkQ0U2VDQ3VGFUT1JjSDVWX2VMSUhYc21Cay02d1BYeEh4am5kUk9lZ3owc25KcWFPWUxhZkhtNW96RzVHVko5UmsyRGFSb2dIM2VzM0VGd0c?oc=5",
+      "pub_date": 1797494520.0,
+      "article_url": "https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2300241752-e1797439574313.jpg?resize=1200,600",
+      "description": "If AI-fueled productivity demands and layoffs left you winded this year, buckle up. Anthropic cofounder Jack Clark says it\u2019s about to get 10X worse."
     },
     {
       "headline": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I.",
@@ -95,16 +35,76 @@
       "description": null
     },
     {
-      "headline": "Anthropic cofounder says \u2018get some sleep over Christmas\u2019 because 2027 will be 10 times as hard",
-      "source": "Fortune",
-      "source_url": "https://fortune.com",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUxvRkJlWldLNDI3aGVDYUxQNmQ3c1JIS2RTb0ZQbVdSNDBveGxuOHI2V2dIbUw4UDJtNkJaZHNSekVpeVRybVNRQUdzU2lydkJ4ajMwRy1Ub1ZHN2pKMUpqUk44TXQ2aUtsVXVGVDFNN1BIbTk2Ql93YnYzTVBtODU1QjdnWC1kaUNyV3RjTE9jYkpqVDZPelRJdGFORjJkQ0U2VDQ3VGFUT1JjSDVWX2VMSUhYc21Cay02d1BYeEh4am5kUk9lZ3owc25KcWFPWUxhZkhtNW96RzVHVko5UmsyRGFSb2dIM2VzM0VGd0c?oc=5",
-      "pub_date": 1797494520.0,
-      "article_url": "https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2300241752-e1797439574313.jpg?resize=1200,600",
-      "description": "If AI-fueled productivity demands and layoffs left you winded this year, buckle up. Anthropic cofounder Jack Clark says it\u2019s about to get 10X worse."
+      "headline": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5",
+      "pub_date": 1797650461.0,
+      "article_url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Whistleblower warns FAA\u2019s \u2018hasty\u2019 rollout of AI tool puts flying public at risk",
+      "source": "NPR",
+      "source_url": "https://www.npr.org",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaFN3amV4ZmNnWVZjQjhZM0ctYjJ3ZUVrSGhwU0FMZU1LS2NheG9xYmFZOXhBTWwzNEFyZHB5YzFGOXVRUXFselV4VlllT1IwaU5QUjdtVXlZblFrMDcxVmtSQk9xMnQwaDFFOHVFQTV0ejIyLXBmcE5LaWl4YVVQNE1mcw?oc=5",
+      "pub_date": 1797603336.0,
+      "article_url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x576+0+54/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F87%2Fc3%2F4917b815415c8da5a3cd826fe4ad%2Fgettyimages-2306835412.jpg",
+      "description": "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today."
+    },
+    {
+      "headline": "Whistleblower Says FAA\u2019s AI Tools Are Making Flying More Dangerous",
+      "source": "Gizmodo",
+      "source_url": "https://gizmodo.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUkZ1NWNhLXhOMlJNUDFCQ09oSGdfTi1YeDR4eWRBMkE2TGc0WUlUblVLdHZpd19LY01JZzkwa3R3TmFQWWdLMVh6MlpPUkJFYkd0ckNHN0p2MUl0Z04wVkdkYmFkX1pab0pOaHc3bXdoX2RDZFVTRUl0WTJ1N2NINFBFcUNoNWFuWTVRNmdKbE9YaE1OWjJnQ3FlSWo?oc=5",
+      "pub_date": 1797636644.0,
+      "article_url": "https://gizmodo.com/whistleblower-says-faas-ai-tools-are-making-flying-more-dangerous-2000854394",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Google launches Gemini Helium AI model that can cut coding costs",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
+      "pub_date": 1797609601.0,
+      "article_url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
+      "description": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said."
+    },
+    {
+      "headline": "Gemini Helium: fast AI for high-volume workloads",
+      "source": "blog.google",
+      "source_url": "https://blog.google",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX1VDRmsxUzNPbjFuaXBtM0ZtV3NDZzlFSm00dzN4ZGF5MzIyUXNITjhJU1hnRHgxTC0wUXhKalB2TEd6d3FTZTh5TWxYQ0F4VkpTT3V1WThjWm9CVmtBWjg1Y20zZXVjZmxaYl9pU2hQVXE1SmN5UHlwWnkxS0diUHpjbEtxblRIbDVQU2M0OE5GdmFmcE1IRVYzWWM1MVk?oc=5",
+      "pub_date": 1797611720.0,
+      "article_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+      "description": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks."
+    },
+    {
+      "headline": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "source": "Ars Technica",
+      "source_url": "https://arstechnica.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcGYtbFBVQmtETDZ4MjBZNGJFQjhBUXRwNE5fbGtidnRJRlVYSDFxYXI2d0l3OWhNeEVYYm5PT2MxSzlhUTBtdnVIX1BDVjlHZzdKYW5VZl9EWkt1bzBqWG1aVlRGSmJkOGl0SkZMV0tVNlNXNUJhZ1dKRlNXejBNYXo1NEtXd29RTDA1eU9ZWlFiVHBOUUJTSDRfaU83dVlZZDBDcUFxLTZFdjBDajEwOEJsUWZ0MjZS?oc=5",
+      "pub_date": 1797611625.0,
+      "article_url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
+      "description": "Gemini Helium outclasses Hydrogen while using fewer tokens."
+    },
+    {
+      "headline": "Fresno County Sheriff's Office suspect photo was altered with AI, experts warn of legal risks",
+      "source": "ABC30 Fresno",
+      "source_url": "https://abc30.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObTJ4SDluS2ZQVEZJVFNQejhSTUloU3NjazB3TDNaSmFoNzF5anR0YUtyekNGUHFNalRTSmJiSV94N0I1cFZ1c1dJcGdCUExxYXpzLTFEa2dDYXBBQTVIZXd1bmZWU2dZa1dSNFZSbGlYZzhUOGFqbVRVZWF0N3NSckk0OElmZVdFMXM0XzdURzU0MVN5M0VFY3lYeS1GZWNBTGhaa09mbnhOa3FlY2h1M0lzSFo3U3PSAbwBQVVfeXFMTWtSNzFub0NONGhhbHhWRGs4Ql8ycFQzeGRfaUl3dkFpc2wyUzlESXBjc3g2N3prU3Vudkt4akdqOHJ5ek5qSEcxdjFKNko3WC1iczF6akdYeGN2Nmk1a3I5RXJpbWFJQUFsUERKRmZEUnc4WkpDdUYzZlozeG1ueTQtS3VOMXJFYllPV1pibGd4b2dNT0pCMUxkc2FSZzNHSkhfSlNWb2theGY2ZzJLQlB6eUd2VFRfaHNfWlc?oc=5",
+      "pub_date": 1797657351.0,
+      "article_url": "https://abc30.com/post/fresno-county-sheriffs-office-suspect-photo-was-altered-ai-experts-warn-legal-risks/20177265/",
+      "image": "https://cdn.abcotvs.com/dip/images/20177527_121826-kfsn-AI-law-enforcement.jpg?w=1600",
+      "description": "An image the Fresno County Sheriff's Office posted to help identify a theft suspect was enhanced with artificial intelligence, creating false details in the photo, an ABC30 investigation found."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-19T01:30:37.530437+00:00"
+  "fetched_at": "2026-12-19T06:53:41.997017+00:00"
 }
