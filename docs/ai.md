@@ -3,24 +3,24 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-19T01:30:39.814007+00:00'
+updated: '2026-12-19T06:53:44.137950+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
 data_types:
-- repositories
 - videos
 - news
 - social
+- repositories
 ---
 
 # Artificial Intelligence Dashboard
 
 AI news, discussions, and developments
 
-**Summary (as of Dec 19, 2026 01:30 UTC):** Top headline: "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown" (The Guardian).
+**Summary (as of Dec 19, 2026 06:53 UTC):** Top headline: "Expanding our safeguards on AI research" (Anthropic).
 
-**Last Updated:** December 19, 2026 at 01:30 UTC  
+**Last Updated:** December 19, 2026 at 06:53 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -123,59 +123,19 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 ## Google News: "ai"
 
-**[Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown](https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown)**
+**[Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)**
 
-Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate
+Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.
 
-The Guardian • 3h ago
-
----
-
-**[Whistleblower warns FAA’s ‘hasty’ rollout of AI tool puts flying public at risk](https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk)**
-
-A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today.
-
-NPR • 11h ago
+Anthropic • 5h ago
 
 ---
 
-**[Trump says ‘good chance’ he’ll create AI guardrails with China](https://www.nbcnews.com/video/shorts/trump-says-good-chance-he-ll-create-ai-guardrails-with-china-275557957972)**
+**[Anthropic cofounder says ‘get some sleep over Christmas’ because 2027 will be 10 times as hard](https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/)**
 
-President Donald Trump said that there’s “a good chance we’ll do [AI] guardrails with China,” but said he doesnt “really want to do them” if “China doesn’t want to do them.”
+If AI-fueled productivity demands and layoffs left you winded this year, buckle up. Anthropic cofounder Jack Clark says it’s about to get 10X worse.
 
-NBC News • 44m ago
-
----
-
-**[Watch Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review](https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video)**
-
-Bloomberg • 49m ago
-
----
-
-**[Scott Clark Law Leaders Discuss AI in the Courtroom on the ‘Property Law at Scale’ Podcast](https://www.detroitnews.com/press-release/story/212677/scott-clark-law-leaders-discuss-ai-in-the-courtroom-on-the-property-law-at-scale-podcast/)**
-
-The Detroit News • 38m ago
-
----
-
-**[CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?](https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html)**
-
-The New York Times • 13h ago
-
----
-
-**[Meta's AI ambitions circle back to advertising](https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy)**
-
-Axios • 1h ago
-
----
-
-**[Anthropic offers $100m in grants to test AI-generated biology](https://www.bbc.com/news/articles/cq8e00j065nro)**
-
-The tech giant is offering scientists up to $100m in grants to investigate its findings.
-
-BBC • 18h ago
+Fortune • 1d ago
 
 ---
 
@@ -185,11 +145,55 @@ The New York Times • 1d ago
 
 ---
 
-**[Anthropic cofounder says ‘get some sleep over Christmas’ because 2027 will be 10 times as hard](https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/)**
+**[F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties](https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html)**
 
-If AI-fueled productivity demands and layoffs left you winded this year, buckle up. Anthropic cofounder Jack Clark says it’s about to get 10X worse.
+The New York Times • 3h ago
 
-Fortune • 1d ago
+---
+
+**[Whistleblower warns FAA’s ‘hasty’ rollout of AI tool puts flying public at risk](https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk)**
+
+A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today.
+
+NPR • 16h ago
+
+---
+
+**[Whistleblower Says FAA’s AI Tools Are Making Flying More Dangerous](https://gizmodo.com/whistleblower-says-faas-ai-tools-are-making-flying-more-dangerous-2000854394)**
+
+Gizmodo • 7h ago
+
+---
+
+**[Google launches Gemini Helium AI model that can cut coding costs](https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html)**
+
+Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.
+
+CNBC • 14h ago
+
+---
+
+**[Gemini Helium: fast AI for high-volume workloads](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)**
+
+Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.
+
+blog.google • 14h ago
+
+---
+
+**[Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen](https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/)**
+
+Gemini Helium outclasses Hydrogen while using fewer tokens.
+
+Ars Technica • 14h ago
+
+---
+
+**[Fresno County Sheriff's Office suspect photo was altered with AI, experts warn of legal risks](https://abc30.com/post/fresno-county-sheriffs-office-suspect-photo-was-altered-ai-experts-warn-legal-risks/20177265/)**
+
+An image the Fresno County Sheriff's Office posted to help identify a theft suspect was enhanced with artificial intelligence, creating false details in the photo, an ABC30 investigation found.
+
+ABC30 Fresno • 1h ago
 
 ---
 
@@ -225,9 +229,11 @@ Frontier AI catches 90% of limb fractures on X-ray, yet on 70 full Chest and Abd
 
 ---
 
-**[AI attack tools are making margin calls on tech debt](https://news.ycombinator.com/item?id=50914441)**
+**[Lies, damned lies, and AI benchmarks](https://news.ycombinator.com/item?id=50948647)**
 
-⬆️ 523 • 💬 298 • 2d ago • [krebsonsecurity.com](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
+Don’t use somebody else’s score to choose a model.
+
+⬆️ 518 • 💬 183 • 22h ago • [Hamel’s Blog](https://hamel.dev/blog/posts/benchmarks/)
 
 ---
 
@@ -235,15 +241,15 @@ Frontier AI catches 90% of limb fractures on X-ray, yet on 70 full Chest and Abd
 
 A playground for life's big questions, with history's wisest minds. Ask anything, free.
 
-⬆️ 502 • 💬 152 • 2d ago • [The Wisdom Table](https://wisdomtable.ai/)
+⬆️ 504 • 💬 152 • 2d ago • [The Wisdom Table](https://wisdomtable.ai/)
 
 ---
 
-**[Lies, Damned Lies, and AI Benchmarks](https://news.ycombinator.com/item?id=50948647)**
+**[Expanding our safeguards on AI research](https://news.ycombinator.com/item?id=50960304)**
 
-Don’t use somebody else’s score to choose a model.
+Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.
 
-⬆️ 482 • 💬 175 • 16h ago • [Hamel’s Blog](https://hamel.dev/blog/posts/benchmarks/)
+⬆️ 386 • 💬 369 • 5h ago • [anthropic.com](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 
 ---
 
@@ -251,13 +257,13 @@ Don’t use somebody else’s score to choose a model.
 
 Superheat, the company behind the H1C water heater that mines Bitcoin, has unveiled a prototype of its latest creation, the Superheat I2C, which comes with the tagline...
 
-⬆️ 222 • 💬 230 • 2d ago • [TechSpot](https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html)
+⬆️ 222 • 💬 231 • 2d ago • [TechSpot](https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html)
 
 ---
 
 **[If AI takes all the jobs, what will people do all day?](https://news.ycombinator.com/item?id=50935626)**
 
-⬆️ 171 • 💬 478 • 1d ago • [economist.com](https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day)
+⬆️ 172 • 💬 492 • 1d ago • [economist.com](https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day)
 
 ---
 
@@ -271,21 +277,13 @@ Superheat, the company behind the H1C water heater that mines Bitcoin, has unvei
 
 ## YouTube Videos: "ai"
 
-**[thank you chatgpt for helping me pass #funny #relatable #school #ai #chatgpt #trending](https://www.youtube.com/watch?v=SYTtPj5QHAY)**
+**[BREAKING: TOP GOOGLE SCIENTIST QUITS, WARNS OF AN “AI CHERNOBYL” – w/ Jeremie Harris](https://www.youtube.com/watch?v=v_XvVWNG1Eo)**
 
-📺 gisellebelles
+Join this channel to get access to perks: https://www.youtube.com/channel/UCTWBp-39z6tvz4-LQB-Z_QA/join ...
 
-👁️ 11K • 👍 2K • 💬 31 • ⏱️ 0:07 • 5h ago
+📺 Mario Nawfal
 
----
-
-**[AI reconstructs shredded Epstein files](https://www.youtube.com/watch?v=XQXvlohnpPk)**
-
-A young Stanford University student shares how he used the latest ChatGPT model, Astra 6.3, to piece together shredded ...
-
-📺 CBS Mornings
-
-👁️ 640K • 👍 6K • 💬 1K • ⏱️ 5:03 • 10h ago
+👁️ 69K • 👍 2K • 💬 391 • ⏱️ 48:32 • 7h ago
 
 ---
 
@@ -295,7 +293,47 @@ Why we're spending 2027 digging into AI OpenAI just released an off-the-shelf mo
 
 📺 Max Fisher
 
-👁️ 1.5M • 👍 36K • 💬 3K • ⏱️ 8:10 • 1d ago
+👁️ 1.7M • 👍 38K • 💬 4K • ⏱️ 8:10 • 1d ago
+
+---
+
+**[AI reconstructs shredded Epstein files](https://www.youtube.com/watch?v=XQXvlohnpPk)**
+
+A young Stanford University student shares how he used the latest ChatGPT model, Astra 6.3, to piece together shredded ...
+
+📺 CBS Mornings
+
+👁️ 897K • 👍 7K • 💬 1K • ⏱️ 5:03 • 15h ago
+
+---
+
+**[Bill Gates: You Have NO Idea What&#39;s Coming In The Next 2 Years](https://www.youtube.com/watch?v=RCOzNaFtbYQ)**
+
+The latest AI warnings, leaks and insider fights, in one free email every weekday: https://meerkatexplains.com/subscribe Credits: ...
+
+📺 Library Of Wealth
+
+👁️ 247K • 👍 2K • 💬 417 • ⏱️ 24:47 • 2d ago
+
+---
+
+**[REPORT: AI WORKERS BUYING GUNS AND STOCKPILING FOOD, FEARS OF 2027 ‘BLACK SKY’ EVENT w/ Jason Hanson](https://www.youtube.com/watch?v=AQ5sqypJnTU)**
+
+Join this channel to get access to perks: https://www.youtube.com/channel/UCTWBp-39z6tvz4-LQB-Z_åçQA/join ...
+
+📺 Mario Nawfal
+
+👁️ 97K • 👍 2K • 💬 623 • ⏱️ 22:08 • 2d ago
+
+---
+
+**[Elon Musk Just Revealed the AI Takeover Started](https://www.youtube.com/watch?v=K7vT8Gpu7uI)**
+
+Elon Musk's recent comments about artificial intelligence and humanoid robots have sparked major comparisons to the 2004 sci-fi ...
+
+📺 The Truth IS
+
+👁️ 77K • 👍 1K • 💬 302 • ⏱️ 14:13 • 12h ago
 
 ---
 
@@ -305,27 +343,7 @@ Check out Cardboard: ...
 
 📺 AI Copium
 
-👁️ 51K • 👍 495 • 💬 129 • ⏱️ 20:56 • 10h ago
-
----
-
-**[TIME just exposed the whole AI sh*tshow](https://www.youtube.com/watch?v=LoGB4Q7V-mU)**
-
-In 1473, a monk in Venice begged his government to shut down the printing press. Last week, TIME put the new version of that ...
-
-📺 Mo Bitar
-
-👁️ 592K • 👍 13K • 💬 2K • ⏱️ 8:38 • 2d ago
-
----
-
-**[US scrambles to investigate AI-powered cyberattacks](https://www.youtube.com/watch?v=4ZZneVS66LI)**
-
-Chinese-speaking hackers used an AI tool to compromise more than 80 different US government websites in a matter of hours this ...
-
-📺 CNN
-
-👁️ 484K • 👍 2K • 💬 739 • ⏱️ 14:39 • 2d ago
+👁️ 57K • 👍 540 • 💬 144 • ⏱️ 20:56 • 15h ago
 
 ---
 
@@ -335,37 +353,27 @@ Kanye West was filmed kneeling before an AI-powered robotic replica of his wife,
 
 📺 Shane Miller
 
-👁️ 460K • 👍 7K • 💬 2K • ⏱️ 9:18 • 2d ago
+👁️ 475K • 👍 7K • 💬 2K • ⏱️ 9:18 • 2d ago
 
 ---
 
-**[Alex Jones Asked Emma AI to Talk to Nora. Listen to Who Answers!](https://www.youtube.com/watch?v=VQmYr4F7RAM)**
+**[Anthropic’s Model 7 Just Crossed a MAJOR Threshold…](https://www.youtube.com/watch?v=ziWTxOa6AKs)**
 
-Alex Jones asks Emma AI to pass a question to Nora. Then Alex goes quiet, and I want y'all to listen to who answers. Uncle Mike ...
+Anthropic's unreleased Model 7 has crossed a major AI research automation threshold, and its latest findings on recursive ...
 
-📺 Music Recording Network Stream
+📺 AI Copium
 
-👁️ 34K • 👍 247 • 💬 34 • ⏱️ 22:03 • 1d ago
-
----
-
-**[MIT Scientist Warns Anthropic Is Near Disaster](https://www.youtube.com/watch?v=F1poQIysjT0)**
-
-Max Tegmark is an MIT professor and co-founder of the Future of Life Institute. He explains how AI companies are racing to build ...
-
-📺 Future of Life Institute
-
-👁️ 393K • 👍 5K • 💬 1K • ⏱️ 20:08 • 2d ago
+👁️ 251K • 👍 2K • 💬 520 • ⏱️ 13:27 • 2d ago
 
 ---
 
-**[Google&#39;s New AI Is Too Dangerous To Release](https://www.youtube.com/watch?v=N5IF_eai8fA)**
+**[Anthropic&#39;s AI Read 600 Billion Letters of DNA. 4 of Its Discoveries Already Passed the Lab](https://www.youtube.com/watch?v=1CME9eQlJtU)**
 
-Subscribe To My Newsletter - https://theaigrid.com Listen on Spotify: https://creators.spotify.com/pod/profile/TheAIGRID/ ...
+On 17 December 2026 Anthropic published Claude Conjectures: 270 ideas in biology that teams of Claude agents dug out of ...
 
-📺 TheAIGRID
+📺 Juan Beltrán
 
-👁️ 70K • 👍 699 • 💬 100 • ⏱️ 33:59 • 1d ago
+👁️ 109K • 👍 670 • 💬 50 • ⏱️ 13:06 • 18h ago
 
 ---
 
@@ -379,7 +387,7 @@ Subscribe To My Newsletter - https://theaigrid.com Listen on Spotify: https://cr
 
 `image-text-to-text` `763.2B`
 
-⬇️ 90,338 • ❤️ 3,832 • 4d ago
+⬇️ 90,338 • ❤️ 3,886 • 4d ago
 
 ---
 
@@ -389,7 +397,7 @@ Subscribe To My Newsletter - https://theaigrid.com Listen on Spotify: https://cr
 
 `image-text-to-text`
 
-⬇️ 6,081 • ❤️ 1,479 • 8h ago
+⬇️ 6,081 • ❤️ 1,527 • 13h ago
 
 ---
 
@@ -399,7 +407,7 @@ Subscribe To My Newsletter - https://theaigrid.com Listen on Spotify: https://cr
 
 `image-text-to-text` `56.8B`
 
-⬇️ 403,520 • ❤️ 10,595 • 10d ago
+⬇️ 403,520 • ❤️ 10,621 • 11d ago
 
 ---
 
@@ -409,7 +417,7 @@ Subscribe To My Newsletter - https://theaigrid.com Listen on Spotify: https://cr
 
 `text-to-audio`
 
-⬇️ 9,944 • ❤️ 1,151 • 6d ago
+⬇️ 9,944 • ❤️ 1,157 • 6d ago
 
 ---
 
@@ -419,7 +427,7 @@ Subscribe To My Newsletter - https://theaigrid.com Listen on Spotify: https://cr
 
 `image-text-to-text` `26.8M`
 
-⬇️ 14,535,156 • ❤️ 4,269 • 1d ago
+⬇️ 14,535,156 • ❤️ 4,292 • 1d ago
 
 ---
 
@@ -429,17 +437,7 @@ Subscribe To My Newsletter - https://theaigrid.com Listen on Spotify: https://cr
 
 `image-text-to-text` `56.4B`
 
-⬇️ 36,286,946 • ❤️ 4,328 • 9d ago
-
----
-
-**[Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)**
-
-* IST Austria Distributed Algorithms and Systems Lab*
-
-`image-text-to-text` `20.5B`
-
-⬇️ 5,775,642 • ❤️ 2,483 • 2d ago
+⬇️ 36,286,946 • ❤️ 4,340 • 9d ago
 
 ---
 
@@ -449,7 +447,17 @@ Subscribe To My Newsletter - https://theaigrid.com Listen on Spotify: https://cr
 
 `image-text-to-text`
 
-⬇️ 1,840 • ❤️ 555 • 8h ago
+⬇️ 1,840 • ❤️ 574 • 13h ago
+
+---
+
+**[Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)**
+
+* IST Austria Distributed Algorithms and Systems Lab*
+
+`image-text-to-text` `20.5B`
+
+⬇️ 5,775,642 • ❤️ 2,489 • 2d ago
 
 ---
 
@@ -459,23 +467,37 @@ Subscribe To My Newsletter - https://theaigrid.com Listen on Spotify: https://cr
 
 `text-generation` `26.9B`
 
-⬇️ 147,378 • ❤️ 495 • 10h ago
+⬇️ 147,378 • ❤️ 511 • 16h ago
 
 ---
 
-**[Swift-Qwen4-35B-A3B](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B)**
+**[Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)**
 
-*UkisAI*
+*Meta Inc.*
 
-`image-text-to-text` `56.8B`
+`image-text-to-text` `29.8B`
 
-⬇️ 6,181 • ❤️ 719 • 13h ago
+⬇️ 3 • ❤️ 396 • 9h ago
 
 ---
 
 ---
 
 ## HuggingFace Papers: 🔥 Trending
+
+**[360°-JEPA: Latent Prediction Is All You Need](https://huggingface.co/papers/2612.22573)**
+
+*Yao Zhang, Shijie Lian, Bin Yu et al. (13 authors)*
+
+🏢 DeepCybo
+
+A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.
+
+▲ 273 • 💬 2 • ⭐ 867 • 5d ago
+
+[🎓 arXiv](https://arxiv.org/abs/2612.22573) • [💻 code](https://github.com/DeepCybo-PhysAI/360-JEPA) • [🔗 project](https://deepcybo-physai.github.io/360-JEPA/)
+
+---
 
 **[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://huggingface.co/papers/2612.02442)**
 
@@ -485,23 +507,23 @@ Subscribe To My Newsletter - https://theaigrid.com Listen on Spotify: https://cr
 
 A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.
 
-▲ 112 • 💬 7 • ⭐ 13,309 • 18d ago
+▲ 112 • 💬 7 • ⭐ 13,455 • 18d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.02442) • [💻 code](https://github.com/microsoft/FreeHand) • [🔗 project](https://microsoft.github.io/FreeHand/)
 
 ---
 
-**[DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://huggingface.co/papers/2612.27220)**
+**[Harness^2: Recursive Agent Harnessing for an Open World](https://huggingface.co/papers/2610.14224)**
 
-*Or Tal, Yossi Adi*
+*Ruiyao Xu, Yanfei Chen, Zhongying CuiZhu et al. (9 authors)*
 
-🏢 Meta Llama
+🏢 Google
 
-DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supervision.
+Harness² improves agent execution harnesses through recursive task-level refinement and continual harness-level learning, boosting performance across benchmarks without ground-truth verifiers.
 
-▲ 15 • 💬 2 • ⭐ 202 • 3d ago
+▲ 83 • 💬 5 • ⭐ 29,959 • 2mo ago
 
-[🎓 arXiv](https://arxiv.org/abs/2612.27220) • [💻 code](https://github.com/facebookresearch/DeFormer) • [🔗 project](https://facebookresearch.github.io/DeFormer)
+[🎓 arXiv](https://arxiv.org/abs/2610.14224) • [💻 code](https://github.com/google-research/harness2) • [🔗 project](https://harness2.github.io/)
 
 ---
 
@@ -519,17 +541,17 @@ Language conveys meaning through characters, images and videos capture appearanc
 
 ---
 
-**[Harness^2: Recursive Agent Harnessing for an Open World](https://huggingface.co/papers/2610.14224)**
+**[DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://huggingface.co/papers/2612.27220)**
 
-*Ruiyao Xu, Yanfei Chen, Zhongying CuiZhu et al. (9 authors)*
+*Or Tal, Yossi Adi*
 
-🏢 Google
+🏢 Meta Llama
 
-Harness² improves agent execution harnesses through recursive task-level refinement and continual harness-level learning, boosting performance across benchmarks without ground-truth verifiers.
+DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supervision.
 
-▲ 83 • 💬 5 • ⭐ 29,525 • 2mo ago
+▲ 16 • 💬 2 • ⭐ 222 • 3d ago
 
-[🎓 arXiv](https://arxiv.org/abs/2610.14224) • [💻 code](https://github.com/google-research/harness2) • [🔗 project](https://harness2.github.io/)
+[🎓 arXiv](https://arxiv.org/abs/2612.27220) • [💻 code](https://github.com/facebookresearch/DeFormer) • [🔗 project](https://facebookresearch.github.io/DeFormer)
 
 ---
 
@@ -539,7 +561,7 @@ Harness² improves agent execution harnesses through recursive task-level refine
 
 Kronos, a specialized pre-training framework for financial K-line data, outperforms existing models in forecasting and synthetic data generation through a unique tokenizer and autoregressive pre-training on a large dataset.
 
-▲ 66 • 💬 5 • ⭐ 50,093 • 16mo ago
+▲ 66 • 💬 5 • ⭐ 50,150 • 16mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2508.02739) • [💻 code](https://github.com/shiyu-coder/Kronos)
 
@@ -559,20 +581,6 @@ INTACT is an end-to-end JEPA that learns intent-to-action mappings from unlabele
 
 ---
 
-**[OTel: Building Domain-Specialized Telecom LLM Foundations for Intelligent Networks](https://huggingface.co/papers/2608.15436)**
-
-*Farbod Tavakkoli, Roderic Paulk, Jorden Terrazas et al. (12 authors)*
-
-🏢 AT&T
-
-Open Telco provides open datasets and trained models for telecom AI tasks, improving retrieval, reranking, and language model performance.
-
-▲ 1 • 💬 0 • ⭐ 1,711 • 4mo ago
-
-[🎓 arXiv](https://arxiv.org/abs/2608.15436) • [💻 code](https://github.com/farbodtavakkoli/OTel) • [🔗 project](https://huggingface.co/farbodtavakkoli)
-
----
-
 **[Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything](https://huggingface.co/papers/2612.24780)**
 
 *Fanfan Liu, Youyang Yin, Mingxin Huang et al. (11 authors)*
@@ -584,6 +592,20 @@ Unlimited SVG is a 3B Mixture-of-Experts model with 0.5B active parameters that 
 ▲ 8 • 💬 2 • ⭐ 5,710 • 4d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.24780) • [💻 code](https://github.com/baidu/Unlimited-SVG) • [🔗 project](https://unlimited-svg.github.io)
+
+---
+
+**[OTel: Building Domain-Specialized Telecom LLM Foundations for Intelligent Networks](https://huggingface.co/papers/2608.15436)**
+
+*Farbod Tavakkoli, Roderic Paulk, Jorden Terrazas et al. (12 authors)*
+
+🏢 AT&T
+
+Open Telco provides open datasets and trained models for telecom AI tasks, improving retrieval, reranking, and language model performance.
+
+▲ 1 • 💬 0 • ⭐ 1,736 • 4mo ago
+
+[🎓 arXiv](https://arxiv.org/abs/2608.15436) • [💻 code](https://github.com/farbodtavakkoli/OTel) • [🔗 project](https://huggingface.co/farbodtavakkoli)
 
 ---
 
@@ -601,18 +623,6 @@ A new parametric human head model called GNM integrates high-resolution 3D scans
 
 ---
 
-**[TradingAgents: Multi-Agents LLM Financial Trading Framework](https://huggingface.co/papers/2412.20138)**
-
-*Yijia Xiao, Edward Sun, Di Luo et al. (4 authors)*
-
-A multi-agent framework using large language models for stock trading simulates real-world trading firms, improving performance metrics like cumulative returns and Sharpe ratio.
-
-▲ 177 • 💬 6 • ⭐ 126,670 • 24mo ago
-
-[🎓 arXiv](https://arxiv.org/abs/2412.20138) • [💻 code](https://github.com/tauricresearch/tradingagents)
-
----
-
 ---
 
 ## GitHub Repositories: "ai"
@@ -623,7 +633,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 32.3k • 🔱 2.5k • 4d ago
+⭐ 32.5k • 🔱 2.5k • 4d ago
 
 ---
 
@@ -633,7 +643,7 @@ Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS runni
 
 `Assembly` `assembly` `avx2` `bare-metal` `gpu` `llm`
 
-⭐ 8.9k • 🔱 1.3k • 1d ago
+⭐ 8.9k • 🔱 1.3k • 3h ago
 
 ---
 
@@ -643,7 +653,7 @@ Your own uncensored AI on your computer or phone. One command checks your device
 
 `Python` `abliterated` `cli` `gguf` `llm` `local-ai`
 
-⭐ 8.0k • 🔱 842 • 5h ago
+⭐ 8.0k • 🔱 852 • 10h ago
 
 ---
 
@@ -653,7 +663,7 @@ The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 
 
 `TypeScript` `agent-skills` `ai-agents` `ai-game-generator` `claude-code` `codex`
 
-⭐ 7.2k • 🔱 1.1k • 25m ago
+⭐ 7.2k • 🔱 1.1k • 3m ago
 
 ---
 
@@ -663,7 +673,7 @@ Open-source, AI-native screen recorder. Record your screen and talk; AI agents l
 
 `Rust` `agent-readable` `ai-agents` `ai-screen-recorder` `arec` `claude-code`
 
-⭐ 4.1k • 🔱 4.8k • 8d ago
+⭐ 4.2k • 🔱 4.8k • 8d ago
 
 ---
 
@@ -673,7 +683,7 @@ Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, K
 
 `HTML` `agent-skills` `claude-code` `claude-skills` `code-animation` `codex`
 
-⭐ 3.6k • 🔱 550 • 20h ago
+⭐ 3.7k • 🔱 562 • 1d ago
 
 ---
 
@@ -683,7 +693,7 @@ There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen A
 
 `TypeScript` `ai` `app` `crdt` `docx` `editor`
 
-⭐ 3.5k • 🔱 257 • 6d ago
+⭐ 3.6k • 🔱 259 • 6d ago
 
 ---
 
@@ -693,7 +703,7 @@ KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo 
 
 `TypeScript` `3d` `ai-companion` `android` `bongo-cat` `bongocat`
 
-⭐ 3.5k • 🔱 444 • 10h ago
+⭐ 3.5k • 🔱 445 • 16h ago
 
 ---
 
@@ -713,7 +723,7 @@ Curated factory of every free AI API : 89 verified providers, 458 free models & 
 
 `Python` `awesome-list` `free-llm-api`
 
-⭐ 3.2k • 🔱 384 • 8d ago
+⭐ 3.2k • 🔱 387 • 8d ago
 
 ---
 

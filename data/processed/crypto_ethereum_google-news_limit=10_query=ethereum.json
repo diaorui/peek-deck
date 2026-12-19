@@ -5,16 +5,6 @@
   "search_query": "ethereum",
   "articles": [
     {
-      "headline": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
-      "source": "Decrypt",
-      "source_url": "https://decrypt.co",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1JnR0pDQUcwWWJnWFJSX05lMnZKOGJqWVNtdlVfVklISzNIbzlHSXZYYVhLVTRQN2IxMGpfZFRXanlXd1VjYi1ndk1MQkZKX0YyQy1hTXlOY0U2SWVHdnFDb2dWOFZvWEV5X1NYUl8yVmtaZ001anFXbnVfV1BXUER0MTRVQVJmZVRpWExIZC1yTkh1ZGFYQTRqUQ?oc=5",
-      "pub_date": 1797524818.0,
-      "article_url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
-      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/01/bitcoin-ethereum-decrypt-style-new-01-1-gID_7.jpg",
-      "description": "Justin Drake said Binance was moving into \u201cbunker mode\u201d and urged Tornado Cash users to withdraw within days."
-    },
-    {
       "headline": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
       "source": "The Hacker News",
       "source_url": "https://thehackernews.com",
@@ -23,6 +13,16 @@
       "article_url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1700-nu-rw-lo-l85-e365/crypto.jpg",
       "description": "An AI-generated algorithm claims subexponential time against elliptic curve cryptography but remains impractical for 256-bit keys."
+    },
+    {
+      "headline": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+      "source": "Decrypt",
+      "source_url": "https://decrypt.co",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1JnR0pDQUcwWWJnWFJSX05lMnZKOGJqWVNtdlVfVklISzNIbzlHSXZYYVhLVTRQN2IxMGpfZFRXanlXd1VjYi1ndk1MQkZKX0YyQy1hTXlOY0U2SWVHdnFDb2dWOFZvWEV5X1NYUl8yVmtaZ001anFXbnVfV1BXUER0MTRVQVJmZVRpWExIZC1yTkh1ZGFYQTRqUQ?oc=5",
+      "pub_date": 1797524818.0,
+      "article_url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/01/bitcoin-ethereum-decrypt-style-new-01-1-gID_7.jpg",
+      "description": "Justin Drake said Binance was moving into \u201cbunker mode\u201d and urged Tornado Cash users to withdraw within days."
     },
     {
       "headline": "Ethereum Foundation researchers found a 'much more devastating' attack on elliptic curve cryptography, Justin Drake says",
@@ -45,12 +45,32 @@
       "description": "S&P Global highlighted Ethereum's operational resilience while flagging Base's centralized dependencies and uptime risks."
     },
     {
+      "headline": "Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdlNJbEpSMnRHUVJ0by0tWFRJc2R2M2hPbjkzRVJEWlk5OWhUdUVUQkpwRXBBUEN3TnBDSk1Wd1JxVHpHWTJtYWVmSS1CcUJDdjlQVHZ1VmpxdFJQeEN2Qi1LTjZZeFlsaHVweGhxYVFjTjUtUG4wWE94SjBXU2FyaHhyVlFtTXFsUjRrc2hqNWJuekstQk81NTlLUFVWd0k?oc=5",
+      "pub_date": 1797534391.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/languishing-ether-finds-rare-edge-190631234.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/dfd70a87c02b8526ab97acaf76b2c03fb8b91aa496bdbad6983f1d83dd2a0403/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_holding_pen_162%2F38e959a496a6e79bfa6b028c6167b560.jpg",
+      "description": "Bitcoin\u2019s resistance to change has long been one of its selling points. In the face of the most recent security scares, though, it\u2019s the second-largest cryptocurrency that looks more resilient."
+    },
+    {
       "headline": "Coinbase\u2019s Base forms 33-member group to ready wallets for quantum threats",
       "source": "CoinDesk",
       "source_url": "https://www.coindesk.com",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR0dWakJQVnVuSU1RSHRsSTAwVUJQMHN4TDh1bjZhWkpKZ3h4Nmw2SnJ4TWxsejVPMGRmdnNKUk9HSFhGNzhtNUdwN3FZUEJGSGNmNnl3dDdPTU1JUTBuZ2JXQkZHWWdPTnFpTS1yclVqRjRxdGlabV94VFFmRV9nYTR1c0lLeG03cFp4OE9RcUdKeUtHMC1wTkR6eENhaF9zeEd3MDhFNkhGMlowUWQ4VXFOU0RVNjdST2VTWTdlaw?oc=5",
       "pub_date": 1797530400.0,
       "article_url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Ethereum Just Overtook USDT Again, But There\u2019s a Bigger Story Hiding in ETF Flows",
+      "source": "Benzinga",
+      "source_url": "https://www.benzinga.com",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVFN1eE9RWDV4SkJqU21DaXRiVzhtYURLMUpCYjhRYWRYeTJabHZvdXlHWlZIS2FGRFVqejdqQ0JMaFRIYXpST2dLdFNrVXNyQng2U3ZBdExzcm1DWlc0enZUb19xc2ZNNlZMVWt5d0t6VUFPN09ReGFMcWJ5WjMxRTkzamkzUWxxdmVlZ2hNa0txdVpBUW9DbnQxTUVBdWxrbm5QbDNVRnBNR2l5bHdQbVV6aWpHRXJXMDVXTXQxLXpLUFJLb3VmZk9XcHNEaklUdkFpeDhB?oc=5",
+      "pub_date": 1797610124.0,
+      "article_url": "https://www.benzinga.com/etfs/specialty-etfs/26/12/64298886/ethereum-just-overtook-usdt-again-but-theres-a-bigger-story-hiding-in-etf-flows",
       "image": null,
       "description": null
     },
@@ -65,26 +85,6 @@
       "description": null
     },
     {
-      "headline": "Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears",
-      "source": "Bloomberg",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZGhzUllfR2UxLW5SWU81TzY2UUM0bHI4YWItUWNUX2dJdnNMelpEbzZlaEpBUTd5Z0FVUDc1QkRhNkdLajBieXFmcnktRXFCN3RjTThTbHZzRWlZZ2xGNXI5eDlQOUptLVZ5bDdtSHNHV3ZTTVlkUFBQb1ZyUkpiRE1ZdWtsT1hMMVZnX3JtYkxNX0ZYYXVkMnNkVm1MN3IzOHpndDg1Zl9TYU4xNURTVDNLWW8?oc=5",
-      "pub_date": 1797534391.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-17/languishing-ether-finds-rare-edge-over-bitcoin-on-quantum-fears",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "\u2018Talk Is Cheap\u2019: Kevin O\u2019Leary Doubts Ethereum Will Become the \u2018Standard\u2019 as \u2018Shark Tank\u2019 Star Breaks Down His Blockchain Investment Thesis",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORUJTdmItbDVRMTVoOW9SRGpXOVdFZTBwRS03cE01eHpSMENCZjhfSlBqMHoxSWNpWXdTS1VxLTNLVHB0UlZ5MlExR3U0RlBvSzduV1FzSTBWZGgtWkdDVzZwZ3M1MmxlYXZBSHhKSDJscE04NDVGc0lXSF9BZW9vb05VYzQyWE1YTndjMnpFX2dGTFU?oc=5",
-      "pub_date": 1797474600.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/talk-cheap-kevin-o-leary-023005145.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/1753520629642186babdd39073032cf7c87875a61e027f425832a07072384ec4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2Fceb246e28fd96f724bd5fe01447b86e5.jpg",
-      "description": "Quick Read Kevin O\u2019Leary says investors should wait for companies to show which blockchains they actually use before investing. He blames too much talk for the current \u201ccrypto winter.\u201d He again argued that Ethereum is too slow to become the..."
-    },
-    {
       "headline": "How Much Cardano, Solana or Ethereum Would Generate $500 a Month in Staking Rewards?",
       "source": "24/7 Wall St.",
       "source_url": "https://247wallst.com",
@@ -95,16 +95,16 @@
       "description": "How much Cardano, Solana or Ethereum it would take to generate $500 a month in staking rewards at current rates, and the risks."
     },
     {
-      "headline": "What's Moving in Crypto: Bitcoin Reclaims $45,000, Ethereum Powers Up on SEC Clarity",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdEwwclhycmxENktQdmRiTEYtc0pmRnBrREJ5NWNyTlNERXh4YWVjSkRjRFhmOVdmSWFwX3JJSUdCbXhuNUdLQW1rY2NudTlINFRIVHFwNmx5c212cUEtN1lJNC1uNWIzMXZyTk5mMU1JRU9mend3SW5XTjJiS2VMbHc4OWRZZjNkcG1FY19nR3BwWkk2MXVNTlhrdmtZTHJydjdTY21GUWNSVl9zT2xzeEFQTDRIR1ljN3ZPYk83UzEyTUdaaEttbzE4WXlkcWZZWU1KcDM1Nk5UNWM?oc=5",
-      "pub_date": 1797583624.0,
-      "article_url": "https://www.tradingview.com/news/tradingview:574bc369f094b:0-what-s-moving-in-crypto-bitcoin-reclaims-45-000-ethereum-powers-up-on-sec-clarity/",
-      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "description": "Digital assets join Wall Street's technology-led recovery, but persistent ETF outflows and fragile investor confidence threaten to undermine the rebound.\ud83e\ude99 Bitcoin and major cryptocurrenciesBTCUSD \u2014 Bitcoin stages 4.5% comebackBitcoin climbed toward $46,000 Thursday as renewed risk appetite across g\u2026"
+      "headline": "Current price of Ethereum for December 18, 2026",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vRkwzRWgzMmlBSFdVc211X09JZ1NBcHhVdk5WNXlhOXFVTmFnRjFwbDlwR05kVjBUN0VSQnpLMGRiUVlWRWVfMlFIZEtkaWc3R2p3c09TUzliZGJYcU5ma3FtR0xEWng0?oc=5",
+      "pub_date": 1797595200.0,
+      "article_url": "https://fortune.com/article/price-of-ethereum-12-18-2026/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-18.jpg?resize=1200,600",
+      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-19T01:30:31.730981+00:00"
+  "fetched_at": "2026-12-19T06:53:36.363953+00:00"
 }

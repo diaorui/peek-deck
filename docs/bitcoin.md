@@ -3,14 +3,14 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-19T01:30:39.821282+00:00'
+updated: '2026-12-19T06:53:44.144240+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- cryptocurrency
-- news
 - videos
+- news
+- cryptocurrency
 - social
 ---
 
@@ -18,9 +18,9 @@ data_types:
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 19, 2026 01:30 UTC):** Bitcoin price is $45,439.36. Price change: +5.1% (24h), -1.6% (7d), -20.5% (30d), -45.9% (90d), -47.1% (1y). Market cap is $932.04B (rank #1). All-time high is $126,080.00 (-63.3% from current price). Crypto Fear & Greed Index is 10 (Extreme Fear). Top headline: "Bitcoin likely to remain subdued next year after a painful 2026" (Reuters).
+**Summary (as of Dec 19, 2026 06:53 UTC):** Bitcoin price is $46,775.00. Price change: +5.0% (24h), -1.1% (7d), -20.1% (30d), -45.7% (90d), -46.8% (1y). Market cap is $946.32B (rank #1). All-time high is $126,080.00 (-62.7% from current price). Crypto Fear & Greed Index is 12 (Extreme Fear). Top headline: "Bitcoin likely to remain subdued next year after a painful 2026" (Reuters).
 
-**Last Updated:** December 19, 2026 at 01:30 UTC  
+**Last Updated:** December 19, 2026 at 06:53 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,39 +40,39 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $45,439.36
+### $46,775.00
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** +5.1%  
-**7d:** -1.6%  
-**30d:** -20.5%  
-**90d:** -45.9%  
-**1y:** -47.1%  
+**24h:** +5.0%  
+**7d:** -1.1%  
+**30d:** -20.1%  
+**90d:** -45.7%  
+**1y:** -46.8%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $932.04B
+**Market Cap:** $946.32B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--63.3%
+-62.7%
 
 **All-Time Low:** $67.81
-+68210.0%
++69246.7%
 
 ---
 
 ## Fear & Greed Index
 
-### 10
+### 12
 **EXTREME FEAR**
 
 ---
@@ -159,43 +159,43 @@ What is going on with Bitcoin today?
 
 **[Bitcoin likely to remain subdued next year after a painful 2026](https://www.reuters.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-2026-12-18/)**
 
-Reuters • 5h ago
+Reuters • 10h ago
 
 ---
 
-**[AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical](https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html)**
+**[Bitcoin Paper Losses Top $400 Billion After Painful Rout](https://www.bloomberg.com/news/articles/2026-12-18/bitcoin-paper-losses-top-400-billion-after-painful-rout)**
 
-An AI-generated algorithm claims subexponential time against elliptic curve cryptography but remains impractical for 256-bit keys.
-
-The Hacker News • 1d ago
-
----
-
-**[Bitcoin Is Having a Brutal December. What Usually Happens to BTC in January After a December Loss?](https://finance.yahoo.com/markets/crypto/articles/bitcoin-having-brutal-december-usually-233131963.html)**
-
-Bitcoin is on pace for one of its ugliest Decembers ever, and only one year in history was worse. Eight earlier losing Decembers left traders facing a very different January each time, and the pattern may surprise you.
-
-Yahoo Finance • 1h ago
+Bloomberg • 12h ago
 
 ---
 
 **[Live updates: Bitcoin pulls off worst levels as stocks move higher](https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains)**
 
-CoinDesk • 6h ago
+CoinDesk • 11h ago
 
 ---
 
-**[Bitcoin Faces a Familiar Foe as Playing It Safe Pays Nearly 5%](https://www.bloomberg.com/news/articles/2026-12-17/bitcoin-faces-a-familiar-foe-as-playing-it-safe-pays-nearly-5)**
+**[Crypto stocks slide as bitcoin falls back below $45,000](https://finance.yahoo.com/markets/crypto/article/crypto-stocks-slide-as-bitcoin-falls-back-below-45000-145958420.html)**
 
-Bloomberg • 1d ago
+Shares of Michael Saylor's Strategy fell roughly 4% Friday in early trading.
+
+Yahoo Finance • 15h ago
 
 ---
 
-**[Crypto thefts soar past $9bn to new high, researchers say](https://www.bbc.com/news/articles/cr15ee24ll50o)**
+**[Bitcoin might really be dead this time](https://www.smh.com.au/business/markets/bitcoin-might-really-be-dead-this-time-20261219-p61l3k.html)**
 
-A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.
+Even if the cryptocurrency dream does not end with a spectacular hack, it may be silently snuffed out.
 
-BBC • 23h ago
+SMH.com.au • 12h ago
+
+---
+
+**[Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy](https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy)**
+
+The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders.
+
+Decrypt • 13h ago
 
 ---
 
@@ -211,23 +211,23 @@ CNBC • 2d ago
 
 What you need to do now depends on where you keep your bitcoin, and more…
 
-The Motley Fool • 13h ago
+The Motley Fool • 18h ago
 
 ---
 
-**[Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor](https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach)**
+**[AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical](https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html)**
 
-Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when.
+An AI-generated algorithm claims subexponential time against elliptic curve cryptography but remains impractical for 256-bit keys.
 
-Decrypt • 1d ago
+The Hacker News • 1d ago
 
 ---
 
-**[Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade](https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093)**
+**[Block Takes $964M Penalty as DOJ Flags Cash App Bitcoin Abuse](https://bitbo.io/news/block-cash-app-penalty/)**
 
-All four Bitcoin addresses previously received onchain notices as part of a campaign to claim ownership of allegedly abandoned funds.
+Block agreed to a $964 million penalty after the DOJ said weak anti-money laundering controls, including over bitcoin activity, let criminals exploit Cash App.
 
-The Block • 14h ago
+Bitbo • 1d ago
 
 ---
 
@@ -239,7 +239,7 @@ The Block • 14h ago
 
 Alex Boast figured selling his Bitcoin would feel like betraying a close friend.
 
-⬆️ 32 • 💬 27 • 4d ago • [Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/bitcoin-faithful-losing-religion-cashing-140000026.html)
+⬆️ 32 • 💬 27 • 5d ago • [Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/bitcoin-faithful-losing-religion-cashing-140000026.html)
 
 ---
 
@@ -289,19 +289,19 @@ As a cryptographer who has worked in and around Bitcoin for over a decade, I am 
 
 ---
 
+**[Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Plan Dubbed 'Waystone'](https://news.ycombinator.com/item?id=50953025)**
+
+Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.
+
+⬆️ 2 • 💬 1 • 15h ago • [Decrypt](https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone)
+
+---
+
 **[Show HN: EOTW – Tracking quantum computing risks to Bitcoin signatures](https://news.ycombinator.com/item?id=50908257)**
 
 Acompanhe os indicadores do Bitcoin, da criptografia e da computação quântica. Confira as fontes e o histórico dos alertas.
 
 ⬆️ 2 • 💬 0 • 3d ago • [proof-and-cipher.plainchili3.chatgpt.site](https://proof-and-cipher.plainchili3.chatgpt.site/alarms)
-
----
-
-**[What Happens If AI Breaks the Math Behind Bitcoin? [video]](https://news.ycombinator.com/item?id=50867665)**
-
-Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
-
-⬆️ 2 • 💬 0 • 6d ago • [youtube.com](https://www.youtube.com/watch?v=Y75duRIVflM)
 
 ---
 
@@ -315,17 +315,7 @@ CleanSpark sold about 7442 Bitcoin since September 30 for roughly $372 million, 
 
 📺 Yahoo Finance
 
-👁️ 29K • 👍 605 • 💬 103 • ⏱️ 14:54 • 7h ago
-
----
-
-**[Is the Bitcoin CRASH Just Getting Started? | Andrei Jikh](https://www.youtube.com/watch?v=l_hP1ToNa38)**
-
-Northwest Registered Agent: Level Up Your Business's Online Presence Today at ...
-
-📺 The Iced Coffee Hour Clips
-
-👁️ 61K • 👍 478 • 💬 134 • ⏱️ 14:01 • 11h ago
+👁️ 40K • 👍 717 • 💬 121 • ⏱️ 14:54 • 12h ago
 
 ---
 
@@ -335,17 +325,37 @@ Bitcoin is bouncing off the $40000 to $41000 zone on volume Gareth Soloway calls
 
 📺 Gareth Soloway
 
-👁️ 64K • 👍 3K • 💬 141 • ⏱️ 16:10 • 7h ago
+👁️ 84K • 👍 3K • 💬 238 • ⏱️ 16:10 • 13h ago
 
 ---
 
-**[Guess who Sold ALL His Bitcoin Over Quantum Fears](https://www.youtube.com/watch?v=SLUpgdDBKC8)**
+**[Is the Bitcoin CRASH Just Getting Started? | Andrei Jikh](https://www.youtube.com/watch?v=l_hP1ToNa38)**
 
-AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/ Clashpad.Fun - *Launch a Token. Reward the ...
+Northwest Registered Agent: Level Up Your Business's Online Presence Today at ...
 
-📺 CryptosRUs
+📺 The Iced Coffee Hour Clips
 
-👁️ 34K • 👍 1K • 💬 117 • ⏱️ 49:36 • 10h ago
+👁️ 73K • 👍 520 • 💬 154 • ⏱️ 14:01 • 16h ago
+
+---
+
+**[everyone is selling bitcoin. here&#39;s my gameplan](https://www.youtube.com/watch?v=qNNw9CkHbNo)**
+
+Plan your Bitcoin buys with my DCA calculator → https://join.brianjung.co/go/bitcoin-dca Get $30 of free BTC with our Kraken ...
+
+📺 Brian Jung
+
+👁️ 38K • 👍 825 • 💬 51 • ⏱️ 26:29 • 9h ago
+
+---
+
+**[BITCOIN SIGNAL CONFIRMED: EXACT PREDICTION REVEALED!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=2G6-BypEXHw)**
+
+BITCOIN SIGNAL CONFIRMED: EXACT PREDICTION REVEALED!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+
+📺 Crypto World
+
+👁️ 2K • 👍 172 • 💬 42 • ⏱️ 21:21 • 2h ago
 
 ---
 
@@ -355,7 +365,17 @@ Bitcoin is moving against extreme bearish positioning as Benjamin Cowen of Into 
 
 📺 The Wolf Of All Streets
 
-👁️ 74K • 👍 2K • 💬 193 • ⏱️ 55:16 • 10h ago
+👁️ 97K • 👍 2K • 💬 240 • ⏱️ 55:16 • 15h ago
+
+---
+
+**[Guess who Sold ALL His Bitcoin Over Quantum Fears](https://www.youtube.com/watch?v=SLUpgdDBKC8)**
+
+AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/ Clashpad.Fun - *Launch a Token. Reward the ...
+
+📺 CryptosRUs
+
+👁️ 43K • 👍 1K • 💬 126 • ⏱️ 49:36 • 15h ago
 
 ---
 
@@ -365,47 +385,27 @@ Bitcoin's brutal bear market has pushed Michael Saylor's Strategy (MSTR) into a 
 
 📺 Simply Bitcoin
 
-👁️ 67K • 👍 2K • 💬 259 • ⏱️ 17:54 • 1d ago
+👁️ 71K • 👍 2K • 💬 261 • ⏱️ 17:54 • 1d ago
 
 ---
 
-**[Anthony Scaramucci Says Both Extremes Are on the Table for Bitcoin Price in 2027](https://www.youtube.com/watch?v=zsgqpKfxKww)**
+**[Even Bitcoin Believers Are Losing Faith](https://www.youtube.com/watch?v=nJi4D35lAtM)**
 
-Where does Bitcoin go by December 2027? Anthony Scaramucci joins Natalie Brunell to share his blunt outlook, explaining why ...
+NEAR | PRIVATE MONEY SUMMIT https://bankless.cc/private-money --- Bitcoin is showing signs of a bottom, even as its biggest ...
 
-📺 Natalie Brunell
+📺 Bankless
 
-👁️ 4K • 👍 53 • 💬 29 • ⏱️ 0:39 • 11h ago
-
----
-
-**[Bitcoin: Capitulation? Even The Long-Term Holders Are Now Underwater](https://www.youtube.com/watch?v=cvikPF6L_V4)**
-
-Ad: paid partnership with XTB. XTB pays MCO a fixed fee per video and a fee per new client. XTB account link: ...
-
-📺 More Crypto Online
-
-👁️ 3K • 👍 172 • 💬 8 • ⏱️ 11:20 • 3h ago
+👁️ 10K • 👍 155 • 💬 59 • ⏱️ 1:11:24 • 19h ago
 
 ---
 
-**[Give Me 19 Minutes and You&#39;ll See Why Bitcoin RIPS To $435K in 2027](https://www.youtube.com/watch?v=OTy3g219tvg)**
+**[Bitcoin&#39;s Bottom Is a Process, Not an Event #trading #itc #crypto #btch #cryptocurrency #oilreserves](https://www.youtube.com/watch?v=lbShMr2pVxI)**
 
-Could Bitcoin rally 10x in 2027? Rustin counts down ten catalysts that could set the stage for a $435K Bitcoin, from financial ...
+Breaking down from $59500 did tremendous damage to Bitcoin's chart. It will take weeks and months to recover, but it will head ...
 
-📺 Simply Bitcoin
+📺 TradingTickr
 
-👁️ 46K • 👍 2K • 💬 163 • ⏱️ 18:56 • 2d ago
-
----
-
-**[Bitcoin BELOW 400 Week Average. Even FTX Didn&#39;t Break It.](https://www.youtube.com/watch?v=_kWG1cWg5ao)**
-
-Bitcoin is back below its 400-week moving average, a line it held even at the FTX low in 2022. This is a brutal bear market, so let's ...
-
-📺 Digital Asset News
-
-👁️ 19K • 👍 544 • 💬 37 • ⏱️ 34:28 • 1d ago
+👁️ 948 • 👍 1 • ⏱️ 0:41 • 3h ago
 
 ---
 
