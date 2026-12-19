@@ -3,24 +3,24 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-19T17:31:14.091637+00:00'
+updated: '2026-12-19T20:56:28.482059+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
 data_types:
-- repositories
+- videos
 - news
 - social
-- videos
+- repositories
 ---
 
 # Artificial Intelligence Dashboard
 
 AI news, discussions, and developments
 
-**Summary (as of Dec 19, 2026 17:31 UTC):** Top headline: "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties" (The New York Times).
+**Summary (as of Dec 19, 2026 20:56 UTC):** Top headline: "Expanding our safeguards on AI research" (Anthropic).
 
-**Last Updated:** December 19, 2026 at 17:31 UTC  
+**Last Updated:** December 19, 2026 at 20:56 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -123,39 +123,19 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 ## Google News: "ai"
 
-**[F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties](https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5)**
-
-The New York Times • 14h ago
-
----
-
-**[FAA officials advocate for AI to take over some air traffic control duties: Report](https://thehill.com/policy/transportation/6292601-faa-ai-controllers-report/)**
-
-The Hill • 3h ago
-
----
-
-**[FAA Leaders Push for AI to Handle Some Air Traffic: Report](https://www.newser.com/story/401964/faa-leaders-push-for-ai-to-handle-some-air-traffic-report.html)**
-
-Letter to Congress comes as agency leaders reportedly push for AI to handle high-altitude flights
-
-Newser • 1h ago
-
----
-
 **[Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)**
 
 Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.
 
-Anthropic • 15h ago
+Anthropic • 19h ago
 
 ---
 
-**[Anthropic cofounder says ‘get some sleep over Christmas’ because 2027 will be 10 times as hard](https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/)**
+**[Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)**
 
-If AI-fueled productivity demands and layoffs left you winded this year, buckle up. Anthropic cofounder Jack Clark says it’s about to get 10X worse.
+Anthropic said, "We expect this approach to be unpopular."
 
-Fortune • 2d ago
+TechCrunch • 50m ago
 
 ---
 
@@ -163,13 +143,7 @@ Fortune • 2d ago
 
 In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.
 
-NPR • 7h ago
-
----
-
-**[Cybersecurity pros can't keep up with AI-powered attacks: "Like bringing a knife to a gunfight"](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHc5VUtCT0NqUHQ3REl6NlJOa3Jlc00wRTZ3ZWVfUWtKV3M4R05hNm9vNmE3NlU5VFZoVnNrRlYyUGxBWHJpaWZVaWhGb3Q2ckFYQ2NzeTc4M1ZKbmJoMzVVTUtiM2YyWTJ2bnU5T0J4elFHaF9PeFg1X3pyaDJQbS1tRUw2UQ?oc=5)**
-
-CBS News • 22h ago
+NPR • 10h ago
 
 ---
 
@@ -177,21 +151,47 @@ CBS News • 22h ago
 
 Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say
 
-The Guardian • 22m ago
+The Guardian • 3h ago
 
 ---
 
-**[Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking](https://finance.yahoo.com/technology/ai/articles/microsoft-accelerates-effort-ward-off-170000579.html)**
+**[Growing calls for AI guardrails](https://www.foxnews.com/video/6409939794112)**
 
-Microsoft Corp. is accelerating efforts to harden its systems in an attempt to ward off AI-assisted hacking that could one day crack conventional encryption.
+Paul Gigot interviews WSJ Business World columnist Holman Jenkins.
 
-Yahoo Finance • 1d ago
+Fox News • 40m ago
 
 ---
 
-**[The Case Against Banning AI Chips to China](https://www.theatlantic.com/international/2026/12/nvidia-huang-selling-chips/689862/)**
+**[In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly](https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly)**
 
-The Atlantic • 5h ago
+Bloomberg.com • 56m ago
+
+---
+
+**[F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties](https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html)**
+
+The New York Times • 17h ago
+
+---
+
+**[FAA officials advocate for AI to take over some air traffic control duties: Report](https://thehill.com/policy/transportation/6292601-faa-ai-controllers-report/)**
+
+The Hill • 6h ago
+
+---
+
+**[FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)**
+
+An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”
+
+TechCrunch • 13m ago
+
+---
+
+**[Second Google engineer resigns publicly amid AI concerns](https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1)**
+
+AP News • 1h ago
 
 ---
 
@@ -203,7 +203,7 @@ The Atlantic • 5h ago
 
 Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.
 
-⬆️ 640 • 💬 678 • 15h ago • [anthropic.com](https://www.anthropic.com/news/expanding-safeguards-ai-research)
+⬆️ 707 • 💬 739 • 19h ago • [anthropic.com](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 
 ---
 
@@ -211,7 +211,7 @@ Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will blo
 
 Don’t use somebody else’s score to choose a model.
 
-⬆️ 537 • 💬 189 • 1d ago • [Hamel’s Blog](https://hamel.dev/blog/posts/benchmarks/)
+⬆️ 542 • 💬 189 • 1d ago • [Hamel’s Blog](https://hamel.dev/blog/posts/benchmarks/)
 
 ---
 
@@ -219,25 +219,25 @@ Don’t use somebody else’s score to choose a model.
 
 A playground for life's big questions, with history's wisest minds. Ask anything, free.
 
-⬆️ 505 • 💬 152 • 2d ago • [The Wisdom Table](https://wisdomtable.ai/)
+⬆️ 506 • 💬 153 • 2d ago • [The Wisdom Table](https://wisdomtable.ai/)
 
 ---
 
 **[Ask HN: What is the point of LICENCE in the AI age?](https://news.ycombinator.com/item?id=50954030)**
 
-⬆️ 186 • 💬 264 • 1d ago
+⬆️ 188 • 💬 268 • 1d ago
 
 ---
 
 **[If AI takes all the jobs, what will people do all day?](https://news.ycombinator.com/item?id=50935626)**
 
-⬆️ 178 • 💬 510 • 2d ago • [economist.com](https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day)
+⬆️ 180 • 💬 514 • 2d ago • [economist.com](https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day)
 
 ---
 
 **[I resigned from Google today. I ran the AI interpretability team for 3 years](https://news.ycombinator.com/item?id=50956920)**
 
-⬆️ 155 • 💬 239 • 21h ago • [twitter.com](https://twitter.com/NeelNanda5/status/2134011578966216936)
+⬆️ 155 • 💬 248 • 1d ago • [twitter.com](https://twitter.com/NeelNanda5/status/2134011578966216936)
 
 ---
 
@@ -245,13 +245,13 @@ A playground for life's big questions, with history's wisest minds. Ask anything
 
 Why AI leaders keep promising an AI supergod, and what their talk of merging into one company reveals about their business model.
 
-⬆️ 142 • 💬 218 • 1d ago • [coryalthoff.com](https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud)
+⬆️ 142 • 💬 220 • 1d ago • [coryalthoff.com](https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud)
 
 ---
 
 **[Major US retailers pull AI chatbot toys after troubling consumer tests](https://news.ycombinator.com/item?id=50955160)**
 
-⬆️ 119 • 💬 63 • 23h ago • [apnews.com](https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc)
+⬆️ 120 • 💬 64 • 1d ago • [apnews.com](https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc)
 
 ---
 
@@ -259,15 +259,15 @@ Why AI leaders keep promising an AI supergod, and what their talk of merging int
 
 There is no evidence, as advocates claim, that the introduction of Project Maven’s AI targeting reduced harm or made targeting more accurate.
 
-⬆️ 73 • 💬 42 • 1d ago • [The Intercept](https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/)
+⬆️ 73 • 💬 43 • 1d ago • [The Intercept](https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/)
 
 ---
 
-**[You have to be disagreeable to use AI well](https://news.ycombinator.com/item?id=50925606)**
+**["Using AI is mandatory. Refusing has consequences". Paradox employees speak out](https://news.ycombinator.com/item?id=50949692)**
 
-Like the palantir from The Lord of the Rings, using AI requires strength of will. If you master it, it can be a powerful tool, but if you’re not careful it will…
+Multiple employees at the Stellaris publisher have lambasted what they feel is a suffocating generative AI policy
 
-⬆️ 58 • 💬 15 • 2d ago • [seangoedecke.com](https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/)
+⬆️ 49 • 💬 43 • 1d ago • [Vertical Slice](https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/)
 
 ---
 
@@ -275,33 +275,23 @@ Like the palantir from The Lord of the Rings, using AI requires strength of will
 
 ## YouTube Videos: "ai"
 
+**[‘AI CHERNOBYL’: Ex-Google engineer issues WARNING](https://www.youtube.com/watch?v=gLWdo3amWio)**
+
+Fox News' Madeleine Rivera provides details as former Google engineer Neel Nanda warns that rapid artificial intelligence ...
+
+📺 Fox News
+
+👁️ 12K • 👍 430 • 💬 288 • ⏱️ 3:49 • 2h ago
+
+---
+
 **[I Was Dead Wrong About the AI Bubble (The Numbers Changed)](https://www.youtube.com/watch?v=t3NUcA0cYxU)**
 
 Ketone IQ: Visit https://ketone.com/IMPACT for 30% OFF your subscription order PLUS receive a free gift with your second ...
 
 📺 Tom Bilyeu
 
-👁️ 16K • 👍 477 • 💬 127 • ⏱️ 47:08 • 3h ago
-
----
-
-**[Sam Altman Just Teased Actual GPT-7 (And It’s Not a Chatbot)](https://www.youtube.com/watch?v=IzQ5xl1rJ0A)**
-
-Get The AI Career Survival Guide: https://technomics.gumroad.com/l/ai-survival-guide Sam Altman just admitted humanity is ...
-
-📺 Technomics
-
-👁️ 193K • 👍 2K • 💬 379 • ⏱️ 20:01 • 23h ago
-
----
-
-**[Spies, hacks and existential threats: A year of AI chaos | BBC News](https://www.youtube.com/watch?v=xFG7gZWL8tA)**
-
-2026 was the year AI changed everything. But was it also the year we began to lose control? From extraordinary medical ...
-
-📺 BBC News
-
-👁️ 59K • 👍 433 • 💬 120 • ⏱️ 24:56 • 5h ago
+👁️ 44K • 👍 769 • 💬 253 • ⏱️ 47:08 • 6h ago
 
 ---
 
@@ -311,27 +301,37 @@ Join this channel to get access to perks: https://www.youtube.com/channel/UCTWBp
 
 📺 Mario Nawfal
 
-👁️ 88K • 👍 2K • 💬 473 • ⏱️ 48:32 • 18h ago
+👁️ 91K • 👍 2K • 💬 475 • ⏱️ 48:32 • 21h ago
 
 ---
 
-**[How this year’s acceleration changes AI timelines](https://www.youtube.com/watch?v=S-wANWKwqa0)**
+**[Spies, hacks and existential threats: A year of AI chaos | BBC News](https://www.youtube.com/watch?v=xFG7gZWL8tA)**
 
-What would have to change for us to get superhuman AI before 2030? Possibly nothing. Today's trends would just need to ...
+2026 was the year AI changed everything. But was it also the year we began to lose control? From extraordinary medical ...
 
-📺 80,000 Hours
+📺 BBC News
 
-👁️ 62K • 👍 866 • 💬 221 • ⏱️ 15:30 • 2d ago
+👁️ 90K • 👍 536 • 💬 144 • ⏱️ 24:56 • 8h ago
 
 ---
 
-**[No one sees how bad this is about to get](https://www.youtube.com/watch?v=IH68Qi0nZb8)**
+**[Shocking New AI Video Developments Show Our DARK Future](https://www.youtube.com/watch?v=l7ItUwE9lXA)**
 
-Why we're spending 2027 digging into AI OpenAI just released an off-the-shelf model that can do in a few seconds what it used to ...
+Megyn Kelly is joined by Doug Brunt, author of "The Lost Empire of Emanuel Nobel" and host of "Dedicated," to discuss the ...
 
-📺 Max Fisher
+📺 Megyn Kelly
 
-👁️ 1.9M • 👍 43K • 💬 4K • ⏱️ 8:10 • 1d ago
+👁️ 94K • 👍 1K • 💬 229 • ⏱️ 8:14 • 18h ago
+
+---
+
+**[AI Panic Is a Cover-Up for Something Much Worse](https://www.youtube.com/watch?v=2sFXxsxYx3M)**
+
+In this episode of 51/49, James exposes the real reason tech billionaires want you terrified of AI — breaking down how Anthropic ...
+
+📺 51-49 with James Li
+
+👁️ 154K • 👍 9K • 💬 1K • ⏱️ 10:04 • 2d ago
 
 ---
 
@@ -341,27 +341,17 @@ A Black Sky Event is a catastrophic, prolonged power outage capable of crippling
 
 📺 21ST CENTURY DYSTOPIAN
 
-👁️ 87K • 👍 1K • 💬 644 • ⏱️ 22:21 • 1d ago
+👁️ 90K • 👍 1K • 💬 667 • ⏱️ 22:21 • 1d ago
 
 ---
 
-**[REPORT: AI WORKERS BUYING GUNS AND STOCKPILING FOOD, FEARS OF 2027 ‘BLACK SKY’ EVENT w/ Jason Hanson](https://www.youtube.com/watch?v=AQ5sqypJnTU)**
+**[I Asked 8 AIs to Name the DUMBEST US President](https://www.youtube.com/watch?v=sThT88MHeDw)**
 
-Join this channel to get access to perks: https://www.youtube.com/channel/UCTWBp-39z6tvz4-LQB-Z_åçQA/join ...
+PATREON: https://patreon.com/IAskAI/ --------------------------------------------- I threw the word "dumbest" at 8 different AIs and let them ...
 
-📺 Mario Nawfal
+📺 I Ask AI
 
-👁️ 99K • 👍 2K • 💬 641 • ⏱️ 22:08 • 2d ago
-
----
-
-**[Alibaba Just Broke the 30-Second AI Video Limit](https://www.youtube.com/watch?v=qeRXB5VVRXQ)**
-
-SPONSOR: Topview* — HappyWan and Seedance 2.5 in one place. 60 days unlimited HappyWan on Ultra Annual. *TOPVIEW ...
-
-📺 Julia McCoy
-
-👁️ 8K • 👍 170 • 💬 18 • ⏱️ 7:42 • 1d ago
+👁️ 458K • 👍 7K • 💬 643 • ⏱️ 17:09 • 2d ago
 
 ---
 
@@ -371,7 +361,17 @@ A young Stanford University student shares how he used the latest ChatGPT model,
 
 📺 CBS Mornings
 
-👁️ 1.0M • 👍 8K • 💬 1K • ⏱️ 5:03 • 1d ago
+👁️ 1.1M • 👍 9K • 💬 2K • ⏱️ 5:03 • 1d ago
+
+---
+
+**[REPORT: AI WORKERS BUYING GUNS AND STOCKPILING FOOD, FEARS OF 2027 ‘BLACK SKY’ EVENT w/ Jason Hanson](https://www.youtube.com/watch?v=AQ5sqypJnTU)**
+
+Join this channel to get access to perks: https://www.youtube.com/channel/UCTWBp-39z6tvz4-LQB-Z_åçQA/join ...
+
+📺 Mario Nawfal
+
+👁️ 100K • 👍 2K • 💬 643 • ⏱️ 22:08 • 2d ago
 
 ---
 
@@ -385,7 +385,7 @@ A young Stanford University student shares how he used the latest ChatGPT model,
 
 `image-text-to-text` `763.2B`
 
-⬇️ 110,420 • ❤️ 3,993 • 5d ago
+⬇️ 110,420 • ❤️ 4,025 • 5d ago
 
 ---
 
@@ -395,7 +395,7 @@ A young Stanford University student shares how he used the latest ChatGPT model,
 
 `image-text-to-text`
 
-⬇️ 15,516 • ❤️ 1,659 • 1d ago
+⬇️ 15,516 • ❤️ 1,708 • 1d ago
 
 ---
 
@@ -405,7 +405,7 @@ A young Stanford University student shares how he used the latest ChatGPT model,
 
 `image-text-to-text` `56.8B`
 
-⬇️ 423,983 • ❤️ 10,667 • 11d ago
+⬇️ 423,983 • ❤️ 10,703 • 11d ago
 
 ---
 
@@ -415,7 +415,7 @@ A young Stanford University student shares how he used the latest ChatGPT model,
 
 `image-text-to-text` `29.8B`
 
-⬇️ 4,645 • ❤️ 646 • 20h ago
+⬇️ 4,645 • ❤️ 723 • 23h ago
 
 ---
 
@@ -425,7 +425,7 @@ A young Stanford University student shares how he used the latest ChatGPT model,
 
 `text-to-audio`
 
-⬇️ 10,868 • ❤️ 1,188 • 7d ago
+⬇️ 10,868 • ❤️ 1,198 • 7d ago
 
 ---
 
@@ -435,7 +435,7 @@ A young Stanford University student shares how he used the latest ChatGPT model,
 
 `image-text-to-text`
 
-⬇️ 4,434 • ❤️ 604 • 1d ago
+⬇️ 4,434 • ❤️ 622 • 1d ago
 
 ---
 
@@ -445,7 +445,7 @@ A young Stanford University student shares how he used the latest ChatGPT model,
 
 `image-text-to-text` `56.4B`
 
-⬇️ 37,639,329 • ❤️ 4,354 • 10d ago
+⬇️ 37,639,329 • ❤️ 4,370 • 10d ago
 
 ---
 
@@ -455,17 +455,7 @@ A young Stanford University student shares how he used the latest ChatGPT model,
 
 `image-text-to-text` `26.8M`
 
-⬇️ 15,230,957 • ❤️ 4,312 • 2d ago
-
----
-
-**[Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)**
-
-* IST Austria Distributed Algorithms and Systems Lab*
-
-`image-text-to-text` `20.5B`
-
-⬇️ 6,040,017 • ❤️ 2,480 • 3d ago
+⬇️ 15,230,957 • ❤️ 4,327 • 2d ago
 
 ---
 
@@ -475,7 +465,17 @@ A young Stanford University student shares how he used the latest ChatGPT model,
 
 `image-to-3d`
 
-⬇️ 0 • ❤️ 499 • 2d ago
+⬇️ 0 • ❤️ 511 • 2d ago
+
+---
+
+**[Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)**
+
+* IST Austria Distributed Algorithms and Systems Lab*
+
+`image-text-to-text` `20.5B`
+
+⬇️ 6,040,017 • ❤️ 2,494 • 3d ago
 
 ---
 
@@ -491,7 +491,7 @@ A young Stanford University student shares how he used the latest ChatGPT model,
 
 A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.
 
-▲ 275 • 💬 2 • ⭐ 1,021 • 5d ago
+▲ 275 • 💬 2 • ⭐ 1,021 • 6d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.22573) • [💻 code](https://github.com/DeepCybo-PhysAI/360-JEPA) • [🔗 project](https://deepcybo-physai.github.io/360-JEPA/)
 
@@ -505,7 +505,7 @@ A simple latent-prediction objective adapts frozen pretrained visual encoders to
 
 A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.
 
-▲ 114 • 💬 8 • ⭐ 13,455 • 18d ago
+▲ 114 • 💬 8 • ⭐ 13,625 • 19d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.02442) • [💻 code](https://github.com/microsoft/FreeHand) • [🔗 project](https://microsoft.github.io/FreeHand/)
 
@@ -533,7 +533,7 @@ Harness² improves agent execution harnesses through recursive task-level refine
 
 Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG
 
-▲ 97 • 💬 6 • ⭐ 3,506 • 10d ago
+▲ 97 • 💬 6 • ⭐ 3,506 • 11d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.15631) • [💻 code](https://github.com/QwenLM/Qwen-SVG) • [🔗 project](https://qwen.ai/blog?id=qwen-svg&show-html=home)
 
@@ -559,7 +559,7 @@ Kronos, a specialized pre-training framework for financial K-line data, outperfo
 
 DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supervision.
 
-▲ 17 • 💬 2 • ⭐ 231 • 3d ago
+▲ 17 • 💬 2 • ⭐ 231 • 4d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.27220) • [💻 code](https://github.com/facebookresearch/DeFormer) • [🔗 project](https://facebookresearch.github.io/DeFormer)
 
@@ -615,7 +615,7 @@ Open Telco provides open datasets and trained models for telecom AI tasks, impro
 
 Unlimited SVG is a 3B Mixture-of-Experts model with 0.5B active parameters that converts complex visual scenes into structured SVG representations through fine-grained visual perception, explicit visual logic, and a quality-guided recursive improvement framework.
 
-▲ 8 • 💬 2 • ⭐ 5,735 • 4d ago
+▲ 8 • 💬 2 • ⭐ 5,735 • 5d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.24780) • [💻 code](https://github.com/baidu/Unlimited-SVG) • [🔗 project](https://unlimited-svg.github.io)
 
@@ -631,7 +631,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 33.0k • 🔱 2.5k • 5d ago
+⭐ 33.1k • 🔱 2.5k • 5d ago
 
 ---
 
@@ -651,7 +651,7 @@ Your own uncensored AI on your computer or phone. One command checks your device
 
 `Python` `abliterated` `cli` `gguf` `llm` `local-ai`
 
-⭐ 8.1k • 🔱 877 • 21h ago
+⭐ 8.1k • 🔱 879 • 1d ago
 
 ---
 
@@ -661,7 +661,7 @@ The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 
 
 `TypeScript` `agent-skills` `ai-agents` `ai-game-generator` `claude-code` `codex`
 
-⭐ 7.3k • 🔱 1.1k • 31m ago
+⭐ 7.3k • 🔱 1.1k • 2h ago
 
 ---
 
@@ -671,7 +671,7 @@ Open-source, AI-native screen recorder. Record your screen and talk; AI agents l
 
 `Rust` `agent-readable` `ai-agents` `ai-screen-recorder` `arec` `claude-code`
 
-⭐ 4.2k • 🔱 4.8k • 8d ago
+⭐ 4.3k • 🔱 4.8k • 8d ago
 
 ---
 
@@ -681,7 +681,7 @@ Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, K
 
 `HTML` `agent-skills` `claude-code` `claude-skills` `code-animation` `codex`
 
-⭐ 3.9k • 🔱 588 • 1d ago
+⭐ 3.9k • 🔱 594 • 1d ago
 
 ---
 
