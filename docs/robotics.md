@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-18T22:18:18.031931+00:00'
+updated: '2026-12-19T01:30:39.829093+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- social
-- news
 - videos
+- news
+- social
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 18, 2026 22:18 UTC):** Top headline: ""This thing is not going to Mars": Inside the turmoil at humanoid robotics startup Foundation" (Business Insider).
+**Summary (as of Dec 19, 2026 01:30 UTC):** Top headline: ""This thing is not going to Mars": Inside the turmoil at humanoid robotics startup Foundation" (Business Insider).
 
-**Last Updated:** December 18, 2026 at 22:18 UTC  
+**Last Updated:** December 19, 2026 at 01:30 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -116,35 +116,33 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 Twelve former Foundation workers detail financial crunches, exhausting shifts, and product delays at the high-flying robotics venture advised by Eric Trump.
 
-Business Insider • 22h ago
+Business Insider • 1d ago
 
 ---
 
 **[Amazon’s Robot Built For Household Chores Is Clumsy But Charming](https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming)**
 
-Bloomberg.com • 8h ago
+Bloomberg • 11h ago
 
 ---
 
-**[Ping-Pong Robot Is a Breakthrough for Humanoids](https://spectrum.ieee.org/ping-pong-humanoid-robot)**
+**[Quadrupeds! Kyon Rocks Arms, Mini Pupper 4 on Offer, and Lynx P50 Zips](https://spectrum.ieee.org/video-friday-quadruped-robot-arms)**
 
-Handling a fast, tiny ball tests real-world humanoid robots
+Your weekly selection of awesome robot videos
 
-IEEE Spectrum • 2d ago
+IEEE Spectrum • 7h ago
 
 ---
 
-**[Beyond the hype: The race to bring robots into everyday life in Asia](https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html)**
+**[Arm Race: Inside the Labs Trying to Build Intelligent Robots](https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html)**
 
-Singapore’s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China’s robotics industry faces a shakeout.
-
-CNBC • 1d ago
+The New York Times • 1d ago
 
 ---
 
 **[Exoskeletons and Sock Robots to Aid Japan’s 100,000 Centenarians](https://www.wsj.com/tech/exoskeletons-and-sock-robots-to-aid-japans-100-000-centenarians-f34ca598)**
 
-WSJ • 5h ago
+WSJ • 8h ago
 
 ---
 
@@ -156,19 +154,19 @@ Crain's Detroit Business • 1d ago
 
 ---
 
-**[Robots just had their ChatGPT moment](https://finance.yahoo.com/video/robots-just-had-chatgpt-moment-120000090.html)**
-
-Robots are suddenly getting practical. Host Ejaaz Ahamadeen breaks down a new robot brain from Physical Intelligence, why labs, chips and machines are racing to build robots, and why he thinks robotics could break out in 2027, from lab work to the home.
-
-Yahoo Finance • 10h ago
-
----
-
 **[Go agentic across robotics domains with Gemini Helium and Google Antigravity](https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/)**
 
 Go agentic across robotics domains in Google Antigravity with plugins for interactive control, calibration, SysID, simulation, hardware design, and HRI gesture curations.
 
-Google for Developers Blog • 5h ago
+Google for Developers Blog • 8h ago
+
+---
+
+**[Agility Robotics (AGLT) Shares On Fire After $9B Market Opportunity](https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-shares-fire-023750175.html)**
+
+Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks With Eye-Popping Gains. Agility climbed by 23.83 percent on Thursday to finish at $12.73 apiece after posting a highly optimistic outlook for its business, underscoring a $9 billion market opportunity in robotics over the next five years. The amount was based on internal estimates and […]
+
+Yahoo Finance • 22h ago
 
 ---
 
@@ -180,9 +178,11 @@ NJIT News • 1d ago
 
 ---
 
-**[Arm Race: Inside the Labs Trying to Build Intelligent Robots](https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html)**
+**[Beyond the hype: The race to bring robots into everyday life in Asia](https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html)**
 
-The New York Times • 1d ago
+Singapore’s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China’s robotics industry faces a shakeout.
+
+CNBC • 1d ago
 
 ---
 
@@ -190,23 +190,23 @@ The New York Times • 1d ago
 
 ## YouTube Videos: "robotics"
 
-**[China’s Humanoid Robot Soldiers: Could They Change Warfare? #shorts](https://www.youtube.com/watch?v=apUhHji-SEE)**
-
-A humanoid robot display sparks questions about the future of warfare: could robots reduce human casualties, or bring new risks ...
-
-📺 3RD SHIFT With ABREW
-
-👁️ 269 • 👍 10 • 💬 4 • ⏱️ 2:51 • 3h ago
-
----
-
 **[You Won&#39;t Believe What This Robot Can Do… 🤯#robot #shorts](https://www.youtube.com/watch?v=Vu8jKEr-7d4)**
 
 iShowSpeed thought this humanoid robot was just copying his moves… until things got REAL! From perfectly mimicking his ...
 
 📺 VisionX Lab
 
-👁️ 32K • 👍 1K • 💬 54 • ⏱️ 1:19 • 3d ago
+👁️ 32K • 👍 1K • 💬 55 • ⏱️ 1:19 • 3d ago
+
+---
+
+**[Elon Musk&#39;s New Optimus Robot FOOTAGE Is Shocking the Entire World!](https://www.youtube.com/watch?v=8MtHnJdsdQ0)**
+
+Tesla's new Optimus robot footage from the Battersea Power Station Christmas event in London has the entire world analyzing ...
+
+📺 Williamson
+
+👁️ 286K • 👍 4K • 💬 308 • ⏱️ 29:09 • 3d ago
 
 ---
 
@@ -214,17 +214,7 @@ iShowSpeed thought this humanoid robot was just copying his moves… until thing
 
 📺 Smarttoy Ruko
 
-👁️ 818K • 👍 4K • 💬 1 • ⏱️ 0:24 • 1d ago
-
----
-
-**[New Tesla Robot Just Got 30% Faster and Is SHOCKING the ENTIRE World](https://www.youtube.com/watch?v=egIRpIySbeM)**
-
-Tesla's Optimus robot got 30% faster. But that number was only the first tick of a clock. Since then, almost everything about this ...
-
-📺 Tesla Insider Economics
-
-👁️ 74K • 👍 847 • 💬 70 • ⏱️ 20:38 • 1d ago
+👁️ 824K • 👍 4K • 💬 1 • ⏱️ 0:24 • 1d ago
 
 ---
 
@@ -238,13 +228,33 @@ Amazon and its founder Jeff Bezos have long had a keen interest in robotics. Bez
 
 ---
 
-**[Elon Musk&#39;s New Optimus Robot FOOTAGE Is Shocking the Entire World!](https://www.youtube.com/watch?v=8MtHnJdsdQ0)**
+**[New Tesla Robot Just Got 30% Faster and Is SHOCKING the ENTIRE World](https://www.youtube.com/watch?v=egIRpIySbeM)**
 
-Tesla's new Optimus robot footage from the Battersea Power Station Christmas event in London has the entire world analyzing ...
+Tesla's Optimus robot got 30% faster. But that number was only the first tick of a clock. Since then, almost everything about this ...
 
-📺 Williamson
+📺 Tesla Insider Economics
 
-👁️ 285K • 👍 4K • 💬 307 • ⏱️ 29:09 • 3d ago
+👁️ 75K • 👍 865 • 💬 72 • ⏱️ 20:38 • 1d ago
+
+---
+
+**[Every AI Robot Coming in 2027 (Breaking All Limits)](https://www.youtube.com/watch?v=TGAC0Bwj2YU)**
+
+Elon Musk says Optimus will be made at scale by late 2027, and that to these robots, "we are the gods." A US startup with ...
+
+📺 MACHINEKIND
+
+👁️ 48K • 👍 393 • 💬 40 • ⏱️ 20:38 • 23h ago
+
+---
+
+**[China Already Living In 2050 🥶 #ishowspeed #robot #edit](https://www.youtube.com/watch?v=plxJymU6L9I)**
+
+China Already Living In 2050 Subscribe to Speed's Official YouTube channels: ➡️ https://www.youtube.com/@IShowSpeed ...
+
+📺 Twitch Clipe
+
+👁️ 989K • 👍 10K • 💬 35 • ⏱️ 0:56 • 5d ago
 
 ---
 
@@ -254,17 +264,15 @@ Meet LYNX P50, the new flagship wheeled-legged robot from DEEP Robotics! Enginee
 
 📺 DEEP Robotics
 
-👁️ 62K • 👍 633 • 💬 110 • ⏱️ 0:55 • 2d ago
+👁️ 66K • 👍 646 • 💬 110 • ⏱️ 0:55 • 2d ago
 
 ---
 
-**[This 10ft AI Robot Just Convinced Everyone It&#39;s Too Late](https://www.youtube.com/watch?v=t79mFckpJSQ)**
+**[ROBOT BUS 😍](https://www.youtube.com/watch?v=5mhF8aUdaiA)**
 
-Bianca Censori recently unveiled a 10ft AI robot in New York as part of her BIO POP 02 exhibit titled Bianca Is My Baby Doll (The ...
+📺 Sethu
 
-📺 The Truth IS
-
-👁️ 257K • 👍 5K • 💬 2K • ⏱️ 11:38 • 2d ago
+👁️ 1.6M • 👍 67K • 💬 309 • ⏱️ 2:59 • 2d ago
 
 ---
 
@@ -275,16 +283,6 @@ BRO FOUND A REAL-LIFE MIRROR ROBOT! During his China IRL Tour, IShowSpeed encoun
 📺 Speedyshorts
 
 👁️ 981K • 👍 21K • 💬 387 • ⏱️ 0:55 • 6d ago
-
----
-
-**[Record-Breaking Robots: the Year in Humanoids](https://www.youtube.com/watch?v=rmq92Y_-9PE)**
-
-We review some of the top humanoid robot stories of 2026 to talk about where this technology has been and where it's likely to go.
-
-📺 CNET
-
-👁️ 29K • 👍 285 • 💬 19 • ⏱️ 3:57 • 5d ago
 
 ---
 

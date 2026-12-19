@@ -16,7 +16,7 @@
     },
     {
       "headline": "Amazon\u2019s Robot Built For Household Chores Is Clumsy But Charming",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "source_url": "https://www.bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa1F5ZDVTbG9IaDVkaEdndU82M2ZKX0o0eXEyMHFfVzlvMWNZMzhIbC1HaVo5Q1ZYaHdrNEhPRTF0VjUzQUlKZE1pZVNiNHVmUjBqVkpuVnRLbmJLeGhxTnNtSkpjMFVqWGpYeXN2eU1MUlNER2JfS0FxanM0VjlhLUpWc0FCaGs0R1VsN3N3cWpfVjM0N1ZTTEVvd2F1eFlOdklLbXhIMldjS2U0TE5WQzJsQW9jQW5y?oc=5",
       "pub_date": 1797603309.0,
@@ -25,24 +25,24 @@
       "description": null
     },
     {
-      "headline": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+      "headline": "Quadrupeds! Kyon Rocks Arms, Mini Pupper 4 on Offer, and Lynx P50 Zips",
       "source": "IEEE Spectrum",
       "source_url": "https://spectrum.ieee.org",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82MnBOMXFnOVhac2VrUUxxSTd6SFpucW15N2xtNlo5ZVJMZmd3b2FoMmZZQk1lSHJwcXJrYWhNWU81eFBlbXBodWowY2lHN216aENET1JYdmREUzdzRTJr?oc=5",
-      "pub_date": 1797433379.0,
-      "article_url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
-      "image": "https://spectrum.ieee.org/media-library/a-humanoid-robot-with-several-head-mounted-cameras-holding-a-ping-pong-paddle-in-its-hand.jpg?id=68888098&width=1200&height=600&coordinates=0%2C1032%2C0%2C218",
-      "description": "Handling a fast, tiny ball tests real-world humanoid robots"
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3WUxGbGxlT3U4VUc3T3ZmaDlVbDdKdUxfZ3V4VHJ1bF9RUFo1aEFTb3IwU1p5N1VkcVJSYnJNTzBicFNtcVFsWkJJdEhRNFZ3QnBVVEFpRzF1VnZmRDhnRkpEYVlYcUlJTGc4?oc=5",
+      "pub_date": 1797615185.0,
+      "article_url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+      "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68955293&width=1200&height=600&coordinates=0%2C416%2C0%2C417",
+      "description": "Your weekly selection of awesome robot videos"
     },
     {
-      "headline": "Beyond the hype: The race to bring robots into everyday life in Asia",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrWVVvT3UtQnEySFRoSEpGZ3VFN0xnZzNVbTR3Wmk5cHFjbEE2UVhaR3RLdlNZdThSWHdJRlhFU3ZYWndRR1pmTHRqd1NkLWsxTDNyV2dPTnNuZjJQNjZmYUJnTkYyR1o0allKU2Vn0gFzQVVfeXFMTVBycVN4OFZOOE9BN2djNmVEcW9nSmp3ZVlIWWVzRmx0RVE2Yk1lRk1jQldJaXlUVWpxWmpNc09GODNsemRVaE1XOVF2d2owcmVxSEFTWjZQRU9hYTNGUlJ1bFQ2dWttVW5HdlJwUl9SRmJ3NA?oc=5",
-      "pub_date": 1797473340.0,
-      "article_url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108241113-1765539884437-gettyimages-2250716809-vcg111608459171.jpeg?v=1765539957&w=1920&h=1080",
-      "description": "Singapore\u2019s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China\u2019s robotics industry faces a shakeout."
+      "headline": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44TVAtNWRZcFMxQ1hUZ2pjM3hFcXhPZGdMVHQ0R3dSaUNJSHdjeml0eFZvYzlxWTVKOXZFSy1CR0NabEdJejQtc0FmRnp5dHlGSzVOeGlicHd4NklJc09tdml0SVVOTzJydjVZSGJGMmZzTlMyYnY2aQ?oc=5",
+      "pub_date": 1797501756.0,
+      "article_url": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
+      "image": null,
+      "description": null
     },
     {
       "headline": "Exoskeletons and Sock Robots to Aid Japan\u2019s 100,000 Centenarians",
@@ -65,16 +65,6 @@
       "description": "Robotics giant Kuka is planning a $110 million investment and 700 new jobs near Detroit."
     },
     {
-      "headline": "Robots just had their ChatGPT moment",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa0xoQk12OWJBNXdFdEw4b1ZyTWFOeEhDS1ZDOWNGU0RQU3BfeDFqcHlYSGZkSHctZGc1N1N1akozUW13dnFxMnVucDhSQlFrSDU5dWR4b3FhYTA3NHlTSzVkOGpGNG9ZM0lCdDh5V2M5QXVGTWNGemUwaUpRTlFHV2U2QQ?oc=5",
-      "pub_date": 1797595200.0,
-      "article_url": "https://finance.yahoo.com/video/robots-just-had-chatgpt-moment-120000090.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/be78ff71bcf35e91d0b6b35dfcdc9175b8aab7f337372189337610c95be4ac49/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fcf-images.us-east-1.prod.boltdns.net%2Fv1%2Fjit%2F6415665815001%2Fe95bb63d-ab45-4dcc-97c4-ed202c817ee3%2Fmain%2F1280x720%2F8m25s962ms%2Fmatch%2Fimage.jpg",
-      "description": "Robots are suddenly getting practical. Host Ejaaz Ahamadeen breaks down a new robot brain from Physical Intelligence, why labs, chips and machines are racing to build robots, and why he thinks robotics could break out in 2027, from lab work to the home."
-    },
-    {
       "headline": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
       "source": "Google for Developers Blog",
       "source_url": "https://developers.googleblog.com",
@@ -83,6 +73,16 @@
       "article_url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
       "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner_robotics_helium.2e16d0ba.fill-1200x600.png",
       "description": "Go agentic across robotics domains in Google Antigravity with plugins for interactive control, calibration, SysID, simulation, hardware design, and HRI gesture curations."
+    },
+    {
+      "headline": "Agility Robotics (AGLT) Shares On Fire After $9B Market Opportunity",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVVhiU3RuN25ueVVtSmQwQ0o1R3pYTWZadXdyMWUtN3d5S29lSWlQbnZ2SFBFZGEzbVlnZ1lSbGp3bUVGRjhCUGFVN0xDWmhvcVJEQ0h2TU9namVJa24tYWx5dDBCREtOelFJN3N5NFJYOGdQeTFxUXBDTlhWZ21EcUlWS3JPUVBkZWg3V0Y0ZThEeFBkeHY4MGMyZWpSNjA?oc=5",
+      "pub_date": 1797561420.0,
+      "article_url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-shares-fire-023750175.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/501b3daad979720042efc4073ecdfa88f9bb73c7e29a9afa823b43c2d2b888de/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F2a33a08bbcbb7905f52b9b61aa84e6a5.jpg",
+      "description": "Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks With Eye-Popping Gains. Agility climbed by 23.83 percent on Thursday to finish at $12.73 apiece after posting a highly optimistic outlook for its business, underscoring a $9 billion market opportunity in robotics over the next five years. The amount was based on internal estimates and [\u2026]"
     },
     {
       "headline": "New Jersey\u2019s First Robotics Engineering Major Launches at NJIT in 2027",
@@ -95,16 +95,16 @@
       "description": "Robots of all shapes and sizes are now a common sight in healthcare, entertainment, agriculture, manufacturing, space exploration and even on city streets. They operate in homes and industrial settings, improving safety, efficiency and productivity. With demand growing worldwide for a workforce skilled in robotics, New Jersey Institute of Technology is responding by introducing a new major: a Bachelor's of Science (B.S.) in robotics engineering."
     },
     {
-      "headline": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44TVAtNWRZcFMxQ1hUZ2pjM3hFcXhPZGdMVHQ0R3dSaUNJSHdjeml0eFZvYzlxWTVKOXZFSy1CR0NabEdJejQtc0FmRnp5dHlGSzVOeGlicHd4NklJc09tdml0SVVOTzJydjVZSGJGMmZzTlMyYnY2aQ?oc=5",
-      "pub_date": 1797501756.0,
-      "article_url": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
-      "image": null,
-      "description": null
+      "headline": "Beyond the hype: The race to bring robots into everyday life in Asia",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrWVVvT3UtQnEySFRoSEpGZ3VFN0xnZzNVbTR3Wmk5cHFjbEE2UVhaR3RLdlNZdThSWHdJRlhFU3ZYWndRR1pmTHRqd1NkLWsxTDNyV2dPTnNuZjJQNjZmYUJnTkYyR1o0allKU2Vn0gFzQVVfeXFMTVBycVN4OFZOOE9BN2djNmVEcW9nSmp3ZVlIWWVzRmx0RVE2Yk1lRk1jQldJaXlUVWpxWmpNc09GODNsemRVaE1XOVF2d2owcmVxSEFTWjZQRU9hYTNGUlJ1bFQ2dWttVW5HdlJwUl9SRmJ3NA?oc=5",
+      "pub_date": 1797473340.0,
+      "article_url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108241113-1765539884437-gettyimages-2250716809-vcg111608459171.jpeg?v=1765539957&w=1920&h=1080",
+      "description": "Singapore\u2019s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China\u2019s robotics industry faces a shakeout."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-18T22:18:12.649020+00:00"
+  "fetched_at": "2026-12-19T01:30:33.344011+00:00"
 }
