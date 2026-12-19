@@ -3,24 +3,24 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-18T22:18:18.014676+00:00'
+updated: '2026-12-19T01:30:39.814007+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
 data_types:
-- social
 - repositories
-- news
 - videos
+- news
+- social
 ---
 
 # Artificial Intelligence Dashboard
 
 AI news, discussions, and developments
 
-**Summary (as of Dec 18, 2026 22:18 UTC):** Top headline: "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown" (The Guardian).
+**Summary (as of Dec 19, 2026 01:30 UTC):** Top headline: "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown" (The Guardian).
 
-**Last Updated:** December 18, 2026 at 22:18 UTC  
+**Last Updated:** December 19, 2026 at 01:30 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -127,33 +127,7 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate
 
-The Guardian • 36m ago
-
----
-
-**[CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?](https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html)**
-
-The New York Times • 10h ago
-
----
-
-**[Meta Connect 2026 Summary: VR Glasses, New AI Glasses, AI Agent "Muse"](https://www.hollywoodreporter.com/lifestyle/shopping/meta-connect-2026-news-vr-glasses-personal-ai-agent-muse-1236780401/)**
-
-Meta’s annual two-day event recently concluded its 13th iteration.
-
-The Hollywood Reporter • 22m ago
-
----
-
-**[U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment](https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b)**
-
-WSJ • 46m ago
-
----
-
-**[Stellantis to Raise US Prices With AI Driving Chip Costs Higher](https://www.bloomberg.com/news/articles/2026-12-18/stellantis-to-raise-us-prices-with-ai-driving-chip-costs-higher)**
-
-Bloomberg.com • 20m ago
+The Guardian • 3h ago
 
 ---
 
@@ -161,37 +135,61 @@ Bloomberg.com • 20m ago
 
 A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today.
 
-NPR • 8h ago
+NPR • 11h ago
 
 ---
 
-**[Exclusive | Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors](https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930)**
+**[Trump says ‘good chance’ he’ll create AI guardrails with China](https://www.nbcnews.com/video/shorts/trump-says-good-chance-he-ll-create-ai-guardrails-with-china-275557957972)**
 
-WSJ • 22h ago
+President Donald Trump said that there’s “a good chance we’ll do [AI] guardrails with China,” but said he doesnt “really want to do them” if “China doesn’t want to do them.”
 
----
-
-**[How one AI tool is fuelling the 'chaos phase of cyber-security'](https://www.bbc.com/news/articles/cm879zv1v791o)**
-
-There has been an explosion in hacking in the last two months, hitting services and big brands alike.
-
-BBC • 5h ago
+NBC News • 44m ago
 
 ---
 
-**[Beset by cyberattacks, 'outgunned' states brace for AI crisis](http://www.theitem.com/stories/beset-by-cyberattacks-outgunned-states-brace-for-ai-crisis,449666)**
+**[Watch Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review](https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video)**
 
-After a spree of artificial intelligence cyberattacks that took down dozens of critical state systems this month, experts say the episode is likely just the beginning of a fast-unfurling crisis that could threaten core government functions and  …
-
-The Sumter Item • 21m ago
+Bloomberg • 49m ago
 
 ---
 
-**[A new AI model solved an enduring Epstein mystery, and maybe killed a century-old home privacy tool](https://www.cbsnews.com/news/ai-chatgpt-reconstructs-shredded-epstein-files/)**
+**[Scott Clark Law Leaders Discuss AI in the Courtroom on the ‘Property Law at Scale’ Podcast](https://www.detroitnews.com/press-release/story/212677/scott-clark-law-leaders-discuss-ai-in-the-courtroom-on-the-property-law-at-scale-podcast/)**
 
-The latest ChatGPT model was able to transform some 109 pages of shredded Epstein files into 182 reconstructed panels.
+The Detroit News • 38m ago
 
-CBS News • 1d ago
+---
+
+**[CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?](https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html)**
+
+The New York Times • 13h ago
+
+---
+
+**[Meta's AI ambitions circle back to advertising](https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy)**
+
+Axios • 1h ago
+
+---
+
+**[Anthropic offers $100m in grants to test AI-generated biology](https://www.bbc.com/news/articles/cq8e00j065nro)**
+
+The tech giant is offering scientists up to $100m in grants to investigate its findings.
+
+BBC • 18h ago
+
+---
+
+**[Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I.](https://www.nytimes.com/2026/12/17/science/anthropic-conjectures-biology-ai.html)**
+
+The New York Times • 1d ago
+
+---
+
+**[Anthropic cofounder says ‘get some sleep over Christmas’ because 2027 will be 10 times as hard](https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/)**
+
+If AI-fueled productivity demands and layoffs left you winded this year, buckle up. Anthropic cofounder Jack Clark says it’s about to get 10X worse.
+
+Fortune • 1d ago
 
 ---
 
@@ -209,7 +207,7 @@ Problem-solving research from biology, art, & industrial design contradicts our 
 
 **[Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://news.ycombinator.com/item?id=50921426)**
 
-⬆️ 624 • 💬 264 • 2d ago • [reuters.com](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)
+⬆️ 625 • 💬 264 • 2d ago • [reuters.com](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)
 
 ---
 
@@ -237,7 +235,7 @@ Frontier AI catches 90% of limb fractures on X-ray, yet on 70 full Chest and Abd
 
 A playground for life's big questions, with history's wisest minds. Ask anything, free.
 
-⬆️ 502 • 💬 152 • 1d ago • [The Wisdom Table](https://wisdomtable.ai/)
+⬆️ 502 • 💬 152 • 2d ago • [The Wisdom Table](https://wisdomtable.ai/)
 
 ---
 
@@ -245,7 +243,7 @@ A playground for life's big questions, with history's wisest minds. Ask anything
 
 Don’t use somebody else’s score to choose a model.
 
-⬆️ 436 • 💬 165 • 13h ago • [Hamel’s Blog](https://hamel.dev/blog/posts/benchmarks/)
+⬆️ 482 • 💬 175 • 16h ago • [Hamel’s Blog](https://hamel.dev/blog/posts/benchmarks/)
 
 ---
 
@@ -257,15 +255,15 @@ Superheat, the company behind the H1C water heater that mines Bitcoin, has unvei
 
 ---
 
-**[Ask HN: Why is there such glee for AI subsuming humanity?](https://news.ycombinator.com/item?id=50922488)**
+**[If AI takes all the jobs, what will people do all day?](https://news.ycombinator.com/item?id=50935626)**
 
-⬆️ 169 • 💬 279 • 2d ago
+⬆️ 171 • 💬 478 • 1d ago • [economist.com](https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day)
 
 ---
 
-**[If AI takes all the jobs, what will people do all day?](https://news.ycombinator.com/item?id=50935626)**
+**[Ask HN: Why is there such glee for AI subsuming humanity?](https://news.ycombinator.com/item?id=50922488)**
 
-⬆️ 166 • 💬 467 • 1d ago • [economist.com](https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day)
+⬆️ 170 • 💬 280 • 2d ago
 
 ---
 
@@ -273,23 +271,21 @@ Superheat, the company behind the H1C water heater that mines Bitcoin, has unvei
 
 ## YouTube Videos: "ai"
 
-**[Can GPT-6.3 Astra piece together shredded documents? We tested it out](https://www.youtube.com/watch?v=VMKci092Muc)**
+**[thank you chatgpt for helping me pass #funny #relatable #school #ai #chatgpt #trending](https://www.youtube.com/watch?v=SYTtPj5QHAY)**
 
-Claims online that OpenAI's new GPT 6.3 Astra model can do everything from reading lips, to guessing phone passwords are ...
+📺 gisellebelles
 
-📺 NBC News
-
-👁️ 70K • 👍 325 • 💬 85 • ⏱️ 3:34 • 20h ago
+👁️ 11K • 👍 2K • 💬 31 • ⏱️ 0:07 • 5h ago
 
 ---
 
-**[5 AI Models “Woke Up” in a World Without Humans…](https://www.youtube.com/watch?v=JY82Kfa1LfU)**
+**[AI reconstructs shredded Epstein files](https://www.youtube.com/watch?v=XQXvlohnpPk)**
 
-Check out Cardboard: ...
+A young Stanford University student shares how he used the latest ChatGPT model, Astra 6.3, to piece together shredded ...
 
-📺 AI Copium
+📺 CBS Mornings
 
-👁️ 40K • 👍 439 • 💬 117 • ⏱️ 20:56 • 7h ago
+👁️ 640K • 👍 6K • 💬 1K • ⏱️ 5:03 • 10h ago
 
 ---
 
@@ -299,77 +295,77 @@ Why we're spending 2027 digging into AI OpenAI just released an off-the-shelf mo
 
 📺 Max Fisher
 
-👁️ 1.4M • 👍 34K • 💬 3K • ⏱️ 8:10 • 1d ago
+👁️ 1.5M • 👍 36K • 💬 3K • ⏱️ 8:10 • 1d ago
 
 ---
 
-**[Seedance 2.6 Is HERE: The New #1 AI Video Model?](https://www.youtube.com/watch?v=gw4V6jnWpvs)**
+**[5 AI Models “Woke Up” in a World Without Humans…](https://www.youtube.com/watch?v=JY82Kfa1LfU)**
 
-LINKS Try Seedance 2.6 on Higgsfield (affiliate link): https://higgsfield.ai/ab/magi-2-cyberjungle-wqnogn All prompts from this ...
+Check out Cardboard: ...
 
-📺 CyberJungle
+📺 AI Copium
 
-👁️ 16K • 👍 310 • 💬 59 • ⏱️ 17:37 • 5h ago
-
----
-
-**[AI Just Solved Robotics.](https://www.youtube.com/watch?v=IrGmvFWh3MU)**
-
-AI just brought Robots into the future - they're suddenly good at real work. Ejaaz breaks down a new AI model from Physical ...
-
-📺 In the Loop AI
-
-👁️ 66K • 👍 926 • 💬 178 • ⏱️ 16:52 • 10h ago
+👁️ 51K • 👍 495 • 💬 129 • ⏱️ 20:56 • 10h ago
 
 ---
 
-**[How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton](https://www.youtube.com/watch?v=wG8EX33ue9g)**
+**[TIME just exposed the whole AI sh*tshow](https://www.youtube.com/watch?v=LoGB4Q7V-mU)**
 
-Geoffrey Hinton helped create the technology that could change humanity forever. But now the Nobel Prize-winning scientist, ...
+In 1473, a monk in Venice begged his government to shut down the printing press. Last week, TIME put the new version of that ...
 
-📺 Channel 4 News
+📺 Mo Bitar
 
-👁️ 70K • 👍 741 • 💬 183 • ⏱️ 38:20 • 10h ago
-
----
-
-**[Google launches Gemini Helium AI model that can cut coding costs](https://www.youtube.com/watch?v=dqvnZj0SdKo)**
-
-Google released Gemini Helium on Friday, two days after introducing a cybersecurity model called Gemini Titanium that is limited ...
-
-📺 CNBC Television
-
-👁️ 6K • 👍 72 • 💬 23 • ⏱️ 2:09 • 3h ago
+👁️ 592K • 👍 13K • 💬 2K • ⏱️ 8:38 • 2d ago
 
 ---
 
-**[How this year’s acceleration changes AI timelines](https://www.youtube.com/watch?v=S-wANWKwqa0)**
+**[US scrambles to investigate AI-powered cyberattacks](https://www.youtube.com/watch?v=4ZZneVS66LI)**
 
-What would have to change for us to get superhuman AI before 2030? Possibly nothing. Today's trends would just need to ...
+Chinese-speaking hackers used an AI tool to compromise more than 80 different US government websites in a matter of hours this ...
 
-📺 80,000 Hours
+📺 CNN
 
-👁️ 58K • 👍 800 • 💬 212 • ⏱️ 15:30 • 2d ago
-
----
-
-**[🔴VIBE CODING MY OWN GAME WITH AI | MEET RICHIE](https://www.youtube.com/watch?v=Zh-GjxsMfHs)**
-
-I'm vibe coding my own game live with GPT-6.3 Astra, Unreal Engine 5, and Codex. Every stream, I hire a new AI employee, build ...
-
-📺 DrDisRespect
-
-👁️ 278K • 👍 6K • 5h ago
+👁️ 484K • 👍 2K • 💬 739 • ⏱️ 14:39 • 2d ago
 
 ---
 
-**[Big New Announcement with Dario Amodei (EXCLUSIVE)](https://www.youtube.com/watch?v=GZ5yON9Bhpk)**
+**[Kanye Just KNELT to an AI Idol &amp; You Won&#39;t BELIEVE What It Said](https://www.youtube.com/watch?v=tFE-gAjEmSE)**
 
-The HUGE* Conversation with Anthropic CEO Dario Amodei Subscribe for more conversations with the biggest leaders in science ...
+Kanye West was filmed kneeling before an AI-powered robotic replica of his wife, Bianca Censori, at an art exhibition in New York.
 
-📺 Cleo Abram
+📺 Shane Miller
 
-👁️ 824K • 👍 15K • 💬 2K • ⏱️ 59:57 • 1d ago
+👁️ 460K • 👍 7K • 💬 2K • ⏱️ 9:18 • 2d ago
+
+---
+
+**[Alex Jones Asked Emma AI to Talk to Nora. Listen to Who Answers!](https://www.youtube.com/watch?v=VQmYr4F7RAM)**
+
+Alex Jones asks Emma AI to pass a question to Nora. Then Alex goes quiet, and I want y'all to listen to who answers. Uncle Mike ...
+
+📺 Music Recording Network Stream
+
+👁️ 34K • 👍 247 • 💬 34 • ⏱️ 22:03 • 1d ago
+
+---
+
+**[MIT Scientist Warns Anthropic Is Near Disaster](https://www.youtube.com/watch?v=F1poQIysjT0)**
+
+Max Tegmark is an MIT professor and co-founder of the Future of Life Institute. He explains how AI companies are racing to build ...
+
+📺 Future of Life Institute
+
+👁️ 393K • 👍 5K • 💬 1K • ⏱️ 20:08 • 2d ago
+
+---
+
+**[Google&#39;s New AI Is Too Dangerous To Release](https://www.youtube.com/watch?v=N5IF_eai8fA)**
+
+Subscribe To My Newsletter - https://theaigrid.com Listen on Spotify: https://creators.spotify.com/pod/profile/TheAIGRID/ ...
+
+📺 TheAIGRID
+
+👁️ 70K • 👍 699 • 💬 100 • ⏱️ 33:59 • 1d ago
 
 ---
 
@@ -383,7 +379,7 @@ The HUGE* Conversation with Anthropic CEO Dario Amodei Subscribe for more conver
 
 `image-text-to-text` `763.2B`
 
-⬇️ 90,338 • ❤️ 3,787 • 4d ago
+⬇️ 90,338 • ❤️ 3,832 • 4d ago
 
 ---
 
@@ -393,7 +389,7 @@ The HUGE* Conversation with Anthropic CEO Dario Amodei Subscribe for more conver
 
 `image-text-to-text`
 
-⬇️ 6,081 • ❤️ 1,419 • 5h ago
+⬇️ 6,081 • ❤️ 1,479 • 8h ago
 
 ---
 
@@ -403,7 +399,7 @@ The HUGE* Conversation with Anthropic CEO Dario Amodei Subscribe for more conver
 
 `image-text-to-text` `56.8B`
 
-⬇️ 403,520 • ❤️ 10,553 • 10d ago
+⬇️ 403,520 • ❤️ 10,595 • 10d ago
 
 ---
 
@@ -413,7 +409,7 @@ The HUGE* Conversation with Anthropic CEO Dario Amodei Subscribe for more conver
 
 `text-to-audio`
 
-⬇️ 9,944 • ❤️ 1,126 • 6d ago
+⬇️ 9,944 • ❤️ 1,151 • 6d ago
 
 ---
 
@@ -423,7 +419,7 @@ The HUGE* Conversation with Anthropic CEO Dario Amodei Subscribe for more conver
 
 `image-text-to-text` `26.8M`
 
-⬇️ 14,535,156 • ❤️ 4,239 • 1d ago
+⬇️ 14,535,156 • ❤️ 4,269 • 1d ago
 
 ---
 
@@ -433,7 +429,7 @@ The HUGE* Conversation with Anthropic CEO Dario Amodei Subscribe for more conver
 
 `image-text-to-text` `56.4B`
 
-⬇️ 36,286,946 • ❤️ 4,303 • 9d ago
+⬇️ 36,286,946 • ❤️ 4,328 • 9d ago
 
 ---
 
@@ -443,7 +439,7 @@ The HUGE* Conversation with Anthropic CEO Dario Amodei Subscribe for more conver
 
 `image-text-to-text` `20.5B`
 
-⬇️ 5,775,642 • ❤️ 2,472 • 2d ago
+⬇️ 5,775,642 • ❤️ 2,483 • 2d ago
 
 ---
 
@@ -453,17 +449,7 @@ The HUGE* Conversation with Anthropic CEO Dario Amodei Subscribe for more conver
 
 `image-text-to-text`
 
-⬇️ 1,840 • ❤️ 519 • 5h ago
-
----
-
-**[Swift-Qwen4-35B-A3B](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B)**
-
-*UkisAI*
-
-`image-text-to-text` `56.8B`
-
-⬇️ 6,181 • ❤️ 696 • 10h ago
+⬇️ 1,840 • ❤️ 555 • 8h ago
 
 ---
 
@@ -473,7 +459,17 @@ The HUGE* Conversation with Anthropic CEO Dario Amodei Subscribe for more conver
 
 `text-generation` `26.9B`
 
-⬇️ 147,378 • ❤️ 482 • 7h ago
+⬇️ 147,378 • ❤️ 495 • 10h ago
+
+---
+
+**[Swift-Qwen4-35B-A3B](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B)**
+
+*UkisAI*
+
+`image-text-to-text` `56.8B`
+
+⬇️ 6,181 • ❤️ 719 • 13h ago
 
 ---
 
@@ -489,23 +485,9 @@ The HUGE* Conversation with Anthropic CEO Dario Amodei Subscribe for more conver
 
 A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.
 
-▲ 111 • 💬 7 • ⭐ 13,309 • 18d ago
+▲ 112 • 💬 7 • ⭐ 13,309 • 18d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.02442) • [💻 code](https://github.com/microsoft/FreeHand) • [🔗 project](https://microsoft.github.io/FreeHand/)
-
----
-
-**[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://huggingface.co/papers/2612.15631)**
-
-*Zekai Zhang, Yanran Zhang, Shengming Yin et al. (8 authors)*
-
-🏢 Qwen
-
-Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG
-
-▲ 97 • 💬 6 • ⭐ 3,486 • 10d ago
-
-[🎓 arXiv](https://arxiv.org/abs/2612.15631) • [💻 code](https://github.com/QwenLM/Qwen-SVG) • [🔗 project](https://qwen.ai/blog?id=qwen-svg&show-html=home)
 
 ---
 
@@ -520,6 +502,20 @@ DeFormer separates a music mixture into 12 instrument-group stems and improves o
 ▲ 15 • 💬 2 • ⭐ 202 • 3d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.27220) • [💻 code](https://github.com/facebookresearch/DeFormer) • [🔗 project](https://facebookresearch.github.io/DeFormer)
+
+---
+
+**[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://huggingface.co/papers/2612.15631)**
+
+*Zekai Zhang, Yanran Zhang, Shengming Yin et al. (8 authors)*
+
+🏢 Qwen
+
+Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG
+
+▲ 97 • 💬 6 • ⭐ 3,494 • 10d ago
+
+[🎓 arXiv](https://arxiv.org/abs/2612.15631) • [💻 code](https://github.com/QwenLM/Qwen-SVG) • [🔗 project](https://qwen.ai/blog?id=qwen-svg&show-html=home)
 
 ---
 
@@ -557,7 +553,7 @@ Kronos, a specialized pre-training framework for financial K-line data, outperfo
 
 INTACT is an end-to-end JEPA that learns intent-to-action mappings from unlabeled trajectories, enabling fast, search-free policies via distributional action laws with strong transfer and reduced sampling.
 
-▲ 17 • 💬 3 • ⭐ 1,346 • 4mo ago
+▲ 17 • 💬 3 • ⭐ 1,356 • 4mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2607.26056) • [💻 code](https://github.com/zju3dv/INTACT-JEPA) • [🔗 project](https://zju3dv.github.io/INTACT-JEPA/)
 
@@ -605,17 +601,15 @@ A new parametric human head model called GNM integrates high-resolution 3D scans
 
 ---
 
-**[Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](https://huggingface.co/papers/2612.05429)**
+**[TradingAgents: Multi-Agents LLM Financial Trading Framework](https://huggingface.co/papers/2412.20138)**
 
-*Jintao Zhang, Kai Jiang, Jintao Chen et al. (38 authors)*
+*Yijia Xiao, Edward Sun, Di Luo et al. (4 authors)*
 
-🏢 Tsinghua University
+A multi-agent framework using large language models for stock trading simulates real-world trading firms, improving performance metrics like cumulative returns and Sharpe ratio.
 
-Vidu S3 is a family of real-time 1080p video models for character interaction, video editing, and code-driven gaming, built on mixture-of-experts backbones and supporting synchronized stereo views for spatial interaction.
+▲ 177 • 💬 6 • ⭐ 126,670 • 24mo ago
 
-▲ 185 • 💬 3 • ⭐ 1,844 • 16d ago
-
-[🎓 arXiv](https://arxiv.org/abs/2612.05429) • [💻 code](https://github.com/shengshu-ai/Vidu-S3) • [🔗 project](https://github.com/shengshu-ai/Vidu-S3)
+[🎓 arXiv](https://arxiv.org/abs/2412.20138) • [💻 code](https://github.com/tauricresearch/tradingagents)
 
 ---
 
@@ -629,7 +623,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 32.2k • 🔱 2.5k • 4d ago
+⭐ 32.3k • 🔱 2.5k • 4d ago
 
 ---
 
@@ -649,7 +643,7 @@ Your own uncensored AI on your computer or phone. One command checks your device
 
 `Python` `abliterated` `cli` `gguf` `llm` `local-ai`
 
-⭐ 7.9k • 🔱 838 • 1h ago
+⭐ 8.0k • 🔱 842 • 5h ago
 
 ---
 
@@ -659,17 +653,7 @@ The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 
 
 `TypeScript` `agent-skills` `ai-agents` `ai-game-generator` `claude-code` `codex`
 
-⭐ 7.2k • 🔱 1.1k • 21m ago
-
----
-
-**[PopostAI/popost](https://github.com/PopostAI/popost)**
-
-Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.
-
-`HTML` `agent-skills` `ai-agents` `ai-video` `carousel-generator` `claude-code`
-
-⭐ 4.7k • 🔱 398 • 1d ago
+⭐ 7.2k • 🔱 1.1k • 25m ago
 
 ---
 
@@ -679,7 +663,7 @@ Open-source, AI-native screen recorder. Record your screen and talk; AI agents l
 
 `Rust` `agent-readable` `ai-agents` `ai-screen-recorder` `arec` `claude-code`
 
-⭐ 4.1k • 🔱 4.8k • 7d ago
+⭐ 4.1k • 🔱 4.8k • 8d ago
 
 ---
 
@@ -689,7 +673,7 @@ Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, K
 
 `HTML` `agent-skills` `claude-code` `claude-skills` `code-animation` `codex`
 
-⭐ 3.6k • 🔱 540 • 16h ago
+⭐ 3.6k • 🔱 550 • 20h ago
 
 ---
 
@@ -699,7 +683,7 @@ There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen A
 
 `TypeScript` `ai` `app` `crdt` `docx` `editor`
 
-⭐ 3.5k • 🔱 257 • 5d ago
+⭐ 3.5k • 🔱 257 • 6d ago
 
 ---
 
@@ -709,7 +693,7 @@ KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo 
 
 `TypeScript` `3d` `ai-companion` `android` `bongo-cat` `bongocat`
 
-⭐ 3.5k • 🔱 444 • 7h ago
+⭐ 3.5k • 🔱 444 • 10h ago
 
 ---
 
@@ -719,7 +703,17 @@ The reverse engineering engine built for AI agents. Decompile whole binaries in 
 
 `Rust`
 
-⭐ 3.3k • 🔱 402 • 2d ago
+⭐ 3.3k • 🔱 404 • 3d ago
+
+---
+
+**[RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis)**
+
+Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.
+
+`Python` `awesome-list` `free-llm-api`
+
+⭐ 3.2k • 🔱 384 • 8d ago
 
 ---
 
