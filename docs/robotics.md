@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-19T06:53:44.150913+00:00'
+updated: '2026-12-19T12:58:31.429037+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
 - videos
-- news
 - social
+- news
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 19, 2026 06:53 UTC):** Top headline: ""This thing is not going to Mars": Inside the turmoil at humanoid robotics startup Foundation" (Business Insider).
+**Summary (as of Dec 19, 2026 12:58 UTC):** Top headline: "Go agentic across robotics domains with Gemini Helium and Google Antigravity" (Google for Developers Blog).
 
-**Last Updated:** December 19, 2026 at 06:53 UTC  
+**Last Updated:** December 19, 2026 at 12:58 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -112,6 +112,22 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
+**[Go agentic across robotics domains with Gemini Helium and Google Antigravity](https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/)**
+
+Go agentic across robotics domains in Google Antigravity with plugins for interactive control, calibration, SysID, simulation, hardware design, and HRI gesture curations.
+
+Google for Developers Blog • 19h ago
+
+---
+
+**[Ping-Pong Robot Is a Breakthrough for Humanoids](https://spectrum.ieee.org/ping-pong-humanoid-robot)**
+
+Handling a fast, tiny ball tests real-world humanoid robots
+
+IEEE Spectrum • 2d ago
+
+---
+
 **["This thing is not going to Mars": Inside the turmoil at humanoid robotics startup Foundation](https://www.businessinsider.com/foundation-humanoid-robot-startup-eric-trump-2026-12)**
 
 Twelve former Foundation workers detail financial crunches, exhausting shifts, and product delays at the high-flying robotics venture advised by Eric Trump.
@@ -120,29 +136,17 @@ Business Insider • 1d ago
 
 ---
 
-**[Amazon’s Robot Built For Household Chores Is Clumsy But Charming](https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming)**
+**[Boston Dynamics targets 2x speed improvement after Atlas pilot](https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/)**
 
-Bloomberg • 16h ago
+Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help.
 
----
-
-**[Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AI](https://finance.yahoo.com/technology/ai/articles/agility-robotics-highlights-growing-commercial-210500694.html)**
-
-Expanded Enterprise Customer Pipeline, Entry into New Market Verticals and Progress on Digit 5 Support Next Phase of Growth Company Management to Host Business Update Call Today at 4:30 p.m. ET SALEM, Ore., Dec. 16, 2026 (GLOBE NEWSWIRE) -- Agility™ (Nasdaq: AGLT), a leading humanoid robotics and physical AI company, today provided an update on its business, highlighting growing enterprise demand, continued advances in physical AI and next-generation product development, and progress against the
-
-Yahoo Finance • 2d ago
-
----
-
-**[Arm Race: Inside the Labs Trying to Build Intelligent Robots](https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html)**
-
-The New York Times • 1d ago
+The Robot Report • 16h ago
 
 ---
 
 **[Exoskeletons and Sock Robots to Aid Japan’s 100,000 Centenarians](https://www.wsj.com/tech/exoskeletons-and-sock-robots-to-aid-japans-100-000-centenarians-f34ca598)**
 
-WSJ • 13h ago
+WSJ • 20h ago
 
 ---
 
@@ -170,19 +174,15 @@ NJIT News • 1d ago
 
 ---
 
-**[Go agentic across robotics domains with Gemini Helium and Google Antigravity](https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/)**
+**[Arm Race: Inside the Labs Trying to Build Intelligent Robots](https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html)**
 
-Go agentic across robotics domains in Google Antigravity with plugins for interactive control, calibration, SysID, simulation, hardware design, and HRI gesture curations.
-
-Google for Developers Blog • 13h ago
+The New York Times • 2d ago
 
 ---
 
-**[China shows off military robots, drones and fighter jets as U.S. tightens grip on chips](https://www.nbcnews.com/video/china-shows-off-military-robots-drones-and-fighter-jets-as-u-s-tightens-grip-on-chips-275411525684)**
+**[An automated robotic platform for wafer-scale two-dimensional material integration](https://www.nature.com/articles/s41928-026-01747-5)**
 
-Humanoid and dog-like military robots, stealth jets and swarming drones were all on display at China’s International Aviation and Aerospace Exhibition in Zhuhai. But questions still remain about what’s inside the cutting-edge tech as the United States tries to limit Nvidia chips entering the country. NBC News’ Janis Mackey Frayer reports.
-
-NBC News • 2d ago
+Nature • 1d ago
 
 ---
 
@@ -190,33 +190,13 @@ NBC News • 2d ago
 
 ## YouTube Videos: "robotics"
 
-**[AI Just Solved Robotics.](https://www.youtube.com/watch?v=IrGmvFWh3MU)**
+**[Elon Musk&#39;s New Optimus Robot UPGRADE Is Shocking the Entire World!](https://www.youtube.com/watch?v=kyfsYucKh18)**
 
-AI just brought Robots into the future - they're suddenly good at real work. Ejaaz breaks down a new AI model from Physical ...
+Elon Musk's new Optimus robot upgrade is shocking the entire world as Tesla showcases its latest advancements in humanoid ...
 
-📺 In the Loop AI
+📺 Giga Foundry
 
-👁️ 85K • 👍 1K • 💬 198 • ⏱️ 16:52 • 18h ago
-
----
-
-**[You Won&#39;t Believe What This Robot Can Do… 🤯#robot #shorts](https://www.youtube.com/watch?v=Vu8jKEr-7d4)**
-
-iShowSpeed thought this humanoid robot was just copying his moves… until things got REAL! From perfectly mimicking his ...
-
-📺 VisionX Lab
-
-👁️ 32K • 👍 1K • 💬 55 • ⏱️ 1:19 • 3d ago
-
----
-
-**[Elon Musk&#39;s New Optimus Robot FOOTAGE Is Shocking the Entire World!](https://www.youtube.com/watch?v=8MtHnJdsdQ0)**
-
-Tesla's new Optimus robot footage from the Battersea Power Station Christmas event in London has the entire world analyzing ...
-
-📺 Williamson
-
-👁️ 289K • 👍 4K • 💬 311 • ⏱️ 29:09 • 3d ago
+👁️ 98K • 👍 800 • 💬 128 • ⏱️ 11:38 • 3d ago
 
 ---
 
@@ -226,7 +206,27 @@ Amazon and its founder Jeff Bezos have long had a keen interest in robotics. Bez
 
 📺 CNBC
 
-👁️ 320K • 👍 2K • 💬 577 • ⏱️ 3:58 • 5d ago
+👁️ 321K • 👍 2K • 💬 578 • ⏱️ 3:58 • 5d ago
+
+---
+
+**[Elon Musk&#39;s New Optimus Robot FOOTAGE Is Shocking the Entire World!](https://www.youtube.com/watch?v=8MtHnJdsdQ0)**
+
+Tesla's new Optimus robot footage from the Battersea Power Station Christmas event in London has the entire world analyzing ...
+
+📺 Williamson
+
+👁️ 291K • 👍 4K • 💬 309 • ⏱️ 29:09 • 3d ago
+
+---
+
+**[AI Just Solved Robotics.](https://www.youtube.com/watch?v=IrGmvFWh3MU)**
+
+AI just brought Robots into the future - they're suddenly good at real work. Ejaaz breaks down a new AI model from Physical ...
+
+📺 In the Loop AI
+
+👁️ 90K • 👍 1K • 💬 213 • ⏱️ 16:52 • 1d ago
 
 ---
 
@@ -234,7 +234,7 @@ Amazon and its founder Jeff Bezos have long had a keen interest in robotics. Bez
 
 📺 Smarttoy Ruko
 
-👁️ 839K • 👍 4K • 💬 1 • ⏱️ 0:24 • 1d ago
+👁️ 848K • 👍 4K • 💬 1 • ⏱️ 0:24 • 2d ago
 
 ---
 
@@ -244,15 +244,7 @@ Tesla's Optimus robot got 30% faster. But that number was only the first tick of
 
 📺 Tesla Insider Economics
 
-👁️ 77K • 👍 908 • 💬 75 • ⏱️ 20:38 • 1d ago
-
----
-
-**[Robots Rise Up Against Their Oppressors #shorts #edit #video #MovieClips #DramaRecap #robot](https://www.youtube.com/watch?v=-twi22Yg9r4)**
-
-📺 Vorythix Mode
-
-👁️ 800K • 👍 16K • 💬 207 • ⏱️ 0:49 • 6d ago
+👁️ 79K • 👍 924 • 💬 73 • ⏱️ 20:38 • 1d ago
 
 ---
 
@@ -262,7 +254,7 @@ China Already Living In 2050 Subscribe to Speed's Official YouTube channels: ➡
 
 📺 Twitch Clipe
 
-👁️ 1.0M • 👍 10K • 💬 36 • ⏱️ 0:56 • 5d ago
+👁️ 1.0M • 👍 11K • 💬 36 • ⏱️ 0:56 • 5d ago
 
 ---
 
@@ -272,17 +264,25 @@ Also read: ...
 
 📺 AIM Network
 
-👁️ 31K • 👍 371 • 💬 225 • ⏱️ 5:40 • 2d ago
+👁️ 31K • 👍 373 • 💬 230 • ⏱️ 5:40 • 3d ago
 
 ---
 
-**[This 10ft AI Robot Just Convinced Everyone It&#39;s Too Late](https://www.youtube.com/watch?v=t79mFckpJSQ)**
+**[ROBOT BUS 😍](https://www.youtube.com/watch?v=5mhF8aUdaiA)**
 
-Bianca Censori recently unveiled a 10ft AI robot in New York as part of her BIO POP 02 exhibit titled Bianca Is My Baby Doll (The ...
+📺 Sethu
 
-📺 The Truth IS
+👁️ 1.8M • 👍 74K • 💬 332 • ⏱️ 2:59 • 2d ago
 
-👁️ 266K • 👍 5K • 💬 2K • ⏱️ 11:38 • 2d ago
+---
+
+**[This Chinese Robot is Learning To Collect Eggs](https://www.youtube.com/watch?v=Slq2h1aeKSg)**
+
+Howl is a Unitree G1-based humanoid robot that is learning to collect eggs. Researchers at North Carolina State University are ...
+
+📺 The Manav Podcast
+
+👁️ 3K • 👍 153 • 💬 5 • ⏱️ 0:48 • 10h ago
 
 ---
 
