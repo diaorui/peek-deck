@@ -10,29 +10,9 @@
       "source_url": "https://developers.googleblog.com",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaEZsZ0xOaFJGX280Uk5NWnJqOHc3b3NQNTJsbzZfRC13aGJza29MS293OW5zdm9Xd2lYZnJadWFaQmQ2MUV3TWxRdXkxV2hnSXVYZmdNb0I3RmxlN0pQRlBwSlJOVGQxUktQRXktWG1kS3V1NkJJVW5tbUYyUWRIWFpTWjdFVnFYSHEtd3ZteHhYMGRiTktqNkVJNHRWaHE1T3dId2NCeDkza3BLREdkeA?oc=5",
       "pub_date": 1797613393.0,
-      "article_url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
-      "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner_robotics_helium.2e16d0ba.fill-1200x600.png",
-      "description": "Go agentic across robotics domains in Google Antigravity with plugins for interactive control, calibration, SysID, simulation, hardware design, and HRI gesture curations."
-    },
-    {
-      "headline": "Ping-Pong Robot Is a Breakthrough for Humanoids",
-      "source": "IEEE Spectrum",
-      "source_url": "https://spectrum.ieee.org",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82MnBOMXFnOVhac2VrUUxxSTd6SFpucW15N2xtNlo5ZVJMZmd3b2FoMmZZQk1lSHJwcXJrYWhNWU81eFBlbXBodWowY2lHN216aENET1JYdmREUzdzRTJr?oc=5",
-      "pub_date": 1797433379.0,
-      "article_url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
-      "image": "https://spectrum.ieee.org/media-library/a-humanoid-robot-with-several-head-mounted-cameras-holding-a-ping-pong-paddle-in-its-hand.jpg?id=68888098&width=1200&height=600&coordinates=0%2C1032%2C0%2C218",
-      "description": "Handling a fast, tiny ball tests real-world humanoid robots"
-    },
-    {
-      "headline": "\"This thing is not going to Mars\": Inside the turmoil at humanoid robotics startup Foundation",
-      "source": "Business Insider",
-      "source_url": "https://www.businessinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSHhiQU1DVndwYWtsQllzSHpVbGhzbFdSSVlHYnNvMFdqSGtVS0VPUUVVWkFRbnR2RkMtN1Y4ekZJeDhRWEpBdVFMbmxxNGtoUkdfdW5WdTN6dXptQWNxSDYyRExfTGFaWEtrYTRlM3NsblBmY24tYWR3cmxUYUFzSkpXSlZEdlVQTkhKLQ?oc=5",
-      "pub_date": 1797549600.0,
-      "article_url": "https://www.businessinsider.com/foundation-humanoid-robot-startup-eric-trump-2026-12",
-      "image": "https://i.insider.com/6b230317332880fa2c3ad592?width=1200&format=jpeg",
-      "description": "Twelve former Foundation workers detail financial crunches, exhausting shifts, and product delays at the high-flying robotics venture advised by Eric Trump."
+      "article_url": null,
+      "image": null,
+      "description": null
     },
     {
       "headline": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -45,6 +25,36 @@
       "description": "Boston Dynamics\u2019 Atlas reached 98% parts-sequencing completion at Hyundai\u2019s Georgia plant, though it ran twice too slowly and needed human help."
     },
     {
+      "headline": "Quadrupeds! Kyon Rocks Arms, Mini Pupper 4 on Offer, and Lynx P50 Zips",
+      "source": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3WUxGbGxlT3U4VUc3T3ZmaDlVbDdKdUxfZ3V4VHJ1bF9RUFo1aEFTb3IwU1p5N1VkcVJSYnJNTzBicFNtcVFsWkJJdEhRNFZ3QnBVVEFpRzF1VnZmRDhnRkpEYVlYcUlJTGc4?oc=5",
+      "pub_date": 1797615185.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Amazon\u2019s Robot Built For Household Chores Is Clumsy But Charming",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLU0tRFJMVUlMb3M4YWhIWTNuclRZYUdDRW5qdzFfOHV2N3AzU0VDWW1BalVMdHNwOTd0ZE5Ra004bGIyZTVKbjJIdEZscTYxSmVPaDB4TUYyLWtieGl6dS00N0hqMFp6RGhFQ2JsQ0o4TzgwNlhaTTZUcllMVU1DT0hwYUtUNUVmY25vTWxkVlZoeGJJeFVsWUVvWjE4SDdG?oc=5",
+      "pub_date": 1797603309.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "China may lose the lead in humanoid robot race against US, industry experts warn",
+      "source": "South China Morning Post",
+      "source_url": "https://www.scmp.com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWUQzRENvcHFaZDhGRmZXRWdkTHFndnh0N0xvZV9GSmxPYzM3RnkzTDJjaTVXa3VBTmRvOWxwbmxmVmdQeWFnWkV2ZGJtQU9sQUg4RjlMSW15UDMybjJ0UGRCdUllQXZ1M2pTdWpMeTF1QVJINkhXTC01Q2JuZk9LcE1pZW10VXRtb3dFdW0wTHdWVTd3RnB3c1l6QXdaQmU1THA1Yk9OcW9aZ1NRN25VMWdhVG5DcW1mN2hIRWNJVlRwMy1nenF0bGhR0gHKAUFVX3lxTE9UQUY5VTU4UEdXaldoZ3BSS0U4SmZGVUV1NFgzZ3I0SzFKRlpnX09aVENteDVLb1NoaG1paUE3WGt0bjE0bk1OeWVrcnBTaXdlT1ZlUXBtLXFJWXV5LXVpOE0zb3FvaVZOQjZ5aklUM1o2LXJGZG1FXzlYVWE5UUQzQW5kd0RrVTBDcFdiOW1NVG5fZXJTeEFuVlo4eVktZXR0ZFZqR1k2M096dTAwby1pbGx1VzJ0ei1mNk5ONTZqTnQwc0hSSnV6SEE?oc=5",
+      "pub_date": 1797681605.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "Exoskeletons and Sock Robots to Aid Japan\u2019s 100,000 Centenarians",
       "source": "WSJ",
       "source_url": "https://www.wsj.com",
@@ -55,34 +65,14 @@
       "description": null
     },
     {
-      "headline": "Robotics giant Kuka eyes major expansion, 700 jobs in Sterling Heights",
-      "source": "Crain's Detroit Business",
-      "source_url": "https://www.crainsdetroit.com",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUnBzUVNGdDVmM09aeWQ3N215YzJFQkpia3JScXA2aXYtR0l4WnJSc2RyU2ZWRjdfdzY3Wlg0bkcxZFpOR2FRYlpfaWxLeXJkQ1dYNVRUVDNaYjg5aXhHdzAzVzZWU2V4MUFlUjBLWEVad1k4NXlXcmhHeEgxRzcxNmVmY1ZvUHJlZ084NUpn?oc=5",
-      "pub_date": 1797532200.0,
-      "article_url": "https://www.crainsdetroit.com/manufacturing-logistics/an-kuka-big-expansion-20261217/",
-      "image": "https://www.crainsdetroit.com/resizer/v2/PQXT7QHXZJGO7CIDVQVXMMF52M.jpg?auth=43c52462ab1fd778d947f64b2d88ec0d2487121b53f978bbdcd32c3e7d1971da",
-      "description": "Robotics giant Kuka is planning a $110 million investment and 700 new jobs near Detroit."
-    },
-    {
-      "headline": "Agility Robotics (AGLT) Shares On Fire After $9B Market Opportunity",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVVhiU3RuN25ueVVtSmQwQ0o1R3pYTWZadXdyMWUtN3d5S29lSWlQbnZ2SFBFZGEzbVlnZ1lSbGp3bUVGRjhCUGFVN0xDWmhvcVJEQ0h2TU9namVJa24tYWx5dDBCREtOelFJN3N5NFJYOGdQeTFxUXBDTlhWZ21EcUlWS3JPUVBkZWg3V0Y0ZThEeFBkeHY4MGMyZWpSNjA?oc=5",
-      "pub_date": 1797561420.0,
-      "article_url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-shares-fire-023750175.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/501b3daad979720042efc4073ecdfa88f9bb73c7e29a9afa823b43c2d2b888de/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F2a33a08bbcbb7905f52b9b61aa84e6a5.jpg",
-      "description": "Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks With Eye-Popping Gains. Agility climbed by 23.83 percent on Thursday to finish at $12.73 apiece after posting a highly optimistic outlook for its business, underscoring a $9 billion market opportunity in robotics over the next five years. The amount was based on internal estimates and [\u2026]"
-    },
-    {
-      "headline": "New Jersey\u2019s First Robotics Engineering Major Launches at NJIT in 2027",
-      "source": "NJIT News",
-      "source_url": "https://news.njit.edu",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRExhV1Q3cVIzMHNJZmplNWlCUC1sUGlncV9zNGdjRFlpcDFoN3I3OEVqNnBaVVVnaURXUzFhVkRLTmkyRlJWQlFzbjZqNmF4QUhveERrR3k2VERibDBnUFNOeGJwU2FjUFBwVmxnOU1mSUR1TGdNRmNQT2FKMkxUQXBZTlphOTUxejJvUkp3?oc=5",
-      "pub_date": 1797525214.0,
-      "article_url": "https://news.njit.edu/new-jerseys-first-robotics-engineering-major-launches-njit-2027",
-      "image": "https://news.njit.edu/sites/news/files/2026-12/final_20260914-DroneLab-200_RESIZE-121726.jpeg",
-      "description": "Robots of all shapes and sizes are now a common sight in healthcare, entertainment, agriculture, manufacturing, space exploration and even on city streets. They operate in homes and industrial settings, improving safety, efficiency and productivity. With demand growing worldwide for a workforce skilled in robotics, New Jersey Institute of Technology is responding by introducing a new major: a Bachelor's of Science (B.S.) in robotics engineering."
+      "headline": "Faster than a snap: Robot leg reacts up to 1,000 times faster than nature",
+      "source": "Tech Xplore",
+      "source_url": "https://techxplore.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ob1haUGlOUGFHMnZodlJDZmlKdmVpMkNxdmtnb09uc2wwVGV3Q1hSVy1jRXBDMUdSMDFRc2xOZ0VNSUFPbVBuaDcxMEUtLTJjb3pia0NWUklnelNMZGRaT1d0ZVlOVVdTS28yUzNaTW9pSGRVQm9YTA?oc=5",
+      "pub_date": 1797614408.0,
+      "article_url": "https://techxplore.com/news/2026-12-faster-snap-robot-leg-reacts.html",
+      "image": null,
+      "description": null
     },
     {
       "headline": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
@@ -95,16 +85,26 @@
       "description": null
     },
     {
+      "headline": "US robots will outshine Chinese droids in 2027",
+      "source": "Breakingviews",
+      "source_url": "https://www.breakingviews.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON3paYloyWl9zT1JsRUdFa1lwakRSQllXQnRzYmJ5UXpBcGNjX2h1SFNiQ3ZOWWE2aWZCREY1dVhSdk1PMXYyNU1QSXRtZWxzdUQyWGlmSzlqdHM0Qk1VZ2pvS0M5dGhneDFqY0VxSF9wNEN3YVU2SEFtOGVNSlZSbW1lVWlfcWlXSDNheksxNzlWWWhOUGszbUsycE41c1N4NmtEdHRDd2FXdGxRMGc?oc=5",
+      "pub_date": 1797577475.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "An automated robotic platform for wafer-scale two-dimensional material integration",
       "source": "Nature",
       "source_url": "https://www.nature.com",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLd2ZHSHZvenV6STZZaWJ4SE95QmtncFI1blgxckdabFdzTUhkeWYtdzRFN002TElkcElQMENoOEZyY0pzcTFRZTFTY3QwNXhUbTRTc2hTcklOcVlvZUY0?oc=5",
       "pub_date": 1797513452.0,
-      "article_url": "https://www.nature.com/articles/s41928-026-01747-5",
+      "article_url": null,
       "image": null,
       "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-19T12:58:20.972303+00:00"
+  "fetched_at": "2026-12-19T17:31:12.327833+00:00"
 }

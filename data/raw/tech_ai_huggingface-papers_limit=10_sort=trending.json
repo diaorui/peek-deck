@@ -16,7 +16,7 @@
       "num_comments": 2,
       "published_at": "2026-12-13T19:00:00.000Z",
       "github_repo": "https://github.com/DeepCybo-PhysAI/360-JEPA",
-      "github_stars": 867,
+      "github_stars": 1021,
       "project_page": "https://deepcybo-physai.github.io/360-JEPA/"
     },
     {
@@ -54,27 +54,8 @@
       "num_comments": 5,
       "published_at": "2026-10-08T20:00:00.000Z",
       "github_repo": "https://github.com/google-research/harness2",
-      "github_stars": 29959,
+      "github_stars": 30294,
       "project_page": "https://harness2.github.io/"
-    },
-    {
-      "id": "2612.27220",
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "authors": "Or Tal, Yossi Adi",
-      "organization_name": "meta-llama",
-      "organization_fullname": "Meta Llama",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/646cf8084eefb026fb8fd8bc/oCTqufkdTkjyGodsx1vo1.png",
-      "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of separating a given mixture to 12 instrument group tracks (stems). Expanding the task from 4 to 12 demands greater sensitivity to instrument-specific cues due to finer distinctions in the target distribution, e.g., sparsity, spectral (or timbral) entanglement, etc. DeFormer addresses these challenges by combining an architecture that extends cross-source interaction during separation with a training recipe adapted to sparse and skewed supervision. On our held-out set, DeFormer reaches 6.59 dB mean cSDR over 12 targets, 1.06 dB ahead of the closest of four baselines we retrain at the same target count. DeFormer also demonstrates a notable gap in subjective performance on both general audio quality and adjacent source bleeding, measured in a conducted human study involving domain-expert annotators with professional music production backgrounds.",
-      "ai_summary": "DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supervision.",
-      "hf_url": "https://huggingface.co/papers/2612.27220",
-      "arxiv_url": "https://arxiv.org/abs/2612.27220",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27220.png",
-      "upvotes": 16,
-      "num_comments": 2,
-      "published_at": "2026-12-15T19:00:00.000Z",
-      "github_repo": "https://github.com/facebookresearch/DeFormer",
-      "github_stars": 222,
-      "project_page": "https://facebookresearch.github.io/DeFormer"
     },
     {
       "id": "2612.15631",
@@ -111,8 +92,27 @@
       "num_comments": 5,
       "published_at": "2025-08-02T09:15:59.000Z",
       "github_repo": "https://github.com/shiyu-coder/Kronos",
-      "github_stars": 50150,
+      "github_stars": 50241,
       "project_page": null
+    },
+    {
+      "id": "2612.27220",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "authors": "Or Tal, Yossi Adi",
+      "organization_name": "meta-llama",
+      "organization_fullname": "Meta Llama",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/646cf8084eefb026fb8fd8bc/oCTqufkdTkjyGodsx1vo1.png",
+      "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of separating a given mixture to 12 instrument group tracks (stems). Expanding the task from 4 to 12 demands greater sensitivity to instrument-specific cues due to finer distinctions in the target distribution, e.g., sparsity, spectral (or timbral) entanglement, etc. DeFormer addresses these challenges by combining an architecture that extends cross-source interaction during separation with a training recipe adapted to sparse and skewed supervision. On our held-out set, DeFormer reaches 6.59 dB mean cSDR over 12 targets, 1.06 dB ahead of the closest of four baselines we retrain at the same target count. DeFormer also demonstrates a notable gap in subjective performance on both general audio quality and adjacent source bleeding, measured in a conducted human study involving domain-expert annotators with professional music production backgrounds.",
+      "ai_summary": "DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supervision.",
+      "hf_url": "https://huggingface.co/papers/2612.27220",
+      "arxiv_url": "https://arxiv.org/abs/2612.27220",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27220.png",
+      "upvotes": 17,
+      "num_comments": 2,
+      "published_at": "2026-12-15T19:00:00.000Z",
+      "github_repo": "https://github.com/facebookresearch/DeFormer",
+      "github_stars": 231,
+      "project_page": "https://facebookresearch.github.io/DeFormer"
     },
     {
       "id": "2607.26056",
@@ -130,7 +130,7 @@
       "num_comments": 3,
       "published_at": "2026-07-27T20:00:00.000Z",
       "github_repo": "https://github.com/zju3dv/INTACT-JEPA",
-      "github_stars": 1356,
+      "github_stars": 1382,
       "project_page": "https://zju3dv.github.io/INTACT-JEPA/"
     },
     {
@@ -168,7 +168,7 @@
       "num_comments": 0,
       "published_at": "2026-08-14T20:00:00.000Z",
       "github_repo": "https://github.com/farbodtavakkoli/OTel",
-      "github_stars": 1736,
+      "github_stars": 1814,
       "project_page": "https://huggingface.co/farbodtavakkoli"
     },
     {
@@ -193,5 +193,5 @@
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-19T12:58:10.192583+00:00"
+  "fetched_at": "2026-12-19T17:30:57.320248+00:00"
 }

@@ -10,9 +10,19 @@
       "source_url": "https://thehackernews.com",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xVDhFQnpTY0hoNUhQU1dRelNlRzBURW5mZ3FQeXFBOHpaeWZad3NxT1RFY0lSVTQtY0RTZjBtRFpSN2tHV2l4VjVyRmlUWExZTU5kRU42bGxaVm41eVZON002RlVPZVVVc0pvLWh1WmNWYnd3WEs5VFpyTjgwUQ?oc=5",
       "pub_date": 1797517440.0,
-      "article_url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1700-nu-rw-lo-l85-e365/crypto.jpg",
-      "description": "An AI-generated algorithm claims subexponential time against elliptic curve cryptography but remains impractical for 256-bit keys."
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Ethereum Foundation researchers found a 'much more devastating' attack on elliptic curve cryptography, Justin Drake says",
+      "source": "The Block",
+      "source_url": "https://www.theblock.co",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOXzBvcGJSZzlnMG1GRUZLQm1lUmZvanNWNl9tQlFLVFdmeWNUT0szU2EwMWV1SUpMQWp5anhuRXgtYkdTSTJwQ1ZRNl9jUUFWLVVLLU1RQUZDTzkwblRLQXhMamJRc2VFbHBKdTZEQ3ZxdzEzSEZBb0RDSG9sQ2pNaV85U3RUUWZULTZ6QVZfT1JjT0tnSTZfR0F3N2xoT0Y1VFZjaFM4bDIyeVN0QkFaWHE4VmNPZFgzWXVOcDRiN1BIbllMSG5YZ2ZhUWFkTXpyV21nVEE5NUJwSDZxSXBMLXMwdDNuY0h1ZEp2Ni1LV0o4SDNoUlV4VVJrYzhQbUNzeU9SYzJR?oc=5",
+      "pub_date": 1797514260.0,
+      "article_url": null,
+      "image": null,
+      "description": null
     },
     {
       "headline": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
@@ -25,24 +35,14 @@
       "description": "Justin Drake said Binance was moving into \u201cbunker mode\u201d and urged Tornado Cash users to withdraw within days."
     },
     {
-      "headline": "Ethereum Foundation researchers found a 'much more devastating' attack on elliptic curve cryptography, Justin Drake says",
-      "source": "The Block",
-      "source_url": "https://www.theblock.co",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOXzBvcGJSZzlnMG1GRUZLQm1lUmZvanNWNl9tQlFLVFdmeWNUT0szU2EwMWV1SUpMQWp5anhuRXgtYkdTSTJwQ1ZRNl9jUUFWLVVLLU1RQUZDTzkwblRLQXhMamJRc2VFbHBKdTZEQ3ZxdzEzSEZBb0RDSG9sQ2pNaV85U3RUUWZULTZ6QVZfT1JjT0tnSTZfR0F3N2xoT0Y1VFZjaFM4bDIyeVN0QkFaWHE4VmNPZFgzWXVOcDRiN1BIbllMSG5YZ2ZhUWFkTXpyV21nVEE5NUJwSDZxSXBMLXMwdDNuY0h1ZEp2Ni1LV0o4SDNoUlV4VVJrYzhQbUNzeU9SYzJR?oc=5",
-      "pub_date": 1797514260.0,
-      "article_url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-908436480-scaled.jpg",
-      "description": "While urging listeners not to panic, Drake advised large institutions holding client funds with exposed public keys to move those assets \"relatively soon.\""
-    },
-    {
-      "headline": "Ethereum Hits 2-Week High As ETF Inflows Return, S&P Ranks ETH Lowest-Risk Score",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPalMtRXpvWl9zelpybVQ3UU51LXRMdHVTN29aUkhLeEVqOHljN2dra0lFcjR4OVMwbENiT2cxRFJDZXZLWV9UNFNWOVJYbW1maUxDT2hhZW0yUkoyZmhBODMxV0hwalVLNDZialc3ZHM3OS1IYkd6VHZIRm9zYkt6Rm94N2ZrRGpOU2NYU093cTNTbk1J?oc=5",
-      "pub_date": 1797674385.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/ethereum-hits-2-week-high-095945093.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/b50cc56f41a0500701b1a6d2d5b550598492694fea1f586d77772674b197c6b7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fcd523c88b02468db0da9f63a57d0cd35.jpg",
-      "description": "The rebound follows an S&P Global Ratings report that scored Ethereum the lowest risk of four blockchains used for crypto lending."
+      "headline": "Coinbase\u2019s Base forms 33-member group to ready wallets for quantum threats",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR0dWakJQVnVuSU1RSHRsSTAwVUJQMHN4TDh1bjZhWkpKZ3h4Nmw2SnJ4TWxsejVPMGRmdnNKUk9HSFhGNzhtNUdwN3FZUEJGSGNmNnl3dDdPTU1JUTBuZ2JXQkZHWWdPTnFpTS1yclVqRjRxdGlabV94VFFmRV9nYTR1c0lLeG03cFp4OE9RcUdKeUtHMC1wTkR6eENhaF9zeEd3MDhFNkhGMlowUWQ4VXFOU0RVNjdST2VTWTdlaw?oc=5",
+      "pub_date": 1797530400.0,
+      "article_url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
+      "image": null,
+      "description": null
     },
     {
       "headline": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
@@ -50,9 +50,19 @@
       "source_url": "https://www.theblock.co",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPck5xbjRaVm90NmsyUktLWk05blpjcGZIRllNWS1tMmZLMmd5eXo2ejJNRWY3WlI2VGNwMjEwalgxWWY2Qml5bk5IWHVldDQ4MWtSS2lvTnJxQUpHYnJ6TFRhOGVrZHBqX3RnR2MyQVpnVUFGRTk0OVhGS1YzYU9wODZBdkNmU0xhOGc2cHAzTHRXZDZaZlItbWtTLVo4MnFWVGhQaEltUWdWTy1JdFhhZF9WV3BUMjd5MXpUSU5XRHZiYjBQMms4YWttZw?oc=5",
       "pub_date": 1797524880.0,
-      "article_url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2182159386-scaled.jpg",
-      "description": "S&P Global highlighted Ethereum's operational resilience while flagging Base's centralized dependencies and uptime risks."
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdlNJbEpSMnRHUVJ0by0tWFRJc2R2M2hPbjkzRVJEWlk5OWhUdUVUQkpwRXBBUEN3TnBDSk1Wd1JxVHpHWTJtYWVmSS1CcUJDdjlQVHZ1VmpxdFJQeEN2Qi1LTjZZeFlsaHVweGhxYVFjTjUtUG4wWE94SjBXU2FyaHhyVlFtTXFsUjRrc2hqNWJuekstQk81NTlLUFVWd0k?oc=5",
+      "pub_date": 1797534391.0,
+      "article_url": null,
+      "image": null,
+      "description": null
     },
     {
       "headline": "Cryptocurrencies Price Prediction: Ethereum, Bitcoin & XRP \u2013 American Wrap 18 December",
@@ -60,17 +70,7 @@
       "source_url": "https://www.fxstreet.com",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNnFsajFTbU5YYkpXUlZIeWpNVWx5THZqbjVQS2hQSGtwZ0x2ck14N2VuYjhBam95dkxtU0NSekVVR2p6OTFHbFZPdFRSYzZ2TUdqUjhsX2ltNzRKWkNENFlxcmRhZTFUMEFpdVlDMERQZ0djS3F4MnhCbDg1NHo2bHNzc1VKejhGaVZxVVFERmJrNTF5YW5tWGZXckVsQWM3LWtBSWI1OGpGM3hCVW9yNVQ4aGN4QnBXTjUyTnpBQUF2UWFkSzU4NmYya0kyZTU3TGc2Nmc4MA?oc=5",
       "pub_date": 1797612049.0,
-      "article_url": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-xrp-american-wrap-18-december-202612181640",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Coinbase\u2019s Base forms 33-member group to ready wallets for quantum threats",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR0dWakJQVnVuSU1RSHRsSTAwVUJQMHN4TDh1bjZhWkpKZ3h4Nmw2SnJ4TWxsejVPMGRmdnNKUk9HSFhGNzhtNUdwN3FZUEJGSGNmNnl3dDdPTU1JUTBuZ2JXQkZHWWdPTnFpTS1yclVqRjRxdGlabV94VFFmRV9nYTR1c0lLeG03cFp4OE9RcUdKeUtHMC1wTkR6eENhaF9zeEd3MDhFNkhGMlowUWQ4VXFOU0RVNjdST2VTWTdlaw?oc=5",
-      "pub_date": 1797530400.0,
-      "article_url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
+      "article_url": null,
       "image": null,
       "description": null
     },
@@ -85,26 +85,26 @@
       "description": null
     },
     {
-      "headline": "Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears",
-      "source": "Bloomberg",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZGhzUllfR2UxLW5SWU81TzY2UUM0bHI4YWItUWNUX2dJdnNMelpEbzZlaEpBUTd5Z0FVUDc1QkRhNkdLajBieXFmcnktRXFCN3RjTThTbHZzRWlZZ2xGNXI5eDlQOUptLVZ5bDdtSHNHV3ZTTVlkUFBQb1ZyUkpiRE1ZdWtsT1hMMVZnX3JtYkxNX0ZYYXVkMnNkVm1MN3IzOHpndDg1Zl9TYU4xNURTVDNLWW8?oc=5",
-      "pub_date": 1797534391.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-17/languishing-ether-finds-rare-edge-over-bitcoin-on-quantum-fears",
+      "headline": "Ethereum core devs schedule EIP-7851 and EIP-8151 for Hegot\u00e1",
+      "source": "Crypto Briefing",
+      "source_url": "https://cryptobriefing.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13X3lBaThvYTRZQ3JKc3FDdTgyYUp2dTB1OGE5VnZsdFBUTEZqbXZPM21TRTJHeTA1QVk0RExOemoxMlFPRWN0eVNqME9pbkl5VHFUQUs1REJfY1R3aHFRWHZDalVsYXk0aXdXUDhR?oc=5",
+      "pub_date": 1797699935.0,
+      "article_url": null,
       "image": null,
       "description": null
     },
     {
-      "headline": "Circle backs ML-DSA-65 for Ethereum's post-quantum upgrade as developers favor leanSPHINCS",
-      "source": "Crypto Briefing",
-      "source_url": "https://cryptobriefing.com",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52SHZtV1oxckZnQm81N3JpUlpnZjJjRVVkLW1kQmFqVldqWmZfUXJOcEd4LXFjRlYyOVNEQ2d5RkRzR0xieXJiTDlMVE9LSS0wTkY3b2xkUG9GRDNpLWx1dkVYbjBxVTAyOXQtSm96UGkxa3Fo?oc=5",
-      "pub_date": 1797593969.0,
-      "article_url": "https://cryptobriefing.com/circle-ml-dsa-65-ethereum-post-quantum/",
-      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/18063923/library-circle-backs-ml-dsa-65-for-ethereum-s-post-quantum-upgra.jpg",
-      "description": "Circle is pushing ML-DSA-65 for Ethereum's post-quantum upgrade, while core developers currently favor leanSPHINCS ahead of Hegot\u00e1."
+      "headline": "Ethereum Soars 9% While XRP Climbs 5%. Could Renewed ETF Demand Help Ethereum Keep Outperforming XRP?",
+      "source": "24/7 Wall St.",
+      "source_url": "https://247wallst.com",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZEtzdEFSMVdmZ0trVHZIR1dtMWF0Y1hnWnA5TENycXZQbUF6ZDBPVU51VVRuOFZ1WFZqdzhlSEhTRjVKdmRDSVRUSExFNVlVS3dqbXNpYndiNU1SM1FWNnJRNEJSZTVKZXhfdmUtTU5Ob0NDdmkyc0hsQm5uTDBReEJOYWVtTG9kamMtUWswSXpYNlBDYk02ZENLV2ZsMndTbnlDNG94dWt6dTROemZiUE9Ua3JPdHhHMm5jOG5HbWtJeU9MaWR1bDdERVNVMVRCUjkxb2pmQlpxSVZIUnNlSXFtekJWWjNvd3gxSw?oc=5",
+      "pub_date": 1797693540.0,
+      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/12/19/ethereum-soars-9-while-xrp-climbs-5-could-renewed-etf-demand-help-ethereum-keep-outperforming-xrp/",
+      "image": "https://247wallst.com/wp-content/uploads/2026/01/shutterstock-1977165767-huge-licensed-scaled.jpg",
+      "description": "Ethereum ETFs took in $92 million in two days while XRP funds were flat. Here is whether that gap can keep ETH ahead of XRP."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-19T12:58:21.930507+00:00"
+  "fetched_at": "2026-12-19T17:31:06.179576+00:00"
 }
