@@ -3,24 +3,24 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-19T06:53:44.148568+00:00'
+updated: '2026-12-19T12:58:31.426540+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
-- videos
-- news
 - cryptocurrency
+- videos
 - social
+- news
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Dec 19, 2026 06:53 UTC):** Ethereum price is $1,564.06. Price change: +9.4% (24h), +6.5% (7d), -3.5% (30d), -43.6% (90d), -47.5% (1y). Market cap is $191.35B (rank #2). All-time high is $4,946.05 (-68.4% from current price). Top headline: "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical" (The Hacker News).
+**Summary (as of Dec 19, 2026 12:58 UTC):** Ethereum price is $1,573.70. Price change: +9.5% (24h), +6.3% (7d), -3.7% (30d), -43.7% (90d), -47.6% (1y). Market cap is $191.06B (rank #2). All-time high is $4,946.05 (-68.4% from current price). Top headline: "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical" (The Hacker News).
 
-**Last Updated:** December 19, 2026 at 06:53 UTC  
+**Last Updated:** December 19, 2026 at 12:58 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -38,23 +38,23 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Price
 
-### $1,564.06
+### $1,573.70
 
 ---
 
 ## Ethereum Chart
 
-**24h:** +9.4%  
-**7d:** +6.5%  
-**30d:** -3.5%  
-**90d:** -43.6%  
-**1y:** -47.5%  
+**24h:** +9.5%  
+**7d:** +6.3%  
+**30d:** -3.7%  
+**90d:** -43.7%  
+**1y:** -47.6%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $191.35B
+**Market Cap:** $191.06B
 Rank #2
 
 **Circulating Supply:** 122,317,330 ETH
@@ -64,7 +64,7 @@ No max supply
 -68.4%
 
 **All-Time Low:** $0.43
-+361213.1%
++360656.5%
 
 ---
 
@@ -178,6 +178,14 @@ The Block • 1d ago
 
 ---
 
+**[Ethereum Hits 2-Week High As ETF Inflows Return, S&P Ranks ETH Lowest-Risk Score](https://finance.yahoo.com/markets/crypto/articles/ethereum-hits-2-week-high-095945093.html)**
+
+The rebound follows an S&P Global Ratings report that scored Ethereum the lowest risk of four blockchains used for crypto lending.
+
+Yahoo Finance • 2h ago
+
+---
+
 **[Ethereum earns top score in S&P Global blockchain risk report, Base ranks last](https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943)**
 
 S&P Global highlighted Ethereum's operational resilience while flagging Base's centralized dependencies and uptime risks.
@@ -186,11 +194,9 @@ The Block • 1d ago
 
 ---
 
-**[Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears](https://finance.yahoo.com/markets/crypto/articles/languishing-ether-finds-rare-edge-190631234.html)**
+**[Cryptocurrencies Price Prediction: Ethereum, Bitcoin & XRP – American Wrap 18 December](https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-xrp-american-wrap-18-december-202612181640)**
 
-Bitcoin’s resistance to change has long been one of its selling points. In the face of the most recent security scares, though, it’s the second-largest cryptocurrency that looks more resilient.
-
-Yahoo Finance • 1d ago
+FXStreet • 20h ago
 
 ---
 
@@ -202,29 +208,21 @@ CoinDesk • 1d ago
 
 **[Ethereum Just Overtook USDT Again, But There’s a Bigger Story Hiding in ETF Flows](https://www.benzinga.com/etfs/specialty-etfs/26/12/64298886/ethereum-just-overtook-usdt-again-but-theres-a-bigger-story-hiding-in-etf-flows)**
 
-Benzinga • 14h ago
+Benzinga • 20h ago
 
 ---
 
-**[Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP pause after mild rebound as risks persist](https://www.fxstreet.com/cryptocurrencies/news/top-3-price-prediction-bitcoin-ethereum-ripple-btc-eth-and-xrp-pause-after-mild-rebound-as-risks-persist-202612180408)**
+**[Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears](https://www.bloomberg.com/news/articles/2026-12-17/languishing-ether-finds-rare-edge-over-bitcoin-on-quantum-fears)**
 
-FXStreet • 1d ago
-
----
-
-**[How Much Cardano, Solana or Ethereum Would Generate $500 a Month in Staking Rewards?](https://247wallst.com/investing/cryptocurrency/2026/12/18/how-much-cardano-solana-or-ethereum-would-generate-500-a-month-in-staking-rewards/)**
-
-How much Cardano, Solana or Ethereum it would take to generate $500 a month in staking rewards at current rates, and the risks.
-
-24/7 Wall St. • 6h ago
+Bloomberg • 1d ago
 
 ---
 
-**[Current price of Ethereum for December 18, 2026](https://fortune.com/article/price-of-ethereum-12-18-2026/)**
+**[Circle backs ML-DSA-65 for Ethereum's post-quantum upgrade as developers favor leanSPHINCS](https://cryptobriefing.com/circle-ml-dsa-65-ethereum-post-quantum/)**
 
-Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
+Circle is pushing ML-DSA-65 for Ethereum's post-quantum upgrade, while core developers currently favor leanSPHINCS ahead of Hegotá.
 
-Fortune • 18h ago
+Crypto Briefing • 1d ago
 
 ---
 
@@ -238,7 +236,7 @@ Why does Wall Street need Ethereum? Major financial institutions are turning to 
 
 📺 Discover Crypto
 
-👁️ 3K • 👍 66 • 💬 5 • ⏱️ 8:41 • 6h ago
+👁️ 6K • 👍 103 • 💬 5 • ⏱️ 8:41 • 12h ago
 
 ---
 
@@ -248,7 +246,7 @@ Bitbase - where my Ethereum trade is open https://marzell.org/bb-v140 CoinGPT - 
 
 📺 Marzell Crypto
 
-👁️ 626 • 👍 14 • 💬 2 • ⏱️ 3:36 • 9h ago
+👁️ 1K • 👍 17 • 💬 3 • ⏱️ 3:36 • 15h ago
 
 ---
 
@@ -258,7 +256,7 @@ Ethereum is recovering and outperforming Bitcoin, helped by the rally in the sto
 
 📺 More Crypto Online
 
-👁️ 5K • 👍 141 • 💬 25 • ⏱️ 8:39 • 11h ago
+👁️ 7K • 👍 163 • 💬 26 • ⏱️ 8:39 • 17h ago
 
 ---
 
@@ -268,17 +266,17 @@ BITCOIN SIGNAL CONFIRMED: EXACT PREDICTION REVEALED!!! - Bitcoin News Today, Eth
 
 📺 Crypto World
 
-👁️ 2K • 👍 172 • 💬 42 • ⏱️ 21:21 • 2h ago
+👁️ 13K • 👍 360 • 💬 35 • ⏱️ 21:21 • 8h ago
 
 ---
 
-**[Ethereum Underdogging, BTC Selling Eases,  Anthropic Still Ripping, and Micron Crushes Earnings](https://www.youtube.com/watch?v=W2KD1jwr02Y)**
+**[🔴 LIVE Bitcoin (BTC) &amp; Ethereum (ETH) Price Action Trading | Small Account Challenge](https://www.youtube.com/watch?v=TimkP6EXE10)**
 
-ETH, BTC, SOL, HYPE, MU, ANT, and more today AMERICANS LONG AND SHORT CRYPTO ON KALSHI - $25 FREE and ...
+AxT VIP CRYPTO TRADES COMMUNITY Community join karne ka complete process yahan check karein: ...
 
-📺 Lark Davis
+📺 AbhishekXTrades
 
-👁️ 11K • 👍 343 • 💬 28 • ⏱️ 45:57 • 18h ago
+👁️ 5K • 👍 221 • 1h ago
 
 ---
 
@@ -288,17 +286,7 @@ Coin Bureau Telegram https://t.me/+oDVuC3lXllwwMzBh Get The Hottest Crypto Deals
 
 📺 Coin Bureau
 
-👁️ 65K • 👍 886 • 💬 62 • ⏱️ 25:11 • 1d ago
-
----
-
-**[ETH VS BTC](https://www.youtube.com/watch?v=uyIqfECjFfI)**
-
-The outlook on Bitcoin and the crypto market at the moment. Today, we will discuss the current charts of Bitcoin and the altcoin ...
-
-📺 Jordan Camirand
-
-👁️ 7K • 👍 227 • 💬 97 • ⏱️ 18:15 • 1d ago
+👁️ 69K • 👍 922 • 💬 63 • ⏱️ 25:11 • 1d ago
 
 ---
 
@@ -308,17 +296,27 @@ ETHEREUM 3.0 IS COMING! The entire crypto market narrative could be about to cha
 
 📺 Big Time Trades
 
-👁️ 4K • 👍 87 • 💬 5 • ⏱️ 20:02 • 1d ago
+👁️ 5K • 👍 90 • 💬 5 • ⏱️ 20:02 • 1d ago
 
 ---
 
-**[Bitcoin And Ethereum Will Start The Next Bull Run A $500,000 BTC Is Coming The World Bank Is Angry](https://www.youtube.com/watch?v=bkQ9LS-jsaE)**
+**[Christmas Rally for Crypto led by Ethereum?!](https://www.youtube.com/watch?v=q12nK7bh28U)**
 
-I mean... who could have guessed it right? Its almost like the richest people on the planet have been telling us for the last 2 years ...
+Bitcoin had the wick. Ethereum had the follow-through. ETH tagged its TBO Fast Line while BTC still has ground to make up.
 
-📺 The Modern Investor
+📺 Aaron Dishner aka Moonin Papa
 
-👁️ 8K • 👍 612 • 💬 53 • ⏱️ 31:23 • 20h ago
+👁️ 4K • 👍 184 • 💬 15 • ⏱️ 18:15 • 19h ago
+
+---
+
+**[Ethereum Underdogging, BTC Selling Eases,  Anthropic Still Ripping, and Micron Crushes Earnings](https://www.youtube.com/watch?v=W2KD1jwr02Y)**
+
+ETH, BTC, SOL, HYPE, MU, ANT, and more today AMERICANS LONG AND SHORT CRYPTO ON KALSHI - $25 FREE and ...
+
+📺 Lark Davis
+
+👁️ 12K • 👍 347 • 💬 31 • ⏱️ 45:57 • 1d ago
 
 ---
 
@@ -326,7 +324,7 @@ I mean... who could have guessed it right? Its almost like the richest people on
 
 📺 Brian Jung
 
-👁️ 2K • 👍 38 • 💬 3 • ⏱️ 0:56 • 8h ago
+👁️ 2K • 👍 50 • 💬 3 • ⏱️ 0:56 • 14h ago
 
 ---
 
