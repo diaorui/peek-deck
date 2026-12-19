@@ -3,24 +3,24 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-19T12:58:31.415689+00:00'
+updated: '2026-12-19T17:31:14.091637+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
 data_types:
 - repositories
-- videos
-- social
 - news
+- social
+- videos
 ---
 
 # Artificial Intelligence Dashboard
 
 AI news, discussions, and developments
 
-**Summary (as of Dec 19, 2026 12:58 UTC):** Top headline: "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown" (The Guardian).
+**Summary (as of Dec 19, 2026 17:31 UTC):** Top headline: "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties" (The New York Times).
 
-**Last Updated:** December 19, 2026 at 12:58 UTC  
+**Last Updated:** December 19, 2026 at 17:31 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -123,23 +123,23 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 ## Google News: "ai"
 
-**[Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown](https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown)**
+**[F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties](https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5)**
 
-Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate
-
-The Guardian • 17h ago
+The New York Times • 14h ago
 
 ---
 
-**[Second Google engineer resigns publicly amid AI concerns](https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1)**
+**[FAA officials advocate for AI to take over some air traffic control duties: Report](https://thehill.com/policy/transportation/6292601-faa-ai-controllers-report/)**
 
-AP News • 5h ago
+The Hill • 3h ago
 
 ---
 
-**[Leading Google AI researcher resigns, warns tech industry risks an ‘AI Chernobyl’](https://www.timesofisrael.com/leading-google-ai-researcher-resigns-warns-tech-industry-risks-an-ai-chernobyl/)**
+**[FAA Leaders Push for AI to Handle Some Air Traffic: Report](https://www.newser.com/story/401964/faa-leaders-push-for-ai-to-handle-some-air-traffic-report.html)**
 
-The Times of Israel • 3h ago
+Letter to Congress comes as agency leaders reportedly push for AI to handle high-altitude flights
+
+Newser • 1h ago
 
 ---
 
@@ -147,51 +147,51 @@ The Times of Israel • 3h ago
 
 Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.
 
-Anthropic • 11h ago
+Anthropic • 15h ago
 
 ---
 
-**[Gemini Helium: fast AI for high-volume workloads](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)**
+**[Anthropic cofounder says ‘get some sleep over Christmas’ because 2027 will be 10 times as hard](https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/)**
 
-Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.
+If AI-fueled productivity demands and layoffs left you winded this year, buckle up. Anthropic cofounder Jack Clark says it’s about to get 10X worse.
 
-blog.google • 20h ago
-
----
-
-**[Google launches Gemini Helium AI model that can cut coding costs](https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html)**
-
-Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.
-
-CNBC • 20h ago
+Fortune • 2d ago
 
 ---
 
-**[Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen](https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/)**
+**[Former employees say OpenAI and Anthropic prioritized winning over safety](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety)**
 
-Gemini Helium outclasses Hydrogen while using fewer tokens.
+In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.
 
-Ars Technica • 20h ago
-
----
-
-**[The ‘Dune’ Universe Hates AI Weapons. We All Should](https://www.wired.com/story/dune-ai-weapons-warfare/)**
-
-Frank Herbert’s “Dune” novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.
-
-WIRED • 1h ago
+NPR • 7h ago
 
 ---
 
-**[Export Controls Aren’t Keeping AI Chips From China](https://www.theatlantic.com/international/2026/12/nvidia-huang-selling-chips/689862/)**
+**[Cybersecurity pros can't keep up with AI-powered attacks: "Like bringing a knife to a gunfight"](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHc5VUtCT0NqUHQ3REl6NlJOa3Jlc00wRTZ3ZWVfUWtKV3M4R05hNm9vNmE3NlU5VFZoVnNrRlYyUGxBWHJpaWZVaWhGb3Q2ckFYQ2NzeTc4M1ZKbmJoMzVVTUtiM2YyWTJ2bnU5T0J4elFHaF9PeFg1X3pyaDJQbS1tRUw2UQ?oc=5)**
 
-The Atlantic • 58m ago
+CBS News • 22h ago
 
 ---
 
-**[Developer Uses AI to Build a 3D ‘Mario 64’-Style Game for the NES](https://gizmodo.com/developer-uses-ai-to-build-a-3d-mario-64-style-game-for-the-nes-2000854343)**
+**[‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’](https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out)**
 
-Gizmodo • 28m ago
+Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say
+
+The Guardian • 22m ago
+
+---
+
+**[Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking](https://finance.yahoo.com/technology/ai/articles/microsoft-accelerates-effort-ward-off-170000579.html)**
+
+Microsoft Corp. is accelerating efforts to harden its systems in an attempt to ward off AI-assisted hacking that could one day crack conventional encryption.
+
+Yahoo Finance • 1d ago
+
+---
+
+**[The Case Against Banning AI Chips to China](https://www.theatlantic.com/international/2026/12/nvidia-huang-selling-chips/689862/)**
+
+The Atlantic • 5h ago
 
 ---
 
@@ -199,31 +199,11 @@ Gizmodo • 28m ago
 
 ## HackerNews: "ai"
 
-**[AI undermines decades of research on effective problem solving](https://news.ycombinator.com/item?id=50921804)**
-
-Problem-solving research from biology, art, & industrial design contradicts our current AI trajectory
-
-⬆️ 629 • 💬 272 • 2d ago • [fast.ai](https://www.fast.ai/posts/2026-12-09-problem-finding/)
-
----
-
-**[Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://news.ycombinator.com/item?id=50921426)**
-
-⬆️ 625 • 💬 264 • 2d ago • [reuters.com](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)
-
----
-
 **[Expanding our safeguards on AI research](https://news.ycombinator.com/item?id=50960304)**
 
 Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.
 
-⬆️ 578 • 💬 600 • 11h ago • [anthropic.com](https://www.anthropic.com/news/expanding-safeguards-ai-research)
-
----
-
-**[Allstate has been attacked almost continuously by AI tools](https://news.ycombinator.com/item?id=50921788)**
-
-⬆️ 556 • 💬 408 • 2d ago • [Allstate](https://www.allstate.com/serviceupdate)
+⬆️ 640 • 💬 678 • 15h ago • [anthropic.com](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 
 ---
 
@@ -231,7 +211,7 @@ Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will blo
 
 Don’t use somebody else’s score to choose a model.
 
-⬆️ 531 • 💬 188 • 1d ago • [Hamel’s Blog](https://hamel.dev/blog/posts/benchmarks/)
+⬆️ 537 • 💬 189 • 1d ago • [Hamel’s Blog](https://hamel.dev/blog/posts/benchmarks/)
 
 ---
 
@@ -243,29 +223,51 @@ A playground for life's big questions, with history's wisest minds. Ask anything
 
 ---
 
-**[$799-a-month water heater uses two RTX 4090s to heat your shower and run AI](https://news.ycombinator.com/item?id=50921838)**
-
-Superheat, the company behind the H1C water heater that mines Bitcoin, has unveiled a prototype of its latest creation, the Superheat I2C, which comes with the tagline...
-
-⬆️ 222 • 💬 232 • 2d ago • [TechSpot](https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html)
-
----
-
 **[Ask HN: What is the point of LICENCE in the AI age?](https://news.ycombinator.com/item?id=50954030)**
 
-⬆️ 180 • 💬 253 • 19h ago
+⬆️ 186 • 💬 264 • 1d ago
 
 ---
 
 **[If AI takes all the jobs, what will people do all day?](https://news.ycombinator.com/item?id=50935626)**
 
-⬆️ 172 • 💬 499 • 1d ago • [economist.com](https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day)
+⬆️ 178 • 💬 510 • 2d ago • [economist.com](https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day)
 
 ---
 
-**[Ask HN: Why is there such glee for AI subsuming humanity?](https://news.ycombinator.com/item?id=50922488)**
+**[I resigned from Google today. I ran the AI interpretability team for 3 years](https://news.ycombinator.com/item?id=50956920)**
 
-⬆️ 170 • 💬 280 • 2d ago
+⬆️ 155 • 💬 239 • 21h ago • [twitter.com](https://twitter.com/NeelNanda5/status/2134011578966216936)
+
+---
+
+**[AI companies said the quiet part out loud](https://news.ycombinator.com/item?id=50943084)**
+
+Why AI leaders keep promising an AI supergod, and what their talk of merging into one company reveals about their business model.
+
+⬆️ 142 • 💬 218 • 1d ago • [coryalthoff.com](https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud)
+
+---
+
+**[Major US retailers pull AI chatbot toys after troubling consumer tests](https://news.ycombinator.com/item?id=50955160)**
+
+⬆️ 119 • 💬 63 • 23h ago • [apnews.com](https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc)
+
+---
+
+**[When the U.S. Military Implemented AI, Civilian Deaths Rose](https://news.ycombinator.com/item?id=50949205)**
+
+There is no evidence, as advocates claim, that the introduction of Project Maven’s AI targeting reduced harm or made targeting more accurate.
+
+⬆️ 73 • 💬 42 • 1d ago • [The Intercept](https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/)
+
+---
+
+**[You have to be disagreeable to use AI well](https://news.ycombinator.com/item?id=50925606)**
+
+Like the palantir from The Lord of the Rings, using AI requires strength of will. If you master it, it can be a powerful tool, but if you’re not careful it will…
+
+⬆️ 58 • 💬 15 • 2d ago • [seangoedecke.com](https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/)
 
 ---
 
@@ -273,103 +275,103 @@ Superheat, the company behind the H1C water heater that mines Bitcoin, has unvei
 
 ## YouTube Videos: "ai"
 
-**[AI Can Now Reconstruct What You See and Hear 👀](https://www.youtube.com/watch?v=9tJmVh7RtAI)**
+**[I Was Dead Wrong About the AI Bubble (The Numbers Changed)](https://www.youtube.com/watch?v=t3NUcA0cYxU)**
 
-Researchers at Meta have developed an AI system capable of reconstructing aspects of what humans see and hear by decoding ...
+Ketone IQ: Visit https://ketone.com/IMPACT for 30% OFF your subscription order PLUS receive a free gift with your second ...
 
-📺 Hallucination Hippies
+📺 Tom Bilyeu
 
-👁️ 41K • 👍 1K • 💬 298 • ⏱️ 2:10 • 1d ago
-
----
-
-**[This New AI Speedpaint Update Is Scary…](https://www.youtube.com/watch?v=hOhxGTw9D4Y)**
-
-Disclaimer: Please do NOT send hate to anyone mentioned in my videos. Everything that is said is alleged and there are always 2 ...
-
-📺 kat 'n chat
-
-👁️ 130K • 👍 3K • 💬 511 • ⏱️ 22:18 • 1d ago
+👁️ 16K • 👍 477 • 💬 127 • ⏱️ 47:08 • 3h ago
 
 ---
 
-**[Big New Announcement with Dario Amodei (EXCLUSIVE)](https://www.youtube.com/watch?v=GZ5yON9Bhpk)**
+**[Sam Altman Just Teased Actual GPT-7 (And It’s Not a Chatbot)](https://www.youtube.com/watch?v=IzQ5xl1rJ0A)**
 
-The HUGE* Conversation with Anthropic CEO Dario Amodei Subscribe for more conversations with the biggest leaders in science ...
+Get The AI Career Survival Guide: https://technomics.gumroad.com/l/ai-survival-guide Sam Altman just admitted humanity is ...
 
-📺 Cleo Abram
+📺 Technomics
 
-👁️ 964K • 👍 17K • 💬 2K • ⏱️ 59:57 • 1d ago
-
----
-
-**[Tiiny AI Pocket Lab: Jeb Mein 120B Offline AI? #Ravate](https://www.youtube.com/watch?v=oloX1hj77e8)**
-
-Bina Wi-Fi aur bina cloud upload ke 120 Billion parameter AI ab power bank jitne box mein! Janiye Tiiny AI Pocket Lab ka asli ...
-
-📺 Ravate
-
-👁️ 121K • 👍 3K • 💬 42 • ⏱️ 2:05 • 2d ago
+👁️ 193K • 👍 2K • 💬 379 • ⏱️ 20:01 • 23h ago
 
 ---
 
-**[How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton](https://www.youtube.com/watch?v=wG8EX33ue9g)**
+**[Spies, hacks and existential threats: A year of AI chaos | BBC News](https://www.youtube.com/watch?v=xFG7gZWL8tA)**
 
-Geoffrey Hinton helped create the technology that could change humanity forever. But now the Nobel Prize-winning scientist, ...
+2026 was the year AI changed everything. But was it also the year we began to lose control? From extraordinary medical ...
 
-📺 Channel 4 News
+📺 BBC News
 
-👁️ 134K • 👍 1K • 💬 274 • ⏱️ 38:20 • 1d ago
-
----
-
-**[Are AI Chatbots Gr00ming Your Kids??](https://www.youtube.com/watch?v=KzXfU4C1eoQ)**
-
-Are parents really giving their kids unmonitored access to AI chatbots like this? How much do you think this will impact the next ...
-
-📺 Isabel Brown
-
-👁️ 442K • 👍 26K • 💬 2K • ⏱️ 2:12 • 2d ago
+👁️ 59K • 👍 433 • 💬 120 • ⏱️ 24:56 • 5h ago
 
 ---
 
-**[AI Consciousness Expert: The Terrifying Problem We Can&#39;t Solve - And an Uncertain Future](https://www.youtube.com/watch?v=6J0Lea1RgyM)**
+**[BREAKING: TOP GOOGLE SCIENTIST QUITS, WARNS OF AN “AI CHERNOBYL” – w/ Jeremie Harris](https://www.youtube.com/watch?v=v_XvVWNG1Eo)**
 
-Dr. Robert Lawrence Kuhn is a renowned public intellectual, author, neuroscientist, and creator and host of Closer to Truth, the ...
+Join this channel to get access to perks: https://www.youtube.com/channel/UCTWBp-39z6tvz4-LQB-Z_QA/join ...
 
-📺 The Roman Forum with Roman Yampolskiy
+📺 Mario Nawfal
 
-👁️ 97K • 👍 1K • 💬 263 • ⏱️ 1:49:54 • 2d ago
-
----
-
-**[Bill Gates: You Have NO Idea What&#39;s Coming In The Next 2 Years](https://www.youtube.com/watch?v=RCOzNaFtbYQ)**
-
-The latest AI warnings, leaks and insider fights, in one free email every weekday: https://meerkatexplains.com/subscribe Credits: ...
-
-📺 Library Of Wealth
-
-👁️ 273K • 👍 2K • 💬 447 • ⏱️ 24:47 • 2d ago
+👁️ 88K • 👍 2K • 💬 473 • ⏱️ 48:32 • 18h ago
 
 ---
 
-**[Google’s New Gemini AI Agent Changes Everything!](https://www.youtube.com/watch?v=ME8-oITIt4w)**
+**[How this year’s acceleration changes AI timelines](https://www.youtube.com/watch?v=S-wANWKwqa0)**
 
-Google just introduced a new Gemini Agent that doesn't wait for you to ask questions. It can proactively identify unpaid invoices, ...
+What would have to change for us to get superhuman AI before 2030? Possibly nothing. Today's trends would just need to ...
 
-📺 BitBiasedAI
+📺 80,000 Hours
 
-👁️ 17K • 👍 197 • 💬 6 • ⏱️ 15:05 • 2d ago
+👁️ 62K • 👍 866 • 💬 221 • ⏱️ 15:30 • 2d ago
 
 ---
 
-**[Allstate cites AI cyber attacks in outages | FOX 5 News](https://www.youtube.com/watch?v=DKe2rsE6QlE)**
+**[No one sees how bad this is about to get](https://www.youtube.com/watch?v=IH68Qi0nZb8)**
 
-Allstate says continuous artificial intelligence-driven cyberattacks that began Nov. 18 prompted rolling system outages affecting ...
+Why we're spending 2027 digging into AI OpenAI just released an off-the-shelf model that can do in a few seconds what it used to ...
 
-📺 FOX 5 Atlanta
+📺 Max Fisher
 
-👁️ 42K • 👍 164 • 💬 101 • ⏱️ 6:08 • 2d ago
+👁️ 1.9M • 👍 43K • 💬 4K • ⏱️ 8:10 • 1d ago
+
+---
+
+**[AI&#39;s 2027 Black Sky Event is Horrifying](https://www.youtube.com/watch?v=6cltrWKStxA)**
+
+A Black Sky Event is a catastrophic, prolonged power outage capable of crippling electrical grids, communications, banking ...
+
+📺 21ST CENTURY DYSTOPIAN
+
+👁️ 87K • 👍 1K • 💬 644 • ⏱️ 22:21 • 1d ago
+
+---
+
+**[REPORT: AI WORKERS BUYING GUNS AND STOCKPILING FOOD, FEARS OF 2027 ‘BLACK SKY’ EVENT w/ Jason Hanson](https://www.youtube.com/watch?v=AQ5sqypJnTU)**
+
+Join this channel to get access to perks: https://www.youtube.com/channel/UCTWBp-39z6tvz4-LQB-Z_åçQA/join ...
+
+📺 Mario Nawfal
+
+👁️ 99K • 👍 2K • 💬 641 • ⏱️ 22:08 • 2d ago
+
+---
+
+**[Alibaba Just Broke the 30-Second AI Video Limit](https://www.youtube.com/watch?v=qeRXB5VVRXQ)**
+
+SPONSOR: Topview* — HappyWan and Seedance 2.5 in one place. 60 days unlimited HappyWan on Ultra Annual. *TOPVIEW ...
+
+📺 Julia McCoy
+
+👁️ 8K • 👍 170 • 💬 18 • ⏱️ 7:42 • 1d ago
+
+---
+
+**[AI reconstructs shredded Epstein files](https://www.youtube.com/watch?v=XQXvlohnpPk)**
+
+A young Stanford University student shares how he used the latest ChatGPT model, Astra 6.3, to piece together shredded ...
+
+📺 CBS Mornings
+
+👁️ 1.0M • 👍 8K • 💬 1K • ⏱️ 5:03 • 1d ago
 
 ---
 
@@ -383,7 +385,7 @@ Allstate says continuous artificial intelligence-driven cyberattacks that began 
 
 `image-text-to-text` `763.2B`
 
-⬇️ 110,420 • ❤️ 3,944 • 4d ago
+⬇️ 110,420 • ❤️ 3,993 • 5d ago
 
 ---
 
@@ -393,7 +395,7 @@ Allstate says continuous artificial intelligence-driven cyberattacks that began 
 
 `image-text-to-text`
 
-⬇️ 15,516 • ❤️ 1,599 • 19h ago
+⬇️ 15,516 • ❤️ 1,659 • 1d ago
 
 ---
 
@@ -403,27 +405,7 @@ Allstate says continuous artificial intelligence-driven cyberattacks that began 
 
 `image-text-to-text` `56.8B`
 
-⬇️ 423,983 • ❤️ 10,653 • 11d ago
-
----
-
-**[ACE-Music-V1-Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash)**
-
-*ACE Music*
-
-`text-to-audio`
-
-⬇️ 10,868 • ❤️ 1,173 • 7d ago
-
----
-
-**[Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)**
-
-*Unsloth*
-
-`image-text-to-text` `56.4B`
-
-⬇️ 37,639,329 • ❤️ 4,360 • 10d ago
+⬇️ 423,983 • ❤️ 10,667 • 11d ago
 
 ---
 
@@ -433,17 +415,17 @@ Allstate says continuous artificial intelligence-driven cyberattacks that began 
 
 `image-text-to-text` `29.8B`
 
-⬇️ 4,645 • ❤️ 545 • 15h ago
+⬇️ 4,645 • ❤️ 646 • 20h ago
 
 ---
 
-**[Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)**
+**[ACE-Music-V1-Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash)**
 
-*Atomic Chat*
+*ACE Music*
 
-`image-text-to-text` `26.8M`
+`text-to-audio`
 
-⬇️ 15,230,957 • ❤️ 4,314 • 2d ago
+⬇️ 10,868 • ❤️ 1,188 • 7d ago
 
 ---
 
@@ -453,7 +435,27 @@ Allstate says continuous artificial intelligence-driven cyberattacks that began 
 
 `image-text-to-text`
 
-⬇️ 4,434 • ❤️ 593 • 19h ago
+⬇️ 4,434 • ❤️ 604 • 1d ago
+
+---
+
+**[Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)**
+
+*Unsloth*
+
+`image-text-to-text` `56.4B`
+
+⬇️ 37,639,329 • ❤️ 4,354 • 10d ago
+
+---
+
+**[Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)**
+
+*Atomic Chat*
+
+`image-text-to-text` `26.8M`
+
+⬇️ 15,230,957 • ❤️ 4,312 • 2d ago
 
 ---
 
@@ -463,17 +465,17 @@ Allstate says continuous artificial intelligence-driven cyberattacks that began 
 
 `image-text-to-text` `20.5B`
 
-⬇️ 6,040,017 • ❤️ 2,498 • 3d ago
+⬇️ 6,040,017 • ❤️ 2,480 • 3d ago
 
 ---
 
-**[loyal-6gb](https://huggingface.co/LoyalAI/loyal-6gb)**
+**[FLiTo](https://huggingface.co/apple/FLiTo)**
 
-*Loyal.ai*
+*Apple*
 
-`text-generation` `26.9B`
+`image-to-3d`
 
-⬇️ 219,511 • ❤️ 521 • 22h ago
+⬇️ 0 • ❤️ 499 • 2d ago
 
 ---
 
@@ -489,7 +491,7 @@ Allstate says continuous artificial intelligence-driven cyberattacks that began 
 
 A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.
 
-▲ 275 • 💬 2 • ⭐ 867 • 5d ago
+▲ 275 • 💬 2 • ⭐ 1,021 • 5d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.22573) • [💻 code](https://github.com/DeepCybo-PhysAI/360-JEPA) • [🔗 project](https://deepcybo-physai.github.io/360-JEPA/)
 
@@ -517,23 +519,9 @@ A general-purpose agent harness that gives models a shell, memory, and a meter w
 
 Harness² improves agent execution harnesses through recursive task-level refinement and continual harness-level learning, boosting performance across benchmarks without ground-truth verifiers.
 
-▲ 83 • 💬 5 • ⭐ 29,959 • 2mo ago
+▲ 83 • 💬 5 • ⭐ 30,294 • 2mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2610.14224) • [💻 code](https://github.com/google-research/harness2) • [🔗 project](https://harness2.github.io/)
-
----
-
-**[DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://huggingface.co/papers/2612.27220)**
-
-*Or Tal, Yossi Adi*
-
-🏢 Meta Llama
-
-DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supervision.
-
-▲ 16 • 💬 2 • ⭐ 222 • 3d ago
-
-[🎓 arXiv](https://arxiv.org/abs/2612.27220) • [💻 code](https://github.com/facebookresearch/DeFormer) • [🔗 project](https://facebookresearch.github.io/DeFormer)
 
 ---
 
@@ -557,9 +545,23 @@ Language conveys meaning through characters, images and videos capture appearanc
 
 Kronos, a specialized pre-training framework for financial K-line data, outperforms existing models in forecasting and synthetic data generation through a unique tokenizer and autoregressive pre-training on a large dataset.
 
-▲ 66 • 💬 5 • ⭐ 50,150 • 16mo ago
+▲ 66 • 💬 5 • ⭐ 50,241 • 16mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2508.02739) • [💻 code](https://github.com/shiyu-coder/Kronos)
+
+---
+
+**[DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://huggingface.co/papers/2612.27220)**
+
+*Or Tal, Yossi Adi*
+
+🏢 Meta Llama
+
+DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supervision.
+
+▲ 17 • 💬 2 • ⭐ 231 • 3d ago
+
+[🎓 arXiv](https://arxiv.org/abs/2612.27220) • [💻 code](https://github.com/facebookresearch/DeFormer) • [🔗 project](https://facebookresearch.github.io/DeFormer)
 
 ---
 
@@ -571,7 +573,7 @@ Kronos, a specialized pre-training framework for financial K-line data, outperfo
 
 INTACT is an end-to-end JEPA that learns intent-to-action mappings from unlabeled trajectories, enabling fast, search-free policies via distributional action laws with strong transfer and reduced sampling.
 
-▲ 17 • 💬 3 • ⭐ 1,356 • 4mo ago
+▲ 17 • 💬 3 • ⭐ 1,382 • 4mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2607.26056) • [💻 code](https://github.com/zju3dv/INTACT-JEPA) • [🔗 project](https://zju3dv.github.io/INTACT-JEPA/)
 
@@ -599,7 +601,7 @@ A new parametric human head model called GNM integrates high-resolution 3D scans
 
 Open Telco provides open datasets and trained models for telecom AI tasks, improving retrieval, reranking, and language model performance.
 
-▲ 1 • 💬 0 • ⭐ 1,736 • 4mo ago
+▲ 1 • 💬 0 • ⭐ 1,814 • 4mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2608.15436) • [💻 code](https://github.com/farbodtavakkoli/OTel) • [🔗 project](https://huggingface.co/farbodtavakkoli)
 
@@ -629,7 +631,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 32.8k • 🔱 2.5k • 4d ago
+⭐ 33.0k • 🔱 2.5k • 5d ago
 
 ---
 
@@ -639,7 +641,7 @@ Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS runni
 
 `Assembly` `assembly` `avx2` `bare-metal` `gpu` `llm`
 
-⭐ 8.9k • 🔱 1.3k • 2h ago
+⭐ 9.0k • 🔱 1.4k • 1h ago
 
 ---
 
@@ -649,7 +651,7 @@ Your own uncensored AI on your computer or phone. One command checks your device
 
 `Python` `abliterated` `cli` `gguf` `llm` `local-ai`
 
-⭐ 8.1k • 🔱 866 • 16h ago
+⭐ 8.1k • 🔱 877 • 21h ago
 
 ---
 
@@ -659,7 +661,7 @@ The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 
 
 `TypeScript` `agent-skills` `ai-agents` `ai-game-generator` `claude-code` `codex`
 
-⭐ 7.2k • 🔱 1.1k • 27m ago
+⭐ 7.3k • 🔱 1.1k • 31m ago
 
 ---
 
@@ -679,7 +681,7 @@ Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, K
 
 `HTML` `agent-skills` `claude-code` `claude-skills` `code-animation` `codex`
 
-⭐ 3.8k • 🔱 572 • 1d ago
+⭐ 3.9k • 🔱 588 • 1d ago
 
 ---
 
@@ -689,7 +691,7 @@ There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen A
 
 `TypeScript` `ai` `app` `crdt` `docx` `editor`
 
-⭐ 3.6k • 🔱 263 • 6d ago
+⭐ 3.7k • 🔱 268 • 6d ago
 
 ---
 
@@ -699,7 +701,7 @@ KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo 
 
 `TypeScript` `3d` `ai-companion` `android` `bongo-cat` `bongocat`
 
-⭐ 3.5k • 🔱 446 • 4h ago
+⭐ 3.5k • 🔱 447 • 1h ago
 
 ---
 
@@ -719,7 +721,7 @@ Curated factory of every free AI API : 89 verified providers, 458 free models & 
 
 `Python` `awesome-list` `free-llm-api`
 
-⭐ 3.2k • 🔱 389 • 8d ago
+⭐ 3.2k • 🔱 390 • 8d ago
 
 ---
 

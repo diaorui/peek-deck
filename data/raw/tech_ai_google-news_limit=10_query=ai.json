@@ -5,34 +5,34 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "Leading Google AI researcher resigns, warning of \u2018AI Chernobyl\u2019 and calling for slowdown",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5",
-      "pub_date": 1797622620.0,
-      "article_url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-      "image": "https://i.guim.co.uk/img/media/fdf5bbe4cc6fe819c0f9b399a501a2411cc3c174/238_0_3781_3024/master/3781.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f0d8378a19b1f61e3d5c450d04da3bfd",
-      "description": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate"
-    },
-    {
-      "headline": "Second Google engineer resigns publicly amid AI concerns",
-      "source": "AP News",
-      "source_url": "https://apnews.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
-      "pub_date": 1797663720.0,
-      "article_url": "https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1",
+      "headline": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5",
+      "pub_date": 1797650461.0,
+      "article_url": null,
       "image": null,
       "description": null
     },
     {
-      "headline": "Leading Google AI researcher resigns, warns tech industry risks an \u2018AI Chernobyl\u2019",
-      "source": "The Times of Israel",
-      "source_url": "https://www.timesofisrael.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORTFPVFFyeTNBWEt1YzRiNEtUQU85ekhGWkVVLTNGNUdkc2N5NUNfcV9BQ19DeV8yeV95bGhQZDZKdDMyQldiVWhxcjZOWlphLVFNY1RLRjM3RE51SkVjdzJCLVlYdWpzVE8xZ1pWaTBnRllDeTczOWhYZUtXRDE3eTdlS29sZ0xDRmdDZFJIYTNuOVJDOTcteV9Jc0FwdFphaUNyYjZ3TmNydXotYlHSAbMBQVVfeXFMTlNsZnVWX3l1OU1ZbEpvZy02T3VrSEFKVDZkd2NOT1VtOEl6UDZ4RGxPdG9WQlp6SFBUVVJDdWVqcm9YWVZaQm9iWXRlZ0pCRGhLWWs3SE1CX25RWkhKaEd3TTZTTzVVWWZFRjdRN2NnZE44aUp1S3B6UFJTYTZ3UVVZVG83c1psUy1kRHJab3dxQ0ZYaWRLbTRQR283aUFuQ3oxdlgxSmsxRHZJSFJsODlsaG8?oc=5",
-      "pub_date": 1797671476.0,
-      "article_url": "https://www.timesofisrael.com/leading-google-ai-researcher-resigns-warns-tech-industry-risks-an-ai-chernobyl/",
+      "headline": "FAA officials advocate for AI to take over some air traffic control duties: Report",
+      "source": "The Hill",
+      "source_url": "https://thehill.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUnRnWkxfdHVWbGNQcF9BMVY1dEtIYVk0MkNyOWRfTG5XMjhiWDdjWGgwNXdZbHBtT2F4TWlQX3FzTVVpWGJ2ekFmcTBEZ0YteGFmcUo1SDlUaFN5d0VZZVdTWmhJS0NqNjlDVEIwbVZSckNYTnRybUxEQmloN1JMYkFR0gGHAUFVX3lxTE9vdWo4OWZDOXRVNU9acTVQeHVMUUw2ZnUtc3cyYlNibXp6amhTQ3p3MjdNeWwwTmZIOV9qamxhNFdkajRrV1REWmVvUm9YaXhxeVBuYm91MHlsYmZDSFdTWnp4aFFmNXJqeEhHVnhjdzRBYnhEM1lYQVVzU2Z6a2xZXzJDTHRDNA?oc=5",
+      "pub_date": 1797690120.0,
+      "article_url": "https://thehill.com/policy/transportation/6292601-faa-ai-controllers-report/",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "FAA Leaders Push for AI to Handle Some Air Traffic: Report",
+      "source": "Newser",
+      "source_url": "https://www.newser.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOUJxM2FkWHU1VG51d3hTSmd5eVpHNkhrZGNnVC1OeUxFbFlWa2stRXZiNHNVOTBWZ0FvNlJQT08zdzFYNXJwWDBsQVdWSEtDUEN4NkJyYjhJcUlVUFhZRGF6N1J6QV9lZ3djUWFvYnFiYkRVcTNORVhvNW1rVHJyNDNndlR5OXNFN0ZxVGNHVHFfVmZ2cEVyM1J1N3V4SG8?oc=5",
+      "pub_date": 1797696000.0,
+      "article_url": "https://www.newser.com/story/401964/faa-leaders-push-for-ai-to-handle-some-air-traffic-report.html",
+      "image": "https://cdn.newser.com/image/1731512-12-20261219103003.jpeg",
+      "description": "Letter to Congress comes as agency leaders reportedly push for AI to handle high-altitude flights"
     },
     {
       "headline": "Expanding our safeguards on AI research",
@@ -45,47 +45,57 @@
       "description": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
     },
     {
-      "headline": "Gemini Helium: fast AI for high-volume workloads",
-      "source": "blog.google",
-      "source_url": "https://blog.google",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX1VDRmsxUzNPbjFuaXBtM0ZtV3NDZzlFSm00dzN4ZGF5MzIyUXNITjhJU1hnRHgxTC0wUXhKalB2TEd6d3FTZTh5TWxYQ0F4VkpTT3V1WThjWm9CVmtBWjg1Y20zZXVjZmxaYl9pU2hQVXE1SmN5UHlwWnkxS0diUHpjbEtxblRIbDVQU2M0OE5GdmFmcE1IRVYzWWM1MVk?oc=5",
-      "pub_date": 1797611720.0,
-      "article_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
-      "description": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks."
+      "headline": "Anthropic cofounder says \u2018get some sleep over Christmas\u2019 because 2027 will be 10 times as hard",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUxvRkJlWldLNDI3aGVDYUxQNmQ3c1JIS2RTb0ZQbVdSNDBveGxuOHI2V2dIbUw4UDJtNkJaZHNSekVpeVRybVNRQUdzU2lydkJ4ajMwRy1Ub1ZHN2pKMUpqUk44TXQ2aUtsVXVGVDFNN1BIbTk2Ql93YnYzTVBtODU1QjdnWC1kaUNyV3RjTE9jYkpqVDZPelRJdGFORjJkQ0U2VDQ3VGFUT1JjSDVWX2VMSUhYc21Cay02d1BYeEh4am5kUk9lZ3owc25KcWFPWUxhZkhtNW96RzVHVko5UmsyRGFSb2dIM2VzM0VGd0c?oc=5",
+      "pub_date": 1797494520.0,
+      "article_url": "https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2300241752-e1797439574313.jpg?resize=1200,600",
+      "description": "If AI-fueled productivity demands and layoffs left you winded this year, buckle up. Anthropic cofounder Jack Clark says it\u2019s about to get 10X worse."
     },
     {
-      "headline": "Google launches Gemini Helium AI model that can cut coding costs",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
-      "pub_date": 1797609601.0,
-      "article_url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
-      "description": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said."
+      "headline": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "source": "NPR",
+      "source_url": "https://www.npr.org",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
+      "pub_date": 1797674400.0,
+      "article_url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png",
+      "description": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face."
     },
     {
-      "headline": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "source": "Ars Technica",
-      "source_url": "https://arstechnica.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcGYtbFBVQmtETDZ4MjBZNGJFQjhBUXRwNE5fbGtidnRJRlVYSDFxYXI2d0l3OWhNeEVYYm5PT2MxSzlhUTBtdnVIX1BDVjlHZzdKYW5VZl9EWkt1bzBqWG1aVlRGSmJkOGl0SkZMV0tVNlNXNUJhZ1dKRlNXejBNYXo1NEtXd29RTDA1eU9ZWlFiVHBOUUJTSDRfaU83dVlZZDBDcUFxLTZFdjBDajEwOEJsUWZ0MjZS?oc=5",
-      "pub_date": 1797611625.0,
-      "article_url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
-      "description": "Gemini Helium outclasses Hydrogen while using fewer tokens."
+      "headline": "Cybersecurity pros can't keep up with AI-powered attacks: \"Like bringing a knife to a gunfight\"",
+      "source": "CBS News",
+      "source_url": "https://www.cbsnews.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHc5VUtCT0NqUHQ3REl6NlJOa3Jlc00wRTZ3ZWVfUWtKV3M4R05hNm9vNmE3NlU5VFZoVnNrRlYyUGxBWHJpaWZVaWhGb3Q2ckFYQ2NzeTc4M1ZKbmJoMzVVTUtiM2YyWTJ2bnU5T0J4elFHaF9PeFg1X3pyaDJQbS1tRUw2UQ?oc=5",
+      "pub_date": 1797619020.0,
+      "article_url": null,
+      "image": null,
+      "description": null
     },
     {
-      "headline": "The \u2018Dune\u2019 Universe Hates AI Weapons. We All Should",
-      "source": "WIRED",
-      "source_url": "https://www.wired.com",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3VjlQOS11RWoyOXJxMC1aQlkxd1FaelBHdVM4Wlk3N0xobWxyU1kyYU40QjZMX1dObnUyRS1DZDhJeEtPcHBUM05JbkFnbWlNRVlIdjFhMjI5bkVXaXhfSG1n?oc=5",
-      "pub_date": 1797678000.0,
-      "article_url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-      "image": "https://media.wired.com/photos/6b185250bd095ab69d2dd6bb/191:100/w_1280,c_limit/What-Dune-Teaches-Us-About-AI-Warfare-Culture.jpg",
-      "description": "Frank Herbert\u2019s \u201cDune\u201d novels take place in a universe where \u201cthinking machines\u201d are banned. Maybe 21st-century humans should pay attention."
+      "headline": "\u2018Everyone is a target now\u2019: AI-enabled hacks leave cybersecurity firms \u2018maxed out\u2019",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcV80T3Y5NXZfTWczZF9vZXFjYzRUc29JLWZtZEZsUEZoS2hMUHVoR3c5alg5WnNaWDE3eE05d2Jfd2p0MGo0WkdfVDB0SkwtaVdjMXN2akQ0ajFxaXNnUG9CNWxieG1wcF9XYU1Scml5ZWlQSXMteGM3ek9CM1dCUnJDVktpRzlHdXlSSkFpeWNHblV0blYtcHBjZmhDUQ?oc=5",
+      "pub_date": 1797700140.0,
+      "article_url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+      "image": "https://i.guim.co.uk/img/media/e2bbadd1263b2d2bf9efd1c4f2a7d26ce7095709/0_0_6017_4814/master/6017.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=feee4cf80dc8a90669318c7a1327bcf5",
+      "description": "Organisations face a \u2018very rough year\u2019 due to emergence of AI systems that can direct attacks, industry experts say"
     },
     {
-      "headline": "Export Controls Aren\u2019t Keeping AI Chips From China",
+      "headline": "Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN2JMOVAyUUREaklYSmZaZVZfWFVRU0NLU2w2Vy13Q2FCWVNrOUdDME0wZ1JqTXBzVUNLMTQtcHVMQ0t3VGJHMG8xdjVsR3JFVG55UHR1SlVmTnZwS0lwWEROWVFXcTJNa2tzVEpJTlNVbTluOFdJZ3dWSEhXb0dESFFZVHFUV3V4UnVwTXZWSkJpYW0zR0lyYU90V3RWbUFuWnFZ?oc=5",
+      "pub_date": 1797613200.0,
+      "article_url": "https://finance.yahoo.com/technology/ai/articles/microsoft-accelerates-effort-ward-off-170000579.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/dfdb94e45ee5b11f3e1565833865dccbaa89dff2767b4ddeae33e484a8dafa9b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_holding_pen_162%2Fea5c25ef7b3d5ac951f9ef643abd0583.jpg",
+      "description": "Microsoft Corp. is accelerating efforts to harden its systems in an attempt to ward off AI-assisted hacking that could one day crack conventional encryption."
+    },
+    {
+      "headline": "The Case Against Banning AI Chips to China",
       "source": "The Atlantic",
       "source_url": "https://www.theatlantic.com",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUk9sZXg4MlVfNGxRX0F2QWE0ZXRZMEt2QVlrd3U1eUh1NHA0X2RxNTg0M0Z6SjQ1MWhrakdlS2JMYV9qdDUzOWVSWl9hMXQ5RmxJaXR3WTAtaV9KeWtFZGh1MmpjdXM3MGxEbHVveFBZbmZGZkpZeUcwbXFnWElhZDRvMHZ5MU1xY1hRRA?oc=5",
@@ -93,18 +103,8 @@
       "article_url": "https://www.theatlantic.com/international/2026/12/nvidia-huang-selling-chips/689862/",
       "image": null,
       "description": null
-    },
-    {
-      "headline": "Developer Uses AI to Build a 3D \u2018Mario 64\u2019-Style Game for the NES",
-      "source": "Gizmodo",
-      "source_url": "https://gizmodo.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNekFXZTlITVR5SDZzU25Ca0VtVktPZUtTYWF5ZWZ2Umo1aUJOZF9BRmtSUVdVSUZFQVdKandtR3JnTl80VDFfME51RnF4T19uU1p5RzVaeE42SE5YdlVZSk52ZHBnajA5Skx6YlplQ3hUWjdlNGVDZVFnZDh2TE5lUjZaUzdVdXFQSXVUVnZRbUVaYlJ3ME1NZzR3?oc=5",
-      "pub_date": 1797683423.0,
-      "article_url": "https://gizmodo.com/developer-uses-ai-to-build-a-3d-mario-64-style-game-for-the-nes-2000854343",
-      "image": null,
-      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-19T12:58:29.376827+00:00"
+  "fetched_at": "2026-12-19T17:31:07.187260+00:00"
 }
