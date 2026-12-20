@@ -5,16 +5,6 @@
   "search_query": "bitcoin",
   "articles": [
     {
-      "headline": "'I'm Scared To Death\u2019\u2014Leak Fuels Bank Collapse Fears After Serious Warning Sparked Bitcoin Price Panic",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVG1MUzlIV0loYmtUbkZzcy05TFB6ckhTejhTQ29ZdzNUVjBjY2p1RGtXejBmTmhZMEFUTTY5REl5dHl3TGZaM0M0TVV6MXdxOER6T2RwVWVoUGtMTTZDWnJCR2x1Q1FVRE1oelVWWXNpUW1OSHl4Z19INXBFS19XOHp1TEJBaHlPWnBjQzRVcjF3NE1mc3RkU3lPRG5La1FXRW0tZVJlUWtlOU5Eb1BUenVOc2tQazJkVGNIcFRyOVR5b2JOeUVSbllZMW1MZWEtUXRFWUtuSQ?oc=5",
-      "pub_date": 1797770714.0,
-      "article_url": "https://www.forbes.com/sites/digital-assets/2026/12/20/bank-collapse-fears-suddenly-surge-after-serious-warning-sparked-bitcoin-price-panic/",
-      "image": null,
-      "description": null
-    },
-    {
       "headline": "Bitcoin likely to remain subdued next year after a painful 2026",
       "source": "Reuters",
       "source_url": "https://www.reuters.com",
@@ -25,54 +15,54 @@
       "description": null
     },
     {
-      "headline": "Jake Paul Reveals Why He Dumped All His Bitcoin at $82,000 Before the Crypto Crash: \u2018Rumors Are More True Than the Truth\u2019",
+      "headline": "'I'm Scared To Death\u2019\u2014Leak Fuels Bank Collapse Fears After Serious Warning Sparked Bitcoin Price Panic",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVG1MUzlIV0loYmtUbkZzcy05TFB6ckhTejhTQ29ZdzNUVjBjY2p1RGtXejBmTmhZMEFUTTY5REl5dHl3TGZaM0M0TVV6MXdxOER6T2RwVWVoUGtMTTZDWnJCR2x1Q1FVRE1oelVWWXNpUW1OSHl4Z19INXBFS19XOHp1TEJBaHlPWnBjQzRVcjF3NE1mc3RkU3lPRG5La1FXRW0tZVJlUWtlOU5Eb1BUenVOc2tQazJkVGNIcFRyOVR5b2JOeUVSbllZMW1MZWEtUXRFWUtuSQ?oc=5",
+      "pub_date": 1797770714.0,
+      "article_url": "https://www.forbes.com/sites/digital-assets/2026/12/20/bank-collapse-fears-suddenly-surge-after-serious-warning-sparked-bitcoin-price-panic/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "How a Ledger Bug Let Attackers Derive Bitcoin Private Keys From Reused Addresses",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWUlKTUdjdVNuY0JDcjhyVjB2U3JqZm1CekN3NlJJcXNmcHFBZFF5OXExWTJKZS1ybklPZWlheEdkbjEyR1dqd0NEelA2dXZBODZ1bnRESkdhLWhIclRYQU9HR09YbmRZRjcyWVdMajdrZVd4M1V4SVhtY0E4ZUlyNmgtalZDb0lFM2hPZWI4TnYzWlZ4ZFcxVA?oc=5",
-      "pub_date": 1797726600.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/jake-paul-reveals-why-dumped-003004406.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/18c329cd391ab366152b7b4223d55c1fc7ff6f4d7ff2ca4cba95204c5668f37a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2Fc0c1603757e9196cb7ea601716a92034.jpg",
-      "description": "Quick Read Jake Paul says he sold all his Bitcoin at roughly $82,000 after rumors about AI-related security threats and potential hacks made him believe a major crash was coming. Bitcoin subsequently fell below $42,000, as fears about artificial intelligence..."
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRUtyeFRKN1YzUnRYVzRlTVVwZWxBdmNIVWsxUEQ5WTkyZmhTd3B6UGMxcFRPMTV0bUN5b283OUR0aWZqYnptdzVvUXhYQm5sZWZtVGdEcno4QjVrRGNMQlZBZ3g1U1NyMzdmNnpJRFk2LWxlbDY1d09pdkxLd2lia0NrUXU?oc=5",
+      "pub_date": 1797789600.0,
+      "article_url": "https://finance.yahoo.com/video/ledger-bug-let-attackers-derive-180000779.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/22ebe616df0af397b396a0c355cd749f44fc0a7f5132583f57cc65b7a8dcb123/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Funchained_510%2Fc1a01bd25e2ac538f0985e5da53f64ec.png",
+      "description": "Security expert Taylor Monahan explains how a Ledger Taproot signing bug leaked nonce data when users reused Bitcoin addresses, letting attackers work backward to their private keys. From Unchained, the no-hype resource for all things crypto."
     },
     {
-      "headline": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
-      "source": "Bloomberg",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWtWWXlhRGNLNUkzWDREbnpoYWtnQVZBX3dod1BoZ01ZNExWbVk3RERRU01nMnUtMmNkV2M2NktTcFBKZWF1cFh4OHczZ3YwdkFyY1BrbnIxNmIzMEl5NWs2dkFwWVZkMkNYVTJPeHRBV0lwV0FCY013a2FxSVdSYS10TTg0SU1QWGRKN1pxeTM3dUJJa2wyUzJqbkpjUFZuZkNpVjJFVk12MVVoV3J3aA?oc=5",
-      "pub_date": 1797692400.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
-      "image": null,
-      "description": null
+      "headline": "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPejNRV0RQdy1BcDZKRERjSHgxdkloR2pmT01QejhqRjJ3RGs1M2pFeGExT1lIeVJSUGFvQTIxZ1pzOFlvdV9xRldvT1ZyUmVXTm1kSDNJWXRJTUpiX0lDQldEZUlIMy1hS3pjYzRMZEphdkI4YTdCZFdFSnRIS3RDVGNSOFFyMjE5V3dKMUFzWVZNUUJnblpyS0lXRDFrWWJOZmZhelhB?oc=5",
+      "pub_date": 1797791160.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitgo-beats-coinbase-keeper-blackrocks-182600707.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/149370928528b21cbd27879296c97c041a5a5fde683a7559ff5997b67282c950/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2F6ce6c98d9abd5ec478c4d51c2ed0eac4.png",
+      "description": "BitGo leads Coinbase, which holds BlackRock's Bitcoin, by 0.8 points among 21 crypto custodians on the BeInCrypto Live Index."
     },
     {
-      "headline": "Will Bitcoin Crash in 2027? What the Data Says.",
+      "headline": "Bitcoin Devs Unveil Hashstone, a Leaner Post-Quantum Soft Fork",
+      "source": "Bitbo",
+      "source_url": "https://bitbo.io",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XcGRDNy1TTkYzZS15R1hjZUVlT3hEcjZGVW1qb0RDQmdzRmRJQUQtV05JU2d2d1BVYzkyalBlWlhNRnJWTnktajhfTTgyMENQODlsZERhaDBZQWsxRlZBeWZXYld3UQ?oc=5",
+      "pub_date": 1797744000.0,
+      "article_url": "https://bitbo.io/news/hashstone-post-quantum-soft-fork/",
+      "image": "https://bitbo.io/news/images/bitcoin-core.jpg",
+      "description": "Bitcoin developers have proposed Hashstone, an opt-in soft fork that adds quantum-resistant signature options while keeping Bitcoin's existing secp256k1 cryptography fully available."
+    },
+    {
+      "headline": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027.",
       "source": "The Motley Fool",
       "source_url": "https://www.fool.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTTN5ckF5MGVsVE5hcWtubVRub3B1VFlzVFZqVkdNZ0VudUZ0LWxoTmF0aHU4ajgyU3RhcC1Hb1ZlaDZnbFd6dnRqaHpTZ1BCOTdYTW1aeUNvdEhFUk9VUkdqcnJlZC1JQ1IzNFdsZWRvRzNVdmF4M0ZQUktLYk9yRXB0ZVpOal9qT25ZX0RCaTJuZw?oc=5",
-      "pub_date": 1797681602.0,
-      "article_url": "https://www.fool.com/investing/2026/12/19/will-bitcoin-crash-in-2027-what-the-data-says/",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F810f5059d0ed5adb450e6deafbb2b856585ed5f1-1301x871.jpg&w=1200&op=resize",
-      "description": "Bitcoin's historical performance and changing demand offer conflicting signals about its prospects for 2027."
-    },
-    {
-      "headline": "Tether's $6 billion loss on gold, bitcoin bets renew USDT reserve concerns",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWWI5VlJXVHFSN01Bb25Pcmw3dF9hd25CQ2Q3WFotQUpIT08xUjBQdWdLZi1MZEc2YjJMREF2b2JGQzZ0RHpvc3lyUDZvMFJkNEdKQ29ILTVGaFN3ejVqa09jVDVmbjlkWTFpVmp6ODhYeUhIYURMZ29uQlZIV0FZNmVLSnp2OGJuV3dVOHVtY2tsZnFCSEtUWVJXd05xbkJ4T21FenlzM2VFVjd0c3o1VWdxYWZieW9mbUxRQ3N0bmdXTHUzUi1qRW1Pd3JFZU9LTWc?oc=5",
-      "pub_date": 1797685200.0,
-      "article_url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Playing The Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
-      "source": "Bitcoin Magazine",
-      "source_url": "https://bitcoinmagazine.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONmpmalN0d0lNS202ZUt4ellqUzhsRVdyY0lzMlJXcUFUb0hDeEpVSWI4aG90T1RJNzgyUkhHWFBxQ2FJdEtfOUllaThqaHRka1JMQUwxcjZqRkFtM2pta0RWR0ptR0w1S2tBRjVzbWx5ZDh6MHdSbFdoRWxjUXhtMDRPeTZaYkFmWENlVGZha2NVYU56bnpBUG02UFJiaDQ?oc=5",
-      "pub_date": 1797696011.0,
-      "article_url": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum-0AGERAchdtE.jpg",
-      "description": "Real estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin will outperform property once the Fed pivots to lower rates."
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPczlHRWRxbDg1ODV2QWJIUHZuNnBPSENsd2NPWkM0SGdGcUVldDhjYkNuVnBoUEhfMERqeDVIREd4b0ttNEdxdHZNVkhaTmhYeFQ3dkRCaGd1RGo2ZVhKOHBoQ3AwU2Y4a1QxMkg2QU9PWHgtU3hIdDltcXJIY2pJc1J4RFVFWF96a2thY09mRU90WTkyaGl3a2ZrSXpicHc3eHc?oc=5",
+      "pub_date": 1797760802.0,
+      "article_url": "https://www.fool.com/investing/2026/12/20/got-usd500-1-cryptocurrency-to-buy-hand-over-fist-in-2027/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc1c1b171578713f3619bde9579b57b1944f4086e-2236x1341.jpg&w=1200&op=resize",
+      "description": "Bitcoin may be down big from its record highs. But just wait until 2027."
     },
     {
       "headline": "\u2018Just in Case I\u2019m Wrong\u2019: Billionaire Mark Cuban Calls Crypto \u2018the Most Disappointing\u2019 Tech but Still Owns Millions as Bitcoin Crashed Below $50,000",
@@ -85,26 +75,36 @@
       "description": null
     },
     {
-      "headline": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-      "source": "Decrypt",
-      "source_url": "https://decrypt.co",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZFd6RDFYN3U3SVJ4SEZiZU5rVVlxVnlGMm8wWUljamE5alRHVTY0WEU5d2dmTHRZbmtXUXJKcFhrT2pvZ1RiTFI2LWFHeDhBVy1yYmR3U0VFYWtxUG9ldEFTZlJWak9EcVpHaGdadllZVldYYmFXY2wwZkZnSWwtQmxUd3E?oc=5",
-      "pub_date": 1797613724.0,
-      "article_url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
-      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/09/bitcoin-whale-decrypt-style-02-gID_7.jpg",
-      "description": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders."
+      "headline": "Tether's $6 billion loss on gold, bitcoin bets renew USDT reserve concerns",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWWI5VlJXVHFSN01Bb25Pcmw3dF9hd25CQ2Q3WFotQUpIT08xUjBQdWdLZi1MZEc2YjJMREF2b2JGQzZ0RHpvc3lyUDZvMFJkNEdKQ29ILTVGaFN3ejVqa09jVDVmbjlkWTFpVmp6ODhYeUhIYURMZ29uQlZIV0FZNmVLSnp2OGJuV3dVOHVtY2tsZnFCSEtUWVJXd05xbkJ4T21FenlzM2VFVjd0c3o1VWdxYWZieW9mbUxRQ3N0bmdXTHUzUi1qRW1Pd3JFZU9LTWc?oc=5",
+      "pub_date": 1797685200.0,
+      "article_url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "Bitcoin (BTC) Eyes Quantum Security Upgrade With Hashstone Proposal",
+      "headline": "Bitcoin Fear, Ethereum\u2019s Rebound and the Altcoin That Standard Chartered Thinks Could Explode: This Week in Crypto",
       "source": "TradingView",
       "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOGlPckRiSlZBZlczRzd0OW1EOEJGU09TZ2ZQU1ZlRWJybmRBcC0yaGY1czFlOS1PUDcxVld6TVNYRnA3RjlkVXFqNjA1TWY4Qll1NF9xcDJ3N0M2U3JVTy1uWWRCbzU0UUpFQmdLNjkxci1OSjhOUWpDbkI1UjZxUUR0eEl4VDJ5ZUZuSDZQcE9xUUxEMHAtNjdzZlI2OE5lSEFmajlVS2JlMGF5ZTZ0MGdxXzNPempRc3QxbWUzNHI?oc=5",
-      "pub_date": 1797759000.0,
-      "article_url": "https://www.tradingview.com/news/u_today:83b73ee04094b:0-bitcoin-btc-eyes-quantum-security-upgrade-with-hashstone-proposal/",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSF8weUY1UzVWZzIwSEJXcVYwUnI3dVlBdG9OaWZZd2RfckhlcXZBY1hyUGZlYzVHLXc5Y2Vnd2xsRzZJMXNIWHRpWGxGSTVQVFVRNlNxVG5fY3R3cUJLSTAwbDNrU2w4SzhuUk56dWJ4U19za0RKTm9kQlhTMWZpY0dTU0hkVVdiX2dDSTJIYkdlQ0pCaFZHRFFSNXpKdWdZdTdwMjM1UWM0RVlJZGtnTUdYVm56X0JESlFkVlJza3N0S3hhYUl2TlNyVkpSa2NhUFNRNlpNN1JiVjZuOUFYZjlZUUZtVWltWTFNUkU3N2lJR0VOSjRDMGF1N3BUTzN5?oc=5",
+      "pub_date": 1797773972.0,
+      "article_url": "https://www.tradingview.com/news/benzinga:5b463984f094b:0-bitcoin-fear-ethereum-s-rebound-and-the-altcoin-that-standard-chartered-thinks-could-explode-this-week-in-crypto/",
       "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "description": "Bitcoin's reliance on legacy elliptic-curve cryptography algorithms like secp256k1 might become a thing of the past, as Bitcoin developers are actively reacting to the growth of quantum threats to ECC in the future, and the Hashstone proposal could be the answer to those threats.Hashstone has three\u2026"
+      "description": "Crypto markets swung between renewed optimism and familiar caution this week, as Bitcoin, Ethereum and several major tokens tried to recover from recent weakness.Meanwhile, analysts highlighted sharply different themes: record Bitcoin short interest, a potentially massive Arbitrum forecast, shiftin\u2026"
+    },
+    {
+      "headline": "Playing The Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
+      "source": "Bitcoin Magazine",
+      "source_url": "https://bitcoinmagazine.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONmpmalN0d0lNS202ZUt4ellqUzhsRVdyY0lzMlJXcUFUb0hDeEpVSWI4aG90T1RJNzgyUkhHWFBxQ2FJdEtfOUllaThqaHRka1JMQUwxcjZqRkFtM2pta0RWR0ptR0w1S2tBRjVzbWx5ZDh6MHdSbFdoRWxjUXhtMDRPeTZaYkFmWENlVGZha2NVYU56bnpBUG02UFJiaDQ?oc=5",
+      "pub_date": 1797696011.0,
+      "article_url": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum-0AGERAchdtE.jpg",
+      "description": "Real estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin will outperform property once the Fed pivots to lower rates."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-20T15:36:23.759353+00:00"
+  "fetched_at": "2026-12-20T19:49:28.410110+00:00"
 }

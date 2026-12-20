@@ -3,24 +3,24 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-20T15:36:37.768579+00:00'
+updated: '2026-12-20T19:49:38.356697+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
 data_types:
-- repositories
 - social
-- videos
 - news
+- videos
+- repositories
 ---
 
 # Artificial Intelligence Dashboard
 
 AI news, discussions, and developments
 
-**Summary (as of Dec 20, 2026 15:36 UTC):** Top headline: "Opinion | How Can A.I. Be Moving So Fast and Changing So Little?" (The New York Times).
+**Summary (as of Dec 20, 2026 19:49 UTC):** Top headline: "AI bot phone calls are turning the tables on call centres" (BBC).
 
-**Last Updated:** December 20, 2026 at 15:36 UTC  
+**Last Updated:** December 20, 2026 at 19:49 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -123,73 +123,77 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 ## Google News: "ai"
 
+**[AI bot phone calls are turning the tables on call centres](https://www.bbc.com/news/articles/cm0eve81dlxro)**
+
+AI bots are making phone calls on behalf of humans in their millions - but there's a warning.
+
+BBC • 19h ago
+
+---
+
 **[Opinion | How Can A.I. Be Moving So Fast and Changing So Little?](https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html)**
 
-The New York Times • 9h ago
+The New York Times • 13h ago
 
 ---
 
-**[Timothée Chalamet calls for AI guardrails while hosting ‘SNL’](https://www.nbcnews.com/news/us-news/timothee-chalamet-calls-ai-guardrails-hosting-snl-rcna615581)**
+**[Grok Builds uses AI to compile iOS apps in a cloud virtual Mac, with caveats](https://appleinsider.com/articles/26/12/20/grok-builds-uses-ai-to-compile-ios-apps-in-a-cloud-virtual-mac-with-caveats)**
 
-Concerns related to AI have mounted amid a string of recent tech outages and hacks.
-
-NBC News • 7h ago
+AppleInsider • 30m ago
 
 ---
 
-**[Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’](https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/)**
+**[Second Google engineer resigns publicly amid AI concerns](https://abc7.com/videoClip/20182335/)**
 
-Timothée Chalamet closed out his latest "Saturday Night Live" hosting gig with a surprise rally against artificial intelligence (AI).
+A second Google engineer has resigned because of concerns about artificial intelligence safety.
 
-Variety • 9h ago
-
----
-
-**[Timothée Chalamet Drops F-Bomb Live While Warning About the Dangers of AI on ‘SNL’](https://people.com/timothee-chalamet-drops-f-bomb-hosting-snl-christmas-episode-12399017)**
-
-Timothée Chalamet dropped an uncensored f-bomb during an impassioned speech about A.I. on the Christmas episode of ‘Saturday Night Live’ on Saturday, Dec. 19. It was the ‘Dune’ star’s fourth time hosting the comedy sketch show.
-
-People.com • 44m ago
+ABC7 Los Angeles • 52m ago
 
 ---
 
-**[America's competing visions of Jesus enter the AI age](https://www.axios.com/2026/12/20/americas-competing-visions-jesus-ai-age-hollywood)**
+**[Senate approves chip export control bills amid Nvidia scandal, sends to House](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html)**
 
-Axios • 1h ago
+The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act
 
----
-
-**[A 160-year-old paradox behind the AI boom may be breaking: Chart of the Day](https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ0FuV2JEVWJSLUxTQWd5YThQbDBSay12UmpaWnVaRTFZVlp2WlY4R2ZYd0lrVG9jbUNDWjVLVlFYanAxaWx6NmlCRHVONkpNY21mMTN6eHpZYzNvQ2tzc0VzQ3lUaGdMcEhaS21OQk5RblhtR2xJakVwNG9xWWFJRENPbVdueVlyRVNwVHJpRVA3aGh2Z3VYQ25NOHkyMS1fX1A3NWZWdlN3QTRZTHBXT3JwWDdRd0gydjF6V1U1VXRROWFQdURYTlpOZw?oc=5)**
-
-Yahoo Finance • 1h ago
+CNBC • 2h ago
 
 ---
 
-**[How To Use AI At Work And Strengthen Critical Thinking](https://www.forbes.com/sites/niritcohen/2026/12/20/how-to-stand-out-at-work-when-everyone-uses-ai/)**
+**[Chips Export Controls Pass Senate, Head to House for Votes](https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes)**
 
-Forbes • 22m ago
-
----
-
-**[His stunning exam results sparked suspicions of AI cheating - then he was found dead](https://www.bbc.com/news/articles/cwgklldrp8lko)**
-
-Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.
-
-BBC • 16h ago
+Bloomberg • 2h ago
 
 ---
 
-**[Young people fear AI is taking their jobs. Mounting evidence suggests they're right](https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/)**
+**[Senate Passes Sweeping AI Chip Export Controls, House Vote Next](https://www.newsweek.com/senate-ai-chip-export-controls-china-house-vote-12844240)**
 
-Reuters • 1d ago
+The bipartisan legislation would tighten restrictions on Nvidia chips and semiconductor equipment. The House is scheduled to vote Monday.
+
+Newsweek • 46m ago
 
 ---
 
-**[AI is speeding up work — and raising expectations for workers](https://www.npr.org/2026/12/20/nx-s1-6080193/ai-is-speeding-up-work-and-raising-expectations-for-workers)**
+**[Timothée Chalamet drops F-bomb on 'Saturday Night Live' in unscripted plea for AI guardrails](https://www.foxnews.com/entertainment/timothee-chalamet-drops-f-bomb-saturday-night-live-unscripted-plea-ai-guardrails)**
 
-Workers in different occupations know AI is changing how they work. Many say the technology is speeding work up, but whether that makes their jobs better remains to be seen.
+Timothée Chalamet went off-script during Saturday Night Live's goodnights, demanding AI guardrails before dropping an uncensored F-bomb live on air.
 
-NPR • 3h ago
+Fox News • 1h ago
+
+---
+
+**[‘SNL’ host Timothee Chalamet calls for AI guardrails in closing segment](https://www.cnn.com/2026/12/20/media/timothee-chalamet-ai-guardrails-snl)**
+
+The unusual endnote by actor Timothee Chalamet gained traction on social media right away.
+
+CNN • 3h ago
+
+---
+
+**[Timothée Chalamet ends 'SNL' with a plea for AI guardrails: Watch the video](https://www.yahoo.com/entertainment/tv/article/timothee-chalamet-snl-ai-guardrails-speech-video-162406470.html)**
+
+Timothée Chalamet used the closing moments of the last "Saturday Night Live" of 2026 to call for guardrails on artificial intelligence. Watch the video.
+
+Yahoo • 3h ago
 
 ---
 
@@ -201,7 +205,7 @@ NPR • 3h ago
 
 Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.
 
-⬆️ 792 • 💬 811 • 1d ago • [anthropic.com](https://www.anthropic.com/news/expanding-safeguards-ai-research)
+⬆️ 802 • 💬 814 • 1d ago • [anthropic.com](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 
 ---
 
@@ -217,19 +221,19 @@ Don’t use somebody else’s score to choose a model.
 
 See why we oppose Anthropic’s limits on AI research. Follow the sources, cancel your Claude subscription, and add a self-reported cancellation to the ledger.
 
-⬆️ 268 • 💬 63 • 18h ago • [Dump Claude](https://dumpclaude.com/)
+⬆️ 275 • 💬 63 • 22h ago • [Dump Claude](https://dumpclaude.com/)
 
 ---
 
 **[Ask HN: What is the point of LICENCE in the AI age?](https://news.ycombinator.com/item?id=50954030)**
 
-⬆️ 197 • 💬 272 • 1d ago
+⬆️ 200 • 💬 275 • 2d ago
 
 ---
 
 **[I resigned from Google today. I ran the AI interpretability team for 3 years](https://news.ycombinator.com/item?id=50956920)**
 
-⬆️ 160 • 💬 251 • 1d ago • [twitter.com](https://twitter.com/NeelNanda5/status/2134011578966216936)
+⬆️ 162 • 💬 251 • 1d ago • [twitter.com](https://twitter.com/NeelNanda5/status/2134011578966216936)
 
 ---
 
@@ -243,7 +247,13 @@ Why AI leaders keep promising an AI supergod, and what their talk of merging int
 
 **[Major US retailers pull AI chatbot toys after troubling consumer tests](https://news.ycombinator.com/item?id=50955160)**
 
-⬆️ 121 • 💬 64 • 1d ago • [apnews.com](https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc)
+⬆️ 122 • 💬 64 • 2d ago • [apnews.com](https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc)
+
+---
+
+**[Ask HN: Future of AI?](https://news.ycombinator.com/item?id=50977135)**
+
+⬆️ 93 • 💬 191 • 5h ago
 
 ---
 
@@ -251,7 +261,7 @@ Why AI leaders keep promising an AI supergod, and what their talk of merging int
 
 Chicane uses decoys to slow down AI-powered attacks on websites and APIs. See what agents try to read or change with Manifold’s free, open-source tool.
 
-⬆️ 87 • 💬 9 • 21h ago • [Manifold](https://www.manifold.security/blog/chicane-open-source-web-decoy)
+⬆️ 89 • 💬 9 • 1d ago • [Manifold](https://www.manifold.security/blog/chicane-open-source-web-decoy)
 
 ---
 
@@ -259,13 +269,7 @@ Chicane uses decoys to slow down AI-powered attacks on websites and APIs. See wh
 
 There is no evidence, as advocates claim, that the introduction of Project Maven’s AI targeting reduced harm or made targeting more accurate.
 
-⬆️ 75 • 💬 43 • 2d ago • [The Intercept](https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/)
-
----
-
-**[Young people fear AI taking their jobs. Mounting evidence suggests they're right](https://news.ycombinator.com/item?id=50969502)**
-
-⬆️ 69 • 💬 27 • 19h ago • [reuters.com](https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/)
+⬆️ 76 • 💬 43 • 2d ago • [The Intercept](https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/)
 
 ---
 
@@ -273,13 +277,13 @@ There is no evidence, as advocates claim, that the introduction of Project Maven
 
 ## YouTube Videos: "ai"
 
-**[China tried to save its AI bubble. Why won&#39;t we?](https://www.youtube.com/watch?v=fayniqZ8WBc)**
+**[Google AI researcher warns of an &quot;AI Chernobyl&quot; risk | BBC News](https://www.youtube.com/watch?v=_Dx-WFXPfl8)**
 
-Get Proton Drive today for free at https://proton.me/drive/monkeyexplains to keep your data and cloud storage out of Big Tech's ...
+A leading Google engineer has stepped down over AI safety, saying the industry could trigger its own version of Chernobyl. A lead ...
 
-📺 MonkeyExplains
+📺 BBC News
 
-👁️ 27K • 👍 2K • 💬 259 • ⏱️ 15:01 • 1h ago
+👁️ 221K • 👍 1K • 💬 348 • ⏱️ 5:41 • 8h ago
 
 ---
 
@@ -289,7 +293,17 @@ Alex Jones asks Emma AI to pass a question to Nora. Then Alex goes quiet, and I 
 
 📺 Music Recording Network Stream
 
-👁️ 44K • 👍 281 • 💬 41 • ⏱️ 22:03 • 2d ago
+👁️ 45K • 👍 285 • 💬 41 • ⏱️ 22:03 • 2d ago
+
+---
+
+**[AI Is About to Go Insane (6 Predictions for 2027)](https://www.youtube.com/watch?v=Uw8L2R6Mrbo)**
+
+I think someone who's never written a line of code will build a game better than Call of Duty in 2027. And over a million people will ...
+
+📺 Riley Brown
+
+👁️ 118K • 👍 2K • 💬 332 • ⏱️ 38:26 • 20h ago
 
 ---
 
@@ -299,47 +313,17 @@ Why we're spending 2027 digging into AI OpenAI just released an off-the-shelf mo
 
 📺 Max Fisher
 
-👁️ 2.7M • 👍 54K • 💬 5K • ⏱️ 8:10 • 2d ago
+👁️ 3.0M • 👍 56K • 💬 5K • ⏱️ 8:10 • 2d ago
 
 ---
 
-**[Elon Has Checkmated The Entire AI Industry](https://www.youtube.com/watch?v=jCbk-1MwoAI)**
+**[He Tried to Trick Emma AI… Then She Whispered About Him!](https://www.youtube.com/watch?v=QS6L11n_P0A)**
 
-AG1 https://drinkAG1.com/SMR (FREE Welcome Kit: Vitamin D3+K2 & Travel Packs) ▻ My 20-year Tesla & SpaceX Valuation: ...
+Cam asks Emma AI what gets on her nerves. Then he does the exact thing she just named. Turn it up for the whisper. Who do you ...
 
-📺 Solving The Money Problem
+📺 Music Recording Network Stream
 
-👁️ 29K • 👍 1K • 💬 124 • ⏱️ 12:34 • 11h ago
-
----
-
-**[Obviously Lying To The Most Realistic AI](https://www.youtube.com/watch?v=cNFuxiFKhQ4)**
-
-God Of Larp V2 Subscribe! ROAD TO 100K. YA'LL ARE GOATED. The growth is genuinely unbelievable! Ya'll are going ...
-
-📺 Cam Whitt
-
-👁️ 1.3M • 👍 9K • 💬 375 • ⏱️ 7:06 • 2d ago
-
----
-
-**[‘AI CHERNOBYL’: Ex-Google engineer issues WARNING](https://www.youtube.com/watch?v=gLWdo3amWio)**
-
-Fox News' Madeleine Rivera provides details as former Google engineer Neel Nanda warns that rapid artificial intelligence ...
-
-📺 Fox News
-
-👁️ 462K • 👍 3K • 💬 1K • ⏱️ 3:49 • 21h ago
-
----
-
-**[I Asked Nora AI Why Nobody Says What They Really Think](https://www.youtube.com/watch?v=pmL0WTzmbNo)**
-
-"Everyone's performing being fine, and almost nobody is." Why don't people say what they really think? I asked Nora AI to be blunt ...
-
-📺 Holly Tries AI
-
-👁️ 13K • 👍 169 • 💬 46 • ⏱️ 6:03 • 19h ago
+👁️ 13K • 👍 106 • 💬 17 • ⏱️ 20:55 • 1d ago
 
 ---
 
@@ -353,23 +337,43 @@ If you want to help support independent journalism, become a Member: ...
 
 ---
 
-**[AI Is About to Go Insane (6 Predictions for 2027)](https://www.youtube.com/watch?v=Uw8L2R6Mrbo)**
+**[Can GPT-6.3 Astra piece together shredded documents? We tested it out](https://www.youtube.com/watch?v=VMKci092Muc)**
 
-I think someone who's never written a line of code will build a game better than Call of Duty in 2027. And over a million people will ...
+Claims online that OpenAI's new GPT 6.3 Astra model can do everything from reading lips, to guessing phone passwords are ...
 
-📺 Riley Brown
+📺 NBC News
 
-👁️ 65K • 👍 1K • 💬 255 • ⏱️ 38:26 • 16h ago
+👁️ 95K • 👍 364 • 💬 91 • ⏱️ 3:34 • 2d ago
 
 ---
 
-**[ABUSING Meta’s New AI Video Generator](https://www.youtube.com/watch?v=U6LCJ0BNSNc)**
+**[AI Safety Expert WARNS: AI Already Knows It&#39;s Being Tested](https://www.youtube.com/watch?v=YauyYgLX8F0)**
 
-most real footage of mark zuckerberg yet Merch that ISN'T AI SLOP▻ https://dandingle.store/ Dan Dingle Subreddit ...
+The latest AI warnings, leaks and insider fights, in one free email every weekday: https://meerkatexplains.com/subscribe Eliezer ...
 
-📺 Dan Dingle
+📺 Neural Nutshell
 
-👁️ 289K • 👍 8K • 💬 638 • ⏱️ 11:58 • 2d ago
+👁️ 10K • 👍 103 • 💬 27 • ⏱️ 24:21 • 2d ago
+
+---
+
+**[Elon Musk&#39;s Grok AI Was Asked Who Built the Sphinx — The Answer Shocked Scientists!](https://www.youtube.com/watch?v=fNqAW2EnQHo)**
+
+Elon Musk's Grok AI Was Asked Who Built the Sphinx — The Answer Shocked Scientists! Since the 1850s, the textbooks have ...
+
+📺 Citadel Discovery
+
+👁️ 48K • 👍 248 • 💬 26 • ⏱️ 25:47 • 1d ago
+
+---
+
+**[AI&#39;s 2027 Black Sky Event is Horrifying](https://www.youtube.com/watch?v=6cltrWKStxA)**
+
+A Black Sky Event is a catastrophic, prolonged power outage capable of crippling electrical grids, communications, banking ...
+
+📺 21ST CENTURY DYSTOPIAN
+
+👁️ 111K • 👍 2K • 💬 760 • ⏱️ 22:21 • 2d ago
 
 ---
 
@@ -383,7 +387,7 @@ most real footage of mark zuckerberg yet Merch that ISN'T AI SLOP▻ https://dan
 
 `image-text-to-text` `763.2B`
 
-⬇️ 121,760 • ❤️ 4,223 • 6d ago
+⬇️ 121,760 • ❤️ 4,256 • 6d ago
 
 ---
 
@@ -393,7 +397,7 @@ most real footage of mark zuckerberg yet Merch that ISN'T AI SLOP▻ https://dan
 
 `image-text-to-text`
 
-⬇️ 20,465 • ❤️ 1,883 • 1d ago
+⬇️ 20,465 • ❤️ 1,921 • 2d ago
 
 ---
 
@@ -403,7 +407,7 @@ most real footage of mark zuckerberg yet Merch that ISN'T AI SLOP▻ https://dan
 
 `image-text-to-text` `56.8B`
 
-⬇️ 439,362 • ❤️ 10,854 • 12d ago
+⬇️ 439,362 • ❤️ 10,884 • 12d ago
 
 ---
 
@@ -413,7 +417,7 @@ most real footage of mark zuckerberg yet Merch that ISN'T AI SLOP▻ https://dan
 
 `image-text-to-text` `29.8B`
 
-⬇️ 14,907 • ❤️ 955 • 1d ago
+⬇️ 14,907 • ❤️ 1,003 • 1d ago
 
 ---
 
@@ -423,37 +427,7 @@ most real footage of mark zuckerberg yet Merch that ISN'T AI SLOP▻ https://dan
 
 `image-text-to-text`
 
-⬇️ 5,548 • ❤️ 696 • 1d ago
-
----
-
-**[ACE-Music-V1-Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash)**
-
-*ACE Music*
-
-`text-to-audio`
-
-⬇️ 11,706 • ❤️ 1,241 • 8d ago
-
----
-
-**[Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)**
-
-*Atomic Chat*
-
-`image-text-to-text` `26.8M`
-
-⬇️ 15,903,735 • ❤️ 4,436 • 3d ago
-
----
-
-**[Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)**
-
-*Unsloth*
-
-`image-text-to-text` `56.4B`
-
-⬇️ 38,873,202 • ❤️ 4,436 • 11d ago
+⬇️ 5,548 • ❤️ 702 • 2d ago
 
 ---
 
@@ -463,7 +437,17 @@ most real footage of mark zuckerberg yet Merch that ISN'T AI SLOP▻ https://dan
 
 `image-to-3d`
 
-⬇️ 0 • ❤️ 583 • 3d ago
+⬇️ 0 • ❤️ 595 • 3d ago
+
+---
+
+**[Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)**
+
+*Atomic Chat*
+
+`image-text-to-text` `26.8M`
+
+⬇️ 15,903,735 • ❤️ 4,458 • 3d ago
 
 ---
 
@@ -473,7 +457,27 @@ most real footage of mark zuckerberg yet Merch that ISN'T AI SLOP▻ https://dan
 
 `text-generation` `26.9B`
 
-⬇️ 265,439 • ❤️ 599 • 2d ago
+⬇️ 265,439 • ❤️ 610 • 2d ago
+
+---
+
+**[Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)**
+
+*Unsloth*
+
+`image-text-to-text` `56.4B`
+
+⬇️ 38,873,202 • ❤️ 4,443 • 11d ago
+
+---
+
+**[ACE-Music-V1-Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash)**
+
+*ACE Music*
+
+`text-to-audio`
+
+⬇️ 11,706 • ❤️ 1,248 • 8d ago
 
 ---
 
@@ -489,7 +493,7 @@ most real footage of mark zuckerberg yet Merch that ISN'T AI SLOP▻ https://dan
 
 A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.
 
-▲ 277 • 💬 2 • ⭐ 1,067 • 6d ago
+▲ 278 • 💬 2 • ⭐ 1,137 • 7d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.22573) • [💻 code](https://github.com/DeepCybo-PhysAI/360-JEPA) • [🔗 project](https://deepcybo-physai.github.io/360-JEPA/)
 
@@ -517,7 +521,7 @@ A new parametric human head model called GNM integrates high-resolution 3D scans
 
 A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.
 
-▲ 116 • 💬 9 • ⭐ 13,729 • 19d ago
+▲ 116 • 💬 9 • ⭐ 13,729 • 20d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.02442) • [💻 code](https://github.com/microsoft/FreeHand) • [🔗 project](https://microsoft.github.io/FreeHand/)
 
@@ -531,7 +535,7 @@ A general-purpose agent harness that gives models a shell, memory, and a meter w
 
 Harness² improves agent execution harnesses through recursive task-level refinement and continual harness-level learning, boosting performance across benchmarks without ground-truth verifiers.
 
-▲ 83 • 💬 5 • ⭐ 30,487 • 2mo ago
+▲ 83 • 💬 5 • ⭐ 30,673 • 2mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2610.14224) • [💻 code](https://github.com/google-research/harness2) • [🔗 project](https://harness2.github.io/)
 
@@ -549,20 +553,6 @@ Kronos, a specialized pre-training framework for financial K-line data, outperfo
 
 ---
 
-**[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://huggingface.co/papers/2612.15631)**
-
-*Zekai Zhang, Yanran Zhang, Shengming Yin et al. (8 authors)*
-
-🏢 Qwen
-
-Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG
-
-▲ 97 • 💬 6 • ⭐ 3,558 • 11d ago
-
-[🎓 arXiv](https://arxiv.org/abs/2612.15631) • [💻 code](https://github.com/QwenLM/Qwen-SVG) • [🔗 project](https://qwen.ai/blog?id=qwen-svg&show-html=home)
-
----
-
 **[DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://huggingface.co/papers/2612.27220)**
 
 *Or Tal, Yossi Adi*
@@ -571,23 +561,23 @@ Language conveys meaning through characters, images and videos capture appearanc
 
 DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supervision.
 
-▲ 17 • 💬 2 • ⭐ 244 • 4d ago
+▲ 17 • 💬 2 • ⭐ 354 • 5d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.27220) • [💻 code](https://github.com/facebookresearch/DeFormer) • [🔗 project](https://facebookresearch.github.io/DeFormer)
 
 ---
 
-**[OTel: Building Domain-Specialized Telecom LLM Foundations for Intelligent Networks](https://huggingface.co/papers/2608.15436)**
+**[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://huggingface.co/papers/2612.15631)**
 
-*Farbod Tavakkoli, Roderic Paulk, Jorden Terrazas et al. (12 authors)*
+*Zekai Zhang, Yanran Zhang, Shengming Yin et al. (8 authors)*
 
-🏢 AT&T
+🏢 Qwen
 
-Open Telco provides open datasets and trained models for telecom AI tasks, improving retrieval, reranking, and language model performance.
+Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG
 
-▲ 1 • 💬 0 • ⭐ 1,866 • 4mo ago
+▲ 97 • 💬 6 • ⭐ 3,558 • 12d ago
 
-[🎓 arXiv](https://arxiv.org/abs/2608.15436) • [💻 code](https://github.com/farbodtavakkoli/OTel) • [🔗 project](https://huggingface.co/farbodtavakkoli)
+[🎓 arXiv](https://arxiv.org/abs/2612.15631) • [💻 code](https://github.com/QwenLM/Qwen-SVG) • [🔗 project](https://qwen.ai/blog?id=qwen-svg&show-html=home)
 
 ---
 
@@ -605,6 +595,20 @@ INTACT is an end-to-end JEPA that learns intent-to-action mappings from unlabele
 
 ---
 
+**[OTel: Building Domain-Specialized Telecom LLM Foundations for Intelligent Networks](https://huggingface.co/papers/2608.15436)**
+
+*Farbod Tavakkoli, Roderic Paulk, Jorden Terrazas et al. (12 authors)*
+
+🏢 AT&T
+
+Open Telco provides open datasets and trained models for telecom AI tasks, improving retrieval, reranking, and language model performance.
+
+▲ 1 • 💬 0 • ⭐ 1,871 • 4mo ago
+
+[🎓 arXiv](https://arxiv.org/abs/2608.15436) • [💻 code](https://github.com/farbodtavakkoli/OTel) • [🔗 project](https://huggingface.co/farbodtavakkoli)
+
+---
+
 **[Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything](https://huggingface.co/papers/2612.24780)**
 
 *Fanfan Liu, Youyang Yin, Mingxin Huang et al. (11 authors)*
@@ -613,7 +617,7 @@ INTACT is an end-to-end JEPA that learns intent-to-action mappings from unlabele
 
 Unlimited SVG is a 3B Mixture-of-Experts model with 0.5B active parameters that converts complex visual scenes into structured SVG representations through fine-grained visual perception, explicit visual logic, and a quality-guided recursive improvement framework.
 
-▲ 8 • 💬 2 • ⭐ 5,800 • 5d ago
+▲ 8 • 💬 2 • ⭐ 5,800 • 6d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.24780) • [💻 code](https://github.com/baidu/Unlimited-SVG) • [🔗 project](https://unlimited-svg.github.io)
 
@@ -629,7 +633,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 33.8k • 🔱 2.6k • 6d ago
+⭐ 33.9k • 🔱 2.6k • 6d ago
 
 ---
 
@@ -639,7 +643,7 @@ Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS runni
 
 `Assembly` `assembly` `avx2` `bare-metal` `gpu` `llm`
 
-⭐ 9.2k • 🔱 1.4k • 5h ago
+⭐ 9.2k • 🔱 1.4k • 54m ago
 
 ---
 
@@ -649,7 +653,7 @@ Your own uncensored AI on your computer or phone. One command checks your device
 
 `Python` `abliterated` `cli` `gguf` `llm` `local-ai`
 
-⭐ 8.2k • 🔱 890 • 1d ago
+⭐ 8.2k • 🔱 891 • 1d ago
 
 ---
 
@@ -659,27 +663,7 @@ The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 
 
 `TypeScript` `agent-skills` `ai-agents` `ai-game-generator` `claude-code` `codex`
 
-⭐ 7.3k • 🔱 1.1k • 11m ago
-
----
-
-**[clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)**
-
-Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.
-
-`Rust` `agent-readable` `ai-agents` `ai-screen-recorder` `arec` `claude-code`
-
-⭐ 4.3k • 🔱 4.8k • 9d ago
-
----
-
-**[doorlessai/explainer-video](https://github.com/doorlessai/explainer-video)**
-
-Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.
-
-`HTML` `agent-skills` `claude-code` `claude-skills` `code-animation` `codex`
-
-⭐ 4.2k • 🔱 639 • 3h ago
+⭐ 7.3k • 🔱 1.1k • 1h ago
 
 ---
 
@@ -689,7 +673,27 @@ The reverse engineering engine built for AI agents. Decompile whole binaries in 
 
 `Rust`
 
-⭐ 4.2k • 🔱 509 • 4d ago
+⭐ 4.4k • 🔱 528 • 4d ago
+
+---
+
+**[clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)**
+
+Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.
+
+`Rust` `agent-readable` `ai-agents` `ai-screen-recorder` `arec` `claude-code`
+
+⭐ 4.4k • 🔱 4.8k • 9d ago
+
+---
+
+**[doorlessai/explainer-video](https://github.com/doorlessai/explainer-video)**
+
+Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.
+
+`HTML` `agent-skills` `claude-code` `claude-skills` `code-animation` `codex`
+
+⭐ 4.3k • 🔱 661 • 7h ago
 
 ---
 
@@ -699,7 +703,7 @@ There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen A
 
 `TypeScript` `ai` `app` `crdt` `docx` `editor`
 
-⭐ 3.8k • 🔱 269 • 7d ago
+⭐ 3.8k • 🔱 269 • 3h ago
 
 ---
 
@@ -709,7 +713,7 @@ KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo 
 
 `TypeScript` `3d` `ai-companion` `android` `bongo-cat` `bongocat`
 
-⭐ 3.6k • 🔱 447 • 19h ago
+⭐ 3.6k • 🔱 447 • 1d ago
 
 ---
 
@@ -719,7 +723,7 @@ Curated factory of every free AI API : 89 verified providers, 458 free models & 
 
 `Python` `awesome-list` `free-llm-api`
 
-⭐ 3.3k • 🔱 396 • 9d ago
+⭐ 3.3k • 🔱 395 • 9d ago
 
 ---
 

@@ -12,11 +12,11 @@
       "hf_url": "https://huggingface.co/papers/2612.22573",
       "arxiv_url": "https://arxiv.org/abs/2612.22573",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22573.png",
-      "upvotes": 277,
+      "upvotes": 278,
       "num_comments": 2,
       "published_at": "2026-12-13T19:00:00.000Z",
       "github_repo": "https://github.com/DeepCybo-PhysAI/360-JEPA",
-      "github_stars": 1067,
+      "github_stars": 1137,
       "project_page": "https://deepcybo-physai.github.io/360-JEPA/"
     },
     {
@@ -73,7 +73,7 @@
       "num_comments": 5,
       "published_at": "2026-10-08T20:00:00.000Z",
       "github_repo": "https://github.com/google-research/harness2",
-      "github_stars": 30487,
+      "github_stars": 30673,
       "project_page": "https://harness2.github.io/"
     },
     {
@@ -96,6 +96,25 @@
       "project_page": null
     },
     {
+      "id": "2612.27220",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "authors": "Or Tal, Yossi Adi",
+      "organization_name": "meta-llama",
+      "organization_fullname": "Meta Llama",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/646cf8084eefb026fb8fd8bc/oCTqufkdTkjyGodsx1vo1.png",
+      "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of separating a given mixture to 12 instrument group tracks (stems). Expanding the task from 4 to 12 demands greater sensitivity to instrument-specific cues due to finer distinctions in the target distribution, e.g., sparsity, spectral (or timbral) entanglement, etc. DeFormer addresses these challenges by combining an architecture that extends cross-source interaction during separation with a training recipe adapted to sparse and skewed supervision. On our held-out set, DeFormer reaches 6.59 dB mean cSDR over 12 targets, 1.06 dB ahead of the closest of four baselines we retrain at the same target count. DeFormer also demonstrates a notable gap in subjective performance on both general audio quality and adjacent source bleeding, measured in a conducted human study involving domain-expert annotators with professional music production backgrounds.",
+      "ai_summary": "DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supervision.",
+      "hf_url": "https://huggingface.co/papers/2612.27220",
+      "arxiv_url": "https://arxiv.org/abs/2612.27220",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27220.png",
+      "upvotes": 17,
+      "num_comments": 2,
+      "published_at": "2026-12-15T19:00:00.000Z",
+      "github_repo": "https://github.com/facebookresearch/DeFormer",
+      "github_stars": 354,
+      "project_page": "https://facebookresearch.github.io/DeFormer"
+    },
+    {
       "id": "2612.15631",
       "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
       "authors": "Zekai Zhang, Yanran Zhang, Shengming Yin et al. (8 authors)",
@@ -115,44 +134,6 @@
       "project_page": "https://qwen.ai/blog?id=qwen-svg&show-html=home"
     },
     {
-      "id": "2612.27220",
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "authors": "Or Tal, Yossi Adi",
-      "organization_name": "meta-llama",
-      "organization_fullname": "Meta Llama",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/646cf8084eefb026fb8fd8bc/oCTqufkdTkjyGodsx1vo1.png",
-      "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of separating a given mixture to 12 instrument group tracks (stems). Expanding the task from 4 to 12 demands greater sensitivity to instrument-specific cues due to finer distinctions in the target distribution, e.g., sparsity, spectral (or timbral) entanglement, etc. DeFormer addresses these challenges by combining an architecture that extends cross-source interaction during separation with a training recipe adapted to sparse and skewed supervision. On our held-out set, DeFormer reaches 6.59 dB mean cSDR over 12 targets, 1.06 dB ahead of the closest of four baselines we retrain at the same target count. DeFormer also demonstrates a notable gap in subjective performance on both general audio quality and adjacent source bleeding, measured in a conducted human study involving domain-expert annotators with professional music production backgrounds.",
-      "ai_summary": "DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supervision.",
-      "hf_url": "https://huggingface.co/papers/2612.27220",
-      "arxiv_url": "https://arxiv.org/abs/2612.27220",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27220.png",
-      "upvotes": 17,
-      "num_comments": 2,
-      "published_at": "2026-12-15T19:00:00.000Z",
-      "github_repo": "https://github.com/facebookresearch/DeFormer",
-      "github_stars": 244,
-      "project_page": "https://facebookresearch.github.io/DeFormer"
-    },
-    {
-      "id": "2608.15436",
-      "title": "OTel: Building Domain-Specialized Telecom LLM Foundations for Intelligent Networks",
-      "authors": "Farbod Tavakkoli, Roderic Paulk, Jorden Terrazas et al. (12 authors)",
-      "organization_name": "att",
-      "organization_fullname": "AT&T",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/61ac8f8a00d01045fca0ad2f/OH592ZUsPejiLVObR9GAo.png",
-      "summary": "Frontier AI models have advanced rapidly, but they still struggle with telecom-specific tasks. We present Open Telco (OTel), an open telecom AI resource with derived datasets for retrieval, reranking, instruction tuning, and safety/abstention, plus 30 full-parameter post-trained baselines across embedding, reranking, and language models. The community has already engaged substantially with the resource: as of May 3, 2026, the released models have been downloaded over 16 million times, and the project has received 157+ pieces of media coverage worldwide. Building on prior open telecom datasets and benchmarks, OTel provides documented telecom data sources, held-out evaluation partitions, trained embedding models, rerankers, context-grounded LLMs, and safety/abstention data in one unified resource. OTel post-training improves performance across all three model families: embedding retrieval reaches 93.5% NDCG@10, reranking reaches 0.952 MRR@10, and language-model correctness reaches 88.2%. We release OTel as a reproducible starting point and invite the community to expand the data, improve embedding and reranking models, and build stronger context-grounded telecom LLMs.",
-      "ai_summary": "Open Telco provides open datasets and trained models for telecom AI tasks, improving retrieval, reranking, and language model performance.",
-      "hf_url": "https://huggingface.co/papers/2608.15436",
-      "arxiv_url": "https://arxiv.org/abs/2608.15436",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2608.15436.png",
-      "upvotes": 1,
-      "num_comments": 0,
-      "published_at": "2026-08-14T20:00:00.000Z",
-      "github_repo": "https://github.com/farbodtavakkoli/OTel",
-      "github_stars": 1866,
-      "project_page": "https://huggingface.co/farbodtavakkoli"
-    },
-    {
       "id": "2607.26056",
       "title": "INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models",
       "authors": "Junhan Sun, Hao Zhao, Guofeng Zhang",
@@ -170,6 +151,25 @@
       "github_repo": "https://github.com/zju3dv/INTACT-JEPA",
       "github_stars": 1404,
       "project_page": "https://zju3dv.github.io/INTACT-JEPA/"
+    },
+    {
+      "id": "2608.15436",
+      "title": "OTel: Building Domain-Specialized Telecom LLM Foundations for Intelligent Networks",
+      "authors": "Farbod Tavakkoli, Roderic Paulk, Jorden Terrazas et al. (12 authors)",
+      "organization_name": "att",
+      "organization_fullname": "AT&T",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/61ac8f8a00d01045fca0ad2f/OH592ZUsPejiLVObR9GAo.png",
+      "summary": "Frontier AI models have advanced rapidly, but they still struggle with telecom-specific tasks. We present Open Telco (OTel), an open telecom AI resource with derived datasets for retrieval, reranking, instruction tuning, and safety/abstention, plus 30 full-parameter post-trained baselines across embedding, reranking, and language models. The community has already engaged substantially with the resource: as of May 3, 2026, the released models have been downloaded over 16 million times, and the project has received 157+ pieces of media coverage worldwide. Building on prior open telecom datasets and benchmarks, OTel provides documented telecom data sources, held-out evaluation partitions, trained embedding models, rerankers, context-grounded LLMs, and safety/abstention data in one unified resource. OTel post-training improves performance across all three model families: embedding retrieval reaches 93.5% NDCG@10, reranking reaches 0.952 MRR@10, and language-model correctness reaches 88.2%. We release OTel as a reproducible starting point and invite the community to expand the data, improve embedding and reranking models, and build stronger context-grounded telecom LLMs.",
+      "ai_summary": "Open Telco provides open datasets and trained models for telecom AI tasks, improving retrieval, reranking, and language model performance.",
+      "hf_url": "https://huggingface.co/papers/2608.15436",
+      "arxiv_url": "https://arxiv.org/abs/2608.15436",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2608.15436.png",
+      "upvotes": 1,
+      "num_comments": 0,
+      "published_at": "2026-08-14T20:00:00.000Z",
+      "github_repo": "https://github.com/farbodtavakkoli/OTel",
+      "github_stars": 1871,
+      "project_page": "https://huggingface.co/farbodtavakkoli"
     },
     {
       "id": "2612.24780",
@@ -193,5 +193,5 @@
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-20T15:36:14.445856+00:00"
+  "fetched_at": "2026-12-20T19:49:19.856108+00:00"
 }
