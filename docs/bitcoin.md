@@ -3,24 +3,24 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-19T23:45:36.590317+00:00'
+updated: '2026-12-20T03:54:29.646062+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- videos
 - social
-- news
 - cryptocurrency
+- news
+- videos
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 19, 2026 23:45 UTC):** Bitcoin price is $46,765.14. Price change: +1.9% (24h), -1.0% (7d), -20.0% (30d), -45.6% (90d), -46.7% (1y). Market cap is $947.56B (rank #1). All-time high is $126,080.00 (-62.7% from current price). Crypto Fear & Greed Index is 12 (Extreme Fear). Top headline: "Bitcoin likely to remain subdued next year after a painful 2026" (Reuters).
+**Summary (as of Dec 20, 2026 03:54 UTC):** Bitcoin price is $46,300.00. Price change: -1.0% (24h), +1.5% (7d), -22.9% (30d), -46.1% (90d), -47.6% (1y). Market cap is $933.94B (rank #1). All-time high is $126,080.00 (-63.2% from current price). Crypto Fear & Greed Index is 13 (Extreme Fear). Top headline: "Bitcoin likely to remain subdued next year after a painful 2026" (Reuters).
 
-**Last Updated:** December 19, 2026 at 23:45 UTC  
+**Last Updated:** December 20, 2026 at 03:54 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,39 +40,39 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $46,765.14
+### $46,300.00
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** +1.9%  
-**7d:** -1.0%  
-**30d:** -20.0%  
-**90d:** -45.6%  
-**1y:** -46.7%  
+**24h:** -1.0%  
+**7d:** +1.5%  
+**30d:** -22.9%  
+**90d:** -46.1%  
+**1y:** -47.6%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $947.56B
+**Market Cap:** $933.94B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--62.7%
+-63.2%
 
 **All-Time Low:** $67.81
-+69335.2%
++68342.7%
 
 ---
 
 ## Fear & Greed Index
 
-### 12
+### 13
 **EXTREME FEAR**
 
 ---
@@ -163,22 +163,6 @@ Reuters • 1d ago
 
 ---
 
-**[Bitcoin Would Need an 89% Gain in 2027 Just to Erase Its 2026 Loss](https://finance.yahoo.com/markets/crypto/articles/bitcoin-89-gain-2027-just-102002654.html)**
-
-The leading cryptocurrency's brutal year might hold a more useful lesson about position size than about price predictions.
-
-Yahoo Finance • 13h ago
-
----
-
-**[Will Bitcoin Crash in 2027? What the Data Says.](https://www.fool.com/investing/2026/12/19/will-bitcoin-crash-in-2027-what-the-data-says/)**
-
-Bitcoin's historical performance and changing demand offer conflicting signals about its prospects for 2027.
-
-The Motley Fool • 11h ago
-
----
-
 **[AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical](https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html)**
 
 An AI-generated algorithm claims subexponential time against elliptic curve cryptography but remains impractical for 256-bit keys.
@@ -187,31 +171,23 @@ The Hacker News • 2d ago
 
 ---
 
-**[Bitcoin Has Fallen in the Last Week of the Year 5 Years in a Row. Could 2026 Be Different?](https://finance.yahoo.com/markets/crypto/articles/bitcoin-fallen-last-week-5-204936185.html)**
+**[Jake Paul Reveals Why He Dumped All His Bitcoin at $82,000 Before the Crypto Crash: ‘Rumors Are More True Than the Truth’](https://finance.yahoo.com/markets/crypto/articles/jake-paul-reveals-why-dumped-003004406.html)**
 
-Wall Street calls it a quiet holiday week, but Bitcoin has made it a recurring trap for five straight years. This time, a brutal December and a looming tax deadline could rewrite the script, or reinforce it.
+Quick Read Jake Paul says he sold all his Bitcoin at roughly $82,000 after rumors about AI-related security threats and potential hacks made him believe a major crash was coming. Bitcoin subsequently fell below $42,000, as fears about artificial intelligence...
 
-Yahoo Finance • 2h ago
+Yahoo Finance • 3h ago
 
 ---
 
 **[Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics](https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics)**
 
-Bloomberg.com • 8h ago
+Bloomberg • 12h ago
 
 ---
 
 **[Tether's $6 billion loss on gold, bitcoin bets renew USDT reserve concerns](https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny)**
 
-CoinDesk • 10h ago
-
----
-
-**[Bitcoin might really be dead this time](https://www.smh.com.au/business/markets/bitcoin-might-really-be-dead-this-time-20261219-p61l3k.html)**
-
-Even if the cryptocurrency dream does not end with a spectacular hack, it may be silently snuffed out.
-
-SMH.com.au • 1d ago
+CoinDesk • 14h ago
 
 ---
 
@@ -223,9 +199,35 @@ Decrypt • 1d ago
 
 ---
 
-**[Michael Saylor's Net Worth Plunges to $2.9 Billion as Analyst Urges Strategy to Sell 350K Bitcoin](https://www.benzinga.com/markets/equities/26/12/64326051/michael-saylors-net-worth-plunges-to-2-9-billion-as-analyst-urges-strategy-to-sell-350k-bitcoin)**
+**[Bitcoin might really be dead this time](https://www.smh.com.au/business/markets/bitcoin-might-really-be-dead-this-time-20261219-p61l3k.html)**
 
-Benzinga • 5h ago
+Even if the cryptocurrency dream does not end with a spectacular hack, it may be silently snuffed out.
+
+SMH.com.au • 1d ago
+
+---
+
+**[Will Bitcoin Crash in 2027? What the Data Says.](https://www.fool.com/investing/2026/12/19/will-bitcoin-crash-in-2027-what-the-data-says/)**
+
+Bitcoin's historical performance and changing demand offer conflicting signals about its prospects for 2027.
+
+The Motley Fool • 15h ago
+
+---
+
+**[Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000](https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html)**
+
+After a federal agency's early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000.
+
+CNBC • 3d ago
+
+---
+
+**[Playing The Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum](https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum)**
+
+Real estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin will outperform property once the Fed pivots to lower rates.
+
+Bitcoin Magazine • 11h ago
 
 ---
 
@@ -237,7 +239,7 @@ Benzinga • 5h ago
 
 Alex Boast figured selling his Bitcoin would feel like betraying a close friend.
 
-⬆️ 32 • 💬 27 • 5d ago • [Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/bitcoin-faithful-losing-religion-cashing-140000026.html)
+⬆️ 32 • 💬 27 • 6d ago • [Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/bitcoin-faithful-losing-religion-cashing-140000026.html)
 
 ---
 
@@ -258,14 +260,6 @@ A ~$20 bitcoin signer, built from off-the-shelf parts. It reads your backup with
 **[Bitcoin miner scoops up $1.1M in misplaced BTC after transfer error](https://news.ycombinator.com/item?id=50879011)**
 
 ⬆️ 5 • 💬 0 • 6d ago • [coindesk.com](https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error)
-
----
-
-**[Why Bitcoin needs to move off secp256k1 quickly](https://news.ycombinator.com/item?id=50871833)**
-
-As a cryptographer who has worked in and around Bitcoin for over a decade, I am seriously concerned about the recently discovered attack on elliptic curves. This post explains why. (In cryptography, an “attack” is any method for breaking a scheme, such as computing a private key from a public key, whether or not it is feasible to carry out. Discovering a new attack thus does not by itself mean that anyone can break keys today.)  TL;DR: Two AI labs appear to have found a real weakness in elliptic...
-
-⬆️ 4 • 💬 0 • 6d ago • [Delving Bitcoin](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588)
 
 ---
 
@@ -299,7 +293,13 @@ Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cr
 
 Executable AnTT formal models of Bitcoin BIP-363 SHRINCS multi-key state binding and macOS Apple Silicon build script - quantumkets385/btc-pq-antt
 
-⬆️ 2 • 💬 0 • 17h ago • [GitHub](https://github.com/quantumkets385/btc-pq-antt)
+⬆️ 2 • 💬 0 • 21h ago • [GitHub](https://github.com/quantumkets385/btc-pq-antt)
+
+---
+
+**[Bitcoin likely to remain subdued next year after a painful 2026](https://news.ycombinator.com/item?id=50950370)**
+
+⬆️ 2 • 💬 0 • 1d ago • [reuters.com](https://www.reuters.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-2026-12-18/)
 
 ---
 
@@ -313,7 +313,17 @@ For nearly four decades, falling interest rates helped drive extraordinary gains
 
 📺 Simply Bitcoin
 
-👁️ 10K • 👍 370 • 💬 91 • ⏱️ 7:00 • 8h ago
+👁️ 15K • 👍 424 • 💬 96 • ⏱️ 7:00 • 12h ago
+
+---
+
+**[Bitcoin Market Cycles](https://www.youtube.com/watch?v=Dv02OZrMesc)**
+
+Research, Direct Access & Speaking Engagements — Explore my free research reports, schedule a one-on-one discussion, ...
+
+📺 Benjamin Cowen
+
+👁️ 14K • 👍 2K • 💬 66 • ⏱️ 9:28 • 4h ago
 
 ---
 
@@ -323,7 +333,7 @@ Join my FREE WhatsApp: https://whatsapp.com/channel/0029Vb9bFvbGJP8AW6sW3s1o Wil
 
 📺 BRITISH HODL
 
-👁️ 1K • 👍 270 • 💬 95 • ⏱️ 12:11 • 4h ago
+👁️ 5K • 👍 365 • 💬 108 • ⏱️ 12:11 • 8h ago
 
 ---
 
@@ -333,7 +343,7 @@ CleanSpark sold about 7442 Bitcoin since September 30 for roughly $372 million, 
 
 📺 Yahoo Finance
 
-👁️ 58K • 👍 1K • 💬 177 • ⏱️ 14:54 • 1d ago
+👁️ 64K • 👍 1K • 💬 184 • ⏱️ 14:54 • 1d ago
 
 ---
 
@@ -343,7 +353,7 @@ Northwest Registered Agent: Level Up Your Business's Online Presence Today at ..
 
 📺 The Iced Coffee Hour Clips
 
-👁️ 88K • 👍 648 • 💬 204 • ⏱️ 14:01 • 1d ago
+👁️ 92K • 👍 663 • 💬 204 • ⏱️ 14:01 • 1d ago
 
 ---
 
@@ -353,17 +363,7 @@ Bitcoin is experiencing some of the most extreme market conditions in cryptocurr
 
 📺 Crypto Love
 
-👁️ 2K • 👍 224 • 💬 87 • ⏱️ 6:05 • 6h ago
-
----
-
-**[everyone is selling bitcoin. here&#39;s my gameplan](https://www.youtube.com/watch?v=qNNw9CkHbNo)**
-
-Plan your Bitcoin buys with my DCA calculator → https://join.brianjung.co/go/bitcoin-dca Get $30 of free BTC with our Kraken ...
-
-📺 Brian Jung
-
-👁️ 72K • 👍 2K • 💬 80 • ⏱️ 26:29 • 1d ago
+👁️ 5K • 👍 256 • 💬 87 • ⏱️ 6:05 • 10h ago
 
 ---
 
@@ -373,17 +373,17 @@ My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe 
 
 📺 Crypto Nutshell
 
-👁️ 2K • 👍 91 • 💬 89 • ⏱️ 23:10 • 7h ago
+👁️ 5K • 👍 112 • 💬 89 • ⏱️ 23:10 • 11h ago
 
 ---
 
-**[Ben Cowen Is Buying Bitcoin Again - With One HUGE Warning](https://www.youtube.com/watch?v=bgkdDioFwnw)**
+**[everyone is selling bitcoin. here&#39;s my gameplan](https://www.youtube.com/watch?v=qNNw9CkHbNo)**
 
-When one of crypto's biggest bears like Benjamin Cowen starts buying Bitcoin again right in the middle of a brutal Bitcoin crash, ...
+Plan your Bitcoin buys with my DCA calculator → https://join.brianjung.co/go/bitcoin-dca Get $30 of free BTC with our Kraken ...
 
-📺 No Bs Crypto
+📺 Brian Jung
 
-👁️ 6K • 👍 286 • 💬 132 • ⏱️ 14:49 • 8h ago
+👁️ 83K • 👍 2K • 💬 82 • ⏱️ 26:29 • 1d ago
 
 ---
 
@@ -393,17 +393,17 @@ Tom Lee says Bitcoin and Ethereum are likely to be better protected against AI h
 
 📺 Coinage
 
-👁️ 753 • 👍 17 • 💬 3 • ⏱️ 1:09 • 2h ago
+👁️ 1K • 👍 23 • 💬 5 • ⏱️ 1:09 • 6h ago
 
 ---
 
-**[Bitcoin About To Rip? Volume Signals &quot;Major Low&quot;...New Solana Buy](https://www.youtube.com/watch?v=3m5b5cJqUeI)**
+**[Bitcoin, AI Swarms &amp; the 10x Acceleration Coming in 2027](https://www.youtube.com/watch?v=3JsxV55P31I)**
 
-Bitcoin is bouncing off the $40000 to $41000 zone on volume Gareth Soloway calls capitulation, the heaviest since the 2022 bear ...
+Jordi Visser (@JordiVisserLabs) is a veteran macro investor with 30+ years of experience and the author of the VisserLabs ...
 
-📺 Gareth Soloway
+📺 Anthony Pompliano
 
-👁️ 112K • 👍 4K • 💬 157 • ⏱️ 16:10 • 1d ago
+👁️ 83K • 👍 2K • 💬 73 • ⏱️ 55:46 • 13h ago
 
 ---
 

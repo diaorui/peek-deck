@@ -5,34 +5,34 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "Expanding our safeguards on AI research",
-      "source": "Anthropic",
-      "source_url": "https://www.anthropic.com",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
-      "pub_date": 1797644719.0,
-      "article_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
-      "description": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
+      "headline": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5",
+      "pub_date": 1797650461.0,
+      "article_url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "Anthropic\u2019s guardrails against open science will rapidly increase AI risk",
-      "source": "Interconnects AI",
-      "source_url": "https://www.interconnects.ai",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XcDBUWkVCTjE1NXoyRjZYTjdnak44NURzUk8yNVRCMzhvbUF0YzYwRnJ2RkFyRmVpdUY4VW5yMWF0VTZ0aktGRm41YjlTN2VCb3N1NmgyX3U1RXluS3VsUG96NGgxd2FvdzVJamRqN08tSTA?oc=5",
-      "pub_date": 1797690283.0,
-      "article_url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-      "image": "https://substackcdn.com/image/fetch/$s_!v59Q!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb245597-7454-4de0-a306-a13307eae3bc_3182x1790.png",
-      "description": "Dear Anthropic: Knowledge in your hands isn\u2019t safer than knowledge in ours. Safety is a problem you cannot solve on your own."
+      "headline": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQlVhWUE3alE3Y19jODZrYXN0MWpPSnBubFVGal9Qamt0ZmM5NW5ON3VvX0tCNVVJa0xvaGp5QzhRUzczN1FQWkRpTy1MWjE1dkhGYU9EaDVKaUgtaHdmNUZ0d0xGd25sSDZCOHB4VjNrR3ZEaGFyTTNfZ2lvX2tWMHp6Vlp6Y2ZmRUJ6Uk1fMTF5X2JoRGJWNkN5UkthQmxWRW9EazJYMGNjSG1mZ21YLUxESVpCUjNkSjZHY0JobC1XOE1QUVE?oc=5",
+      "pub_date": 1797713008.0,
+      "article_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
+      "description": "An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d"
     },
     {
-      "headline": "Anthropic cofounder says \u2018get some sleep over Christmas\u2019 because 2027 will be 10 times as hard",
-      "source": "Fortune",
-      "source_url": "https://fortune.com",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUxvRkJlWldLNDI3aGVDYUxQNmQ3c1JIS2RTb0ZQbVdSNDBveGxuOHI2V2dIbUw4UDJtNkJaZHNSekVpeVRybVNRQUdzU2lydkJ4ajMwRy1Ub1ZHN2pKMUpqUk44TXQ2aUtsVXVGVDFNN1BIbTk2Ql93YnYzTVBtODU1QjdnWC1kaUNyV3RjTE9jYkpqVDZPelRJdGFORjJkQ0U2VDQ3VGFUT1JjSDVWX2VMSUhYc21Cay02d1BYeEh4am5kUk9lZ3owc25KcWFPWUxhZkhtNW96RzVHVko5UmsyRGFSb2dIM2VzM0VGd0c?oc=5",
-      "pub_date": 1797494520.0,
-      "article_url": "https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2300241752-e1797439574313.jpg?resize=1200,600",
-      "description": "If AI-fueled productivity demands and layoffs left you winded this year, buckle up. Anthropic cofounder Jack Clark says it\u2019s about to get 10X worse."
+      "headline": "'To Put It Bluntly...': FAA Whistleblower Warns Of 'Substantial' Danger From AI Air Traffic System",
+      "source": "HuffPost",
+      "source_url": "https://www.huffpost.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNVNXaWFnRUZkcGtldmZkeXdUQjBiMm1USXFTMTlpYkpDTXd6SDRqX0NHZlVlRnk5cFNMMzBEZWJpcXFMS0lsdTVnclhsSlY1c0hkVTN2SUY2NUVTR2hwdE84b3FidUotRWpucmxTUERGVng2djN0bGM5MHNlMWFGQlIxSlBNd1ZBbnJXMdIBkgFBVV95cUxPekt4em9mWTY4S1pvRGM1dDQwUy1LYVNyOEhBUDIxbTJlb1hhQXZYMUM0VHFMSm5oSTF5M2FFUkpGdVVhUkdjMjJMY3dLcnZ0Zms4bUxCTkpCZjRLWHNsNGNDbFhJZ1h0QkZRNmlQR09iNTBYM3FISER5cGw0cjVjR20tb1V3bEgxUXVTS1VWalpEUQ?oc=5",
+      "pub_date": 1797706038.0,
+      "article_url": "https://www.huffpost.com/entry/air-traffic-ai-tool-danger_n_6b26b79fe4b0b676eb4ee944",
+      "image": "https://img.huffingtonpost.com/asset/6b26b82f2200008e11ed8f1f.jpeg?cache=3mNttXNQc8&ops=500_281%2Cscalefit_1200_630",
+      "description": "An air traffic management specialist warned Congress of serious risks tied to the FAA\u2019s new AI tool \u2014 but the agency\u2019s chief reportedly wants even more AI."
     },
     {
       "headline": "\u2018Everyone is a target now\u2019: AI-enabled hacks leave cybersecurity firms \u2018maxed out\u2019",
@@ -45,26 +45,6 @@
       "description": "Organisations face a \u2018very rough year\u2019 due to emergence of AI systems that can direct attacks, industry experts say"
     },
     {
-      "headline": "2026 Cybersecurity Recap: The Year AI Changed Cyberwarfare",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSExlZnJsM2FVVkpmMTlPQXdkbUZNUnd6S0VFOFlWRS1LOGJ6ZHZIMjRkY1JBZi1RSWt1Wi1GRDBkcXlITGVQMjl6Rms4T1lyV2F5NXpoWVY1TVl0c1NtNEYtNUd6TmlOMGh6a3dKcXdNWERVR2ktWkRwWjJfSlRGN3NwWnJQd3ZVS2R1N043LTEtUkM3R2YxeHFmajNGeXFRRnMxaDFnNUtPT0U0YXVv?oc=5",
-      "pub_date": 1797722862.0,
-      "article_url": "https://www.forbes.com/sites/emilsayegh/2026/12/19/2026-cybersecurity-recap-the-year-ai-changed--cyberwarfare/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Cybersecurity leaders are not alright",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vdElIbGQySzBrbDlvT1JuVjhRWVhXc0NwbGNQcnVYMFlhNzBYVlRlUnliR0xpNHZTYUhxYU1objlKZ1BYLVpiRTNZRy03MjJDaV9PUTdVQUY5LVpSQ0Z0Z3BfMWFGLU5zM19WUnNrZHBMZ2VheVpqN2hOeVY?oc=5",
-      "pub_date": 1797648300.0,
-      "article_url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819",
-      "description": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come."
-    },
-    {
       "headline": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
       "source": "BBC",
       "source_url": "https://www.bbc.com",
@@ -75,36 +55,56 @@
       "description": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures."
     },
     {
-      "headline": "How AI Solved A 200-Year-Old Art Mystery In Less Than 30 Minutes",
-      "source": "Engadget",
-      "source_url": "https://www.engadget.com",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5NkJhZjBTSmxna2pHVmJYYVU4NklQNl9ZWVFyZTFwSzBDWDFNSjlITXVLek82NmJCSHVMUDc1SXMtdU5CbDJKZkJobFFzak1RbVNNeTIwRXo5TE42V2lnbE9yazlFNkpDMEVFcEFoc0Z3MmJySjg3aTJaOFI?oc=5",
-      "pub_date": 1797719400.0,
-      "article_url": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
-      "image": "https://www.engadget.com/img/gallery/how-ai-solved-a-200-year-old-art-mystery-in-less-than-30-minutes/l-intro-1796839867.jpg",
-      "description": "OpenAI\u2019s GPT-6.2 Astra named the likely artist of an unsigned 1808 sketchbook in 22 minutes."
-    },
-    {
-      "headline": "AI toys and why child development experts are concerned about them",
-      "source": "NPR",
-      "source_url": "https://www.npr.org",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbjAxTGxqRkNkT19kMHdPX3Z0QzlINk5fMjVlVzhMZUxpSngyZk5telJFWm5nNndzX2E5bThGRlJEbUVsdDRxc0RKUEYxN2NZVjJmeEJRcTBzMnllSnc4SUJ3ZGE1c0ttNUhHTDZ3WGlxdENxdWxCbmVJX3Z6dUliREV6VFdNcFRRZGtUR3EzMFZfazBoSFdaNHV4V1RJT19XYzMtMV9QRzdIbEV0eGZNRA?oc=5",
-      "pub_date": 1797719234.0,
-      "article_url": "https://www.npr.org/2026/12/19/nx-s1-6079845/ai-toys-and-why-child-development-experts-are-concerned-about-them",
-      "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-      "description": "There's a slew of new AI companion toys on the market. Some experts warn parents to think twice before buying them for their kids."
-    },
-    {
       "headline": "Second Google engineer resigns publicly amid AI concerns",
-      "source": "The Seattle Times",
-      "source_url": "https://www.seattletimes.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcWtNVl9idHZJU3lGRmJtRGFJVlB2RGVaUDVRRThVNklJWDVnR3dCci1ia29tc0diUjlZV3ZjMzJYaldmOFBLOXEyT0Jhczc3MGFsZFgtbnZHWXBDUl9nZTFVSzNGWGNFSmR5eGJQRjJ0bFB2Q1pFQ2lpajhfMWtGU0FockZ0emlDWEdhMXNXNmxyM3ZXNEpXbTFxcw?oc=5",
-      "pub_date": 1797702978.0,
-      "article_url": "https://www.seattletimes.com/business/second-google-engineer-resigns-publicly-amid-ai-concerns/",
+      "source": "AP News",
+      "source_url": "https://apnews.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
+      "pub_date": 1797708360.0,
+      "article_url": "https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Leading Google AI researcher resigns, warning of \u2018AI Chernobyl\u2019 and calling for slowdown",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5",
+      "pub_date": 1797622620.0,
+      "article_url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "image": "https://i.guim.co.uk/img/media/fdf5bbe4cc6fe819c0f9b399a501a2411cc3c174/238_0_3781_3024/master/3781.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f0d8378a19b1f61e3d5c450d04da3bfd",
+      "description": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate"
+    },
+    {
+      "headline": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+      "source": "Axios",
+      "source_url": "https://www.axios.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5",
+      "pub_date": 1797694247.0,
+      "article_url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5",
+      "pub_date": 1797670832.0,
+      "article_url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Even central bankers are urging people to hold cash as the financial sector faces more cyberattacks",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSWhMNk10YkR5VW5LSXpfLXNlelZUREdNalk4aFhVNkFfMk5iUXdBaVF2S2t2SUZWMnc0UEYxMFFjUEgtWUZCSFprU2xyamtSaUxqdVA0REJhSVpzclVtb3B1TnljUzJjc29XRXpkTzMxX2RuZ0NlQzVrWEctSDFvT2VuZVdjT0t3TTdwNEdhbm5tZVJaaTZiYkE0NXJrTWhpY0ZtajV3?oc=5",
+      "pub_date": 1797717840.0,
+      "article_url": "https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2243988892-e1797713244545.jpg?resize=1200,600",
+      "description": "\u201cThe reality is there are probably going to be some more incidents. There are going to be outages, and so people should make sure they\u2019re prepared for that.\u201d"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-19T23:45:34.714770+00:00"
+  "fetched_at": "2026-12-20T03:54:27.202519+00:00"
 }
