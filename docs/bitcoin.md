@@ -3,24 +3,24 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-20T03:54:29.646062+00:00'
+updated: '2026-12-20T09:57:17.803935+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- social
 - cryptocurrency
-- news
 - videos
+- news
+- social
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 20, 2026 03:54 UTC):** Bitcoin price is $46,300.00. Price change: -1.0% (24h), +1.5% (7d), -22.9% (30d), -46.1% (90d), -47.6% (1y). Market cap is $933.94B (rank #1). All-time high is $126,080.00 (-63.2% from current price). Crypto Fear & Greed Index is 13 (Extreme Fear). Top headline: "Bitcoin likely to remain subdued next year after a painful 2026" (Reuters).
+**Summary (as of Dec 20, 2026 09:57 UTC):** Bitcoin price is $46,350.00. Price change: -1.3% (24h), +1.7% (7d), -22.7% (30d), -46.0% (90d), -47.5% (1y). Market cap is $935.70B (rank #1). All-time high is $126,080.00 (-63.1% from current price). Crypto Fear & Greed Index is 13 (Extreme Fear). Top headline: "Bitcoin likely to remain subdued next year after a painful 2026" (Reuters).
 
-**Last Updated:** December 20, 2026 at 03:54 UTC  
+**Last Updated:** December 20, 2026 at 09:57 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,33 +40,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $46,300.00
+### $46,350.00
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** -1.0%  
-**7d:** +1.5%  
-**30d:** -22.9%  
-**90d:** -46.1%  
-**1y:** -47.6%  
+**24h:** -1.3%  
+**7d:** +1.7%  
+**30d:** -22.7%  
+**90d:** -46.0%  
+**1y:** -47.5%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $933.94B
+**Market Cap:** $935.70B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--63.2%
+-63.1%
 
 **All-Time Low:** $67.81
-+68342.7%
++68468.1%
 
 ---
 
@@ -171,9 +171,25 @@ The Hacker News • 2d ago
 
 ---
 
-**[Jake Paul Reveals Why He Dumped All His Bitcoin at $82,000 Before the Crypto Crash: ‘Rumors Are More True Than the Truth’](https://finance.yahoo.com/markets/crypto/articles/jake-paul-reveals-why-dumped-003004406.html)**
+**[Billionaires and Long-Time Bitcoin Investors Are Selling. Should You?](https://www.fool.com/investing/2026/12/20/billionaires-and-long-time-bitcoin-investors-are-selling-should-you/)**
 
-Quick Read Jake Paul says he sold all his Bitcoin at roughly $82,000 after rumors about AI-related security threats and potential hacks made him believe a major crash was coming. Bitcoin subsequently fell below $42,000, as fears about artificial intelligence...
+Even if high-profile investors are selling, the fundamental thesis for Bitcoin hasn't changed.
+
+The Motley Fool • 27m ago
+
+---
+
+**[Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally](https://finance.yahoo.com/markets/crypto/articles/bitcoin-flashing-rare-signal-preceded-063029126.html)**
+
+Benjamin Cowen weighs a 67% Bitcoin drawdown, pairing 2019 analogs and CryptoQuant inflows with bull and bear scenarios.
+
+Yahoo Finance • 3h ago
+
+---
+
+**[Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh](https://finance.yahoo.com/markets/crypto/articles/bitcoin-holds-above-46k-etf-061801687.html)**
+
+Investing.com -- Bitcoin traded above $46,000 on Sunday as mounting institutional outflows, bearish price forecasts and fresh regulatory restrictions clouded the cryptocurrency’s outlook heading into 2027.
 
 Yahoo Finance • 3h ago
 
@@ -181,13 +197,21 @@ Yahoo Finance • 3h ago
 
 **[Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics](https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics)**
 
-Bloomberg • 12h ago
+Bloomberg.com • 18h ago
+
+---
+
+**[Playing The Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum](https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum)**
+
+Real estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin will outperform property once the Fed pivots to lower rates.
+
+Bitcoin Magazine • 17h ago
 
 ---
 
 **[Tether's $6 billion loss on gold, bitcoin bets renew USDT reserve concerns](https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny)**
 
-CoinDesk • 14h ago
+CoinDesk • 20h ago
 
 ---
 
@@ -199,35 +223,9 @@ Decrypt • 1d ago
 
 ---
 
-**[Bitcoin might really be dead this time](https://www.smh.com.au/business/markets/bitcoin-might-really-be-dead-this-time-20261219-p61l3k.html)**
+**[‘Just in Case I’m Wrong’: Billionaire Mark Cuban Calls Crypto ‘the Most Disappointing’ Tech but Still Owns Millions as Bitcoin Crashed Below $50,000](https://www.barchart.com/story/news/9366878/just-in-case-im-wrong-billionaire-mark-cuban-calls-crypto-the-most-disappointing-tech-but-still-owns-millions-as-bitcoin-crashed-below-50-000)**
 
-Even if the cryptocurrency dream does not end with a spectacular hack, it may be silently snuffed out.
-
-SMH.com.au • 1d ago
-
----
-
-**[Will Bitcoin Crash in 2027? What the Data Says.](https://www.fool.com/investing/2026/12/19/will-bitcoin-crash-in-2027-what-the-data-says/)**
-
-Bitcoin's historical performance and changing demand offer conflicting signals about its prospects for 2027.
-
-The Motley Fool • 15h ago
-
----
-
-**[Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000](https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html)**
-
-After a federal agency's early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000.
-
-CNBC • 3d ago
-
----
-
-**[Playing The Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum](https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum)**
-
-Real estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin will outperform property once the Fed pivots to lower rates.
-
-Bitcoin Magazine • 11h ago
+Barchart.com • 12h ago
 
 ---
 
@@ -253,7 +251,7 @@ Alex Boast figured selling his Bitcoin would feel like betraying a close friend.
 
 A ~$20 bitcoin signer, built from off-the-shelf parts. It reads your backup with its camera, signs through QR codes, and forgets everything when you unplug it.
 
-⬆️ 7 • 💬 1 • 3d ago • [Goldfish](https://goldfish.getalby.com/)
+⬆️ 7 • 💬 1 • 4d ago • [Goldfish](https://goldfish.getalby.com/)
 
 ---
 
@@ -293,7 +291,7 @@ Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cr
 
 Executable AnTT formal models of Bitcoin BIP-363 SHRINCS multi-key state binding and macOS Apple Silicon build script - quantumkets385/btc-pq-antt
 
-⬆️ 2 • 💬 0 • 21h ago • [GitHub](https://github.com/quantumkets385/btc-pq-antt)
+⬆️ 2 • 💬 0 • 1d ago • [GitHub](https://github.com/quantumkets385/btc-pq-antt)
 
 ---
 
@@ -307,13 +305,23 @@ Executable AnTT formal models of Bitcoin BIP-363 SHRINCS multi-key state binding
 
 ## YouTube Videos: "bitcoin"
 
+**[Michael Saylor&#39;s Bitcoin Death Spiral Just Started...](https://www.youtube.com/watch?v=ZkPcet_Iyow)**
+
+Strategy holds 853500 Bitcoin at an average cost of about $75392 a coin. At today's price, that's roughly $24 billion underwater on ...
+
+📺 Simply Bitcoin
+
+👁️ 13K • 👍 831 • 💬 117 • ⏱️ 18:00 • 9h ago
+
+---
+
 **[This $300T Market is Imploding, It will FORCE Bitcoin to Explode](https://www.youtube.com/watch?v=Fh08MGVz3gI)**
 
 For nearly four decades, falling interest rates helped drive extraordinary gains across stocks, bonds, and real estate. But Dr. Jeff ...
 
 📺 Simply Bitcoin
 
-👁️ 15K • 👍 424 • 💬 96 • ⏱️ 7:00 • 12h ago
+👁️ 19K • 👍 450 • 💬 99 • ⏱️ 7:00 • 18h ago
 
 ---
 
@@ -323,7 +331,7 @@ Research, Direct Access & Speaking Engagements — Explore my free research repo
 
 📺 Benjamin Cowen
 
-👁️ 14K • 👍 2K • 💬 66 • ⏱️ 9:28 • 4h ago
+👁️ 65K • 👍 3K • 💬 82 • ⏱️ 9:28 • 10h ago
 
 ---
 
@@ -333,7 +341,7 @@ Join my FREE WhatsApp: https://whatsapp.com/channel/0029Vb9bFvbGJP8AW6sW3s1o Wil
 
 📺 BRITISH HODL
 
-👁️ 5K • 👍 365 • 💬 108 • ⏱️ 12:11 • 8h ago
+👁️ 9K • 👍 410 • 💬 114 • ⏱️ 12:11 • 14h ago
 
 ---
 
@@ -343,7 +351,17 @@ CleanSpark sold about 7442 Bitcoin since September 30 for roughly $372 million, 
 
 📺 Yahoo Finance
 
-👁️ 64K • 👍 1K • 💬 184 • ⏱️ 14:54 • 1d ago
+👁️ 69K • 👍 1K • 💬 189 • ⏱️ 14:54 • 1d ago
+
+---
+
+**[BITCOIN PRICE TRAP: EXACT TARGET REVEALED (Warning)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=f9QlOOmNqT0)**
+
+BITCOIN PRICE TRAP: EXACT TARGET REVEALED (Warning)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+
+📺 Crypto World
+
+👁️ 1K • 👍 204 • 💬 81 • ⏱️ 19:29 • 4h ago
 
 ---
 
@@ -353,17 +371,7 @@ Northwest Registered Agent: Level Up Your Business's Online Presence Today at ..
 
 📺 The Iced Coffee Hour Clips
 
-👁️ 92K • 👍 663 • 💬 204 • ⏱️ 14:01 • 1d ago
-
----
-
-**[🚨 BITCOIN: LAST WARNING!!!!!!!!!!!!🚨 [this happened before]](https://www.youtube.com/watch?v=DHl7CVwctbA)**
-
-Bitcoin is experiencing some of the most extreme market conditions in cryptocurrency history. Bitcoin holders are realizing their ...
-
-📺 Crypto Love
-
-👁️ 5K • 👍 256 • 💬 87 • ⏱️ 6:05 • 10h ago
+👁️ 95K • 👍 684 • 💬 204 • ⏱️ 14:01 • 1d ago
 
 ---
 
@@ -373,37 +381,27 @@ My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe 
 
 📺 Crypto Nutshell
 
-👁️ 5K • 👍 112 • 💬 89 • ⏱️ 23:10 • 11h ago
+👁️ 8K • 👍 127 • 💬 90 • ⏱️ 23:10 • 17h ago
 
 ---
 
-**[everyone is selling bitcoin. here&#39;s my gameplan](https://www.youtube.com/watch?v=qNNw9CkHbNo)**
+**[🚨 BITCOIN: LAST WARNING!!!!!!!!!!!!🚨 [this happened before]](https://www.youtube.com/watch?v=DHl7CVwctbA)**
 
-Plan your Bitcoin buys with my DCA calculator → https://join.brianjung.co/go/bitcoin-dca Get $30 of free BTC with our Kraken ...
+Bitcoin is experiencing some of the most extreme market conditions in cryptocurrency history. Bitcoin holders are realizing their ...
 
-📺 Brian Jung
+📺 Crypto Love
 
-👁️ 83K • 👍 2K • 💬 82 • ⏱️ 26:29 • 1d ago
-
----
-
-**[Tom Lee Calls Out Bill Gates for ‘Reckless’ Bitcoin Claims](https://www.youtube.com/watch?v=mgmjKZsU4Nc)**
-
-Tom Lee says Bitcoin and Ethereum are likely to be better protected against AI hacks than traditional finance #investing #ai ...
-
-📺 Coinage
-
-👁️ 1K • 👍 23 • 💬 5 • ⏱️ 1:09 • 6h ago
+👁️ 6K • 👍 275 • 💬 88 • ⏱️ 6:05 • 16h ago
 
 ---
 
-**[Bitcoin, AI Swarms &amp; the 10x Acceleration Coming in 2027](https://www.youtube.com/watch?v=3JsxV55P31I)**
+**[you&#39;re gonna wanna sit down [or squat] for this bitcoin video...](https://www.youtube.com/watch?v=ObXIES4INck)**
 
-Jordi Visser (@JordiVisserLabs) is a veteran macro investor with 30+ years of experience and the author of the VisserLabs ...
+Trade on Phemex Phemex Exchange ✔️ https://phemex.com/a/k/TylerS Trade on Bitunix ...
 
-📺 Anthony Pompliano
+📺 Tyler S
 
-👁️ 83K • 👍 2K • 💬 73 • ⏱️ 55:46 • 13h ago
+👁️ 15K • 👍 510 • 💬 51 • ⏱️ 9:39 • 1d ago
 
 ---
 
