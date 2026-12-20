@@ -1,0 +1,110 @@
+{
+  "title": "Google News",
+  "query": "robotics",
+  "site": null,
+  "search_query": "robotics",
+  "articles": [
+    {
+      "headline": "Exclusive: OpenAI disbands its stand-alone robotics team as its general models start running robots",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdUpabzdVdVRFd0RUN0pnVTJuQUtkYThSdzlhc3FHSmxmTnZETWNyajZGcGEtVHFvYmxMTGJMa0VHaGxEMVh5bmY1MXlVTDlWTHVBWlotdkJ0ZmRSdk9GRzh0ZTNrZElwYzlLWmp0ZkZqRFZKOEI5RkdDdkVHYzVUWFpOU2NqTnJGTmF3R0dTQTRGaDFXZl9jQ2s5bEd4dHJFZFRyQ3hrcw?oc=5",
+      "pub_date": 1794589500.0,
+      "article_url": "https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/11/GettyImages-2304572308-e1794587995495.jpg?resize=1200,600",
+      "description": "OpenAI moved its robotics researchers onto other teams representing new thinking about the best way to build general-purpose robots."
+    },
+    {
+      "headline": "Gemini Robotics 2.5: Accelerating Physical Intelligence",
+      "source": "Google DeepMind",
+      "source_url": "https://deepmind.google",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMnFDRm1lR21jZXRpR2JUak1nSUpZeU9jSXkzRFVfanhaVll4clRtdWUyZzZFeXcwb2ZiS0NsUmoxaFZkcDlGbnJqa2lIM2hBdmNqb0hPTWl4UWc2LXFXcmRPbHF4Q2VzZWQ2UG96Y1FrUzE3dkVUT0dvNHkzLWN0Y25ZR3V1SVE0TGxxb1U5YVNfRUJxc25iaVZR?oc=5",
+      "pub_date": 1794322835.0,
+      "article_url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+      "image": "https://lh3.googleusercontent.com/F1CrVEYRb8lJOyyxGgcyow-Td1de-nkp7K8MZrhjrKPANJUc0EYB754Ninn-Yrppjdb54nolOWo6Rk8iDaRNuixWwLaEKc0K9ImGooxen9fj9IOh=w1200-h630-n-nu-rw",
+      "description": "Introducing Gemini Robotics 2.5, our most capable vision-language-action model enhancing dexterity, reliability, and safety for real-world environments."
+    },
+    {
+      "headline": "Nvidia's supply chain investments include autonomous trucking and industrial robotics",
+      "source": "Axios",
+      "source_url": "https://www.axios.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUlc0SnY2WDQyaWxBWnV3ZjhDZWd4UXdKVWRGUXYxSkdGWHB3V2FvRi04ZXp4VEM3MU5zM2FGc3UxVTFNR2ZocGczM2x3U09GV0pwNTJlTXVJb3piak54azJld1l4akVPbktSNjhQSGRqRmJ1R3lDOEw1NktwdlljbjdtcjZSemFZQTd2X0Rfa1h0aS1zVnNLRUJiREVDZzJ2VkZrQ1NIM0dKcXZ0OG14QlFUeTNsQQ?oc=5",
+      "pub_date": 1794603298.0,
+      "article_url": "https://www.axios.com/pro/supply-chain-deals/2026/11/13/nvidia-supply-chain-autonomous-trucking-industrial-robotics",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Tech Giants Invest in German Robotics Start-Up at $8.5 Billion Valuation",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcDBwNTBVZzdhQjlkVDRaQXRiM2dsVUJYdmx3c3NLeC1ZeUJfNDd3ZHdoOFZhdXh0S3FZdEk3dEVfXzA4UE80ckVLYnktSDFfbHRQRW94ZndRWndBV3B1SEFOaUNFbmhhbGZSS1BwelA4ZDB4MzRCQndMcDJfakNFSkQtZw?oc=5",
+      "pub_date": 1794462305.0,
+      "article_url": "https://www.nytimes.com/2026/11/12/business/softbank-nvidia-agile-robots.html",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "I Saw the Future of Robotics in a Virtual Duck That Chases My Cat",
+      "source": "WIRED",
+      "source_url": "https://www.wired.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5bkx4MS1XeDlTd2Q2UHktLVBvX3YtSkJYMkVxa2l0TTMtTld3ZWp0d29udm1SckdEZi1wNnhqb0hJZldURzFyVUxxV1F0S2dJS3NNZWFvRWtRZ0F2Ym5taXFlUVVPM1FBTGFPV1V4Z0ZELUZfOTE5TEZxaw?oc=5",
+      "pub_date": 1794426900.0,
+      "article_url": "https://www.wired.com/story/i-trained-a-microduck-to-be-my-cats-butler/",
+      "image": "https://media.wired.com/photos/6af37240c46e83fb6f2598a7/191:100/w_1280,c_limit/AI-Lab-I-Trained-Simulated-Microduck-to-Dance-and-Do-Other-Fun-Things-Business.jpg",
+      "description": "An OpenAI model helped me teach the Microduck to waddle and moonlight as a tiny cat butler."
+    },
+    {
+      "headline": "3 Robotics Stocks To Own In November 2026",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZW5VV2ZWbVVlaF9NOUxNQ1RfNURSZm1RWnNlc3N2V2RQQi1BTlE3VEM2ejM0OFRoNlprM2RZNG1OR25fT0wxRUFwQXF0STlUWGMyVUZsaFVpT3pkLWZWSV9QOWRmblFfSVEtX0FJWVB0WE1TSXVRVXY2VzRKN3VqUnhMejdxNjEwZ25NUnI0TUhXSjZxVXpnd0dWQQ?oc=5",
+      "pub_date": 1794525853.0,
+      "article_url": "https://finance.yahoo.com/markets/stocks/articles/3-robotics-stocks-own-november-232413810.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/c82edf4e44f755b236a92ed8c3c8c9d6aacf2473271be79de0cb78de3521d5a4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fd8667990be0f7a973b8be81c8989089e.jpg",
+      "description": "The sudden 10% drop in Nvidia after Jensen Huang\u2019s resignation has shaken confidence in pure software and AI chip stories, pushing attention toward companies that put robotics into real world factories, warehouses, and infrastructure. That shift in focus creates urgency for investors who do not want physical automation to rerate without them. This article walks through three leading robotics and automation stocks from our screener and what sets each one apart. These three robotics and..."
+    },
+    {
+      "headline": "Eric Trump-partnered Robotics CEO addresses 'Terminator' fears as he sends combat humanoids into warzones",
+      "source": "Fox News",
+      "source_url": "https://www.foxnews.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQenhjWkZONTI4TVZzcFNUUWZrT3JhYW42WlpqNVdaaFFHXzBRSFJwRm9aY3dySUxic0ZEb04xQkdHM0xDVlVpZUIzemFTR0RBaHlhNnNEMVloSmswNW1Zb3FDMU1yVE1uM2pGN2FENmYwalZNVTE3Ny1nT0tWa0FPM2VYbi02eG5kSnB3Yk04NnJZQUM2S0lyNkJ6MkwwRHEtWnVYMGFOV3dtd0xvUmVQQlN6SnFaQmRiVld4WnFR0gHDAUFVX3lxTE02LVZCUGZoM0Iwb3JwT2Z3Z2hsek9CckxYdG5ONkFjeFAzR0ZIM3Rac2hSaUNPcl9LZ1Ryd3lYTlY2N0JtNU82X20xbDZUTGNxZTB1NG5ZaVZWUnYxSGdJYTROZDluRy1MeXM4TlF1NE52OGhrUVJsRzJnTXp6dW5GSDBJVDNIbmU5QV9Vd3ZLNjJMc1JtMnpvc3p0TzZWMXlRa296R0owaUVBb3hXT2JrSTdzX3NiSTF3cUZEN2RfaF95UQ?oc=5",
+      "pub_date": 1794597604.0,
+      "article_url": "https://www.foxnews.com/tech/eric-trump-partnered-robotics-ceo-addresses-terminator-fears-sends-combat-humanoids-warzones",
+      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/08/Foundation-Photo-3_001.jpg",
+      "description": "Foundation Future Robotics co-founder Mike LeBlanc says the MK 2 humanoid is ready to engage enemies with machine guns in Ukraine's combat zone."
+    },
+    {
+      "headline": "Here\u2019s What a $1,000 Investment in Kraken Robotics Will Be Worth by the End of 2027 if Undersea Drone Orders Keep Doubling",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbFZ1My1lTmpwQ3ZqbDc2LUNqaUVZYkZwbmJEZlVPZEhCanlEa1QyX1FrWHhxYUl0bC14VzZCbks1cV9uVVhxUUk5SlF3bkt1VnowYmhiYlZyazFJeEpfcDRkSXdycDNmN1hjallDUkJsNXVnU1hRbzhVQ2Jsb0pLYy1EemptaHZwMjdNZFFJTE16c2xJOGVPZld5UGVHakdqSmQxZjc4LVlxSjR2M2xZWDl4N3BxNVM0NGVFLUNmcDlNT3ZiaHlMRW9JOU03cjNLRGoxelVHamRTblpaMFRMMG9FSnlQcUZVWGhoNWlpNHdOQ1JsQnE1blNOcw?oc=5",
+      "pub_date": 1794551580.0,
+      "article_url": "https://www.fool.com/investing/2026/11/13/here-s-what-a-usd1-000-investment-in-kraken-robotics-will-be-worth-by-the-end-of-2027-if-undersea-drone-orders-keep-doubling/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc106e8399a1cb97a190d0312f33d406fba1ccf55-1280x853.png&w=1200&op=resize",
+      "description": "The future of defense is autonomous, and Kraken Robotics is helping fill this demand."
+    },
+    {
+      "headline": "The PLA\u2019s Push for Military Robotics",
+      "source": "CSET | Center for Security and Emerging Technology",
+      "source_url": "https://cset.georgetown.edu",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOU0dZWGFERUoyOWZOSnd3TzZhRVdnbW1UZzVkSENCalVNUEk1UjlQUW0xTGtGTjJnVE1mMThtX1NCeFFVZEpDYWhmT1ZUNXc2eWtJZUNCOGZHR19QY01QeG0xc1V4N0VNM1lfd0ZlQ3d5TFlXdnduUU9NN1RxNVlGQWF3?oc=5",
+      "pub_date": 1794400804.0,
+      "article_url": "https://cset.georgetown.edu/publication/the-plas-push-for-military-robotics/",
+      "image": "https://cset.georgetown.edu/wp-content/uploads/The-PLAs-Push-for-Military-Robotics_Social-Media-Card-700x366.png",
+      "description": "Drawing on over 2,000 open-source procurement documents published between October 2022 and December 2025, this report examines how the People\u2019s Liberation Army is pursuing robotics across the ground, maritime, and space domains. These include quadruped renaissance robots and ordnance disposal systems, as well as undersea platforms and satellite manipulation devices. The data reveals a military experimenting with still maturing, mostly human-controlled systems. Sensors, navigation, and software will likely matter as much as hardware for Beijing\u2019s military robotics ambitions."
+    },
+    {
+      "headline": "How Do I Teach My Daughter That Robots Are Not Her Friends?",
+      "source": "The Cut",
+      "source_url": "https://www.thecut.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqcTNQai1CTTljcnlvYmV4X01TNWNZY1dFZllnYzcxYVlicDlOdHBIYnlKbXhxbVRjR1JBVDZ2QmhhMGtheDZBR0gzN0JvNmIyOEZHSDJMZ0k0OWlRdVpFYVp2RGlqU1NlZE1aY0tIQ1o2cXYtUmxNSTJUTHA?oc=5",
+      "pub_date": 1794571225.0,
+      "article_url": "https://www.thecut.com/article/teaching-daughter-robots-not-friends.html",
+      "image": "https://pyxis.nymag.com/v1/imgs/4c6/daa/89f8a02997b55644239d4e9dd8b0901eb5-less-nice-to-ai.1x.rsocial.w1200.gif",
+      "description": "She treats chatbots and humanoid machines with so much kindness. I\u2019m trying to make her stop."
+    }
+  ],
+  "has_metadata": true,
+  "fetched_at": "2026-11-13T21:13:48.889475+00:00"
+}

@@ -1,0 +1,110 @@
+{
+  "title": "Google News",
+  "query": "ethereum",
+  "site": null,
+  "search_query": "ethereum",
+  "articles": [
+    {
+      "headline": "What Will Bitcoin and Ethereum Be Worth in 5 Years?",
+      "source": "24/7 Wall St.",
+      "source_url": "https://247wallst.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGl5QTZSV2hLYTJtZTc1b1ZMRU5oMktueloyaXQ1N2I2Nk80eHEwUzlfSExwemNsRDc2cXduenplM0RUaHFOU2ZQQXZ3VGQxMzBBaWp1VHhNZlUzOVJlUTZxRFYyRGhjanlHcnhMVTN0ZGZiTmltR19KSFdoUFlnaks0aWs2c1E5VGxoLV9BaTNBUnRSOW1yaUhTYzlOcFlySDdFRDVUbURWTkxXNXc?oc=5",
+      "pub_date": 1794418440.0,
+      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/11/11/what-will-bitcoin-and-ethereum-be-worth-in-5-years/",
+      "image": "https://247wallst.com/wp-content/uploads/2025/10/shutterstock-2116841900-medium-licensed.jpg",
+      "description": "Forecasts put Bitcoin at $166,000 to $1.2 million by 2030 or 2031. Here's what Bitcoin and Ethereum could be worth in 5 years."
+    },
+    {
+      "headline": "Nearly $600 Million in Crypto Longs Liquidated as Bitcoin and Ethereum Fall to August Lows",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS1FfMXF3WEE5NkV0aF9WYzBYb3BFTXRMMlktTWZmRUZrUGp0cHBhQ1VJOE5nUmN1dGJMOURzMWVLVFhkSGtOTGd1R3JZa3RFdmdqTnhVZUtzU09wLVhFUS1KeVNhekRlT2s4NkVfSjdyZ2xRTE1HcVJiNnROXzRGNl83UzY1MXRIQUl3NnhzbUo1MXVnTnQ3UDVvWG0?oc=5",
+      "pub_date": 1794534840.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/nearly-600-million-crypto-longs-015429440.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/0bf64da86efd78bf135b7d6c45ece42f9836b58e3ccfbbfe6ce2c568fbe12fef/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2Fcd95f6d21e25ae21a72b8d220024753f.jpg",
+      "description": "Crypto liquidations reached $680.81 million as Bitcoin and Ethereum fell to 3-month lows ahead of Friday's PPI data."
+    },
+    {
+      "headline": "Ethereum treasury firm BTCS sold ether at a loss to keep $64 million Aave loan healthy",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRHFhRk1sNXA0eVBZTHM2TXZRNXNPbl9DS1l2QmE4UGVSM2tEN2Z6RUJWa2JVVW4ta1BaSkpxVHpxMWZoejZtRl85WEY5b1JlZzFid3R0bUVvSHJmQUhxeDM2cXdCOGd1c1RWek8tUnRfZGQyeGF0cHpUMlM3dWhlSkVESWpWa1hsYXVTbVk4bk5uWExBc21jbFF0SzVtWHB4R2FXNUNNTkpVZ01iRVFMWm11cndISGhzSVNfSnRGQlRadERic2U1ZGpKcE0?oc=5",
+      "pub_date": 1794553529.0,
+      "article_url": "https://www.coindesk.com/markets/2026/11/13/ethereum-treasury-firm-btcs-sold-ether-at-a-loss-to-keep-usd64-million-aave-loan-healthy",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Most large cryptocurrencies decline on Bitcoin, Ethereum drops",
+      "source": "MarketWatch",
+      "source_url": "https://www.marketwatch.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYUdfX29ZdXR3c0hGZGV5WVdPUU5PbUNITHBkUVE1UFdqRm9WWTFQTU44dHotSXZBUEpDZGY5Ukt0N3VXMklYWXc2Mk9pSHhOTzBXVDJHNV9EWjJoeVotZElEY1RJUjd1V1RKZ0lKS3NKSzRfNUJ1bEwxcWtpenhULUhNdnJ6T2pMMGNUa2lkSTh1ZzlFRlE4YnJ6aEFFNTlnM2s3VEZyQ2dWeWNwem56U0xfSGlvekFTZXdFLUJB?oc=5",
+      "pub_date": 1794582000.0,
+      "article_url": "https://www.marketwatch.com/data-news/most-large-cryptocurrencies-decline-on-bitcoin-ethereum-drops-d61b89f0-c3eb49fad404",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Ethereum Foundation sued for firing cancer patient who objected to mandated suicide pledge",
+      "source": "Mashable",
+      "source_url": "https://mashable.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNckZvNmlIMDFlNldRN1hIMmNoY2ZqMGQ3SlpaZ29DTzU4NjV3RFFPOF9uaGl1eVRkUDJudWx0WGU5MktIRUszUUlYM2MzOVNTeTItLWFvdHg5Q1p1dmtGSXJUTTdyMDJ1LTk5cU9vN3RSY0hOb2stdkxFU2xxa25HZGtXaHRRVE0?oc=5",
+      "pub_date": 1794385967.0,
+      "article_url": "https://mashable.com/tech/ethereum-foundation-suicide-pledge-seppuku-sue-lawsuit",
+      "image": "https://helios-i.mashable.com/imagery/articles/045VD1jHpCJAt2Ikd7H5FLU/hero-image.fill.size_1200x675.v1794382017.jpg",
+      "description": "The non-profit allegedly told workers to pledge they'd die by suicide \"with a sword.\""
+    },
+    {
+      "headline": "Ethereum unveils quantum-safe accounts, with a costly catch",
+      "source": "CryptoSlate",
+      "source_url": "https://cryptoslate.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMk5SZ2x1eEpiZnh0VklfNmV4QjVUelN1OWlDaEhQYUpuM3BqY1A0RG1vUVJiNnpZRlItYXQyUS0wQU1JZ0ppWDNRMzhYWklsOGVMdGRra2xTMjcybUtUWG4zNE9FMVdUOTBPTVlnekZjTmszQVBCc2RQb2dQbUNpSWpic2tzY2VfNU80?oc=5",
+      "pub_date": 1794550800.0,
+      "article_url": "https://cryptoslate.com/ethereum-unveils-quantum-safe-accounts-with-a-costly-catch/",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/11/ethereum-quantum-gas-cost.jpg",
+      "description": "Ethereum researchers propose quantum-resistant accounts by 2027, with higher transaction costs until scaling upgrades arrive."
+    },
+    {
+      "headline": "Current price of Ethereum for November 13, 2026",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MRGQyakNqWFl5WXY5RVVpcWlRMm1GbG03cTJLSmpvRk0wcE1RcjI4eHJaajB3WkxwdWt5Mm1OUWdXTDJhMHE0TXFQeWhpTDNOVFVRa19FUk1YUFpuZHl1UVlGN2xILWlC?oc=5",
+      "pub_date": 1794578516.0,
+      "article_url": "https://fortune.com/article/price-of-ethereum-11-13-2026/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/11/Price-of-Ethereum-Nov-13.jpg?resize=1200,600",
+      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
+    },
+    {
+      "headline": "Foundation Launches Universal Ethereum Signer in Beta, First on Passport Hardware",
+      "source": "markets.businessinsider.com",
+      "source_url": "https://markets.businessinsider.com",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTUg5aEtibWpaSDZSTlVfdlAySmVGY19EX29mQWFBeXRHTmlfZFlCLXpRWHZRcERnVGpjajlpZnZMd1NqQ09sUF9zdnA5YTN5TWdBOWE3clRBN3NtLVRmVGwxUFY2QnJ3N1VIUEI0cjdnVTlTSXIzWU5GbVhUbm1JVk44TTFyMm9fOTFYNlpOV1FzTjlVSXJOT2hTRFduUDQ5VW1mbFk1WUN1VmVHOWtURE1qd2k0ajVDaG0yWnpOa19hb2ktMTNxOC1iTlB1Y29sZUVicnR3?oc=5",
+      "pub_date": 1794497833.0,
+      "article_url": "https://markets.businessinsider.com/news/stocks/foundation-launches-universal-ethereum-signer-in-beta-first-on-passport-hardware-1036756205",
+      "image": "https://ml.globenewswire.com/Resource/Download/6ff1c655-4212-49af-ae8c-ba4f9dc141c6/picture1.jpg",
+      "description": "BOSTON, Nov.  12, 2026  (GLOBE NEWSWIRE) -- Developed by Ledger cofounder Nicolas Bacca, the app runs on KeyOS, Foundation's open source operating..."
+    },
+    {
+      "headline": "Bitcoin, Ethereum, XRP, Dogecoin Crack as Trump Says 'We Don't Need a Deal With Iran': Analyst Warns BTC's Correction Could Deepen",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPOE1ab0x3eEp6dXlRdGpUUFktMEJYdkd3RlFEbWJ1Njh2MUp5cG1RWWRJaV8yamxsUVZTRGNjR1JTSkI0ckZ4NlpJVmtkbUEwakNvOUMxYTZTTnFxWDRpUmZqQ2NvZnlzOVFENWdVQ0tjMXNoQmdqN3pQaFAzRnltQ1BoWTUxUC1YMEFlZ0VmWVA0eVVkTlYyZ1RmWW4wTzdQQV92emExZTgwR29GS18zVzVkR194cnB4ZnZZeGJrQWxwY01LS3BiRzQ1ZDlKckp0cW5zTy04WmY4V1pqdkJRSGFyakJuZDVZZndBZUlkU1l6VjBOeDM4UG40eFNrc050VGR2WGJCU2NOQl9HN0w4cw?oc=5",
+      "pub_date": 1794534600.0,
+      "article_url": "https://www.tradingview.com/news/benzinga:2ee55bd2d094b:0-bitcoin-ethereum-xrp-dogecoin-crack-as-trump-says-we-don-t-need-a-deal-with-iran-analyst-warns-btc-s-correction-could-deepen/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "Leading cryptocurrencies plunged deeper on Thursday as investors weighed President Donald Trump\u2019s latest remarks on Iran.Crypto Market TumblesBitcoin fell below $71,000 for the first time in nearly three months, while Ethereum slipped below $2,000 as major cryptocurrencies faced heavy selling press\u2026"
+    },
+    {
+      "headline": "This 1 Important Signal Is Now Flashing Red for Ethereum. That's Why I'm Selling ETH Right Now.",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSjhxWGxZMTBUU29aWTdYeW40QW5MZ0hnSTdUYzZCNHRBV0dRbjJaeWVGa1VkWmxBUVlLNFl3SmZzWGtxWEQ4OWE0WG5uS0lVQURNaTJ5bnBIU29UN3kwa2cwdUhDZzZxcE9CSHFES0ZjbXROWlZiUHRILWZIZ2pBY2U5c3kyZHBFbFpmd1gxUmRMaUhJNEZfcw?oc=5",
+      "pub_date": 1794463200.0,
+      "article_url": "https://www.fool.com/investing/2026/11/12/this-1-important-signal-is-now-flashing-redgreen-f/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F893603%2Fangry-investor-with-smartphone.jpg&w=1200&op=resize",
+      "description": "Until Ethereum ETF inflows return, it may be time to look elsewhere for upside."
+    }
+  ],
+  "has_metadata": true,
+  "fetched_at": "2026-11-13T21:13:43.797943+00:00"
+}
