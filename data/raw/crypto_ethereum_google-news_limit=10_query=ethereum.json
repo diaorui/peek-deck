@@ -10,9 +10,9 @@
       "source_url": "https://thehackernews.com",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xVDhFQnpTY0hoNUhQU1dRelNlRzBURW5mZ3FQeXFBOHpaeWZad3NxT1RFY0lSVTQtY0RTZjBtRFpSN2tHV2l4VjVyRmlUWExZTU5kRU42bGxaVm41eVZON002RlVPZVVVc0pvLWh1WmNWYnd3WEs5VFpyTjgwUQ?oc=5",
       "pub_date": 1797517440.0,
-      "article_url": null,
-      "image": null,
-      "description": null
+      "article_url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1700-nu-rw-lo-l85-e365/crypto.jpg",
+      "description": "An AI-generated algorithm claims subexponential time against elliptic curve cryptography but remains impractical for 256-bit keys."
     },
     {
       "headline": "Bitcoin Fear, Ethereum\u2019s Rebound and the Altcoin That Standard Chartered Thinks Could Explode: This Week in Crypto",
@@ -23,6 +23,26 @@
       "article_url": "https://www.tradingview.com/news/benzinga:5b463984f094b:0-bitcoin-fear-ethereum-s-rebound-and-the-altcoin-that-standard-chartered-thinks-could-explode-this-week-in-crypto/",
       "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
       "description": "Crypto markets swung between renewed optimism and familiar caution this week, as Bitcoin, Ethereum and several major tokens tried to recover from recent weakness.Meanwhile, analysts highlighted sharply different themes: record Bitcoin short interest, a potentially massive Arbitrum forecast, shiftin\u2026"
+    },
+    {
+      "headline": "What Could $10,000 in Ethereum Be Worth by 2030?",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeEw0enV0S2ZRZGRXX0ZEQ0QtVEJYRXJsbHNKbWV5T1RnM2lfZXg5bG5GOVpWZmVkSnVhOWhmcl9TMkt5Z2daZDFEUjFaY0JDX0IwYW9Xd2dONXRBVUk3blh3MUp5cnM2ODhxRVZKMlAzb1BVdEhBS1hYVUdwRnJ3clN3OHBzWkVqdHkwdFBNWEt1T1VrQ2xj?oc=5",
+      "pub_date": 1797775209.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/could-10-000-ethereum-worth-140009503.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/e76a4d0b20ceb739cbc4273e158ff0a76eed021cb66a2bb53b16a62d5e79aa29/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2Fd86b4285338ed01c1307bd8e0aee3798.jpg",
+      "description": "Quick Read At about $1,315, ether is roughly 73% below its August 2025 record, so $10,000 buys about 7.6 ETH. By 2030, that stake could be worth about $6,100 in a deeper slump or more than $300,000 if Standard Chartered\u2019s..."
+    },
+    {
+      "headline": "Ethereum Got S&P Global's Best Blockchain Score. Why Does S&P Global Consider Ethereum Less Risky Than Solana for Lending?",
+      "source": "24/7 Wall St.",
+      "source_url": "https://247wallst.com",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNekFmQ1VSR0tGWGhzVElXdHpkd0FHM19wRkRGeGtva2RlWWFKVVpjMFV2bXBnNXdYQ1lBUkp5dXdWUC1qMFNjbElBSURMT1pPQ0dTVWIzQkFzQ01rcjhVOWVOMmV4ZEZtNDVOT05CYU0zQkxfV253YWxKclUydjlNZjNLS2FJSmE4dXVOcnpxc2Z1Vi02SUpHZ2xmYktkblR4RTliNkJTZGRvSXlCT3JQMEMyUzhtZXNzWm56R0V6YzdzdjFCOW1XNC01Ny1EWXBObXRSeldSYnZhUjVkdlg2N3hGR1ZsdVRKUTRPLXZ1V21RM0VvWXpqS1NqUDB6LXFLV3NQTFhYNA?oc=5",
+      "pub_date": 1797792600.0,
+      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/12/20/ethereum-got-sp-globals-best-blockchain-score-why-does-sp-global-consider-ethereum-less-risky-than-solana-for-lending/",
+      "image": "https://247wallst.com/wp-content/uploads/2026/12/shutterstock_1978998263-scaled.jpg",
+      "description": "S&P Global assessed four blockchains for lending risk, with Ethereum earning the top score. Solana lost points on two issues."
     },
     {
       "headline": "Binance retail traders cut Ethereum longs to 54.3% as price climbs to $1,550",
@@ -45,24 +65,14 @@
       "description": "Developers also agreed on a mechanism to enable quantum-resistant accounts without smart contracts."
     },
     {
-      "headline": "Exchanges move coins off exposed keys, Ethereum's Drake warns of a worse attack",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdzEwRkJlbUo0aVpqZzZQUUUxY1VjRl9LcExfcFBmYlNDNk5fRnRzcGIzQ1hrdm1Ca0VJaEEyRHVzX2JBTTJUSV9ZU0FiNnB4dHJ6VlIxZmw4LXJrQjNtaFcyV3Nsa0o2YnhKNWI1QVd5WExNYTVWTVota2g1Z2M0MVZEM1M3TXJmZ0JVRFc0Y3Q5VEdlc0MyUnVCTk1QeF8yQm5LVE01Rlo1VkwwZThjRk9DczZYemNDRDdSVVlUTWZLZw?oc=5",
-      "pub_date": 1797526343.0,
-      "article_url": "https://finance.yahoo.com/video/exchanges-move-coins-off-exposed-keys-ethereums-drake-warns-of-a-worse-attack-165223846.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/cf4aeb07f74d7cc87a77beead42dd4555a58829049823ebbc7dac273ed0e30ee/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fdailywolf-thumbnail-website-1217_9607.png",
-      "description": "The anti-crypto army is back: Sherrod Brown, the senator the industry spent $63 million trying to defeat, will now chair the committee overseeing crypto exchanges, prediction markets, and derivatives. Host Scott Melker breaks down what that means alongside Elizabeth Warren and Maxine Waters' return, plus 919,000 bitcoin fleeing quantum-exposed addresses, an urgent Tornado Cash warning, Howard Lutnick's fiery Senate testimony, Coinbase (COIN) tokenizing BlackRock (BLK) ETFs, and Robinhood's (HOOD) bid for a national trust bank charter.\n\nDisclosure: Yahoo Finance has a partnership with Coinbase."
-    },
-    {
-      "headline": "Coinbase\u2019s Base forms 33-member group to ready wallets for quantum threats",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR0dWakJQVnVuSU1RSHRsSTAwVUJQMHN4TDh1bjZhWkpKZ3h4Nmw2SnJ4TWxsejVPMGRmdnNKUk9HSFhGNzhtNUdwN3FZUEJGSGNmNnl3dDdPTU1JUTBuZ2JXQkZHWWdPTnFpTS1yclVqRjRxdGlabV94VFFmRV9nYTR1c0lLeG03cFp4OE9RcUdKeUtHMC1wTkR6eENhaF9zeEd3MDhFNkhGMlowUWQ4VXFOU0RVNjdST2VTWTdlaw?oc=5",
-      "pub_date": 1797530400.0,
-      "article_url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
-      "image": null,
-      "description": null
+      "headline": "Ethereum's Buterin explains why Bitcoin's recovery will be hard after worst sell-off since 2024",
+      "source": "AMBCrypto",
+      "source_url": "https://ambcrypto.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdy0xNy1CUXN4SzFqNjQzUVpBU09idld5TVBnVGRUN2QxZXZsRWNmRTdCc0FoTlVzRHlrU29qWVpkbDFYTUl1OE1obGNsRHZ4VUp2X1RwWUhPemRLTHc0YkRNMTFNSmVOT012QndtNm9CVTBqVU1PRDdoRkEzWWIwZ21uVmt3TFMwbEZrTF9acERNdGMwX2V2cEFvMHZ5bVNGRXFZOElGelRzNUlxZEVWSHB0UHlwVnc?oc=5",
+      "pub_date": 1797652800.0,
+      "article_url": "https://ambcrypto.com/ethereums-buterin-explains-why-bitcoins-recovery-will-be-hard-after-worst-sell-off-since-2024/",
+      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/Editors-10-e1797591629932.png",
+      "description": "For the first time since at least mid-2024, Bitcoin has fallen harder than every other major cryptocurrency."
     },
     {
       "headline": "Cryptocurrencies Price Prediction: Ethereum, Bitcoin & XRP \u2013 American Wrap 18 December",
@@ -75,36 +85,26 @@
       "description": null
     },
     {
-      "headline": "Ethereum's Buterin explains why Bitcoin's recovery will be hard after worst sell-off since 2024",
-      "source": "AMBCrypto",
-      "source_url": "https://ambcrypto.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdy0xNy1CUXN4SzFqNjQzUVpBU09idld5TVBnVGRUN2QxZXZsRWNmRTdCc0FoTlVzRHlrU29qWVpkbDFYTUl1OE1obGNsRHZ4VUp2X1RwWUhPemRLTHc0YkRNMTFNSmVOT012QndtNm9CVTBqVU1PRDdoRkEzWWIwZ21uVmt3TFMwbEZrTF9acERNdGMwX2V2cEFvMHZ5bVNGRXFZOElGelRzNUlxZEVWSHB0UHlwVnc?oc=5",
-      "pub_date": 1797652800.0,
-      "article_url": "https://ambcrypto.com/ethereums-buterin-explains-why-bitcoins-recovery-will-be-hard-after-worst-sell-off-since-2024/",
-      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/Editors-10-e1797591629932.png",
-      "description": "For the first time since at least mid-2024, Bitcoin has fallen harder than every other major cryptocurrency."
-    },
-    {
-      "headline": "Ethereum ETF Feels the Weight of a $2.73 Million Investor Exit",
-      "source": "TipRanks",
-      "source_url": "https://www.tipranks.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcEhBYnRoZVh3bFBZOHk0cnZGYVpBX1FaVC1QWGFYaEFpQXRjbE1kQ1VidzRJWGNvem5jcER3WjFqM0NjaElsRC00M0gwVUtVaC1UcGNzc3pzR29XaU5IYkZDMGphM2VPTm5IVDZPcWFXNW5zWnVDblI2UEFpSmF0VEdYRUJRV1UxVmxVRXNqbVItdC1Gd3Z4dnNvSUF0U181M2h1aDFRdEx4RzM0?oc=5",
-      "pub_date": 1797674610.0,
-      "article_url": "https://www.tipranks.com/news/cryptocurrencies/ethereum-etf-feels-the-weight-of-a-2-73-million-investor-exit",
+      "headline": "Ethereum Just Overtook USDT Again, But There\u2019s a Bigger Story Hiding in ETF Flows",
+      "source": "Benzinga",
+      "source_url": "https://www.benzinga.com",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVFN1eE9RWDV4SkJqU21DaXRiVzhtYURLMUpCYjhRYWRYeTJabHZvdXlHWlZIS2FGRFVqejdqQ0JMaFRIYXpST2dLdFNrVXNyQng2U3ZBdExzcm1DWlc0enZUb19xc2ZNNlZMVWt5d0t6VUFPN09ReGFMcWJ5WjMxRTkzamkzUWxxdmVlZ2hNa0txdVpBUW9DbnQxTUVBdWxrbm5QbDNVRnBNR2l5bHdQbVV6aWpHRXJXMDVXTXQxLXpLUFJLb3VmZk9XcHNEaklUdkFpeDhB?oc=5",
+      "pub_date": 1797610124.0,
+      "article_url": "https://www.benzinga.com/etfs/specialty-etfs/26/12/64298886/ethereum-just-overtook-usdt-again-but-theres-a-bigger-story-hiding-in-etf-flows",
       "image": null,
       "description": null
     },
     {
-      "headline": "Ethereum gets a perfect score from S&P Global",
-      "source": "TheStreet",
-      "source_url": "https://www.thestreet.com",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSjNxMENmMUxvSjZHR0Z1R2JPd2dSQTNvUWlXMWFORWpmUGw4MG41dkMzSmZVV2tYZnFGeUQycVlLZDkyMUNWVGlnamRHakNVVlFLcllSV2d0UmY3bjZ0d1oybGZNa3EtMExQWDg2Z2l2R01TNU94UnFJTXpJaGVRMmExdmVfX3V0YXRRMnZB?oc=5",
-      "pub_date": 1797609633.0,
-      "article_url": "https://www.thestreet.com/crypto/markets/ethereum-gets-a-perfect-score-from-sp-global",
+      "headline": "Coinbase\u2019s Base forms 33-member group to ready wallets for quantum threats",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR0dWakJQVnVuSU1RSHRsSTAwVUJQMHN4TDh1bjZhWkpKZ3h4Nmw2SnJ4TWxsejVPMGRmdnNKUk9HSFhGNzhtNUdwN3FZUEJGSGNmNnl3dDdPTU1JUTBuZ2JXQkZHWWdPTnFpTS1yclVqRjRxdGlabV94VFFmRV9nYTR1c0lLeG03cFp4OE9RcUdKeUtHMC1wTkR6eENhaF9zeEd3MDhFNkhGMlowUWQ4VXFOU0RVNjdST2VTWTdlaw?oc=5",
+      "pub_date": 1797530400.0,
+      "article_url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
       "image": null,
       "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-20T15:36:28.616536+00:00"
+  "fetched_at": "2026-12-20T19:49:30.550541+00:00"
 }

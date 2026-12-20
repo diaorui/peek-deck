@@ -5,6 +5,16 @@
   "search_query": "robotics",
   "articles": [
     {
+      "headline": "Robots are already on the battlefield \u2014 and techno warfare is just around the corner",
+      "source": "New York Post",
+      "source_url": "https://nypost.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQXBhQVJFZDloTEZmTGVyY29DTjVmY2RGMWwwWnViS3I1a0JlUlVSTFZjZU9sazRZNjhHVXg4ZUYtWVFVMTFMM0I5M212SnJSLWJOQkMwMDZqOEJSeEFvV2VOUktGaWh5NnFVRlFkRDVEbFRzV25BTkpiWVRlUUtTV2E5RkhlbEFJWG1Jb3o4QXhXOUpDX29lOElKMVFJaXBrSUFiTDFoR0NCVzZNUEtDS3FwWjRidw?oc=5",
+      "pub_date": 1797775200.0,
+      "article_url": "https://nypost.com/2026/12/20/tech/robots-are-already-on-battlefields-and-techno-warfare-is-just-around-the-corner/",
+      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-w30dkd0gl-1797632403058.jpg?quality=75&strip=all&1797614455&w=1200",
+      "description": "\u201cBattlefields in Ukraine are saturated with drones, and ground robots are playing larger and larger roles,\u201d said one expert."
+    },
+    {
       "headline": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
       "source": "Google for Developers Blog",
       "source_url": "https://developers.googleblog.com",
@@ -15,21 +25,21 @@
       "description": "Go agentic across robotics domains in Google Antigravity with plugins for interactive control, calibration, SysID, simulation, hardware design, and HRI gesture curations."
     },
     {
-      "headline": "New Jersey\u2019s First Robotics Engineering Major Launches at NJIT in 2027",
-      "source": "NJIT News",
-      "source_url": "https://news.njit.edu",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRExhV1Q3cVIzMHNJZmplNWlCUC1sUGlncV9zNGdjRFlpcDFoN3I3OEVqNnBaVVVnaURXUzFhVkRLTmkyRlJWQlFzbjZqNmF4QUhveERrR3k2VERibDBnUFNOeGJwU2FjUFBwVmxnOU1mSUR1TGdNRmNQT2FKMkxUQXBZTlphOTUxejJvUkp3?oc=5",
-      "pub_date": 1797525214.0,
-      "article_url": "https://news.njit.edu/new-jerseys-first-robotics-engineering-major-launches-njit-2027",
-      "image": "https://news.njit.edu/sites/news/files/2026-12/final_20260914-DroneLab-200_RESIZE-121726.jpeg",
-      "description": "Robots of all shapes and sizes are now a common sight in healthcare, entertainment, agriculture, manufacturing, space exploration and even on city streets. They operate in homes and industrial settings, improving safety, efficiency and productivity. With demand growing worldwide for a workforce skilled in robotics, New Jersey Institute of Technology is responding by introducing a new major: a Bachelor's of Science (B.S.) in robotics engineering."
+      "headline": "Exoskeletons and Sock Robots to Aid Japan\u2019s 100,000 Centenarians",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY1Q1dXcydW5wdjIwWll0dlB3MU94V0d0ZFpXNm5BZVZ3TWJwLWtINldsMWlqVWdpUnJUcm4xNFV2VWloMHBUZ3N0RG0wYmNvdExpZ2NodVNBbmFndEtaQnEzQnJFdm9ILVRKNE5WZWR0dy12ME11dW81TUpITGViWmc5aE5OdTdVMGFmV2FZVGxEemZnY0Zabml2aHFJdw?oc=5",
+      "pub_date": 1797612900.0,
+      "article_url": "https://www.wsj.com/tech/exoskeletons-and-sock-robots-to-aid-japans-100-000-centenarians-f34ca598",
+      "image": null,
+      "description": null
     },
     {
       "headline": "The Steel City's future may belong to robots",
       "source": "Axios",
       "source_url": "https://www.axios.com",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUWQxM2ZmV2xyNUZWSFVlMjczZnJWXzQwNzg2eFpmMkp2N0lWU0tyYTFEeERLS3RZU20xT2E2SDA2MlNjbS0zelRyS01hZjlJazVoZUkwTW12M1MyMzNhVjhFa0h6ZmtFZzNRNmROWkZ5amJGUGd4bDgyVm9vMU54N09rekZENjk4VVR4dzdtSWh3R3FB?oc=5",
-      "pub_date": 1797709213.0,
+      "pub_date": 1797708052.0,
       "article_url": "https://www.axios.com/local/pittsburgh/2026/12/19/pittsburgh-robotics-economic-renaissance",
       "image": null,
       "description": null
@@ -45,34 +55,14 @@
       "description": null
     },
     {
-      "headline": "Liquid electrodes in silicone tubes offer new opportunities for soft, self-sensing artificial muscles",
-      "source": "Tech Xplore",
-      "source_url": "https://techxplore.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaF9yMFRFSDlEakxDQ0FWUXVLcWZpZGptNWxsZ3k5elZiUjN1NnJrWm96Q3FMVmpWWlRZUnRnUzN1b1duWDZ6QmluR25nSXlxY09vWVRFa0RoX18yaFQ1Qlpkc3o5N2ctU1pxMzk0a1Z6MkVTZTFMLUtMQlQydldLSFYzX1FEYVRqdjhzaFQ5aGw?oc=5",
-      "pub_date": 1797696601.0,
-      "article_url": "https://techxplore.com/news/2026-12-liquid-electrodes-silicone-tubes-opportunities.html",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Exoskeletons and Sock Robots to Aid Japan\u2019s 100,000 Centenarians",
-      "source": "WSJ",
-      "source_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY1Q1dXcydW5wdjIwWll0dlB3MU94V0d0ZFpXNm5BZVZ3TWJwLWtINldsMWlqVWdpUnJUcm4xNFV2VWloMHBUZ3N0RG0wYmNvdExpZ2NodVNBbmFndEtaQnEzQnJFdm9ILVRKNE5WZWR0dy12ME11dW81TUpITGViWmc5aE5OdTdVMGFmV2FZVGxEemZnY0Zabml2aHFJdw?oc=5",
-      "pub_date": 1797774936.0,
-      "article_url": "https://www.wsj.com/tech/exoskeletons-and-sock-robots-to-aid-japans-100-000-centenarians-f34ca598",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "I Made a Mess at Work and Hired Robots to Clean It",
-      "source": "CNET",
-      "source_url": "https://www.cnet.com",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JMG1Yd3dEX2JjbWcxMFdNVWZOWlZITG1Yc2g2bFBPa2ZGNkVoMFFjcTRDWjUxT2hUQ0xCZHd2eHdHa3hha0ZNRGI1dFNnYW1UeWlNN2doZHV5VklSd2JTNVV4WHB4S2s2XzBMMF9CcG9CQQ?oc=5",
-      "pub_date": 1797771600.0,
-      "article_url": "https://www.cnet.com/videos/robot-vacuums-tested-on-office-mess/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Opt-2_Clean-22.png",
-      "description": "Can remote-piloted robots handle a real office mess? We paid TAU Robotics $30 an hour to find out."
+      "headline": "HD Hyundai Robotics Edison Chouest",
+      "source": "NOLA.com",
+      "source_url": "https://www.nola.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONHY2QmRRRGU0OUZITGdXd29kUnlYUXpONWFsbGt1QmZ1MExhUmtpajRxbjMyb3JRYmt1N3FFZUtQR3BqT2dwUDVQVnRPLTdrREg3ckpFc1lMU2lhV3plS09qd2M2SGZlQTVXZ0szYmNNVDhrVmJUQTZiWE1ZTkhXeGkwMVRsV19zTEcyVmYwZ3JfbTZzRkNNWF9KVERKMmZxUGU4Wm9n?oc=5",
+      "pub_date": 1797787680.0,
+      "article_url": "https://www.nola.com/hd-hyundai-robotics-edison-chouest/image_a4905f76-5ace-4caf-8852-2900a2f97069.html",
+      "image": "https://bloximages.newyork1.vip.townnews.com/nola.com/content/tncms/assets/v3/editorial/a/49/a4905f76-5ace-4caf-8852-2900a2f97069/6b22cb084a5f6.image.png?crop=1066%2C560%2C0%2C165",
+      "description": "An aerial view of LaShip, the Edison Chouest Offshore shipyard in Houma, Louisiana, is shown in an undated drone photograph. In May, HD Hyundai Robotics announced it had made a"
     },
     {
       "headline": "Robots powered by advanced AIs are becoming a reality sooner than expected",
@@ -95,16 +85,26 @@
       "description": "Twelve former Foundation workers detail financial crunches, exhausting shifts, and product delays at the high-flying robotics venture advised by Eric Trump."
     },
     {
-      "headline": "Robots are already on the battlefield \u2014 and techno warfare is just around the corner",
-      "source": "New York Post",
-      "source_url": "https://nypost.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQXBhQVJFZDloTEZmTGVyY29DTjVmY2RGMWwwWnViS3I1a0JlUlVSTFZjZU9sazRZNjhHVXg4ZUYtWVFVMTFMM0I5M212SnJSLWJOQkMwMDZqOEJSeEFvV2VOUktGaWh5NnFVRlFkRDVEbFRzV25BTkpiWVRlUUtTV2E5RkhlbEFJWG1Jb3o4QXhXOUpDX29lOElKMVFJaXBrSUFiTDFoR0NCVzZNUEtDS3FwWjRidw?oc=5",
-      "pub_date": 1797775200.0,
-      "article_url": "https://nypost.com/2026/12/20/tech/robots-are-already-on-battlefields-and-techno-warfare-is-just-around-the-corner/",
-      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-w30dkd0gl-1797632403058.jpg?quality=75&strip=all&1797614455&w=1200",
-      "description": "\u201cBattlefields in Ukraine are saturated with drones, and ground robots are playing larger and larger roles,\u201d said one expert."
+      "headline": "Amazon\u2019s Robot Built For Household Chores Is Clumsy But Charming",
+      "source": "Bloomberg",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa1F5ZDVTbG9IaDVkaEdndU82M2ZKX0o0eXEyMHFfVzlvMWNZMzhIbC1HaVo5Q1ZYaHdrNEhPRTF0VjUzQUlKZE1pZVNiNHVmUjBqVkpuVnRLbmJLeGhxTnNtSkpjMFVqWGpYeXN2eU1MUlNER2JfS0FxanM0VjlhLUpWc0FCaGs0R1VsN3N3cWpfVjM0N1ZTTEVvd2F1eFlOdklLbXhIMldjS2U0TE5WQzJsQW9jQW5y?oc=5",
+      "pub_date": 1797603309.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "I Made a Mess at Work and Hired Robots to Clean It",
+      "source": "CNET",
+      "source_url": "https://www.cnet.com",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JMG1Yd3dEX2JjbWcxMFdNVWZOWlZITG1Yc2g2bFBPa2ZGNkVoMFFjcTRDWjUxT2hUQ0xCZHd2eHdHa3hha0ZNRGI1dFNnYW1UeWlNN2doZHV5VklSd2JTNVV4WHB4S2s2XzBMMF9CcG9CQQ?oc=5",
+      "pub_date": 1797771600.0,
+      "article_url": "https://www.cnet.com/videos/robot-vacuums-tested-on-office-mess/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Opt-2_Clean-22.png",
+      "description": "Can remote-piloted robots handle a real office mess? We paid TAU Robotics $30 an hour to find out."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-20T15:36:35.973484+00:00"
+  "fetched_at": "2026-12-20T19:49:30.300362+00:00"
 }

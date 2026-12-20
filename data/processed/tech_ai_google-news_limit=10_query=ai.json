@@ -5,6 +5,16 @@
   "search_query": "ai",
   "articles": [
     {
+      "headline": "AI bot phone calls are turning the tables on call centres",
+      "source": "BBC",
+      "source_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51bDhEb0hST01jdHBpY3hHVU5ObDRZMDVLd1ZWOHpNNC1YN0JFdlNPRE0tdENrQ3dfMUhfY3A3UUt2dlFIcTNRU3YwVDZfVzRGWGFqS09XNk5seVE?oc=5",
+      "pub_date": 1797727233.0,
+      "article_url": "https://www.bbc.com/news/articles/cm0eve81dlxro",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
+      "description": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning."
+    },
+    {
       "headline": "Opinion | How Can A.I. Be Moving So Fast and Changing So Little?",
       "source": "The New York Times",
       "source_url": "https://www.nytimes.com",
@@ -15,96 +25,86 @@
       "description": null
     },
     {
-      "headline": "Timoth\u00e9e Chalamet calls for AI guardrails while hosting \u2018SNL\u2019",
-      "source": "NBC News",
-      "source_url": "https://www.nbcnews.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUUlTZEhqZm5yeldMZ3N4VTlYM3k0UFpyZ2JaYkwtQ3JfM1Y2aUVxRDRJclpPR2V2X1kybU56U0owSW9lSDcxa3VoV2g1b0JMdENpNVhtYWdmYjVSODhqNGZ4SVoyZTZqUFhKdDlyUUxYTHl0c3NnMVpEV251UEM3VUZxYTZoWENmYkpxdjF1MHdHTTRPR3p5MFdDbFY0QQ?oc=5",
-      "pub_date": 1797753540.0,
-      "article_url": "https://www.nbcnews.com/news/us-news/timothee-chalamet-calls-ai-guardrails-hosting-snl-rcna615581",
-      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261220-snl-chalamet-cc-0240a-71e328.jpg",
-      "description": "Concerns related to AI have mounted amid a string of recent tech outages and hacks."
-    },
-    {
-      "headline": "Timoth\u00e9e Chalamet Delivers Passionate Anti-AI Speech During \u2018SNL\u2019 Goodnights: \u2018We Don\u2019t All Want to F\u2014ing Die\u2019",
-      "source": "Variety",
-      "source_url": "https://variety.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMDRaSFpvaEszbU9mUU1FYlI0MjE4N3o4cEtjcDBOQ2tFZEpyeXc0UUxLSHdIdC1OZnA5c2l3aWJuWE5za3g2dlhTTGRfek96TVNhSm5Jd0dzeF9MQXVpam1JMk5MOGZPS0FaTldHaS1DQ3RPRGU5M2VhZnp2M3l2eGFVTUM2azNa?oc=5",
-      "pub_date": 1797746820.0,
-      "article_url": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Saturday-Night-Live-goodnights.jpg?w=1000&h=563&crop=1",
-      "description": "Timoth\u00e9e Chalamet closed out his latest \"Saturday Night Live\" hosting gig with a surprise rally against artificial intelligence (AI)."
-    },
-    {
-      "headline": "Timoth\u00e9e Chalamet Drops F-Bomb Live While Warning About the Dangers of AI on \u2018SNL\u2019",
-      "source": "People.com",
-      "source_url": "https://people.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWDVjY2xRek94V0pOQ2xPT3dpYm1nMERqeS1FdHpUemJjcGhYaFl1WThmQTAxQ1BVOUJKWndPSWRfSWQ5djBPTWNlcVdkcjN2ZVhCUlFDNzRLNjM2aVhJZVNReGo0c1h0NXlSMkVybTBrbXVETXE2Z0NENVNGb2VYNENsZ2Z6alhITmFYMy1yN1R4dw?oc=5",
-      "pub_date": 1797778309.0,
-      "article_url": "https://people.com/timothee-chalamet-drops-f-bomb-hosting-snl-christmas-episode-12399017",
-      "image": "https://people.com/thmb/dcJFXJOfZVLsCARNugUVTtCps2Q=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(749x0:751x2)/timothee-chamalet-snl-122026-2-0556eb550d444e51ab2ee96b6a08397c.jpg",
-      "description": "Timoth\u00e9e Chalamet dropped an uncensored f-bomb during an impassioned speech about A.I. on the Christmas episode of \u2018Saturday Night Live\u2019 on Saturday, Dec. 19. It was the \u2018Dune\u2019 star\u2019s fourth time hosting the comedy sketch show."
-    },
-    {
-      "headline": "America's competing visions of Jesus enter the AI age",
-      "source": "Axios",
-      "source_url": "https://www.axios.com",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNHBnZG9WZGlUUmN6LTNjVWdZT0FOak53bmJqSHp0UXlBQUliZXFDcHlZV1NwWTB0dzNiMWhXVGVsZjAzTVBXdVduMzFqUjdnNVNMTllVbno1VlphQkx6QTV6TFlqM180Y1NkT0I1VFJ3WFpPZGVmNFZFR1pnc2hNeFFZeFh3VmNVRkE?oc=5",
-      "pub_date": 1797776165.0,
-      "article_url": "https://www.axios.com/2026/12/20/americas-competing-visions-jesus-ai-age-hollywood",
+      "headline": "Grok Builds uses AI to compile iOS apps in a cloud virtual Mac, with caveats",
+      "source": "AppleInsider",
+      "source_url": "https://appleinsider.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMWNwRmp5d0R6MGczRkF0QmJ0VFB3S0pFZTJQSVVZMEM5dnNqVUE3aTFnYUZ2a3QtUFJiTTcxVE9IdFdVcFVGcXpfcDdXTmRuclp6eTlkbmx2bGo2c2ttVUJFZlZXeWxMMDZEU1lnV1haVEJFc21qMlI2eFZvR1dVeWZYRHBaRlJ0SDdacjV0emg4azRaWUlleXN3aVBYZTVqWDdsWGcxMG9YVUhqZEtHQjZyVmRmZGptTHc?oc=5",
+      "pub_date": 1797794340.0,
+      "article_url": "https://appleinsider.com/articles/26/12/20/grok-builds-uses-ai-to-compile-ios-apps-in-a-cloud-virtual-mac-with-caveats",
       "image": null,
       "description": null
     },
     {
-      "headline": "A 160-year-old paradox behind the AI boom may be breaking: Chart of the Day",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ0FuV2JEVWJSLUxTQWd5YThQbDBSay12UmpaWnVaRTFZVlp2WlY4R2ZYd0lrVG9jbUNDWjVLVlFYanAxaWx6NmlCRHVONkpNY21mMTN6eHpZYzNvQ2tzc0VzQ3lUaGdMcEhaS21OQk5RblhtR2xJakVwNG9xWWFJRENPbVdueVlyRVNwVHJpRVA3aGh2Z3VYQ25NOHkyMS1fX1A3NWZWdlN3QTRZTHBXT3JwWDdRd0gydjF6V1U1VXRROWFQdURYTlpOZw?oc=5",
-      "pub_date": 1797775200.0,
-      "article_url": null,
+      "headline": "Second Google engineer resigns publicly amid AI concerns",
+      "source": "ABC7 Los Angeles",
+      "source_url": "https://abc7.com",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjZVlqX2M2OWM3aFREV0NzSzJWYWo1NmtFendiQ21sOHFyRjVhR0lQejBTbUJmQlBkMFpuREx3aTNGNTlVWXc1YWhFbVA?oc=5",
+      "pub_date": 1797792999.0,
+      "article_url": "https://abc7.com/videoClip/20182335/",
+      "image": "https://cdn.abcotvs.com/dip/images/20182334_121926-kabc-8am-ai-concerns-vid.jpg?w=1600",
+      "description": "A second Google engineer has resigned because of concerns about artificial intelligence safety."
+    },
+    {
+      "headline": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
+      "pub_date": 1797788394.0,
+      "article_url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108573833-17975416462026-12-17t210639z_249033300_rc2w9paovus2_rtrmadp_0_usa-trump-epstein.jpeg?v=1797541697&w=1920&h=1080",
+      "description": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act"
+    },
+    {
+      "headline": "Chips Export Controls Pass Senate, Head to House for Votes",
+      "source": "Bloomberg",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyYnV1a19jRUVRaTJMcTE0VGVILTJWcnJsYjlfb0RZbGg5TndIVDFRSFhpNHg3SnR5MnJ2a2VJLUM1cUo5MlF0aXJIeVdCV3ZoNHROdFozVnZqWmFwMFRuS3hCem1HbGJHbWFKNUEycUx1Q3ZZZENIX24yOHNMVlFNRnhhZlZ4R0kza055QmxRU3hiaEwyRkhUdDU2MTVpNno2Z3MxbQ?oc=5",
+      "pub_date": 1797787565.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
       "image": null,
       "description": null
     },
     {
-      "headline": "How To Use AI At Work And Strengthen Critical Thinking",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOEE0NWU5bDNwM2VWbGRNSzlpX0liNTZpSU5YYzJiU3VJa1VyeVRNbkpvbUJvUjNpcVRsWTF1VmZFRXQtcFpTZ3dhcXR6b2VpS2lZeS1LZUdVaktmTWVkekxnWmRfRi1mTEZTZHVpM3Y0dVczNGY1TkVTVlFxWWVBdTZxVVlVWl9oa3lNTkZIOGN1TWd2QTB1UUFIbnpjNnc?oc=5",
-      "pub_date": 1797779642.0,
-      "article_url": "https://www.forbes.com/sites/niritcohen/2026/12/20/how-to-stand-out-at-work-when-everyone-uses-ai/",
-      "image": null,
-      "description": null
+      "headline": "Senate Passes Sweeping AI Chip Export Controls, House Vote Next",
+      "source": "Newsweek",
+      "source_url": "https://www.newsweek.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZUZHVk5nUktVUWZ0QWpyWV82cFphUEJZbldKM3lXUTVjakl4RFJKSnhiRHBVaHRvZ1llQVhZTzVPelhGWTlPSGRqbkdGTXdFRjdvdFJ3ZU92NHlFcWNETy1pcnZvd05LSGh3NVc0azUwSFB6QkxDVnpKek5QVTI0dEhGZlRJbjRz?oc=5",
+      "pub_date": 1797793380.0,
+      "article_url": "https://www.newsweek.com/senate-ai-chip-export-controls-china-house-vote-12844240",
+      "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2308123818.jpg?w=1200&crop=1",
+      "description": "The bipartisan legislation would tighten restrictions on Nvidia chips and semiconductor equipment. The House is scheduled to vote Monday."
     },
     {
-      "headline": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "source": "BBC",
-      "source_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tY3RRem5TVVRiRXM2bndKbFJDZDNoODA0aF9IY1E4NWRFNTYwVVVtZnZCekh6Yk8yeWhmM25lcGJWUGFrWTVuMEx3UzJXYlRyMHJZQTEwWjhYaGs?oc=5",
-      "pub_date": 1797721529.0,
-      "article_url": "https://www.bbc.com/news/articles/cwgklldrp8lko",
-      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
-      "description": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures."
+      "headline": "Timoth\u00e9e Chalamet drops F-bomb on 'Saturday Night Live' in unscripted plea for AI guardrails",
+      "source": "Fox News",
+      "source_url": "https://www.foxnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQmNnQm5WN1ZlR1M5UWRMbzBSTlI5dlJvRmVWN3A2MHBETjFsYlkyYkZncUJURFlscmVXU2NJOG1fa0g4MTI3bVVReTRDUjUyYnBVcDdKNThtYmNka19WeGNXWk8zRFhialFlWXR6bkx0ZEZWSXdKUE5LdU92ZkNrUGM5dV9OUExIMFJuSkp0cWxDazRQVG16TU0tc3Bpc1N5VzZ4RE0za0hzcHo2aVRPcjRsMDhuVjZWZFHSAb8BQVVfeXFMTmNmSnc5X1FtMVJZQ3JvZllkZVJoYnJES0lfWFlmMjNhbmRnQlhHUVEtUVE3ODNpUkNmZUNWSE0wb1JscmhTRlRhQTFvcl9ZYThvZ1ZBMDk2NmtIVnNjLWMwM0I4WnVLYmRXeFNjMlMteEJlRjhPT1pJbjI2cTdMbGpUZW02ZkdvYnhCNV9uZ01qWlJYVW5ZcEFTTlROUEhPOHdRZzI3VEhCZURnVFZxaExwR19FLVNLZFdmRFhkWlU?oc=5",
+      "pub_date": 1797791538.0,
+      "article_url": "https://www.foxnews.com/entertainment/timothee-chalamet-drops-f-bomb-saturday-night-live-unscripted-plea-ai-guardrails",
+      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/TC-1.jpg",
+      "description": "Timoth\u00e9e Chalamet went off-script during Saturday Night Live's goodnights, demanding AI guardrails before dropping an uncensored F-bomb live on air."
     },
     {
-      "headline": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5",
-      "pub_date": 1797670832.0,
-      "article_url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
-      "image": null,
-      "description": null
+      "headline": "\u2018SNL\u2019 host Timothee Chalamet calls for AI guardrails in closing segment",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUcFNVSVNrNDY2SXZvZm5Tb21ubmY3YzMxODQySklvVzQzYkNGei1Zbm5Sc1RXZWkzeUZYVHY5cEdhcHdWTEFRMThMQjBocjRyaXNFN2tXZEw0SDNrUDlwZHBfaWZFRHQzMVA3X28wbTdQSDJKaGNzMlV1MDQ?oc=5",
+      "pub_date": 1797782409.0,
+      "article_url": "https://www.cnn.com/2026/12/20/media/timothee-chalamet-ai-guardrails-snl",
+      "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2309083403.jpg?c=16x9&q=w_800,c_fill",
+      "description": "The unusual endnote by actor Timothee Chalamet gained traction on social media right away."
     },
     {
-      "headline": "AI is speeding up work \u2014 and raising expectations for workers",
-      "source": "NPR",
-      "source_url": "https://www.npr.org",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUnp5WEFVRnNjRzFqYldzTnhRM2M3RmlESFRPODE1dGRGbkpMQUJISDBXX0xPTDh5cllFbTg0eTRHSUJaR3FvMXpNNHVNYkZvN1ZMeS1hai1pajFYeWNPTVQzaW9tdXRuY3FkempHQVVyRXJJSmw4Q2lVcXg1SHh3OThvTlgxa2xPSFdMdFFaT3BJaW16UzRjLTgxSW5qYnd5ZjBKdGRETQ?oc=5",
-      "pub_date": 1797768170.0,
-      "article_url": "https://www.npr.org/2026/12/20/nx-s1-6080193/ai-is-speeding-up-work-and-raising-expectations-for-workers",
-      "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-      "description": "Workers in different occupations know AI is changing how they work. Many say the technology is speeding work up, but whether that makes their jobs better remains to be seen."
+      "headline": "Timoth\u00e9e Chalamet ends 'SNL' with a plea for AI guardrails: Watch the video",
+      "source": "Yahoo",
+      "source_url": "https://www.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMkI4R2ZadFhQbElKYXhyTVJYUy03ZnJzZ3dLc3Njc2dndWxOLWMxb0MyQ3lMSW5EZFFFNkkwNjNwb2dRVDdMMWpDRjhCUmZsR0Z5ZERod3gzWDVIOHZqX2R0aWd1ZjNPVGFsOWV5aGdBcmtwWVJVbnZkWi1iNVJFZmVYYzJlRlJnUUtodUlnOXo2cTdfaC1JMVVCV2E3UzJGVE5rTVhRT0ZmZE40N1U4?oc=5",
+      "pub_date": 1797783846.0,
+      "article_url": "https://www.yahoo.com/entertainment/tv/article/timothee-chalamet-snl-ai-guardrails-speech-video-162406470.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/2341e789f280b67a67125808345e7827776717834a32f156d1de345e7dd739fb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fadf73c94-c2ca-47d8-9d8c-18ee9d82f272",
+      "description": "Timoth\u00e9e Chalamet used the closing moments of the last \"Saturday Night Live\" of 2026 to call for guardrails on artificial intelligence. Watch the video."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-20T15:36:27.595949+00:00"
+  "fetched_at": "2026-12-20T19:49:36.184678+00:00"
 }

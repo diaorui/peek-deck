@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-20T15:36:37.778446+00:00'
+updated: '2026-12-20T19:49:38.375726+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
 - social
-- videos
 - news
+- videos
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 20, 2026 15:36 UTC):** Top headline: "Go agentic across robotics domains with Gemini Helium and Google Antigravity" (Google for Developers Blog).
+**Summary (as of Dec 20, 2026 19:49 UTC):** Top headline: "Robots are already on the battlefield — and techno warfare is just around the corner" (New York Post).
 
-**Last Updated:** December 20, 2026 at 15:36 UTC  
+**Last Updated:** December 20, 2026 at 19:49 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -112,51 +112,45 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
+**[Robots are already on the battlefield — and techno warfare is just around the corner](https://nypost.com/2026/12/20/tech/robots-are-already-on-battlefields-and-techno-warfare-is-just-around-the-corner/)**
+
+“Battlefields in Ukraine are saturated with drones, and ground robots are playing larger and larger roles,” said one expert.
+
+New York Post • 5h ago
+
+---
+
 **[Go agentic across robotics domains with Gemini Helium and Google Antigravity](https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/)**
 
 Go agentic across robotics domains in Google Antigravity with plugins for interactive control, calibration, SysID, simulation, hardware design, and HRI gesture curations.
 
-Google for Developers Blog • 1d ago
-
----
-
-**[New Jersey’s First Robotics Engineering Major Launches at NJIT in 2027](https://news.njit.edu/new-jerseys-first-robotics-engineering-major-launches-njit-2027)**
-
-Robots of all shapes and sizes are now a common sight in healthcare, entertainment, agriculture, manufacturing, space exploration and even on city streets. They operate in homes and industrial settings, improving safety, efficiency and productivity. With demand growing worldwide for a workforce skilled in robotics, New Jersey Institute of Technology is responding by introducing a new major: a Bachelor's of Science (B.S.) in robotics engineering.
-
-NJIT News • 2d ago
-
----
-
-**[The Steel City's future may belong to robots](https://www.axios.com/local/pittsburgh/2026/12/19/pittsburgh-robotics-economic-renaissance)**
-
-Axios • 19h ago
-
----
-
-**[World badminton champion Shi Yuqi outlasts robot in real-world AI showdown](https://www.scmp.com/economy/china-economy/article/3378757/world-badminton-champion-shi-yuqi-outlasts-robot-real-world-ai-showdown)**
-
-South China Morning Post • 4h ago
-
----
-
-**[Liquid electrodes in silicone tubes offer new opportunities for soft, self-sensing artificial muscles](https://techxplore.com/news/2026-12-liquid-electrodes-silicone-tubes-opportunities.html)**
-
-Tech Xplore • 23h ago
+Google for Developers Blog • 2d ago
 
 ---
 
 **[Exoskeletons and Sock Robots to Aid Japan’s 100,000 Centenarians](https://www.wsj.com/tech/exoskeletons-and-sock-robots-to-aid-japans-100-000-centenarians-f34ca598)**
 
-WSJ • 1h ago
+WSJ • 2d ago
 
 ---
 
-**[I Made a Mess at Work and Hired Robots to Clean It](https://www.cnet.com/videos/robot-vacuums-tested-on-office-mess/)**
+**[The Steel City's future may belong to robots](https://www.axios.com/local/pittsburgh/2026/12/19/pittsburgh-robotics-economic-renaissance)**
 
-Can remote-piloted robots handle a real office mess? We paid TAU Robotics $30 an hour to find out.
+Axios • 1d ago
 
-CNET • 2h ago
+---
+
+**[World badminton champion Shi Yuqi outlasts robot in real-world AI showdown](https://www.scmp.com/economy/china-economy/article/3378757/world-badminton-champion-shi-yuqi-outlasts-robot-real-world-ai-showdown)**
+
+South China Morning Post • 8h ago
+
+---
+
+**[HD Hyundai Robotics Edison Chouest](https://www.nola.com/hd-hyundai-robotics-edison-chouest/image_a4905f76-5ace-4caf-8852-2900a2f97069.html)**
+
+An aerial view of LaShip, the Edison Chouest Offshore shipyard in Houma, Louisiana, is shown in an undated drone photograph. In May, HD Hyundai Robotics announced it had made a
+
+NOLA.com • 2h ago
 
 ---
 
@@ -176,11 +170,17 @@ Business Insider • 2d ago
 
 ---
 
-**[Robots are already on the battlefield — and techno warfare is just around the corner](https://nypost.com/2026/12/20/tech/robots-are-already-on-battlefields-and-techno-warfare-is-just-around-the-corner/)**
+**[Amazon’s Robot Built For Household Chores Is Clumsy But Charming](https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming)**
 
-“Battlefields in Ukraine are saturated with drones, and ground robots are playing larger and larger roles,” said one expert.
+Bloomberg • 2d ago
 
-New York Post • 1h ago
+---
+
+**[I Made a Mess at Work and Hired Robots to Clean It](https://www.cnet.com/videos/robot-vacuums-tested-on-office-mess/)**
+
+Can remote-piloted robots handle a real office mess? We paid TAU Robotics $30 an hour to find out.
+
+CNET • 6h ago
 
 ---
 
@@ -188,13 +188,23 @@ New York Post • 1h ago
 
 ## YouTube Videos: "robotics"
 
+**[Elon Musk&#39;s New Optimus Robot UPGRADE Is Shocking the Entire World!](https://www.youtube.com/watch?v=kyfsYucKh18)**
+
+Elon Musk's new Optimus robot upgrade is shocking the entire world as Tesla showcases its latest advancements in humanoid ...
+
+📺 Giga Foundry
+
+👁️ 118K • 👍 902 • 💬 153 • ⏱️ 11:38 • 4d ago
+
+---
+
 **[AI Just Solved Robotics.](https://www.youtube.com/watch?v=IrGmvFWh3MU)**
 
 AI just brought Robots into the future - they're suddenly good at real work. Ejaaz breaks down a new AI model from Physical ...
 
 📺 In the Loop AI
 
-👁️ 111K • 👍 1K • 💬 244 • ⏱️ 16:52 • 2d ago
+👁️ 113K • 👍 1K • 💬 251 • ⏱️ 16:52 • 2d ago
 
 ---
 
@@ -204,55 +214,7 @@ Inside this video: a robot built from a scan of your face, a professor who made 
 
 📺 Robot Uncut
 
-👁️ 60K • 👍 386 • 💬 36 • ⏱️ 10:43 • 4d ago
-
----
-
-**[Elon Musk&#39;s New Optimus Robot UPGRADE Is Shocking the Entire World!](https://www.youtube.com/watch?v=kyfsYucKh18)**
-
-Elon Musk's new Optimus robot upgrade is shocking the entire world as Tesla showcases its latest advancements in humanoid ...
-
-📺 Giga Foundry
-
-👁️ 115K • 👍 892 • 💬 151 • ⏱️ 11:38 • 4d ago
-
----
-
-**[The Robot Dinosaur Escaped the Box 🦖 #robot #robotics #dinosaur #toys #ruko #unboxing #shorts](https://www.youtube.com/watch?v=6FlyLnqw7iE)**
-
-📺 Smarttoy Ruko
-
-👁️ 886K • 👍 5K • 💬 1 • ⏱️ 0:24 • 3d ago
-
----
-
-**[AI Just Changed Robotics Forever #shorts](https://www.youtube.com/watch?v=C6yakFRJdB8)**
-
-AI just changed robotics forever. Old robots repeat the same moves. Tell HiArm "build me a tower, grass at the bottom, sky at the ...
-
-📺 Murtaza's Workshop - Robotics and AI
-
-👁️ 285 • 👍 10 • ⏱️ 0:59 • 1h ago
-
----
-
-**[China unveils a robot soldier](https://www.youtube.com/watch?v=fJTNwxrfAPQ)**
-
-China has unveiled a humanoid robot soldier. State broadcaster CCTV showed it on December 3, 2026, copying a reporter's ...
-
-📺 The Manav Podcast
-
-👁️ 3K • 👍 233 • 💬 20 • ⏱️ 0:49 • 11h ago
-
----
-
-**[Official Launch | LYNX P50 – The New Flagship from DEEP Robotics](https://www.youtube.com/watch?v=O081qypcrVI)**
-
-Meet LYNX P50, the new flagship wheeled-legged robot from DEEP Robotics! Engineered for heavy-duty operations and ...
-
-📺 DEEP Robotics
-
-👁️ 99K • 👍 733 • 💬 119 • ⏱️ 0:55 • 4d ago
+👁️ 61K • 👍 391 • 💬 36 • ⏱️ 10:43 • 5d ago
 
 ---
 
@@ -262,15 +224,35 @@ Bianca Censori recently unveiled a 10ft AI robot in New York as part of her BIO 
 
 📺 The Truth IS
 
-👁️ 285K • 👍 6K • 💬 2K • ⏱️ 11:38 • 3d ago
+👁️ 288K • 👍 6K • 💬 2K • ⏱️ 11:38 • 3d ago
 
 ---
 
-**[ROBOT BUS 😍](https://www.youtube.com/watch?v=5mhF8aUdaiA)**
+**[iShowSpeed vs ROBOT! 😭💀 One Kick Changed EVERYTHING! 🤖🔥 #Shorts](https://www.youtube.com/watch?v=i3AjyCxL9ck)**
 
-📺 Sethu
+Things got CRAZY when iShowSpeed came face-to-face with a humanoid robot in China! Speed wanted to test how strong ...
 
-👁️ 2.2M • 👍 89K • 💬 385 • ⏱️ 2:59 • 4d ago
+📺 Rizzz Cuts
+
+👁️ 87K • 💬 7 • ⏱️ 0:44 • 3d ago
+
+---
+
+**[The Robot Dinosaur Escaped the Box 🦖 #robot #robotics #dinosaur #toys #ruko #unboxing #shorts](https://www.youtube.com/watch?v=6FlyLnqw7iE)**
+
+📺 Smarttoy Ruko
+
+👁️ 903K • 👍 5K • 💬 1 • ⏱️ 0:24 • 3d ago
+
+---
+
+**[Can $30/hr Humanoid Robots Clean My Mess?](https://www.youtube.com/watch?v=II2kmeTeijM)**
+
+TAU Robotics charges $30/hr and uses a mix of human teleoperation and AI to clean up messes like the one I just made at work.
+
+📺 CNET
+
+👁️ 8K • 👍 142 • 💬 51 • ⏱️ 5:10 • 6h ago
 
 ---
 
@@ -280,7 +262,27 @@ Tesla's new Optimus robot footage from the Battersea Power Station Christmas eve
 
 📺 Williamson
 
-👁️ 300K • 👍 4K • 💬 331 • ⏱️ 29:09 • 4d ago
+👁️ 302K • 👍 4K • 💬 333 • ⏱️ 29:09 • 4d ago
+
+---
+
+**[Busy Mom Tries Robot Cleaning Service](https://www.youtube.com/watch?v=02skhxvpbFg)**
+
+Homeowner Ami Desai gave “Chelsea” the robot instructions to clean her house. The robot moved bar stools out of the way, took ...
+
+📺 Inside Edition
+
+👁️ 69K • 👍 1K • 💬 331 • ⏱️ 1:41 • 5d ago
+
+---
+
+**[Official Launch | LYNX P50 – The New Flagship from DEEP Robotics](https://www.youtube.com/watch?v=O081qypcrVI)**
+
+Meet LYNX P50, the new flagship wheeled-legged robot from DEEP Robotics! Engineered for heavy-duty operations and ...
+
+📺 DEEP Robotics
+
+👁️ 102K • 👍 740 • 💬 119 • ⏱️ 0:55 • 4d ago
 
 ---
 

@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-20T19:49:24.205350+00:00",
+  "data": {
+    "url": "https://finance.yahoo.com/video/ledger-bug-let-attackers-derive-180000779.html",
+    "title": "How a Ledger Bug Let Attackers Derive Bitcoin Private Keys From Reused Addresses",
+    "description": "Security expert Taylor Monahan explains how a Ledger Taproot signing bug leaked nonce data when users reused Bitcoin addresses, letting attackers work backward to their private keys. From Unchained, the no-hype resource for all things crypto.",
+    "image": "https://s.yimg.com/lo/mysterio/api/22ebe616df0af397b396a0c355cd749f44fc0a7f5132583f57cc65b7a8dcb123/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Funchained_510%2Fc1a01bd25e2ac538f0985e5da53f64ec.png",
+    "favicon": "https://s.yimg.com/cv/apiv2/default/finance/favicon-180x180.png",
+    "site_name": "Yahoo Finance",
+    "author": null,
+    "keywords": "401k, Business, Financial Information, Investing, Investor, Market News, Stock Research, Stock Valuation, business news, economy, finance, investment tools, mortgage, mutual funds, personal finance, quote, real estate, retirement, stock, stocks, Suze Orman, tax, track portfolio"
+  }
+}
