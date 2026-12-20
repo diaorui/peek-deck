@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-20T03:54:29.653395+00:00'
+updated: '2026-12-20T09:57:17.811783+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- social
-- news
 - videos
+- news
+- social
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 20, 2026 03:54 UTC):** Top headline: "Go agentic across robotics domains with Gemini Helium and Google Antigravity" (Google for Developers Blog).
+**Summary (as of Dec 20, 2026 09:57 UTC):** Top headline: "Go agentic across robotics domains with Gemini Helium and Google Antigravity" (Google for Developers Blog).
 
-**Last Updated:** December 20, 2026 at 03:54 UTC  
+**Last Updated:** December 20, 2026 at 09:57 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -128,15 +128,17 @@ Business Insider • 2d ago
 
 ---
 
-**[AI’s next frontier is the factory floor](https://www.ft.com/content/f52c7fca-9a64-40e5-a237-71c60d5e36ba?syn-25a6b1a6=1)**
+**[You can now get paid to teach robots to do our least favorite jobs](https://newatlas.com/ai-humanoids/humans-paid-teach-robots/)**
 
-Financial Times • 2d ago
+One of the fastest growing roles in the gig economy is something you might have never heard of: training humanoids to be more like us, from the comfort of your own home.  Being paid to do chores sounds great – but it's not as simple as it sounds.
+
+New Atlas • 1d ago
 
 ---
 
 **[China may lose the lead in humanoid robot race against US, industry experts warn](https://www.scmp.com/news/china/science/article/3378553/china-could-lose-lead-humanoid-robot-race-against-us-industry-experts-warn)**
 
-South China Morning Post • 15h ago
+South China Morning Post • 21h ago
 
 ---
 
@@ -148,6 +150,12 @@ The Robot Report • 1d ago
 
 ---
 
+**[Exoskeletons and Sock Robots to Aid Japan’s 100,000 Centenarians](https://www.wsj.com/tech/exoskeletons-and-sock-robots-to-aid-japans-100-000-centenarians-f34ca598)**
+
+WSJ • 1d ago
+
+---
+
 **[Robots powered by advanced AIs are becoming a reality sooner than expected](https://finance.yahoo.com/video/robots-powered-by-advanced-ais-are-becoming-a-reality-sooner-than-expected-145511379.html)**
 
 In the Loop Host Ejaaz Ahamadeen recounts the latest robotics demonstration that showcased the technology's rapid advancement — the robot powered by an AI model created by Physical Intelligence — and its ability to engage with more complex tasks.
@@ -156,9 +164,9 @@ Yahoo Finance • 1d ago
 
 ---
 
-**[Exoskeletons and Sock Robots to Aid Japan’s 100,000 Centenarians](https://www.wsj.com/tech/exoskeletons-and-sock-robots-to-aid-japans-100-000-centenarians-f34ca598)**
+**[Amazon’s Robot Built For Household Chores Is Clumsy But Charming](https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming)**
 
-WSJ • 1d ago
+Bloomberg.com • 1d ago
 
 ---
 
@@ -168,15 +176,11 @@ The New York Times • 2d ago
 
 ---
 
-**[The Steel City's future may belong to robots](https://www.axios.com/local/pittsburgh/2026/12/19/pittsburgh-robotics-economic-renaissance)**
+**[New artificial muscles could finally give robots a human touch](https://newatlas.com/robotics/self-sensing-artificial-muscles-robots/)**
 
-Axios • 8h ago
+Given some of the hilarious things we’ve made robots do, from funny dances to races where they end up tumbling, they would probably be rolling their eyes at us if they could. Well, it may only be a matter of time before they can. Scientists have developed artificial muscles that can sense and…
 
----
-
-**[Amazon’s Robot Built For Household Chores Is Clumsy But Charming](https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming)**
-
-Bloomberg • 1d ago
+New Atlas • 2d ago
 
 ---
 
@@ -190,7 +194,7 @@ AI just brought Robots into the future - they're suddenly good at real work. Eja
 
 📺 In the Loop AI
 
-👁️ 104K • 👍 1K • 💬 235 • ⏱️ 16:52 • 1d ago
+👁️ 109K • 👍 1K • 💬 241 • ⏱️ 16:52 • 1d ago
 
 ---
 
@@ -198,7 +202,7 @@ AI just brought Robots into the future - they're suddenly good at real work. Eja
 
 📺 Smarttoy Ruko
 
-👁️ 862K • 👍 4K • 💬 1 • ⏱️ 0:24 • 2d ago
+👁️ 875K • 👍 5K • 💬 1 • ⏱️ 0:24 • 2d ago
 
 ---
 
@@ -208,17 +212,7 @@ Elon Musk's new Optimus robot upgrade is shocking the entire world as Tesla show
 
 📺 Giga Foundry
 
-👁️ 110K • 👍 868 • 💬 146 • ⏱️ 11:38 • 4d ago
-
----
-
-**[Humanoid Robot Is READY! It Copies Your FACE! Human Like Face, Voice &amp; Memories SHOCK Everyone](https://www.youtube.com/watch?v=VsJpKCHhiB8)**
-
-Inside this video: a robot built from a scan of your face, a professor who made a robot twin of himself, and a company that says its ...
-
-📺 Robot Uncut
-
-👁️ 58K • 👍 380 • 💬 34 • ⏱️ 10:43 • 4d ago
+👁️ 113K • 👍 881 • 💬 149 • ⏱️ 11:38 • 4d ago
 
 ---
 
@@ -228,15 +222,17 @@ Amazon and its founder Jeff Bezos have long had a keen interest in robotics. Bez
 
 📺 CNBC
 
-👁️ 325K • 👍 2K • 💬 584 • ⏱️ 3:58 • 6d ago
+👁️ 328K • 👍 2K • 💬 585 • ⏱️ 3:58 • 6d ago
 
 ---
 
-**[ROBOT BUS 😍](https://www.youtube.com/watch?v=5mhF8aUdaiA)**
+**[Humanoid Robot Is READY! It Copies Your FACE! Human Like Face, Voice &amp; Memories SHOCK Everyone](https://www.youtube.com/watch?v=VsJpKCHhiB8)**
 
-📺 Sethu
+Inside this video: a robot built from a scan of your face, a professor who made a robot twin of himself, and a company that says its ...
 
-👁️ 1.9M • 👍 80K • 💬 351 • ⏱️ 2:59 • 3d ago
+📺 Robot Uncut
+
+👁️ 59K • 👍 381 • 💬 36 • ⏱️ 10:43 • 4d ago
 
 ---
 
@@ -246,25 +242,7 @@ Tesla's new Optimus robot footage from the Battersea Power Station Christmas eve
 
 📺 Williamson
 
-👁️ 296K • 👍 4K • 💬 327 • ⏱️ 29:09 • 4d ago
-
----
-
-**[China Already Living In 2050 🥶 #ishowspeed #robot #edit](https://www.youtube.com/watch?v=plxJymU6L9I)**
-
-China Already Living In 2050 Subscribe to Speed's Official YouTube channels: ➡️ https://www.youtube.com/@IShowSpeed ...
-
-📺 Twitch Clipe
-
-👁️ 1.1M • 👍 11K • 💬 37 • ⏱️ 0:56 • 6d ago
-
----
-
-**[What’s That Sound? Meet the R1 Robot Dog🐾 #robot #robotics #robotdog #R1RobotDog #ruko #unboxing](https://www.youtube.com/watch?v=CS6Q7R93Jng)**
-
-📺 Smarttoy Ruko
-
-👁️ 5K • 👍 359 • 💬 1 • ⏱️ 0:29 • 5h ago
+👁️ 299K • 👍 4K • 💬 328 • ⏱️ 29:09 • 4d ago
 
 ---
 
@@ -275,6 +253,36 @@ Homeowner Ami Desai gave “Chelsea” the robot instructions to clean her house
 📺 Inside Edition
 
 👁️ 68K • 👍 1K • 💬 330 • ⏱️ 1:41 • 5d ago
+
+---
+
+**[China Already Living In 2050 🥶 #ishowspeed #robot #edit](https://www.youtube.com/watch?v=plxJymU6L9I)**
+
+China Already Living In 2050 Subscribe to Speed's Official YouTube channels: ➡️ https://www.youtube.com/@IShowSpeed ...
+
+📺 Twitch Clipe
+
+👁️ 1.1M • 👍 12K • 💬 39 • ⏱️ 0:56 • 6d ago
+
+---
+
+**[Official Launch | LYNX P50 – The New Flagship from DEEP Robotics](https://www.youtube.com/watch?v=O081qypcrVI)**
+
+Meet LYNX P50, the new flagship wheeled-legged robot from DEEP Robotics! Engineered for heavy-duty operations and ...
+
+📺 DEEP Robotics
+
+👁️ 97K • 👍 727 • 💬 119 • ⏱️ 0:55 • 3d ago
+
+---
+
+**[Poland&#39;s Protoclone Robot Has Bones And 1,000 Muscles](https://www.youtube.com/watch?v=MbaJfmQjtAA)**
+
+The Protoclone is a robot with bones, built by a Polish company, Clone Robotics. It is built with 206 bones and about 1000 artificial ...
+
+📺 The Manav Podcast
+
+👁️ 6K • 👍 510 • 💬 30 • ⏱️ 0:53 • 11h ago
 
 ---
 

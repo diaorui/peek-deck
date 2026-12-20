@@ -5,37 +5,17 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5",
-      "pub_date": 1797650461.0,
-      "article_url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
-      "image": null,
-      "description": null
+      "headline": "AI bot phone calls are turning the tables on call centres",
+      "source": "BBC",
+      "source_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51bDhEb0hST01jdHBpY3hHVU5ObDRZMDVLd1ZWOHpNNC1YN0JFdlNPRE0tdENrQ3dfMUhfY3A3UUt2dlFIcTNRU3YwVDZfVzRGWGFqS09XNk5seVE?oc=5",
+      "pub_date": 1797727233.0,
+      "article_url": "https://www.bbc.com/news/articles/cm0eve81dlxro",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
+      "description": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning."
     },
     {
-      "headline": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQlVhWUE3alE3Y19jODZrYXN0MWpPSnBubFVGal9Qamt0ZmM5NW5ON3VvX0tCNVVJa0xvaGp5QzhRUzczN1FQWkRpTy1MWjE1dkhGYU9EaDVKaUgtaHdmNUZ0d0xGd25sSDZCOHB4VjNrR3ZEaGFyTTNfZ2lvX2tWMHp6Vlp6Y2ZmRUJ6Uk1fMTF5X2JoRGJWNkN5UkthQmxWRW9EazJYMGNjSG1mZ21YLUxESVpCUjNkSjZHY0JobC1XOE1QUVE?oc=5",
-      "pub_date": 1797713008.0,
-      "article_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
-      "description": "An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d"
-    },
-    {
-      "headline": "'To Put It Bluntly...': FAA Whistleblower Warns Of 'Substantial' Danger From AI Air Traffic System",
-      "source": "HuffPost",
-      "source_url": "https://www.huffpost.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNVNXaWFnRUZkcGtldmZkeXdUQjBiMm1USXFTMTlpYkpDTXd6SDRqX0NHZlVlRnk5cFNMMzBEZWJpcXFMS0lsdTVnclhsSlY1c0hkVTN2SUY2NUVTR2hwdE84b3FidUotRWpucmxTUERGVng2djN0bGM5MHNlMWFGQlIxSlBNd1ZBbnJXMdIBkgFBVV95cUxPekt4em9mWTY4S1pvRGM1dDQwUy1LYVNyOEhBUDIxbTJlb1hhQXZYMUM0VHFMSm5oSTF5M2FFUkpGdVVhUkdjMjJMY3dLcnZ0Zms4bUxCTkpCZjRLWHNsNGNDbFhJZ1h0QkZRNmlQR09iNTBYM3FISER5cGw0cjVjR20tb1V3bEgxUXVTS1VWalpEUQ?oc=5",
-      "pub_date": 1797706038.0,
-      "article_url": "https://www.huffpost.com/entry/air-traffic-ai-tool-danger_n_6b26b79fe4b0b676eb4ee944",
-      "image": "https://img.huffingtonpost.com/asset/6b26b82f2200008e11ed8f1f.jpeg?cache=3mNttXNQc8&ops=500_281%2Cscalefit_1200_630",
-      "description": "An air traffic management specialist warned Congress of serious risks tied to the FAA\u2019s new AI tool \u2014 but the agency\u2019s chief reportedly wants even more AI."
-    },
-    {
-      "headline": "\u2018Everyone is a target now\u2019: AI-enabled hacks leave cybersecurity firms \u2018maxed out\u2019",
+      "headline": "\u2018Everyone is a target now\u2019: AI-enabled hacks leave cybersecurity firms \u2018maxed out\u2019 | Cybercrime",
       "source": "The Guardian",
       "source_url": "https://www.theguardian.com",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcV80T3Y5NXZfTWczZF9vZXFjYzRUc29JLWZtZEZsUEZoS2hMUHVoR3c5alg5WnNaWDE3eE05d2Jfd2p0MGo0WkdfVDB0SkwtaVdjMXN2akQ0ajFxaXNnUG9CNWxieG1wcF9XYU1Scml5ZWlQSXMteGM3ek9CM1dCUnJDVktpRzlHdXlSSkFpeWNHblV0blYtcHBjZmhDUQ?oc=5",
@@ -45,42 +25,72 @@
       "description": "Organisations face a \u2018very rough year\u2019 due to emergence of AI systems that can direct attacks, industry experts say"
     },
     {
-      "headline": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "source": "BBC",
-      "source_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tY3RRem5TVVRiRXM2bndKbFJDZDNoODA0aF9IY1E4NWRFNTYwVVVtZnZCekh6Yk8yeWhmM25lcGJWUGFrWTVuMEx3UzJXYlRyMHJZQTEwWjhYaGs?oc=5",
-      "pub_date": 1797721529.0,
-      "article_url": "https://www.bbc.com/news/articles/cwgklldrp8lko",
-      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
-      "description": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures."
+      "headline": "ClimbHigh SEO Repositions As Cumbria AI Search Consultancy: Service Announced",
+      "source": "USA Today",
+      "source_url": "https://www.usatoday.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZkhVS0tRTTUwRl9ZV3ZsZnVUaHZXM3ZDeUZXel9VV2ZGM1NxZnBfbVNFMUVMWFdfWEw2MDVsdDQ0S1NkSzN5TlJvOVNKTkhycnlGTEJDRzB1VEN4NE9GdVdPWndUeVNWb0p5NEdqVG5yMENXc28zbnY1REdHWXRVZEt4czBlLXpZTU8zdGVkTGhzal81R0lCQ1E0MXpFZnJaLWtIWW9YQ2F0LXNOVk5XM21LaWM0T0NFZ3hHMTZIOVlpRGpBR3M4?oc=5",
+      "pub_date": 1797756543.0,
+      "article_url": "https://www.usatoday.com/press-release/story/62993/climbhigh-seo-repositions-as-cumbria-ai-search-consultancy-service-announced/",
+      "image": "https://pix.xpr.media/p/eyJzIjoiNjE1MzU3MTYtYjk2Mi00ZWYzLWFlNDEtODEwY2I1YmRjOGM3IiwiYyI6ImMzNGY2NWRlLTdiZjUtNDVkYi1iYWMzLTljZmM4MDdhMTExZCIsInYiOjF9.c544MCw0fkh4227-L-yE4A6SI1b86McQbvbjbS5N4uU.gif",
+      "description": "ClimbHigh SEO, the Carlisle-based trading name of Consulting Cumbria, has announced its repositioning as an AI search"
     },
     {
-      "headline": "Second Google engineer resigns publicly amid AI concerns",
-      "source": "AP News",
-      "source_url": "https://apnews.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
-      "pub_date": 1797708360.0,
-      "article_url": "https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1",
-      "image": null,
-      "description": null
+      "headline": "Meet the 24-year-old who left Goldman Sachs and now teaches AI to middle-aged professionals",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMklWTll2NWx3R1V6U1Niem9TMU5MRzhQUEtFRmk1TDJZNFlDdVFINE9UcFpCSE5YTUpDTm5ZcGRuT1NzcWpZZjFsellyS0k0MHEtSkVPQVZFNjBkSVA4SEY0ajE5LUVOcmVibE5FeXVZTGliZ21LVUwxNjVwWldlOFdody1TV1FRM2s0dEtrR0c?oc=5",
+      "pub_date": 1797757200.0,
+      "article_url": "https://fortune.com/2026/12/20/gen-z-founder-left-goldman-sachs-to-teach-ai-consulting/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/1000070298.jpg?resize=1200,600",
+      "description": "Nate Herk grew a 490,000 community of AI builders and is now charging $6,000 for a course that can certify inspiring AI consultants."
     },
     {
-      "headline": "Leading Google AI researcher resigns, warning of \u2018AI Chernobyl\u2019 and calling for slowdown",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5",
-      "pub_date": 1797622620.0,
-      "article_url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-      "image": "https://i.guim.co.uk/img/media/fdf5bbe4cc6fe819c0f9b399a501a2411cc3c174/238_0_3781_3024/master/3781.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f0d8378a19b1f61e3d5c450d04da3bfd",
-      "description": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate"
+      "headline": "Two AI researchers take aim at Sam Altman and Dario Amodei at Paris summit",
+      "source": "Yahoo",
+      "source_url": "https://www.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVWdYQlpGTU0xUHBuUHp6cVBiR1BJSkZaMlZhSTJqSXd1S3JhbTJrTVo3aTJUM3RkczhSYXFhTUJZcVBIV2FiRmpGRW9oak5SZ1V3MzJzbUNsdUl1N3ExSXloM0cwVU5QLThOVFNPUm05RGFXNmh1OFQyU21FNkhoaWNBMW4xM240b0paS0lR?oc=5",
+      "pub_date": 1797757740.0,
+      "article_url": "https://www.yahoo.com/news/science/articles/two-ai-researchers-aim-sam-090900159.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/00ac24c47073a12382f59f00b4ee29ba45699873fa1a1082185c459b5920e20e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cool_down_737%2F48e79ea108c3f6ff1dbb65830628664c.jpg",
+      "description": "\"AI is a tool to augment our skills, not replace the need for them.\""
     },
     {
-      "headline": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
-      "source": "Axios",
-      "source_url": "https://www.axios.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5",
-      "pub_date": 1797694247.0,
-      "article_url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
+      "headline": "Timoth\u00e9e Chalamet calls for AI guardrails while hosting \u2018SNL\u2019",
+      "source": "NBC News",
+      "source_url": "https://www.nbcnews.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUUlTZEhqZm5yeldMZ3N4VTlYM3k0UFpyZ2JaYkwtQ3JfM1Y2aUVxRDRJclpPR2V2X1kybU56U0owSW9lSDcxa3VoV2g1b0JMdENpNVhtYWdmYjVSODhqNGZ4SVoyZTZqUFhKdDlyUUxYTHl0c3NnMVpEV251UEM3VUZxYTZoWENmYkpxdjF1MHdHTTRPR3p5MFdDbFY0QQ?oc=5",
+      "pub_date": 1797753540.0,
+      "article_url": "https://www.nbcnews.com/news/us-news/timothee-chalamet-calls-ai-guardrails-hosting-snl-rcna615581",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261220-snl-chalamet-cc-0240a-71e328.jpg",
+      "description": "Concerns related to AI have mounted amid a string of recent tech outages and hacks."
+    },
+    {
+      "headline": "Timoth\u00e9e Chalamet Delivers Passionate Anti-AI Speech During \u2018SNL\u2019 Goodnights: \u2018We Don\u2019t All Want to F\u2014ing Die\u2019",
+      "source": "Variety",
+      "source_url": "https://variety.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMDRaSFpvaEszbU9mUU1FYlI0MjE4N3o4cEtjcDBOQ2tFZEpyeXc0UUxLSHdIdC1OZnA5c2l3aWJuWE5za3g2dlhTTGRfek96TVNhSm5Jd0dzeF9MQXVpam1JMk5MOGZPS0FaTldHaS1DQ3RPRGU5M2VhZnp2M3l2eGFVTUM2azNa?oc=5",
+      "pub_date": 1797746820.0,
+      "article_url": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Saturday-Night-Live-goodnights.jpg?w=1000&h=563&crop=1",
+      "description": "Timoth\u00e9e Chalamet closed out his latest \"Saturday Night Live\" hosting gig with a surprise rally against artificial intelligence (AI)."
+    },
+    {
+      "headline": "Timoth\u00e9e Chalamet Uses \u2018SNL\u2019 Curtain Call To Urge Govt To \u201cPut Some Guardrails\u201d On AI \u201cBecause We Don\u2019t All Wanna F*cking Die\u201d",
+      "source": "Deadline",
+      "source_url": "https://deadline.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTFhmQWJNUHloWmt4NXB5RGR3UVBtekxOelFTMkxpdENmVmlMdTJMT1hTeS1Wd3FfeEJSUWRyZGZpaWctMlkxWDdZRTM0SFdRZGRiVkFDWWpsaU9yTTFFbVVFelUwMHdnN1l5N3Y1ZVZFNGZVcjFVaVUwNXp6ajF1eElJUlBuaUFQTGtvag?oc=5",
+      "pub_date": 1797747060.0,
+      "article_url": "https://deadline.com/2026/12/timothee-chalamet-snl-curtain-guardrails-ai-1237255132/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-10.03.04-PM.png?w=1024",
+      "description": "Although Club Chalamet has come to an end, the true stans had something to celebrate this weekend with the star's return to 'Saturday Night Live'."
+    },
+    {
+      "headline": "Opinion | How Can A.I. Be Moving So Fast and Changing So Little?",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFgtZnhoeG90MUhvSmpkSGNJTUF0VzNrakhRQVR5UkJ5aDFRR0JJMVVFZkE3djAzclJsYXBoenRpUzlCNkJPMzdpMjVWYmpTTWhZVzZXa2twdzl6ZjliZnhieG52LU9VOU84OGN5TkdNVms5aEVudE00cmVNeGJ3cXd1NGd1dXdtek1nWEdFMHhHdlJ0SXc?oc=5",
+      "pub_date": 1797746412.0,
+      "article_url": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
       "image": null,
       "description": null
     },
@@ -93,18 +103,8 @@
       "article_url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
       "image": null,
       "description": null
-    },
-    {
-      "headline": "Even central bankers are urging people to hold cash as the financial sector faces more cyberattacks",
-      "source": "Fortune",
-      "source_url": "https://fortune.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSWhMNk10YkR5VW5LSXpfLXNlelZUREdNalk4aFhVNkFfMk5iUXdBaVF2S2t2SUZWMnc0UEYxMFFjUEgtWUZCSFprU2xyamtSaUxqdVA0REJhSVpzclVtb3B1TnljUzJjc29XRXpkTzMxX2RuZ0NlQzVrWEctSDFvT2VuZVdjT0t3TTdwNEdhbm5tZVJaaTZiYkE0NXJrTWhpY0ZtajV3?oc=5",
-      "pub_date": 1797717840.0,
-      "article_url": "https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption/",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2243988892-e1797713244545.jpg?resize=1200,600",
-      "description": "\u201cThe reality is there are probably going to be some more incidents. There are going to be outages, and so people should make sure they\u2019re prepared for that.\u201d"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-20T03:54:27.202519+00:00"
+  "fetched_at": "2026-12-20T09:57:15.587447+00:00"
 }

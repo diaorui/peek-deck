@@ -25,14 +25,14 @@
       "description": "Twelve former Foundation workers detail financial crunches, exhausting shifts, and product delays at the high-flying robotics venture advised by Eric Trump."
     },
     {
-      "headline": "AI\u2019s next frontier is the factory floor",
-      "source": "Financial Times",
-      "source_url": "https://www.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM1FBQzlpZlVRNmdBNFNXV3RJd1BHTFRzbm5XanNzQW9LeVdPU25tWG9jMEp3TjBIdXA0SUEzd3BfbzZlR3Q3LTU2eFFRSkR4WUdKNzBqZTZEbWpDMDk2Mi03M3VydzRwTFZOOFM4TE90YVdrb3paRlhhcWNBRWcxbzdRc2k?oc=5",
-      "pub_date": 1797526820.0,
-      "article_url": "https://www.ft.com/content/f52c7fca-9a64-40e5-a237-71c60d5e36ba?syn-25a6b1a6=1",
-      "image": null,
-      "description": null
+      "headline": "You can now get paid to teach robots to do our least favorite jobs",
+      "source": "New Atlas",
+      "source_url": "https://newatlas.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfdDFEZ1VtNkNPcjB1bm8tLWdKZGUzdk9SeXZrWmtpY1FFbGVSVGNMM2VCelV6M2JCTzdST3dwb2dLeU5nNFBWOGNaMi1iQWhXYkhtU1R5VGU5a3pyd2dtSUNfelozaHBKd09n?oc=5",
+      "pub_date": 1797595173.0,
+      "article_url": "https://newatlas.com/ai-humanoids/humans-paid-teach-robots/",
+      "image": "https://assets.newatlas.com/dims4/default/85ded03/2147483647/strip/true/crop/1483x779+0+141/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Fae%2F93%2F26e34de148f082759ec5a865faa5%2Ffolding-laundry-with-a-futuristic-robot.png&na.image_optimisation=0",
+      "description": "One of the fastest growing roles in the gig economy is something you might have never heard of: training humanoids to be more like us, from the comfort of your own home.  Being paid to do chores sounds great \u2013\u00a0but it's not as simple as it sounds."
     },
     {
       "headline": "China may lose the lead in humanoid robot race against US, industry experts warn",
@@ -49,10 +49,20 @@
       "source": "The Robot Report",
       "source_url": "https://www.therobotreport.com",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYXRJMm14V0xzckszUlJ3cjBnZmtFZUNMcjZzZVdrblcwaFp1VkN5TkFfS0l6TnhzR1VlMlRNelRRaGtIRUJYSHh4Z1ZPMWp6dUpiZHNqSXhxczVSajVXU1JFR2NVUDVoc19aUDM1c21iWUNnUkNpZ2hSSmVCRS1WYXN5cXVZeEM5b2ZEZWp5ZG1pZC1SSnhiRUhR?oc=5",
-      "pub_date": 1797627282.0,
+      "pub_date": 1797664723.0,
       "article_url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
       "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/boston-dynamics-atlas-HMGMA-featured.jpg",
       "description": "Boston Dynamics\u2019 Atlas reached 98% parts-sequencing completion at Hyundai\u2019s Georgia plant, though it ran twice too slowly and needed human help."
+    },
+    {
+      "headline": "Exoskeletons and Sock Robots to Aid Japan\u2019s 100,000 Centenarians",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY1Q1dXcydW5wdjIwWll0dlB3MU94V0d0ZFpXNm5BZVZ3TWJwLWtINldsMWlqVWdpUnJUcm4xNFV2VWloMHBUZ3N0RG0wYmNvdExpZ2NodVNBbmFndEtaQnEzQnJFdm9ILVRKNE5WZWR0dy12ME11dW81TUpITGViWmc5aE5OdTdVMGFmV2FZVGxEemZnY0Zabml2aHFJdw?oc=5",
+      "pub_date": 1797612900.0,
+      "article_url": "https://www.wsj.com/tech/exoskeletons-and-sock-robots-to-aid-japans-100-000-centenarians-f34ca598",
+      "image": null,
+      "description": null
     },
     {
       "headline": "Robots powered by advanced AIs are becoming a reality sooner than expected",
@@ -65,12 +75,12 @@
       "description": "In the Loop Host Ejaaz Ahamadeen recounts the latest robotics demonstration that showcased the technology's rapid advancement \u2014 the robot powered by an AI model created by Physical Intelligence \u2014 and its ability to engage with more complex tasks."
     },
     {
-      "headline": "Exoskeletons and Sock Robots to Aid Japan\u2019s 100,000 Centenarians",
-      "source": "WSJ",
-      "source_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY1Q1dXcydW5wdjIwWll0dlB3MU94V0d0ZFpXNm5BZVZ3TWJwLWtINldsMWlqVWdpUnJUcm4xNFV2VWloMHBUZ3N0RG0wYmNvdExpZ2NodVNBbmFndEtaQnEzQnJFdm9ILVRKNE5WZWR0dy12ME11dW81TUpITGViWmc5aE5OdTdVMGFmV2FZVGxEemZnY0Zabml2aHFJdw?oc=5",
-      "pub_date": 1797612900.0,
-      "article_url": "https://www.wsj.com/tech/exoskeletons-and-sock-robots-to-aid-japans-100-000-centenarians-f34ca598",
+      "headline": "Amazon\u2019s Robot Built For Household Chores Is Clumsy But Charming",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa1F5ZDVTbG9IaDVkaEdndU82M2ZKX0o0eXEyMHFfVzlvMWNZMzhIbC1HaVo5Q1ZYaHdrNEhPRTF0VjUzQUlKZE1pZVNiNHVmUjBqVkpuVnRLbmJLeGhxTnNtSkpjMFVqWGpYeXN2eU1MUlNER2JfS0FxanM0VjlhLUpWc0FCaGs0R1VsN3N3cWpfVjM0N1ZTTEVvd2F1eFlOdklLbXhIMldjS2U0TE5WQzJsQW9jQW5y?oc=5",
+      "pub_date": 1797603309.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming",
       "image": null,
       "description": null
     },
@@ -85,26 +95,16 @@
       "description": null
     },
     {
-      "headline": "The Steel City's future may belong to robots",
-      "source": "Axios",
-      "source_url": "https://www.axios.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUWQxM2ZmV2xyNUZWSFVlMjczZnJWXzQwNzg2eFpmMkp2N0lWU0tyYTFEeERLS3RZU20xT2E2SDA2MlNjbS0zelRyS01hZjlJazVoZUkwTW12M1MyMzNhVjhFa0h6ZmtFZzNRNmROWkZ5amJGUGd4bDgyVm9vMU54N09rekZENjk4VVR4dzdtSWh3R3FB?oc=5",
-      "pub_date": 1797707791.0,
-      "article_url": "https://www.axios.com/local/pittsburgh/2026/12/19/pittsburgh-robotics-economic-renaissance",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Amazon\u2019s Robot Built For Household Chores Is Clumsy But Charming",
-      "source": "Bloomberg",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa1F5ZDVTbG9IaDVkaEdndU82M2ZKX0o0eXEyMHFfVzlvMWNZMzhIbC1HaVo5Q1ZYaHdrNEhPRTF0VjUzQUlKZE1pZVNiNHVmUjBqVkpuVnRLbmJLeGhxTnNtSkpjMFVqWGpYeXN2eU1MUlNER2JfS0FxanM0VjlhLUpWc0FCaGs0R1VsN3N3cWpfVjM0N1ZTTEVvd2F1eFlOdklLbXhIMldjS2U0TE5WQzJsQW9jQW5y?oc=5",
-      "pub_date": 1797603309.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming",
-      "image": null,
-      "description": null
+      "headline": "New artificial muscles could finally give robots a human touch",
+      "source": "New Atlas",
+      "source_url": "https://newatlas.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yVDY4UnJLX0NCUHJzMEl2c0JOc0NaNXJqdFdGcEt6QURwLTQ4T0JFV0ZLVjZvZTlidDM2WnZsUmEyYXRhbWltVzZadGljN1EyWkFvaEFIUmQzLTJiLW5CeXljUXBncHV5clJqM3NROThudnhfd0x5Sw?oc=5",
+      "pub_date": 1797567827.0,
+      "article_url": "https://newatlas.com/robotics/self-sensing-artificial-muscles-robots/",
+      "image": "https://assets.newatlas.com/dims4/default/061e08c/2147483647/strip/true/crop/6000x3150+0+425/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Ff1%2F6b%2F449746ab49a581c96cc797e191ec%2Fimg-3574.jpg&na.image_optimisation=0",
+      "description": "Given some of the hilarious things we\u2019ve made robots do, from funny dances to races where they end up tumbling, they would probably be rolling their eyes at us if they could. Well, it may only be a matter of time before they can. Scientists have developed artificial muscles that can sense and\u2026"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-20T03:54:27.568932+00:00"
+  "fetched_at": "2026-12-20T09:57:12.669648+00:00"
 }
