@@ -3,24 +3,24 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-19T23:45:36.594768+00:00'
+updated: '2026-12-20T03:54:29.650757+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
-- videos
 - social
-- news
 - cryptocurrency
+- news
+- videos
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Dec 19, 2026 23:45 UTC):** Ethereum price is $1,573.70. Price change: +1.4% (24h), +6.5% (7d), -3.6% (30d), -43.6% (90d), -47.5% (1y). Market cap is $191.32B (rank #2). All-time high is $4,946.05 (-68.4% from current price). Top headline: "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical" (The Hacker News).
+**Summary (as of Dec 20, 2026 03:54 UTC):** Ethereum price is $1,573.70. Price change: -0.6% (24h), +11.7% (7d), -8.2% (30d), -43.8% (90d), -48.5% (1y). Market cap is $189.03B (rank #2). All-time high is $4,946.05 (-68.8% from current price). Top headline: "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical" (The Hacker News).
 
-**Last Updated:** December 19, 2026 at 23:45 UTC  
+**Last Updated:** December 20, 2026 at 03:54 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -44,27 +44,27 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Chart
 
-**24h:** +1.4%  
-**7d:** +6.5%  
-**30d:** -3.6%  
-**90d:** -43.6%  
-**1y:** -47.5%  
+**24h:** -0.6%  
+**7d:** +11.7%  
+**30d:** -8.2%  
+**90d:** -43.8%  
+**1y:** -48.5%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $191.32B
+**Market Cap:** $189.03B
 Rank #2
 
-**Circulating Supply:** 122,317,330 ETH
+**Circulating Supply:** 122,320,317 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--68.4%
+-68.8%
 
 **All-Time Low:** $0.43
-+361116.1%
++356808.8%
 
 ---
 
@@ -178,6 +178,12 @@ Decrypt • 2d ago
 
 ---
 
+**[Coinbase’s Base forms 33-member group to ready wallets for quantum threats](https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats)**
+
+CoinDesk • 2d ago
+
+---
+
 **[Exchanges move coins off exposed keys, Ethereum's Drake warns of a worse attack](https://finance.yahoo.com/video/exchanges-move-coins-off-exposed-keys-ethereums-drake-warns-of-a-worse-attack-165223846.html)**
 
 The anti-crypto army is back: Sherrod Brown, the senator the industry spent $63 million trying to defeat, will now chair the committee overseeing crypto exchanges, prediction markets, and derivatives. Host Scott Melker breaks down what that means alongside Elizabeth Warren and Maxine Waters' return, plus 919,000 bitcoin fleeing quantum-exposed addresses, an urgent Tornado Cash warning, Howard Lutnick's fiery Senate testimony, Coinbase (COIN) tokenizing BlackRock (BLK) ETFs, and Robinhood's (HOOD) bid for a national trust bank charter.
@@ -185,12 +191,6 @@ The anti-crypto army is back: Sherrod Brown, the senator the industry spent $63 
 Disclosure: Yahoo Finance has a partnership with Coinbase.
 
 Yahoo Finance • 2d ago
-
----
-
-**[Coinbase’s Base forms 33-member group to ready wallets for quantum threats](https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats)**
-
-CoinDesk • 2d ago
 
 ---
 
@@ -208,17 +208,17 @@ The Block • 1d ago
 
 ---
 
-**[Ethereum Just Overtook USDT Again, But There’s a Bigger Story Hiding in ETF Flows](https://www.benzinga.com/etfs/specialty-etfs/26/12/64298886/ethereum-just-overtook-usdt-again-but-theres-a-bigger-story-hiding-in-etf-flows)**
-
-Benzinga • 1d ago
-
----
-
 **[If Stocks Move Onto Blockchains, Do Ethereum, Solana and XRP Benefit?](https://247wallst.com/investing/cryptocurrency/2026/12/19/if-stocks-move-onto-blockchains-do-ethereum-solana-and-xrp-benefit/)**
 
 The SEC has cleared a program that lets shareholders hold stock as tokens. Here is how much of that reaches Ethereum, Solana and XRP.
 
-24/7 Wall St. • 3h ago
+24/7 Wall St. • 7h ago
+
+---
+
+**[Ethereum Just Overtook USDT Again, But There’s a Bigger Story Hiding in ETF Flows](https://www.benzinga.com/etfs/specialty-etfs/26/12/64298886/ethereum-just-overtook-usdt-again-but-theres-a-bigger-story-hiding-in-etf-flows)**
+
+Benzinga • 1d ago
 
 ---
 
@@ -232,23 +232,23 @@ TheStreet • 1d ago
 
 ## YouTube Videos: "ethereum"
 
-**[ETHEREUM GOING TO $0 CONFIRMED??? (THIS IS BAD)](https://www.youtube.com/watch?v=Abezj3hiG5I)**
-
-Uphold | Your XRP, Working Harder Than Ever ▸ Sign Up to Uphold: https://uphold.com/sensei ▸ Earn XRP Rewards: 4% Elite ...
-
-📺 Crypto Sensei
-
-👁️ 3K • 👍 369 • 💬 94 • ⏱️ 15:10 • 5h ago
-
----
-
 **[Ethereum Just Broke Out… Bitcoin Is Still Stuck (ETH Price Prediction)](https://www.youtube.com/watch?v=JD4mFX86mWY)**
 
 CoinGPT - my AI Trade Agent: reads any chart in seconds and tells you when NOT to trade, free to start ...
 
 📺 Marzell Crypto
 
-👁️ 110 • 👍 6 • 💬 13 • ⏱️ 3:22 • 1h ago
+👁️ 361 • 👍 20 • 💬 1 • ⏱️ 3:22 • 5h ago
+
+---
+
+**[ETHEREUM THIS IS BAD!!! WATCH NOW! (Watch before it&#39;s to late)](https://www.youtube.com/watch?v=Abezj3hiG5I)**
+
+Uphold | Your XRP, Working Harder Than Ever ▸ Sign Up to Uphold: https://uphold.com/sensei ▸ Earn XRP Rewards: 4% Elite ...
+
+📺 Crypto Sensei
+
+👁️ 14K • 👍 426 • 💬 102 • ⏱️ 15:10 • 9h ago
 
 ---
 
@@ -258,17 +258,7 @@ Why does Wall Street need Ethereum? Major financial institutions are turning to 
 
 📺 Discover Crypto
 
-👁️ 8K • 👍 143 • 💬 25 • ⏱️ 8:41 • 23h ago
-
----
-
-**[Wall Street Just Sold Bitcoin and Bought Ethereum… $1,541 Decides It (ETH Price Prediction)](https://www.youtube.com/watch?v=1pz7O4vUbLQ)**
-
-Bitbase - where my Ethereum trade is open https://marzell.org/bb-v140 CoinGPT - the AI Trade Agent I use for a second ...
-
-📺 Marzell Crypto
-
-👁️ 1K • 👍 22 • 💬 4 • ⏱️ 3:36 • 1d ago
+👁️ 9K • 👍 148 • 💬 25 • ⏱️ 8:41 • 1d ago
 
 ---
 
@@ -278,27 +268,17 @@ Find potentially undervalued altcoins early https://10x-analytics.ch/v/intellige
 
 📺 10X-Analytics | Crypto
 
-👁️ 25 • 👍 3 • 💬 1 • ⏱️ 11:52 • 6h ago
+👁️ 58 • 👍 3 • 💬 1 • ⏱️ 11:52 • 10h ago
 
 ---
 
-**[Raoul Pal &amp; Tom Lee :&quot;Why I&#39;m Loading Up MASSIVELY On Bitcoin Before 2027&quot; (2 WEEKS LEFT!)](https://www.youtube.com/watch?v=O-EqXHdGet4)**
+**[Wall Street Just Sold Bitcoin and Bought Ethereum… $1,541 Decides It (ETH Price Prediction)](https://www.youtube.com/watch?v=1pz7O4vUbLQ)**
 
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
+Bitbase - where my Ethereum trade is open https://marzell.org/bb-v140 CoinGPT - the AI Trade Agent I use for a second ...
 
-📺 Crypto Nutshell
+📺 Marzell Crypto
 
-👁️ 9K • 👍 185 • 💬 25 • ⏱️ 24:53 • 17h ago
-
----
-
-**[Wall Street, Layer 2s and Ethereum&#39;s ENDGAME](https://www.youtube.com/watch?v=2WvyOmQ1zzQ)**
-
-Coin Bureau Telegram https://t.me/+oDVuC3lXllwwMzBh Get The Hottest Crypto Deals ...
-
-📺 Coin Bureau
-
-👁️ 74K • 👍 970 • 💬 62 • ⏱️ 25:11 • 2d ago
+👁️ 2K • 👍 22 • 💬 4 • ⏱️ 3:36 • 1d ago
 
 ---
 
@@ -308,27 +288,47 @@ Ethereum is recovering and outperforming Bitcoin, helped by the rally in the sto
 
 📺 More Crypto Online
 
-👁️ 8K • 👍 182 • 💬 16 • ⏱️ 8:39 • 1d ago
+👁️ 8K • 👍 184 • 💬 25 • ⏱️ 8:39 • 1d ago
 
 ---
 
-**[Tom Lee Calls Out Bill Gates for ‘Reckless’ Bitcoin Claims](https://www.youtube.com/watch?v=mgmjKZsU4Nc)**
+**[Wall Street, Layer 2s and Ethereum&#39;s ENDGAME](https://www.youtube.com/watch?v=2WvyOmQ1zzQ)**
 
-Tom Lee says Bitcoin and Ethereum are likely to be better protected against AI hacks than traditional finance #investing #ai ...
+Coin Bureau Telegram https://t.me/+oDVuC3lXllwwMzBh Get The Hottest Crypto Deals ...
 
-📺 Coinage
+📺 Coin Bureau
 
-👁️ 753 • 👍 17 • 💬 3 • ⏱️ 1:09 • 2h ago
+👁️ 76K • 👍 977 • 💬 62 • ⏱️ 25:11 • 2d ago
 
 ---
 
-**[BITCOIN SIGNAL CONFIRMED: EXACT PREDICTION REVEALED!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=2G6-BypEXHw)**
+**[ETH VS BTC](https://www.youtube.com/watch?v=uyIqfECjFfI)**
 
-BITCOIN SIGNAL CONFIRMED: EXACT PREDICTION REVEALED!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+The outlook on Bitcoin and the crypto market at the moment. Today, we will discuss the current charts of Bitcoin and the altcoin ...
 
-📺 Crypto World
+📺 Jordan Camirand
 
-👁️ 20K • 👍 445 • 💬 51 • ⏱️ 21:21 • 19h ago
+👁️ 8K • 👍 243 • 💬 88 • ⏱️ 18:15 • 2d ago
+
+---
+
+**[&quot;Ethereum Is Going to Zero&quot;: Jeff Booth on Why Protocols Are Winner-Take-All](https://www.youtube.com/watch?v=HYIsKYd4AGU)**
+
+Adam Stokes says he uses and invests in other chains, then asks Jeff Booth whether he is a Bitcoin maxi and whether we need ...
+
+📺 Adam Stokes
+
+👁️ 520 • 👍 12 • 💬 6 • ⏱️ 8:51 • 14h ago
+
+---
+
+**[ETHEREUM 3.0 IS COMING! Vitalik’s MASSIVE Plan to Transform ETH!](https://www.youtube.com/watch?v=9pkN-BKjHAk)**
+
+ETHEREUM 3.0 IS COMING! The entire crypto market narrative could be about to change as Vitalik Buterin outlines a future for ...
+
+📺 Big Time Trades
+
+👁️ 5K • 👍 99 • 💬 5 • ⏱️ 20:02 • 2d ago
 
 ---
 
