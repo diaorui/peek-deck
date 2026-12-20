@@ -19,20 +19,6 @@
       "site_name": "Yahoo Finance"
     },
     {
-      "title": "The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-12/the-bitcoin-faithful-are-losing-their-religion-and-cashing-out",
-      "hn_url": "https://news.ycombinator.com/item?id=50876414",
-      "author": "aghuang",
-      "points": 11,
-      "num_comments": 6,
-      "created_at": "2026-12-13T13:54:59Z",
-      "object_id": "50876414",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": "bloomberg.com"
-    },
-    {
       "title": "Show HN: Goldfish \u2013 A \u2013$20 open-source Bitcoin signer from off-the-shelf parts",
       "url": "https://goldfish.getalby.com/",
       "hn_url": "https://news.ycombinator.com/item?id=50916159",
@@ -143,9 +129,23 @@
       "description": null,
       "favicon": null,
       "site_name": "reuters.com"
+    },
+    {
+      "title": "Show HN: EOTW \u2013 Tracking quantum computing risks to Bitcoin signatures",
+      "url": "https://proof-and-cipher.plainchili3.chatgpt.site/alarms",
+      "hn_url": "https://news.ycombinator.com/item?id=50908257",
+      "author": "ygodoy",
+      "points": 2,
+      "num_comments": 0,
+      "created_at": "2026-12-15T17:58:04Z",
+      "object_id": "50908257",
+      "image": null,
+      "description": "Acompanhe os indicadores do Bitcoin, da criptografia e da computa\u00e7\u00e3o qu\u00e2ntica. Confira as fontes e o hist\u00f3rico dos alertas.",
+      "favicon": "https://proof-and-cipher.plainchili3.chatgpt.site/apple-touch-icon.png?v=eotw",
+      "site_name": "proof-and-cipher.plainchili3.chatgpt.site"
     }
   ],
-  "total_hits": 17,
+  "total_hits": 16,
   "has_metadata": true,
-  "fetched_at": "2026-12-20T09:56:51.282738+00:00"
+  "fetched_at": "2026-12-20T15:36:04.058444+00:00"
 }

@@ -3,24 +3,24 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-20T09:57:17.808973+00:00'
+updated: '2026-12-20T15:36:37.776601+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
 - cryptocurrency
+- social
 - videos
 - news
-- social
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Dec 20, 2026 09:57 UTC):** Ethereum price is $1,573.70. Price change: -1.2% (24h), +12.0% (7d), -8.0% (30d), -43.6% (90d), -48.3% (1y). Market cap is $189.63B (rank #2). All-time high is $4,946.05 (-68.7% from current price). Top headline: "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical" (The Hacker News).
+**Summary (as of Dec 20, 2026 15:36 UTC):** Ethereum price is $1,535.56. Price change: -2.0% (24h), +10.6% (7d), -9.2% (30d), -44.4% (90d), -49.0% (1y). Market cap is $187.31B (rank #2). All-time high is $4,946.05 (-69.0% from current price). Top headline: "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical" (The Hacker News).
 
-**Last Updated:** December 20, 2026 at 09:57 UTC  
+**Last Updated:** December 20, 2026 at 15:36 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -38,33 +38,33 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Price
 
-### $1,573.70
+### $1,535.56
 
 ---
 
 ## Ethereum Chart
 
-**24h:** -1.2%  
-**7d:** +12.0%  
-**30d:** -8.0%  
-**90d:** -43.6%  
-**1y:** -48.3%  
+**24h:** -2.0%  
+**7d:** +10.6%  
+**30d:** -9.2%  
+**90d:** -44.4%  
+**1y:** -49.0%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $189.63B
+**Market Cap:** $187.31B
 Rank #2
 
 **Circulating Supply:** 122,320,317 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--68.7%
+-69.0%
 
 **All-Time Low:** $0.43
-+357942.8%
++353635.4%
 
 ---
 
@@ -154,33 +154,33 @@ Why Ethereum should become post-quantum and post-AI in 2027, and what that means
 
 ## Google News: "ethereum"
 
-**[AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical](https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html)**
+**[AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical](https://news.google.com/rss/articles/CBMifkFVX3lxTE1xVDhFQnpTY0hoNUhQU1dRelNlRzBURW5mZ3FQeXFBOHpaeWZad3NxT1RFY0lSVTQtY0RTZjBtRFpSN2tHV2l4VjVyRmlUWExZTU5kRU42bGxaVm41eVZON002RlVPZVVVc0pvLWh1WmNWYnd3WEs5VFpyTjgwUQ?oc=5)**
 
-An AI-generated algorithm claims subexponential time against elliptic curve cryptography but remains impractical for 256-bit keys.
-
-The Hacker News • 2d ago
+The Hacker News • 3d ago
 
 ---
 
-**[Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography](https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin)**
+**[Bitcoin Fear, Ethereum’s Rebound and the Altcoin That Standard Chartered Thinks Could Explode: This Week in Crypto](https://www.tradingview.com/news/benzinga:5b463984f094b:0-bitcoin-fear-ethereum-s-rebound-and-the-altcoin-that-standard-chartered-thinks-could-explode-this-week-in-crypto/)**
 
-Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days.
+Crypto markets swung between renewed optimism and familiar caution this week, as Bitcoin, Ethereum and several major tokens tried to recover from recent weakness.Meanwhile, analysts highlighted sharply different themes: record Bitcoin short interest, a potentially massive Arbitrum forecast, shiftin…
 
-Decrypt • 2d ago
-
----
-
-**[Ethereum Foundation researchers found a 'much more devastating' attack on elliptic curve cryptography, Justin Drake says](https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926)**
-
-While urging listeners not to panic, Drake advised large institutions holding client funds with exposed public keys to move those assets "relatively soon."
-
-The Block • 2d ago
+TradingView • 1h ago
 
 ---
 
-**[Coinbase’s Base forms 33-member group to ready wallets for quantum threats](https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats)**
+**[Binance retail traders cut Ethereum longs to 54.3% as price climbs to $1,550](https://cryptobriefing.com/binance-retail-traders-cut-ethereum-longs/)**
 
-CoinDesk • 2d ago
+Binance retail traders cut Ethereum long positions from 73.6% to 54.3% as ETH rose from $1,342 to $1,550, while top traders stayed near 72% long.
+
+Crypto Briefing • 4h ago
+
+---
+
+**[Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security](https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159)**
+
+Developers also agreed on a mechanism to enable quantum-resistant accounts without smart contracts.
+
+The Block • 1d ago
 
 ---
 
@@ -194,17 +194,9 @@ Yahoo Finance • 2d ago
 
 ---
 
-**[Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security](https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159)**
+**[Coinbase’s Base forms 33-member group to ready wallets for quantum threats](https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats)**
 
-Developers also agreed on a mechanism to enable quantum-resistant accounts without smart contracts.
-
-The Block • 1d ago
-
----
-
-**[Ethereum Just Overtook USDT Again, But There’s a Bigger Story Hiding in ETF Flows](https://www.benzinga.com/etfs/specialty-etfs/26/12/64298886/ethereum-just-overtook-usdt-again-but-theres-a-bigger-story-hiding-in-etf-flows)**
-
-Benzinga • 1d ago
+CoinDesk • 2d ago
 
 ---
 
@@ -219,6 +211,12 @@ FXStreet • 1d ago
 For the first time since at least mid-2024, Bitcoin has fallen harder than every other major cryptocurrency.
 
 AMBCrypto • 1d ago
+
+---
+
+**[Ethereum ETF Feels the Weight of a $2.73 Million Investor Exit](https://www.tipranks.com/news/cryptocurrencies/ethereum-etf-feels-the-weight-of-a-2-73-million-investor-exit)**
+
+TipRanks • 1d ago
 
 ---
 
@@ -238,27 +236,7 @@ My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe 
 
 📺 Crypto Nutshell
 
-👁️ 592 • 👍 71 • 💬 62 • ⏱️ 23:27 • 3h ago
-
----
-
-**[Ethereum Just Broke Out… Bitcoin Is Still Stuck (ETH Price Prediction)](https://www.youtube.com/watch?v=JD4mFX86mWY)**
-
-CoinGPT - my AI Trade Agent: reads any chart in seconds and tells you when NOT to trade, free to start ...
-
-📺 Marzell Crypto
-
-👁️ 1K • 👍 27 • 💬 1 • ⏱️ 3:22 • 11h ago
-
----
-
-**[ETHEREUM THIS IS BAD!!! WATCH NOW! (Watch before it&#39;s to late)](https://www.youtube.com/watch?v=Abezj3hiG5I)**
-
-Uphold | Your XRP, Working Harder Than Ever ▸ Sign Up to Uphold: https://uphold.com/sensei ▸ Earn XRP Rewards: 4% Elite ...
-
-📺 Crypto Sensei
-
-👁️ 18K • 👍 442 • 💬 122 • ⏱️ 15:10 • 15h ago
+👁️ 3K • 👍 142 • 💬 65 • ⏱️ 23:27 • 9h ago
 
 ---
 
@@ -268,7 +246,27 @@ My Ethereum roadmap for 2027. Ethereum is up about 18% from its closing low on D
 
 📺 More Crypto Online
 
-👁️ 1K • 👍 115 • 💬 13 • ⏱️ 12:48 • 6h ago
+👁️ 5K • 👍 174 • 💬 19 • ⏱️ 12:48 • 12h ago
+
+---
+
+**[Ethereum Just Broke Out… Bitcoin Is Still Stuck (ETH Price Prediction)](https://www.youtube.com/watch?v=JD4mFX86mWY)**
+
+CoinGPT - my AI Trade Agent: reads any chart in seconds and tells you when NOT to trade, free to start ...
+
+📺 Marzell Crypto
+
+👁️ 2K • 👍 31 • 💬 3 • ⏱️ 3:22 • 17h ago
+
+---
+
+**[ETHEREUM THIS IS BAD!!! WATCH NOW! (Watch before it&#39;s to late)](https://www.youtube.com/watch?v=Abezj3hiG5I)**
+
+Uphold | Your XRP, Working Harder Than Ever ▸ Sign Up to Uphold: https://uphold.com/sensei ▸ Earn XRP Rewards: 4% Elite ...
+
+📺 Crypto Sensei
+
+👁️ 19K • 👍 452 • 💬 121 • ⏱️ 15:10 • 20h ago
 
 ---
 
@@ -288,27 +286,7 @@ Try Premium for 7 days: https://the-bitcoin-strategy.com/r/C00fPnqP Clips: Ryan 
 
 📺 Bitcoin Strategy
 
-👁️ 696 • 👍 17 • 💬 17 • ⏱️ 8:07 • 19h ago
-
----
-
-**[BITCOIN PRICE TRAP: EXACT TARGET REVEALED (Warning)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=f9QlOOmNqT0)**
-
-BITCOIN PRICE TRAP: EXACT TARGET REVEALED (Warning)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
-
-📺 Crypto World
-
-👁️ 1K • 👍 204 • 💬 81 • ⏱️ 19:29 • 4h ago
-
----
-
-**[WHY I&#39;M BULLISH ON ETHEREUM IN 2027!!](https://www.youtube.com/watch?v=GqEaLDnA6lU)**
-
-ETHEREUM | ETH | 2027 PREDICTION In this video, I look ahead to Ethereum in 2027 and analyse whether it has the minerals to ...
-
-📺 CryptoSavingExpert
-
-👁️ 173 • 👍 12 • ⏱️ 9:01 • 1d ago
+👁️ 984 • 👍 18 • 💬 17 • ⏱️ 8:07 • 1d ago
 
 ---
 
@@ -318,7 +296,27 @@ Find potentially undervalued altcoins early https://10x-analytics.ch/v/intellige
 
 📺 10X-Analytics | Crypto
 
-👁️ 315 • 👍 3 • 💬 1 • ⏱️ 11:52 • 16h ago
+👁️ 403 • 👍 3 • 💬 1 • ⏱️ 11:52 • 22h ago
+
+---
+
+**[WHY I&#39;M BULLISH ON ETHEREUM IN 2027!!](https://www.youtube.com/watch?v=GqEaLDnA6lU)**
+
+ETHEREUM | ETH | 2027 PREDICTION In this video, I look ahead to Ethereum in 2027 and analyse whether it has the minerals to ...
+
+📺 CryptoSavingExpert
+
+👁️ 185 • 👍 13 • ⏱️ 9:01 • 1d ago
+
+---
+
+**[ETHEREUM: BULLISH BREAKOUT HIGHER?🔥 (ETH Price Prediction)](https://www.youtube.com/watch?v=h-RMJSSBYFE)**
+
+ETHEREUM ETH PRICE PREDICTION 2026 Join my Premium Trading Group: https://whop.com/cilinix-crypto/cilinixpremium/ ...
+
+📺 Cilinix Crypto
+
+👁️ 170 • 👍 21 • 💬 1 • ⏱️ 4:59 • 5h ago
 
 ---
 
@@ -328,7 +326,7 @@ Bitbase - where my Ethereum trade is open https://marzell.org/bb-v140 CoinGPT - 
 
 📺 Marzell Crypto
 
-👁️ 2K • 👍 23 • 💬 4 • ⏱️ 3:36 • 1d ago
+👁️ 2K • 👍 24 • 💬 4 • ⏱️ 3:36 • 1d ago
 
 ---
 

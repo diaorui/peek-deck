@@ -10,49 +10,29 @@
       "source_url": "https://thehackernews.com",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xVDhFQnpTY0hoNUhQU1dRelNlRzBURW5mZ3FQeXFBOHpaeWZad3NxT1RFY0lSVTQtY0RTZjBtRFpSN2tHV2l4VjVyRmlUWExZTU5kRU42bGxaVm41eVZON002RlVPZVVVc0pvLWh1WmNWYnd3WEs5VFpyTjgwUQ?oc=5",
       "pub_date": 1797517440.0,
-      "article_url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1700-nu-rw-lo-l85-e365/crypto.jpg",
-      "description": "An AI-generated algorithm claims subexponential time against elliptic curve cryptography but remains impractical for 256-bit keys."
-    },
-    {
-      "headline": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
-      "source": "Decrypt",
-      "source_url": "https://decrypt.co",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1JnR0pDQUcwWWJnWFJSX05lMnZKOGJqWVNtdlVfVklISzNIbzlHSXZYYVhLVTRQN2IxMGpfZFRXanlXd1VjYi1ndk1MQkZKX0YyQy1hTXlOY0U2SWVHdnFDb2dWOFZvWEV5X1NYUl8yVmtaZ001anFXbnVfV1BXUER0MTRVQVJmZVRpWExIZC1yTkh1ZGFYQTRqUQ?oc=5",
-      "pub_date": 1797524818.0,
-      "article_url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
-      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/01/bitcoin-ethereum-decrypt-style-new-01-1-gID_7.jpg",
-      "description": "Justin Drake said Binance was moving into \u201cbunker mode\u201d and urged Tornado Cash users to withdraw within days."
-    },
-    {
-      "headline": "Ethereum Foundation researchers found a 'much more devastating' attack on elliptic curve cryptography, Justin Drake says",
-      "source": "The Block",
-      "source_url": "https://www.theblock.co",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOXzBvcGJSZzlnMG1GRUZLQm1lUmZvanNWNl9tQlFLVFdmeWNUT0szU2EwMWV1SUpMQWp5anhuRXgtYkdTSTJwQ1ZRNl9jUUFWLVVLLU1RQUZDTzkwblRLQXhMamJRc2VFbHBKdTZEQ3ZxdzEzSEZBb0RDSG9sQ2pNaV85U3RUUWZULTZ6QVZfT1JjT0tnSTZfR0F3N2xoT0Y1VFZjaFM4bDIyeVN0QkFaWHE4VmNPZFgzWXVOcDRiN1BIbllMSG5YZ2ZhUWFkTXpyV21nVEE5NUJwSDZxSXBMLXMwdDNuY0h1ZEp2Ni1LV0o4SDNoUlV4VVJrYzhQbUNzeU9SYzJR?oc=5",
-      "pub_date": 1797514260.0,
-      "article_url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-908436480-scaled.jpg",
-      "description": "While urging listeners not to panic, Drake advised large institutions holding client funds with exposed public keys to move those assets \"relatively soon.\""
-    },
-    {
-      "headline": "Coinbase\u2019s Base forms 33-member group to ready wallets for quantum threats",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR0dWakJQVnVuSU1RSHRsSTAwVUJQMHN4TDh1bjZhWkpKZ3h4Nmw2SnJ4TWxsejVPMGRmdnNKUk9HSFhGNzhtNUdwN3FZUEJGSGNmNnl3dDdPTU1JUTBuZ2JXQkZHWWdPTnFpTS1yclVqRjRxdGlabV94VFFmRV9nYTR1c0lLeG03cFp4OE9RcUdKeUtHMC1wTkR6eENhaF9zeEd3MDhFNkhGMlowUWQ4VXFOU0RVNjdST2VTWTdlaw?oc=5",
-      "pub_date": 1797530400.0,
-      "article_url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
+      "article_url": null,
       "image": null,
       "description": null
     },
     {
-      "headline": "Exchanges move coins off exposed keys, Ethereum's Drake warns of a worse attack",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdzEwRkJlbUo0aVpqZzZQUUUxY1VjRl9LcExfcFBmYlNDNk5fRnRzcGIzQ1hrdm1Ca0VJaEEyRHVzX2JBTTJUSV9ZU0FiNnB4dHJ6VlIxZmw4LXJrQjNtaFcyV3Nsa0o2YnhKNWI1QVd5WExNYTVWTVota2g1Z2M0MVZEM1M3TXJmZ0JVRFc0Y3Q5VEdlc0MyUnVCTk1QeF8yQm5LVE01Rlo1VkwwZThjRk9DczZYemNDRDdSVVlUTWZLZw?oc=5",
-      "pub_date": 1797526343.0,
-      "article_url": "https://finance.yahoo.com/video/exchanges-move-coins-off-exposed-keys-ethereums-drake-warns-of-a-worse-attack-165223846.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/cf4aeb07f74d7cc87a77beead42dd4555a58829049823ebbc7dac273ed0e30ee/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fdailywolf-thumbnail-website-1217_9607.png",
-      "description": "The anti-crypto army is back: Sherrod Brown, the senator the industry spent $63 million trying to defeat, will now chair the committee overseeing crypto exchanges, prediction markets, and derivatives. Host Scott Melker breaks down what that means alongside Elizabeth Warren and Maxine Waters' return, plus 919,000 bitcoin fleeing quantum-exposed addresses, an urgent Tornado Cash warning, Howard Lutnick's fiery Senate testimony, Coinbase (COIN) tokenizing BlackRock (BLK) ETFs, and Robinhood's (HOOD) bid for a national trust bank charter.\n\nDisclosure: Yahoo Finance has a partnership with Coinbase."
+      "headline": "Bitcoin Fear, Ethereum\u2019s Rebound and the Altcoin That Standard Chartered Thinks Could Explode: This Week in Crypto",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSF8weUY1UzVWZzIwSEJXcVYwUnI3dVlBdG9OaWZZd2RfckhlcXZBY1hyUGZlYzVHLXc5Y2Vnd2xsRzZJMXNIWHRpWGxGSTVQVFVRNlNxVG5fY3R3cUJLSTAwbDNrU2w4SzhuUk56dWJ4U19za0RKTm9kQlhTMWZpY0dTU0hkVVdiX2dDSTJIYkdlQ0pCaFZHRFFSNXpKdWdZdTdwMjM1UWM0RVlJZGtnTUdYVm56X0JESlFkVlJza3N0S3hhYUl2TlNyVkpSa2NhUFNRNlpNN1JiVjZuOUFYZjlZUUZtVWltWTFNUkU3N2lJR0VOSjRDMGF1N3BUTzN5?oc=5",
+      "pub_date": 1797773972.0,
+      "article_url": "https://www.tradingview.com/news/benzinga:5b463984f094b:0-bitcoin-fear-ethereum-s-rebound-and-the-altcoin-that-standard-chartered-thinks-could-explode-this-week-in-crypto/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "Crypto markets swung between renewed optimism and familiar caution this week, as Bitcoin, Ethereum and several major tokens tried to recover from recent weakness.Meanwhile, analysts highlighted sharply different themes: record Bitcoin short interest, a potentially massive Arbitrum forecast, shiftin\u2026"
+    },
+    {
+      "headline": "Binance retail traders cut Ethereum longs to 54.3% as price climbs to $1,550",
+      "source": "Crypto Briefing",
+      "source_url": "https://cryptobriefing.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9yV0lzazA3cnhXa2ZZM0NpU3VhZGs3TmMyLTFVcktfTHFNWmlPVGdRcE13SVJCcVg4Y2NPRFhJb1c3RHVDLXVIbmN5QUsybEQ0a3VZMkF1d2JUdUFYaUxEVEhRRDA4NEhMa0ZRQmJuYzJHeFpVYnYzYw?oc=5",
+      "pub_date": 1797766327.0,
+      "article_url": "https://cryptobriefing.com/binance-retail-traders-cut-ethereum-longs/",
+      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/20063200/library-binance-retail-traders-cut-ethereum-longs-to-54-3-as-pri.jpg",
+      "description": "Binance retail traders cut Ethereum long positions from 73.6% to 54.3% as ETH rose from $1,342 to $1,550, while top traders stayed near 72% long."
     },
     {
       "headline": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
@@ -65,12 +45,22 @@
       "description": "Developers also agreed on a mechanism to enable quantum-resistant accounts without smart contracts."
     },
     {
-      "headline": "Ethereum Just Overtook USDT Again, But There\u2019s a Bigger Story Hiding in ETF Flows",
-      "source": "Benzinga",
-      "source_url": "https://www.benzinga.com",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVFN1eE9RWDV4SkJqU21DaXRiVzhtYURLMUpCYjhRYWRYeTJabHZvdXlHWlZIS2FGRFVqejdqQ0JMaFRIYXpST2dLdFNrVXNyQng2U3ZBdExzcm1DWlc0enZUb19xc2ZNNlZMVWt5d0t6VUFPN09ReGFMcWJ5WjMxRTkzamkzUWxxdmVlZ2hNa0txdVpBUW9DbnQxTUVBdWxrbm5QbDNVRnBNR2l5bHdQbVV6aWpHRXJXMDVXTXQxLXpLUFJLb3VmZk9XcHNEaklUdkFpeDhB?oc=5",
-      "pub_date": 1797610124.0,
-      "article_url": "https://www.benzinga.com/etfs/specialty-etfs/26/12/64298886/ethereum-just-overtook-usdt-again-but-theres-a-bigger-story-hiding-in-etf-flows",
+      "headline": "Exchanges move coins off exposed keys, Ethereum's Drake warns of a worse attack",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdzEwRkJlbUo0aVpqZzZQUUUxY1VjRl9LcExfcFBmYlNDNk5fRnRzcGIzQ1hrdm1Ca0VJaEEyRHVzX2JBTTJUSV9ZU0FiNnB4dHJ6VlIxZmw4LXJrQjNtaFcyV3Nsa0o2YnhKNWI1QVd5WExNYTVWTVota2g1Z2M0MVZEM1M3TXJmZ0JVRFc0Y3Q5VEdlc0MyUnVCTk1QeF8yQm5LVE01Rlo1VkwwZThjRk9DczZYemNDRDdSVVlUTWZLZw?oc=5",
+      "pub_date": 1797526343.0,
+      "article_url": "https://finance.yahoo.com/video/exchanges-move-coins-off-exposed-keys-ethereums-drake-warns-of-a-worse-attack-165223846.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/cf4aeb07f74d7cc87a77beead42dd4555a58829049823ebbc7dac273ed0e30ee/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fdailywolf-thumbnail-website-1217_9607.png",
+      "description": "The anti-crypto army is back: Sherrod Brown, the senator the industry spent $63 million trying to defeat, will now chair the committee overseeing crypto exchanges, prediction markets, and derivatives. Host Scott Melker breaks down what that means alongside Elizabeth Warren and Maxine Waters' return, plus 919,000 bitcoin fleeing quantum-exposed addresses, an urgent Tornado Cash warning, Howard Lutnick's fiery Senate testimony, Coinbase (COIN) tokenizing BlackRock (BLK) ETFs, and Robinhood's (HOOD) bid for a national trust bank charter.\n\nDisclosure: Yahoo Finance has a partnership with Coinbase."
+    },
+    {
+      "headline": "Coinbase\u2019s Base forms 33-member group to ready wallets for quantum threats",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR0dWakJQVnVuSU1RSHRsSTAwVUJQMHN4TDh1bjZhWkpKZ3h4Nmw2SnJ4TWxsejVPMGRmdnNKUk9HSFhGNzhtNUdwN3FZUEJGSGNmNnl3dDdPTU1JUTBuZ2JXQkZHWWdPTnFpTS1yclVqRjRxdGlabV94VFFmRV9nYTR1c0lLeG03cFp4OE9RcUdKeUtHMC1wTkR6eENhaF9zeEd3MDhFNkhGMlowUWQ4VXFOU0RVNjdST2VTWTdlaw?oc=5",
+      "pub_date": 1797530400.0,
+      "article_url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
       "image": null,
       "description": null
     },
@@ -95,6 +85,16 @@
       "description": "For the first time since at least mid-2024, Bitcoin has fallen harder than every other major cryptocurrency."
     },
     {
+      "headline": "Ethereum ETF Feels the Weight of a $2.73 Million Investor Exit",
+      "source": "TipRanks",
+      "source_url": "https://www.tipranks.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcEhBYnRoZVh3bFBZOHk0cnZGYVpBX1FaVC1QWGFYaEFpQXRjbE1kQ1VidzRJWGNvem5jcER3WjFqM0NjaElsRC00M0gwVUtVaC1UcGNzc3pzR29XaU5IYkZDMGphM2VPTm5IVDZPcWFXNW5zWnVDblI2UEFpSmF0VEdYRUJRV1UxVmxVRXNqbVItdC1Gd3Z4dnNvSUF0U181M2h1aDFRdEx4RzM0?oc=5",
+      "pub_date": 1797674610.0,
+      "article_url": "https://www.tipranks.com/news/cryptocurrencies/ethereum-etf-feels-the-weight-of-a-2-73-million-investor-exit",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "Ethereum gets a perfect score from S&P Global",
       "source": "TheStreet",
       "source_url": "https://www.thestreet.com",
@@ -106,5 +106,5 @@
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-20T09:57:08.216474+00:00"
+  "fetched_at": "2026-12-20T15:36:28.616536+00:00"
 }
