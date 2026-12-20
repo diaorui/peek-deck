@@ -15,74 +15,84 @@
       "description": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning."
     },
     {
-      "headline": "Opinion | How Can A.I. Be Moving So Fast and Changing So Little?",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFgtZnhoeG90MUhvSmpkSGNJTUF0VzNrakhRQVR5UkJ5aDFRR0JJMVVFZkE3djAzclJsYXBoenRpUzlCNkJPMzdpMjVWYmpTTWhZVzZXa2twdzl6ZjliZnhieG52LU9VOU84OGN5TkdNVms5aEVudE00cmVNeGJ3cXd1NGd1dXdtek1nWEdFMHhHdlJ0SXc?oc=5",
-      "pub_date": 1797746412.0,
-      "article_url": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
+      "headline": "He studied AI\u2019s inner mind at Google. He wants the world to know what he\u2019s seeing.",
+      "source": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0hkaG4zRndWRTExR2dxaTEwd2lTejMzc0c2dlZTVTk4UGhvN1ZVaER4UTg0VXBXLTJDcHpQWEVWYWhOLWVtWk94dFFKQXNLd3pvSGh1SFlHN1V3MlBMcEo5dFpYNUNzSHJINktac0xLNG1PYnFnYW1VLUJPVkFxZ3dnV3FsRVp1TVc3WmdIQkZXY0RYRVgtbnAzRU9KQXU4RU8tR29kbHNSVVhrV2ppWVFzU3Q?oc=5",
+      "pub_date": 1797805436.0,
+      "article_url": "https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/YB5X2E2E36UPKJ4EUSQHLLBLLI_size-normalized.jpg&w=1440",
+      "description": "He led the company\u2019s efforts to understand what AI is really doing. Then he resigned with a warning."
+    },
+    {
+      "headline": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+      "source": "Axios",
+      "source_url": "https://www.axios.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5",
+      "pub_date": 1797692959.0,
+      "article_url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
       "image": null,
       "description": null
     },
     {
-      "headline": "Grok Builds uses AI to compile iOS apps in a cloud virtual Mac, with caveats",
-      "source": "AppleInsider",
-      "source_url": "https://appleinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMWNwRmp5d0R6MGczRkF0QmJ0VFB3S0pFZTJQSVVZMEM5dnNqVUE3aTFnYUZ2a3QtUFJiTTcxVE9IdFdVcFVGcXpfcDdXTmRuclp6eTlkbmx2bGo2c2ttVUJFZlZXeWxMMDZEU1lnV1haVEJFc21qMlI2eFZvR1dVeWZYRHBaRlJ0SDdacjV0emg4azRaWUlleXN3aVBYZTVqWDdsWGcxMG9YVUhqZEtHQjZyVmRmZGptTHc?oc=5",
-      "pub_date": 1797794340.0,
-      "article_url": "https://appleinsider.com/articles/26/12/20/grok-builds-uses-ai-to-compile-ios-apps-in-a-cloud-virtual-mac-with-caveats",
+      "headline": "I\u2019m resigning from Google DeepMind. We must slow AI development \u2013 now | Neel Nanda",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMS03eEV3YUpQYnRGNDJ2cGh2bWVrNllpamdod19tWUZSZUNjUUtmc2YyWi1RX3BMSlpWVF9jOUEtSzZuZUlCV09OY3cwN3poRC1CNjdqYTV4ZTF4RWhfbTNUNTNnWGVIVXc3MFBYWmxRQ3FwOUh1bWxCbFVVNC1UcjdOR2NrRmE0VEl5bw?oc=5",
+      "pub_date": 1797632520.0,
+      "article_url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+      "image": "https://i.guim.co.uk/img/media/6c8978138334eda548cabc28d126f2f7faa17f46/347_0_3497_2797/master/3497.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=5549670663ce281cc6690d5d6970d5aa",
+      "description": "I spent years trying to ensure we would notice before AIs go rogue. I\u2019m quitting to focus on buying the world time"
+    },
+    {
+      "headline": "New Claude Restrictions on AI Research Prompt \u2018Declaude\u2019 Backlash Against Anthropic",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUnRjUC1HNFAteHdKT3ZRcENKN1JHOHhGNG9acjh6ZDNmN184MF9Pb3pETVR6MjFVQ0tYZUJCSW56cDEwQXFoNlYxN292aE9WVFJYTUpWa1N3SHd6RkkwWlVheWNjTC1hQm5MSXRaaHhxUXlNQlBycHFUVTBrNDRieWJtM2YyZ0lvTVAxNVRjdTgxSjhkMlhvMmlEdHdGdWhJV2U3bWVlbVljOTgyU1BMR3k0Vlo2ZXlKVndzRmlld0taZU1peTNXZkdWMDlvcnM?oc=5",
+      "pub_date": 1797804848.0,
+      "article_url": "https://www.forbes.com/sites/zacharyfolk/2026/12/20/anthropic-facing-backlash-from-other-ai-leaders-after-announcing-new-restrictions/",
       "image": null,
       "description": null
     },
     {
-      "headline": "Second Google engineer resigns publicly amid AI concerns",
-      "source": "ABC7 Los Angeles",
-      "source_url": "https://abc7.com",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjZVlqX2M2OWM3aFREV0NzSzJWYWo1NmtFendiQ21sOHFyRjVhR0lQejBTbUJmQlBkMFpuREx3aTNGNTlVWXc1YWhFbVA?oc=5",
-      "pub_date": 1797792999.0,
-      "article_url": "https://abc7.com/videoClip/20182335/",
-      "image": "https://cdn.abcotvs.com/dip/images/20182334_121926-kabc-8am-ai-concerns-vid.jpg?w=1600",
-      "description": "A second Google engineer has resigned because of concerns about artificial intelligence safety."
+      "headline": "'Finding a cure is really hard': AI drug discovery pioneer pushes back claims that chronic diseases will soon be history",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT0tCamliQ09ILVlJUDZrRktWajB3SElEM05jVTR0aUpZSUZpWU4yOGZuWW1CcGdQMUFxTHhkSjlnSE51cXRoU0hEMkhvenI3NklQdVJOQkpudjBsZnNDaGJOV3FiUlphOC16WnZmTVNQNXhMRU9WU3V6TU81Rm9KOVh1Zmhtdw?oc=5",
+      "pub_date": 1797804000.0,
+      "article_url": "https://fortune.com/2026/12/20/insilico-medicine-ai-drug-discovery-cure-claims/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/55685404298_7c3620423f_o-e1797757713838.jpg?resize=1200,600",
+      "description": "\u201cI don\u2019t think we\u2019ll have cures for all diseases in under 10 years,\" Alex Aliper, cofounder of Insilico Medicine, said on Dec. 2"
     },
     {
-      "headline": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+      "headline": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "source": "PBS",
+      "source_url": "https://www.pbs.org",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGZMNGM4VmtfTmtQM1R1czlwUzNfZlJNSjNWMm5nOWZvRk5HMGszcHBscVdVdUE0X0J5cjNpZC1xVWNYN1doLXZ0Q0V4LXpyLVlfaXpUOVpKZFpoSDgzUUJuNThaNnN6eHlEZGpEQlR5R0FScThUZTFCUldPaXlKMHlIRWZibWtpREc0UHVFcl9MM2paRDU2c1lDc05xTmwwdUxPYkdsbnlXUEl0enRnRjF5c3RwaHRVQ3V3Q0hn?oc=5",
+      "pub_date": 1797800617.0,
+      "article_url": "https://www.pbs.org/newshour/politics/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "source": "Los Angeles Times",
+      "source_url": "https://www.latimes.com",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYlpONmNlSWE0eFp3eFpENTZSSllnb2tEZmxlcmdqUG01Y2V6bjhQVzFBX00xLUdxMUxOQTVXTVk0bTVVN05XZElvcHY2MVRZOW9ydEF2STBZZWxwQnFsUkt2dmJYaGNBd1NmRXJLUExkMHBMQkJuX2ZpVE5NNlpwWU9jNE52ZWRucGtoNzlKUXQya2lrSnBnckh0VUx5SjVsVTdHYzVVcjg0R2gyYlFCLWVMSzhBNDRhRXNhRnNfOWU1cVprSXdKOENwbnpMalFsNndZ?oc=5",
+      "pub_date": 1797805380.0,
+      "article_url": "https://www.latimes.com/world-nation/story/2026-12-20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations",
+      "image": "https://ca-times.brightspotcdn.com/dims4/default/175c535/2147483647/strip/true/crop/8640x4536+0+612/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F3d%2F58%2Fcc99f6e34f268de58796bb4fe4f3%2F422d4b25cbca446b84617c10d058fd3e.jpg",
+      "description": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia\u2019s technology making its way to China."
+    },
+    {
+      "headline": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
       "source": "CNBC",
       "source_url": "https://www.cnbc.com",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
       "pub_date": 1797788394.0,
-      "article_url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108573833-17975416462026-12-17t210639z_249033300_rc2w9paovus2_rtrmadp_0_usa-trump-epstein.jpeg?v=1797541697&w=1920&h=1080",
-      "description": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act"
-    },
-    {
-      "headline": "Chips Export Controls Pass Senate, Head to House for Votes",
-      "source": "Bloomberg",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyYnV1a19jRUVRaTJMcTE0VGVILTJWcnJsYjlfb0RZbGg5TndIVDFRSFhpNHg3SnR5MnJ2a2VJLUM1cUo5MlF0aXJIeVdCV3ZoNHROdFozVnZqWmFwMFRuS3hCem1HbGJHbWFKNUEycUx1Q3ZZZENIX24yOHNMVlFNRnhhZlZ4R0kza055QmxRU3hiaEwyRkhUdDU2MTVpNno2Z3MxbQ?oc=5",
-      "pub_date": 1797787565.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
+      "article_url": null,
       "image": null,
       "description": null
-    },
-    {
-      "headline": "Senate Passes Sweeping AI Chip Export Controls, House Vote Next",
-      "source": "Newsweek",
-      "source_url": "https://www.newsweek.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZUZHVk5nUktVUWZ0QWpyWV82cFphUEJZbldKM3lXUTVjakl4RFJKSnhiRHBVaHRvZ1llQVhZTzVPelhGWTlPSGRqbkdGTXdFRjdvdFJ3ZU92NHlFcWNETy1pcnZvd05LSGh3NVc0azUwSFB6QkxDVnpKek5QVTI0dEhGZlRJbjRz?oc=5",
-      "pub_date": 1797793380.0,
-      "article_url": "https://www.newsweek.com/senate-ai-chip-export-controls-china-house-vote-12844240",
-      "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2308123818.jpg?w=1200&crop=1",
-      "description": "The bipartisan legislation would tighten restrictions on Nvidia chips and semiconductor equipment. The House is scheduled to vote Monday."
-    },
-    {
-      "headline": "Timoth\u00e9e Chalamet drops F-bomb on 'Saturday Night Live' in unscripted plea for AI guardrails",
-      "source": "Fox News",
-      "source_url": "https://www.foxnews.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQmNnQm5WN1ZlR1M5UWRMbzBSTlI5dlJvRmVWN3A2MHBETjFsYlkyYkZncUJURFlscmVXU2NJOG1fa0g4MTI3bVVReTRDUjUyYnBVcDdKNThtYmNka19WeGNXWk8zRFhialFlWXR6bkx0ZEZWSXdKUE5LdU92ZkNrUGM5dV9OUExIMFJuSkp0cWxDazRQVG16TU0tc3Bpc1N5VzZ4RE0za0hzcHo2aVRPcjRsMDhuVjZWZFHSAb8BQVVfeXFMTmNmSnc5X1FtMVJZQ3JvZllkZVJoYnJES0lfWFlmMjNhbmRnQlhHUVEtUVE3ODNpUkNmZUNWSE0wb1JscmhTRlRhQTFvcl9ZYThvZ1ZBMDk2NmtIVnNjLWMwM0I4WnVLYmRXeFNjMlMteEJlRjhPT1pJbjI2cTdMbGpUZW02ZkdvYnhCNV9uZ01qWlJYVW5ZcEFTTlROUEhPOHdRZzI3VEhCZURnVFZxaExwR19FLVNLZFdmRFhkWlU?oc=5",
-      "pub_date": 1797791538.0,
-      "article_url": "https://www.foxnews.com/entertainment/timothee-chalamet-drops-f-bomb-saturday-night-live-unscripted-plea-ai-guardrails",
-      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/TC-1.jpg",
-      "description": "Timoth\u00e9e Chalamet went off-script during Saturday Night Live's goodnights, demanding AI guardrails before dropping an uncensored F-bomb live on air."
     },
     {
       "headline": "\u2018SNL\u2019 host Timothee Chalamet calls for AI guardrails in closing segment",
@@ -93,18 +103,8 @@
       "article_url": "https://www.cnn.com/2026/12/20/media/timothee-chalamet-ai-guardrails-snl",
       "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2309083403.jpg?c=16x9&q=w_800,c_fill",
       "description": "The unusual endnote by actor Timothee Chalamet gained traction on social media right away."
-    },
-    {
-      "headline": "Timoth\u00e9e Chalamet ends 'SNL' with a plea for AI guardrails: Watch the video",
-      "source": "Yahoo",
-      "source_url": "https://www.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMkI4R2ZadFhQbElKYXhyTVJYUy03ZnJzZ3dLc3Njc2dndWxOLWMxb0MyQ3lMSW5EZFFFNkkwNjNwb2dRVDdMMWpDRjhCUmZsR0Z5ZERod3gzWDVIOHZqX2R0aWd1ZjNPVGFsOWV5aGdBcmtwWVJVbnZkWi1iNVJFZmVYYzJlRlJnUUtodUlnOXo2cTdfaC1JMVVCV2E3UzJGVE5rTVhRT0ZmZE40N1U4?oc=5",
-      "pub_date": 1797783846.0,
-      "article_url": "https://www.yahoo.com/entertainment/tv/article/timothee-chalamet-snl-ai-guardrails-speech-video-162406470.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/2341e789f280b67a67125808345e7827776717834a32f156d1de345e7dd739fb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fadf73c94-c2ca-47d8-9d8c-18ee9d82f272",
-      "description": "Timoth\u00e9e Chalamet used the closing moments of the last \"Saturday Night Live\" of 2026 to call for guardrails on artificial intelligence. Watch the video."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-20T19:49:36.184678+00:00"
+  "fetched_at": "2026-12-20T23:07:27.206581+00:00"
 }

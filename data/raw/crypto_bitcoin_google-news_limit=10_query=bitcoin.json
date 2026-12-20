@@ -5,16 +5,6 @@
   "search_query": "bitcoin",
   "articles": [
     {
-      "headline": "Bitcoin likely to remain subdued next year after a painful 2026",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5",
-      "pub_date": 1797625573.0,
-      "article_url": "https://www.reuters.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-2026-12-18/",
-      "image": null,
-      "description": null
-    },
-    {
       "headline": "'I'm Scared To Death\u2019\u2014Leak Fuels Bank Collapse Fears After Serious Warning Sparked Bitcoin Price Panic",
       "source": "Forbes",
       "source_url": "https://www.forbes.com",
@@ -25,24 +15,34 @@
       "description": null
     },
     {
-      "headline": "How a Ledger Bug Let Attackers Derive Bitcoin Private Keys From Reused Addresses",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRUtyeFRKN1YzUnRYVzRlTVVwZWxBdmNIVWsxUEQ5WTkyZmhTd3B6UGMxcFRPMTV0bUN5b283OUR0aWZqYnptdzVvUXhYQm5sZWZtVGdEcno4QjVrRGNMQlZBZ3g1U1NyMzdmNnpJRFk2LWxlbDY1d09pdkxLd2lia0NrUXU?oc=5",
-      "pub_date": 1797789600.0,
-      "article_url": "https://finance.yahoo.com/video/ledger-bug-let-attackers-derive-180000779.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/22ebe616df0af397b396a0c355cd749f44fc0a7f5132583f57cc65b7a8dcb123/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Funchained_510%2Fc1a01bd25e2ac538f0985e5da53f64ec.png",
-      "description": "Security expert Taylor Monahan explains how a Ledger Taproot signing bug leaked nonce data when users reused Bitcoin addresses, letting attackers work backward to their private keys. From Unchained, the no-hype resource for all things crypto."
+      "headline": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+      "source": "The Hacker News",
+      "source_url": "https://thehackernews.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xVDhFQnpTY0hoNUhQU1dRelNlRzBURW5mZ3FQeXFBOHpaeWZad3NxT1RFY0lSVTQtY0RTZjBtRFpSN2tHV2l4VjVyRmlUWExZTU5kRU42bGxaVm41eVZON002RlVPZVVVc0pvLWh1WmNWYnd3WEs5VFpyTjgwUQ?oc=5",
+      "pub_date": 1797517440.0,
+      "article_url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1700-nu-rw-lo-l85-e365/crypto.jpg",
+      "description": "An AI-generated algorithm claims subexponential time against elliptic curve cryptography but remains impractical for 256-bit keys."
     },
     {
-      "headline": "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
+      "headline": "Is the AI Elliptic Curve Paper Really of \u2018Zero Practical Concern\u2019 for Bitcoin?",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPejNRV0RQdy1BcDZKRERjSHgxdkloR2pmT01QejhqRjJ3RGs1M2pFeGExT1lIeVJSUGFvQTIxZ1pzOFlvdV9xRldvT1ZyUmVXTm1kSDNJWXRJTUpiX0lDQldEZUlIMy1hS3pjYzRMZEphdkI4YTdCZFdFSnRIS3RDVGNSOFFyMjE5V3dKMUFzWVZNUUJnblpyS0lXRDFrWWJOZmZhelhB?oc=5",
-      "pub_date": 1797791160.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitgo-beats-coinbase-keeper-blackrocks-182600707.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/149370928528b21cbd27879296c97c041a5a5fde683a7559ff5997b67282c950/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2F6ce6c98d9abd5ec478c4d51c2ed0eac4.png",
-      "description": "BitGo leads Coinbase, which holds BlackRock's Bitcoin, by 0.8 points among 21 crypto custodians on the BeInCrypto Live Index."
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUzUzaUREbVotUmpqYmdtYmJLaGhXNE9kRUhKT252ekQxT2hWUFhaX0gtOGE4d2s4d3RhSm5MTzUtbDNGY3ROUUVITlF0alBEanFrUndwaTB1Qkw4RE8tdkhBeWxWMjVnME9CUmlLT1gyUEctbmhhN21MQnVhTzBWOFZJUQ?oc=5",
+      "pub_date": 1797804000.0,
+      "article_url": "https://finance.yahoo.com/video/ai-elliptic-curve-paper-really-220000626.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/5b083bcea0a520ac68872229cef8576b22e17a2479d66fb59bdd2b7fddbe2853/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Funchained_510%2Ff9983ac23831c84c745f731706a891f1.png",
+      "description": "Infinex founder Kain Warwick pushes back on Adam Back\u2019s \u201czero practical concern\u201d verdict on an AI-assisted elliptic curve paper, while security expert Taylor Monahan says it\u2019s no reason to dump your Bitcoin. From Unchained, the no-hype resource for all things crypto."
+    },
+    {
+      "headline": "Bitcoin likely to remain subdued next year after a painful 2026",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5",
+      "pub_date": 1797625573.0,
+      "article_url": "https://www.reuters.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-2026-12-18/",
+      "image": null,
+      "description": null
     },
     {
       "headline": "Bitcoin Devs Unveil Hashstone, a Leaner Post-Quantum Soft Fork",
@@ -75,16 +75,6 @@
       "description": null
     },
     {
-      "headline": "Tether's $6 billion loss on gold, bitcoin bets renew USDT reserve concerns",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWWI5VlJXVHFSN01Bb25Pcmw3dF9hd25CQ2Q3WFotQUpIT08xUjBQdWdLZi1MZEc2YjJMREF2b2JGQzZ0RHpvc3lyUDZvMFJkNEdKQ29ILTVGaFN3ejVqa09jVDVmbjlkWTFpVmp6ODhYeUhIYURMZ29uQlZIV0FZNmVLSnp2OGJuV3dVOHVtY2tsZnFCSEtUWVJXd05xbkJ4T21FenlzM2VFVjd0c3o1VWdxYWZieW9mbUxRQ3N0bmdXTHUzUi1qRW1Pd3JFZU9LTWc?oc=5",
-      "pub_date": 1797685200.0,
-      "article_url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
-      "image": null,
-      "description": null
-    },
-    {
       "headline": "Bitcoin Fear, Ethereum\u2019s Rebound and the Altcoin That Standard Chartered Thinks Could Explode: This Week in Crypto",
       "source": "TradingView",
       "source_url": "https://www.tradingview.com",
@@ -95,16 +85,26 @@
       "description": "Crypto markets swung between renewed optimism and familiar caution this week, as Bitcoin, Ethereum and several major tokens tried to recover from recent weakness.Meanwhile, analysts highlighted sharply different themes: record Bitcoin short interest, a potentially massive Arbitrum forecast, shiftin\u2026"
     },
     {
-      "headline": "Playing The Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
-      "source": "Bitcoin Magazine",
-      "source_url": "https://bitcoinmagazine.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONmpmalN0d0lNS202ZUt4ellqUzhsRVdyY0lzMlJXcUFUb0hDeEpVSWI4aG90T1RJNzgyUkhHWFBxQ2FJdEtfOUllaThqaHRka1JMQUwxcjZqRkFtM2pta0RWR0ptR0w1S2tBRjVzbWx5ZDh6MHdSbFdoRWxjUXhtMDRPeTZaYkFmWENlVGZha2NVYU56bnpBUG02UFJiaDQ?oc=5",
-      "pub_date": 1797696011.0,
-      "article_url": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum-0AGERAchdtE.jpg",
-      "description": "Real estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin will outperform property once the Fed pivots to lower rates."
+      "headline": "Prediction: What Will Bitcoin Be Worth in 2027 After Wall Street\u2019s Target Cuts?",
+      "source": "24/7 Wall St.",
+      "source_url": "https://247wallst.com",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMmhNeEpLMVB4YUxnSWlOUi1IMGsza2htV1h2ajNOV2pVY3lCbF8zcGhueGdXOE1FUUdoS1YwV0Z4X2pSUkp0alBUVUt1ZG5xVGVPd1hNQXk2cGtlLXZyOWxVc0dUZUhEdWpLUDRmNkVUMFJ0cTROa21lN3U4aEN4Z3dCSnowQUI0ZlhMMHE2SW1BSDlzZHVJSU5FcV96RGhJbG1YQ0tpdHB3Y0p1U1FIbm1IODdYd0lhYmpWb2tsSDhZUFpwQ0FfS0VYQU51SXpL?oc=5",
+      "pub_date": 1797782880.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh",
+      "source": "Investing.com",
+      "source_url": "https://www.investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLVJlcm9vY1lNSXFVc1F5eGlESlN5VFo1c0pITkV5ekF6VFp5SFB2VVdjd2dlYnJzOUtDZFh6MFBjX1o5RDRXNWtaeVVvbWJRUVRsa01GV2pNSVRzZDRkTS1lQVRsa3Y0elZBTGtLOVppdEJHYWN3bVc2X2d6RE1CTF9zdXZMeWQweEFOdFc2RzFiTnJKakhxNWFtd0M1dGFyQjloQmVxa0pUS0EyM280TXRNSW9RclFFM240bW9hcm9OcHg4WkpSZE84MA?oc=5",
+      "pub_date": 1797745912.0,
+      "article_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-above-46k-as-etf-outflows-and-bearish-2027-forecasts-weigh-5096846",
+      "image": null,
+      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-20T19:49:28.410110+00:00"
+  "fetched_at": "2026-12-20T23:07:24.498329+00:00"
 }

@@ -3,24 +3,24 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-20T19:49:38.372019+00:00'
+updated: '2026-12-20T23:07:29.596869+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
-- social
 - news
-- videos
 - cryptocurrency
+- social
+- videos
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Dec 20, 2026 19:49 UTC):** Ethereum price is $1,535.56. Price change: +0.3% (24h), +12.2% (7d), -7.8% (30d), -43.6% (90d), -48.2% (1y). Market cap is $189.94B (rank #2). All-time high is $4,946.05 (-68.6% from current price). Top headline: "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical" (The Hacker News).
+**Summary (as of Dec 20, 2026 23:07 UTC):** Ethereum price is $1,535.56. Price change: -2.0% (24h), +10.7% (7d), -9.0% (30d), -44.3% (90d), -48.9% (1y). Market cap is $187.12B (rank #2). All-time high is $4,946.05 (-69.1% from current price). Top headline: "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical" (The Hacker News).
 
-**Last Updated:** December 20, 2026 at 19:49 UTC  
+**Last Updated:** December 20, 2026 at 23:07 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -44,27 +44,27 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Chart
 
-**24h:** +0.3%  
-**7d:** +12.2%  
-**30d:** -7.8%  
-**90d:** -43.6%  
-**1y:** -48.2%  
+**24h:** -2.0%  
+**7d:** +10.7%  
+**30d:** -9.0%  
+**90d:** -44.3%  
+**1y:** -48.9%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $189.94B
+**Market Cap:** $187.12B
 Rank #2
 
 **Circulating Supply:** 122,320,317 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--68.6%
+-69.1%
 
 **All-Time Low:** $0.43
-+358531.7%
++353217.4%
 
 ---
 
@@ -166,15 +166,7 @@ The Hacker News • 3d ago
 
 Crypto markets swung between renewed optimism and familiar caution this week, as Bitcoin, Ethereum and several major tokens tried to recover from recent weakness.Meanwhile, analysts highlighted sharply different themes: record Bitcoin short interest, a potentially massive Arbitrum forecast, shiftin…
 
-TradingView • 6h ago
-
----
-
-**[What Could $10,000 in Ethereum Be Worth by 2030?](https://finance.yahoo.com/markets/crypto/articles/could-10-000-ethereum-worth-140009503.html)**
-
-Quick Read At about $1,315, ether is roughly 73% below its August 2025 record, so $10,000 buys about 7.6 ETH. By 2030, that stake could be worth about $6,100 in a deeper slump or more than $300,000 if Standard Chartered’s...
-
-Yahoo Finance • 5h ago
+TradingView • 9h ago
 
 ---
 
@@ -182,7 +174,15 @@ Yahoo Finance • 5h ago
 
 S&P Global assessed four blockchains for lending risk, with Ethereum earning the top score. Solana lost points on two issues.
 
-24/7 Wall St. • 59m ago
+24/7 Wall St. • 4h ago
+
+---
+
+**[What Could $10,000 in Ethereum Be Worth by 2030?](https://finance.yahoo.com/markets/crypto/articles/could-10-000-ethereum-worth-140009503.html)**
+
+Quick Read At about $1,315, ether is roughly 73% below its August 2025 record, so $10,000 buys about 7.6 ETH. By 2030, that stake could be worth about $6,100 in a deeper slump or more than $300,000 if Standard Chartered’s...
+
+Yahoo Finance • 9h ago
 
 ---
 
@@ -190,7 +190,7 @@ S&P Global assessed four blockchains for lending risk, with Ethereum earning the
 
 Binance retail traders cut Ethereum long positions from 73.6% to 54.3% as ETH rose from $1,342 to $1,550, while top traders stayed near 72% long.
 
-Crypto Briefing • 8h ago
+Crypto Briefing • 11h ago
 
 ---
 
@@ -216,15 +216,17 @@ FXStreet • 2d ago
 
 ---
 
-**[Ethereum Just Overtook USDT Again, But There’s a Bigger Story Hiding in ETF Flows](https://www.benzinga.com/etfs/specialty-etfs/26/12/64298886/ethereum-just-overtook-usdt-again-but-theres-a-bigger-story-hiding-in-etf-flows)**
+**[Ethereum Just Overtook USDT Again, But There’s a Bigger Story Hiding in ETF Flows](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVFN1eE9RWDV4SkJqU21DaXRiVzhtYURLMUpCYjhRYWRYeTJabHZvdXlHWlZIS2FGRFVqejdqQ0JMaFRIYXpST2dLdFNrVXNyQng2U3ZBdExzcm1DWlc0enZUb19xc2ZNNlZMVWt5d0t6VUFPN09ReGFMcWJ5WjMxRTkzamkzUWxxdmVlZ2hNa0txdVpBUW9DbnQxTUVBdWxrbm5QbDNVRnBNR2l5bHdQbVV6aWpHRXJXMDVXTXQxLXpLUFJLb3VmZk9XcHNEaklUdkFpeDhB?oc=5)**
 
 Benzinga • 2d ago
 
 ---
 
-**[Coinbase’s Base forms 33-member group to ready wallets for quantum threats](https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats)**
+**[Ethereum (ETH) Price Prediction: $1,544 price holds above support as Binance futures lean modestly long](https://blockchain.news/news/20261220-price-prediction-price-eth-1544-holds-above-support-as-binance)**
 
-CoinDesk • 3d ago
+Ethereum traded at $1,544.61, down 1.39% on the day, with price sitting between immediate support at $1,520.56 and immediate resistance at $1,579.32...
+
+Blockchain News • 16h ago
 
 ---
 
@@ -238,17 +240,7 @@ My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe 
 
 📺 Crypto Nutshell
 
-👁️ 7K • 👍 162 • 💬 66 • ⏱️ 23:27 • 13h ago
-
----
-
-**[Ethereum Just Broke Out… Bitcoin Is Still Stuck (ETH Price Prediction)](https://www.youtube.com/watch?v=JD4mFX86mWY)**
-
-CoinGPT - my AI Trade Agent: reads any chart in seconds and tells you when NOT to trade, free to start ...
-
-📺 Marzell Crypto
-
-👁️ 2K • 👍 30 • 💬 3 • ⏱️ 3:22 • 21h ago
+👁️ 9K • 👍 172 • 💬 66 • ⏱️ 23:27 • 17h ago
 
 ---
 
@@ -258,47 +250,7 @@ Uphold | Your XRP, Working Harder Than Ever ▸ Sign Up to Uphold: https://uphol
 
 📺 Crypto Sensei
 
-👁️ 20K • 👍 461 • 💬 90 • ⏱️ 15:10 • 1d ago
-
----
-
-**[Wall St. Ethereum Takeover Has BEGUN (Here&#39;s Why)](https://www.youtube.com/watch?v=xxB8Zf8Zw_0)**
-
-Why does Wall Street need Ethereum? Major financial institutions are turning to Ethereum as blockchain technology transforms ...
-
-📺 Discover Crypto
-
-👁️ 11K • 👍 156 • 💬 25 • ⏱️ 8:41 • 1d ago
-
----
-
-**[Ethereum 2027: The Zone That Could Decide Everything](https://www.youtube.com/watch?v=2IleT3zV4Oo)**
-
-My Ethereum roadmap for 2027. Ethereum is up about 18% from its closing low on December 5th, but it's still about 68% below its ...
-
-📺 More Crypto Online
-
-👁️ 7K • 👍 190 • 💬 19 • ⏱️ 12:48 • 16h ago
-
----
-
-**[ETHEREUM: BULLISH BREAKOUT HIGHER?🔥 (ETH Price Prediction)](https://www.youtube.com/watch?v=h-RMJSSBYFE)**
-
-ETHEREUM ETH PRICE PREDICTION 2026 Join my Premium Trading Group: https://whop.com/cilinix-crypto/cilinixpremium/ ...
-
-📺 Cilinix Crypto
-
-👁️ 406 • 👍 21 • 💬 1 • ⏱️ 4:59 • 10h ago
-
----
-
-**[BITCOIN PRICE TRAP: EXACT TARGET REVEALED (Warning)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=f9QlOOmNqT0)**
-
-BITCOIN PRICE TRAP: EXACT TARGET REVEALED (Warning)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
-
-📺 Crypto World
-
-👁️ 14K • 👍 360 • 💬 119 • ⏱️ 19:29 • 14h ago
+👁️ 20K • 👍 464 • 💬 84 • ⏱️ 15:10 • 1d ago
 
 ---
 
@@ -308,17 +260,57 @@ MACRO MARKET ANALYSIS VIDEOS EVERYDAY SINCE 2018 I don't sell anything. I don't 
 
 📺 The Cryptoviser
 
-👁️ 328 • 👍 22 • ⏱️ 21:29 • 5h ago
+👁️ 743 • 👍 27 • 💬 1 • ⏱️ 21:29 • 9h ago
 
 ---
 
-**[WHY I&#39;M BULLISH ON ETHEREUM IN 2027!!](https://www.youtube.com/watch?v=GqEaLDnA6lU)**
+**[Ethereum Just Broke Out… Bitcoin Is Still Stuck (ETH Price Prediction)](https://www.youtube.com/watch?v=JD4mFX86mWY)**
 
-ETHEREUM | ETH | 2027 PREDICTION In this video, I look ahead to Ethereum in 2027 and analyse whether it has the minerals to ...
+CoinGPT - my AI Trade Agent: reads any chart in seconds and tells you when NOT to trade, free to start ...
 
-📺 CryptoSavingExpert
+📺 Marzell Crypto
 
-👁️ 186 • 👍 13 • ⏱️ 9:01 • 1d ago
+👁️ 2K • 👍 30 • 💬 3 • ⏱️ 3:22 • 1d ago
+
+---
+
+**[Ethereum 2027: The Zone That Could Decide Everything](https://www.youtube.com/watch?v=2IleT3zV4Oo)**
+
+My Ethereum roadmap for 2027. Ethereum is up about 18% from its closing low on December 5th, but it's still about 68% below its ...
+
+📺 More Crypto Online
+
+👁️ 8K • 👍 197 • 💬 19 • ⏱️ 12:48 • 19h ago
+
+---
+
+**[ETHEREUM: BULLISH BREAKOUT HIGHER?🔥 (ETH Price Prediction)](https://www.youtube.com/watch?v=h-RMJSSBYFE)**
+
+ETHEREUM ETH PRICE PREDICTION 2026 Join my Premium Trading Group: https://whop.com/cilinix-crypto/cilinixpremium/ ...
+
+📺 Cilinix Crypto
+
+👁️ 541 • 👍 22 • 💬 1 • ⏱️ 4:59 • 13h ago
+
+---
+
+**[BITCOIN PRICE TRAP: EXACT TARGET REVEALED (Warning)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=f9QlOOmNqT0)**
+
+BITCOIN PRICE TRAP: EXACT TARGET REVEALED (Warning)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+
+📺 Crypto World
+
+👁️ 16K • 👍 377 • 💬 119 • ⏱️ 19:29 • 17h ago
+
+---
+
+**[Wall St. Ethereum Takeover Has BEGUN (Here&#39;s Why)](https://www.youtube.com/watch?v=xxB8Zf8Zw_0)**
+
+Why does Wall Street need Ethereum? Major financial institutions are turning to Ethereum as blockchain technology transforms ...
+
+📺 Discover Crypto
+
+👁️ 11K • 👍 159 • 💬 23 • ⏱️ 8:41 • 1d ago
 
 ---
 
@@ -328,7 +320,17 @@ Find potentially undervalued altcoins early https://10x-analytics.ch/v/intellige
 
 📺 10X-Analytics | Crypto
 
-👁️ 501 • 👍 6 • 💬 1 • ⏱️ 11:52 • 1d ago
+👁️ 560 • 👍 7 • 💬 1 • ⏱️ 11:52 • 1d ago
+
+---
+
+**[🔥 Ethereum After Every Upgrade - ETH Crypto Analysis](https://www.youtube.com/watch?v=vMddhBOaT-4)**
+
+Try Premium for 7 days: https://the-bitcoin-strategy.com/r/C00fPnqP Clips: Ryan Sean Adams on Bankless, Dec 17, 2026; Geoffrey ...
+
+📺 Bitcoin Strategy
+
+👁️ 1K • 👍 18 • 💬 17 • ⏱️ 8:07 • 1d ago
 
 ---
 
