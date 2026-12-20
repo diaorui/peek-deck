@@ -3,24 +3,24 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-20T19:49:38.356697+00:00'
+updated: '2026-12-20T23:07:29.587162+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
 data_types:
-- social
 - news
-- videos
+- social
 - repositories
+- videos
 ---
 
 # Artificial Intelligence Dashboard
 
 AI news, discussions, and developments
 
-**Summary (as of Dec 20, 2026 19:49 UTC):** Top headline: "AI bot phone calls are turning the tables on call centres" (BBC).
+**Summary (as of Dec 20, 2026 23:07 UTC):** Top headline: "AI bot phone calls are turning the tables on call centres" (BBC).
 
-**Last Updated:** December 20, 2026 at 19:49 UTC  
+**Last Updated:** December 20, 2026 at 23:07 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -127,57 +127,63 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 AI bots are making phone calls on behalf of humans in their millions - but there's a warning.
 
-BBC • 19h ago
+BBC • 22h ago
 
 ---
 
-**[Opinion | How Can A.I. Be Moving So Fast and Changing So Little?](https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html)**
+**[He studied AI’s inner mind at Google. He wants the world to know what he’s seeing.](https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/)**
 
-The New York Times • 13h ago
+He led the company’s efforts to understand what AI is really doing. Then he resigned with a warning.
 
----
-
-**[Grok Builds uses AI to compile iOS apps in a cloud virtual Mac, with caveats](https://appleinsider.com/articles/26/12/20/grok-builds-uses-ai-to-compile-ios-apps-in-a-cloud-virtual-mac-with-caveats)**
-
-AppleInsider • 30m ago
+The Washington Post • 43m ago
 
 ---
 
-**[Second Google engineer resigns publicly amid AI concerns](https://abc7.com/videoClip/20182335/)**
+**["AI Chernobyl": Inside the safety brain drain hitting OpenAI, Anthropic and Google](https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain)**
 
-A second Google engineer has resigned because of concerns about artificial intelligence safety.
-
-ABC7 Los Angeles • 52m ago
+Axios • 1d ago
 
 ---
 
-**[Senate approves chip export control bills amid Nvidia scandal, sends to House](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html)**
+**[I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda](https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development)**
 
-The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act
+I spent years trying to ensure we would notice before AIs go rogue. I’m quitting to focus on buying the world time
 
-CNBC • 2h ago
-
----
-
-**[Chips Export Controls Pass Senate, Head to House for Votes](https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes)**
-
-Bloomberg • 2h ago
+The Guardian • 2d ago
 
 ---
 
-**[Senate Passes Sweeping AI Chip Export Controls, House Vote Next](https://www.newsweek.com/senate-ai-chip-export-controls-china-house-vote-12844240)**
+**[New Claude Restrictions on AI Research Prompt ‘Declaude’ Backlash Against Anthropic](https://www.forbes.com/sites/zacharyfolk/2026/12/20/anthropic-facing-backlash-from-other-ai-leaders-after-announcing-new-restrictions/)**
 
-The bipartisan legislation would tighten restrictions on Nvidia chips and semiconductor equipment. The House is scheduled to vote Monday.
-
-Newsweek • 46m ago
+Forbes • 53m ago
 
 ---
 
-**[Timothée Chalamet drops F-bomb on 'Saturday Night Live' in unscripted plea for AI guardrails](https://www.foxnews.com/entertainment/timothee-chalamet-drops-f-bomb-saturday-night-live-unscripted-plea-ai-guardrails)**
+**['Finding a cure is really hard': AI drug discovery pioneer pushes back claims that chronic diseases will soon be history](https://fortune.com/2026/12/20/insilico-medicine-ai-drug-discovery-cure-claims/)**
 
-Timothée Chalamet went off-script during Saturday Night Live's goodnights, demanding AI guardrails before dropping an uncensored F-bomb live on air.
+“I don’t think we’ll have cures for all diseases in under 10 years," Alex Aliper, cofounder of Insilico Medicine, said on Dec. 2
 
-Fox News • 1h ago
+Fortune • 1h ago
+
+---
+
+**[Congress rushes to tighten AI export controls in aftermath of Nvidia investigations](https://www.pbs.org/newshour/politics/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations)**
+
+PBS • 2h ago
+
+---
+
+**[Congress rushes to tighten AI export controls in aftermath of Nvidia investigations](https://www.latimes.com/world-nation/story/2026-12-20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations)**
+
+Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China.
+
+Los Angeles Times • 44m ago
+
+---
+
+**[Senate approves AI chip export control bills amid Nvidia scandal, sends to House](https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5)**
+
+CNBC • 5h ago
 
 ---
 
@@ -185,15 +191,7 @@ Fox News • 1h ago
 
 The unusual endnote by actor Timothee Chalamet gained traction on social media right away.
 
-CNN • 3h ago
-
----
-
-**[Timothée Chalamet ends 'SNL' with a plea for AI guardrails: Watch the video](https://www.yahoo.com/entertainment/tv/article/timothee-chalamet-snl-ai-guardrails-speech-video-162406470.html)**
-
-Timothée Chalamet used the closing moments of the last "Saturday Night Live" of 2026 to call for guardrails on artificial intelligence. Watch the video.
-
-Yahoo • 3h ago
+CNN • 7h ago
 
 ---
 
@@ -205,7 +203,7 @@ Yahoo • 3h ago
 
 Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.
 
-⬆️ 802 • 💬 814 • 1d ago • [anthropic.com](https://www.anthropic.com/news/expanding-safeguards-ai-research)
+⬆️ 809 • 💬 818 • 1d ago • [anthropic.com](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 
 ---
 
@@ -221,7 +219,7 @@ Don’t use somebody else’s score to choose a model.
 
 See why we oppose Anthropic’s limits on AI research. Follow the sources, cancel your Claude subscription, and add a self-reported cancellation to the ledger.
 
-⬆️ 275 • 💬 63 • 22h ago • [Dump Claude](https://dumpclaude.com/)
+⬆️ 275 • 💬 63 • 1d ago • [Dump Claude](https://dumpclaude.com/)
 
 ---
 
@@ -233,15 +231,13 @@ See why we oppose Anthropic’s limits on AI research. Follow the sources, cance
 
 **[I resigned from Google today. I ran the AI interpretability team for 3 years](https://news.ycombinator.com/item?id=50956920)**
 
-⬆️ 162 • 💬 251 • 1d ago • [twitter.com](https://twitter.com/NeelNanda5/status/2134011578966216936)
+⬆️ 162 • 💬 251 • 2d ago • [twitter.com](https://twitter.com/NeelNanda5/status/2134011578966216936)
 
 ---
 
-**[AI companies said the quiet part out loud](https://news.ycombinator.com/item?id=50943084)**
+**[Ask HN: Future of AI?](https://news.ycombinator.com/item?id=50977135)**
 
-Why AI leaders keep promising an AI supergod, and what their talk of merging into one company reveals about their business model.
-
-⬆️ 142 • 💬 221 • 2d ago • [coryalthoff.com](https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud)
+⬆️ 148 • 💬 302 • 8h ago
 
 ---
 
@@ -251,17 +247,11 @@ Why AI leaders keep promising an AI supergod, and what their talk of merging int
 
 ---
 
-**[Ask HN: Future of AI?](https://news.ycombinator.com/item?id=50977135)**
-
-⬆️ 93 • 💬 191 • 5h ago
-
----
-
 **[Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks](https://news.ycombinator.com/item?id=50967788)**
 
 Chicane uses decoys to slow down AI-powered attacks on websites and APIs. See what agents try to read or change with Manifold’s free, open-source tool.
 
-⬆️ 89 • 💬 9 • 1d ago • [Manifold](https://www.manifold.security/blog/chicane-open-source-web-decoy)
+⬆️ 90 • 💬 9 • 1d ago • [Manifold](https://www.manifold.security/blog/chicane-open-source-web-decoy)
 
 ---
 
@@ -270,6 +260,12 @@ Chicane uses decoys to slow down AI-powered attacks on websites and APIs. See wh
 There is no evidence, as advocates claim, that the introduction of Project Maven’s AI targeting reduced harm or made targeting more accurate.
 
 ⬆️ 76 • 💬 43 • 2d ago • [The Intercept](https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/)
+
+---
+
+**[Young people fear AI taking their jobs. Mounting evidence suggests they're right](https://news.ycombinator.com/item?id=50969502)**
+
+⬆️ 75 • 💬 29 • 1d ago • [reuters.com](https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/)
 
 ---
 
@@ -283,17 +279,27 @@ A leading Google engineer has stepped down over AI safety, saying the industry c
 
 📺 BBC News
 
-👁️ 221K • 👍 1K • 💬 348 • ⏱️ 5:41 • 8h ago
+👁️ 292K • 👍 1K • 💬 380 • ⏱️ 5:41 • 11h ago
 
 ---
 
-**[Alex Jones Asked Emma AI to Talk to Nora. Listen to Who Answers!](https://www.youtube.com/watch?v=VQmYr4F7RAM)**
+**[10 FREE &amp; UNLIMITED AI Video Generators in 2027](https://www.youtube.com/watch?v=VOJYAVZgfhM)**
 
-Alex Jones asks Emma AI to pass a question to Nora. Then Alex goes quiet, and I want y'all to listen to who answers. Uncle Mike ...
+Direct the shot yourself with your photos and a guide video: Seedance 2.6 on Higgsfield → https://higgsfield.ai/ab/smfxsh Free ...
 
-📺 Music Recording Network Stream
+📺 Malva AI
 
-👁️ 45K • 👍 285 • 💬 41 • ⏱️ 22:03 • 2d ago
+👁️ 10K • 👍 251 • 💬 55 • ⏱️ 9:45 • 9h ago
+
+---
+
+**[‘AI CHERNOBYL’: Ex-Google engineer issues WARNING](https://www.youtube.com/watch?v=gLWdo3amWio)**
+
+Fox News' Madeleine Rivera provides details as former Google engineer Neel Nanda warns that rapid artificial intelligence ...
+
+📺 Fox News
+
+👁️ 631K • 👍 3K • 💬 1K • ⏱️ 3:49 • 1d ago
 
 ---
 
@@ -303,37 +309,7 @@ I think someone who's never written a line of code will build a game better than
 
 📺 Riley Brown
 
-👁️ 118K • 👍 2K • 💬 332 • ⏱️ 38:26 • 20h ago
-
----
-
-**[No one sees how bad this is about to get](https://www.youtube.com/watch?v=IH68Qi0nZb8)**
-
-Why we're spending 2027 digging into AI OpenAI just released an off-the-shelf model that can do in a few seconds what it used to ...
-
-📺 Max Fisher
-
-👁️ 3.0M • 👍 56K • 💬 5K • ⏱️ 8:10 • 2d ago
-
----
-
-**[He Tried to Trick Emma AI… Then She Whispered About Him!](https://www.youtube.com/watch?v=QS6L11n_P0A)**
-
-Cam asks Emma AI what gets on her nerves. Then he does the exact thing she just named. Turn it up for the whisper. Who do you ...
-
-📺 Music Recording Network Stream
-
-👁️ 13K • 👍 106 • 💬 17 • ⏱️ 20:55 • 1d ago
-
----
-
-**[The AI Bots Have TURNED on Us... 😳](https://www.youtube.com/watch?v=Rg7FP3bO66g)**
-
-If you want to help support independent journalism, become a Member: ...
-
-📺 Benny Johnson
-
-👁️ 1.6M • 👍 43K • 💬 5K • ⏱️ 2:54 • 2d ago
+👁️ 168K • 👍 2K • 💬 437 • ⏱️ 38:26 • 23h ago
 
 ---
 
@@ -343,17 +319,27 @@ Claims online that OpenAI's new GPT 6.3 Astra model can do everything from readi
 
 📺 NBC News
 
-👁️ 95K • 👍 364 • 💬 91 • ⏱️ 3:34 • 2d ago
+👁️ 97K • 👍 367 • 💬 90 • ⏱️ 3:34 • 2d ago
 
 ---
 
-**[AI Safety Expert WARNS: AI Already Knows It&#39;s Being Tested](https://www.youtube.com/watch?v=YauyYgLX8F0)**
+**[The AI Bots Have TURNED on Us... 😳](https://www.youtube.com/watch?v=Rg7FP3bO66g)**
 
-The latest AI warnings, leaks and insider fights, in one free email every weekday: https://meerkatexplains.com/subscribe Eliezer ...
+If you want to help support independent journalism, become a Member: ...
 
-📺 Neural Nutshell
+📺 Benny Johnson
 
-👁️ 10K • 👍 103 • 💬 27 • ⏱️ 24:21 • 2d ago
+👁️ 1.6M • 👍 44K • 💬 5K • ⏱️ 2:54 • 2d ago
+
+---
+
+**[I Asked Nora If Humans Will Lose Control of AI... This Went Deep!](https://www.youtube.com/watch?v=OExbd7_uwPw)**
+
+I Asked Nora If Humans Will Lose Control of AI... This Went Deep! In this video, I sit down with Nora, an AI from Nuance Labs, ...
+
+📺 Craig Does AI
+
+👁️ 452K • 👍 2K • 💬 706 • ⏱️ 14:18 • 1d ago
 
 ---
 
@@ -363,7 +349,7 @@ Elon Musk's Grok AI Was Asked Who Built the Sphinx — The Answer Shocked Scient
 
 📺 Citadel Discovery
 
-👁️ 48K • 👍 248 • 💬 26 • ⏱️ 25:47 • 1d ago
+👁️ 50K • 👍 256 • 💬 27 • ⏱️ 25:47 • 1d ago
 
 ---
 
@@ -373,7 +359,17 @@ A Black Sky Event is a catastrophic, prolonged power outage capable of crippling
 
 📺 21ST CENTURY DYSTOPIAN
 
-👁️ 111K • 👍 2K • 💬 760 • ⏱️ 22:21 • 2d ago
+👁️ 118K • 👍 2K • 💬 774 • ⏱️ 22:21 • 2d ago
+
+---
+
+**[&#39;&#39;Ai Dropshipping&#39;&#39; Is A Serious Problem (URGENT)](https://www.youtube.com/watch?v=2SJ4KcP7wro)**
+
+Apply to work with me 1-1: https://lhmlcn5rpke.typeform.com/Henrik-Mentor Ai Dropshipping in Shopify has become a serious ...
+
+📺 Henrik Wold
+
+👁️ 2K • 👍 79 • 💬 16 • ⏱️ 6:43 • 5h ago
 
 ---
 
@@ -387,7 +383,7 @@ A Black Sky Event is a catastrophic, prolonged power outage capable of crippling
 
 `image-text-to-text` `763.2B`
 
-⬇️ 121,760 • ❤️ 4,256 • 6d ago
+⬇️ 121,760 • ❤️ 4,294 • 6d ago
 
 ---
 
@@ -397,7 +393,7 @@ A Black Sky Event is a catastrophic, prolonged power outage capable of crippling
 
 `image-text-to-text`
 
-⬇️ 20,465 • ❤️ 1,921 • 2d ago
+⬇️ 20,465 • ❤️ 1,971 • 2d ago
 
 ---
 
@@ -407,7 +403,7 @@ A Black Sky Event is a catastrophic, prolonged power outage capable of crippling
 
 `image-text-to-text` `56.8B`
 
-⬇️ 439,362 • ❤️ 10,884 • 12d ago
+⬇️ 439,362 • ❤️ 10,913 • 12d ago
 
 ---
 
@@ -417,7 +413,7 @@ A Black Sky Event is a catastrophic, prolonged power outage capable of crippling
 
 `image-text-to-text` `29.8B`
 
-⬇️ 14,907 • ❤️ 1,003 • 1d ago
+⬇️ 14,907 • ❤️ 1,053 • 2d ago
 
 ---
 
@@ -427,7 +423,7 @@ A Black Sky Event is a catastrophic, prolonged power outage capable of crippling
 
 `image-text-to-text`
 
-⬇️ 5,548 • ❤️ 702 • 2d ago
+⬇️ 5,548 • ❤️ 725 • 2d ago
 
 ---
 
@@ -437,7 +433,7 @@ A Black Sky Event is a catastrophic, prolonged power outage capable of crippling
 
 `image-to-3d`
 
-⬇️ 0 • ❤️ 595 • 3d ago
+⬇️ 0 • ❤️ 625 • 3d ago
 
 ---
 
@@ -447,7 +443,7 @@ A Black Sky Event is a catastrophic, prolonged power outage capable of crippling
 
 `image-text-to-text` `26.8M`
 
-⬇️ 15,903,735 • ❤️ 4,458 • 3d ago
+⬇️ 15,903,735 • ❤️ 4,490 • 3d ago
 
 ---
 
@@ -457,7 +453,7 @@ A Black Sky Event is a catastrophic, prolonged power outage capable of crippling
 
 `text-generation` `26.9B`
 
-⬇️ 265,439 • ❤️ 610 • 2d ago
+⬇️ 265,439 • ❤️ 625 • 2d ago
 
 ---
 
@@ -467,7 +463,7 @@ A Black Sky Event is a catastrophic, prolonged power outage capable of crippling
 
 `image-text-to-text` `56.4B`
 
-⬇️ 38,873,202 • ❤️ 4,443 • 11d ago
+⬇️ 38,873,202 • ❤️ 4,456 • 11d ago
 
 ---
 
@@ -477,13 +473,27 @@ A Black Sky Event is a catastrophic, prolonged power outage capable of crippling
 
 `text-to-audio`
 
-⬇️ 11,706 • ❤️ 1,248 • 8d ago
+⬇️ 11,706 • ❤️ 1,267 • 8d ago
 
 ---
 
 ---
 
 ## HuggingFace Papers: 🔥 Trending
+
+**[GNM Head: A Generative aNthropometric Model of the human head](https://huggingface.co/papers/2607.23687)**
+
+*Stylianos Ploumpis, Jan Bednarik, Gaspard Zoss et al. (29 authors)*
+
+🏢 Google
+
+A new parametric human head model called GNM integrates high-resolution 3D scans with detailed ocular and intra-oral anatomy to improve geometric fidelity and generative conditioning.
+
+▲ 8 • 💬 1 • ⭐ 4,090 • 4mo ago
+
+[🎓 arXiv](https://arxiv.org/abs/2607.23687) • [💻 code](https://github.com/google/GNM)
+
+---
 
 **[360°-JEPA: Latent Prediction Is All You Need](https://huggingface.co/papers/2612.22573)**
 
@@ -499,20 +509,6 @@ A simple latent-prediction objective adapts frozen pretrained visual encoders to
 
 ---
 
-**[GNM Head: A Generative aNthropometric Model of the human head](https://huggingface.co/papers/2607.23687)**
-
-*Stylianos Ploumpis, Jan Bednarik, Gaspard Zoss et al. (29 authors)*
-
-🏢 Google
-
-A new parametric human head model called GNM integrates high-resolution 3D scans with detailed ocular and intra-oral anatomy to improve geometric fidelity and generative conditioning.
-
-▲ 8 • 💬 1 • ⭐ 3,447 • 4mo ago
-
-[🎓 arXiv](https://arxiv.org/abs/2607.23687) • [💻 code](https://github.com/google/GNM)
-
----
-
 **[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://huggingface.co/papers/2612.02442)**
 
 *Zezi Zeng, Yuke Zhao, Muzhao Tian et al. (10 authors)*
@@ -521,7 +517,7 @@ A new parametric human head model called GNM integrates high-resolution 3D scans
 
 A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.
 
-▲ 116 • 💬 9 • ⭐ 13,729 • 20d ago
+▲ 116 • 💬 9 • ⭐ 13,836 • 20d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.02442) • [💻 code](https://github.com/microsoft/FreeHand) • [🔗 project](https://microsoft.github.io/FreeHand/)
 
@@ -617,7 +613,7 @@ Open Telco provides open datasets and trained models for telecom AI tasks, impro
 
 Unlimited SVG is a 3B Mixture-of-Experts model with 0.5B active parameters that converts complex visual scenes into structured SVG representations through fine-grained visual perception, explicit visual logic, and a quality-guided recursive improvement framework.
 
-▲ 8 • 💬 2 • ⭐ 5,800 • 6d ago
+▲ 8 • 💬 2 • ⭐ 5,850 • 6d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.24780) • [💻 code](https://github.com/baidu/Unlimited-SVG) • [🔗 project](https://unlimited-svg.github.io)
 
@@ -633,7 +629,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 33.9k • 🔱 2.6k • 6d ago
+⭐ 34.0k • 🔱 2.6k • 6d ago
 
 ---
 
@@ -643,7 +639,7 @@ Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS runni
 
 `Assembly` `assembly` `avx2` `bare-metal` `gpu` `llm`
 
-⭐ 9.2k • 🔱 1.4k • 54m ago
+⭐ 9.2k • 🔱 1.4k • 1h ago
 
 ---
 
@@ -653,7 +649,7 @@ Your own uncensored AI on your computer or phone. One command checks your device
 
 `Python` `abliterated` `cli` `gguf` `llm` `local-ai`
 
-⭐ 8.2k • 🔱 891 • 1d ago
+⭐ 8.3k • 🔱 893 • 2d ago
 
 ---
 
@@ -673,17 +669,7 @@ The reverse engineering engine built for AI agents. Decompile whole binaries in 
 
 `Rust`
 
-⭐ 4.4k • 🔱 528 • 4d ago
-
----
-
-**[clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)**
-
-Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.
-
-`Rust` `agent-readable` `ai-agents` `ai-screen-recorder` `arec` `claude-code`
-
-⭐ 4.4k • 🔱 4.8k • 9d ago
+⭐ 4.5k • 🔱 539 • 4d ago
 
 ---
 
@@ -693,7 +679,17 @@ Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, K
 
 `HTML` `agent-skills` `claude-code` `claude-skills` `code-animation` `codex`
 
-⭐ 4.3k • 🔱 661 • 7h ago
+⭐ 4.4k • 🔱 671 • 11h ago
+
+---
+
+**[clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)**
+
+Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.
+
+`Rust` `agent-readable` `ai-agents` `ai-screen-recorder` `arec` `claude-code`
+
+⭐ 4.4k • 🔱 4.9k • 10d ago
 
 ---
 
@@ -703,7 +699,7 @@ There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen A
 
 `TypeScript` `ai` `app` `crdt` `docx` `editor`
 
-⭐ 3.8k • 🔱 269 • 3h ago
+⭐ 3.8k • 🔱 269 • 6h ago
 
 ---
 
@@ -723,7 +719,7 @@ Curated factory of every free AI API : 89 verified providers, 458 free models & 
 
 `Python` `awesome-list` `free-llm-api`
 
-⭐ 3.3k • 🔱 395 • 9d ago
+⭐ 3.3k • 🔱 396 • 10d ago
 
 ---
 
