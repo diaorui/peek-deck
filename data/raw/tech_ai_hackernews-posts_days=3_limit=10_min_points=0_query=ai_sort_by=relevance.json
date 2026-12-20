@@ -9,8 +9,8 @@
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "hn_url": "https://news.ycombinator.com/item?id=50960304",
       "author": "surprisetalk",
-      "points": 802,
-      "num_comments": 814,
+      "points": 809,
+      "num_comments": 818,
       "created_at": "2026-12-19T01:45:19Z",
       "object_id": "50960304",
       "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
@@ -75,18 +75,18 @@
       "site_name": "twitter.com"
     },
     {
-      "title": "AI companies said the quiet part out loud",
-      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "hn_url": "https://news.ycombinator.com/item?id=50943084",
-      "author": "coryalthoff",
-      "points": 142,
-      "num_comments": 221,
-      "created_at": "2026-12-17T21:33:07Z",
-      "object_id": "50943084",
-      "image": "https://coryalthoff.com/assets/covers/self-taught-programmer-og.jpg",
-      "description": "Why AI leaders keep promising an AI supergod, and what their talk of merging into one company reveals about their business model.",
-      "favicon": "https://coryalthoff.com/apple-touch-icon.png",
-      "site_name": "coryalthoff.com"
+      "title": "Ask HN: Future of AI?",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "hn_url": "https://news.ycombinator.com/item?id=50977135",
+      "author": "Mahdiii",
+      "points": 148,
+      "num_comments": 302,
+      "created_at": "2026-12-20T14:12:38Z",
+      "object_id": "50977135",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": null
     },
     {
       "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
@@ -103,25 +103,11 @@
       "site_name": "apnews.com"
     },
     {
-      "title": "Ask HN: Future of AI?",
-      "url": "https://news.ycombinator.com/item?id=50977135",
-      "hn_url": "https://news.ycombinator.com/item?id=50977135",
-      "author": "Mahdiii",
-      "points": 93,
-      "num_comments": 191,
-      "created_at": "2026-12-20T14:12:38Z",
-      "object_id": "50977135",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": null
-    },
-    {
       "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
       "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
       "hn_url": "https://news.ycombinator.com/item?id=50967788",
       "author": "taubek",
-      "points": 89,
+      "points": 90,
       "num_comments": 9,
       "created_at": "2026-12-19T17:41:33Z",
       "object_id": "50967788",
@@ -143,9 +129,23 @@
       "description": "There is no evidence, as advocates claim, that the introduction of Project Maven\u2019s AI targeting reduced harm or made targeting more accurate.",
       "favicon": "https://theintercept.com/wp-content/themes/intercept/assets/icons/apple-touch-icon-57x57.png",
       "site_name": "The Intercept"
+    },
+    {
+      "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+      "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+      "hn_url": "https://news.ycombinator.com/item?id=50969502",
+      "author": "alephnerd",
+      "points": 75,
+      "num_comments": 29,
+      "created_at": "2026-12-19T20:04:52Z",
+      "object_id": "50969502",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": "reuters.com"
     }
   ],
-  "total_hits": 578,
+  "total_hits": 576,
   "has_metadata": true,
-  "fetched_at": "2026-12-20T19:49:08.707260+00:00"
+  "fetched_at": "2026-12-20T23:07:02.831347+00:00"
 }

@@ -3,24 +3,24 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-20T19:49:38.365646+00:00'
+updated: '2026-12-20T23:07:29.592897+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- social
 - news
-- videos
 - cryptocurrency
+- social
+- videos
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 20, 2026 19:49 UTC):** Bitcoin price is $46,174.94. Price change: -0.2% (24h), +2.5% (7d), -22.1% (30d), -45.6% (90d), -47.1% (1y). Market cap is $943.43B (rank #1). All-time high is $126,080.00 (-62.8% from current price). Crypto Fear & Greed Index is 13 (Extreme Fear). Top headline: "Bitcoin likely to remain subdued next year after a painful 2026" (Reuters).
+**Summary (as of Dec 20, 2026 23:07 UTC):** Bitcoin price is $46,000.00. Price change: -1.6% (24h), +1.0% (7d), -23.2% (30d), -46.4% (90d), -47.9% (1y). Market cap is $928.30B (rank #1). All-time high is $126,080.00 (-63.4% from current price). Crypto Fear & Greed Index is 13 (Extreme Fear). Top headline: "'I'm Scared To Death’—Leak Fuels Bank Collapse Fears After Serious Warning Sparked Bitcoin Price Panic" (Forbes).
 
-**Last Updated:** December 20, 2026 at 19:49 UTC  
+**Last Updated:** December 20, 2026 at 23:07 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,33 +40,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $46,174.94
+### $46,000.00
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** -0.2%  
-**7d:** +2.5%  
-**30d:** -22.1%  
-**90d:** -45.6%  
-**1y:** -47.1%  
+**24h:** -1.6%  
+**7d:** +1.0%  
+**30d:** -23.2%  
+**90d:** -46.4%  
+**1y:** -47.9%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $943.43B
+**Market Cap:** $928.30B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--62.8%
+-63.4%
 
 **All-Time Low:** $67.81
-+69034.3%
++67925.4%
 
 ---
 
@@ -157,31 +157,31 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
-**[Bitcoin likely to remain subdued next year after a painful 2026](https://www.reuters.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-2026-12-18/)**
-
-Reuters • 1d ago
-
----
-
 **['I'm Scared To Death’—Leak Fuels Bank Collapse Fears After Serious Warning Sparked Bitcoin Price Panic](https://www.forbes.com/sites/digital-assets/2026/12/20/bank-collapse-fears-suddenly-surge-after-serious-warning-sparked-bitcoin-price-panic/)**
 
-Forbes • 7h ago
+Forbes • 10h ago
 
 ---
 
-**[How a Ledger Bug Let Attackers Derive Bitcoin Private Keys From Reused Addresses](https://finance.yahoo.com/video/ledger-bug-let-attackers-derive-180000779.html)**
+**[AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical](https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html)**
 
-Security expert Taylor Monahan explains how a Ledger Taproot signing bug leaked nonce data when users reused Bitcoin addresses, letting attackers work backward to their private keys. From Unchained, the no-hype resource for all things crypto.
+An AI-generated algorithm claims subexponential time against elliptic curve cryptography but remains impractical for 256-bit keys.
+
+The Hacker News • 3d ago
+
+---
+
+**[Is the AI Elliptic Curve Paper Really of ‘Zero Practical Concern’ for Bitcoin?](https://finance.yahoo.com/video/ai-elliptic-curve-paper-really-220000626.html)**
+
+Infinex founder Kain Warwick pushes back on Adam Back’s “zero practical concern” verdict on an AI-assisted elliptic curve paper, while security expert Taylor Monahan says it’s no reason to dump your Bitcoin. From Unchained, the no-hype resource for all things crypto.
 
 Yahoo Finance • 1h ago
 
 ---
 
-**[BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points](https://finance.yahoo.com/markets/crypto/articles/bitgo-beats-coinbase-keeper-blackrocks-182600707.html)**
+**[Bitcoin likely to remain subdued next year after a painful 2026](https://www.reuters.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-2026-12-18/)**
 
-BitGo leads Coinbase, which holds BlackRock's Bitcoin, by 0.8 points among 21 crypto custodians on the BeInCrypto Live Index.
-
-Yahoo Finance • 1h ago
+Reuters • 2d ago
 
 ---
 
@@ -189,7 +189,7 @@ Yahoo Finance • 1h ago
 
 Bitcoin developers have proposed Hashstone, an opt-in soft fork that adds quantum-resistant signature options while keeping Bitcoin's existing secp256k1 cryptography fully available.
 
-Bitbo • 14h ago
+Bitbo • 17h ago
 
 ---
 
@@ -197,19 +197,13 @@ Bitbo • 14h ago
 
 Bitcoin may be down big from its record highs. But just wait until 2027.
 
-The Motley Fool • 9h ago
+The Motley Fool • 13h ago
 
 ---
 
 **[‘Just in Case I’m Wrong’: Billionaire Mark Cuban Calls Crypto ‘the Most Disappointing’ Tech but Still Owns Millions as Bitcoin Crashed Below $50,000](https://www.barchart.com/story/news/9366878/just-in-case-im-wrong-billionaire-mark-cuban-calls-crypto-the-most-disappointing-tech-but-still-owns-millions-as-bitcoin-crashed-below-50-000)**
 
-Barchart.com • 22h ago
-
----
-
-**[Tether's $6 billion loss on gold, bitcoin bets renew USDT reserve concerns](https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny)**
-
-CoinDesk • 1d ago
+Barchart.com • 1d ago
 
 ---
 
@@ -217,15 +211,19 @@ CoinDesk • 1d ago
 
 Crypto markets swung between renewed optimism and familiar caution this week, as Bitcoin, Ethereum and several major tokens tried to recover from recent weakness.Meanwhile, analysts highlighted sharply different themes: record Bitcoin short interest, a potentially massive Arbitrum forecast, shiftin…
 
-TradingView • 6h ago
+TradingView • 9h ago
 
 ---
 
-**[Playing The Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum](https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum)**
+**[Prediction: What Will Bitcoin Be Worth in 2027 After Wall Street’s Target Cuts?](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMmhNeEpLMVB4YUxnSWlOUi1IMGsza2htV1h2ajNOV2pVY3lCbF8zcGhueGdXOE1FUUdoS1YwV0Z4X2pSUkp0alBUVUt1ZG5xVGVPd1hNQXk2cGtlLXZyOWxVc0dUZUhEdWpLUDRmNkVUMFJ0cTROa21lN3U4aEN4Z3dCSnowQUI0ZlhMMHE2SW1BSDlzZHVJSU5FcV96RGhJbG1YQ0tpdHB3Y0p1U1FIbm1IODdYd0lhYmpWb2tsSDhZUFpwQ0FfS0VYQU51SXpL?oc=5)**
 
-Real estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin will outperform property once the Fed pivots to lower rates.
+24/7 Wall St. • 6h ago
 
-Bitcoin Magazine • 1d ago
+---
+
+**[Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh](https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-above-46k-as-etf-outflows-and-bearish-2027-forecasts-weigh-5096846)**
+
+Investing.com • 17h ago
 
 ---
 
@@ -263,7 +261,7 @@ A ~$20 bitcoin signer, built from off-the-shelf parts. It reads your backup with
 
 **[Is Bitcoin Going to Zero?](https://news.ycombinator.com/item?id=50898562)**
 
-⬆️ 2 • 💬 3 • 5d ago
+⬆️ 2 • 💬 3 • 6d ago
 
 ---
 
@@ -313,7 +311,7 @@ Strategy holds 853500 Bitcoin at an average cost of about $75392 a coin. At toda
 
 📺 Simply Bitcoin
 
-👁️ 27K • 👍 1K • 💬 186 • ⏱️ 18:00 • 18h ago
+👁️ 31K • 👍 1K • 💬 188 • ⏱️ 18:00 • 22h ago
 
 ---
 
@@ -323,7 +321,7 @@ Research, Direct Access & Speaking Engagements — Explore my free research repo
 
 📺 Benjamin Cowen
 
-👁️ 127K • 👍 4K • 💬 104 • ⏱️ 9:28 • 20h ago
+👁️ 142K • 👍 5K • 💬 105 • ⏱️ 9:28 • 1d ago
 
 ---
 
@@ -333,27 +331,7 @@ For nearly four decades, falling interest rates helped drive extraordinary gains
 
 📺 Simply Bitcoin
 
-👁️ 22K • 👍 470 • 💬 63 • ⏱️ 7:00 • 1d ago
-
----
-
-**[Bitcoin And Altcoin Short Squeeze Loading (Get Ready)](https://www.youtube.com/watch?v=fw9_iB4SX8U)**
-
-Is a short squeeze loading for Bitcoin and altcoins? In this video I break down why bearish positioning could be setting up a ...
-
-📺 Crypto Banter
-
-👁️ 11K • 👍 496 • 💬 22 • ⏱️ 14:55 • 13h ago
-
----
-
-**[We finally know why Bitcoin kept falling](https://www.youtube.com/watch?v=658zjdcPblM)**
-
-CleanSpark sold about 7442 Bitcoin since September 30 for roughly $372 million, averaging close to $49990 a coin, and put the ...
-
-📺 Yahoo Finance
-
-👁️ 77K • 👍 1K • 💬 204 • ⏱️ 14:54 • 2d ago
+👁️ 23K • 👍 473 • 💬 49 • ⏱️ 7:00 • 1d ago
 
 ---
 
@@ -363,17 +341,17 @@ Join my FREE WhatsApp: https://whatsapp.com/channel/0029Vb9bFvbGJP8AW6sW3s1o Wil
 
 📺 BRITISH HODL
 
-👁️ 11K • 👍 469 • 💬 155 • ⏱️ 12:11 • 1d ago
+👁️ 12K • 👍 490 • 💬 155 • ⏱️ 12:11 • 1d ago
 
 ---
 
-**[Is the Bitcoin CRASH Just Getting Started? | Andrei Jikh](https://www.youtube.com/watch?v=l_hP1ToNa38)**
+**[Bitcoin And Altcoin Short Squeeze Loading (Get Ready)](https://www.youtube.com/watch?v=fw9_iB4SX8U)**
 
-Northwest Registered Agent: Level Up Your Business's Online Presence Today at ...
+Is a short squeeze loading for Bitcoin and altcoins? In this video I break down why bearish positioning could be setting up a ...
 
-📺 The Iced Coffee Hour Clips
+📺 Crypto Banter
 
-👁️ 100K • 👍 714 • 💬 195 • ⏱️ 14:01 • 2d ago
+👁️ 13K • 👍 525 • 💬 29 • ⏱️ 14:55 • 16h ago
 
 ---
 
@@ -383,17 +361,27 @@ Jordi Visser (@JordiVisserLabs) is a veteran macro investor with 30+ years of ex
 
 📺 Anthony Pompliano
 
-👁️ 115K • 👍 3K • 💬 83 • ⏱️ 55:46 • 1d ago
+👁️ 121K • 👍 3K • 💬 91 • ⏱️ 55:46 • 1d ago
 
 ---
 
-**[everyone is selling bitcoin. here&#39;s my gameplan](https://www.youtube.com/watch?v=qNNw9CkHbNo)**
+**[&quot;You can invent a better Bitcoin... The problem is they don&#39;t have...&quot; | James Check](https://www.youtube.com/watch?v=9wW1kI3jbQ8)**
 
-Plan your Bitcoin buys with my DCA calculator → https://join.brianjung.co/go/bitcoin-dca Get $30 of free BTC with our Kraken ...
+"You can invent a better Bitcoin… The problem is they don't have the history." — James Check on THE Bitcoin Podcast Full ...
 
-📺 Brian Jung
+📺 Walker America - Podcasts on The Future of Money
 
-👁️ 127K • 👍 2K • 💬 103 • ⏱️ 26:29 • 1d ago
+👁️ 1K • 👍 15 • 💬 33 • ⏱️ 1:33 • 7h ago
+
+---
+
+**[Who&#39;s Actually Buying Bitcoin Right Now?](https://www.youtube.com/watch?v=T1zafkUysRo)**
+
+XTB account link: https://geolink.xtb.com/XjNyk XTB partner page with one month of MCO membership for new verified XTB ...
+
+📺 More Crypto Online
+
+👁️ 7K • 👍 243 • 💬 25 • ⏱️ 14:11 • 6h ago
 
 ---
 
@@ -403,7 +391,17 @@ Coin Bureau Telegram https://t.me/+oDVuC3lXllwwMzBh Get The Hottest Crypto Deals
 
 📺 Coin Bureau
 
-👁️ 30K • 👍 720 • 💬 120 • ⏱️ 14:05 • 7h ago
+👁️ 53K • 👍 876 • 💬 197 • ⏱️ 14:05 • 10h ago
+
+---
+
+**[Bitcoin About To Rip? Volume Signals &quot;Major Low&quot;...New Solana Buy](https://www.youtube.com/watch?v=3m5b5cJqUeI)**
+
+Bitcoin is bouncing off the $40000 to $41000 zone on volume Gareth Soloway calls capitulation, the heaviest since the 2022 bear ...
+
+📺 Gareth Soloway
+
+👁️ 130K • 👍 4K • 💬 176 • ⏱️ 16:10 • 2d ago
 
 ---
 

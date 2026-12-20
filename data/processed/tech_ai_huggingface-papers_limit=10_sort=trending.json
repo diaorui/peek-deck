@@ -1,6 +1,25 @@
 {
   "papers": [
     {
+      "id": "2607.23687",
+      "title": "GNM Head: A Generative aNthropometric Model of the human head",
+      "authors": "Stylianos Ploumpis, Jan Bednarik, Gaspard Zoss et al. (29 authors)",
+      "organization_name": "google",
+      "organization_fullname": "Google",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/5dd96eb166059660ed1ee413/WtA3YYitedOr9n02eHfJe.png",
+      "summary": "Parametric models of the human head are essential tools traditionally used in computer vision and graphics for animation, rendering, and reconstruction. More recently, they serve as crucial conditioning signals within generative large vision models, allowing for tight spatial control of generated imagery. However, existing publicly available models are typically limited in anatomical scope, modeling only outer geometry while ignoring intra-oral and ocular structures, and frequently suffer from reduced geometric quality stemming from low-fidelity input datasets. In this report we introduce a new parametric model dubbed Generative aNthropometric Model (GNM), named as a homophone of the human genome. GNM encompasses the head, face, neck, eyeballs, teeth, and tongue, and it is built on an extensive database of high-resolution 3D scans combined with high-quality anatomy specific artist-made samples. This report details the data provenance, the model architecture including the specialized sub-models for the ocular and intra-oral structures, and shows its SotA performance on fitting target 3D face scans. To foster community innovation, the complete GNM framework is made publicly available.",
+      "ai_summary": "A new parametric human head model called GNM integrates high-resolution 3D scans with detailed ocular and intra-oral anatomy to improve geometric fidelity and generative conditioning.",
+      "hf_url": "https://huggingface.co/papers/2607.23687",
+      "arxiv_url": "https://arxiv.org/abs/2607.23687",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2607.23687.png",
+      "upvotes": 8,
+      "num_comments": 1,
+      "published_at": "2026-07-25T20:00:00.000Z",
+      "github_repo": "https://github.com/google/GNM",
+      "github_stars": 4090,
+      "project_page": null
+    },
+    {
       "id": "2612.22573",
       "title": "360\u00b0-JEPA: Latent Prediction Is All You Need",
       "authors": "Yao Zhang, Shijie Lian, Bin Yu et al. (13 authors)",
@@ -20,25 +39,6 @@
       "project_page": "https://deepcybo-physai.github.io/360-JEPA/"
     },
     {
-      "id": "2607.23687",
-      "title": "GNM Head: A Generative aNthropometric Model of the human head",
-      "authors": "Stylianos Ploumpis, Jan Bednarik, Gaspard Zoss et al. (29 authors)",
-      "organization_name": "google",
-      "organization_fullname": "Google",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/5dd96eb166059660ed1ee413/WtA3YYitedOr9n02eHfJe.png",
-      "summary": "Parametric models of the human head are essential tools traditionally used in computer vision and graphics for animation, rendering, and reconstruction. More recently, they serve as crucial conditioning signals within generative large vision models, allowing for tight spatial control of generated imagery. However, existing publicly available models are typically limited in anatomical scope, modeling only outer geometry while ignoring intra-oral and ocular structures, and frequently suffer from reduced geometric quality stemming from low-fidelity input datasets. In this report we introduce a new parametric model dubbed Generative aNthropometric Model (GNM), named as a homophone of the human genome. GNM encompasses the head, face, neck, eyeballs, teeth, and tongue, and it is built on an extensive database of high-resolution 3D scans combined with high-quality anatomy specific artist-made samples. This report details the data provenance, the model architecture including the specialized sub-models for the ocular and intra-oral structures, and shows its SotA performance on fitting target 3D face scans. To foster community innovation, the complete GNM framework is made publicly available.",
-      "ai_summary": "A new parametric human head model called GNM integrates high-resolution 3D scans with detailed ocular and intra-oral anatomy to improve geometric fidelity and generative conditioning.",
-      "hf_url": "https://huggingface.co/papers/2607.23687",
-      "arxiv_url": "https://arxiv.org/abs/2607.23687",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2607.23687.png",
-      "upvotes": 8,
-      "num_comments": 1,
-      "published_at": "2026-07-25T20:00:00.000Z",
-      "github_repo": "https://github.com/google/GNM",
-      "github_stars": 3447,
-      "project_page": null
-    },
-    {
       "id": "2612.02442",
       "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
       "authors": "Zezi Zeng, Yuke Zhao, Muzhao Tian et al. (10 authors)",
@@ -54,7 +54,7 @@
       "num_comments": 9,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/microsoft/FreeHand",
-      "github_stars": 13729,
+      "github_stars": 13836,
       "project_page": "https://microsoft.github.io/FreeHand/"
     },
     {
@@ -187,11 +187,11 @@
       "num_comments": 2,
       "published_at": "2026-12-14T19:00:00.000Z",
       "github_repo": "https://github.com/baidu/Unlimited-SVG",
-      "github_stars": 5800,
+      "github_stars": 5850,
       "project_page": "https://unlimited-svg.github.io"
     }
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-20T19:49:19.856108+00:00"
+  "fetched_at": "2026-12-20T23:07:02.597835+00:00"
 }

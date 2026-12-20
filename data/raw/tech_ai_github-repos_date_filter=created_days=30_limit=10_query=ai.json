@@ -8,9 +8,9 @@
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/sculta",
       "preview_image": "https://opengraph.githubassets.com/98f3fa1c569455f899030bf727d7202d928cfe08eafa08377605c664903a09d6/wrong-nebula/sculta",
-      "stars": 33892,
-      "stars_display": "33.9k",
-      "forks": 2586,
+      "stars": 34022,
+      "stars_display": "34.0k",
+      "forks": 2596,
       "forks_display": "2.6k",
       "language": "Rust",
       "topics": [
@@ -30,9 +30,9 @@
       "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "url": "https://github.com/alesha-pro/llm.asm",
       "preview_image": "https://opengraph.githubassets.com/6acae72ec815118e404735729a0b77908c961cb3420b225fc243456ae2eeef06/alesha-pro/llm.asm",
-      "stars": 9200,
+      "stars": 9215,
       "stars_display": "9.2k",
-      "forks": 1374,
+      "forks": 1375,
       "forks_display": "1.4k",
       "language": "Assembly",
       "topics": [
@@ -42,7 +42,7 @@
         "gpu",
         "llm"
       ],
-      "updated_at": "2026-12-20T18:55:09Z"
+      "updated_at": "2026-12-20T21:36:11Z"
     },
     {
       "full_name": "51bodila/all-uncensored-ai",
@@ -52,10 +52,10 @@
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "preview_image": "https://opengraph.githubassets.com/08b7fe315e23a963fe158ce3589477052b4099fa598795de591850eb452051ac/51bodila/all-uncensored-ai",
-      "stars": 8236,
-      "stars_display": "8.2k",
-      "forks": 891,
-      "forks_display": "891",
+      "stars": 8254,
+      "stars_display": "8.3k",
+      "forks": 893,
+      "forks_display": "893",
       "language": "Python",
       "topics": [
         "abliterated",
@@ -74,7 +74,7 @@
       "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
       "url": "https://github.com/nexu-io/opengame",
       "preview_image": "https://repository-images.githubusercontent.com/1471624301/e913bd79-c296-47cb-a727-ff4124bedcf2",
-      "stars": 7322,
+      "stars": 7325,
       "stars_display": "7.3k",
       "forks": 1107,
       "forks_display": "1.1k",
@@ -86,7 +86,7 @@
         "claude-code",
         "codex"
       ],
-      "updated_at": "2026-12-20T18:37:33Z"
+      "updated_at": "2026-12-20T21:33:38Z"
     },
     {
       "full_name": "sai2fast/zword",
@@ -96,35 +96,13 @@
       "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "url": "https://github.com/sai2fast/zword",
       "preview_image": "https://repository-images.githubusercontent.com/1486665636/975339f9-79a4-4542-9bd7-7bb284deba36",
-      "stars": 4389,
-      "stars_display": "4.4k",
-      "forks": 528,
-      "forks_display": "528",
+      "stars": 4508,
+      "stars_display": "4.5k",
+      "forks": 539,
+      "forks_display": "539",
       "language": "Rust",
       "topics": [],
       "updated_at": "2026-12-16T00:51:10Z"
-    },
-    {
-      "full_name": "clipy-recorder/clipy",
-      "name": "clipy",
-      "owner": "clipy-recorder",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/350477596?v=4",
-      "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
-      "url": "https://github.com/clipy-recorder/clipy",
-      "preview_image": "https://repository-images.githubusercontent.com/1467736489/b2536cf0-7a75-4f91-aeee-2135c3d4cf90",
-      "stars": 4357,
-      "stars_display": "4.4k",
-      "forks": 4850,
-      "forks_display": "4.8k",
-      "language": "Rust",
-      "topics": [
-        "agent-readable",
-        "ai-agents",
-        "ai-screen-recorder",
-        "arec",
-        "claude-code"
-      ],
-      "updated_at": "2026-12-10T23:04:33Z"
     },
     {
       "full_name": "doorlessai/explainer-video",
@@ -134,10 +112,10 @@
       "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code \u2014 $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
       "url": "https://github.com/doorlessai/explainer-video",
       "preview_image": "https://opengraph.githubassets.com/01c22ae54a1e75900f6aca8ec2d40fdb01ec278a71d9e06cd3e749e9232d585e/doorlessai/explainer-video",
-      "stars": 4335,
-      "stars_display": "4.3k",
-      "forks": 661,
-      "forks_display": "661",
+      "stars": 4382,
+      "stars_display": "4.4k",
+      "forks": 671,
+      "forks_display": "671",
       "language": "HTML",
       "topics": [
         "agent-skills",
@@ -149,6 +127,28 @@
       "updated_at": "2026-12-20T11:53:42Z"
     },
     {
+      "full_name": "clipy-recorder/clipy",
+      "name": "clipy",
+      "owner": "clipy-recorder",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/350477596?v=4",
+      "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "preview_image": "https://repository-images.githubusercontent.com/1467736489/b2536cf0-7a75-4f91-aeee-2135c3d4cf90",
+      "stars": 4359,
+      "stars_display": "4.4k",
+      "forks": 4851,
+      "forks_display": "4.9k",
+      "language": "Rust",
+      "topics": [
+        "agent-readable",
+        "ai-agents",
+        "ai-screen-recorder",
+        "arec",
+        "claude-code"
+      ],
+      "updated_at": "2026-12-10T23:04:33Z"
+    },
+    {
       "full_name": "mrnote-ai/MRNote",
       "name": "MRNote",
       "owner": "mrnote-ai",
@@ -156,7 +156,7 @@
       "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
       "url": "https://github.com/mrnote-ai/MRNote",
       "preview_image": "https://opengraph.githubassets.com/ed28d401eccdce646081856e98dfa2a7c22e1f1438c7a0f14c61d3f9b2b9aab5/mrnote-ai/MRNote",
-      "stars": 3843,
+      "stars": 3847,
       "stars_display": "3.8k",
       "forks": 269,
       "forks_display": "269",
@@ -178,7 +178,7 @@
       "description": "KuroCat \u2014 Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)",
       "url": "https://github.com/qianyiai/KuroCat",
       "preview_image": "https://repository-images.githubusercontent.com/1466700014/cfce7876-d466-4cce-b898-4ad0210a51eb",
-      "stars": 3561,
+      "stars": 3563,
       "stars_display": "3.6k",
       "forks": 447,
       "forks_display": "447",
@@ -200,10 +200,10 @@
       "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "preview_image": "https://opengraph.githubassets.com/a4d2ee678cf55be8eac47b5307efc2449ef88ad29a05597d201c64460ec334f7/RitOnchain/awesome-free-ai-apis",
-      "stars": 3299,
+      "stars": 3303,
       "stars_display": "3.3k",
-      "forks": 395,
-      "forks_display": "395",
+      "forks": 396,
+      "forks_display": "396",
       "language": "Python",
       "topics": [
         "awesome-list",
@@ -216,6 +216,6 @@
   "search_query": "ai created:>2026-11-20",
   "days": 30,
   "limit": 10,
-  "total_count": 797355,
-  "fetched_at": "2026-12-20T19:49:08.964071+00:00"
+  "total_count": 798791,
+  "fetched_at": "2026-12-20T23:07:02.986301+00:00"
 }
