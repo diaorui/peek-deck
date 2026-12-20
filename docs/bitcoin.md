@@ -3,24 +3,24 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-20T09:57:17.803935+00:00'
+updated: '2026-12-20T15:36:37.773395+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
 - cryptocurrency
+- social
 - videos
 - news
-- social
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 20, 2026 09:57 UTC):** Bitcoin price is $46,350.00. Price change: -1.3% (24h), +1.7% (7d), -22.7% (30d), -46.0% (90d), -47.5% (1y). Market cap is $935.70B (rank #1). All-time high is $126,080.00 (-63.1% from current price). Crypto Fear & Greed Index is 13 (Extreme Fear). Top headline: "Bitcoin likely to remain subdued next year after a painful 2026" (Reuters).
+**Summary (as of Dec 20, 2026 15:36 UTC):** Bitcoin price is $46,100.00. Price change: -1.8% (24h), +1.3% (7d), -23.0% (30d), -46.2% (90d), -47.8% (1y). Market cap is $932.64B (rank #1). All-time high is $126,080.00 (-63.2% from current price). Crypto Fear & Greed Index is 13 (Extreme Fear). Top headline: "'I'm Scared To Death’—Leak Fuels Bank Collapse Fears After Serious Warning Sparked Bitcoin Price Panic" (Forbes).
 
-**Last Updated:** December 20, 2026 at 09:57 UTC  
+**Last Updated:** December 20, 2026 at 15:36 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,33 +40,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $46,350.00
+### $46,100.00
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** -1.3%  
-**7d:** +1.7%  
-**30d:** -22.7%  
-**90d:** -46.0%  
-**1y:** -47.5%  
+**24h:** -1.8%  
+**7d:** +1.3%  
+**30d:** -23.0%  
+**90d:** -46.2%  
+**1y:** -47.8%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $935.70B
+**Market Cap:** $932.64B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--63.1%
+-63.2%
 
 **All-Time Low:** $67.81
-+68468.1%
++68257.2%
 
 ---
 
@@ -157,47 +157,43 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
+**['I'm Scared To Death’—Leak Fuels Bank Collapse Fears After Serious Warning Sparked Bitcoin Price Panic](https://www.forbes.com/sites/digital-assets/2026/12/20/bank-collapse-fears-suddenly-surge-after-serious-warning-sparked-bitcoin-price-panic/)**
+
+Forbes • 2h ago
+
+---
+
 **[Bitcoin likely to remain subdued next year after a painful 2026](https://www.reuters.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-2026-12-18/)**
 
 Reuters • 1d ago
 
 ---
 
-**[AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical](https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html)**
+**[Jake Paul Reveals Why He Dumped All His Bitcoin at $82,000 Before the Crypto Crash: ‘Rumors Are More True Than the Truth’](https://finance.yahoo.com/markets/crypto/articles/jake-paul-reveals-why-dumped-003004406.html)**
 
-An AI-generated algorithm claims subexponential time against elliptic curve cryptography but remains impractical for 256-bit keys.
+Quick Read Jake Paul says he sold all his Bitcoin at roughly $82,000 after rumors about AI-related security threats and potential hacks made him believe a major crash was coming. Bitcoin subsequently fell below $42,000, as fears about artificial intelligence...
 
-The Hacker News • 2d ago
-
----
-
-**[Billionaires and Long-Time Bitcoin Investors Are Selling. Should You?](https://www.fool.com/investing/2026/12/20/billionaires-and-long-time-bitcoin-investors-are-selling-should-you/)**
-
-Even if high-profile investors are selling, the fundamental thesis for Bitcoin hasn't changed.
-
-The Motley Fool • 27m ago
-
----
-
-**[Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally](https://finance.yahoo.com/markets/crypto/articles/bitcoin-flashing-rare-signal-preceded-063029126.html)**
-
-Benjamin Cowen weighs a 67% Bitcoin drawdown, pairing 2019 analogs and CryptoQuant inflows with bull and bear scenarios.
-
-Yahoo Finance • 3h ago
-
----
-
-**[Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh](https://finance.yahoo.com/markets/crypto/articles/bitcoin-holds-above-46k-etf-061801687.html)**
-
-Investing.com -- Bitcoin traded above $46,000 on Sunday as mounting institutional outflows, bearish price forecasts and fresh regulatory restrictions clouded the cryptocurrency’s outlook heading into 2027.
-
-Yahoo Finance • 3h ago
+Yahoo Finance • 15h ago
 
 ---
 
 **[Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics](https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics)**
 
-Bloomberg.com • 18h ago
+Bloomberg • 1d ago
+
+---
+
+**[Will Bitcoin Crash in 2027? What the Data Says.](https://www.fool.com/investing/2026/12/19/will-bitcoin-crash-in-2027-what-the-data-says/)**
+
+Bitcoin's historical performance and changing demand offer conflicting signals about its prospects for 2027.
+
+The Motley Fool • 1d ago
+
+---
+
+**[Tether's $6 billion loss on gold, bitcoin bets renew USDT reserve concerns](https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny)**
+
+CoinDesk • 1d ago
 
 ---
 
@@ -205,13 +201,13 @@ Bloomberg.com • 18h ago
 
 Real estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin will outperform property once the Fed pivots to lower rates.
 
-Bitcoin Magazine • 17h ago
+Bitcoin Magazine • 23h ago
 
 ---
 
-**[Tether's $6 billion loss on gold, bitcoin bets renew USDT reserve concerns](https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny)**
+**[‘Just in Case I’m Wrong’: Billionaire Mark Cuban Calls Crypto ‘the Most Disappointing’ Tech but Still Owns Millions as Bitcoin Crashed Below $50,000](https://www.barchart.com/story/news/9366878/just-in-case-im-wrong-billionaire-mark-cuban-calls-crypto-the-most-disappointing-tech-but-still-owns-millions-as-bitcoin-crashed-below-50-000)**
 
-CoinDesk • 20h ago
+Barchart.com • 18h ago
 
 ---
 
@@ -223,9 +219,11 @@ Decrypt • 1d ago
 
 ---
 
-**[‘Just in Case I’m Wrong’: Billionaire Mark Cuban Calls Crypto ‘the Most Disappointing’ Tech but Still Owns Millions as Bitcoin Crashed Below $50,000](https://www.barchart.com/story/news/9366878/just-in-case-im-wrong-billionaire-mark-cuban-calls-crypto-the-most-disappointing-tech-but-still-owns-millions-as-bitcoin-crashed-below-50-000)**
+**[Bitcoin (BTC) Eyes Quantum Security Upgrade With Hashstone Proposal](https://www.tradingview.com/news/u_today:83b73ee04094b:0-bitcoin-btc-eyes-quantum-security-upgrade-with-hashstone-proposal/)**
 
-Barchart.com • 12h ago
+Bitcoin's reliance on legacy elliptic-curve cryptography algorithms like secp256k1 might become a thing of the past, as Bitcoin developers are actively reacting to the growth of quantum threats to ECC in the future, and the Hashstone proposal could be the answer to those threats.Hashstone has three…
+
+TradingView • 6h ago
 
 ---
 
@@ -238,12 +236,6 @@ Barchart.com • 12h ago
 Alex Boast figured selling his Bitcoin would feel like betraying a close friend.
 
 ⬆️ 32 • 💬 27 • 6d ago • [Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/bitcoin-faithful-losing-religion-cashing-140000026.html)
-
----
-
-**[The Bitcoin Faithful Are Losing Their Religion and Cashing Out](https://news.ycombinator.com/item?id=50876414)**
-
-⬆️ 11 • 💬 6 • 6d ago • [bloomberg.com](https://www.bloomberg.com/news/articles/2026-12-12/the-bitcoin-faithful-are-losing-their-religion-and-cashing-out)
 
 ---
 
@@ -269,7 +261,7 @@ A ~$20 bitcoin signer, built from off-the-shelf parts. It reads your backup with
 
 **[Bitcoin block packs 11,423 transactions, most since 2015, for just $80 in fees](https://news.ycombinator.com/item?id=50890782)**
 
-⬆️ 3 • 💬 0 • 5d ago • [coindesk.com](https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees)
+⬆️ 3 • 💬 0 • 6d ago • [coindesk.com](https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees)
 
 ---
 
@@ -297,7 +289,15 @@ Executable AnTT formal models of Bitcoin BIP-363 SHRINCS multi-key state binding
 
 **[Bitcoin likely to remain subdued next year after a painful 2026](https://news.ycombinator.com/item?id=50950370)**
 
-⬆️ 2 • 💬 0 • 1d ago • [reuters.com](https://www.reuters.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-2026-12-18/)
+⬆️ 2 • 💬 0 • 2d ago • [reuters.com](https://www.reuters.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-2026-12-18/)
+
+---
+
+**[Show HN: EOTW – Tracking quantum computing risks to Bitcoin signatures](https://news.ycombinator.com/item?id=50908257)**
+
+Acompanhe os indicadores do Bitcoin, da criptografia e da computação quântica. Confira as fontes e o histórico dos alertas.
+
+⬆️ 2 • 💬 0 • 4d ago • [proof-and-cipher.plainchili3.chatgpt.site](https://proof-and-cipher.plainchili3.chatgpt.site/alarms)
 
 ---
 
@@ -311,7 +311,7 @@ Strategy holds 853500 Bitcoin at an average cost of about $75392 a coin. At toda
 
 📺 Simply Bitcoin
 
-👁️ 13K • 👍 831 • 💬 117 • ⏱️ 18:00 • 9h ago
+👁️ 21K • 👍 1K • 💬 169 • ⏱️ 18:00 • 14h ago
 
 ---
 
@@ -321,7 +321,17 @@ For nearly four decades, falling interest rates helped drive extraordinary gains
 
 📺 Simply Bitcoin
 
-👁️ 19K • 👍 450 • 💬 99 • ⏱️ 7:00 • 18h ago
+👁️ 21K • 👍 466 • 💬 100 • ⏱️ 7:00 • 1d ago
+
+---
+
+**[Bitcoin And Altcoin Short Squeeze Loading (Get Ready)](https://www.youtube.com/watch?v=fw9_iB4SX8U)**
+
+Is a short squeeze loading for Bitcoin and altcoins? In this video I break down why bearish positioning could be setting up a ...
+
+📺 Crypto Banter
+
+👁️ 6K • 👍 427 • 💬 20 • ⏱️ 14:55 • 8h ago
 
 ---
 
@@ -331,17 +341,25 @@ Research, Direct Access & Speaking Engagements — Explore my free research repo
 
 📺 Benjamin Cowen
 
-👁️ 65K • 👍 3K • 💬 82 • ⏱️ 9:28 • 10h ago
+👁️ 101K • 👍 4K • 💬 99 • ⏱️ 9:28 • 16h ago
 
 ---
 
-**[🚨 TIME FOR BITCOIN TO GET BULLISH..?!?!?!](https://www.youtube.com/watch?v=MTmnFHoh6UI)**
+**[BITCOIN: THAT’s IT, I’VE HAD ENOUGH!!!!!](https://www.youtube.com/watch?v=aeRMFHCSL08)**
 
-Join my FREE WhatsApp: https://whatsapp.com/channel/0029Vb9bFvbGJP8AW6sW3s1o Will you Subscribe?
+📺 MMCrypto
 
-📺 BRITISH HODL
+👁️ 7K • 👍 2K • 💬 392 • ⏱️ 9:06 • 4h ago
 
-👁️ 9K • 👍 410 • 💬 114 • ⏱️ 12:11 • 14h ago
+---
+
+**[ALBERTO ITURRALDE sentencia a Bitcoin tras su desplome: &quot;Toda la criptofantasía es especulativa&quot;](https://www.youtube.com/watch?v=9MzxqLbp9to)**
+
+ALBERTO ITURRALDE sentencia a Bitcoin tras su desplome: "Toda la criptofantasía es especulativa" Entrevista en Negocios TV ...
+
+📺 Negocios TV
+
+👁️ 4K • 👍 565 • 💬 72 • ⏱️ 22:22 • 3h ago
 
 ---
 
@@ -351,37 +369,17 @@ CleanSpark sold about 7442 Bitcoin since September 30 for roughly $372 million, 
 
 📺 Yahoo Finance
 
-👁️ 69K • 👍 1K • 💬 189 • ⏱️ 14:54 • 1d ago
+👁️ 71K • 👍 1K • 💬 195 • ⏱️ 14:54 • 1d ago
 
 ---
 
-**[BITCOIN PRICE TRAP: EXACT TARGET REVEALED (Warning)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=f9QlOOmNqT0)**
+**[🚨 TIME FOR BITCOIN TO GET BULLISH..?!?!?!](https://www.youtube.com/watch?v=MTmnFHoh6UI)**
 
-BITCOIN PRICE TRAP: EXACT TARGET REVEALED (Warning)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+Join my FREE WhatsApp: https://whatsapp.com/channel/0029Vb9bFvbGJP8AW6sW3s1o Will you Subscribe?
 
-📺 Crypto World
+📺 BRITISH HODL
 
-👁️ 1K • 👍 204 • 💬 81 • ⏱️ 19:29 • 4h ago
-
----
-
-**[Is the Bitcoin CRASH Just Getting Started? | Andrei Jikh](https://www.youtube.com/watch?v=l_hP1ToNa38)**
-
-Northwest Registered Agent: Level Up Your Business's Online Presence Today at ...
-
-📺 The Iced Coffee Hour Clips
-
-👁️ 95K • 👍 684 • 💬 204 • ⏱️ 14:01 • 1d ago
-
----
-
-**[Raoul Pal :&quot;Many Bitcoin Investors Will Become Multi-Millionaires Before 2030&quot; | New Prediction](https://www.youtube.com/watch?v=uWG93c0cOyc)**
-
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
-
-📺 Crypto Nutshell
-
-👁️ 8K • 👍 127 • 💬 90 • ⏱️ 23:10 • 17h ago
+👁️ 10K • 👍 446 • 💬 162 • ⏱️ 12:11 • 19h ago
 
 ---
 
@@ -391,17 +389,17 @@ Bitcoin is experiencing some of the most extreme market conditions in cryptocurr
 
 📺 Crypto Love
 
-👁️ 6K • 👍 275 • 💬 88 • ⏱️ 6:05 • 16h ago
+👁️ 6K • 👍 291 • 💬 99 • ⏱️ 6:05 • 22h ago
 
 ---
 
-**[you&#39;re gonna wanna sit down [or squat] for this bitcoin video...](https://www.youtube.com/watch?v=ObXIES4INck)**
+**[Is the Bitcoin CRASH Just Getting Started? | Andrei Jikh](https://www.youtube.com/watch?v=l_hP1ToNa38)**
 
-Trade on Phemex Phemex Exchange ✔️ https://phemex.com/a/k/TylerS Trade on Bitunix ...
+Northwest Registered Agent: Level Up Your Business's Online Presence Today at ...
 
-📺 Tyler S
+📺 The Iced Coffee Hour Clips
 
-👁️ 15K • 👍 510 • 💬 51 • ⏱️ 9:39 • 1d ago
+👁️ 97K • 👍 699 • 💬 195 • ⏱️ 14:01 • 2d ago
 
 ---
 
