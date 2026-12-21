@@ -5,24 +5,34 @@
   "search_query": "ethereum",
   "articles": [
     {
-      "headline": "Bitcoin Fear, Ethereum\u2019s Rebound and the Altcoin That Standard Chartered Thinks Could Explode: This Week in Crypto",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSF8weUY1UzVWZzIwSEJXcVYwUnI3dVlBdG9OaWZZd2RfckhlcXZBY1hyUGZlYzVHLXc5Y2Vnd2xsRzZJMXNIWHRpWGxGSTVQVFVRNlNxVG5fY3R3cUJLSTAwbDNrU2w4SzhuUk56dWJ4U19za0RKTm9kQlhTMWZpY0dTU0hkVVdiX2dDSTJIYkdlQ0pCaFZHRFFSNXpKdWdZdTdwMjM1UWM0RVlJZGtnTUdYVm56X0JESlFkVlJza3N0S3hhYUl2TlNyVkpSa2NhUFNRNlpNN1JiVjZuOUFYZjlZUUZtVWltWTFNUkU3N2lJR0VOSjRDMGF1N3BUTzN5?oc=5",
-      "pub_date": 1797773972.0,
-      "article_url": "https://www.tradingview.com/news/benzinga:5b463984f094b:0-bitcoin-fear-ethereum-s-rebound-and-the-altcoin-that-standard-chartered-thinks-could-explode-this-week-in-crypto/",
-      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "description": "Crypto markets swung between renewed optimism and familiar caution this week, as Bitcoin, Ethereum and several major tokens tried to recover from recent weakness.Meanwhile, analysts highlighted sharply different themes: record Bitcoin short interest, a potentially massive Arbitrum forecast, shiftin\u2026"
+      "headline": "Can Bitcoin, Ethereum, and XRP bulls defend key levels?",
+      "source": "FXStreet",
+      "source_url": "https://www.fxstreet.com",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTUZfTWdyUzdGUFBrT0h6ZHgxOEVwVVQzZUJnczBVLVE0SUdtNk1sQ2pXTXhteHhuVXJUZUF6aFZRenVTalVBUWVkU09RZFpFdWlkbUJwS3hXbktYTHRnb2ZxRTZPNkdsYzZYc3dHNktDWHFTZFRkZ0doWXZFdGRIcWlabDJkRnlxdGhaWXdFRl93bHFHX25WbnIzMU9reF9XdHBLeDNzQ2FYRlRnYWxTa0hVTjJCUkMwbm05RXZBNG5KUnBSTjdyeUJUN0l6Zm1fQ3Y0T2Ffc08ydG8?oc=5",
+      "pub_date": 1797826247.0,
+      "article_url": "https://www.fxstreet.com/cryptocurrencies/news/top-3-price-prediction-bitcoin-ethereum-ripple-btc-eth-and-xrp-face-renewed-selling-202612210410",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "Binance retail traders cut Ethereum longs to 54.3% as price climbs to $1,550",
+      "headline": "Wall Street Buys Ethereum ETFs Again After a Record 11-Week Exit",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT05OUGZSeFg0bEVIYVNyU2w4X09OaTdaVy1QQU5xUzJ5ci1tMDVCUlhTQmhyZUQtdG96OVphdHY4Sk9WRkFOaVRHZzl5T25mdlBNaDI1ekowSmt0NnlNY0NBVFFaVGwwdm9Cc0ZBM0xYMmtEMWxHeDlhWWpQOEtGbXhqaGVublZDekMzSHJuZ0p5aDQwZmRDNlNHYw?oc=5",
+      "pub_date": 1797823440.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/wall-street-buys-ethereum-etfs-032431712.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/21011dc590c404d472e531a9e82bd8ba913c62c417f233e760db39f2c85c9098/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2F1099a8b19b23f6e0d62522a936704dc2.jpg",
+      "description": "Ethereum ETFs snapped their longest outflow streak on record with $48 million in inflows as ETH slipped toward $1,500 support."
+    },
+    {
+      "headline": "Ethereum wallet moves 100,000 ETH after more than six years dormant",
       "source": "Crypto Briefing",
       "source_url": "https://cryptobriefing.com",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9yV0lzazA3cnhXa2ZZM0NpU3VhZGs3TmMyLTFVcktfTHFNWmlPVGdRcE13SVJCcVg4Y2NPRFhJb1c3RHVDLXVIbmN5QUsybEQ0a3VZMkF1d2JUdUFYaUxEVEhRRDA4NEhMa0ZRQmJuYzJHeFpVYnYzYw?oc=5",
-      "pub_date": 1797766327.0,
-      "article_url": "https://cryptobriefing.com/binance-retail-traders-cut-ethereum-longs/",
-      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/20063200/library-binance-retail-traders-cut-ethereum-longs-to-54-3-as-pri.jpg",
-      "description": "Binance retail traders cut Ethereum long positions from 73.6% to 54.3% as ETH rose from $1,342 to $1,550, while top traders stayed near 72% long."
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yeEJrbFpTN3JzY0djNGZ6Mzd0RVdNa0F6N2hVXzN1X2t3VFVSTkZ5RlNVS2tWNnVpNUdYdGx6VnNxblFBSDBGcWRmR29scEhMcnhFazBiS0ZnOFgxTlFhdU1WX0FGeWpxb2J4TGgxWDcxOWhMNGlF?oc=5",
+      "pub_date": 1797821266.0,
+      "article_url": "https://cryptobriefing.com/ethereum-wallet-moves-100000-eth-dormant/",
+      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/20214739/library-ethereum-wallet-moves-100-000-eth-after-more-than-six-ye.jpg",
+      "description": "A dormant Ethereum wallet holding 100,000 ETH since the 2015 ICO moved $152M after six years, scattering funds across 20 new addresses."
     },
     {
       "headline": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
@@ -35,16 +45,6 @@
       "description": "Developers also agreed on a mechanism to enable quantum-resistant accounts without smart contracts."
     },
     {
-      "headline": "Exchanges move coins off exposed keys, Ethereum's Drake warns of a worse attack",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdzEwRkJlbUo0aVpqZzZQUUUxY1VjRl9LcExfcFBmYlNDNk5fRnRzcGIzQ1hrdm1Ca0VJaEEyRHVzX2JBTTJUSV9ZU0FiNnB4dHJ6VlIxZmw4LXJrQjNtaFcyV3Nsa0o2YnhKNWI1QVd5WExNYTVWTVota2g1Z2M0MVZEM1M3TXJmZ0JVRFc0Y3Q5VEdlc0MyUnVCTk1QeF8yQm5LVE01Rlo1VkwwZThjRk9DczZYemNDRDdSVVlUTWZLZw?oc=5",
-      "pub_date": 1797526343.0,
-      "article_url": "https://finance.yahoo.com/video/exchanges-move-coins-off-exposed-keys-ethereums-drake-warns-of-a-worse-attack-165223846.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/cf4aeb07f74d7cc87a77beead42dd4555a58829049823ebbc7dac273ed0e30ee/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fdailywolf-thumbnail-website-1217_9607.png",
-      "description": "The anti-crypto army is back: Sherrod Brown, the senator the industry spent $63 million trying to defeat, will now chair the committee overseeing crypto exchanges, prediction markets, and derivatives. Host Scott Melker breaks down what that means alongside Elizabeth Warren and Maxine Waters' return, plus 919,000 bitcoin fleeing quantum-exposed addresses, an urgent Tornado Cash warning, Howard Lutnick's fiery Senate testimony, Coinbase (COIN) tokenizing BlackRock (BLK) ETFs, and Robinhood's (HOOD) bid for a national trust bank charter.\n\nDisclosure: Yahoo Finance has a partnership with Coinbase."
-    },
-    {
       "headline": "Ethereum's Buterin explains why Bitcoin's recovery will be hard after worst sell-off since 2024",
       "source": "AMBCrypto",
       "source_url": "https://ambcrypto.com",
@@ -55,6 +55,46 @@
       "description": "For the first time since at least mid-2024, Bitcoin has fallen harder than every other major cryptocurrency."
     },
     {
+      "headline": "Ethereum gets a perfect score from S&P Global",
+      "source": "TheStreet",
+      "source_url": "https://www.thestreet.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSjNxMENmMUxvSjZHR0Z1R2JPd2dSQTNvUWlXMWFORWpmUGw4MG41dkMzSmZVV2tYZnFGeUQycVlLZDkyMUNWVGlnamRHakNVVlFLcllSV2d0UmY3bjZ0d1oybGZNa3EtMExQWDg2Z2l2R01TNU94UnFJTXpJaGVRMmExdmVfX3V0YXRRMnZB?oc=5",
+      "pub_date": 1797609633.0,
+      "article_url": "https://www.thestreet.com/crypto/markets/ethereum-gets-a-perfect-score-from-sp-global",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Crypto ETFs Attract $59.5 Million on Friday as Ethereum Ends 11-Week Outflow Streak",
+      "source": "FinanceFeeds",
+      "source_url": "https://financefeeds.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTC1qRm15c055XzY2b3JQcm54dzlxdmxTVGlGM2RCejhGdDB1bjViZzVoNUpCNlpSNFR4RGdENzNiOFc2STQyM2tpQ2lLNkg0UDBwdEMyVDBDejdQNi1oaHpVLUhYM0xMeXRPV3hBUGdTemo4aThaeG52Y2lOVE50MzRJLTFNYi11bW5CSl9ldWVtQTZTVUVlN1g4M0dJM2p4WERZVno2Umx5Y3Fh?oc=5",
+      "pub_date": 1797839180.0,
+      "article_url": "https://financefeeds.com/crypto-etfs-attract-59-5-million-on-friday-as-ethereum-ends-11-week-outflow-streak/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Ethereum (ETH) Price Prediction: $1,519 ETH tries to hold above $1,479 support as ETF flows turn positive",
+      "source": "Blockchain News",
+      "source_url": "https://blockchain.news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORGpicVp5T2ZqbkI4bXpGZWd4ZHJHeENLTkQ3UTkxR1lyTl85ZGw3NVp3XzNscG41SlN0a0I0ZUNOTUMzTTV4WlExRjlZSFBGLWF6aTlyWDhicmVielNQZS16c0UwbzRVWS1rWFNOMGRBLUVwZ0E1Tkh5ZHQyenlFNUNXcjI4V2VpdDd1T3pkbzA?oc=5",
+      "pub_date": 1797836520.0,
+      "article_url": "https://blockchain.news/news/20261221-price-prediction-eth-1519-eth-tries-to-hold-above",
+      "image": "https://image.blockchain.news:443/image/4888C8C06C69C937D41409E0DD3C644CD29D2913F0422E39B0814B96B333883D.jpg",
+      "description": "Ethereum is trading at $1,519.42 after a 1.65% daily decline, with spot volume at $407.7 million on Binance and a neutral 8-hour funding rate of 0.0030% on..."
+    },
+    {
+      "headline": "What's Moving in Crypto: Bitcoin Reclaims $45,000, Ethereum Powers Up on SEC Clarity",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdEwwclhycmxENktQdmRiTEYtc0pmRnBrREJ5NWNyTlNERXh4YWVjSkRjRFhmOVdmSWFwX3JJSUdCbXhuNUdLQW1rY2NudTlINFRIVHFwNmx5c212cUEtN1lJNC1uNWIzMXZyTk5mMU1JRU9mend3SW5XTjJiS2VMbHc4OWRZZjNkcG1FY19nR3BwWkk2MXVNTlhrdmtZTHJydjdTY21GUWNSVl9zT2xzeEFQTDRIR1ljN3ZPYk83UzEyTUdaaEttbzE4WXlkcWZZWU1KcDM1Nk5UNWM?oc=5",
+      "pub_date": 1797583624.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "Cryptocurrencies Price Prediction: Ethereum, Bitcoin & XRP \u2013 American Wrap 18 December",
       "source": "FXStreet",
       "source_url": "https://www.fxstreet.com",
@@ -63,48 +103,8 @@
       "article_url": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-xrp-american-wrap-18-december-202612181640",
       "image": null,
       "description": null
-    },
-    {
-      "headline": "Coinbase\u2019s Base forms 33-member group to ready wallets for quantum threats",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR0dWakJQVnVuSU1RSHRsSTAwVUJQMHN4TDh1bjZhWkpKZ3h4Nmw2SnJ4TWxsejVPMGRmdnNKUk9HSFhGNzhtNUdwN3FZUEJGSGNmNnl3dDdPTU1JUTBuZ2JXQkZHWWdPTnFpTS1yclVqRjRxdGlabV94VFFmRV9nYTR1c0lLeG03cFp4OE9RcUdKeUtHMC1wTkR6eENhaF9zeEd3MDhFNkhGMlowUWQ4VXFOU0RVNjdST2VTWTdlaw?oc=5",
-      "pub_date": 1797530400.0,
-      "article_url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Ethereum Scores Lowest Risk in S&P Global Review Ahead of Arbitrum, Solana and Base",
-      "source": "TipRanks",
-      "source_url": "https://www.tipranks.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVnd0N09YLUhpZmtIeEFfUUd0djFCcWZiWGR5X0RWLUFfcU9wZnIyTzByMGYtNDFFRE5BRGs3THlYOVVMYTU5Z193YS03eFVXT2NDbzl2enZCNk9NUE9vcmJFVGZkbXI2M1FjUk1xS2NPNHBieHE0Z0RoM1MxZENSdDdFekg1Q1hjbzg5ZlRFUURUWnYwYnV6dUZKSVdxT0gwc2RwckEwcFpiREk5TVQtZQ?oc=5",
-      "pub_date": 1797531618.0,
-      "article_url": "https://www.tipranks.com/news/ethereum-scores-lowest-risk-in-sp-global-review-ahead-of-arbitrum-solana-and-base",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
-      "source": "Decrypt",
-      "source_url": "https://decrypt.co",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1JnR0pDQUcwWWJnWFJSX05lMnZKOGJqWVNtdlVfVklISzNIbzlHSXZYYVhLVTRQN2IxMGpfZFRXanlXd1VjYi1ndk1MQkZKX0YyQy1hTXlOY0U2SWVHdnFDb2dWOFZvWEV5X1NYUl8yVmtaZ001anFXbnVfV1BXUER0MTRVQVJmZVRpWExIZC1yTkh1ZGFYQTRqUQ?oc=5",
-      "pub_date": 1797524818.0,
-      "article_url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
-      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/01/bitcoin-ethereum-decrypt-style-new-01-1-gID_7.jpg",
-      "description": "Justin Drake said Binance was moving into \u201cbunker mode\u201d and urged Tornado Cash users to withdraw within days."
-    },
-    {
-      "headline": "Ethereum (ETH) Price Prediction: $1,544 price holds above support as Binance futures lean modestly long",
-      "source": "Blockchain News",
-      "source_url": "https://blockchain.news",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa3ZweXByYzloQnV4REY4b205M0FGc183cGRnc3B6aFJYdEJVUzBmMVp5dFhfWjhOY2ZDNG80c0lQWC1iVG94aXZVR0w5aWdLMzlMblUyT3ZZQXZ5UXQxWGVLNWZiekNzcmptX21heVF2akhVRjZQZkI3d2U3RnM4dXVEUzJvQkMteEo5RGJMQVEwdjU3WmxNbDJpYUpIR2pOLVE?oc=5",
-      "pub_date": 1797750120.0,
-      "article_url": "https://blockchain.news/news/20261220-price-prediction-price-eth-1544-holds-above-support-as-binance",
-      "image": "https://image.blockchain.news:443/image/4888C8C06C69C937D41409E0DD3C644CD29D2913F0422E39B0814B96B333883D.jpg",
-      "description": "Ethereum traded at $1,544.61, down 1.39% on the day, with price sitting between immediate support at $1,520.56 and immediate resistance at $1,579.32..."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-21T02:28:13.622402+00:00"
+  "fetched_at": "2026-12-21T09:31:07.519437+00:00"
 }

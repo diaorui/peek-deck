@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-21T02:28:20.276523+00:00'
+updated: '2026-12-21T09:31:12.556780+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- social
-- videos
 - news
+- videos
+- social
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 21, 2026 02:28 UTC):** Top headline: "Robots are already on the battlefield — and techno warfare is just around the corner" (New York Post).
+**Summary (as of Dec 21, 2026 09:31 UTC):** Top headline: "Robots are already on the battlefield — and techno warfare is just around the corner" (New York Post).
 
-**Last Updated:** December 21, 2026 at 02:28 UTC  
+**Last Updated:** December 21, 2026 at 09:31 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -116,7 +116,7 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 “Battlefields in Ukraine are saturated with drones, and ground robots are playing larger and larger roles,” said one expert.
 
-New York Post • 12h ago
+New York Post • 19h ago
 
 ---
 
@@ -142,15 +142,17 @@ Yahoo Finance • 1d ago
 
 ---
 
-**[The Steel City's future may belong to robots](https://www.axios.com/local/pittsburgh/2026/12/19/pittsburgh-robotics-economic-renaissance)**
+**[The Sharkbots turn inventive imaginations into engineering prowess through robotics](https://bigislandnow.com/2026/12/20/the-sharkbots-turn-inventive-imaginations-into-engineering-prowess-through-robotics/)**
 
-Axios • 1d ago
+As the West Hawai'i Explorations Academy Sharkbots prepare for the 2027 FIRST Robotics Competition, they are fundraising for their STEM lab and  travel expenses to the regionals in Honolulu.
+
+Big Island Now • 18h ago
 
 ---
 
-**[US robots will outshine Chinese droids in 2027](https://www.breakingviews.com/columns/considered-view/us-robots-will-outshine-chinese-droids-2027-2026-12-18/)**
+**[The Steel City's future may belong to robots](https://www.axios.com/local/pittsburgh/2026/12/19/pittsburgh-robotics-economic-renaissance)**
 
-Breakingviews • 2d ago
+Axios • 1d ago
 
 ---
 
@@ -162,25 +164,25 @@ Business Insider • 3d ago
 
 ---
 
-**[Amazon’s Robot Built For Household Chores Is Clumsy But Charming](https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming)**
+**[Theme Parks Turn to AI, Sensors and Robots to Keep Rides Running](https://www.pymnts.com/news/artificial-intelligence/2026/theme-parks-turn-to-ai-sensors-and-robots-to-keep-rides-running/)**
 
-Bloomberg • 2d ago
+Theme parks sell experiences, but delivering them depends on an enormous network of machinery, maintenance crews and behind-the-scenes operations.
 
----
-
-**[Robotics giant Kuka eyes major expansion, 700 jobs in Sterling Heights](https://www.crainsdetroit.com/manufacturing-logistics/an-kuka-big-expansion-20261217/)**
-
-Robotics giant Kuka is planning a $110 million investment and 700 new jobs near Detroit.
-
-Crain's Detroit Business • 3d ago
+PYMNTS.com • 28m ago
 
 ---
 
-**[3 Key Insights Investors Should Know About FF EAI Robotics Ecosystem Stock](https://www.fool.com/earnings/takeaways/2026/12/19/3-key-insights-investors-should-know-about-ff-eai-robotics-ecosystem-stock/)**
+**[Amazon’s Robot Built For Household Chores Is Clumsy But Charming](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa1F5ZDVTbG9IaDVkaEdndU82M2ZKX0o0eXEyMHFfVzlvMWNZMzhIbC1HaVo5Q1ZYaHdrNEhPRTF0VjUzQUlKZE1pZVNiNHVmUjBqVkpuVnRLbmJLeGhxTnNtSkpjMFVqWGpYeXN2eU1MUlNER2JfS0FxanM0VjlhLUpWc0FCaGs0R1VsN3N3cWpfVjM0N1ZTTEVvd2F1eFlOdklLbXhIMldjS2U0TE5WQzJsQW9jQW5y?oc=5)**
 
-Software licensing, not hardware, is the long-term monetization bet, and it hinges on a platform still being commercialized.
+Bloomberg.com • 2d ago
 
-The Motley Fool • 1d ago
+---
+
+**[Inside Zurich's robotics revolution](https://sifted.eu/articles/inside-zurichs-robotics-revolution/)**
+
+I spent last week embedded in the robotics ecosystem in Zurich, which has become a central city in Europe's deeptech boom.
+
+Sifted • 38m ago
 
 ---
 
@@ -194,25 +196,7 @@ tts donations here/ https://streamlabs.com/ishowspeed FOLLOW ME http://link.me/i
 
 📺 IShowSpeed
 
-👁️ 359K • 👍 7K • 💬 805 • ⏱️ 8:11 • 6h ago
-
----
-
-**[The Robot Dinosaur Escaped the Box 🦖 #robot #robotics #dinosaur #toys #ruko #unboxing #shorts](https://www.youtube.com/watch?v=6FlyLnqw7iE)**
-
-📺 Smarttoy Ruko
-
-👁️ 915K • 👍 5K • 💬 1 • ⏱️ 0:24 • 3d ago
-
----
-
-**[Humanoid Robot Is READY! It Copies Your FACE! Human Like Face, Voice &amp; Memories SHOCK Everyone](https://www.youtube.com/watch?v=VsJpKCHhiB8)**
-
-Inside this video: a robot built from a scan of your face, a professor who made a robot twin of himself, and a company that says its ...
-
-📺 Robot Uncut
-
-👁️ 63K • 👍 398 • 💬 37 • ⏱️ 10:43 • 5d ago
+👁️ 665K • 👍 11K • 💬 966 • ⏱️ 8:11 • 13h ago
 
 ---
 
@@ -222,7 +206,25 @@ AI just brought Robots into the future - they're suddenly good at real work. Eja
 
 📺 In the Loop AI
 
-👁️ 117K • 👍 1K • 💬 253 • ⏱️ 16:52 • 2d ago
+👁️ 119K • 👍 1K • 💬 257 • ⏱️ 16:52 • 2d ago
+
+---
+
+**[Humanoid Robot Is READY! It Copies Your FACE! Human Like Face, Voice &amp; Memories SHOCK Everyone](https://www.youtube.com/watch?v=VsJpKCHhiB8)**
+
+Inside this video: a robot built from a scan of your face, a professor who made a robot twin of himself, and a company that says its ...
+
+📺 Robot Uncut
+
+👁️ 64K • 👍 400 • 💬 39 • ⏱️ 10:43 • 5d ago
+
+---
+
+**[The Robot Dinosaur Escaped the Box 🦖 #robot #robotics #dinosaur #toys #ruko #unboxing #shorts](https://www.youtube.com/watch?v=6FlyLnqw7iE)**
+
+📺 Smarttoy Ruko
+
+👁️ 930K • 👍 5K • 💬 1 • ⏱️ 0:24 • 3d ago
 
 ---
 
@@ -232,7 +234,7 @@ Elon Musk's new Optimus robot upgrade is shocking the entire world as Tesla show
 
 📺 Giga Foundry
 
-👁️ 121K • 👍 919 • 💬 155 • ⏱️ 11:38 • 4d ago
+👁️ 123K • 👍 927 • 💬 155 • ⏱️ 11:38 • 5d ago
 
 ---
 
@@ -246,41 +248,37 @@ Homeowner Ami Desai gave “Chelsea” the robot instructions to clean her house
 
 ---
 
-**[IShowSpeed reports on Chinese robots!What do you guys think about this?](https://www.youtube.com/watch?v=wOOFfz2Iqh0)**
-
-hyperthyroidismbro #humanoidrobot #zhiyuanrobotics.
-
-📺 Beta Auto Report
-
-👁️ 4.0M • 👍 28K • 💬 991 • ⏱️ 0:38 • 6d ago
-
----
-
-**[Elon Musk&#39;s New Optimus Robot FOOTAGE Is Shocking the Entire World!](https://www.youtube.com/watch?v=8MtHnJdsdQ0)**
-
-Tesla's new Optimus robot footage from the Battersea Power Station Christmas event in London has the entire world analyzing ...
-
-📺 Williamson
-
-👁️ 304K • 👍 4K • 💬 345 • ⏱️ 29:09 • 5d ago
-
----
-
 **[This is Bianca Censori’s 10-foot-tall talking robot #biancacensori #aiart #artinstallation](https://www.youtube.com/watch?v=shVT2BUE050)**
 
 📺 Nick vs Art World
 
-👁️ 575K • 👍 14K • 💬 2K • ⏱️ 0:45 • 3d ago
+👁️ 586K • 👍 14K • 💬 2K • ⏱️ 0:45 • 4d ago
 
 ---
 
-**[Can $30/hr Humanoid Robots Clean My Mess?](https://www.youtube.com/watch?v=II2kmeTeijM)**
+**[New Tesla Robot Just Got 30% Faster and Is SHOCKING the ENTIRE World](https://www.youtube.com/watch?v=egIRpIySbeM)**
 
-TAU Robotics charges $30/hr and uses a mix of human teleoperation and AI to clean up messes like the one I just made at work.
+Tesla's Optimus robot got 30% faster. But that number was only the first tick of a clock. Since then, almost everything about this ...
 
-📺 CNET
+📺 Tesla Insider Economics
 
-👁️ 15K • 👍 195 • 💬 87 • ⏱️ 5:10 • 13h ago
+👁️ 80K • 👍 937 • 💬 74 • ⏱️ 20:38 • 3d ago
+
+---
+
+**[He Netted the Giant Saw… Then Took It Apart #shorts #robot #robots #robotbattle #robotfighting](https://www.youtube.com/watch?v=b4EVW7JAu_I)**
+
+📺 Iron Clash Arena
+
+👁️ 251K • 👍 863 • 💬 7 • ⏱️ 0:11 • 20h ago
+
+---
+
+**[R1 Robot Dog Has Moves of Its Own🐾 #robot #robotics #robotdog #R1RobotDog #ruko #giftideas #foryou](https://www.youtube.com/watch?v=bDPUZRqSbgg)**
+
+📺 Smarttoy Ruko
+
+👁️ 4.0M • 👍 17K • 💬 6 • ⏱️ 0:22 • 4d ago
 
 ---
 
