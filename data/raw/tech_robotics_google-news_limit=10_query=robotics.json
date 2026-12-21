@@ -5,6 +5,16 @@
   "search_query": "robotics",
   "articles": [
     {
+      "headline": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+      "source": "Google for Developers Blog",
+      "source_url": "https://developers.googleblog.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaEZsZ0xOaFJGX280Uk5NWnJqOHc3b3NQNTJsbzZfRC13aGJza29MS293OW5zdm9Xd2lYZnJadWFaQmQ2MUV3TWxRdXkxV2hnSXVYZmdNb0I3RmxlN0pQRlBwSlJOVGQxUktQRXktWG1kS3V1NkJJVW5tbUYyUWRIWFpTWjdFVnFYSHEtd3ZteHhYMGRiTktqNkVJNHRWaHE1T3dId2NCeDkza3BLREdkeA?oc=5",
+      "pub_date": 1797613393.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "Robots are already on the battlefield \u2014 and techno warfare is just around the corner",
       "source": "New York Post",
       "source_url": "https://nypost.com",
@@ -15,14 +25,34 @@
       "description": "\u201cBattlefields in Ukraine are saturated with drones, and ground robots are playing larger and larger roles,\u201d said one expert."
     },
     {
-      "headline": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
-      "source": "Google for Developers Blog",
-      "source_url": "https://developers.googleblog.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaEZsZ0xOaFJGX280Uk5NWnJqOHc3b3NQNTJsbzZfRC13aGJza29MS293OW5zdm9Xd2lYZnJadWFaQmQ2MUV3TWxRdXkxV2hnSXVYZmdNb0I3RmxlN0pQRlBwSlJOVGQxUktQRXktWG1kS3V1NkJJVW5tbUYyUWRIWFpTWjdFVnFYSHEtd3ZteHhYMGRiTktqNkVJNHRWaHE1T3dId2NCeDkza3BLREdkeA?oc=5",
-      "pub_date": 1797613393.0,
-      "article_url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
-      "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner_robotics_helium.2e16d0ba.fill-1200x600.png",
-      "description": "Go agentic across robotics domains in Google Antigravity with plugins for interactive control, calibration, SysID, simulation, hardware design, and HRI gesture curations."
+      "headline": "The Army is training a new kind of soldier for robot warfare. The rules are still being written.",
+      "source": "Business Insider",
+      "source_url": "https://www.businessinsider.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZHVac3dMYVlLeEFDMG9IcmlnckZpcldwUWk2UHdhUHBFdGI4NENKWXNkRW5rMXd4M3lDaTVCSkFWeExkUlNXV2VodkM4STBmYVhjdF9uNGkweEU4TUlyNWNDNUNybXBfSFRXR295Xy1WdXYxM2VKNjRVXy1OTWk3Yi1sU2hQZ25qRTdB?oc=5",
+      "pub_date": 1797847260.0,
+      "article_url": "https://www.businessinsider.com/army-robotics-training-school-inside-photos-2026-12",
+      "image": "https://i.insider.com/6b219e916a13df8526f54192?width=1200&format=jpeg",
+      "description": "The US Army's Special Operations Command has a new five-month course to help soldiers become drone robotics experts. I visited."
+    },
+    {
+      "headline": "Brain adapts to robotic \u2018Third Thumb\u2019 almost instantly, study finds",
+      "source": "University of Cambridge",
+      "source_url": "https://www.cam.ac.uk",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR1ltZFdHdjNVQ18wV2MzWVBzMndXZW9reFdyc0ZfRFFQQ3NjYmpMcDlPR2lRTnVzeE9ISEZSTlgtSERqZnh2LVhuTXlLYUR2bmE0QjBCSlMxRVNfakRiWllwUGJVbUtRUXppZXFpZ2NIODBHNEJtbDY2N05KNFhFX3E4ak4xWGQxZG9tS1c3QWllWnV6M19rakIyVjBGT1lCOVE?oc=5",
+      "pub_date": 1797847200.0,
+      "article_url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "image": "https://www.cam.ac.ukTHIRD_THUMB_2024_2 dp.jpg",
+      "description": "The brain can incorporate sensory information from an extra robotic into its existing \u2018map\u2019 of the body almost immediately, researchers have shown, demonstrating its extraordinary adaptability."
+    },
+    {
+      "headline": "The Steel City's future may belong to robots",
+      "source": "Axios",
+      "source_url": "https://www.axios.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUWQxM2ZmV2xyNUZWSFVlMjczZnJWXzQwNzg2eFpmMkp2N0lWU0tyYTFEeERLS3RZU20xT2E2SDA2MlNjbS0zelRyS01hZjlJazVoZUkwTW12M1MyMzNhVjhFa0h6ZmtFZzNRNmROWkZ5amJGUGd4bDgyVm9vMU54N09rekZENjk4VVR4dzdtSWh3R3FB?oc=5",
+      "pub_date": 1797708052.0,
+      "article_url": "https://www.axios.com/local/pittsburgh/2026/12/19/pittsburgh-robotics-economic-renaissance",
+      "image": null,
+      "description": null
     },
     {
       "headline": "Exoskeletons and Sock Robots to Aid Japan\u2019s 100,000 Centenarians",
@@ -33,6 +63,16 @@
       "article_url": "https://www.wsj.com/tech/exoskeletons-and-sock-robots-to-aid-japans-100-000-centenarians-f34ca598",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "FIRST robotics funding left out of Washington governor\u2019s budget plan",
+      "source": "GeekWire",
+      "source_url": "https://www.geekwire.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUHJWMXpiQmFWU3NSeGZVNXJreURwak4xU01nM2JLd1RPTko5ZzJTYldQbkotMnhpWDlEb2xXUWdIb0RmX0dQb2ltWU41RzdwVHdZbG9ReVlBaGRuZ2F6dmJjY091c0hteFlZbFA0OVM1MUU5Qlg1RFdob2JlWVh6VkVCVjFva2k3dEpOMC1vLWdMZ1NyRUhpTWNyQ0hLOEk?oc=5",
+      "pub_date": 1797875981.0,
+      "article_url": "https://www.geekwire.com/2026/first-robotics-funding-left-out-of-washington-governors-budget-plan/",
+      "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/ferguson-budget-2026-1200.jpg",
+      "description": "Washington Gov. Bob Ferguson\u2019s 2027-29 budget proposal leaves out $3 million that FIRST Washington requested to restore state funding for its student robotics programs. The nonprofit says participation has dropped 10% since the state cut its funding in 2025."
     },
     {
       "headline": "Agility Robotics (AGLT) Explodes as Investors Eye This Multi-Billion-Dollar Opportunity",
@@ -55,56 +95,16 @@
       "description": "As the West Hawai'i Explorations Academy Sharkbots prepare for the 2027 FIRST Robotics Competition, they are fundraising for their STEM lab and  travel expenses to the regionals in Honolulu."
     },
     {
-      "headline": "The Steel City's future may belong to robots",
-      "source": "Axios",
-      "source_url": "https://www.axios.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUWQxM2ZmV2xyNUZWSFVlMjczZnJWXzQwNzg2eFpmMkp2N0lWU0tyYTFEeERLS3RZU20xT2E2SDA2MlNjbS0zelRyS01hZjlJazVoZUkwTW12M1MyMzNhVjhFa0h6ZmtFZzNRNmROWkZ5amJGUGd4bDgyVm9vMU54N09rekZENjk4VVR4dzdtSWh3R3FB?oc=5",
-      "pub_date": 1797708052.0,
-      "article_url": "https://www.axios.com/local/pittsburgh/2026/12/19/pittsburgh-robotics-economic-renaissance",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "\"This thing is not going to Mars\": Inside the turmoil at humanoid robotics startup Foundation",
-      "source": "Business Insider",
-      "source_url": "https://www.businessinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSHhiQU1DVndwYWtsQllzSHpVbGhzbFdSSVlHYnNvMFdqSGtVS0VPUUVVWkFRbnR2RkMtN1Y4ekZJeDhRWEpBdVFMbmxxNGtoUkdfdW5WdTN6dXptQWNxSDYyRExfTGFaWEtrYTRlM3NsblBmY24tYWR3cmxUYUFzSkpXSlZEdlVQTkhKLQ?oc=5",
-      "pub_date": 1797549600.0,
-      "article_url": "https://www.businessinsider.com/foundation-humanoid-robot-startup-eric-trump-2026-12",
-      "image": "https://i.insider.com/6b230317332880fa2c3ad592?width=1200&format=jpeg",
-      "description": "Twelve former Foundation workers detail financial crunches, exhausting shifts, and product delays at the high-flying robotics venture advised by Eric Trump."
-    },
-    {
-      "headline": "Theme Parks Turn to AI, Sensors and Robots to Keep Rides Running",
-      "source": "PYMNTS.com",
-      "source_url": "https://www.pymnts.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ19YbU4yNEVQRnliQkZNRnAxTDNrSFkwWXBUc01FMlBHaU1xdjU0RnNEUW1aSG1vS2gtbmxNMVBfVFBYbmNtLWFQT203cVZJQjZfMDVCV3NKRWNKUWdqdHExaVBzMzBBZnhQRXNmU3EyWHFmU29QTWYxTFlYbHVkeVdJR3lna2pFUVJ6QjNqbEJ2cXhIVUVBXzNESHJiaV80LXAtTHlaMl9QUHU3enRVbkd4X2RlX19DR3FZU3VB?oc=5",
-      "pub_date": 1797843748.0,
-      "article_url": "https://www.pymnts.com/news/artificial-intelligence/2026/theme-parks-turn-to-ai-sensors-and-robots-to-keep-rides-running/",
-      "image": "https://www.pymnts.com/wp-content/uploads/2026/12/SB4-prompt-economy-theme-parks-1.jpeg",
-      "description": "Theme parks sell experiences, but delivering them depends on an enormous network of machinery, maintenance crews and behind-the-scenes operations."
-    },
-    {
-      "headline": "Amazon\u2019s Robot Built For Household Chores Is Clumsy But Charming",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa1F5ZDVTbG9IaDVkaEdndU82M2ZKX0o0eXEyMHFfVzlvMWNZMzhIbC1HaVo5Q1ZYaHdrNEhPRTF0VjUzQUlKZE1pZVNiNHVmUjBqVkpuVnRLbmJLeGhxTnNtSkpjMFVqWGpYeXN2eU1MUlNER2JfS0FxanM0VjlhLUpWc0FCaGs0R1VsN3N3cWpfVjM0N1ZTTEVvd2F1eFlOdklLbXhIMldjS2U0TE5WQzJsQW9jQW5y?oc=5",
-      "pub_date": 1797603309.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Inside Zurich's robotics revolution",
-      "source": "Sifted",
-      "source_url": "https://sifted.eu",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yTHpPb05DRjNmcEVrMmN2R1diNXNrRTVTVXJnbnJ4NHJqQjQ1ZFpHZmR4Qm9PZWZwVjVGNWF4cFo5d01RUDFCM1AxajN4aDVubGlWUDhpc21FNFNiRWJYdld3eW91QlFfT29WckFYYw?oc=5",
-      "pub_date": 1797843186.0,
-      "article_url": "https://sifted.eu/articles/inside-zurichs-robotics-revolution/",
-      "image": "https://images.sifted.eu/cdn-cgi/image/width=1400,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/21084811/zurich-robotics.jpeg",
-      "description": "I spent last week embedded in the robotics ecosystem in Zurich, which has become a central city in Europe's deeptech boom."
+      "headline": "Fundraising Underway To Send Howell Robotics Team To World Championship",
+      "source": "WHMI",
+      "source_url": "https://www.whmi.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTzhNeHZlWmRwaE5nZjJxdXRBbFNvODFtbThHSUFaUXZaekI3WXBIU1JDZDdrOHc2S2V3dEUtaTlLcVJscE41RkxsNlpJdFdxdVBaN0ozcGZ3Q0FxWVhCTGhRMF9mc2VGQzBBdWxRTWowX1pPMjl2eEtZQnZWTFctS2FoaFBUdw?oc=5",
+      "pub_date": 1797848655.0,
+      "article_url": "https://www.whmi.com/news/article/howell-robotics-team-kilt-world-championships",
+      "image": "https://whmi.com/dbphotos/displaywidth/427348d362baf4ef19a81a389bd463f0/600/a.jpg",
+      "description": "Howell Highlander Way Middle School's Team KILTS earned an advancement spot to the FIRST Championship in Houston, TX in April next year."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-21T09:31:06.497669+00:00"
+  "fetched_at": "2026-12-21T19:41:16.187955+00:00"
 }
