@@ -5,21 +5,41 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "AI bot phone calls are turning the tables on call centres",
-      "source": "BBC",
-      "source_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51bDhEb0hST01jdHBpY3hHVU5ObDRZMDVLd1ZWOHpNNC1YN0JFdlNPRE0tdENrQ3dfMUhfY3A3UUt2dlFIcTNRU3YwVDZfVzRGWGFqS09XNk5seVE?oc=5",
-      "pub_date": 1797727233.0,
-      "article_url": "https://www.bbc.com/news/articles/cm0eve81dlxro",
-      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
-      "description": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning."
+      "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSWVZETHFEeVZ1dDJpcVI2RmlTaDNRcW9aQlkzUnJ1LWY1NWhhNGtvSm9xcGVGZWxieDBmODhicWhfdmJkcG9ld2lxVHJQcFJJaHlGWGVMcHJFaEtOOWVKellEVGtKRnRIR3pYQmhJNW5JV2FLSjdqbUVWXzJWQdIBgwFBVV95cUxQemFobVJuam1mNzZaSUF0QnRFUlJlcjFSa1FUcmFkSzRtSVFOT3VvWEtpYUNSSTRreGczS29kUlZPaXBMc1VwYi1iOHFlRko0UnpibVhkTzZyenNOY211RWFFbUFhQW03dndVSE0yVkZETXBZTzgyS0hXbWpKOUhWajRHTQ?oc=5",
+      "pub_date": 1797816000.0,
+      "article_url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1788935125&w=1920&h=1080",
+      "description": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding."
+    },
+    {
+      "headline": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+      "pub_date": 1797818082.0,
+      "article_url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "OpenAI says an experimental AI model unexpectedly trained a \u2018daughter\u2019 and wrote poetry",
+      "source": "The Verge",
+      "source_url": "https://www.theverge.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaGtxSll4d0UwYzhrZURWa2VHRzVzQUF3Z1REczZ1ZTNDYzJjaHFyd0xOV2l0RlJPSmd5M3hBLUtxTFE4RFVDX3VSRzZlVXpCOXotQllmbWxWNEhhakJCc1dKUHgtU2Iybl9sY3ZacVp6MjZYM2I4TjJPbmpYWUNFOE9uUnVNZk9vSWYxYUpDc3pNRW9GRU1kNDlWVWVCbmNmOGI4?oc=5",
+      "pub_date": 1797818580.0,
+      "article_url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "description": "Timoth\u00e9e Chalamet will not be happy about this."
     },
     {
       "headline": "He studied AI\u2019s inner mind at Google. He wants the world to know what he\u2019s seeing.",
       "source": "The Washington Post",
       "source_url": "https://www.washingtonpost.com",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0hkaG4zRndWRTExR2dxaTEwd2lTejMzc0c2dlZTVTk4UGhvN1ZVaER4UTg0VXBXLTJDcHpQWEVWYWhOLWVtWk94dFFKQXNLd3pvSGh1SFlHN1V3MlBMcEo5dFpYNUNzSHJINktac0xLNG1PYnFnYW1VLUJPVkFxZ3dnV3FsRVp1TVc3WmdIQkZXY0RYRVgtbnAzRU9KQXU4RU8tR29kbHNSVVhrV2ppWVFzU3Q?oc=5",
-      "pub_date": 1797805436.0,
+      "pub_date": 1797811229.0,
       "article_url": "https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/",
       "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/YB5X2E2E36UPKJ4EUSQHLLBLLI_size-normalized.jpg&w=1440",
       "description": "He led the company\u2019s efforts to understand what AI is really doing. Then he resigned with a warning."
@@ -45,56 +65,6 @@
       "description": "I spent years trying to ensure we would notice before AIs go rogue. I\u2019m quitting to focus on buying the world time"
     },
     {
-      "headline": "New Claude Restrictions on AI Research Prompt \u2018Declaude\u2019 Backlash Against Anthropic",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUnRjUC1HNFAteHdKT3ZRcENKN1JHOHhGNG9acjh6ZDNmN184MF9Pb3pETVR6MjFVQ0tYZUJCSW56cDEwQXFoNlYxN292aE9WVFJYTUpWa1N3SHd6RkkwWlVheWNjTC1hQm5MSXRaaHhxUXlNQlBycHFUVTBrNDRieWJtM2YyZ0lvTVAxNVRjdTgxSjhkMlhvMmlEdHdGdWhJV2U3bWVlbVljOTgyU1BMR3k0Vlo2ZXlKVndzRmlld0taZU1peTNXZkdWMDlvcnM?oc=5",
-      "pub_date": 1797804848.0,
-      "article_url": "https://www.forbes.com/sites/zacharyfolk/2026/12/20/anthropic-facing-backlash-from-other-ai-leaders-after-announcing-new-restrictions/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "'Finding a cure is really hard': AI drug discovery pioneer pushes back claims that chronic diseases will soon be history",
-      "source": "Fortune",
-      "source_url": "https://fortune.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT0tCamliQ09ILVlJUDZrRktWajB3SElEM05jVTR0aUpZSUZpWU4yOGZuWW1CcGdQMUFxTHhkSjlnSE51cXRoU0hEMkhvenI3NklQdVJOQkpudjBsZnNDaGJOV3FiUlphOC16WnZmTVNQNXhMRU9WU3V6TU81Rm9KOVh1Zmhtdw?oc=5",
-      "pub_date": 1797804000.0,
-      "article_url": "https://fortune.com/2026/12/20/insilico-medicine-ai-drug-discovery-cure-claims/",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/55685404298_7c3620423f_o-e1797757713838.jpg?resize=1200,600",
-      "description": "\u201cI don\u2019t think we\u2019ll have cures for all diseases in under 10 years,\" Alex Aliper, cofounder of Insilico Medicine, said on Dec. 2"
-    },
-    {
-      "headline": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
-      "source": "PBS",
-      "source_url": "https://www.pbs.org",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGZMNGM4VmtfTmtQM1R1czlwUzNfZlJNSjNWMm5nOWZvRk5HMGszcHBscVdVdUE0X0J5cjNpZC1xVWNYN1doLXZ0Q0V4LXpyLVlfaXpUOVpKZFpoSDgzUUJuNThaNnN6eHlEZGpEQlR5R0FScThUZTFCUldPaXlKMHlIRWZibWtpREc0UHVFcl9MM2paRDU2c1lDc05xTmwwdUxPYkdsbnlXUEl0enRnRjF5c3RwaHRVQ3V3Q0hn?oc=5",
-      "pub_date": 1797800617.0,
-      "article_url": "https://www.pbs.org/newshour/politics/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
-      "source": "Los Angeles Times",
-      "source_url": "https://www.latimes.com",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYlpONmNlSWE0eFp3eFpENTZSSllnb2tEZmxlcmdqUG01Y2V6bjhQVzFBX00xLUdxMUxOQTVXTVk0bTVVN05XZElvcHY2MVRZOW9ydEF2STBZZWxwQnFsUkt2dmJYaGNBd1NmRXJLUExkMHBMQkJuX2ZpVE5NNlpwWU9jNE52ZWRucGtoNzlKUXQya2lrSnBnckh0VUx5SjVsVTdHYzVVcjg0R2gyYlFCLWVMSzhBNDRhRXNhRnNfOWU1cVprSXdKOENwbnpMalFsNndZ?oc=5",
-      "pub_date": 1797805380.0,
-      "article_url": "https://www.latimes.com/world-nation/story/2026-12-20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations",
-      "image": "https://ca-times.brightspotcdn.com/dims4/default/175c535/2147483647/strip/true/crop/8640x4536+0+612/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F3d%2F58%2Fcc99f6e34f268de58796bb4fe4f3%2F422d4b25cbca446b84617c10d058fd3e.jpg",
-      "description": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia\u2019s technology making its way to China."
-    },
-    {
-      "headline": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
-      "pub_date": 1797788394.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
       "headline": "\u2018SNL\u2019 host Timothee Chalamet calls for AI guardrails in closing segment",
       "source": "CNN",
       "source_url": "https://www.cnn.com",
@@ -103,8 +73,38 @@
       "article_url": "https://www.cnn.com/2026/12/20/media/timothee-chalamet-ai-guardrails-snl",
       "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2309083403.jpg?c=16x9&q=w_800,c_fill",
       "description": "The unusual endnote by actor Timothee Chalamet gained traction on social media right away."
+    },
+    {
+      "headline": "Exclusive | He Built an AI Tool to Fix Networks. Hackers Turned It Into a Weapon.",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLVhfSHM4dEJ3TEJFOE9OUGM1WUF3WkJfWG1qVG1DRjJ3cHNHSXNoTHhSMWUtU0Z3R3R2WFZyZlZIRWcxblhsYW5ZbnpwZ3BWRDRtc25MYzltWWk2cU9hOXU0dlpKNmpSTlBKVXVZLXpEN0pKV01PaC1keF9uTnFGSHlMQjNjQ3hBZ0lsYy13ZHE5MkZGb3ZxRy1ZOGktQXVuOUQ0TFVKSTg1UQ?oc=5",
+      "pub_date": 1797762600.0,
+      "article_url": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Chinese AI hacking tool fuels surge in attacks on global banks - WSJ",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdGNXOVk1X0FIYnhvNjZFNndWSFp5MHA2ekVkd1dHMWhVYTNOc0hXZDZNMWZwRzlraFpHUnVseEZhUFFOOXF5RmdCRzZTUk5HRkR4ajYwOWVlWHVVRDV6bnF6OXQwUFpoYXNDU0o2UWhLOEhrN2VER0wxeDd0TURtLUFtVm5tMHlqLW40WHZHNHd6WjRJdUhrcQ?oc=5",
+      "pub_date": 1797766289.0,
+      "article_url": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-hacking-tool-fuels-113129085.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/1a9ee6ca9417a16ee46143522b3b4d57159f0368c1f27ee4460b54bf0e5b87d5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fc6dcd1be-852b-4456-99e6-2e61e4a82453",
+      "description": "Investing.com -- An artificial intelligence-powered hacking tool developed by a Chinese cybersecurity researcher is fueling a surge in cyberattacks against financial institutions and technology companies, The Wall Street Journal reported Sunday."
+    },
+    {
+      "headline": "AI-powered hacking kits supercharge cyber criminals",
+      "source": "Yahoo",
+      "source_url": "https://www.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM2lWX21oRDNpZVFzeW0yaEJMUDVyZUhwbzNXV1ZHbXEyQ0xiNWFsdENCcVdRUUxLbVRkNndUOFVnZTNyQnhIX0NCT3dBV0RWc2lOcGdwN1dkdkctSW9vWHp5c0Q4WHc4WEpESHM4Y3pxWlZXc1hOZDVXdG90NTZwaTVjM2tWbFZlU2VYM096RUhBUlU?oc=5",
+      "pub_date": 1797815580.0,
+      "article_url": "https://www.yahoo.com/news/us/articles/ai-powered-hacking-kits-supercharge-011308402.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/29225b12b64c984a7c3996530f2eec1c1bd1a59fdac049da26b395ac7bcfaf8e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fafp.com%2F97149094869d159d89e5c7c6e4efe572.jpg_up.jpg",
+      "description": "Little-known AI-powered tools originally designed to help cybersecurity professionals test and defend their systems have been co-opted by hackers to supercharge their attacks on institutions worldwide..."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-20T23:07:27.206581+00:00"
+  "fetched_at": "2026-12-21T02:28:18.684658+00:00"
 }

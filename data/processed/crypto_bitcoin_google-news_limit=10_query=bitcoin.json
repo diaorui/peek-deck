@@ -15,24 +15,34 @@
       "description": null
     },
     {
-      "headline": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xVDhFQnpTY0hoNUhQU1dRelNlRzBURW5mZ3FQeXFBOHpaeWZad3NxT1RFY0lSVTQtY0RTZjBtRFpSN2tHV2l4VjVyRmlUWExZTU5kRU42bGxaVm41eVZON002RlVPZVVVc0pvLWh1WmNWYnd3WEs5VFpyTjgwUQ?oc=5",
-      "pub_date": 1797517440.0,
-      "article_url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1700-nu-rw-lo-l85-e365/crypto.jpg",
-      "description": "An AI-generated algorithm claims subexponential time against elliptic curve cryptography but remains impractical for 256-bit keys."
+      "headline": "Adam Back tweet about Satoshi moving his bitcoin sparks Sunday speculations",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMTJJaXdOeXlIQ3hVOGxnSnFNQkQ2VW9NS3ZCMTh5RzlmbVdzWHhYUzV2WTlFVUtWLTRLQ1VrUVlzQ3VBZTRVcWtyalh6TTNwMktUTW1zZGxBX0JjZmJMWnVpOVpGdUpfWEtMNTRtc0ZQdS1oZ2JvYXJrbkd3bFo0bzFNTkpsU04zbW9yRUY4UFpYYVZHWTYyS3lsSVN6VENtSmduRTFHTFU5M2NGWjBEcW8zZXZIRmt5eGxB?oc=5",
+      "pub_date": 1797812520.0,
+      "article_url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "Is the AI Elliptic Curve Paper Really of \u2018Zero Practical Concern\u2019 for Bitcoin?",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUzUzaUREbVotUmpqYmdtYmJLaGhXNE9kRUhKT252ekQxT2hWUFhaX0gtOGE4d2s4d3RhSm5MTzUtbDNGY3ROUUVITlF0alBEanFrUndwaTB1Qkw4RE8tdkhBeWxWMjVnME9CUmlLT1gyUEctbmhhN21MQnVhTzBWOFZJUQ?oc=5",
-      "pub_date": 1797804000.0,
-      "article_url": "https://finance.yahoo.com/video/ai-elliptic-curve-paper-really-220000626.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/5b083bcea0a520ac68872229cef8576b22e17a2479d66fb59bdd2b7fddbe2853/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Funchained_510%2Ff9983ac23831c84c745f731706a891f1.png",
-      "description": "Infinex founder Kain Warwick pushes back on Adam Back\u2019s \u201czero practical concern\u201d verdict on an AI-assisted elliptic curve paper, while security expert Taylor Monahan says it\u2019s no reason to dump your Bitcoin. From Unchained, the no-hype resource for all things crypto."
+      "headline": "Michael Saylor Makes a Bold Bitcoin Quantum Claim",
+      "source": "Yahoo Tech",
+      "source_url": "https://tech.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNFVxYzZrR3oyRVpjbG1rOEwwM21LQlNoUGNvVnQ3RVQ4VzhhWXMxRmo1VnVESG8tTktrbTJWV2Z3U2F6aGJvcEc5NDVsNmE1Yi1WOWxLNkUtZnV6TEU3NjFVM1lkZ1FHYjA5X0lVSnp5c0RVYTRzQUc4RDh6SUU0Q0RVUERiUUVxZExoN1doZzQ0QQ?oc=5",
+      "pub_date": 1797814020.0,
+      "article_url": "https://tech.yahoo.com/science/articles/michael-saylor-makes-bold-bitcoin-004705188.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/689b2ee6c3df1c66463d16aa769586c4e54d660f2f2039ede07d6b6a5aeccacd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2F9591bb11f7bc0678bc34f8b9e31373d8.png",
+      "description": "Michael Saylor says Satoshi\u2019s untouched bitcoin shows why Bitcoin faces no immediate quantum computing threat."
+    },
+    {
+      "headline": "Bitcoin Could Surge to $200,000 by 2027: Financial System Faces Shock",
+      "source": "Moomoo",
+      "source_url": "https://www.moomoo.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb0JaSnNTSVJmU2IzRU5CUUtHaFBoNG5SOTBfVFFpc2JJWFBEM0k1Skt5TlF3bURRangtVV9XV0FYRnFHcFRUc1hidXlSU0JseU5nSWFzRXAtdEhSbGlQcnFIaEloZG1lS056Y0JhM0RiNVZNUUZwZ01RU2J0VUlNVXVSLVBXOUNydnIzb05ENzNPdGd4eFNEV2czZG9YaWFIUENUVkZQUQ?oc=5",
+      "pub_date": 1797815823.0,
+      "article_url": "https://www.moomoo.com/news/post/1008140000/bitcoin-could-surge-to-200000-by-2027-financial-system-faces",
+      "image": null,
+      "description": null
     },
     {
       "headline": "Bitcoin likely to remain subdued next year after a painful 2026",
@@ -41,6 +51,26 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5",
       "pub_date": 1797625573.0,
       "article_url": "https://www.reuters.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-2026-12-18/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Will Bitcoin Crash in 2027? What the Data Says.",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTTN5ckF5MGVsVE5hcWtubVRub3B1VFlzVFZqVkdNZ0VudUZ0LWxoTmF0aHU4ajgyU3RhcC1Hb1ZlaDZnbFd6dnRqaHpTZ1BCOTdYTW1aeUNvdEhFUk9VUkdqcnJlZC1JQ1IzNFdsZWRvRzNVdmF4M0ZQUktLYk9yRXB0ZVpOal9qT25ZX0RCaTJuZw?oc=5",
+      "pub_date": 1797681602.0,
+      "article_url": "https://www.fool.com/investing/2026/12/19/will-bitcoin-crash-in-2027-what-the-data-says/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F810f5059d0ed5adb450e6deafbb2b856585ed5f1-1301x871.jpg&w=1200&op=resize",
+      "description": "Bitcoin's historical performance and changing demand offer conflicting signals about its prospects for 2027."
+    },
+    {
+      "headline": "Bitcoin Had a Brutal Year: 2027 Price Targets From Citi, Standard Chartered, Cowen and Bernstein",
+      "source": "Benzinga",
+      "source_url": "https://www.benzinga.com",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd3lkTWRfdE1wSjNNbkl3b2pIT2J0UXB4YUhvV3VsSU1TR0xfZUNqc2MzTzNNLXhTWTlHZzJGTVdoQWlrTVpnbGwzTUZsYzRwUjVJa1lOdm5wSUE2d0F0ZEhZTHo4YTZjMzVkZklRejFZb1FsOVhCWC0ySnd0SjFvNm9JMWltNEsxNGVWbTN2TUkzajg4VHIzQUtJYzZMd1p1TzU0NHRtUkpqdEs0d3Q1dU1XOE5RSXN2M0xLX2ZTMzU2ZXJIVWVzUldXNTBWWnEzbE9HdGVqYw?oc=5",
+      "pub_date": 1797801005.0,
+      "article_url": "https://www.benzinga.com/crypto/26/12/64327397/bitcoin-had-a-brutal-year-2027-price-targets-from-citi-standard-chartered-cowen-and-bernstein",
       "image": null,
       "description": null
     },
@@ -73,38 +103,8 @@
       "article_url": "https://www.barchart.com/story/news/9366878/just-in-case-im-wrong-billionaire-mark-cuban-calls-crypto-the-most-disappointing-tech-but-still-owns-millions-as-bitcoin-crashed-below-50-000",
       "image": null,
       "description": null
-    },
-    {
-      "headline": "Bitcoin Fear, Ethereum\u2019s Rebound and the Altcoin That Standard Chartered Thinks Could Explode: This Week in Crypto",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSF8weUY1UzVWZzIwSEJXcVYwUnI3dVlBdG9OaWZZd2RfckhlcXZBY1hyUGZlYzVHLXc5Y2Vnd2xsRzZJMXNIWHRpWGxGSTVQVFVRNlNxVG5fY3R3cUJLSTAwbDNrU2w4SzhuUk56dWJ4U19za0RKTm9kQlhTMWZpY0dTU0hkVVdiX2dDSTJIYkdlQ0pCaFZHRFFSNXpKdWdZdTdwMjM1UWM0RVlJZGtnTUdYVm56X0JESlFkVlJza3N0S3hhYUl2TlNyVkpSa2NhUFNRNlpNN1JiVjZuOUFYZjlZUUZtVWltWTFNUkU3N2lJR0VOSjRDMGF1N3BUTzN5?oc=5",
-      "pub_date": 1797773972.0,
-      "article_url": "https://www.tradingview.com/news/benzinga:5b463984f094b:0-bitcoin-fear-ethereum-s-rebound-and-the-altcoin-that-standard-chartered-thinks-could-explode-this-week-in-crypto/",
-      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "description": "Crypto markets swung between renewed optimism and familiar caution this week, as Bitcoin, Ethereum and several major tokens tried to recover from recent weakness.Meanwhile, analysts highlighted sharply different themes: record Bitcoin short interest, a potentially massive Arbitrum forecast, shiftin\u2026"
-    },
-    {
-      "headline": "Prediction: What Will Bitcoin Be Worth in 2027 After Wall Street\u2019s Target Cuts?",
-      "source": "24/7 Wall St.",
-      "source_url": "https://247wallst.com",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMmhNeEpLMVB4YUxnSWlOUi1IMGsza2htV1h2ajNOV2pVY3lCbF8zcGhueGdXOE1FUUdoS1YwV0Z4X2pSUkp0alBUVUt1ZG5xVGVPd1hNQXk2cGtlLXZyOWxVc0dUZUhEdWpLUDRmNkVUMFJ0cTROa21lN3U4aEN4Z3dCSnowQUI0ZlhMMHE2SW1BSDlzZHVJSU5FcV96RGhJbG1YQ0tpdHB3Y0p1U1FIbm1IODdYd0lhYmpWb2tsSDhZUFpwQ0FfS0VYQU51SXpL?oc=5",
-      "pub_date": 1797782880.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh",
-      "source": "Investing.com",
-      "source_url": "https://www.investing.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLVJlcm9vY1lNSXFVc1F5eGlESlN5VFo1c0pITkV5ekF6VFp5SFB2VVdjd2dlYnJzOUtDZFh6MFBjX1o5RDRXNWtaeVVvbWJRUVRsa01GV2pNSVRzZDRkTS1lQVRsa3Y0elZBTGtLOVppdEJHYWN3bVc2X2d6RE1CTF9zdXZMeWQweEFOdFc2RzFiTnJKakhxNWFtd0M1dGFyQjloQmVxa0pUS0EyM280TXRNSW9RclFFM240bW9hcm9OcHg4WkpSZE84MA?oc=5",
-      "pub_date": 1797745912.0,
-      "article_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-above-46k-as-etf-outflows-and-bearish-2027-forecasts-weigh-5096846",
-      "image": null,
-      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-20T23:07:24.498329+00:00"
+  "fetched_at": "2026-12-21T02:28:17.658189+00:00"
 }
