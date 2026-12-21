@@ -31,7 +31,7 @@
       "hf_url": "https://huggingface.co/papers/2612.22573",
       "arxiv_url": "https://arxiv.org/abs/2612.22573",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22573.png",
-      "upvotes": 278,
+      "upvotes": 279,
       "num_comments": 2,
       "published_at": "2026-12-13T19:00:00.000Z",
       "github_repo": "https://github.com/DeepCybo-PhysAI/360-JEPA",
@@ -77,6 +77,25 @@
       "project_page": "https://harness2.github.io/"
     },
     {
+      "id": "2612.15631",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "authors": "Zekai Zhang, Yanran Zhang, Shengming Yin et al. (8 authors)",
+      "organization_name": "Qwen",
+      "organization_fullname": "Qwen",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6215ca5692c0ecfba9186921/hrRM50-6XcdWgg2AKpENG.jpeg",
+      "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG",
+      "ai_summary": "",
+      "hf_url": "https://huggingface.co/papers/2612.15631",
+      "arxiv_url": "https://arxiv.org/abs/2612.15631",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15631.png",
+      "upvotes": 97,
+      "num_comments": 6,
+      "published_at": "2026-12-08T19:00:00.000Z",
+      "github_repo": "https://github.com/QwenLM/Qwen-SVG",
+      "github_stars": 3700,
+      "project_page": "https://qwen.ai/blog?id=qwen-svg&show-html=home"
+    },
+    {
       "id": "2508.02739",
       "title": "Kronos: A Foundation Model for the Language of Financial Markets",
       "authors": "Yu Shi, Zongliang Fu, Shuo Chen et al. (7 authors)",
@@ -113,25 +132,6 @@
       "github_repo": "https://github.com/facebookresearch/DeFormer",
       "github_stars": 354,
       "project_page": "https://facebookresearch.github.io/DeFormer"
-    },
-    {
-      "id": "2612.15631",
-      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-      "authors": "Zekai Zhang, Yanran Zhang, Shengming Yin et al. (8 authors)",
-      "organization_name": "Qwen",
-      "organization_fullname": "Qwen",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6215ca5692c0ecfba9186921/hrRM50-6XcdWgg2AKpENG.jpeg",
-      "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG",
-      "ai_summary": "",
-      "hf_url": "https://huggingface.co/papers/2612.15631",
-      "arxiv_url": "https://arxiv.org/abs/2612.15631",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15631.png",
-      "upvotes": 97,
-      "num_comments": 6,
-      "published_at": "2026-12-08T19:00:00.000Z",
-      "github_repo": "https://github.com/QwenLM/Qwen-SVG",
-      "github_stars": 3558,
-      "project_page": "https://qwen.ai/blog?id=qwen-svg&show-html=home"
     },
     {
       "id": "2607.26056",
@@ -183,7 +183,7 @@
       "hf_url": "https://huggingface.co/papers/2612.24780",
       "arxiv_url": "https://arxiv.org/abs/2612.24780",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.24780.png",
-      "upvotes": 8,
+      "upvotes": 10,
       "num_comments": 2,
       "published_at": "2026-12-14T19:00:00.000Z",
       "github_repo": "https://github.com/baidu/Unlimited-SVG",
@@ -193,5 +193,5 @@
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-20T23:07:02.597835+00:00"
+  "fetched_at": "2026-12-21T02:27:52.684514+00:00"
 }

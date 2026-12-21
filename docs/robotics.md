@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-20T23:07:29.599089+00:00'
+updated: '2026-12-21T02:28:20.276523+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- news
 - social
 - videos
+- news
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 20, 2026 23:07 UTC):** Top headline: "Robots are already on the battlefield — and techno warfare is just around the corner" (New York Post).
+**Summary (as of Dec 21, 2026 02:28 UTC):** Top headline: "Robots are already on the battlefield — and techno warfare is just around the corner" (New York Post).
 
-**Last Updated:** December 20, 2026 at 23:07 UTC  
+**Last Updated:** December 21, 2026 at 02:28 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -116,7 +116,7 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 “Battlefields in Ukraine are saturated with drones, and ground robots are playing larger and larger roles,” said one expert.
 
-New York Post • 9h ago
+New York Post • 12h ago
 
 ---
 
@@ -138,7 +138,7 @@ WSJ • 2d ago
 
 Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks With Monster Gains of 29-70% in Just Five Days. Agility Robotics saw its share price climb by 29.46 percent week-on-week, as investors placed bets on its upbeat outlook of servicing a $9 billion market based on its existing pipeline over the next five years. In […]
 
-Yahoo Finance • 22h ago
+Yahoo Finance • 1d ago
 
 ---
 
@@ -158,7 +158,7 @@ Breakingviews • 2d ago
 
 Twelve former Foundation workers detail financial crunches, exhausting shifts, and product delays at the high-flying robotics venture advised by Eric Trump.
 
-Business Insider • 2d ago
+Business Insider • 3d ago
 
 ---
 
@@ -168,19 +168,19 @@ Bloomberg • 2d ago
 
 ---
 
-**[HD Hyundai Robotics Edison Chouest](https://www.nola.com/hd-hyundai-robotics-edison-chouest/image_a4905f76-5ace-4caf-8852-2900a2f97069.html)**
-
-An aerial view of LaShip, the Edison Chouest Offshore shipyard in Houma, Louisiana, is shown in an undated drone photograph. In May, HD Hyundai Robotics announced it had made a
-
-NOLA.com • 5h ago
-
----
-
 **[Robotics giant Kuka eyes major expansion, 700 jobs in Sterling Heights](https://www.crainsdetroit.com/manufacturing-logistics/an-kuka-big-expansion-20261217/)**
 
 Robotics giant Kuka is planning a $110 million investment and 700 new jobs near Detroit.
 
 Crain's Detroit Business • 3d ago
+
+---
+
+**[3 Key Insights Investors Should Know About FF EAI Robotics Ecosystem Stock](https://www.fool.com/earnings/takeaways/2026/12/19/3-key-insights-investors-should-know-about-ff-eai-robotics-ecosystem-stock/)**
+
+Software licensing, not hardware, is the long-term monetization bet, and it hinges on a platform still being commercialized.
+
+The Motley Fool • 1d ago
 
 ---
 
@@ -194,7 +194,15 @@ tts donations here/ https://streamlabs.com/ishowspeed FOLLOW ME http://link.me/i
 
 📺 IShowSpeed
 
-👁️ 168K • 👍 5K • 💬 712 • ⏱️ 8:11 • 3h ago
+👁️ 359K • 👍 7K • 💬 805 • ⏱️ 8:11 • 6h ago
+
+---
+
+**[The Robot Dinosaur Escaped the Box 🦖 #robot #robotics #dinosaur #toys #ruko #unboxing #shorts](https://www.youtube.com/watch?v=6FlyLnqw7iE)**
+
+📺 Smarttoy Ruko
+
+👁️ 915K • 👍 5K • 💬 1 • ⏱️ 0:24 • 3d ago
 
 ---
 
@@ -204,7 +212,7 @@ Inside this video: a robot built from a scan of your face, a professor who made 
 
 📺 Robot Uncut
 
-👁️ 62K • 👍 397 • 💬 36 • ⏱️ 10:43 • 5d ago
+👁️ 63K • 👍 398 • 💬 37 • ⏱️ 10:43 • 5d ago
 
 ---
 
@@ -214,7 +222,7 @@ AI just brought Robots into the future - they're suddenly good at real work. Eja
 
 📺 In the Loop AI
 
-👁️ 116K • 👍 1K • 💬 253 • ⏱️ 16:52 • 2d ago
+👁️ 117K • 👍 1K • 💬 253 • ⏱️ 16:52 • 2d ago
 
 ---
 
@@ -224,27 +232,7 @@ Elon Musk's new Optimus robot upgrade is shocking the entire world as Tesla show
 
 📺 Giga Foundry
 
-👁️ 120K • 👍 914 • 💬 154 • ⏱️ 11:38 • 4d ago
-
----
-
-**[iShowSpeed vs ROBOT! 😭💀 One Kick Changed EVERYTHING! 🤖🔥 #Shorts](https://www.youtube.com/watch?v=i3AjyCxL9ck)**
-
-Things got CRAZY when iShowSpeed came face-to-face with a humanoid robot in China! Speed wanted to test how strong ...
-
-📺 Rizzz Cuts
-
-👁️ 87K • 💬 7 • ⏱️ 0:44 • 3d ago
-
----
-
-**[Official Launch | LYNX P50 – The New Flagship from DEEP Robotics](https://www.youtube.com/watch?v=O081qypcrVI)**
-
-Meet LYNX P50, the new flagship wheeled-legged robot from DEEP Robotics! Engineered for heavy-duty operations and ...
-
-📺 DEEP Robotics
-
-👁️ 104K • 👍 747 • 💬 119 • ⏱️ 0:55 • 4d ago
+👁️ 121K • 👍 919 • 💬 155 • ⏱️ 11:38 • 4d ago
 
 ---
 
@@ -258,23 +246,13 @@ Homeowner Ami Desai gave “Chelsea” the robot instructions to clean her house
 
 ---
 
-**[Can $30/hr Humanoid Robots Clean My Mess?](https://www.youtube.com/watch?v=II2kmeTeijM)**
+**[IShowSpeed reports on Chinese robots!What do you guys think about this?](https://www.youtube.com/watch?v=wOOFfz2Iqh0)**
 
-TAU Robotics charges $30/hr and uses a mix of human teleoperation and AI to clean up messes like the one I just made at work.
+hyperthyroidismbro #humanoidrobot #zhiyuanrobotics.
 
-📺 CNET
+📺 Beta Auto Report
 
-👁️ 13K • 👍 171 • 💬 85 • ⏱️ 5:10 • 10h ago
-
----
-
-**[This 10ft AI Robot Just Convinced Everyone It&#39;s Too Late](https://www.youtube.com/watch?v=t79mFckpJSQ)**
-
-Bianca Censori recently unveiled a 10ft AI robot in New York as part of her BIO POP 02 exhibit titled Bianca Is My Baby Doll (The ...
-
-📺 The Truth IS
-
-👁️ 291K • 👍 6K • 💬 2K • ⏱️ 11:38 • 4d ago
+👁️ 4.0M • 👍 28K • 💬 991 • ⏱️ 0:38 • 6d ago
 
 ---
 
@@ -284,7 +262,25 @@ Tesla's new Optimus robot footage from the Battersea Power Station Christmas eve
 
 📺 Williamson
 
-👁️ 303K • 👍 4K • 💬 333 • ⏱️ 29:09 • 5d ago
+👁️ 304K • 👍 4K • 💬 345 • ⏱️ 29:09 • 5d ago
+
+---
+
+**[This is Bianca Censori’s 10-foot-tall talking robot #biancacensori #aiart #artinstallation](https://www.youtube.com/watch?v=shVT2BUE050)**
+
+📺 Nick vs Art World
+
+👁️ 575K • 👍 14K • 💬 2K • ⏱️ 0:45 • 3d ago
+
+---
+
+**[Can $30/hr Humanoid Robots Clean My Mess?](https://www.youtube.com/watch?v=II2kmeTeijM)**
+
+TAU Robotics charges $30/hr and uses a mix of human teleoperation and AI to clean up messes like the one I just made at work.
+
+📺 CNET
+
+👁️ 15K • 👍 195 • 💬 87 • ⏱️ 5:10 • 13h ago
 
 ---
 

@@ -9,8 +9,8 @@
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "hn_url": "https://news.ycombinator.com/item?id=50960304",
       "author": "surprisetalk",
-      "points": 809,
-      "num_comments": 818,
+      "points": 811,
+      "num_comments": 819,
       "created_at": "2026-12-19T01:45:19Z",
       "object_id": "50960304",
       "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
@@ -37,7 +37,7 @@
       "url": "https://dumpclaude.com/",
       "hn_url": "https://news.ycombinator.com/item?id=50970379",
       "author": "xains",
-      "points": 275,
+      "points": 277,
       "num_comments": 63,
       "created_at": "2026-12-19T21:29:21Z",
       "object_id": "50970379",
@@ -61,6 +61,20 @@
       "site_name": null
     },
     {
+      "title": "Ask HN: Future of AI?",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "hn_url": "https://news.ycombinator.com/item?id=50977135",
+      "author": "Mahdiii",
+      "points": 162,
+      "num_comments": 344,
+      "created_at": "2026-12-20T14:12:38Z",
+      "object_id": "50977135",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": null
+    },
+    {
       "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
       "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
       "hn_url": "https://news.ycombinator.com/item?id=50956920",
@@ -73,20 +87,6 @@
       "description": null,
       "favicon": "https://twitter.com/favicon.ico",
       "site_name": "twitter.com"
-    },
-    {
-      "title": "Ask HN: Future of AI?",
-      "url": "https://news.ycombinator.com/item?id=50977135",
-      "hn_url": "https://news.ycombinator.com/item?id=50977135",
-      "author": "Mahdiii",
-      "points": 148,
-      "num_comments": 302,
-      "created_at": "2026-12-20T14:12:38Z",
-      "object_id": "50977135",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": null
     },
     {
       "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
@@ -136,7 +136,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50969502",
       "author": "alephnerd",
       "points": 75,
-      "num_comments": 29,
+      "num_comments": 30,
       "created_at": "2026-12-19T20:04:52Z",
       "object_id": "50969502",
       "image": null,
@@ -145,7 +145,7 @@
       "site_name": "reuters.com"
     }
   ],
-  "total_hits": 576,
+  "total_hits": 577,
   "has_metadata": true,
-  "fetched_at": "2026-12-20T23:07:02.831347+00:00"
+  "fetched_at": "2026-12-21T02:27:52.925782+00:00"
 }
