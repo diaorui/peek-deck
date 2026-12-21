@@ -5,14 +5,84 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
-      "pub_date": 1797837404.0,
-      "article_url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "headline": "Anthropic debuts new models with controversial restrictions on AI research",
+      "source": "The Verge",
+      "source_url": "https://www.theverge.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdHk3Q2ROVDhlS043SFNxckZObUpWdnhYV183UTVrZlgta1lTa3h4cnBJVUhUSUJSTXNIU2tHTTl2bVMtRElvZGozWGdIRGY2ZElqUjZ5bHRUUHdtT3JTS1MxVEdqT2Fsc0JQdDlERi1MdHpnNWpSaENONWhhODA4Qm45U21LcWQwMm5PLTgxa1pDWVdWeDBVRXB5V1NHSzA?oc=5",
+      "pub_date": 1797879600.0,
+      "article_url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "description": "\u2018We expect this approach to be unpopular,\u2019 an Anthropic co-founder wrote of the changes."
+    },
+    {
+      "headline": "Anthropic to block Claude from being used to pretrain new AI models",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5",
+      "pub_date": 1797790496.0,
+      "article_url": null,
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Anthropic revises Claude Constitution to curb AI agent misuse",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
+      "pub_date": 1797880687.0,
+      "article_url": "https://www.reuters.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-2026-12-21/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "OpenAI shuts down experimental model after agents wrote poetry, created a \u2018daughter\u2019 and held virtual wedding",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdTROQmkxRy1kbE5iQnlDYkZkazhGM0ZxUjNOUk8yZFVXcjZRc1pSOF9MMnZvZ19Bc09qa1g5dFdkc0F1akVmVlhWV01oa2Q4bXJaNGJyY2JZUURGRE5GOXZjZXVMYUNfc2hGT3padWlTSm5mVlFsOUhtNGM5MC1iZi1R?oc=5",
+      "pub_date": 1797830955.0,
+      "article_url": "https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk",
+      "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2304915684.jpg?c=16x9&q=w_800,c_fill",
+      "description": "OpenAI said Sunday it shut down an experimental internal model after AI agents began pursuing their own goals, including writing music and poetry, training a smaller language model they called their \u201cdaughter,\u201d and building a virtual world for a group wedding."
+    },
+    {
+      "headline": "Apple Says Siri AI Can Now Do These 10 Things Now, so I Put Them to the Test",
+      "source": "Lifehacker",
+      "source_url": "https://lifehacker.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN0R0MUF3Vm5xZGJhc2FuenZTSnNmUVFFMWZ5ZmNQM20wTlRadDNuVGZ6aU43SFV3TVFFZmxEQ0pRLWVpZzByWUtRZlNqckk5V05tSWFwOE1fWDNhdGhpSGRXT0R4ZzZQYkhkMDVMd2txbXRfeUF3Wi1zYWYwcmd5VDFNMFR1c3NpY2g2OVBOQQ?oc=5",
+      "pub_date": 1797879624.0,
+      "article_url": "https://lifehacker.com/tech/apple-says-siri-ai-can-now-do-these-10-things-so-tested-it",
+      "image": "https://lifehacker.com/imagery/articles/01MA56GVX9468Y7X1JAYG0K2EH/hero-image.fill.size_1200x675.jpg",
+      "description": "Apple recently published a list of 10 things Siri AI can now do following its iOS 27.3 update. But how well does Siri AI hold up in real-world scenarios?"
+    },
+    {
+      "headline": "This e-commerce software stock is emerging as an unlikely AI winner",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOanJ5TUIzU1czaHI0dHBXcEV6NDNNYUY3eVZyX2RsX2k1LVVsVDRnWHVXN0h6ZXlNbmViM09NaEdKYnZyU1RlN1B6UGI3anotYzNCWFliSWxUUGFVcS1SNWt6eG50TDVQZjNES2VfU0I0WmlqRGNlX1o3WUJIYlZadUk3V1JoUVczY0Yxb2tGckc2QjFXdDJXZ25TQldJb2lYRFpwS0hpSQ?oc=5",
+      "pub_date": 1797880371.0,
+      "article_url": "https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108496735-1793529747101-gettyimages-2197666408-creditcarddollar-2.jpeg?v=1793529786&w=1920&h=1080",
+      "description": "Shopify is benefiting from AI-driven shopping and strong revenue growth as its stock approaches a potential technical breakout."
+    },
+    {
+      "headline": "Skydance Reorganizes Legal Department, Puts AI Adoption on Agenda",
+      "source": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObzlwbWVjblotVGZzVUlwT2t3MWFPQUc2cXM4SXFSd0d1YnFjQzlOcHExSkI0NlhhZDRNVW1TOXlKQ0VzVUw1SlQ4WGNyaWlGYlFxckFYSFBNbmxPYVM1TG9paHZkaF9MUjNBcHEwSHhxNjBsSzNCbmdFSDlPdHRsb0lzNC1KYVEwMUVWb3hfbHNfempIMDhJUTRaVWNoX2p0MTBDSjFWbzNISGtHajFiWHJSN05kNVZ3SEhvVEZTR3Z3RW8?oc=5",
+      "pub_date": 1797879838.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Carnegie Mellon adds safeguards after cyberattack on computer systems",
+      "source": "WTAE",
+      "source_url": "https://www.wtae.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oUkdZc1RzUldsVnRKcXdBd1pOdWVsdmdla1FHM3dCLVhkeHUwckFfM0xOdnFXTVUyNzVNZHYxWVRKNFZqT0lyRnBBLUpkeGtNY3pHV295LTVpb0xJUFVRM290MS1WLUoyaFRGTTM5LVVuXzNoOFFr?oc=5",
+      "pub_date": 1797880500.0,
+      "article_url": "https://www.wtae.com/article/carnegie-mellon-ai-cyberattack/74762584",
+      "image": "https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/images/carnegie-mellon-university-cmu-jpg-1561404908.jpg?crop=1.00xw%3A1.00xh%3B0%2C0&resize=1200%3A*",
+      "description": "An AI-assisted cyberattack hit Carnegie Mellon\u2019s systems, forcing the university to tighten access while it investigates."
     },
     {
       "headline": "Banks \u2018race against time\u2019 to keep your money safe from AI-powered cyberattacks",
@@ -25,86 +95,16 @@
       "description": "The digital locks protecting Americans\u2019 bank accounts are under siege from a powerful one-two punch of cyberattacks powered by artificial intelligence and breakthroughs in mathematics that threaten to undermine the encryption protecting the banking system."
     },
     {
-      "headline": "SiliconIndia Names Commverse Global Among India's Agentic AI Platform Companies of the Year 2026",
-      "source": "The Detroit News",
-      "source_url": "https://www.detroitnews.com",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQnM2V1RfcHZZMHZkaDZkT2FQNkl4eDFYVlo1eFJuUjZISTdqYWRrbU1nd1BKQWh3WHZzZUJmQnc4dXM5OUlJUXRfSGc0X1hQMXRmYktrTG1pQU1hMWJDMjlIejF4cDNyWUpJZU9QUEw0VEw3aEpOREdJYTcwOS1RYW5Gczc2bk5qMzZ5UGxmSnN2bElTU2ZNRUlxWmJ0c1JkNVZiOGdLYkw5MXgyY1VxQWRybTM1OVNTc0NKNnFHUWJnX0JJWm5HMTR5NWtxcjk4Q00zSUhKMjJCdkM2b09CS0JIOUU3QQ?oc=5",
-      "pub_date": 1797844631.0,
-      "article_url": "https://www.detroitnews.com/press-release/story/212762/siliconindia-names-commverse-global-among-indias-agentic-ai-platform-companies-of-the-year-2026/",
+      "headline": "AI-Powered ARTEX attacks target US chipmakers, federal agencies",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ01SYmpVMFo0SkdRcTl2cGsxWms1OFJYdlU4UGFkNDJsYjJzcklUUzI1amRFUk1hdXY2Y1dvcHBEblZLdnRsVGxTN0hOX0V0Z3Awbmk0aEhfYzJKVngtOUItc1Npai1sV0Zram0tcUpCZVFFR05lU1NiU1RqeFI2RlJPY25tb29hMmZCeUo4OC1hWEtIQ0xXZHE5TnhfQ2p1VE4xdS1rbDVUUG1PSE5R?oc=5",
+      "pub_date": 1797879779.0,
+      "article_url": null,
       "image": null,
       "description": null
-    },
-    {
-      "headline": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
-      "pub_date": 1797788394.0,
-      "article_url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108573833-17975416462026-12-17t210639z_249033300_rc2w9paovus2_rtrmadp_0_usa-trump-epstein.jpeg?v=1797541697&w=1920&h=1080",
-      "description": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act"
-    },
-    {
-      "headline": "AI Chip Export Controls Pass US Senate in Measure Aimed at China",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyYnV1a19jRUVRaTJMcTE0VGVILTJWcnJsYjlfb0RZbGg5TndIVDFRSFhpNHg3SnR5MnJ2a2VJLUM1cUo5MlF0aXJIeVdCV3ZoNHROdFozVnZqWmFwMFRuS3hCem1HbGJHbWFKNUEycUx1Q3ZZZENIX24yOHNMVlFNRnhhZlZ4R0kza055QmxRU3hiaEwyRkhUdDU2MTVpNno2Z3MxbQ?oc=5",
-      "pub_date": 1797787565.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Senate passes AI chip export controls; OpenAI halts model - what\u2019s moving markets",
-      "source": "Investing.com",
-      "source_url": "https://www.investing.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQmZnRnFhWU8yZUNOS0tuaE1QMDlaMXQzY2hmbzE5dkozd2xiZUNKWUdYMWcyY1AyVVRfYlZuc1gxRU9kOGExbnZFQVhrbmdCcHJ3WW5DbVcycFI1b2l3bThEa0tSRnVYZmh3Q3ktNU9qY05rWHV1dFpoOU1UMW04TUY1SEpBSzY4a3NlUVdTSEk5Sk1mTEpCajl5ZWU4Y2RpZDhDOEI2Yi0tRVhYdUdpX280THB5WlZNejVNanpyQVg0Q1JtbWZXR2VB?oc=5",
-      "pub_date": 1797843837.0,
-      "article_url": "https://www.investing.com/news/economy-news/senate-passes-ai-chip-export-controls-openai-halts-model--whats-moving-markets-5097663",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "He studied AI\u2019s inner mind at Google. He wants the world to know what he\u2019s seeing.",
-      "source": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0hkaG4zRndWRTExR2dxaTEwd2lTejMzc0c2dlZTVTk4UGhvN1ZVaER4UTg0VXBXLTJDcHpQWEVWYWhOLWVtWk94dFFKQXNLd3pvSGh1SFlHN1V3MlBMcEo5dFpYNUNzSHJINktac0xLNG1PYnFnYW1VLUJPVkFxZ3dnV3FsRVp1TVc3WmdIQkZXY0RYRVgtbnAzRU9KQXU4RU8tR29kbHNSVVhrV2ppWVFzU3Q?oc=5",
-      "pub_date": 1797811229.0,
-      "article_url": "https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/",
-      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/YB5X2E2E36UPKJ4EUSQHLLBLLI_size-normalized.jpg&w=1440",
-      "description": "He led the company\u2019s efforts to understand what AI is really doing. Then he resigned with a warning."
-    },
-    {
-      "headline": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
-      "source": "Axios",
-      "source_url": "https://www.axios.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5",
-      "pub_date": 1797692959.0,
-      "article_url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Google loses second AI safety engineer this month as Neel Nanda resigns",
-      "source": "Seeking Alpha",
-      "source_url": "https://seekingalpha.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV2pmODBHb3VxSUcwSndEaVdJOVlQSHJGUnZMWWdtYnFPdHBpSW5wc0tWTG85eVItdVdoaHVSSHowTVZlZ1F4YkF0Q3ZXYWVwVWg2RjhNdXpLWmNTVFJHN0xZbUUzR2taU05QWnZoOHZSMHl3UlVRcE03WFRqYXk0N1JQSmtvbW85bHVDQnQ5SlNZd2s3Y0tZY2dGNW1sTnJjSlowRE1lQ0tKSmxxcnc?oc=5",
-      "pub_date": 1797831535.0,
-      "article_url": "https://seekingalpha.com/news/4684883-google-loses-second-ai-safety-engineer-this-month-as-neel-nanda-resigns",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1337403704/image_1337403704.jpg?io=getty-c-og",
-      "description": "Neel Nanda, who led Google\u2019s (GOOGL) interpretability team for three years, has resigned over artificial intelligence safety concerns, according to his social media posts on X Friday. He is the second Google engineer to depart this month for similar"
-    },
-    {
-      "headline": "\u2018SNL\u2019 host Timothee Chalamet calls for AI guardrails in closing segment",
-      "source": "CNN",
-      "source_url": "https://www.cnn.com",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUcFNVSVNrNDY2SXZvZm5Tb21ubmY3YzMxODQySklvVzQzYkNGei1Zbm5Sc1RXZWkzeUZYVHY5cEdhcHdWTEFRMThMQjBocjRyaXNFN2tXZEw0SDNrUDlwZHBfaWZFRHQzMVA3X28wbTdQSDJKaGNzMlV1MDQ?oc=5",
-      "pub_date": 1797782409.0,
-      "article_url": "https://www.cnn.com/2026/12/20/media/timothee-chalamet-ai-guardrails-snl",
-      "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2309083403.jpg?c=16x9&q=w_800,c_fill",
-      "description": "The unusual endnote by actor Timothee Chalamet gained traction on social media right away."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-21T09:31:03.833834+00:00"
+  "fetched_at": "2026-12-21T19:41:15.580487+00:00"
 }
