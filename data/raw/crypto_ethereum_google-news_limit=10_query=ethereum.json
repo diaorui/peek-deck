@@ -5,16 +5,6 @@
   "search_query": "ethereum",
   "articles": [
     {
-      "headline": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaW9FekRGa3o3TXhrZkQ5bDJJZ1FUVzZUSnozUnM5c3RRNE9EQkdrWGxlTG9mdEFDU0IydllfWEprYmFqYXgtdG5CV185TGtRRkViZ2hSaW9zWE5xaUZaekpKQVJrT1pneDU4SlA3VGNPS0RPZTNxc3BXMV9rWWROZ0xzbHFZdkU2WkY5S0NRbUNhaW96b2VfbDd1WkpmOUl0enRkVFJhREVyWUtBV1dlX3RyUkg2NmNhbjJoR25vNTJ0Rktf?oc=5",
-      "pub_date": 1797921472.0,
-      "article_url": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
-      "image": null,
-      "description": null
-    },
-    {
       "headline": "Bitmine (BMNR) stops buying Ethereum (ETH) after reaching 5% supply goal, Tom Lee says",
       "source": "CoinDesk",
       "source_url": "https://www.coindesk.com",
@@ -23,6 +13,16 @@
       "article_url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Bitmine may be done buying ethereum after reaching 5% goal",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaFByalpMTVo0dTFyekY5VVE5T0lJSW1KMEVwMVFXa2FXMlNWWmhaaURFR3p1bGJldlZEZnVhek9KR3RrdU4zeHltZHdkRmZFQzBueDAwS2VIMTFReEdVTDV4R2Vyd2E5c01DeVdiUV92a1R5NGgyMGpOMFVzZTZDVkNaRnVidw?oc=5",
+      "pub_date": 1797966000.0,
+      "article_url": "https://finance.yahoo.com/video/bitmine-may-done-buying-ethereum-190000031.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/e4ce6c7405f6afd4809fd24282f9aef82e35effae01da3c261f089bb6468d669/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1797955689542_4905.jpg_1f2651777b6ff3f3494cc726d0e7aee56ccb1bcbcf9a3ad90822e3190f6cc0b8.jpg",
+      "description": "Scott Melker discusses Bitmine (BMNR) chairman Tom Lee's latest comments that the crypto firm may be done buying up ethereum (ETH-USD) after amassing 5% of the cryptocurrency's total supply.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto."
     },
     {
       "headline": "Morning Minute: Tom Lee\u2019s Bitmine Hits 5% of Ethereum\u2014Now What?",
@@ -35,24 +35,44 @@
       "description": "Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?"
     },
     {
-      "headline": "Bitmine Hits \u2018Alchemy Of 5%\u2019 Goal: Tom Lee Claims BMNR Plays \u2018An Important Leadership Role\u2019 In Ethereum",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ0R4Qjd6LWF4RWpWRzh6djI3RlN3MVJ6RDVYNXB6MUx1Ml9aWDkzYzgtSjhvMkNMNnYxa3F1aVkzN2ZTc2FnVktqbjhwZTQ3a2o3MkM1SENQTEN5emRFUzQtQTQyX0dYZG4tM0EwMEE4RVlKVmRDbGxKTmdrM1hhSWtodDVCM0ljSTZzc1BickZUNk82RlpZ?oc=5",
-      "pub_date": 1797866707.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitmine-hits-alchemy-5-goal-152507417.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/150e1e1d0a50d1673a0ddf82617793340d9e4bc6e2cedd862a860c1107ecc08e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fc7c6655ebfd3ef12b9b885280447faa2.jpg",
-      "description": "Bitmine Immersion Technologies purchased 6,548 ETH over the past week, bringing its holdings to approximately 6.12 million Ethereum."
+      "headline": "Coinbase, BNY And Kraken Join Bitmine Alliance On Quantum-safe Ethereum",
+      "source": "Quantum Zeitgeist",
+      "source_url": "https://quantumzeitgeist.com",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRlU5ZElpN2JGR3RTcjA4UDhuQVlLeTgzTnV2aWVuMkYxek40T01SZWdRYUREMzE0YU1kSFZObHNPOHhqcEx2eHdkWExIb0FnTVM4THJ0Q3gtbFlodUVPTndVNHh0czIzeG1ibTF0RzMxSDRYcU9ScHc4VXZpQkdxaA?oc=5",
+      "pub_date": 1797961813.0,
+      "article_url": "https://quantumzeitgeist.com/ethereum-custodians-join-bitmine-post-quantum/",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "Current price of Ethereum for Dec. 22, 2026",
-      "source": "Fortune",
-      "source_url": "https://fortune.com",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12dUVaRElFVHFNdmQ3a0VnNXVOZEpud2lGSm1QV0tyMENGVC0yUmg3OFVZcXRUbXJ2T0hUQkpVb0FIcE8tUkFIUzFxQ1c5WkZVdEREbEdaa0Z3T3RlOEtKaENzY3Q0Y2V6?oc=5",
-      "pub_date": 1797943500.0,
-      "article_url": "https://fortune.com/article/price-of-ethereum-12-22-2026/",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-22.jpg?resize=1200,600",
-      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
+      "headline": "Ethereum 3.0: Vitalik Buterin\u2019s Plan to Rebuild ETH in 2027",
+      "source": "Bitcoin Foundation",
+      "source_url": "https://bitcoinfoundation.org",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY1N5djFoaHlFSG1DOVNCQWUxdGZQMkNqLTNfVDktN25JZV9QSVhQZnRNRW1UeHd3b0ZwV0x5QUxWaWx5dGU3TW5QcE1tSDBWQVk2aVhsbUI0WFgyVlVBOGdudm9HdjlmOGhQRDVGRHQ4akdUbWVTZjRTQWJnLUZBRnR1TlB0TTJKWkx4ZVltVU5NQkpBNTdUSG9hVEtlazRfSDYxcGdGcGM3alBRNUdTZGZSWk5KM1J5WUE?oc=5",
+      "pub_date": 1797971193.0,
+      "article_url": "https://bitcoinfoundation.org/news/ethereum/ethereum-3-0-vitalik-buterins-biggest-blockchain-overhaul-since-the-merge/",
+      "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/image-1797970699.webp",
+      "description": "Ethereum 3.0 could rewrite the rules of crypto. Discover Vitalik Buterin\u2019s vision for faster transactions, lower fees and a smarter ETH."
+    },
+    {
+      "headline": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaW9FekRGa3o3TXhrZkQ5bDJJZ1FUVzZUSnozUnM5c3RRNE9EQkdrWGxlTG9mdEFDU0IydllfWEprYmFqYXgtdG5CV185TGtRRkViZ2hSaW9zWE5xaUZaekpKQVJrT1pneDU4SlA3VGNPS0RPZTNxc3BXMV9rWWROZ0xzbHFZdkU2WkY5S0NRbUNhaW96b2VfbDd1WkpmOUl0enRkVFJhREVyWUtBV1dlX3RyUkg2NmNhbjJoR25vNTJ0Rktf?oc=5",
+      "pub_date": 1797921472.0,
+      "article_url": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Bitmine's Tom Lee Says the Crypto Market Sell-Off Is \"Largely Behind Us.\" Here's Why He's Right.",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd3VLbEVHOFhLZHdpQ1UtMnczYjFqYnZLeWNXc3NDZU9ad3dSdnFXU29sUEdBZjllMmpGb21FRTRiNGxVMUpGVTVzUTl0bzlPSV9tOW96ZTA5RHFGbU05VzcyMGNlbHlYNlEwZUU1NDRPLWZkSndyX0RaSktpQWxrTTNQcE1BXzh6alM2UnRabkJWRzRiOVliSDV5RTQ4WWNsYzRaNmc2Z3RqUG1oaGVrYmNIOXVnZjdYY1F6WEN1QjNwTGpYSVFCR2Jmc05RVDE4?oc=5",
+      "pub_date": 1797937561.0,
+      "article_url": "https://www.fool.com/investing/2026/12/22/bitmine-s-tom-lee-says-the-crypto-market-sell-off-is-largely-behind-us-here-s-why-he-s-right/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ff9f7a2c980b50173aece5edf3c8dcd00bf488619-1290x860.jpg&w=1200&op=resize",
+      "description": "Investors may have overreacted after the December quantum computing scare. Top cryptocurrencies are now selling at bargain prices."
     },
     {
       "headline": "Bitcoin, Ethereum, XRP, DOGE Could See a Santa Rally \u2014 But There's a Catch",
@@ -75,36 +95,16 @@
       "description": "Metis resumed bridge operations after addressing four software vulnerabilities identified during its security investigation."
     },
     {
-      "headline": "Bitcoin, Ethereum, XRP, Dogecoin Slide Amid 'Extreme Fear' Sentiment, but Top Analyst Believes the 'Worst",
-      "source": "Benzinga",
-      "source_url": "https://www.benzinga.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU2UtMmFaRGl5M3pXazJOZk1JbzFIR3VUcjVBLU1DdDZqRjF0UkRmNkg4TVp6X1ZGenh2SGc2cXFVUUR1NktJcE1IMWxLMmZPVlItTmVVdDJ3Y0M2bWZLZGRHVVJfbzRKZ0xNYlQ2XzhzY000QWRZaTE0SHZaWmotaktYNUJHaVdRMU93VkpUOWgxZ2lnNXdaUDRmQ2h0M2k2LUxCS0o2a2hiLVhQ?oc=5",
-      "pub_date": 1797904425.0,
-      "article_url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64364064/bitcoin-ethereum-xrp-dogecoin-crypto-market-11",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "What Could 1 Ethereum or 25 Solana Be Worth in 2030?",
-      "source": "24/7 Wall St.",
-      "source_url": "https://247wallst.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZlNNeWUyaksyZnpMVVBONzAzOUlWVlJVRS1vRXBPNGxhZTQtWnMtc0Rtb2xpMzVqSE1kWTNXZ1hGVno1WGs4UnBXUjdVOTBuRnFrckpnelpIZmw3SkplYUtudFNkdmFFbDZxWXpkWk5CeU9EMy00Y2dCX3VMLTRVUVFHT2pFZDF4SzlvbExVVWtJVFpxTHFMTEVuclVtZG5uVTZhLUo1Mk1tNURuM1A0?oc=5",
-      "pub_date": 1797952740.0,
-      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/12/22/what-could-1-ethereum-or-25-solana-be-worth-in-2030/",
-      "image": "https://247wallst.com/wp-content/uploads/2026/12/shutterstock_2516507349-1-scaled.jpg",
-      "description": "One ETH and 25 SOL have similar starting costs. Compare their 2030 value under realistic supply-adjusted scenarios."
-    },
-    {
-      "headline": "Beyond Ethereum: How TRON Became the Powerhouse of USDT Payments",
-      "source": "CCN.com",
-      "source_url": "https://www.ccn.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA0RnF3ZWNPZ19HdEtWVHhhbFB1Ry1RQmIwQVc3VDAwZk44MTUzVUlDbFhpSUxpZDBDZ3hpLUk0Q19nS1k2MDFwVWZPQXdfdktiZkVtcGxfalJYd2FxRGFjRnVXanhhUmlZYWw1RXlPYWkzRTluaGg4WWJzOA?oc=5",
-      "pub_date": 1797940938.0,
-      "article_url": "https://www.ccn.com/news/crypto/tron-ethereum-usdt-stablecoin-payments/",
-      "image": null,
-      "description": null
+      "headline": "Current price of Ethereum for Dec. 22, 2026",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12dUVaRElFVHFNdmQ3a0VnNXVOZEpud2lGSm1QV0tyMENGVC0yUmg3OFVZcXRUbXJ2T0hUQkpVb0FIcE8tUkFIUzFxQ1c5WkZVdEREbEdaa0Z3T3RlOEtKaENzY3Q0Y2V6?oc=5",
+      "pub_date": 1797943500.0,
+      "article_url": "https://fortune.com/article/price-of-ethereum-12-22-2026/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-22.jpg?resize=1200,600",
+      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-22T16:30:49.522768+00:00"
+  "fetched_at": "2026-12-22T21:39:11.306390+00:00"
 }

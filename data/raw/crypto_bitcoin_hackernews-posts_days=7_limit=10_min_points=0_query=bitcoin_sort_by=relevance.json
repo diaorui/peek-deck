@@ -19,20 +19,6 @@
       "site_name": "Goldfish"
     },
     {
-      "title": "Caribbean leader alleges 'hysteria' over Bitcoin investor's libertarian enclave",
-      "url": "https://www.ft.com/content/d5b1dfb6-aea2-4bda-b8f3-ec628a3b488a",
-      "hn_url": "https://news.ycombinator.com/item?id=50909706",
-      "author": "JumpCrisscross",
-      "points": 3,
-      "num_comments": 0,
-      "created_at": "2026-12-15T19:44:49Z",
-      "object_id": "50909706",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": "ft.com"
-    },
-    {
       "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Plan Dubbed 'Waystone'",
       "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
       "hn_url": "https://news.ycombinator.com/item?id=50953025",
@@ -89,20 +75,6 @@
       "site_name": "reuters.com"
     },
     {
-      "title": "Show HN: EOTW \u2013 Tracking quantum computing risks to Bitcoin signatures",
-      "url": "https://proof-and-cipher.plainchili3.chatgpt.site/alarms",
-      "hn_url": "https://news.ycombinator.com/item?id=50908257",
-      "author": "ygodoy",
-      "points": 2,
-      "num_comments": 0,
-      "created_at": "2026-12-15T17:58:04Z",
-      "object_id": "50908257",
-      "image": null,
-      "description": "Acompanhe os indicadores do Bitcoin, da criptografia e da computa\u00e7\u00e3o qu\u00e2ntica. Confira as fontes e o hist\u00f3rico dos alertas.",
-      "favicon": "https://proof-and-cipher.plainchili3.chatgpt.site/apple-touch-icon.png?v=eotw",
-      "site_name": "proof-and-cipher.plainchili3.chatgpt.site"
-    },
-    {
       "title": "I built a Bitcoin checkout for my printable study planner",
       "url": "https://82efae99288e5c.app.lhr.life",
       "hn_url": "https://news.ycombinator.com/item?id=50922965",
@@ -143,9 +115,37 @@
       "description": "The Dutch Senate passed a new Box 3 wealth tax system that taxes bitcoin held in a personal wallet on its yearly change in value from 2029, while a switch to taxing gains at sale from 2030 needs a new bill.",
       "favicon": "https://cdn-ileamcn.nitrocdn.com/BngESKHdyFjXuZbvyAhEMmtQtwLKSKkU/assets/images/optimized/rev-846bf38/bitcoinmagazine.com/wp-content/uploads/2024/09/cropped-Bitcoin-Magazine-glyph-black-01-180x180.png",
       "site_name": "Bitcoin Magazine"
+    },
+    {
+      "title": "Not biting that Apple: why we stopped paying for App Store ads",
+      "url": "https://mynoise.net/blog.php",
+      "hn_url": "https://news.ycombinator.com/item?id=50935074",
+      "author": "audiosampling",
+      "points": 4,
+      "num_comments": 2,
+      "created_at": "2026-12-17T12:57:27Z",
+      "object_id": "50935074",
+      "image": "https://mynoise.net/Pix/card_logo.png",
+      "description": "Behind the scenes of myNoise. Personal notes from the St\u00e9phane, the creator of myNoise.",
+      "favicon": "https://mynoise.net/Pix/Favicon/apple-touch-icon.png",
+      "site_name": "myNoise"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "hn_url": "https://news.ycombinator.com/item?id=50968353",
+      "author": "f6v",
+      "points": 1889,
+      "num_comments": 560,
+      "created_at": "2026-12-19T18:29:30Z",
+      "object_id": "50968353",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": null
     }
   ],
-  "total_hits": 11,
+  "total_hits": 10,
   "has_metadata": true,
-  "fetched_at": "2026-12-22T16:30:24.682349+00:00"
+  "fetched_at": "2026-12-22T21:38:48.035866+00:00"
 }
