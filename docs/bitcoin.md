@@ -3,24 +3,24 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-22T01:59:02.275845+00:00'
+updated: '2026-12-22T08:43:12.792537+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- news
-- social
 - cryptocurrency
 - videos
+- news
+- social
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 22, 2026 01:58 UTC):** Bitcoin price is $45,096.49. Price change: -1.5% (24h), +2.1% (7d), -26.6% (30d), -46.7% (90d), -48.5% (1y). Market cap is $905.60B (rank #1). All-time high is $126,080.00 (-64.3% from current price). Crypto Fear & Greed Index is 12 (Extreme Fear). Top headline: "Bitcoin’s Wall Street Honeymoon Ends With $7 Billion ETF Exodus" (Bloomberg.com).
+**Summary (as of Dec 22, 2026 08:43 UTC):** Bitcoin price is $44,710.65. Price change: +0.3% (24h), +3.3% (7d), -25.8% (30d), -46.1% (90d), -47.9% (1y). Market cap is $915.61B (rank #1). All-time high is $126,080.00 (-63.9% from current price). Crypto Fear & Greed Index is 12 (Extreme Fear). Top headline: "Bitcoin’s Wall Street Honeymoon Ends With $7 Billion ETF Exodus" (Bloomberg.com).
 
-**Last Updated:** December 22, 2026 at 01:59 UTC  
+**Last Updated:** December 22, 2026 at 08:43 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,33 +40,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $45,096.49
+### $44,710.65
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** -1.5%  
-**7d:** +2.1%  
-**30d:** -26.6%  
-**90d:** -46.7%  
-**1y:** -48.5%  
+**24h:** +0.3%  
+**7d:** +3.3%  
+**30d:** -25.8%  
+**90d:** -46.1%  
+**1y:** -47.9%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $905.60B
+**Market Cap:** $915.61B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--64.3%
+-63.9%
 
 **All-Time Low:** $67.81
-+66248.6%
++67011.0%
 
 ---
 
@@ -159,53 +159,67 @@ What is going on with Bitcoin today?
 
 **[Bitcoin’s Wall Street Honeymoon Ends With $7 Billion ETF Exodus](https://www.bloomberg.com/news/articles/2026-12-21/bitcoin-s-wall-street-honeymoon-ends-with-7-billion-etf-exodus)**
 
-Bloomberg.com • 11h ago
+Bloomberg.com • 18h ago
 
 ---
 
-**[Bitcoin is again struggling to join the Wall Street recovery. Here's why](https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why)**
+**[Breaking bitcoin: Why the original cryptocurrency lost half its value in a year](https://www.cnn.com/2026/12/15/investing/bitcoin-price-falling-explained)**
 
-CoinDesk • 16h ago
+Bitcoin is having one of its notorious tantrums: The cryptocurrency has lost half its value this year, and it has shed more than $350 billion in total market value in the past month alone.
 
----
-
-**[Current price of Bitcoin for December 21, 2026](https://fortune.com/article/price-of-bitcoin-12-21-2026/)**
-
-Bitcoin runs on a P2P network instead of being controlled by the government, a bank, etc. It lets you send value directly to someone else without a middleman.
-
-Fortune • 8h ago
+CNN • 6d ago
 
 ---
 
-**[Bitcoin is heading for something it has never done before](https://finance.yahoo.com/video/bitcoin-is-heading-for-something-it-has-never-done-before-165509678.html)**
+**[How Rice Outran Bitcoin, Gold, and Wall Street in 2026](https://finance.yahoo.com/markets/commodities/articles/rice-outran-bitcoin-gold-wall-064514571.html)**
 
-Scott Melker discusses bitcoin's (BTC-USD) march toward the first back-to-back annual losses in its history, and why Strategy (MSTR) is still buying the dip, adding another 1,500 bitcoin to bring its holdings to 855,000.
+Rice futures have nearly doubled in 2026 while Bitcoin lost almost half its value. India's export policy could shape what follows.
 
-"The Daily Wolf with Scott Melker" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.
-
-Yahoo Finance • 9h ago
+Yahoo Finance • 1h ago
 
 ---
 
-**[Billionaires and Long-Time Bitcoin Investors Are Selling. Should You?](https://www.fool.com/investing/2026/12/20/billionaires-and-long-time-bitcoin-investors-are-selling-should-you/)**
+**[Shares of Korean's biggest bitcoin treasury jump 30% after firm plans to sell every BTC](https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc)**
 
-Even if high-profile investors are selling, the fundamental thesis for Bitcoin hasn't changed.
-
-The Motley Fool • 1d ago
+CoinDesk • 47m ago
 
 ---
 
-**[BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin](https://bitcoinmagazine.com/news/bitgo-btgo-publishes-post-quantum-roadmap)**
+**[Bitcoin’s Quantum Threat Isn’t Scaring Wall Street, Says Bitwise CIO — Why Is Grayscale Warning Holders?](https://finance.yahoo.com/markets/crypto/articles/bitcoin-quantum-threat-isn-t-061228092.html)**
 
-BitGo said it plans automated migration in the first quarter of 2027 to help clients move bitcoin away from addresses with exposed public keys, and aims for 100% coverage.
+Bitcoin developers are working on plans to publish detailed plans for stronger signatures by the end of January, but self-custody holders can already reduce their risk.
 
-Bitcoin Magazine • 8h ago
+Yahoo Finance • 2h ago
 
 ---
 
-**[Strategy Buys More Bitcoin as Saylor Downplays Quantum Threat](https://www.bloomberg.com/news/articles/2026-12-21/strategy-buys-more-bitcoin-as-saylor-downplays-quantum-threat)**
+**[Bitcoin Power Law Model Signals up to $450,000 by Late 2028, Analyst Says](https://www.benzinga.com/crypto/cryptocurrency/26/12/64354933/bitcoin-power-law-model-signals-up-to-450000-by-late-2028-analyst-says)**
 
-Bloomberg.com • 4h ago
+Benzinga • 13h ago
+
+---
+
+**[Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase](https://bitcoinmagazine.com/news/strategy-mstr-buys-1500-bitcoin-at-45551)**
+
+Strategy (MSTR) bought 1,500 bitcoin for $68.3 million between Dec. 14 and Dec. 20 at an average of $45,551 per coin, the company said in a Form
+
+Bitcoin Magazine • 18h ago
+
+---
+
+**[YouTuber-turned-boxer Jake Paul sells bitcoin at $82K amid crypto crash fears (BTC-USD)](https://seekingalpha.com/news/4684893-youtuber-turned-boxer-jake-paul-sells-bitcoin-at-82k-amid-crypto-crash-fears)**
+
+Jake Paul says he sold all his Bitcoin at roughly $82,000 amid hacking fears; Bitcoin later fell below $42,000 in December.
+
+Seeking Alpha • 1d ago
+
+---
+
+**[Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades](https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273)**
+
+Amid competing Hashstone and Waystone drafts, Michael Saylor warned rushed security overhauls carry greater peril than quantum computers.
+
+The Block • 19h ago
 
 ---
 
@@ -213,19 +227,7 @@ Bloomberg.com • 4h ago
 
 Bitcoin is down 48.6% in 2026. Here are bear, base, and bull 2030 scenarios from supply and market value, and what could disrupt each.
 
-24/7 Wall St. • 4h ago
-
----
-
-**[Bitcoin ETF short interest hits record high as bearish bets rise](https://seekingalpha.com/news/4685084-bitcoin-etf-short-interest-hits-record-high-as-bearish-bets-rise)**
-
-Seeking Alpha • 12h ago
-
----
-
-**[Bitcoin slides below $45k as ETF outflows, security fears weigh](https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449)**
-
-Investing.com • 21h ago
+24/7 Wall St. • 10h ago
 
 ---
 
@@ -237,7 +239,7 @@ Investing.com • 21h ago
 
 A ~$20 bitcoin signer, built from off-the-shelf parts. It reads your backup with its camera, signs through QR codes, and forgets everything when you unplug it.
 
-⬆️ 7 • 💬 1 • 5d ago • [Goldfish](https://goldfish.getalby.com/)
+⬆️ 7 • 💬 1 • 6d ago • [Goldfish](https://goldfish.getalby.com/)
 
 ---
 
@@ -259,7 +261,7 @@ Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cr
 
 Open-source research lab for XOR secret sharing, verifiable Bitcoin key backups and BIP-39 entropy splitting. Self-contained, offline-first and reproducible. - hatgit/HatXOR
 
-⬆️ 2 • 💬 0 • 20h ago • [GitHub](https://github.com/hatgit/hatxor)
+⬆️ 2 • 💬 0 • 1d ago • [GitHub](https://github.com/hatgit/hatxor)
 
 ---
 
@@ -267,7 +269,7 @@ Open-source research lab for XOR secret sharing, verifiable Bitcoin key backups 
 
 Executable AnTT formal models of Bitcoin BIP-363 SHRINCS multi-key state binding and macOS Apple Silicon build script - quantumkets385/btc-pq-antt
 
-⬆️ 2 • 💬 0 • 2d ago • [GitHub](https://github.com/quantumkets385/btc-pq-antt)
+⬆️ 2 • 💬 0 • 3d ago • [GitHub](https://github.com/quantumkets385/btc-pq-antt)
 
 ---
 
@@ -299,11 +301,9 @@ The Dutch Senate passed a new Box 3 wealth tax system that taxes bitcoin held in
 
 ---
 
-**[Regulation – Nigeria Opens Virtual Asset Office to Coordinate Crypto Regulation](https://news.ycombinator.com/item?id=50901823)**
+**[Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)**
 
-JOIN US ON TELEGRAM The Central Bank of Nigeria has inaugurated the Nigeria Virtual Asset Office (VAO) establishing a shared operational base for financial regulators and security agencies to coordinate oversight of the country’s virtual asset industry.   Central Bank of Nigeria (CBN) Governor, Olayemi Cardoso, inaugurated the facility in Abuja on December 11 2026, alongside Securities and Exchange Commission (SEC) Director-General, Emomotimi Agama, and representatives of other participating institutions.   Declaring the facility open, Mr. Cardoso reaffirmed the importance […]
-
-⬆️ 1 • 💬 0 • 6d ago • [BitKE](https://bitcoinke.io/2026/12/nigeria-inaugurates-virtual-asset-office/)
+⬆️ 1886 • 💬 560 • 2d ago
 
 ---
 
@@ -317,7 +317,7 @@ Bitcoin is on track for its worst year since 2022, with one strategist warning o
 
 📺 Natalie Brunell
 
-👁️ 41K • 👍 813 • 💬 144 • ⏱️ 8:46 • 10h ago
+👁️ 53K • 👍 935 • 💬 172 • ⏱️ 8:46 • 16h ago
 
 ---
 
@@ -327,7 +327,17 @@ Into The Cryptoverse Premium HOLIDAY SALE (USE CODE HOLIDAY)— Quantitative mar
 
 📺 Benjamin Cowen
 
-👁️ 63K • 👍 3K • 💬 110 • ⏱️ 14:54 • 5h ago
+👁️ 110K • 👍 5K • 💬 207 • ⏱️ 14:54 • 12h ago
+
+---
+
+**[Bitcoin Just Hit the Same Cycle Window as 4 Past Market Bottoms](https://www.youtube.com/watch?v=cttChI0PhYI)**
+
+AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/ Play FPS Frontline ...
+
+📺 CryptosRus Extra
+
+👁️ 2K • 👍 49 • 💬 49 • ⏱️ 8:06 • 8h ago
 
 ---
 
@@ -337,7 +347,7 @@ Bitcoin is on track for the first back-to-back annual loss in its history. 2025 
 
 📺 Yahoo Finance
 
-👁️ 28K • 👍 448 • 💬 94 • ⏱️ 14:52 • 7h ago
+👁️ 34K • 👍 516 • 💬 116 • ⏱️ 14:52 • 14h ago
 
 ---
 
@@ -347,47 +357,17 @@ AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/
 
 📺 CryptosRUs
 
-👁️ 20K • 👍 651 • 💬 62 • ⏱️ 48:25 • 10h ago
+👁️ 22K • 👍 696 • 💬 92 • ⏱️ 48:25 • 17h ago
 
 ---
 
-**[NEW DATA CONFIRMS The Bitcoin CRASH Can’t STOP The Supply SHOCK?! | EP 1659](https://www.youtube.com/watch?v=7Bw19DEjmUw)**
+**[The Bitcoin Bottom is Likely in at 40k - A BTC Santa Claus Rally Probably Happens Over the Holidays](https://www.youtube.com/watch?v=cUMFfQo0a64)**
 
-Bitcoin price looks a bit choppy but bilionaires are back to buying, cyberattack warnings increase, and leverage starts piling up for ...
+Thank you for taking the time to watch. If you want to support these videos, you can do so by following this link. Tips and Donations ...
 
-📺 Simply Bitcoin
+📺 Doctor of Pump & Dump
 
-👁️ 12K • 👍 326 • 💬 32 • ⏱️ 56:56 • 6h ago
-
----
-
-**[BITCOIN, NVDA &amp; ANTORPHIC — MY TRADES FOR TODAY](https://www.youtube.com/watch?v=UugtaY7ZwpM)**
-
-I break down my three active trades heading into Christmas week: my Bitcoin long and market structure update, why I closed my ...
-
-📺 100XClub
-
-👁️ 8K • 👍 484 • 💬 32 • ⏱️ 12:33 • 15h ago
-
----
-
-**[Why Michael Saylor Keeps Buying Bitcoin While Everyone Panics](https://www.youtube.com/watch?v=s0D3jMxi5mw)**
-
-Sophi breaks down why Bitcoin whales have reportedly accumulated nearly 200000 BTC in 45 days while retail investors are ...
-
-📺 Simply Bitcoin
-
-👁️ 3K • 👍 143 • 💬 24 • ⏱️ 1:05 • 9h ago
-
----
-
-**[THE NEXT RECESSION PLAYBOOK: STOCKS TO BUY, STOCKS TO AVOID &amp; BITCOIN TO $40K?!? 📉](https://www.youtube.com/watch?v=Yufwf8yfkMs)**
-
-Get Rich From Relationships Book Tour: https://sites.prh.com/get-rich-from-relationships In this episode of Market Mondays, we ...
-
-📺 Earn Your Leisure
-
-👁️ 4K • 👍 695 • 3h ago
+👁️ 12K • 👍 644 • ⏱️ 33:30 • 13h ago
 
 ---
 
@@ -397,17 +377,37 @@ Subscribe for Bitcoin and crypto market updates, exclusive trade alerts, and top
 
 📺 Crypto Crew University
 
-👁️ 12K • 👍 540 • 💬 19 • ⏱️ 2:54 • 8h ago
+👁️ 17K • 👍 634 • 💬 20 • ⏱️ 2:54 • 15h ago
 
 ---
 
-**[Bitcoin And Altcoin Short Squeeze Loading (Get Ready)](https://www.youtube.com/watch?v=fw9_iB4SX8U)**
+**[Bitcoin confirma un cruce de la muerte… ¿viene otra gran caída?](https://www.youtube.com/watch?v=IFFB9CZe75o)**
 
-Is a short squeeze loading for Bitcoin and altcoins? In this video I break down why bearish positioning could be setting up a ...
+Bitcoin confirma un nuevo cruce de la muerte. Analizo la última hora, qué ha pasado otras veces después de este patrón y qué ...
 
-📺 Crypto Banter
+📺 Alex Ruiz
 
-👁️ 17K • 👍 560 • 💬 34 • ⏱️ 14:55 • 1d ago
+👁️ 5K • 👍 324 • 💬 14 • ⏱️ 22:51 • 3h ago
+
+---
+
+**[BITCOIN, NVDA &amp; ANTORPHIC — MY TRADES FOR TODAY](https://www.youtube.com/watch?v=UugtaY7ZwpM)**
+
+I break down my three active trades heading into Christmas week: my Bitcoin long and market structure update, why I closed my ...
+
+📺 100XClub
+
+👁️ 8K • 👍 494 • 💬 32 • ⏱️ 12:33 • 21h ago
+
+---
+
+**[BITCOIN: THE $10K CRASH WARNING !!!](https://www.youtube.com/watch?v=2PwozXXzPzo)**
+
+BYBIT: http://themoon.co/Bybit 10% DISCOUNT & $30000 BONUS WEEX: https://themoon.co/wwfc2026 5000000 USDT ...
+
+📺 The Moon Show
+
+👁️ 26K • 👍 778 • 💬 170 • ⏱️ 11:01 • 1d ago
 
 ---
 

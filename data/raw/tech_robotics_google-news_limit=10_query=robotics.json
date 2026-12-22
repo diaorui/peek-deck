@@ -5,16 +5,6 @@
   "search_query": "robotics",
   "articles": [
     {
-      "headline": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
-      "source": "Google for Developers Blog",
-      "source_url": "https://developers.googleblog.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaEZsZ0xOaFJGX280Uk5NWnJqOHc3b3NQNTJsbzZfRC13aGJza29MS293OW5zdm9Xd2lYZnJadWFaQmQ2MUV3TWxRdXkxV2hnSXVYZmdNb0I3RmxlN0pQRlBwSlJOVGQxUktQRXktWG1kS3V1NkJJVW5tbUYyUWRIWFpTWjdFVnFYSHEtd3ZteHhYMGRiTktqNkVJNHRWaHE1T3dId2NCeDkza3BLREdkeA?oc=5",
-      "pub_date": 1797613393.0,
-      "article_url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
-      "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner_robotics_helium.2e16d0ba.fill-1200x600.png",
-      "description": "Go agentic across robotics domains in Google Antigravity with plugins for interactive control, calibration, SysID, simulation, hardware design, and HRI gesture curations."
-    },
-    {
       "headline": "Robots are already on the battlefield \u2014 and techno warfare is just around the corner",
       "source": "New York Post",
       "source_url": "https://nypost.com",
@@ -35,6 +25,16 @@
       "description": "One robot can install 600 solar panels per day in tandem with a human coworker."
     },
     {
+      "headline": "What\u2019s Behind Agility Robotics\u2019 (AGLT) Eye-Popping 57% Rally in Just 3 Days?",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNGtsT2F5c0RkeHBxUjlYcjBfQ2Nya0ZvU3Zkb1pvMXNxcFB6anZjaFJNdURKMXBLeGJlSWhXcW5sS2lCQXFkc0xNZnlIa0RkMWM3d29ka1RlTlZCQkVjWVNpSnE2RkZlZThzWHNOUTVqSDE3aXU0dXBpQXY1YzFnanVLQkdGTzBQVnpMeWRVTXM5UnJXRW9vU2hwaFY2dw?oc=5",
+      "pub_date": 1797912540.0,
+      "article_url": "https://finance.yahoo.com/markets/stocks/articles/behind-agility-robotics-aglt-eye-040906251.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/fac1acb23b546e48e23433d264664fb96d9415288d49be35b1dd0653c2894469/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F92277e300edeb2777fe21a4e5ac2924c.jpg",
+      "description": "Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Delivering Huge Christmas Treats to Investors. Agility Robotics extended its winning streak to a third consecutive day on Monday, surging 19.87 percent to finish at $16.17 apiece after being added to Morgan Stanley\u2019s Top 100 Humanoid robots list. The stock was already up 57 percent [\u2026]"
+    },
+    {
       "headline": "Brain adapts to robotic \u2018Third Thumb\u2019 almost instantly, study finds",
       "source": "University of Cambridge",
       "source_url": "https://www.cam.ac.uk",
@@ -43,16 +43,6 @@
       "article_url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
       "image": "https://www.cam.ac.ukTHIRD_THUMB_2024_2 dp.jpg",
       "description": "The brain can incorporate sensory information from an extra robotic into its existing \u2018map\u2019 of the body almost immediately, researchers have shown, demonstrating its extraordinary adaptability."
-    },
-    {
-      "headline": "Agility Robotics Targets 2027 Digit 5 Deliveries With $300 Million in Committed Orders",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNG5iaWFnT0tnMkRVTWJYcDVQZW9jLUdpeUtyTE1JSmhjd1lnYno1d2RxVlRmOG1uUktncDRUc3NkSEJLUlhHbFFfZm1hZkNlWHZRMEVXaTlRVThILWhFNmY5RkphRTNab2QzVmZCRXl2cGhfSC14c0FwVm1McWVldVFHaTVYeDVMSWZUUm00c2JlbDZSdC1UMlpjMXNLY3Jt?oc=5",
-      "pub_date": 1797804723.0,
-      "article_url": "https://finance.yahoo.com/technology/ai/articles/agility-robotics-targets-2027-digit-221203852.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/04b3c38729f60bc9810c1ad7155c03b2b6dd62abbf7b8f88bd8f230e8461fe18/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmarketbeat_955%2Fb0f69b59ec30720c50f705540d1b63c2.png_up.jpg",
-      "description": "Agility Robotics (NASDAQ:AGLT) said it plans to begin early deliveries of its next-generation Digit 5 humanoid robot in the first half of 2027, as the newly public company works to convert customer interest into deployments and revenue. CEO Peggy Johnson said on a business update call that Agility"
     },
     {
       "headline": "Automakers, suppliers bring AI and robotics to CES but are under pressure to turn hype into profit",
@@ -75,7 +65,7 @@
       "description": null
     },
     {
-      "headline": "The Army is training a new kind of soldier for robot warfare. I visited the training ground.",
+      "headline": "The Army is training a new kind of soldier for robot warfare. The rules are still being written.",
       "source": "Business Insider",
       "source_url": "https://www.businessinsider.com",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZHVac3dMYVlLeEFDMG9IcmlnckZpcldwUWk2UHdhUHBFdGI4NENKWXNkRW5rMXd4M3lDaTVCSkFWeExkUlNXV2VodkM4STBmYVhjdF9uNGkweEU4TUlyNWNDNUNybXBfSFRXR295Xy1WdXYxM2VKNjRVXy1OTWk3Yi1sU2hQZ25qRTdB?oc=5",
@@ -95,16 +85,26 @@
       "description": null
     },
     {
-      "headline": "Exoskeletons and Sock Robots to Aid Japan\u2019s 100,000 Centenarians",
-      "source": "WSJ",
-      "source_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY1Q1dXcydW5wdjIwWll0dlB3MU94V0d0ZFpXNm5BZVZ3TWJwLWtINldsMWlqVWdpUnJUcm4xNFV2VWloMHBUZ3N0RG0wYmNvdExpZ2NodVNBbmFndEtaQnEzQnJFdm9ILVRKNE5WZWR0dy12ME11dW81TUpITGViWmc5aE5OdTdVMGFmV2FZVGxEemZnY0Zabml2aHFJdw?oc=5",
-      "pub_date": 1797612900.0,
-      "article_url": "https://www.wsj.com/tech/exoskeletons-and-sock-robots-to-aid-japans-100-000-centenarians-f34ca598",
-      "image": null,
-      "description": null
+      "headline": "The Sharkbots turn inventive imaginations into engineering prowess through robotics",
+      "source": "Big Island Now",
+      "source_url": "https://bigislandnow.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNUdRbTlkbFZBMDhha0NWZjR4WndsRmRtQlhEVUh2b25UejNEUE5rOHdRNnQzQWs2NllmVWxHSUtUN2hSMEFUTW54MmRiak1KMzJ5dXdvNXc4VmZlTndvYW9UNEdBaDN2TGY3RnZSWWRuRTBHNU10WDBwaVFEM3E5ZWozTUhPU19Pc3VQTTZLMWs4ZENwTENzb183dk9haTJpdGRqdF9hTmEwS0pHUTNUbG8yVzFQRVN5U2VYcg?oc=5",
+      "pub_date": 1797778800.0,
+      "article_url": "https://bigislandnow.com/2026/12/20/the-sharkbots-turn-inventive-imaginations-into-engineering-prowess-through-robotics/",
+      "image": "https://cdn.bigislandnow.com/file/bigislandnow/2026/12/261214-sharkbots-02-1024x683.jpg",
+      "description": "As the West Hawai'i Explorations Academy Sharkbots prepare for the 2027 FIRST Robotics Competition, they are fundraising for their STEM lab and  travel expenses to the regionals in Honolulu."
+    },
+    {
+      "headline": "Fundraising Underway To Send Howell Robotics Team To World Championship",
+      "source": "WHMI",
+      "source_url": "https://www.whmi.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTzhNeHZlWmRwaE5nZjJxdXRBbFNvODFtbThHSUFaUXZaekI3WXBIU1JDZDdrOHc2S2V3dEUtaTlLcVJscE41RkxsNlpJdFdxdVBaN0ozcGZ3Q0FxWVhCTGhRMF9mc2VGQzBBdWxRTWowX1pPMjl2eEtZQnZWTFctS2FoaFBUdw?oc=5",
+      "pub_date": 1797848655.0,
+      "article_url": "https://www.whmi.com/news/article/howell-robotics-team-kilt-world-championships",
+      "image": "https://whmi.com/dbphotos/displaywidth/427348d362baf4ef19a81a389bd463f0/600/a.jpg",
+      "description": "Howell Highlander Way Middle School's Team KILTS earned an advancement spot to the FIRST Championship in Houston, TX in April next year."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-22T01:58:51.464570+00:00"
+  "fetched_at": "2026-12-22T08:43:01.059993+00:00"
 }
