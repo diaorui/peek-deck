@@ -12,11 +12,11 @@
       "hf_url": "https://huggingface.co/papers/2607.23687",
       "arxiv_url": "https://arxiv.org/abs/2607.23687",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2607.23687.png",
-      "upvotes": 9,
+      "upvotes": 10,
       "num_comments": 1,
       "published_at": "2026-07-25T20:00:00.000Z",
       "github_repo": "https://github.com/google/GNM",
-      "github_stars": 6520,
+      "github_stars": 7690,
       "project_page": null
     },
     {
@@ -50,11 +50,11 @@
       "hf_url": "https://huggingface.co/papers/2612.02442",
       "arxiv_url": "https://arxiv.org/abs/2612.02442",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02442.png",
-      "upvotes": 117,
-      "num_comments": 9,
+      "upvotes": 118,
+      "num_comments": 10,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/microsoft/FreeHand",
-      "github_stars": 14043,
+      "github_stars": 14136,
       "project_page": "https://microsoft.github.io/FreeHand/"
     },
     {
@@ -88,11 +88,11 @@
       "hf_url": "https://huggingface.co/papers/2612.29558",
       "arxiv_url": "https://arxiv.org/abs/2612.29558",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29558.png",
-      "upvotes": 7,
+      "upvotes": 9,
       "num_comments": 2,
       "published_at": "2026-12-16T19:00:00.000Z",
       "github_repo": "https://github.com/facebookresearch/ActionMeshV2",
-      "github_stars": 105,
+      "github_stars": 204,
       "project_page": "https://actionmeshv2.rsabathier.com/"
     },
     {
@@ -149,7 +149,7 @@
       "num_comments": 6,
       "published_at": "2026-12-08T19:00:00.000Z",
       "github_repo": "https://github.com/QwenLM/Qwen-SVG",
-      "github_stars": 3810,
+      "github_stars": 3829,
       "project_page": "https://qwen.ai/blog?id=qwen-svg&show-html=home"
     },
     {
@@ -165,7 +165,7 @@
       "arxiv_url": "https://arxiv.org/abs/2508.02739",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2508.02739.png",
       "upvotes": 67,
-      "num_comments": 5,
+      "num_comments": 6,
       "published_at": "2025-08-02T09:15:59.000Z",
       "github_repo": "https://github.com/shiyu-coder/Kronos",
       "github_stars": 50477,
@@ -187,11 +187,11 @@
       "num_comments": 6,
       "published_at": "2024-12-28T07:54:06.000Z",
       "github_repo": "https://github.com/tauricresearch/tradingagents",
-      "github_stars": 126969,
+      "github_stars": 127030,
       "project_page": null
     }
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-22T08:42:48.835406+00:00"
+  "fetched_at": "2026-12-22T16:30:17.517804+00:00"
 }
