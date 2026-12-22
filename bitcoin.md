@@ -3,14 +3,14 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-22T16:30:57.647180+00:00'
+updated: '2026-12-22T21:39:21.549849+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
+- cryptocurrency
 - videos
 - social
-- cryptocurrency
 - news
 ---
 
@@ -18,9 +18,9 @@ data_types:
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 22, 2026 16:30 UTC):** Bitcoin price is $45,800.78. Price change: +1.0% (24h), +2.9% (7d), -26.0% (30d), -46.3% (90d), -48.1% (1y). Market cap is $911.57B (rank #1). All-time high is $126,080.00 (-64.1% from current price). Crypto Fear & Greed Index is 12 (Extreme Fear). Top headline: "Bitcoin’s Wall Street Honeymoon Ends With $7 Billion ETF Exodus" (Bloomberg.com).
+**Summary (as of Dec 22, 2026 21:39 UTC):** Bitcoin price is $47,858.34. Price change: +5.7% (24h), +8.3% (7d), -22.1% (30d), -43.5% (90d), -45.4% (1y). Market cap is $959.26B (rank #1). All-time high is $126,080.00 (-62.2% from current price). Crypto Fear & Greed Index is 12 (Extreme Fear). Top headline: "Shares of Korean's biggest bitcoin treasury jump 30% after firm plans to sell every BTC" (CoinDesk).
 
-**Last Updated:** December 22, 2026 at 16:30 UTC  
+**Last Updated:** December 22, 2026 at 21:39 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,33 +40,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $45,800.78
+### $47,858.34
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** +1.0%  
-**7d:** +2.9%  
-**30d:** -26.0%  
-**90d:** -46.3%  
-**1y:** -48.1%  
+**24h:** +5.7%  
+**7d:** +8.3%  
+**30d:** -22.1%  
+**90d:** -43.5%  
+**1y:** -45.4%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $911.57B
+**Market Cap:** $959.26B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--64.1%
+-62.2%
 
 **All-Time Low:** $67.81
-+66699.9%
++70194.9%
 
 ---
 
@@ -157,23 +157,39 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
+**[Shares of Korean's biggest bitcoin treasury jump 30% after firm plans to sell every BTC](https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc)**
+
+CoinDesk • 13h ago
+
+---
+
 **[Bitcoin’s Wall Street Honeymoon Ends With $7 Billion ETF Exodus](https://www.bloomberg.com/news/articles/2026-12-21/bitcoin-s-wall-street-honeymoon-ends-with-7-billion-etf-exodus)**
 
 Bloomberg.com • 1d ago
 
 ---
 
-**[Live updates: Bitcoin steady near $45,000 as tech sector stumbles](https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles)**
+**[Could a $9.9 billion bitcoin options expiry on Christmas fuel volatility?](https://finance.yahoo.com/video/could-9-9-billion-bitcoin-210000115.html)**
 
-CoinDesk • 46m ago
+Scott Melker discusses how a roughly $9.9 billion bitcoin (BTC-USD) options expiry on Christmas Day, when markets are generally closed, could mean a volatile, thin-liquidity holiday week.
+
+"The Daily Wolf with Scott Melker" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.
+
+Yahoo Finance • 39m ago
 
 ---
 
-**[Bitcoin Cryptography Firm Says New Witness Encryption Scheme Shrinks Ciphertexts 420x](https://tech.yahoo.com/science/articles/bitcoin-cryptography-firm-says-witness-150000290.html)**
+**[Bitcoin's rough ride this year](https://www.cnbc.com/video/2026/12/22/bitcoins-rough-ride-this-year.html)**
 
-The firm's paper estimates ciphertexts of about 0.80 TB, down from 338 TB under its February design, though a version aimed at post-quantum security comes in at around 390 TB.
+CNBC's Tanaya Macheel joins 'Closing Bell' to discuss Bitcoin's rough year and what may lie ahead.
 
-Yahoo Tech • 1h ago
+CNBC • 34m ago
+
+---
+
+**[Bitcoin rises 6% to $47,580](https://www.reuters.com/technology/bitcoin-rises-6-47580-2026-12-22/)**
+
+Reuters • 9m ago
 
 ---
 
@@ -181,51 +197,35 @@ Yahoo Tech • 1h ago
 
 Facing the worst existential crisis in its history, bitcoin’s warring factions are having to learn how to work together.
 
-New York Magazine • 5h ago
+New York Magazine • 10h ago
 
 ---
 
-**[KBW downgrades Coinbase, sees bitcoin under continued pressure from cybersecurity fear](https://www.cnbc.com/2026/12/22/kbw-downgrades-coinbase.html)**
+**[Anthropic Posts Quantum Notes on Bitcoin and Zcash](https://thedefiant.io/news/security/anthropic-posts-quantum-notes-on-bitcoin-and-zcash)**
 
-Coinbase Global is likely to keep struggling as uncertainties around AI-linked cyberattacks and the risks they pose to bitcoin remain top of mind, per KBW.
-
-CNBC • 2h ago
+The Defiant • 20h ago
 
 ---
 
-**[Bitcoin’s Historic Slump Could Get Much Worse in 2027](https://www.barrons.com/articles/bitcoin-crypto-price-coinbase-stock-bullish-4eb13916)**
+**[South Korea's Bitmax to Sell All 551.5 BTC at a 50% Loss](https://bitbo.io/news/bitmax-sell-all-bitcoin/)**
 
-Barron's • 1h ago
+Bitmax, South Korea's largest publicly traded bitcoin holder, plans to sell its entire 551.5 BTC stack for USDT by December 31, locking in a loss of roughly 50.3%.
 
----
-
-**[Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase](https://bitcoinmagazine.com/news/strategy-mstr-buys-1500-bitcoin-at-45551)**
-
-Strategy (MSTR) bought 1,500 bitcoin for $68.3 million between Dec. 14 and Dec. 20 at an average of $45,551 per coin, the company said in a Form
-
-Bitcoin Magazine • 1d ago
+Bitbo • 9h ago
 
 ---
 
-**[Bitcoin: Don't Expect A Bullish Cycle In 2027 (BTC-USD)](https://seekingalpha.com/article/4979684-bitcoin-dont-expect-a-bullish-cycle-in-2027)**
+**[Bitcoin Bears See More Pain Even After a 65% Plunge From Peak](https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-bears-see-more-pain-even-after-a-65-plunge-from-peak)**
 
-The bear case on Bitcoin: hawkish policy, nearly $6.7 billion in November ETF outflows, and another 23% decline so far in December cloud 2027.
-
-Seeking Alpha • 1h ago
+Bloomberg.com • 6h ago
 
 ---
 
-**[Bitcoin Faces Holiday Liquidity Squeeze As Network Fees Sink To 2020 Lows, ETF Outflows Top $900M](https://www.tradingview.com/news/stocktwits:327ec0ba2094b:0-bitcoin-faces-holiday-liquidity-squeeze-as-network-fees-sink-to-2020-lows-etf-outflows-top-900m/)**
+**['Leverage Has Not Left the Market' as Bitcoin Holds Near $45K](https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k)**
 
-Bitcoin (BTC) users were paying less to move their coins than at any time since April 2020, despite the fact that U.S. borrowing costs, after inflation, were nearing their highest level since the 2008 financial crisis.The decrease was not due to a lack of network usage. Daily active addresses staye…
+Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.
 
-TradingView • 5h ago
-
----
-
-**[Current price of Bitcoin for Dec. 22, 2026](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGWDhKTXZnRkI2OGRUbE1UM1l6bzVrR0dOZW5WTDU5dDVWS2U4ck45RFJCZDFSU1l3OTNGb0RfZnNEd0xocEd1a2o4ZkIwekpqN1hOMDNxcGwyOXhVWjR2V2xXYm9INms?oc=5)**
-
-Fortune • 3h ago
+Decrypt • 6h ago
 
 ---
 
@@ -238,12 +238,6 @@ Fortune • 3h ago
 A ~$20 bitcoin signer, built from off-the-shelf parts. It reads your backup with its camera, signs through QR codes, and forgets everything when you unplug it.
 
 ⬆️ 7 • 💬 1 • 6d ago • [Goldfish](https://goldfish.getalby.com/)
-
----
-
-**[Caribbean leader alleges 'hysteria' over Bitcoin investor's libertarian enclave](https://news.ycombinator.com/item?id=50909706)**
-
-⬆️ 3 • 💬 0 • 6d ago • [ft.com](https://www.ft.com/content/d5b1dfb6-aea2-4bda-b8f3-ec628a3b488a)
 
 ---
 
@@ -277,23 +271,15 @@ Executable AnTT formal models of Bitcoin BIP-363 SHRINCS multi-key state binding
 
 ---
 
-**[Show HN: EOTW – Tracking quantum computing risks to Bitcoin signatures](https://news.ycombinator.com/item?id=50908257)**
-
-Acompanhe os indicadores do Bitcoin, da criptografia e da computação quântica. Confira as fontes e o histórico dos alertas.
-
-⬆️ 2 • 💬 0 • 6d ago • [proof-and-cipher.plainchili3.chatgpt.site](https://proof-and-cipher.plainchili3.chatgpt.site/alarms)
-
----
-
 **[I built a Bitcoin checkout for my printable study planner](https://news.ycombinator.com/item?id=50922965)**
 
-⬆️ 1 • 💬 0 • 5d ago • [82efae99288e5c.app.lhr.life](https://82efae99288e5c.app.lhr.life)
+⬆️ 1 • 💬 0 • 6d ago • [82efae99288e5c.app.lhr.life](https://82efae99288e5c.app.lhr.life)
 
 ---
 
 **[Show HN: 16 years of Hacker News predictions (2010–2027) on a 3D timeline](https://news.ycombinator.com/item?id=51007466)**
 
-⬆️ 4 • 💬 1 • 1h ago • [momentlanes.app](https://momentlanes.app/?example=hn-predictions-history)
+⬆️ 4 • 💬 1 • 6h ago • [momentlanes.app](https://momentlanes.app/?example=hn-predictions-history)
 
 ---
 
@@ -305,37 +291,61 @@ The Dutch Senate passed a new Box 3 wealth tax system that taxes bitcoin held in
 
 ---
 
+**[Not biting that Apple: why we stopped paying for App Store ads](https://news.ycombinator.com/item?id=50935074)**
+
+Behind the scenes of myNoise. Personal notes from the Stéphane, the creator of myNoise.
+
+⬆️ 4 • 💬 2 • 5d ago • [myNoise](https://mynoise.net/blog.php)
+
+---
+
+**[Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)**
+
+⬆️ 1889 • 💬 560 • 3d ago
+
+---
+
 ---
 
 ## YouTube Videos: "bitcoin"
 
-**[Bitcoin’s $10K Bear Case, Surging Dollar &amp; Saylor’s Warning | News Block](https://www.youtube.com/watch?v=QfMZFkojNSI)**
+**[Samson Mow Explains Why $10M Bitcoin is Coming Faster Than You Think](https://www.youtube.com/watch?v=fAMBn4x4Mww)**
 
-Bitcoin is on track for its worst year since 2022, with one strategist warning of a potential drop to $10000 next year. Meanwhile ...
+Samson Mow explains why he believes Bitcoin could eventually reach $1 million, $10 million, or even $100 million per coin as fiat ...
 
-📺 Natalie Brunell
+📺 Simply Bitcoin
 
-👁️ 61K • 👍 1K • 💬 196 • ⏱️ 8:46 • 1d ago
-
----
-
-**[Bitcoin Just Hit the Same Cycle Window as 4 Past Market Bottoms](https://www.youtube.com/watch?v=cttChI0PhYI)**
-
-AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/ Play FPS Frontline ...
-
-📺 CryptosRus Extra
-
-👁️ 3K • 👍 65 • 💬 62 • ⏱️ 8:06 • 16h ago
+👁️ 9K • 👍 355 • 💬 79 • ⏱️ 7:00 • 5h ago
 
 ---
 
-**[Bitcoin is about to do something it has never done](https://www.youtube.com/watch?v=TaFt2wWcTpA)**
+**[Generational Short Squeeze🚀Is The Bitcoin Bottom In?](https://www.youtube.com/watch?v=QSZi_RtW7SU)**
 
-Bitcoin is on track for the first back-to-back annual loss in its history. 2025 closed down about 6%, and 2026 is running close to ...
+Crypto sentiment is stuck in extreme fear, and Bitcoin is trading back near its January 2024 levels. We look at the short squeeze ...
+
+📺 Paul Barron Network
+
+👁️ 18K • 👍 653 • 💬 81 • ⏱️ 18:17 • 3h ago
+
+---
+
+**[Nobody is stepping in to buy Bitcoin](https://www.youtube.com/watch?v=z-nrweCTOn0)**
+
+A $9.9 billion Bitcoin options expiry lands on December 25, when markets are mostly closed and liquidity is at its thinnest of the ...
 
 📺 Yahoo Finance
 
-👁️ 37K • 👍 552 • 💬 120 • ⏱️ 14:52 • 22h ago
+👁️ 5K • 👍 240 • 💬 23 • ⏱️ 14:51 • 3h ago
+
+---
+
+**[Bitcoin Whales Are Buying Like NEVER Before...](https://www.youtube.com/watch?v=YW3KSvLnvN0)**
+
+AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/ Clashpad.Fun - *Launch a Token. Reward the ...
+
+📺 CryptosRUs
+
+👁️ 17K • 👍 618 • 💬 93 • ⏱️ 54:55 • 6h ago
 
 ---
 
@@ -345,7 +355,37 @@ Bitcoin price looks a bit choppy but bilionaires are back to buying, cyberattack
 
 📺 Simply Bitcoin
 
-👁️ 17K • 👍 391 • 💬 50 • ⏱️ 56:56 • 21h ago
+👁️ 18K • 👍 393 • 💬 57 • ⏱️ 56:56 • 1d ago
+
+---
+
+**[Bitcoin is about to do something it has never done](https://www.youtube.com/watch?v=TaFt2wWcTpA)**
+
+Bitcoin is on track for the first back-to-back annual loss in its history. 2025 closed down about 6%, and 2026 is running close to ...
+
+📺 Yahoo Finance
+
+👁️ 39K • 👍 569 • 💬 105 • ⏱️ 14:52 • 1d ago
+
+---
+
+**[Bitcoin’s $10K Bear Case, Surging Dollar &amp; Saylor’s Warning | News Block](https://www.youtube.com/watch?v=QfMZFkojNSI)**
+
+Bitcoin is on track for its worst year since 2022, with one strategist warning of a potential drop to $10000 next year. Meanwhile ...
+
+📺 Natalie Brunell
+
+👁️ 67K • 👍 1K • 💬 190 • ⏱️ 8:46 • 1d ago
+
+---
+
+**[Bitcoin Just Hit the Same Cycle Window as 4 Past Market Bottoms](https://www.youtube.com/watch?v=cttChI0PhYI)**
+
+AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/ Play FPS Frontline ...
+
+📺 CryptosRus Extra
+
+👁️ 4K • 👍 69 • 💬 50 • ⏱️ 8:06 • 21h ago
 
 ---
 
@@ -355,57 +395,17 @@ Into The Cryptoverse Premium HOLIDAY SALE (USE CODE HOLIDAY)— Quantitative mar
 
 📺 Benjamin Cowen
 
-👁️ 154K • 👍 6K • 💬 169 • ⏱️ 14:54 • 19h ago
+👁️ 176K • 👍 6K • 💬 173 • ⏱️ 14:54 • 1d ago
 
 ---
 
-**[BITCOIN HISTORICALLY ALWAYS BOTTOMS HERE...](https://www.youtube.com/watch?v=epTP5yljd3E)**
+**[THIS IS THE MOST IMPORTANT BITCOIN VIDEO GOING INTO 2027](https://www.youtube.com/watch?v=jj1ED4q4j80)**
 
-WEEX: https://www.weex.com/events/promo/cryptorover-2?vipCode=00dt&qrType=activity VIP 4 + up to 45 USDT trial fund ...
+GET IN ON THE HOLIDAY TRADING EVENTS!
 
-📺 Crypto Rover
+📺 My Financial Friend
 
-👁️ 11K • 👍 553 • 💬 37 • ⏱️ 7:40 • 12h ago
-
----
-
-**[Bitcoin&#39;s Cycle Says This is the Time to Buy](https://www.youtube.com/watch?v=kjzUren7CLw)**
-
-AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/ Clashpad.Fun - *Launch a Token. Reward the ...
-
-📺 CryptosRUs
-
-👁️ 24K • 👍 717 • 💬 128 • ⏱️ 48:25 • 1d ago
-
----
-
-**[Crypto Is TERRIFIED Satoshi Will Move $50 BILLION In Bitcoin...I Think It&#39;s BULLISH (Here&#39;s Why)](https://www.youtube.com/watch?v=oO3l0-7r92c)**
-
-CCV Risk Models & Intelligence System — Start your free trial: https://app.cryptocapitalventure.ai/ Adam Back, the cryptographer ...
-
-📺 Crypto Capital Venture
-
-👁️ 9K • 👍 290 • 💬 83 • ⏱️ 7:48 • 20h ago
-
----
-
-**[Former Bitcoin Core Dev Responds to Google’s Cryptography Warning](https://www.youtube.com/watch?v=A1vGIHFyCcQ)**
-
-Former Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Google's move to stop trusting 256-bit ...
-
-📺 Bitcoin Magazine
-
-👁️ 9K • 👍 79 • 💬 17 • ⏱️ 18:39 • 16h ago
-
----
-
-**[BITCOIN: THE $10K CRASH WARNING !!!](https://www.youtube.com/watch?v=2PwozXXzPzo)**
-
-BYBIT: http://themoon.co/Bybit 10% DISCOUNT & $30000 BONUS WEEX: https://themoon.co/wwfc2026 5000000 USDT ...
-
-📺 The Moon Show
-
-👁️ 28K • 👍 803 • 💬 171 • ⏱️ 11:01 • 1d ago
+👁️ 4K • 👍 245 • 💬 14 • ⏱️ 10:59 • 3h ago
 
 ---
 

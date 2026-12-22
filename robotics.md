@@ -3,7 +3,7 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-22T16:30:57.655148+00:00'
+updated: '2026-12-22T21:39:21.558402+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
@@ -17,9 +17,9 @@ data_types:
 
 Robotics research and industry news
 
-**Summary (as of Dec 22, 2026 16:30 UTC):** Top headline: "Robots are already on the battlefield — and techno warfare is just around the corner" (New York Post).
+**Summary (as of Dec 22, 2026 21:39 UTC):** Top headline: "Meet Ardan, a ‘kooky-looking’ new AI-powered autonomous worker by Heirloom and Verne Robotics" (Wallpaper*).
 
-**Last Updated:** December 22, 2026 at 16:30 UTC  
+**Last Updated:** December 22, 2026 at 21:39 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -112,6 +112,14 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
+**[Meet Ardan, a ‘kooky-looking’ new AI-powered autonomous worker by Heirloom and Verne Robotics](https://www.wallpaper.com/tech/ardan-ai-powered-autonomous-worker-heir-loom-verne-robotics)**
+
+Your friendly plastic pal who’s fun to be with? Ardan is the non-threatening android designed to brighten up the workplace as it alleviates your workload
+
+Wallpaper* • 9h ago
+
+---
+
 **[Robots are already on the battlefield — and techno warfare is just around the corner](https://nypost.com/2026/12/20/tech/robots-are-already-on-battlefields-and-techno-warfare-is-just-around-the-corner/)**
 
 “Battlefields in Ukraine are saturated with drones, and ground robots are playing larger and larger roles,” said one expert.
@@ -120,11 +128,33 @@ New York Post • 2d ago
 
 ---
 
+**[People's Brains Can Easily Adapt to Robotic Thumb, Study Finds](https://gizmodo.com/people-wore-a-robotic-extra-thumb-for-a-week-heres-what-it-did-to-their-brains-2000855348)**
+
+Gizmodo • 28m ago
+
+---
+
+**[Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale](https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale)**
+
+Today we're introducing The Loop, the largest research facility of its kind dedicated to studying real-world reinforcement learning at fleet scale.
+
+Figure • 21h ago
+
+---
+
 **[Robots build solar farms as US solar power growth faces labor shortage](https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/)**
 
 One robot can install 600 solar panels per day in tandem with a human coworker.
 
-Ars Technica • 20h ago
+Ars Technica • 1d ago
+
+---
+
+**[From robotics to rail, these were Israel's 10 biggest Seed rounds of 2026](https://www.calcalistech.com/ctechnews/article/ryfiipvbqg)**
+
+Ten companies raised between $27 million and $71 million in disclosed Seed financing during 2026, as investors backed ambitious teams working across AI, defense, enterprise software and climate technology.
+
+CTech • 11h ago
 
 ---
 
@@ -132,7 +162,7 @@ Ars Technica • 20h ago
 
 X-Humanoid said its Tianyi robots were helping to insert chips, use screwdrivers, and install small batteries in their Tiangong series.
 
-Business Insider • 9h ago
+Business Insider • 14h ago
 
 ---
 
@@ -140,7 +170,7 @@ Business Insider • 9h ago
 
 Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Delivering Huge Christmas Treats to Investors. Agility Robotics extended its winning streak to a third consecutive day on Monday, surging 19.87 percent to finish at $16.17 apiece after being added to Morgan Stanley’s Top 100 Humanoid robots list. The stock was already up 57 percent […]
 
-Yahoo Finance • 12h ago
+Yahoo Finance • 17h ago
 
 ---
 
@@ -152,39 +182,9 @@ Automotive News • 2d ago
 
 ---
 
-**[Agility Robotics Stock Hits New High as Morgan Stanley Puts Humanoids in Focus: What's Going On?](https://www.benzinga.com/trading-ideas/movers/26/12/64351846/agility-robotics-stock-hits-new-high-as-morgan-stanley-puts-humanoids-in-focus-whats-going-on)**
+**[Elon Musk Predicts Al And Robotics Companies 'Will Be Bigger Than the U.S. Economy' And Says Tesla Shares](https://www.benzinga.com/news/26/12/64382466/elon-musk-predicts-al-and-robotics-companies-will-be-bigger-than-the-u-s-economy-and-says-tesla-shares-will-be-worth-a-lot)**
 
-Benzinga • 22h ago
-
----
-
-**[Research on ultrafast kinodynamic planning offers exciting opportunities for robotics](https://techxplore.com/news/2026-12-ultrafast-kinodynamic-opportunities-robotics.html)**
-
-Tech Xplore • 3h ago
-
----
-
-**[Meet Ardan, a ‘kooky-looking’ new AI-powered autonomous worker by Heirloom and Verne Robotics](https://www.wallpaper.com/tech/ardan-ai-powered-autonomous-worker-heir-loom-verne-robotics)**
-
-Your friendly plastic pal who’s fun to be with? Ardan is the non-threatening android designed to brighten up the workplace as it alleviates your workload
-
-Wallpaper* • 4h ago
-
----
-
-**[AI Robot Maker Ultra Robotics Expands to 31K SF at Brooklyn’s Industry City](https://commercialobserver.com/2026/12/ultra-robotics-lease-brooklyn-industry-city/)**
-
-The larger space will serve as a headquarters for Ultra, which relocated to Industry City in 2024 after being founded in California.
-
-Commercial Observer • 1h ago
-
----
-
-**[From robotics to rail, these were Israel's 10 biggest Seed rounds of 2026](https://www.calcalistech.com/ctechnews/article/ryfiipvbqg)**
-
-Ten companies raised between $27 million and $71 million in disclosed Seed financing during 2026, as investors backed ambitious teams working across AI, defense, enterprise software and climate technology.
-
-CTech • 6h ago
+Benzinga • 4h ago
 
 ---
 
@@ -192,21 +192,13 @@ CTech • 6h ago
 
 ## YouTube Videos: "robotics"
 
-**[The Robot Dinosaur Escaped the Box 🦖 #robot #robotics #dinosaur #toys #ruko #unboxing #shorts](https://www.youtube.com/watch?v=6FlyLnqw7iE)**
+**[iShowSpeed vs World&#39;s Most Athletic Robots..](https://www.youtube.com/watch?v=HvfY1vjP0EQ)**
 
-📺 Smarttoy Ruko
+tts donations here/ https://streamlabs.com/ishowspeed FOLLOW ME http://link.me/ishowspeed MERCH - https://speed.store/ ...
 
-👁️ 1.0M • 👍 5K • 💬 2 • ⏱️ 0:24 • 5d ago
+📺 IShowSpeed
 
----
-
-**[Nobody Saw Tesla&#39;s INSANE New ROBOT Coming — Now the ENTIRE Industry Is in Shock!](https://www.youtube.com/watch?v=orpPilbF15o)**
-
-On December 3rd, everyone waited for Tesla's new Optimus V3 robot. It never came. But nine days later, a report claimed that ...
-
-📺 Tesla Insider Economics
-
-👁️ 7K • 👍 73 • 💬 9 • ⏱️ 20:47 • 1d ago
+👁️ 2.0M • 👍 21K • 💬 1K • ⏱️ 8:11 • 2d ago
 
 ---
 
@@ -216,17 +208,15 @@ China's military is developing humanoid robots capable of performing battlefield
 
 📺 NewsNation
 
-👁️ 131K • 👍 740 • 💬 194 • ⏱️ 5:33 • 1d ago
+👁️ 143K • 👍 809 • 💬 220 • ⏱️ 5:33 • 2d ago
 
 ---
 
-**[iShowSpeed vs World&#39;s Most Athletic Robots..](https://www.youtube.com/watch?v=HvfY1vjP0EQ)**
+**[The Robot Dinosaur Escaped the Box 🦖 #robot #robotics #dinosaur #toys #ruko #unboxing #shorts](https://www.youtube.com/watch?v=6FlyLnqw7iE)**
 
-tts donations here/ https://streamlabs.com/ishowspeed FOLLOW ME http://link.me/ishowspeed MERCH - https://speed.store/ ...
+📺 Smarttoy Ruko
 
-📺 IShowSpeed
-
-👁️ 1.8M • 👍 20K • 💬 1K • ⏱️ 8:11 • 1d ago
+👁️ 1.1M • 👍 5K • 💬 2 • ⏱️ 0:24 • 5d ago
 
 ---
 
@@ -236,7 +226,7 @@ Tesla's Optimus Gen 3 humanoid robot is getting the biggest upgrade in its short
 
 📺 States 2050
 
-👁️ 106K • 👍 1K • 💬 64 • ⏱️ 25:44 • 2d ago
+👁️ 110K • 👍 1K • 💬 66 • ⏱️ 25:44 • 3d ago
 
 ---
 
@@ -246,7 +236,17 @@ AI just brought Robots into the future - they're suddenly good at real work. Eja
 
 📺 In the Loop AI
 
-👁️ 128K • 👍 1K • 💬 265 • ⏱️ 16:52 • 4d ago
+👁️ 130K • 👍 2K • 💬 268 • ⏱️ 16:52 • 4d ago
+
+---
+
+**[Nobody Saw Tesla&#39;s INSANE New ROBOT Coming — Now the ENTIRE Industry Is in Shock!](https://www.youtube.com/watch?v=orpPilbF15o)**
+
+On December 3rd, everyone waited for Tesla's new Optimus V3 robot. It never came. But nine days later, a report claimed that ...
+
+📺 Tesla Insider Economics
+
+👁️ 7K • 👍 75 • 💬 7 • ⏱️ 20:47 • 1d ago
 
 ---
 
@@ -254,7 +254,25 @@ AI just brought Robots into the future - they're suddenly good at real work. Eja
 
 📺 Ryan Kelly Comedy
 
-👁️ 736K • 👍 33K • 💬 714 • ⏱️ 0:15 • 16h ago
+👁️ 1.0M • 👍 43K • 💬 867 • ⏱️ 0:15 • 22h ago
+
+---
+
+**[This Robot Pet Is Too Real 🤯 #shorts](https://www.youtube.com/watch?v=hwUDT9dPKZg)**
+
+Funny Cat Moments, Cute Kittens, Hilarious Cat Fails, Crazy Cat Antics, Adorable Reactions & Unbelievable Cat Behaviors!
+
+📺 Riyad Surur
+
+👁️ 2.8M • 👍 108K • 💬 1K • ⏱️ 0:20 • 6d ago
+
+---
+
+**[This is Bianca Censori’s 10-foot-tall talking robot #biancacensori #aiart #artinstallation](https://www.youtube.com/watch?v=shVT2BUE050)**
+
+📺 Nick vs Art World
+
+👁️ 624K • 👍 15K • 💬 2K • ⏱️ 0:45 • 5d ago
 
 ---
 
@@ -264,27 +282,7 @@ Inside the Machine #14 Watch the blink and the sideways glance. UBTECH's full-bo
 
 📺 Tropic AI
 
-👁️ 15K • 👍 152 • 💬 7 • ⏱️ 0:16 • 3d ago
-
----
-
-**[iShowSpeed vs ROBOT! 😭💀 One Kick Changed EVERYTHING! 🤖🔥 #Shorts](https://www.youtube.com/watch?v=i3AjyCxL9ck)**
-
-Things got CRAZY when iShowSpeed came face-to-face with a humanoid robot in China! Speed wanted to test how strong ...
-
-📺 Rizzz Cuts
-
-👁️ 89K • 💬 7 • ⏱️ 0:44 • 5d ago
-
----
-
-**[Elon Musk&#39;s New Optimus Robot UPGRADE Is Shocking the Entire World!](https://www.youtube.com/watch?v=kyfsYucKh18)**
-
-Elon Musk's new Optimus robot upgrade is shocking the entire world as Tesla showcases its latest advancements in humanoid ...
-
-📺 Giga Foundry
-
-👁️ 130K • 👍 958 • 💬 166 • ⏱️ 11:38 • 6d ago
+👁️ 15K • 👍 153 • 💬 7 • ⏱️ 0:16 • 3d ago
 
 ---
 
