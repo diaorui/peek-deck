@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-22T16:30:41.697232+00:00",
+  "data": {
+    "url": "https://tech.yahoo.com/science/articles/bitcoin-cryptography-firm-says-witness-150000290.html",
+    "title": "Bitcoin Cryptography Firm Says New Witness Encryption Scheme Shrinks Ciphertexts 420x",
+    "description": "The firm's paper estimates ciphertexts of about 0.80 TB, down from 338 TB under its February design, though a version aimed at post-quantum security comes in at around 390 TB.",
+    "image": "https://s.yimg.com/lo/mysterio/api/83cb2e57dc9f182e3fed1e0e6bf0847d02c5b89ccc8d5b52214f650ffe692851/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Funchained_510%2Fc6322005f216f3cd08b8db36ee7942f0.png",
+    "favicon": "https://tech.yahoo.com/favicon.ico?favicon.1exqu8dce77s7.ico",
+    "site_name": "Yahoo Tech",
+    "author": null,
+    "keywords": null
+  }
+}

@@ -117,6 +117,20 @@
       "site_name": "82efae99288e5c.app.lhr.life"
     },
     {
+      "title": "Show HN: 16 years of Hacker News predictions (2010\u20132027) on a 3D timeline",
+      "url": "https://momentlanes.app/?example=hn-predictions-history",
+      "hn_url": "https://news.ycombinator.com/item?id=51007466",
+      "author": "lnovais",
+      "points": 4,
+      "num_comments": 1,
+      "created_at": "2026-12-22T14:47:57Z",
+      "object_id": "51007466",
+      "image": null,
+      "description": null,
+      "favicon": "https://momentlanes.app/icons/apple-touch-icon.png",
+      "site_name": "momentlanes.app"
+    },
+    {
       "title": "Dutch Senate Passes Tax on Unrealized Crypto Gains from 2029",
       "url": "https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029",
       "hn_url": "https://news.ycombinator.com/item?id=50949830",
@@ -129,23 +143,9 @@
       "description": "The Dutch Senate passed a new Box 3 wealth tax system that taxes bitcoin held in a personal wallet on its yearly change in value from 2029, while a switch to taxing gains at sale from 2030 needs a new bill.",
       "favicon": "https://cdn-ileamcn.nitrocdn.com/BngESKHdyFjXuZbvyAhEMmtQtwLKSKkU/assets/images/optimized/rev-846bf38/bitcoinmagazine.com/wp-content/uploads/2024/09/cropped-Bitcoin-Magazine-glyph-black-01-180x180.png",
       "site_name": "Bitcoin Magazine"
-    },
-    {
-      "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "hn_url": "https://news.ycombinator.com/item?id=50968353",
-      "author": "f6v",
-      "points": 1886,
-      "num_comments": 560,
-      "created_at": "2026-12-19T18:29:30Z",
-      "object_id": "50968353",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": null
     }
   ],
   "total_hits": 11,
   "has_metadata": true,
-  "fetched_at": "2026-12-22T08:42:39.403717+00:00"
+  "fetched_at": "2026-12-22T16:30:24.682349+00:00"
 }
