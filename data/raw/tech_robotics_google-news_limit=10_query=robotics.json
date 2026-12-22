@@ -5,6 +5,16 @@
   "search_query": "robotics",
   "articles": [
     {
+      "headline": "Meet Ardan, a \u2018kooky-looking\u2019 new AI-powered autonomous worker by Heirloom and Verne Robotics",
+      "source": "Wallpaper*",
+      "source_url": "https://www.wallpaper.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS0RKY0M1akxJVlprZGlTRG1hRHZ2U0RNeno5VXVUYXVoLVVnSENqZzFTcTVsVmwxUXB0aGFBLWtPbzhIUEd6aWwydmUzdFJjSTE3SUZ2R1NVSXhhVmdUNmxiczRqTC11UC1vYzYwblRrYThVSVNFaXQ3N1ZMOGoyMDlZY0NobS0zOVBhcjBfSHd5R0c5?oc=5",
+      "pub_date": 1797940800.0,
+      "article_url": "https://www.wallpaper.com/tech/ardan-ai-powered-autonomous-worker-heir-loom-verne-robotics",
+      "image": "https://cdn.mos.cms.futurecdn.net/MVQCDMy8PUbCCuFWAtMuDn-2560-80.png",
+      "description": "Your friendly plastic pal who\u2019s fun to be with? Ardan is the non-threatening android designed to brighten up the workplace as it alleviates your workload"
+    },
+    {
       "headline": "Robots are already on the battlefield \u2014 and techno warfare is just around the corner",
       "source": "New York Post",
       "source_url": "https://nypost.com",
@@ -15,6 +25,26 @@
       "description": "\u201cBattlefields in Ukraine are saturated with drones, and ground robots are playing larger and larger roles,\u201d said one expert."
     },
     {
+      "headline": "People's Brains Can Easily Adapt to Robotic Thumb, Study Finds",
+      "source": "Gizmodo",
+      "source_url": "https://gizmodo.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQTRLRV94bm80bEVLdEpSbzFVT2hnc0d2T1BMMjAwS254OWVmWDZKVmJ6U3ROd2tSNHJmVGp1bTZPVVViNmJsdmtBaEs3RVhhYVVmdHBraTJLVWxqRUcyaVlETVNxYjM2Z0w4RVFKR2EwSXZGOEZCd2htcmpvaTdhQWJBby1mcFhkUEpucDZVYkRoNml2YTVIUWlaU1Rac1Q3dmN3b1puTUJJYlU2Qmc?oc=5",
+      "pub_date": 1797973825.0,
+      "article_url": "https://gizmodo.com/people-wore-a-robotic-extra-thumb-for-a-week-heres-what-it-did-to-their-brains-2000855348",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale",
+      "source": "Figure",
+      "source_url": "https://www.figure.ai",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUWp5aDJNdHQ3cmdna2tpelR5V2luY0hUUFVLTlp5NlV1emdIQ3A3cHRqZ2xpNnN5cTZsQ24tU1VFa0xlY2hyaDRfUWFILWg0Yi0xbFB5X1JpbUZMOXo5c0FCOVNxV2hac2hQYmdTU1RFb1lTWE04eWJsdVF5T202RWRhcW01YXIxQVQtT3h4U2V2S2V6OFI0dVh2ckc?oc=5",
+      "pub_date": 1797897600.0,
+      "article_url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+      "image": "https://images.ctfassets.net/qx5k8y1u9drj/6wIP07DhNASJtHhhJP7IIY/f34112716eecc690b3e6c79ed63880a7/Open_Graph_Image_-_1200x630.png",
+      "description": "Today we're introducing The Loop, the largest research facility of its kind dedicated to studying real-world reinforcement learning at fleet scale."
+    },
+    {
       "headline": "Robots build solar farms as US solar power growth faces labor shortage",
       "source": "Ars Technica",
       "source_url": "https://arstechnica.com",
@@ -23,6 +53,16 @@
       "article_url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
       "description": "One robot can install 600 solar panels per day in tandem with a human coworker."
+    },
+    {
+      "headline": "From robotics to rail, these were Israel's 10 biggest Seed rounds of 2026",
+      "source": "CTech",
+      "source_url": "https://www.calcalistech.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WMnRGeE0xbFRsTVNrS3NzbFN3Vy1jS2JSaF9XU3NZN0RjQkZ6SFgzWXR0SlJ4UUUyLWdIOEJLRW83eGxLSkZLMF9lSWJLUS1MLXBkbVZNMEpibW9NODhyRlBVcFUyWnl5?oc=5",
+      "pub_date": 1797933300.0,
+      "article_url": "https://www.calcalistech.com/ctechnews/article/ryfiipvbqg",
+      "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/07/27/Hyf47kBrGx/Hyf47kBrGx_0_82_2007_1130_0_large.jpg",
+      "description": "Ten companies raised between $27 million and $71 million in disclosed Seed financing during 2026, as investors backed ambitious teams working across AI, defense, enterprise software and climate technology."
     },
     {
       "headline": "China Is Teaching Its Robot Workers to Make Copies of Themselves",
@@ -55,56 +95,16 @@
       "description": "Artificial intelligence and automation are an irresistible opportunity for automotive companies, but investment comes with risk."
     },
     {
-      "headline": "Agility Robotics Stock Hits New High as Morgan Stanley Puts Humanoids in Focus: What's Going On?",
+      "headline": "Elon Musk Predicts Al And Robotics Companies 'Will Be Bigger Than the U.S. Economy' And Says Tesla Shares",
       "source": "Benzinga",
       "source_url": "https://www.benzinga.com",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSDFySVpxaWJtd0tPSVJDYXE5TzNIV0tVN0ZXOTNlTUEtTjh0SVFpM19FRktGdFIzN01kUy1lQmRybGE1dXQ5VjE2NzV4d1FjSGprWVNXNzREQWVUZGhXTTFNN1JZSGV1UThHVFR2a3hXVnFDU0dsdlhLNDdTSS1SZ2tFbDFKd2ZnQl9fWHkzbHdRN3hpLWU5djBDd1hjbmV2ZHA0WnlxM2RnZVFtdy0xWXJKbGl2Zi1UX1N6Qk9kejA4TGxKZ0trbGlKSlAzZFJCU0Rib1E3Q3JsRjRBbW1BYXprYlVCMU1STnc?oc=5",
-      "pub_date": 1797875744.0,
-      "article_url": "https://www.benzinga.com/trading-ideas/movers/26/12/64351846/agility-robotics-stock-hits-new-high-as-morgan-stanley-puts-humanoids-in-focus-whats-going-on",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUkd2ZVlHRktyRElRLWlVZm1jMUJjOVdYY3ROVXdoc2k2dnJyZWx1OWNvNEo0N1Bja2ZHNXNyRVVmWlg1SzR3alNLbFdGMFFKU3AtQVd4S01PdnB6cnlqNUJReWYtWnZVNkFGRDZ1QlFTeWNhbUNiWC1QOGc5Z2FLcVZ4MzVZUk9qa3JSek9oWmg0WHVvckhpQ0lyY180Mjh4d2NSM1lWNnhRR0hheXlqXzMxLUZsb1l3bGVJNjVJcWZGWjEtNWxkLVlyUllqTThYTEd3ZlZkdHBzMkpwa2U1RzNGYkxYU3JFNlpYdFNpNkM2TENrY25DVjJzNA?oc=5",
+      "pub_date": 1797958811.0,
+      "article_url": "https://www.benzinga.com/news/26/12/64382466/elon-musk-predicts-al-and-robotics-companies-will-be-bigger-than-the-u-s-economy-and-says-tesla-shares-will-be-worth-a-lot",
       "image": null,
       "description": null
-    },
-    {
-      "headline": "Research on ultrafast kinodynamic planning offers exciting opportunities for robotics",
-      "source": "Tech Xplore",
-      "source_url": "https://techxplore.com",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaU9VY1FSSVhHNjdCdjZaWHpETkZUbEZfdWgzNEpzbHJWc2htSXV2RkNMTkZPVEx6Z2tsN192ZUxsN0I3TWlrR1M1TVRPcDZBQVVjb3RFT3pkbVJocENBRHRqMzNTX0xyelZMWWJ5ekJmSzdoaW1CNmlMRVZ4ZUVqV0hrYUNFYlF0N1JZVHB3?oc=5",
-      "pub_date": 1797943204.0,
-      "article_url": "https://techxplore.com/news/2026-12-ultrafast-kinodynamic-opportunities-robotics.html",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Meet Ardan, a \u2018kooky-looking\u2019 new AI-powered autonomous worker by Heirloom and Verne Robotics",
-      "source": "Wallpaper*",
-      "source_url": "https://www.wallpaper.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS0RKY0M1akxJVlprZGlTRG1hRHZ2U0RNeno5VXVUYXVoLVVnSENqZzFTcTVsVmwxUXB0aGFBLWtPbzhIUEd6aWwydmUzdFJjSTE3SUZ2R1NVSXhhVmdUNmxiczRqTC11UC1vYzYwblRrYThVSVNFaXQ3N1ZMOGoyMDlZY0NobS0zOVBhcjBfSHd5R0c5?oc=5",
-      "pub_date": 1797940800.0,
-      "article_url": "https://www.wallpaper.com/tech/ardan-ai-powered-autonomous-worker-heir-loom-verne-robotics",
-      "image": "https://cdn.mos.cms.futurecdn.net/MVQCDMy8PUbCCuFWAtMuDn-2560-80.png",
-      "description": "Your friendly plastic pal who\u2019s fun to be with? Ardan is the non-threatening android designed to brighten up the workplace as it alleviates your workload"
-    },
-    {
-      "headline": "AI Robot Maker Ultra Robotics Expands to 31K SF at Brooklyn\u2019s Industry City",
-      "source": "Commercial Observer",
-      "source_url": "https://commercialobserver.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOckNURU94Q3ZpX2Y0MnVwZFQtRzExMFJ5QzYzeHVkOEpKZWZEYTJjVVpfYTlFOE44b1BwLVdpWWxzSmUzMldOenFBb3NUX21PYlpnMXpOVUd4a0pXTGNOM0k0TEhKaFJzbFRWWGZrNDZVei0tNzdGc1pXT0NYNUZEa3RKeWlBbTZkVlM4?oc=5",
-      "pub_date": 1797951618.0,
-      "article_url": "https://commercialobserver.com/2026/12/ultra-robotics-lease-brooklyn-industry-city/",
-      "image": "https://commercialobserver.com/wp-content/uploads/sites/3/2026/12/Nick-Shears-Industry-City-credit-Industry-City.jpg?quality=80&crop=0px%2C9px%2C1500px%2C788px&resize=1200%2C630&strip",
-      "description": "The larger space will serve as a headquarters for Ultra, which relocated to Industry City in 2024 after being founded in California."
-    },
-    {
-      "headline": "From robotics to rail, these were Israel's 10 biggest Seed rounds of 2026",
-      "source": "CTech",
-      "source_url": "https://www.calcalistech.com",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WMnRGeE0xbFRsTVNrS3NzbFN3Vy1jS2JSaF9XU3NZN0RjQkZ6SFgzWXR0SlJ4UUUyLWdIOEJLRW83eGxLSkZLMF9lSWJLUS1MLXBkbVZNMEpibW9NODhyRlBVcFUyWnl5?oc=5",
-      "pub_date": 1797933300.0,
-      "article_url": "https://www.calcalistech.com/ctechnews/article/ryfiipvbqg",
-      "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/07/27/Hyf47kBrGx/Hyf47kBrGx_0_82_2007_1130_0_large.jpg",
-      "description": "Ten companies raised between $27 million and $71 million in disclosed Seed financing during 2026, as investors backed ambitious teams working across AI, defense, enterprise software and climate technology."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-22T16:30:52.456064+00:00"
+  "fetched_at": "2026-12-22T21:39:14.236326+00:00"
 }

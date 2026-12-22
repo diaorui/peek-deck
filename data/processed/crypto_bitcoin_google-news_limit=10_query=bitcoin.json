@@ -5,6 +5,16 @@
   "search_query": "bitcoin",
   "articles": [
     {
+      "headline": "Shares of Korean's biggest bitcoin treasury jump 30% after firm plans to sell every BTC",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNUtvaFp0UjhEc1lKZUZsOHlHSVR0OElNQUJzaTRRNm9waWZjZ0NjS2NEMERRTGdwMUgxdjNWWlZYMzBIb1ViQXZmeVppMTc5VTdOWm5HcUZ1ak5IdTNqd3dzSE9abk40RHliZVgwZmxwZk1QTjFCQVpnenQ5VksxWHJiZ09OVlJQcXRGRnFGSjFPbnhRYjhtOTVZR1hDNkFQSU9zZFJIVkNjZ0lpMlhwOHhtOTN6VFpGdXEtclNaMTVFTlRfLXR1X0RfV2cwcS02allPcA?oc=5",
+      "pub_date": 1797926126.0,
+      "article_url": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "Bitcoin\u2019s Wall Street Honeymoon Ends With $7 Billion ETF Exodus",
       "source": "Bloomberg.com",
       "source_url": "https://www.bloomberg.com",
@@ -15,24 +25,34 @@
       "description": null
     },
     {
-      "headline": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa3RsWFNmUnZsbXk2ejlzRDFidUx0OV94SjUzUGtEYVZRUUhxdzdCMWZJSzJwV1VPWU5Qc0t1bi1vZDZLMG1HakNpeFoyejFmUTZzSG5tbnQwUWpINWpZbUpMel9FWkw1bHc0S2Z4SVEtbXlKYUh1UU95YkpuVWdCNGRqTFJSdXZ4NWhNVl9ra29MTWt6UHpORUxNWU54YXhKc19neU14SUJPZ0E?oc=5",
-      "pub_date": 1797954294.0,
-      "article_url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
-      "image": null,
-      "description": null
+      "headline": "Could a $9.9 billion bitcoin options expiry on Christmas fuel volatility?",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NZGs1SjFYRDR0MXktOXpkcTF3QXZtR3dVZ09JazgwTnh5bC12TldndEhZc3UxbGxRRnNGU3hmNGc5eERkX3kxLW5ranJyQjZSeVRoc05XT0Y3dzlTRVI3TWJ5Qm1HeWIydlhidzdKWVFiNUh2dV93d19FbFg?oc=5",
+      "pub_date": 1797973200.0,
+      "article_url": "https://finance.yahoo.com/video/could-9-9-billion-bitcoin-210000115.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/d09ab83c68533557e775eae0003509b712a489f9a1740ce08c7d653b011aa1ab/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1797957902412_7295.jpg",
+      "description": "Scott Melker discusses how a roughly $9.9 billion bitcoin (BTC-USD) options expiry on Christmas Day, when markets are generally closed, could mean a volatile, thin-liquidity holiday week.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto."
     },
     {
-      "headline": "Bitcoin Cryptography Firm Says New Witness Encryption Scheme Shrinks Ciphertexts 420x",
-      "source": "Yahoo Tech",
-      "source_url": "https://tech.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON0M0cWtlUTdCVlhMRzR4dFh1NlA5WXZLUTFTTjV1cXc2QmFCaVhpSUlaVUhrakl0QVBlSGJ2SlNIVWJLWTNkaHFfYUttTHF0MzltSnZnTndibWdlQlNsaV9wYUhUbnhkX0VsMjNLVm5Xcl96cUxDQmVTV0lhR0o1LTlXWXkwdXhZTVE4NFlKSG5qT1diNWhQdA?oc=5",
-      "pub_date": 1797951600.0,
-      "article_url": "https://tech.yahoo.com/science/articles/bitcoin-cryptography-firm-says-witness-150000290.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/83cb2e57dc9f182e3fed1e0e6bf0847d02c5b89ccc8d5b52214f650ffe692851/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Funchained_510%2Fc6322005f216f3cd08b8db36ee7942f0.png",
-      "description": "The firm's paper estimates ciphertexts of about 0.80 TB, down from 338 TB under its February design, though a version aimed at post-quantum security comes in at around 390 TB."
+      "headline": "Bitcoin's rough ride this year",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VZ1dUUzlGM1NQNGtZeUZxTWYyNmNZWVpPNHRSb2xCRTE3OGlhdGQzRFFHQWZxVHhieEU0VU1Kcml1elViVU1kVUtCM1NsaERQZElycFlVaV9Nal9jbzFYeHZQLS01dnRjem1XUTNNMG5uSlRwU3M5eVhkaXU?oc=5",
+      "pub_date": 1797973502.0,
+      "article_url": "https://www.cnbc.com/video/2026/12/22/bitcoins-rough-ride-this-year.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108576470-17979733561797973353-50408750673-1080pnbcnews.jpg?v=1797973354&w=1920&h=1080",
+      "description": "CNBC's Tanaya Macheel joins 'Closing Bell' to discuss Bitcoin's rough year and what may lie ahead."
+    },
+    {
+      "headline": "Bitcoin rises 6% to $47,580",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50T0NlcUVmVld5LU1jUXNuU21SdVhnalRUdlUtaGVuR0s4QU9EVXdiQXB6Tk5Ua1NYb1RjLWVENHNsaW9XWUo2QktYRDIxSGFtb2RQcEszRmZuNEI4cnBRdUVFdHpjN3dJbGxsamFRTXpyYW5GOHBB?oc=5",
+      "pub_date": 1797975006.0,
+      "article_url": "https://www.reuters.com/technology/bitcoin-rises-6-47580-2026-12-22/",
+      "image": null,
+      "description": null
     },
     {
       "headline": "\u2018Is Bitcoin Going to Make It?\u2019",
@@ -45,66 +65,46 @@
       "description": "Facing the worst existential crisis in its history, bitcoin\u2019s warring factions are having to learn how to work together."
     },
     {
-      "headline": "KBW downgrades Coinbase, sees bitcoin under continued pressure from cybersecurity fear",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqZE9rcXpPVFd1eWIyVXhCM1d6M1J1WHR3TVc5VklXUXRoM2Q1cWRIUURPZVdoVG12RmNBOF8ybjVnZ3ZGcDlkN0ZMeXBPaFNTN25fb3pBYUE5eGUyZ3VUeEVkaVh1X2NpMm9wVQ?oc=5",
-      "pub_date": 1797948492.0,
-      "article_url": "https://www.cnbc.com/2026/12/22/kbw-downgrades-coinbase.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/106868461-1618433340412-coin.jpg?v=1747142806&w=1920&h=1080",
-      "description": "Coinbase Global is likely to keep struggling as uncertainties around AI-linked cyberattacks and the risks they pose to bitcoin remain top of mind, per KBW."
-    },
-    {
-      "headline": "Bitcoin\u2019s Historic Slump Could Get Much Worse in 2027",
-      "source": "Barron's",
-      "source_url": "https://www.barrons.com",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcFNLanFBLUZ6UTkzd3lYNjE5Y3VyNW44dHpSVHVYQ051N0hCU3o3dkFZN3doaWZkNXNKQW1GYzlyVWVwcXVaai1FNTVodlZ5MnhyOV81a1dkMVRrLW4yYjFuekxReFBaelZ2THdodW1HTVp2cVVZajV6NV9peDU5c0RxNXBjWE5oRlZLYzF3?oc=5",
-      "pub_date": 1797951360.0,
-      "article_url": "https://www.barrons.com/articles/bitcoin-crypto-price-coinbase-stock-bullish-4eb13916",
+      "headline": "Anthropic Posts Quantum Notes on Bitcoin and Zcash",
+      "source": "The Defiant",
+      "source_url": "https://thedefiant.io",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQmhYZjFPejVrZlNoV3Q0SzdYS2NmcGk4XzhWbXdyX3g1Wm1hNmFIV3RRcjJ0Q25LbXNBVTZWcHlzQTBqOUVqbnVBYWFEVTdmVzF5Y3c2WHJsYXFUcnNOSTY2d29FcEtRT2ZvaU1FbTNhQU5FOV9CVlZ1QXA2UnJIM2l5SjllWVUycGlyamFDRQ?oc=5",
+      "pub_date": 1797901199.0,
+      "article_url": "https://thedefiant.io/news/security/anthropic-posts-quantum-notes-on-bitcoin-and-zcash",
       "image": null,
       "description": null
     },
     {
-      "headline": "Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week\u2019s Purchase",
-      "source": "Bitcoin Magazine",
-      "source_url": "https://bitcoinmagazine.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKUzZVdGNFakx3YzhXdDZoZ1pxRnZxS2hnaml5SVYzSDZ5VzNMdjlnVjFCeTZ1VW9ORExGVFFIZmV6dG5WRF9KWjY0WkhGdk1TRzF5VXZpaGdKZ2JFZ3JDMENuRWpnSWxpR1JNS04tNUY3ZEM0cmZoVFZLZ2VKUQ?oc=5",
-      "pub_date": 1797863394.0,
-      "article_url": "https://bitcoinmagazine.com/news/strategy-mstr-buys-1500-bitcoin-at-45551",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/01/MSCI-Will-Not-Exclude-Bitcoin-Treasury-Companies-Like-Michael-Saylors-Strategy-From-Global-Indexes.jpg",
-      "description": "Strategy (MSTR) bought 1,500 bitcoin for $68.3 million between Dec. 14 and Dec. 20 at an average of $45,551 per coin, the company said in a\u00a0Form"
+      "headline": "South Korea's Bitmax to Sell All 551.5 BTC at a 50% Loss",
+      "source": "Bitbo",
+      "source_url": "https://bitbo.io",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LYkxpdnNTTUFuX1ZfdWRJQ05PbXZxcGE4N2NHWWJ4ck5Ub0lIbUJzTzVjbkN2N3FxY2tIREFHWnJUVThDY2JKejZhQXBnRC00UU5yUTgwUk52dw?oc=5",
+      "pub_date": 1797939900.0,
+      "article_url": "https://bitbo.io/news/bitmax-sell-all-bitcoin/",
+      "image": "https://bitbo.io/news/images/south-korea.jpg",
+      "description": "Bitmax, South Korea's largest publicly traded bitcoin holder, plans to sell its entire 551.5 BTC stack for USDT by December 31, locking in a loss of roughly 50.3%."
     },
     {
-      "headline": "Bitcoin: Don't Expect A Bullish Cycle In 2027 (BTC-USD)",
-      "source": "Seeking Alpha",
-      "source_url": "https://seekingalpha.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcTlxOUpxUnB1aDY3d1JkaWhucnBCa0s3VUxQM1c2bUZLNTJVYTdKZHRUTXZkMGpTOGI2ZUl0QXBkU1ZFckFvdlkwQ3g4U3RXN0lydDVudjVhdnlTUno5bXVzelcwaVJkdWg1QTNxaUJTUEN4eWhfWGpkZkhFVEUxMnJLZFNjd0Z4bG9vTQ?oc=5",
-      "pub_date": 1797951976.0,
-      "article_url": "https://seekingalpha.com/article/4979684-bitcoin-dont-expect-a-bullish-cycle-in-2027",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2275264018/image_2275264018.jpg?io=getty-c-og",
-      "description": "The bear case on Bitcoin: hawkish policy, nearly $6.7 billion in November ETF outflows, and another 23% decline so far in December cloud 2027."
-    },
-    {
-      "headline": "Bitcoin Faces Holiday Liquidity Squeeze As Network Fees Sink To 2020 Lows, ETF Outflows Top $900M",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMDkwQ3ctV3FCZldqb1d6QmRVM2RjN0FpdTJOZlFEUXFPS3dxenIwYkVkYzRpblVaa0JHWXBVUVlmYmdvLTBTY1M3T2R5MnIwbjAtVUN6MllJelVvcHRfQmFuNVRJTkxzRThFLWhUOU9qU2VnMWpDWnE4OGNxcEZzYTEwSVhlUVphZGhJcmlLZWdrVFFMY214WUpxbG9pcWNjTEtBSnNIVGJTUktCU1owX0ViMFpoWDg0NERfU2EzRGJDQUVQZlQycGQ4QjV1aUJvUWhxdFJGSV9TdndpWENMazYxODBnSDlEaHVnVQ?oc=5",
-      "pub_date": 1797935668.0,
-      "article_url": "https://www.tradingview.com/news/stocktwits:327ec0ba2094b:0-bitcoin-faces-holiday-liquidity-squeeze-as-network-fees-sink-to-2020-lows-etf-outflows-top-900m/",
-      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "description": "Bitcoin (BTC) users were paying less to move their coins than at any time since April 2020, despite the fact that U.S. borrowing costs, after inflation, were nearing their highest level since the 2008 financial crisis.The decrease was not due to a lack of network usage. Daily active addresses staye\u2026"
-    },
-    {
-      "headline": "Current price of Bitcoin for Dec. 22, 2026",
-      "source": "Fortune",
-      "source_url": "https://fortune.com",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGWDhKTXZnRkI2OGRUbE1UM1l6bzVrR0dOZW5WTDU5dDVWS2U4ck45RFJCZDFSU1l3OTNGb0RfZnNEd0xocEd1a2o4ZkIwekpqN1hOMDNxcGwyOXhVWjR2V2xXYm9INms?oc=5",
-      "pub_date": 1797943500.0,
-      "article_url": null,
+      "headline": "Bitcoin Bears See More Pain Even After a 65% Plunge From Peak",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObzVRNnJualZ2c0N5NG9MNm1xRmxtLWNWWFhFVEVZcW9TOGdveHpUWjhweUMwYXkxaHpoM3FXejlmU2dMTHdnLUtjZnNkUlpfUG1yRzlxQkhnVTU3cDNQc2Y2R28xZm5yTXRVSm5GTFF3TWR2SWFGcUV1d3FvZjJ6UngxU013TWwwWWlqSldDZ0VydVQzRml6VW93TVZObE5oNHltWjZXZnd3T2FIbDhRUg?oc=5",
+      "pub_date": 1797953060.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-bears-see-more-pain-even-after-a-65-plunge-from-peak",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+      "source": "Decrypt",
+      "source_url": "https://decrypt.co",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ3ppcl95M29EUnh2TF9XcFFPYnprNkNmN2I0b1pNd1BGWEx6S2FCTzlSM1BaMWFGREprbi1ud2dZOFFFdDdrVnFnY3BBakVZUGR5cHFrOTByVXhJbkQwalRCRGgwc1hjX2pqbS15ZnktazA3dHJCeHJoRGs1MHFyaDJWcF9GNEk2cjlDSw?oc=5",
+      "pub_date": 1797952693.0,
+      "article_url": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/Bitcoin-decrypt-style-26-gID_7.png",
+      "description": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-22T16:30:50.793794+00:00"
+  "fetched_at": "2026-12-22T21:39:19.424658+00:00"
 }
