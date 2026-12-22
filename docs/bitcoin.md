@@ -3,7 +3,7 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-21T19:41:27.264029+00:00'
+updated: '2026-12-22T01:59:02.275845+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
@@ -18,9 +18,9 @@ data_types:
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 21, 2026 19:41 UTC):** Bitcoin price is $44,848.68. Price change: -3.8% (24h), +1.1% (7d), -26.9% (30d), -46.9% (90d), -49.3% (1y). Market cap is $900.40B (rank #1). All-time high is $126,080.00 (-64.5% from current price). Crypto Fear & Greed Index is 14 (Extreme Fear). Top headline: "Bitcoin’s Wall Street Honeymoon Ends With $7 Billion ETF Exodus" (Bloomberg.com).
+**Summary (as of Dec 22, 2026 01:58 UTC):** Bitcoin price is $45,096.49. Price change: -1.5% (24h), +2.1% (7d), -26.6% (30d), -46.7% (90d), -48.5% (1y). Market cap is $905.60B (rank #1). All-time high is $126,080.00 (-64.3% from current price). Crypto Fear & Greed Index is 12 (Extreme Fear). Top headline: "Bitcoin’s Wall Street Honeymoon Ends With $7 Billion ETF Exodus" (Bloomberg.com).
 
-**Last Updated:** December 21, 2026 at 19:41 UTC  
+**Last Updated:** December 22, 2026 at 01:59 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,39 +40,39 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $44,848.68
+### $45,096.49
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** -3.8%  
-**7d:** +1.1%  
-**30d:** -26.9%  
-**90d:** -46.9%  
-**1y:** -49.3%  
+**24h:** -1.5%  
+**7d:** +2.1%  
+**30d:** -26.6%  
+**90d:** -46.7%  
+**1y:** -48.5%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $900.40B
+**Market Cap:** $905.60B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--64.5%
+-64.3%
 
 **All-Time Low:** $67.81
-+65881.4%
++66248.6%
 
 ---
 
 ## Fear & Greed Index
 
-### 14
+### 12
 **EXTREME FEAR**
 
 ---
@@ -159,13 +159,31 @@ What is going on with Bitcoin today?
 
 **[Bitcoin’s Wall Street Honeymoon Ends With $7 Billion ETF Exodus](https://www.bloomberg.com/news/articles/2026-12-21/bitcoin-s-wall-street-honeymoon-ends-with-7-billion-etf-exodus)**
 
-Bloomberg.com • 4h ago
+Bloomberg.com • 11h ago
 
 ---
 
-**[Adam Back sparks speculation with comment about Satoshi moving bitcoin](https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations)**
+**[Bitcoin is again struggling to join the Wall Street recovery. Here's why](https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why)**
 
-CoinDesk • 19h ago
+CoinDesk • 16h ago
+
+---
+
+**[Current price of Bitcoin for December 21, 2026](https://fortune.com/article/price-of-bitcoin-12-21-2026/)**
+
+Bitcoin runs on a P2P network instead of being controlled by the government, a bank, etc. It lets you send value directly to someone else without a middleman.
+
+Fortune • 8h ago
+
+---
+
+**[Bitcoin is heading for something it has never done before](https://finance.yahoo.com/video/bitcoin-is-heading-for-something-it-has-never-done-before-165509678.html)**
+
+Scott Melker discusses bitcoin's (BTC-USD) march toward the first back-to-back annual losses in its history, and why Strategy (MSTR) is still buying the dip, adding another 1,500 bitcoin to bring its holdings to 855,000.
+
+"The Daily Wolf with Scott Melker" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.
+
+Yahoo Finance • 9h ago
 
 ---
 
@@ -177,53 +195,37 @@ The Motley Fool • 1d ago
 
 ---
 
-**[Coinbase CEO Brian Armstrong says most crypto tokens are noise](https://qz.com/coinbase-ceo-armstrong-crypto-tokens-noise-bitcoin-122126)**
+**[BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin](https://bitcoinmagazine.com/news/bitgo-btgo-publishes-post-quantum-roadmap)**
 
-Brian Armstrong says Bitcoin, digital dollars and tokenized stocks are what work, as OKX's CEO and analysts weigh in
+BitGo said it plans automated migration in the first quarter of 2027 to help clients move bitcoin away from addresses with exposed public keys, and aims for 100% coverage.
 
-Quartz • 1h ago
-
----
-
-**[Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more](https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324)**
-
-Strategy Executive Chairman Michael Saylor also said that cracking Bitcoin keys could take 4 quadrillion years and opposes mandatory post-quantum upgrades.
-
-The Block • 3h ago
+Bitcoin Magazine • 8h ago
 
 ---
 
-**[AI-fueled encryption threats dominate bitcoin’s 2027 outlook. Here’s what pros see ahead for the top crypto.](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYzZYd0lpeURhRTRIV3RUNFZ6LTQtdXZCZXpqYVl1eFlVSEtJY0pEdlQteThYMDVjX0xNQk42UUEwcWU2VGRXV3dtVFlJMzQ4alY0bTF1SjJVaWV3bkpfajhHemxYTXAwR25melRTazF2QldObXlDVU1FNmN4R1VvWWM3UlAtTXAwc1JFUjZPZjVFZ2ZXRVVYVVliZkN2VHZ3YmQ2eA?oc=5)**
+**[Strategy Buys More Bitcoin as Saylor Downplays Quantum Threat](https://www.bloomberg.com/news/articles/2026-12-21/strategy-buys-more-bitcoin-as-saylor-downplays-quantum-threat)**
 
-Business Insider • 2h ago
+Bloomberg.com • 4h ago
+
+---
+
+**[Prediction: What Is a Realistic Bitcoin Price in 2030 After This Year’s 48% Drop?](https://247wallst.com/investing/cryptocurrency/2026/12/21/prediction-what-is-a-realistic-bitcoin-price-in-2030-after-this-years-48-drop/)**
+
+Bitcoin is down 48.6% in 2026. Here are bear, base, and bull 2030 scenarios from supply and market value, and what could disrupt each.
+
+24/7 Wall St. • 4h ago
 
 ---
 
 **[Bitcoin ETF short interest hits record high as bearish bets rise](https://seekingalpha.com/news/4685084-bitcoin-etf-short-interest-hits-record-high-as-bearish-bets-rise)**
 
-Seeking Alpha • 5h ago
+Seeking Alpha • 12h ago
 
 ---
 
-**[Bitcoin likely to remain subdued next year after a painful 2026](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5)**
+**[Bitcoin slides below $45k as ETF outflows, security fears weigh](https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449)**
 
-Reuters • 2d ago
-
----
-
-**[CFTC gives Bitcoin traders a new window into Wall Street’s futures positions](https://cryptoslate.com/bitcoin-traders-now-get-two-cme-positioning-snapshots-a-week/)**
-
-The CFTC doubled its reporting frequency, giving Bitcoin traders more timely insights into institutional futures positioning.
-
-CryptoSlate • 1h ago
-
----
-
-**[Current price of Bitcoin for December 21, 2026](https://fortune.com/article/price-of-bitcoin-12-21-2026/)**
-
-Bitcoin runs on a P2P network instead of being controlled by the government, a bank, etc. It lets you send value directly to someone else without a middleman.
-
-Fortune • 11h ago
+Investing.com • 21h ago
 
 ---
 
@@ -241,13 +243,7 @@ A ~$20 bitcoin signer, built from off-the-shelf parts. It reads your backup with
 
 **[Caribbean leader alleges 'hysteria' over Bitcoin investor's libertarian enclave](https://news.ycombinator.com/item?id=50909706)**
 
-⬆️ 3 • 💬 0 • 5d ago • [ft.com](https://www.ft.com/content/d5b1dfb6-aea2-4bda-b8f3-ec628a3b488a)
-
----
-
-**[Is Bitcoin Going to Zero?](https://news.ycombinator.com/item?id=50898562)**
-
-⬆️ 2 • 💬 3 • 6d ago
+⬆️ 3 • 💬 0 • 6d ago • [ft.com](https://www.ft.com/content/d5b1dfb6-aea2-4bda-b8f3-ec628a3b488a)
 
 ---
 
@@ -263,7 +259,7 @@ Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cr
 
 Open-source research lab for XOR secret sharing, verifiable Bitcoin key backups and BIP-39 entropy splitting. Self-contained, offline-first and reproducible. - hatgit/HatXOR
 
-⬆️ 2 • 💬 0 • 14h ago • [GitHub](https://github.com/hatgit/hatxor)
+⬆️ 2 • 💬 0 • 20h ago • [GitHub](https://github.com/hatgit/hatxor)
 
 ---
 
@@ -303,6 +299,14 @@ The Dutch Senate passed a new Box 3 wealth tax system that taxes bitcoin held in
 
 ---
 
+**[Regulation – Nigeria Opens Virtual Asset Office to Coordinate Crypto Regulation](https://news.ycombinator.com/item?id=50901823)**
+
+JOIN US ON TELEGRAM The Central Bank of Nigeria has inaugurated the Nigeria Virtual Asset Office (VAO) establishing a shared operational base for financial regulators and security agencies to coordinate oversight of the country’s virtual asset industry.   Central Bank of Nigeria (CBN) Governor, Olayemi Cardoso, inaugurated the facility in Abuja on December 11 2026, alongside Securities and Exchange Commission (SEC) Director-General, Emomotimi Agama, and representatives of other participating institutions.   Declaring the facility open, Mr. Cardoso reaffirmed the importance […]
+
+⬆️ 1 • 💬 0 • 6d ago • [BitKE](https://bitcoinke.io/2026/12/nigeria-inaugurates-virtual-asset-office/)
+
+---
+
 ---
 
 ## YouTube Videos: "bitcoin"
@@ -313,7 +317,17 @@ Bitcoin is on track for its worst year since 2022, with one strategist warning o
 
 📺 Natalie Brunell
 
-👁️ 11K • 👍 453 • 💬 80 • ⏱️ 8:46 • 3h ago
+👁️ 41K • 👍 813 • 💬 144 • ⏱️ 8:46 • 10h ago
+
+---
+
+**[Bitcoin: The Capitulation Process](https://www.youtube.com/watch?v=2PoKzD_fWJQ)**
+
+Into The Cryptoverse Premium HOLIDAY SALE (USE CODE HOLIDAY)— Quantitative market analysis, proprietary risk metrics, ...
+
+📺 Benjamin Cowen
+
+👁️ 63K • 👍 3K • 💬 110 • ⏱️ 14:54 • 5h ago
 
 ---
 
@@ -323,7 +337,7 @@ Bitcoin is on track for the first back-to-back annual loss in its history. 2025 
 
 📺 Yahoo Finance
 
-👁️ 3K • 👍 186 • 💬 64 • ⏱️ 14:52 • 1h ago
+👁️ 28K • 👍 448 • 💬 94 • ⏱️ 14:52 • 7h ago
 
 ---
 
@@ -333,37 +347,17 @@ AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/
 
 📺 CryptosRUs
 
-👁️ 13K • 👍 546 • 💬 49 • ⏱️ 48:25 • 4h ago
+👁️ 20K • 👍 651 • 💬 62 • ⏱️ 48:25 • 10h ago
 
 ---
 
-**[Layah Heilpern Massive BITCOIN update: SELL EVERYTHING NOW DEC 2026](https://www.youtube.com/watch?v=v6jG3H8VumQ)**
+**[NEW DATA CONFIRMS The Bitcoin CRASH Can’t STOP The Supply SHOCK?! | EP 1659](https://www.youtube.com/watch?v=7Bw19DEjmUw)**
 
-APPLY here for 1:1 mentorship with me: https://join.layahheilpern.digital/youtube TIMESTAMPS 0:00 Is crypto dead? 0:19 I called ...
-
-📺 Layah Heilpern
-
-👁️ 1K • 👍 129 • 💬 35 • ⏱️ 17:11 • 2h ago
-
----
-
-**[Bitcoin&#39;s Biggest Bull Almost SOLD Half | Anthony Scaramucci](https://www.youtube.com/watch?v=PDu3NluQF1o)**
-
-Bitcoin is trading in the $40000s instead of the $250000 Anthony Scaramucci predicted five years ago, and even one of Bitcoin's ...
-
-📺 The Wolf Of All Streets
-
-👁️ 51K • 👍 977 • 💬 195 • ⏱️ 55:31 • 1d ago
-
----
-
-**[Michael Saylor&#39;s Bitcoin Death Spiral Just Started...](https://www.youtube.com/watch?v=ZkPcet_Iyow)**
-
-Strategy holds 853500 Bitcoin at an average cost of about $75392 a coin. At today's price, that's roughly $24 billion underwater on ...
+Bitcoin price looks a bit choppy but bilionaires are back to buying, cyberattack warnings increase, and leverage starts piling up for ...
 
 📺 Simply Bitcoin
 
-👁️ 38K • 👍 1K • 💬 149 • ⏱️ 18:00 • 1d ago
+👁️ 12K • 👍 326 • 💬 32 • ⏱️ 56:56 • 6h ago
 
 ---
 
@@ -373,17 +367,7 @@ I break down my three active trades heading into Christmas week: my Bitcoin long
 
 📺 100XClub
 
-👁️ 7K • 👍 460 • 💬 29 • ⏱️ 12:33 • 8h ago
-
----
-
-**[3-Min Recap: What Bitcoin&#39;s Crash Means for Your Altcoins 👀⚠️#shorts](https://www.youtube.com/watch?v=TNLTIIvmBBQ)**
-
-Subscribe for Bitcoin and crypto market updates, exclusive trade alerts, and top trading strategies! Subscribe Now ...
-
-📺 Crypto Crew University
-
-👁️ 3K • 👍 252 • 💬 11 • ⏱️ 2:54 • 2h ago
+👁️ 8K • 👍 484 • 💬 32 • ⏱️ 12:33 • 15h ago
 
 ---
 
@@ -393,7 +377,27 @@ Sophi breaks down why Bitcoin whales have reportedly accumulated nearly 200000 B
 
 📺 Simply Bitcoin
 
-👁️ 1K • 👍 66 • 💬 24 • ⏱️ 1:05 • 3h ago
+👁️ 3K • 👍 143 • 💬 24 • ⏱️ 1:05 • 9h ago
+
+---
+
+**[THE NEXT RECESSION PLAYBOOK: STOCKS TO BUY, STOCKS TO AVOID &amp; BITCOIN TO $40K?!? 📉](https://www.youtube.com/watch?v=Yufwf8yfkMs)**
+
+Get Rich From Relationships Book Tour: https://sites.prh.com/get-rich-from-relationships In this episode of Market Mondays, we ...
+
+📺 Earn Your Leisure
+
+👁️ 4K • 👍 695 • 3h ago
+
+---
+
+**[3-Min Recap: What Bitcoin&#39;s Crash Means for Your Altcoins 👀⚠️#shorts](https://www.youtube.com/watch?v=TNLTIIvmBBQ)**
+
+Subscribe for Bitcoin and crypto market updates, exclusive trade alerts, and top trading strategies! Subscribe Now ...
+
+📺 Crypto Crew University
+
+👁️ 12K • 👍 540 • 💬 19 • ⏱️ 2:54 • 8h ago
 
 ---
 
@@ -403,7 +407,7 @@ Is a short squeeze loading for Bitcoin and altcoins? In this video I break down 
 
 📺 Crypto Banter
 
-👁️ 16K • 👍 558 • 💬 34 • ⏱️ 14:55 • 1d ago
+👁️ 17K • 👍 560 • 💬 34 • ⏱️ 14:55 • 1d ago
 
 ---
 

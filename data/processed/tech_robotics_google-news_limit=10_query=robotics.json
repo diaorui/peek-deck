@@ -10,9 +10,9 @@
       "source_url": "https://developers.googleblog.com",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaEZsZ0xOaFJGX280Uk5NWnJqOHc3b3NQNTJsbzZfRC13aGJza29MS293OW5zdm9Xd2lYZnJadWFaQmQ2MUV3TWxRdXkxV2hnSXVYZmdNb0I3RmxlN0pQRlBwSlJOVGQxUktQRXktWG1kS3V1NkJJVW5tbUYyUWRIWFpTWjdFVnFYSHEtd3ZteHhYMGRiTktqNkVJNHRWaHE1T3dId2NCeDkza3BLREdkeA?oc=5",
       "pub_date": 1797613393.0,
-      "article_url": null,
-      "image": null,
-      "description": null
+      "article_url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+      "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner_robotics_helium.2e16d0ba.fill-1200x600.png",
+      "description": "Go agentic across robotics domains in Google Antigravity with plugins for interactive control, calibration, SysID, simulation, hardware design, and HRI gesture curations."
     },
     {
       "headline": "Robots are already on the battlefield \u2014 and techno warfare is just around the corner",
@@ -25,14 +25,14 @@
       "description": "\u201cBattlefields in Ukraine are saturated with drones, and ground robots are playing larger and larger roles,\u201d said one expert."
     },
     {
-      "headline": "The Army is training a new kind of soldier for robot warfare. The rules are still being written.",
-      "source": "Business Insider",
-      "source_url": "https://www.businessinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZHVac3dMYVlLeEFDMG9IcmlnckZpcldwUWk2UHdhUHBFdGI4NENKWXNkRW5rMXd4M3lDaTVCSkFWeExkUlNXV2VodkM4STBmYVhjdF9uNGkweEU4TUlyNWNDNUNybXBfSFRXR295Xy1WdXYxM2VKNjRVXy1OTWk3Yi1sU2hQZ25qRTdB?oc=5",
-      "pub_date": 1797847260.0,
-      "article_url": "https://www.businessinsider.com/army-robotics-training-school-inside-photos-2026-12",
-      "image": "https://i.insider.com/6b219e916a13df8526f54192?width=1200&format=jpeg",
-      "description": "The US Army's Special Operations Command has a new five-month course to help soldiers become drone robotics experts. I visited."
+      "headline": "Robots build solar farms as US solar power growth faces labor shortage",
+      "source": "Ars Technica",
+      "source_url": "https://arstechnica.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2VTWWsydUk4bUViR3pBM2Z0T3h3bm93V0UtS3dNVWlfY3gzZ3lqQnoxdUtkUmRCRGpzZzBCUFFkVC1CaEd2OFVpQ2sxRVpBTy1mUHdUQVhaNVBQYkFMS2QtbjFfSVhLNURLMm1kQ3ZzQU9UdnA1UWdlenJlaERuMWh3ZVNyNjZoRF9zVHZ5cnBFUklyREpScXVCWHFSOHBvYnBGdE1aVWlXQQ?oc=5",
+      "pub_date": 1797884999.0,
+      "article_url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
+      "description": "One robot can install 600 solar panels per day in tandem with a human coworker."
     },
     {
       "headline": "Brain adapts to robotic \u2018Third Thumb\u2019 almost instantly, study finds",
@@ -45,12 +45,52 @@
       "description": "The brain can incorporate sensory information from an extra robotic into its existing \u2018map\u2019 of the body almost immediately, researchers have shown, demonstrating its extraordinary adaptability."
     },
     {
+      "headline": "Agility Robotics Targets 2027 Digit 5 Deliveries With $300 Million in Committed Orders",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNG5iaWFnT0tnMkRVTWJYcDVQZW9jLUdpeUtyTE1JSmhjd1lnYno1d2RxVlRmOG1uUktncDRUc3NkSEJLUlhHbFFfZm1hZkNlWHZRMEVXaTlRVThILWhFNmY5RkphRTNab2QzVmZCRXl2cGhfSC14c0FwVm1McWVldVFHaTVYeDVMSWZUUm00c2JlbDZSdC1UMlpjMXNLY3Jt?oc=5",
+      "pub_date": 1797804723.0,
+      "article_url": "https://finance.yahoo.com/technology/ai/articles/agility-robotics-targets-2027-digit-221203852.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/04b3c38729f60bc9810c1ad7155c03b2b6dd62abbf7b8f88bd8f230e8461fe18/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmarketbeat_955%2Fb0f69b59ec30720c50f705540d1b63c2.png_up.jpg",
+      "description": "Agility Robotics (NASDAQ:AGLT) said it plans to begin early deliveries of its next-generation Digit 5 humanoid robot in the first half of 2027, as the newly public company works to convert customer interest into deployments and revenue. CEO Peggy Johnson said on a business update call that Agility"
+    },
+    {
+      "headline": "Automakers, suppliers bring AI and robotics to CES but are under pressure to turn hype into profit",
+      "source": "Automotive News",
+      "source_url": "https://www.autonews.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TTV9ZYUZXeENrMkhKdEtNSlRfbG9VR3pvS1F2bW9UQ0hHR1puN2ctV1lfMGNqdlFvQ2NUZXRraElaNmlwT2xZeGUxMkh0eGE2aFRwRFZ6Q25uYXo5d0FwcEJiaFVCNlE?oc=5",
+      "pub_date": 1797764400.0,
+      "article_url": "https://www.autonews.com/technology/an-ces-preview-1220/",
+      "image": "https://www.autonews.com/resizer/v2/HDSVOQVA4NCLTE2F4UBMQQECFU.jpg?auth=027b864424e47f6e8a516fe885486c12bf9e56e1917d62a03f9cb45374a1e55c&width=1200",
+      "description": "Artificial intelligence and automation are an irresistible opportunity for automotive companies, but investment comes with risk."
+    },
+    {
       "headline": "The Steel City's future may belong to robots",
       "source": "Axios",
       "source_url": "https://www.axios.com",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUWQxM2ZmV2xyNUZWSFVlMjczZnJWXzQwNzg2eFpmMkp2N0lWU0tyYTFEeERLS3RZU20xT2E2SDA2MlNjbS0zelRyS01hZjlJazVoZUkwTW12M1MyMzNhVjhFa0h6ZmtFZzNRNmROWkZ5amJGUGd4bDgyVm9vMU54N09rekZENjk4VVR4dzdtSWh3R3FB?oc=5",
       "pub_date": 1797708052.0,
       "article_url": "https://www.axios.com/local/pittsburgh/2026/12/19/pittsburgh-robotics-economic-renaissance",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "The Army is training a new kind of soldier for robot warfare. I visited the training ground.",
+      "source": "Business Insider",
+      "source_url": "https://www.businessinsider.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZHVac3dMYVlLeEFDMG9IcmlnckZpcldwUWk2UHdhUHBFdGI4NENKWXNkRW5rMXd4M3lDaTVCSkFWeExkUlNXV2VodkM4STBmYVhjdF9uNGkweEU4TUlyNWNDNUNybXBfSFRXR295Xy1WdXYxM2VKNjRVXy1OTWk3Yi1sU2hQZ25qRTdB?oc=5",
+      "pub_date": 1797847260.0,
+      "article_url": "https://www.businessinsider.com/army-robotics-training-school-inside-photos-2026-12",
+      "image": "https://i.insider.com/6b219e916a13df8526f54192?width=1200&format=jpeg",
+      "description": "The US Army's Special Operations Command has a new five-month course to help soldiers become drone robotics experts. I visited."
+    },
+    {
+      "headline": "Agility Robotics Stock Hits New High as Morgan Stanley Puts Humanoids in Focus: What's Going On?",
+      "source": "Benzinga",
+      "source_url": "https://www.benzinga.com",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSDFySVpxaWJtd0tPSVJDYXE5TzNIV0tVN0ZXOTNlTUEtTjh0SVFpM19FRktGdFIzN01kUy1lQmRybGE1dXQ5VjE2NzV4d1FjSGprWVNXNzREQWVUZGhXTTFNN1JZSGV1UThHVFR2a3hXVnFDU0dsdlhLNDdTSS1SZ2tFbDFKd2ZnQl9fWHkzbHdRN3hpLWU5djBDd1hjbmV2ZHA0WnlxM2RnZVFtdy0xWXJKbGl2Zi1UX1N6Qk9kejA4TGxKZ0trbGlKSlAzZFJCU0Rib1E3Q3JsRjRBbW1BYXprYlVCMU1STnc?oc=5",
+      "pub_date": 1797875744.0,
+      "article_url": "https://www.benzinga.com/trading-ideas/movers/26/12/64351846/agility-robotics-stock-hits-new-high-as-morgan-stanley-puts-humanoids-in-focus-whats-going-on",
       "image": null,
       "description": null
     },
@@ -63,48 +103,8 @@
       "article_url": "https://www.wsj.com/tech/exoskeletons-and-sock-robots-to-aid-japans-100-000-centenarians-f34ca598",
       "image": null,
       "description": null
-    },
-    {
-      "headline": "FIRST robotics funding left out of Washington governor\u2019s budget plan",
-      "source": "GeekWire",
-      "source_url": "https://www.geekwire.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUHJWMXpiQmFWU3NSeGZVNXJreURwak4xU01nM2JLd1RPTko5ZzJTYldQbkotMnhpWDlEb2xXUWdIb0RmX0dQb2ltWU41RzdwVHdZbG9ReVlBaGRuZ2F6dmJjY091c0hteFlZbFA0OVM1MUU5Qlg1RFdob2JlWVh6VkVCVjFva2k3dEpOMC1vLWdMZ1NyRUhpTWNyQ0hLOEk?oc=5",
-      "pub_date": 1797875981.0,
-      "article_url": "https://www.geekwire.com/2026/first-robotics-funding-left-out-of-washington-governors-budget-plan/",
-      "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/ferguson-budget-2026-1200.jpg",
-      "description": "Washington Gov. Bob Ferguson\u2019s 2027-29 budget proposal leaves out $3 million that FIRST Washington requested to restore state funding for its student robotics programs. The nonprofit says participation has dropped 10% since the state cut its funding in 2025."
-    },
-    {
-      "headline": "Agility Robotics (AGLT) Explodes as Investors Eye This Multi-Billion-Dollar Opportunity",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU3ByMXRoNndSYnhXWUdsUFNhSnRjbFVoM05HRE9sZDdhX25HMEdYdktTZWxkX3hKMEwxRlMycXgydzF2Tk83eHhWNTdZX0RmYi11VnYxODctcGJVMmFXQ09aaFhlaGVhZ3h2UWVUdTJFaklJeVl1QjJNU2JheU9hMFpaV003WFpfZERuNUVlXzhybGYtQVM0SmdMeXNEWnBjR0dWNmljekY?oc=5",
-      "pub_date": 1797725520.0,
-      "article_url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-explodes-investors-001232093.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/501b3daad979720042efc4073ecdfa88f9bb73c7e29a9afa823b43c2d2b888de/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F2a33a08bbcbb7905f52b9b61aa84e6a5.jpg",
-      "description": "Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks With Monster Gains of 29-70% in Just Five Days. Agility Robotics saw its share price climb by 29.46 percent week-on-week, as investors placed bets on its upbeat outlook of servicing a $9 billion market based on its existing pipeline over the next five years. In [\u2026]"
-    },
-    {
-      "headline": "The Sharkbots turn inventive imaginations into engineering prowess through robotics",
-      "source": "Big Island Now",
-      "source_url": "https://bigislandnow.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNUdRbTlkbFZBMDhha0NWZjR4WndsRmRtQlhEVUh2b25UejNEUE5rOHdRNnQzQWs2NllmVWxHSUtUN2hSMEFUTW54MmRiak1KMzJ5dXdvNXc4VmZlTndvYW9UNEdBaDN2TGY3RnZSWWRuRTBHNU10WDBwaVFEM3E5ZWozTUhPU19Pc3VQTTZLMWs4ZENwTENzb183dk9haTJpdGRqdF9hTmEwS0pHUTNUbG8yVzFQRVN5U2VYcg?oc=5",
-      "pub_date": 1797778800.0,
-      "article_url": "https://bigislandnow.com/2026/12/20/the-sharkbots-turn-inventive-imaginations-into-engineering-prowess-through-robotics/",
-      "image": "https://cdn.bigislandnow.com/file/bigislandnow/2026/12/261214-sharkbots-02-1024x683.jpg",
-      "description": "As the West Hawai'i Explorations Academy Sharkbots prepare for the 2027 FIRST Robotics Competition, they are fundraising for their STEM lab and  travel expenses to the regionals in Honolulu."
-    },
-    {
-      "headline": "Fundraising Underway To Send Howell Robotics Team To World Championship",
-      "source": "WHMI",
-      "source_url": "https://www.whmi.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTzhNeHZlWmRwaE5nZjJxdXRBbFNvODFtbThHSUFaUXZaekI3WXBIU1JDZDdrOHc2S2V3dEUtaTlLcVJscE41RkxsNlpJdFdxdVBaN0ozcGZ3Q0FxWVhCTGhRMF9mc2VGQzBBdWxRTWowX1pPMjl2eEtZQnZWTFctS2FoaFBUdw?oc=5",
-      "pub_date": 1797848655.0,
-      "article_url": "https://www.whmi.com/news/article/howell-robotics-team-kilt-world-championships",
-      "image": "https://whmi.com/dbphotos/displaywidth/427348d362baf4ef19a81a389bd463f0/600/a.jpg",
-      "description": "Howell Highlander Way Middle School's Team KILTS earned an advancement spot to the FIRST Championship in Houston, TX in April next year."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-21T19:41:16.187955+00:00"
+  "fetched_at": "2026-12-22T01:58:51.464570+00:00"
 }

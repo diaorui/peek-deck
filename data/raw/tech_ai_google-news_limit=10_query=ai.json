@@ -5,106 +5,106 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "Anthropic debuts new models with controversial restrictions on AI research",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdHk3Q2ROVDhlS043SFNxckZObUpWdnhYV183UTVrZlgta1lTa3h4cnBJVUhUSUJSTXNIU2tHTTl2bVMtRElvZGozWGdIRGY2ZElqUjZ5bHRUUHdtT3JTS1MxVEdqT2Fsc0JQdDlERi1MdHpnNWpSaENONWhhODA4Qm45U21LcWQwMm5PLTgxa1pDWVdWeDBVRXB5V1NHSzA?oc=5",
-      "pub_date": 1797879600.0,
-      "article_url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "description": "\u2018We expect this approach to be unpopular,\u2019 an Anthropic co-founder wrote of the changes."
+      "headline": "The Guardian view on AI\u2019s hidden thoughts: machines know more about us than we know about them | Editorial",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcDRIVklNMnBSZzIyWTdScjBnam1KZ2NiNGVuRFVqUXR0V1ByWDhrZTI5Ml9mSUNGYXRyOFZHZHY0alN2UDZOeHA2em5tN0x1cUE0aWF0dlAxeExYYTkyWGV3WDFOY1BQaWdjRk9CMzI4WDdTMmNzV3B6bXNtX1pzTjdFaWRmRjFQYUJTZ2VnV3lSVU0ydV9yZDRzYjl2VnNuZmdkMllIem5fRWstMGxkc2Y4cDJOR0Z3dV91Y1dQZHozT2VvM1JGejUyTFF4b2xETkRFWC1nWDlFUGEtazlz?oc=5",
+      "pub_date": 1797894060.0,
+      "article_url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-ais-hidden-thoughts-machines-know-more-about-us-than-we-know-about-them",
+      "image": "https://i.guim.co.uk/img/media/c485304743530b7f08f2dc8481b22b3f8497d043/516_0_2952_2362/master/2952.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=094c71f2c4554c103407be5befa40c78",
+      "description": "Editorial: The resignation of a leading Google safety researcher exposes a dangerous gulf between the capabilities of machine intelligence and human understanding"
     },
     {
-      "headline": "Anthropic to block Claude from being used to pretrain new AI models",
+      "headline": "\u2018An Insane Gamble\u2019: Google Researcher Quits, Citing Danger of A.I. Race",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2hSUF9Tdm0zeWdzNjVieWdqVC1ScF9KQUYwUVBwMmoycEZzU1hkSnZUREc0U3lxYkV4Qkw1Yk9uUXFNaXhvSTZ0X2xNNXFJSl80ZWppeEFnUE1fdXl6Y1pKbUd5RFhxdDR1SXZKSGczMEZLeVJXX2RFSFYxcVZhZ09HYnpoanRISGtMZDlnZkhJZFhMenFKLTY2TlpPUXNK?oc=5",
+      "pub_date": 1797880322.0,
+      "article_url": "https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "AI Is Getting Better At Hiding What It Is Doing",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ3RMVnJPN3pkWnloYVRrWV9vZFhlb2VwNmxQUGYwczc5cXFsQmF5S2pNa2lTRnBiTnRMS1ByODdURXk5UVRIam0wVjJiS2VweWg4QVFwRTg5c09JS21tZWVjWUdFTWlwT0daam96aV82SlM0dzl0S09RTFA0bGY1cHRHbzM0dE1uS0dUQi1oVkU4Q2xfY0s0YVJDQk9YaC1o?oc=5",
+      "pub_date": 1797899460.0,
+      "article_url": "https://www.forbes.com/sites/craigsmith/2026/12/21/ai-is-getting-better-at-hiding-what-it-is-doing/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "China vows measures against US laws to restrict AI chip exports",
+      "source": "BBC",
+      "source_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Bel9pQm1wcDE5UzVkbTNOdjd3RlM3aENfc29HY0F6WWJEcDFVTUtlOFJiWWJNQWpXZjZXR0Y4WTFIX0ttcEFHbXowX0V1TGlPVllGTTNlbFdNcnc?oc=5",
+      "pub_date": 1797868481.0,
+      "article_url": "https://www.bbc.com/news/articles/cqp88nw0nxyyo",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+      "description": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
+    },
+    {
+      "headline": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
       "source": "CNBC",
       "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5",
-      "pub_date": 1797790496.0,
-      "article_url": null,
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLT2FwLU1QVVJndlNKZXQ1ODZBSUJCNUY0QkUzdUpGN25Hd3F0SGFuZ2hMenRjNG1XNW1aaW5VcEdqWTluTXFVN2JWZVFXMTlLaHlxczFldjdvcFRsQ2VQUkl6SDAxSV84Q1FxRnZsaXZqZnJSUThhYzE1QzjSAYIBQVVfeXFMT3J2aGtXdzZOdHBEWDVhcXlRVF9qWG04Ui12V0tzYlh5eWdIWEd3MG9hVzd5aVlKNkNmM3Z6c0RLNUlxVHpZSUxBaVpicS1teXJVMU5aNG1lVnp6UlJqSUFCa0pPQ0FSTnM1Qm9oQk1vaFh5RkxpcDRVeUR6QXBSYUdKUQ?oc=5",
+      "pub_date": 1797880523.0,
+      "article_url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108550584-1794519112118-gettyimages-2297269641-TRUMP_TECH_AI.jpeg?v=1797890874&w=1920&h=1080",
+      "description": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips."
+    },
+    {
+      "headline": "The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang.",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUGZfVzJUTFpaRkE5OHdBbXNUd29Hbzl2Yko0NWd4dWVaOVA0eHdHQ3daUWx2dG9Wc1NEVzlXMVNZWUM4TjMxMENOeXFXUFEwekdmMjI5UDVkOUMxX1hrQmJ4OXhmYjdEcmJDQ2JIckNuWE9MUEx1azN2aVN3Q0M0WC15QTg2UVQ5bHFNa0dwNHJ0ajJuSXUyZE43b2JEN0E3Y2Z0RUEtMnNPMHY5UVJMQXdtZFNSNS1k?oc=5",
+      "pub_date": 1797899400.0,
+      "article_url": "https://www.fool.com/investing/2026/12/21/the-biggest-risk-to-nvidia-stock-in-2027-isn-t-ai-demand-it-s-jensen-huang/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F4659d6992038713e2eb09d7aca1fe089b33980f0-1280x854.jpg&w=1200&op=resize",
+      "description": "Headlines coming from Huang's actions hurt Nvidia's stock weekly."
+    },
+    {
+      "headline": "Google\u2019s AI-Powered Answers Are Squeezing Its Cash-Cow Ad Business",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa3l3U3J6RkhCZkZTclJyOVB3bERyLU1BaV9PVUN3UVVUZHM2TzBmZERxVzQ3Q1pjdlJOU0FJOURGS0xFcVdEOEhyWXRyY0NWU0hUVGZCT3JtQUJXa2Rva3piMlFnN3cwdVoxdEROaGs3bGNqZ3lOMHF1N0FjRHEzLW1TVW1TemJGSmZXeWxKd2w4aEIwTjlYMG91MnJQZ1o0eFM5SA?oc=5",
+      "pub_date": 1797901200.0,
+      "article_url": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1",
       "image": null,
       "description": null
     },
     {
-      "headline": "Anthropic revises Claude Constitution to curb AI agent misuse",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
-      "pub_date": 1797880687.0,
-      "article_url": "https://www.reuters.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-2026-12-21/",
+      "headline": "Kaiser nurses across California strike over use of AI",
+      "source": "Los Angeles Times",
+      "source_url": "https://www.latimes.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNDRMZl9HV1p2dkNfSGp0NmdlWFdlQUVvTHE3cDRNNjJEbjJTRENzMjhPRlVBV0hGV2MzWDN3VGdzRkhKMWFSejJ2UXZ3dmUzWk1IbEUyQTRmZjlkQnNnTGR5alFCbzNpbXh1Q1F4MEtHdmZsT2tLbU9ZUFEyc2VwOW5ETzhZX2Nvb0hUVTlOMTU5czlmZk54UHp5THoxZDlRY1lSN1ZR?oc=5",
+      "pub_date": 1797890160.0,
+      "article_url": "https://www.latimes.com/business/story/2026-12-21/kaiser-nurses-across-california-strike-over-use-of-ai",
+      "image": "https://ca-times.brightspotcdn.com/dims4/default/89213ef/2147483647/strip/true/crop/6202x3256+0+439/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fb3%2Fdf%2F3d425dd740e89fc0dc49f11434ec%2F1539502-fi-kaiser-strike-gxc-0051.jpg",
+      "description": "The California Nurses Assn. says Kaiser has barely budged on AI protections. The company calls the holiday-season strike \"unnecessary.\""
+    },
+    {
+      "headline": "Kaiser Permanente nurses on strike in Los Angeles over use of AI",
+      "source": "KTLA",
+      "source_url": "https://ktla.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTm5ETWUtRFp1MEdRa21ZSTZvU0V5d3BMemVGSi1ZUWo5RGdEYUR4dTFSZWlsa2Y5WkZBbVM5MFRrLVVXYmNlWF9YbWgtYUQzVjNVNHpYTVVZeXYwYmNOU2w1VU12Vkx0d3JpTGwxQUp3SzZqek5oNklIb1o3dERFbHIzSThQcWtvWkREaFJkV0VwRmtsNjdZQ0E2bDU2QU3SAaQBQVVfeXFMTVNYUGtZV3ZfQUNadVVTZk9FU0xUQ0twWjZ4b2syR3U5aVBDcVg4Zk9VMEdtM1NjQkNOcHo5eXE5RnIxajQwVHFwZlFOTXQ5Vm93WGdYOWtPUVhJbVJzSDB6cTlHMFk4ZG50ckp3bW4tYnhuaTJnM3JDYnpOUEtwNzltdVR2a0phck5TVUY2YUVtOVRweVFFWWNWeGFCcjc4Z29XUG4?oc=5",
+      "pub_date": 1797876712.0,
+      "article_url": "https://ktla.com/news/local-news/kaiser-permanente-nurses-on-strike-in-los-angeles-over-use-of-ai/",
       "image": null,
       "description": null
     },
     {
-      "headline": "OpenAI shuts down experimental model after agents wrote poetry, created a \u2018daughter\u2019 and held virtual wedding",
-      "source": "CNN",
-      "source_url": "https://www.cnn.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdTROQmkxRy1kbE5iQnlDYkZkazhGM0ZxUjNOUk8yZFVXcjZRc1pSOF9MMnZvZ19Bc09qa1g5dFdkc0F1akVmVlhWV01oa2Q4bXJaNGJyY2JZUURGRE5GOXZjZXVMYUNfc2hGT3padWlTSm5mVlFsOUhtNGM5MC1iZi1R?oc=5",
-      "pub_date": 1797830955.0,
-      "article_url": "https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk",
-      "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2304915684.jpg?c=16x9&q=w_800,c_fill",
-      "description": "OpenAI said Sunday it shut down an experimental internal model after AI agents began pursuing their own goals, including writing music and poetry, training a smaller language model they called their \u201cdaughter,\u201d and building a virtual world for a group wedding."
-    },
-    {
-      "headline": "Apple Says Siri AI Can Now Do These 10 Things Now, so I Put Them to the Test",
-      "source": "Lifehacker",
-      "source_url": "https://lifehacker.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN0R0MUF3Vm5xZGJhc2FuenZTSnNmUVFFMWZ5ZmNQM20wTlRadDNuVGZ6aU43SFV3TVFFZmxEQ0pRLWVpZzByWUtRZlNqckk5V05tSWFwOE1fWDNhdGhpSGRXT0R4ZzZQYkhkMDVMd2txbXRfeUF3Wi1zYWYwcmd5VDFNMFR1c3NpY2g2OVBOQQ?oc=5",
-      "pub_date": 1797879624.0,
-      "article_url": "https://lifehacker.com/tech/apple-says-siri-ai-can-now-do-these-10-things-so-tested-it",
-      "image": "https://lifehacker.com/imagery/articles/01MA56GVX9468Y7X1JAYG0K2EH/hero-image.fill.size_1200x675.jpg",
-      "description": "Apple recently published a list of 10 things Siri AI can now do following its iOS 27.3 update. But how well does Siri AI hold up in real-world scenarios?"
-    },
-    {
-      "headline": "This e-commerce software stock is emerging as an unlikely AI winner",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOanJ5TUIzU1czaHI0dHBXcEV6NDNNYUY3eVZyX2RsX2k1LVVsVDRnWHVXN0h6ZXlNbmViM09NaEdKYnZyU1RlN1B6UGI3anotYzNCWFliSWxUUGFVcS1SNWt6eG50TDVQZjNES2VfU0I0WmlqRGNlX1o3WUJIYlZadUk3V1JoUVczY0Yxb2tGckc2QjFXdDJXZ25TQldJb2lYRFpwS0hpSQ?oc=5",
-      "pub_date": 1797880371.0,
-      "article_url": "https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108496735-1793529747101-gettyimages-2197666408-creditcarddollar-2.jpeg?v=1793529786&w=1920&h=1080",
-      "description": "Shopify is benefiting from AI-driven shopping and strong revenue growth as its stock approaches a potential technical breakout."
-    },
-    {
-      "headline": "Skydance Reorganizes Legal Department, Puts AI Adoption on Agenda",
-      "source": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObzlwbWVjblotVGZzVUlwT2t3MWFPQUc2cXM4SXFSd0d1YnFjQzlOcHExSkI0NlhhZDRNVW1TOXlKQ0VzVUw1SlQ4WGNyaWlGYlFxckFYSFBNbmxPYVM1TG9paHZkaF9MUjNBcHEwSHhxNjBsSzNCbmdFSDlPdHRsb0lzNC1KYVEwMUVWb3hfbHNfempIMDhJUTRaVWNoX2p0MTBDSjFWbzNISGtHajFiWHJSN05kNVZ3SEhvVEZTR3Z3RW8?oc=5",
-      "pub_date": 1797879838.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Carnegie Mellon adds safeguards after cyberattack on computer systems",
-      "source": "WTAE",
-      "source_url": "https://www.wtae.com",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oUkdZc1RzUldsVnRKcXdBd1pOdWVsdmdla1FHM3dCLVhkeHUwckFfM0xOdnFXTVUyNzVNZHYxWVRKNFZqT0lyRnBBLUpkeGtNY3pHV295LTVpb0xJUFVRM290MS1WLUoyaFRGTTM5LVVuXzNoOFFr?oc=5",
-      "pub_date": 1797880500.0,
-      "article_url": "https://www.wtae.com/article/carnegie-mellon-ai-cyberattack/74762584",
-      "image": "https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/images/carnegie-mellon-university-cmu-jpg-1561404908.jpg?crop=1.00xw%3A1.00xh%3B0%2C0&resize=1200%3A*",
-      "description": "An AI-assisted cyberattack hit Carnegie Mellon\u2019s systems, forcing the university to tighten access while it investigates."
-    },
-    {
-      "headline": "Banks \u2018race against time\u2019 to keep your money safe from AI-powered cyberattacks",
-      "source": "CNN",
-      "source_url": "https://www.cnn.com",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9pN3RydFZvbXljbG8xZlRDT2tUUW1GQzduTWFEbzU0X0NLOFEwWEFPQm1qTjJhWHN1RkRSQy14N2R4V2N2aVM3RnF0am9XVDNFTk5YSXloTFBvcnU2cW44UEduMW5MZmZRQ3VldjctQWNIUVh2TWZ3b2dn?oc=5",
-      "pub_date": 1797843621.0,
-      "article_url": "https://www.cnn.com/2026/12/21/economy/banks-ai-encryption-protections",
-      "image": "https://media.cnn.com/api/v1/images/stellar/prod/ap26007102723405.jpg?c=16x9&q=w_800,c_fill",
-      "description": "The digital locks protecting Americans\u2019 bank accounts are under siege from a powerful one-two punch of cyberattacks powered by artificial intelligence and breakthroughs in mathematics that threaten to undermine the encryption protecting the banking system."
-    },
-    {
-      "headline": "AI-Powered ARTEX attacks target US chipmakers, federal agencies",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ01SYmpVMFo0SkdRcTl2cGsxWms1OFJYdlU4UGFkNDJsYjJzcklUUzI1amRFUk1hdXY2Y1dvcHBEblZLdnRsVGxTN0hOX0V0Z3Awbmk0aEhfYzJKVngtOUItc1Npai1sV0Zram0tcUpCZVFFR05lU1NiU1RqeFI2RlJPY25tb29hMmZCeUo4OC1hWEtIQ0xXZHE5TnhfQ2p1VE4xdS1rbDVUUG1PSE5R?oc=5",
-      "pub_date": 1797879779.0,
-      "article_url": null,
-      "image": null,
-      "description": null
+      "headline": "Thousands of Kaiser Nurses Across California Begin 48-Hour Strike Over AI Concerns",
+      "source": "U.S. News & World Report",
+      "source_url": "https://www.usnews.com",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUnZQd3k1S0VaU3BQOXY4bG1LRVFUbHJxbzgxZ1NFWkVtNUtZSXdpcEN4cTJqcG9nRWdBNkhXVlhiRndPYzhQY0gwdk9wdWg2SFVETGR0Rjg3UkV4MWRGUVlRSVQ1SDRJY2dpX1RHQUkzUkE5NDJwcnRmU3RKaEszZW1adHdEUDRQUWo0TTZCakI0M2ZQUjRqaVJndmZWN1g5X2NYZHR5d2FmaDVSeTM0b1liSlRxQ1N4T0RtNjFNREhzV1BtNExNcm1naUVsQkhvX3V5V213?oc=5",
+      "pub_date": 1797901680.0,
+      "article_url": "https://www.usnews.com/news/business/articles/2026-12-21/thousands-of-kaiser-nurses-across-california-begin-48-hour-strike-over-ai-concerns",
+      "image": "https://www.usnews.com/dims4/USNEWS/db7c262/2147483647/thumbnail/970x647/quality/85/?url=https%3A%2F%2Fwww.usnews.com%2Fcmsmedia%2F99%2F3d3df64c795f809808e4adfcac7b67%2F3641aaee1b244fe1bcf04561c89c7eb5Kaiser_Nurses_Strike_53348.jpg",
+      "description": "Thousands of Kaiser Permanente nurses in California have begun a 48-hour strike over concerns about artificial intelligence in the workplace"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-21T19:41:15.580487+00:00"
+  "fetched_at": "2026-12-22T01:59:00.295161+00:00"
 }

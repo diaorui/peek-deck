@@ -33,20 +33,6 @@
       "site_name": "ft.com"
     },
     {
-      "title": "Is Bitcoin Going to Zero?",
-      "url": "https://news.ycombinator.com/item?id=50898562",
-      "hn_url": "https://news.ycombinator.com/item?id=50898562",
-      "author": "crazyeye",
-      "points": 2,
-      "num_comments": 3,
-      "created_at": "2026-12-14T23:07:00Z",
-      "object_id": "50898562",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": null
-    },
-    {
       "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Plan Dubbed 'Waystone'",
       "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
       "hn_url": "https://news.ycombinator.com/item?id=50953025",
@@ -143,9 +129,23 @@
       "description": "The Dutch Senate passed a new Box 3 wealth tax system that taxes bitcoin held in a personal wallet on its yearly change in value from 2029, while a switch to taxing gains at sale from 2030 needs a new bill.",
       "favicon": "https://cdn-ileamcn.nitrocdn.com/BngESKHdyFjXuZbvyAhEMmtQtwLKSKkU/assets/images/optimized/rev-846bf38/bitcoinmagazine.com/wp-content/uploads/2024/09/cropped-Bitcoin-Magazine-glyph-black-01-180x180.png",
       "site_name": "Bitcoin Magazine"
+    },
+    {
+      "title": "Regulation \u2013 Nigeria Opens Virtual Asset Office to Coordinate Crypto Regulation",
+      "url": "https://bitcoinke.io/2026/12/nigeria-inaugurates-virtual-asset-office/",
+      "hn_url": "https://news.ycombinator.com/item?id=50901823",
+      "author": "DavGit",
+      "points": 1,
+      "num_comments": 0,
+      "created_at": "2026-12-15T07:03:57Z",
+      "object_id": "50901823",
+      "image": "https://bitcoinke.io/wp-content/uploads/2026/12/Central-Bank-of-Nigeria-Governor-Inaugurates-the-Nigeria-Virtual-Asset-Office-in-Abuja-BitKE.jpg",
+      "description": "JOIN US ON TELEGRAM The Central Bank of Nigeria has inaugurated the Nigeria Virtual Asset Office (VAO) establishing a shared operational base for financial regulators and security agencies to coordinate oversight of the country\u2019s virtual asset industry. \u00a0 Central Bank of Nigeria (CBN) Governor, Olayemi Cardoso, inaugurated the facility in Abuja on December 11 2026, alongside Securities and Exchange Commission (SEC) Director-General, Emomotimi Agama, and representatives of other participating institutions. \u00a0 Declaring the facility open, Mr. Cardoso reaffirmed the importance [\u2026]",
+      "favicon": "https://i0.wp.com/bitcoinke.io/wp-content/uploads/2022/09/BitKE-Logo-Dark-smallS.png?fit=161%2C121&ssl=1",
+      "site_name": "BitKE"
     }
   ],
-  "total_hits": 13,
+  "total_hits": 12,
   "has_metadata": true,
-  "fetched_at": "2026-12-21T19:40:50.992146+00:00"
+  "fetched_at": "2026-12-22T01:58:26.925570+00:00"
 }
