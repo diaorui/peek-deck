@@ -5,14 +5,34 @@
   "search_query": "ethereum",
   "articles": [
     {
-      "headline": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
+      "headline": "Bitmine (BMNR) stops buying Ethereum (ETH) after reaching 5% supply goal, Tom Lee says",
       "source": "CoinDesk",
       "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa05VZTJfSUtiUjkwVTBpV3d6cTU5MVdsajFLX2IzZnMxMHBraEtiS2thakhKaEhoam4zT0h5LXQxN0sxWUVoSjFRZ2l5Tk8xT1NnZlEwYVRiWWNhemNKeFRFZ3hiR3pQdG5ydzNEQVlZTnh0eG1DQ0R2UGZVbDZzWUpHQjE1VjhaM2VLMWFUTWdfd2NaRkJ4U1dyYl9yR1JmTUxvaE4wVWtwNkFSMkNLamxQaU5lMHdzV3Nr?oc=5",
-      "pub_date": 1797831266.0,
-      "article_url": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSGlIVDhVcjV3Y2RQdUJkUnlFUmJXckR3aGZ1SnRJSjdDbzdNY0FsRUJaaWYyYjh1YXhXREhnaUk5S2liRGVFR1ZoMEkzblAwZHA0Z0dpdU5uemh2b29aUjBPeTlPTVBiSm5mNXh2Qmk3Q0xnd1BpM21LRG5Gd09SZGRxVWFFRy1iVUpBYkZUSXZTWWpDQVU3bzh5clFGczRNaHUwT01DdGNMWVhHLXdjcUtpY3hjVnJhV3dhNGVMM0NGSG8yMDhfVlhRYkJrekRZVzl2Mw?oc=5",
+      "pub_date": 1797871794.0,
+      "article_url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Bitmine Hits \u2018Alchemy Of 5%\u2019 Goal: Tom Lee Claims BMNR Plays \u2018An Important Leadership Role\u2019 In Ethereum",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ0R4Qjd6LWF4RWpWRzh6djI3RlN3MVJ6RDVYNXB6MUx1Ml9aWDkzYzgtSjhvMkNMNnYxa3F1aVkzN2ZTc2FnVktqbjhwZTQ3a2o3MkM1SENQTEN5emRFUzQtQTQyX0dYZG4tM0EwMEE4RVlKVmRDbGxKTmdrM1hhSWtodDVCM0ljSTZzc1BickZUNk82RlpZ?oc=5",
+      "pub_date": 1797866707.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitmine-hits-alchemy-5-goal-152507417.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/150e1e1d0a50d1673a0ddf82617793340d9e4bc6e2cedd862a860c1107ecc08e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fc7c6655ebfd3ef12b9b885280447faa2.jpg",
+      "description": "Bitmine Immersion Technologies purchased 6,548 ETH over the past week, bringing its holdings to approximately 6.12 million Ethereum."
+    },
+    {
+      "headline": "Tom Lee's Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
+      "source": "The Block",
+      "source_url": "https://www.theblock.co",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSjd1N2ZnMXlaMmgxLWxyUk5tSWRabkxYVWFNRjBBZmRmY0JUaUhSWktuYTI1Mm9GUEkwOEVuc2pXS3ZENXZvcS1HTHhTNk84WExJWF9GOGJUQ1JuMEtEa01kZ25JOTVrU2NHZmQ2eEFWcU1oYndHWTQ5cGgtXzZjemxXbWEyZ0FDMjMwcTcwR21GT0FCRGdKbHlBcFQ0emNYQ3pjdXNJOS1pNHU0bTViX3VURHlRTFphNW5aNTEwZzRBdFNlc1ZaZmpHeTJ6RVpnWU9PY1o1a0o1Zw?oc=5",
+      "pub_date": 1797864000.0,
+      "article_url": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2265781260-scaled.jpg",
+      "description": "Seventeen months of uninterrupted buying puts Bitmine at exactly one-twentieth of Ethereum's supply, with most of it staked."
     },
     {
       "headline": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
@@ -25,44 +45,44 @@
       "description": "Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy."
     },
     {
+      "headline": "Bitmine Crosses 5% of ETH Supply as Price Gains Outpace Its Weekly Buying",
+      "source": "unchainedcrypto.com",
+      "source_url": "https://unchainedcrypto.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZjNOaVVwV2FHeE5lSnlTZUNDZ25reXMzajF3WTNCY0xDZGl1M29lVjRTSE5sQnI0X3ZlZjR6TUFsamxIOFQxMGh1OGs0bnl6YmZNcGpjcXdaYUxRWnJpaGphcUFJRldDbGl3OEpxTFZUNnNQVldTbll5TkVfNGpVellNdzBrQXZUaFhGSjdnM3ItTVRYTHAzT2sxalV0dXhVV09B?oc=5",
+      "pub_date": 1797871500.0,
+      "article_url": "https://unchainedcrypto.com/bitmine-crosses-5-of-eth-supply-as-price-gains-outpace-its-weekly-buying/",
+      "image": "https://unchainedcrypto.com/wp-content/uploads/2026/12/2026-12-21-bitmine-5-percent-eth.webp",
+      "description": "Bitmine's 76th straight weekly purchase was its smallest in at least three weeks, but it was enough to push the company past 5% of the 122.3 million ETH supply."
+    },
+    {
+      "headline": "ETH news: Ethereum plans to suspend a key security penalty over quantum attack fears",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHhsb1hIZGtOTTBidWJ0c0xsSEhEWjRhRGptNDMzcmVSVlc0UVEzOGlkdTR1ZmhJMnI4anA4bGt2Qm1uMTJRMklYY2tpT21KTkNQMWQyWllrRFJ5MVhDbTA3X0Q0QU1EQXpnQ0NIaUFvVjVqSXdrWVF6aDg2VlRGbUlLRDY0dUNSMlRhakxzazV2YS03UGt0Y1JobkhZTWdRMzdSTG8xRmIxRlNjeExXXzRn?oc=5",
+      "pub_date": 1797857368.0,
+      "article_url": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "Can Bitcoin, Ethereum, and XRP bulls defend key levels?",
       "source": "FXStreet",
       "source_url": "https://www.fxstreet.com",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTUZfTWdyUzdGUFBrT0h6ZHgxOEVwVVQzZUJnczBVLVE0SUdtNk1sQ2pXTXhteHhuVXJUZUF6aFZRenVTalVBUWVkU09RZFpFdWlkbUJwS3hXbktYTHRnb2ZxRTZPNkdsYzZYc3dHNktDWHFTZFRkZ0doWXZFdGRIcWlabDJkRnlxdGhaWXdFRl93bHFHX25WbnIzMU9reF9XdHBLeDNzQ2FYRlRnYWxTa0hVTjJCUkMwbm05RXZBNG5KUnBSTjdyeUJUN0l6Zm1fQ3Y0T2Ffc08ydG8?oc=5",
       "pub_date": 1797826247.0,
-      "article_url": null,
+      "article_url": "https://www.fxstreet.com/cryptocurrencies/news/top-3-price-prediction-bitcoin-ethereum-ripple-btc-eth-and-xrp-face-renewed-selling-202612210410",
       "image": null,
       "description": null
-    },
-    {
-      "headline": "Bitcoin Fear, Ethereum\u2019s Rebound and the Altcoin That Standard Chartered Thinks Could Explode: This Week in Crypto",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSF8weUY1UzVWZzIwSEJXcVYwUnI3dVlBdG9OaWZZd2RfckhlcXZBY1hyUGZlYzVHLXc5Y2Vnd2xsRzZJMXNIWHRpWGxGSTVQVFVRNlNxVG5fY3R3cUJLSTAwbDNrU2w4SzhuUk56dWJ4U19za0RKTm9kQlhTMWZpY0dTU0hkVVdiX2dDSTJIYkdlQ0pCaFZHRFFSNXpKdWdZdTdwMjM1UWM0RVlJZGtnTUdYVm56X0JESlFkVlJza3N0S3hhYUl2TlNyVkpSa2NhUFNRNlpNN1JiVjZuOUFYZjlZUUZtVWltWTFNUkU3N2lJR0VOSjRDMGF1N3BUTzN5?oc=5",
-      "pub_date": 1797773972.0,
-      "article_url": "https://www.tradingview.com/news/benzinga:5b463984f094b:0-bitcoin-fear-ethereum-s-rebound-and-the-altcoin-that-standard-chartered-thinks-could-explode-this-week-in-crypto/",
-      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "description": "Crypto markets swung between renewed optimism and familiar caution this week, as Bitcoin, Ethereum and several major tokens tried to recover from recent weakness.Meanwhile, analysts highlighted sharply different themes: record Bitcoin short interest, a potentially massive Arbitrum forecast, shiftin\u2026"
     },
     {
       "headline": "Current price of Ethereum for December 21, 2026",
       "source": "Fortune",
       "source_url": "https://fortune.com",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUSWxWZDE3MXBNa0Q5WHNibkktTkxkOWVjRjFDc1FaUGpVYnpEVzFJa0hkZkY2bDZOSU5LaVNUU3NlQ084RFU1b094aDVwT3pnMXBRUkFsZV9oT2lsNzh4aC12MGUwaUJO?oc=5",
-      "pub_date": 1797854400.0,
+      "pub_date": 1797872607.0,
       "article_url": "https://fortune.com/article/price-of-ethereum-12-21-2026/",
       "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-21.jpg?resize=1200,600",
       "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
-    },
-    {
-      "headline": "Solana Plans a Quantum-Safe Upgrade for February. How Far Behind Is Ethereum?",
-      "source": "24/7 Wall St.",
-      "source_url": "https://247wallst.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZXBfMFN0TWJ6RUFLUkhtZWVSSVVlWHUtLWh5YTh6VVJkZFFCSVdMUHdCcDN1RUwtM2JXUFZ6aG0tTzBCZEVWZHIwNlNqU0FDOEZOSVN5UXJuUEMtM0RDbWpOVmxvRmkwTFBzN0xhNTFnN3g2dy0tc1FOVHY1YWx3bkg1Y1ppc09tZHoyZlI0U2VJLU13QU1MMVdPQTlRYy1lYVlTdHJRNnFWMlU0ZW8xOU85bXFpb3lWWml3SExSNVJaV1ZBeEJFLWhlSzE1MnM?oc=5",
-      "pub_date": 1797877920.0,
-      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/12/21/solana-plans-a-quantum-safe-upgrade-for-february-how-far-behind-is-ethereum/",
-      "image": "https://247wallst.com/wp-content/uploads/2026/11/shutterstock_2479894035-scaled.jpg",
-      "description": "Solana targets February 2027 for quantum-safe signatures. Ethereum scheduled its upgrade but hasn't set a date. Here's how they compare."
     },
     {
       "headline": "Zilliqa has frozen its blockchain. Who can claim ZIL on Ethereum?",
@@ -75,36 +95,16 @@
       "description": "Who can claim ZIL on Ethereum after the Zilliqa freeze? Check which wallet and staking balances qualify and how exchanges will handle the move."
     },
     {
-      "headline": "USDT's (brief) flip of Ethereum in the rankings \u2014 A sign of dollar strength or crypto weakness?",
-      "source": "AMBCrypto",
-      "source_url": "https://ambcrypto.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ0wwZDNxNFdhSGpCWGx5NWF1VmRmZ2djRzJjYS0wNldydWVLcGc1UW5zV0VlWWRnQ0ktWUpEanJjR3U5ZU4yYVBvckp4RjBNZDVMZ0Z6YVc4NnpnaVctZlRhV0Q3X1M2NS1jYXRxZVcwMEZxUkprWlYyTDEwSWdLNHM1N1V3Ty1JZWNUcGN0WTE1MWpuODJTVTBoakpsLXNaNzFNU25PSnpVT1ZweWhYYkt3?oc=5",
-      "pub_date": 1797807645.0,
-      "article_url": "https://ambcrypto.com/usdts-brief-flip-of-ethereum-in-the-rankings-a-sign-of-dollar-strength-or-crypto-weakness/",
-      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/Ritika-12-1-e1797496768673.jpg",
-      "description": "From Fed policy to dollar debasement - Here are rhe macro forces behind USDT\u2019s rise!"
-    },
-    {
-      "headline": "Ethereum ETF Draws Fresh Capital as ETH Endures a 45% Quarterly Slide",
-      "source": "TipRanks",
-      "source_url": "https://www.tipranks.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVlkxYjFHQXpBOFRxTTBoSnNSUHUzanc1V3lNTEwtVUg0N0lFei1fbU1XNHJuQzlreTIyQjhhem9oajRlMnhsN1ctcXVETjdaQ1V0ZV9tM0dZLWNNak1LODJ2aEEzM2dBbERFUWhTbXk2U1pVRGNmR0liLUtwN1Z3ZW1RTDFfR1JNVXdrWHNIWXB3S2IwNWxPUjZEN29lNWdwSzE0U0YtRzl4MmFrTGdNYzYxQUdzZw?oc=5",
-      "pub_date": 1797847464.0,
-      "article_url": "https://www.tipranks.com/news/cryptocurrencies/ethereum-etf-draws-fresh-capital-as-eth-endures-a-45-quarterly-slide",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Ethereum (ETH) Price Prediction: $1,519 ETH tries to hold above $1,479 support as ETF flows turn positive",
-      "source": "Blockchain News",
-      "source_url": "https://blockchain.news",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORGpicVp5T2ZqbkI4bXpGZWd4ZHJHeENLTkQ3UTkxR1lyTl85ZGw3NVp3XzNscG41SlN0a0I0ZUNOTUMzTTV4WlExRjlZSFBGLWF6aTlyWDhicmVielNQZS16c0UwbzRVWS1rWFNOMGRBLUVwZ0E1Tkh5ZHQyenlFNUNXcjI4V2VpdDd1T3pkbzA?oc=5",
-      "pub_date": 1797836520.0,
-      "article_url": "https://blockchain.news/news/20261221-price-prediction-eth-1519-eth-tries-to-hold-above",
-      "image": "https://image.blockchain.news:443/image/4888C8C06C69C937D41409E0DD3C644CD29D2913F0422E39B0814B96B333883D.jpg",
-      "description": "Ethereum is trading at $1,519.42 after a 1.65% daily decline, with spot volume at $407.7 million on Binance and a neutral 8-hour funding rate of 0.0030% on..."
+      "headline": "Bitcoin, Ethereum, XRP, DOGE Could See a Santa Rally \u2014 But There's a Catch",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdFFOam1TNEdvMVA5YkJta0lrU3JJYmc4QXBEbnJuZS1YVTFTdmw1QTJWTGJ2aXA2eDBhVDhKaEJjVGpGSGxORlU2TG1qaHBaQVZTSXNhdnZhbm5YZTdLb09zT25WSWZ6dkxLd2dZdGNDTlBVMmpBRFlfaUVHLUUyT2d5dG5WclAzbVp4OFNMTlp2d1BUOE00UlpfUEc3dHJSYWhxc1FuanQ4QmlxNUs1T1d3YXkyZHQzRzM5QkxveEVrS19lZ3Rv?oc=5",
+      "pub_date": 1797886807.0,
+      "article_url": "https://www.tradingview.com/news/benzinga:1ad97f5e3094b:0-bitcoin-ethereum-xrp-doge-could-see-a-santa-rally-but-there-s-a-catch/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "Bitcoin CRYPTO:BTCUSD, Ethereum CRYPTO:ETHUSD, XRP CRYPTO:XRPUSD and Dogecoin CRYPTO:DOGEUSD rebounded nearly 5% to 12% between Dec. 15 and Dec. 20, reviving hopes of a Santa Claus rally despite persistent bear market conditions.Historical data shows how the current bounce compares with the 2018 an\u2026"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-21T19:41:25.066750+00:00"
+  "fetched_at": "2026-12-22T01:58:54.981443+00:00"
 }

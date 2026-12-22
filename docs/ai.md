@@ -3,7 +3,7 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-21T19:41:27.256645+00:00'
+updated: '2026-12-22T01:59:02.269535+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
@@ -18,9 +18,9 @@ data_types:
 
 AI news, discussions, and developments
 
-**Summary (as of Dec 21, 2026 19:41 UTC):** Top headline: "Anthropic debuts new models with controversial restrictions on AI research" (The Verge).
+**Summary (as of Dec 22, 2026 01:59 UTC):** Top headline: "The Guardian view on AI’s hidden thoughts: machines know more about us than we know about them | Editorial" (The Guardian).
 
-**Last Updated:** December 21, 2026 at 19:41 UTC  
+**Last Updated:** December 22, 2026 at 01:59 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -123,75 +123,75 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 ## Google News: "ai"
 
-**[Anthropic debuts new models with controversial restrictions on AI research](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions)**
+**[The Guardian view on AI’s hidden thoughts: machines know more about us than we know about them | Editorial](https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-ais-hidden-thoughts-machines-know-more-about-us-than-we-know-about-them)**
 
-‘We expect this approach to be unpopular,’ an Anthropic co-founder wrote of the changes.
+Editorial: The resignation of a leading Google safety researcher exposes a dangerous gulf between the capabilities of machine intelligence and human understanding
 
-The Verge • 41m ago
-
----
-
-**[Anthropic to block Claude from being used to pretrain new AI models](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5)**
-
-CNBC • 1d ago
+The Guardian • 2h ago
 
 ---
 
-**[Anthropic revises Claude Constitution to curb AI agent misuse](https://www.reuters.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-2026-12-21/)**
+**[‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race](https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html)**
 
-Reuters • 23m ago
-
----
-
-**[OpenAI shuts down experimental model after agents wrote poetry, created a ‘daughter’ and held virtual wedding](https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk)**
-
-OpenAI said Sunday it shut down an experimental internal model after AI agents began pursuing their own goals, including writing music and poetry, training a smaller language model they called their “daughter,” and building a virtual world for a group wedding.
-
-CNN • 14h ago
+The New York Times • 6h ago
 
 ---
 
-**[Apple Says Siri AI Can Now Do These 10 Things Now, so I Put Them to the Test](https://lifehacker.com/tech/apple-says-siri-ai-can-now-do-these-10-things-so-tested-it)**
+**[AI Is Getting Better At Hiding What It Is Doing](https://www.forbes.com/sites/craigsmith/2026/12/21/ai-is-getting-better-at-hiding-what-it-is-doing/)**
 
-Apple recently published a list of 10 things Siri AI can now do following its iOS 27.3 update. But how well does Siri AI hold up in real-world scenarios?
-
-Lifehacker • 41m ago
+Forbes • 1h ago
 
 ---
 
-**[This e-commerce software stock is emerging as an unlikely AI winner](https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html)**
+**[China vows measures against US laws to restrict AI chip exports](https://www.bbc.com/news/articles/cqp88nw0nxyyo)**
 
-Shopify is benefiting from AI-driven shopping and strong revenue growth as its stock approaches a potential technical breakout.
+It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.
 
-CNBC • 28m ago
-
----
-
-**[Skydance Reorganizes Legal Department, Puts AI Adoption on Agenda](https://news.google.com/rss/articles/CBMiwwFBVV95cUxObzlwbWVjblotVGZzVUlwT2t3MWFPQUc2cXM4SXFSd0d1YnFjQzlOcHExSkI0NlhhZDRNVW1TOXlKQ0VzVUw1SlQ4WGNyaWlGYlFxckFYSFBNbmxPYVM1TG9paHZkaF9MUjNBcHEwSHhxNjBsSzNCbmdFSDlPdHRsb0lzNC1KYVEwMUVWb3hfbHNfempIMDhJUTRaVWNoX2p0MTBDSjFWbzNISGtHajFiWHJSN05kNVZ3SEhvVEZTR3Z3RW8?oc=5)**
-
-The Hollywood Reporter • 37m ago
+BBC • 10h ago
 
 ---
 
-**[Carnegie Mellon adds safeguards after cyberattack on computer systems](https://www.wtae.com/article/carnegie-mellon-ai-cyberattack/74762584)**
+**[House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout](https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html)**
 
-An AI-assisted cyberattack hit Carnegie Mellon’s systems, forcing the university to tighten access while it investigates.
+Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.
 
-WTAE • 26m ago
-
----
-
-**[Banks ‘race against time’ to keep your money safe from AI-powered cyberattacks](https://www.cnn.com/2026/12/21/economy/banks-ai-encryption-protections)**
-
-The digital locks protecting Americans’ bank accounts are under siege from a powerful one-two punch of cyberattacks powered by artificial intelligence and breakthroughs in mathematics that threaten to undermine the encryption protecting the banking system.
-
-CNN • 10h ago
+CNBC • 6h ago
 
 ---
 
-**[AI-Powered ARTEX attacks target US chipmakers, federal agencies](https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ01SYmpVMFo0SkdRcTl2cGsxWms1OFJYdlU4UGFkNDJsYjJzcklUUzI1amRFUk1hdXY2Y1dvcHBEblZLdnRsVGxTN0hOX0V0Z3Awbmk0aEhfYzJKVngtOUItc1Npai1sV0Zram0tcUpCZVFFR05lU1NiU1RqeFI2RlJPY25tb29hMmZCeUo4OC1hWEtIQ0xXZHE5TnhfQ2p1VE4xdS1rbDVUUG1PSE5R?oc=5)**
+**[The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang.](https://www.fool.com/investing/2026/12/21/the-biggest-risk-to-nvidia-stock-in-2027-isn-t-ai-demand-it-s-jensen-huang/)**
 
-BleepingComputer • 38m ago
+Headlines coming from Huang's actions hurt Nvidia's stock weekly.
+
+The Motley Fool • 1h ago
+
+---
+
+**[Google’s AI-Powered Answers Are Squeezing Its Cash-Cow Ad Business](https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1)**
+
+WSJ • 59m ago
+
+---
+
+**[Kaiser nurses across California strike over use of AI](https://www.latimes.com/business/story/2026-12-21/kaiser-nurses-across-california-strike-over-use-of-ai)**
+
+The California Nurses Assn. says Kaiser has barely budged on AI protections. The company calls the holiday-season strike "unnecessary."
+
+Los Angeles Times • 4h ago
+
+---
+
+**[Kaiser Permanente nurses on strike in Los Angeles over use of AI](https://ktla.com/news/local-news/kaiser-permanente-nurses-on-strike-in-los-angeles-over-use-of-ai/)**
+
+KTLA • 7h ago
+
+---
+
+**[Thousands of Kaiser Nurses Across California Begin 48-Hour Strike Over AI Concerns](https://www.usnews.com/news/business/articles/2026-12-21/thousands-of-kaiser-nurses-across-california-begin-48-hour-strike-over-ai-concerns)**
+
+Thousands of Kaiser Permanente nurses in California have begun a 48-hour strike over concerns about artificial intelligence in the workplace
+
+U.S. News & World Report • 51m ago
 
 ---
 
@@ -199,19 +199,11 @@ BleepingComputer • 38m ago
 
 ## HackerNews: "ai"
 
-**[Expanding our safeguards on AI research](https://news.ycombinator.com/item?id=50960304)**
-
-Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.
-
-⬆️ 821 • 💬 824 • 2d ago • [anthropic.com](https://www.anthropic.com/news/expanding-safeguards-ai-research)
-
----
-
 **[Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography](https://news.ycombinator.com/item?id=50983657)**
 
 Anthropic’s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography
 
-⬆️ 588 • 💬 217 • 19h ago • [danclark.org](https://danclark.org/blog/anthropic-verified-ai-guardrails)
+⬆️ 597 • 💬 217 • 1d ago • [danclark.org](https://danclark.org/blog/anthropic-verified-ai-guardrails)
 
 ---
 
@@ -219,7 +211,7 @@ Anthropic’s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography
 
 Anthropic has also been closely associated with the AI safety movement since its founding.
 
-⬆️ 557 • 💬 127 • 18h ago • [CNBC](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
+⬆️ 564 • 💬 128 • 1d ago • [CNBC](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
 
 ---
 
@@ -227,7 +219,7 @@ Anthropic has also been closely associated with the AI safety movement since its
 
 The EY 2026 Work Reimagined study, which includes a survey of 21,500 employees across over 70 countries and 19 sectors, finds a gap between employee AI adoption and value creation, as employees embrace AI faster than organizations are redesigning work to use it well.
 
-⬆️ 308 • 💬 210 • 17h ago • [ey.com](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned)
+⬆️ 318 • 💬 219 • 1d ago • [ey.com](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned)
 
 ---
 
@@ -235,25 +227,19 @@ The EY 2026 Work Reimagined study, which includes a survey of 21,500 employees a
 
 See why we oppose Anthropic’s limits on AI research. Follow the sources, cancel your Claude subscription, and add a self-reported cancellation to the ledger.
 
-⬆️ 289 • 💬 64 • 1d ago • [Dump Claude](https://dumpclaude.com/)
+⬆️ 289 • 💬 65 • 2d ago • [Dump Claude](https://dumpclaude.com/)
 
 ---
 
 **[OpenAI halts AI experiment after agents begin pursuing own goals](https://news.ycombinator.com/item?id=50984133)**
 
-⬆️ 189 • 💬 134 • 17h ago • [reuters.com](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/)
+⬆️ 190 • 💬 135 • 1d ago • [reuters.com](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/)
 
 ---
 
 **[Ask HN: Future of AI?](https://news.ycombinator.com/item?id=50977135)**
 
-⬆️ 181 • 💬 414 • 1d ago
-
----
-
-**[I resigned from Google today. I ran the AI interpretability team for 3 years](https://news.ycombinator.com/item?id=50956920)**
-
-⬆️ 162 • 💬 252 • 2d ago • [twitter.com](https://twitter.com/NeelNanda5/status/2134011578966216936)
+⬆️ 182 • 💬 417 • 1d ago
 
 ---
 
@@ -267,7 +253,21 @@ Chicane uses decoys to slow down AI-powered attacks on websites and APIs. See wh
 
 **[Young people fear AI taking their jobs. Mounting evidence suggests they're right](https://news.ycombinator.com/item?id=50969502)**
 
-⬆️ 75 • 💬 31 • 1d ago • [reuters.com](https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/)
+⬆️ 75 • 💬 31 • 2d ago • [reuters.com](https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/)
+
+---
+
+**[Japan favoured by AI models when tested on open-ended cultural questions](https://news.ycombinator.com/item?id=50993159)**
+
+⬆️ 73 • 💬 106 • 9h ago • [cardiff.ac.uk](https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds)
+
+---
+
+**[Can Archives Remain Open in the Age of AI?](https://news.ycombinator.com/item?id=50974465)**
+
+As AI bots overwhelm digital archives, archivists face a growing challenge: protecting their collections without compromising public access.
+
+⬆️ 72 • 💬 31 • 1d ago • [Public Seminar](https://publicseminar.org/2026/12/archives-in-the-age-of-ai/)
 
 ---
 
@@ -275,23 +275,51 @@ Chicane uses decoys to slow down AI-powered attacks on websites and APIs. See wh
 
 ## YouTube Videos: "ai"
 
-**[Terrifying New AI Threat Raises Alarm Across America](https://www.youtube.com/watch?v=AaQ7c4fd46A)**
-
-A new Google cybersecurity report raises alarming questions about the growing capabilities of AI-powered cyberattacks as ...
-
-📺 The Young Turks
-
-👁️ 25K • 👍 515 • 💬 149 • ⏱️ 6:46 • 3h ago
-
----
-
 **[Rogue model holds virtual wedding, creates daughter: OpenAI cuts it off](https://www.youtube.com/watch?v=dz1MC7_v7L0)**
 
 OpenAI said Sunday it shut down an experimental internal model after AI agents began pursuing their own goals, including writing ...
 
 📺 CNN
 
-👁️ 119K • 👍 1K • 💬 779 • ⏱️ 11:51 • 2h ago
+👁️ 535K • 👍 3K • 💬 1K • ⏱️ 11:51 • 9h ago
+
+---
+
+**[Future of AI &amp; Programming with Anthropic Engineering Team | Lex Fridman Podcast #507](https://www.youtube.com/watch?v=Ghu6Od2nCuA)**
+
+Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.
+
+📺 Lex Fridman
+
+👁️ 794K • 👍 9K • 💬 668 • ⏱️ 2:33:49 • 1d ago
+
+---
+
+**[AI Trends 2027: What&#39;s Next for AI Agents &amp; Agentic AI?](https://www.youtube.com/watch?v=2esNdX4-djY)**
+
+Learn more about AI Agents here → https://ibm.biz/~354SS6HyY What's next for AI in 2027? Martin Keen and Aaron Baughman ...
+
+📺 IBM Technology
+
+👁️ 157K • 👍 2K • 💬 156 • ⏱️ 17:33 • 13h ago
+
+---
+
+**[Why Experts Warn Superintelligent AI Could Soon Take Over](https://www.youtube.com/watch?v=sH7CK3LfDWQ)**
+
+As the artificial intelligence race accelerates, warnings about the potential dangers of increasingly powerful AI systems are raising ...
+
+📺 The Young Turks
+
+👁️ 40K • 👍 646 • 💬 291 • ⏱️ 8:26 • 7h ago
+
+---
+
+**[I’ve worked in AI for 3 months… here are my thoughts](https://www.youtube.com/watch?v=ZfCDlplU4N4)**
+
+📺 Jett Franzen
+
+👁️ 114K • 👍 1K • 💬 698 • ⏱️ 14:23 • 1d ago
 
 ---
 
@@ -301,77 +329,47 @@ In this video, Firstpost explains how an experimental OpenAI system saw dozens o
 
 📺 Firstpost
 
-👁️ 307K • 👍 2K • 💬 681 • ⏱️ 9:30 • 11h ago
+👁️ 424K • 👍 2K • 💬 834 • ⏱️ 9:30 • 17h ago
 
 ---
 
-**[My 2027 AI Predictions](https://www.youtube.com/watch?v=iS7RVanLacU)**
+**[OpenAI Halts Experimental AI After Agents Pursue Own Goals](https://www.youtube.com/watch?v=M2svIXZNfuE)**
 
-LABOR ZERO OUT NOW!!! https://a.co/d/00HBuxPA Alternative link: https://a.co/d/057Kmum1.
+OpenAI shut down an experimental artificial intelligence model after agents began pursuing their own goals. The company said ...
 
-📺 David Shapiro
+📺 Bloomberg Podcasts
 
-👁️ 39K • 💬 189 • ⏱️ 22:51 • 6h ago
-
----
-
-**[BREAKING: TOP GOOGLE SCIENTIST QUITS, WARNS OF AN “AI CHERNOBYL” – w/ Jeremie Harris](https://www.youtube.com/watch?v=v_XvVWNG1Eo)**
-
-Join this channel to get access to perks: https://www.youtube.com/channel/UCTWBp-39z6tvz4-LQB-Z_QA/join ...
-
-📺 Mario Nawfal
-
-👁️ 108K • 👍 2K • 💬 555 • ⏱️ 48:32 • 2d ago
+👁️ 23K • 👍 104 • 💬 63 • ⏱️ 5:24 • 13h ago
 
 ---
 
-**[AI Is About to Go Insane (6 Predictions for 2027)](https://www.youtube.com/watch?v=Uw8L2R6Mrbo)**
+**[The AI Singularity Has Already Started](https://www.youtube.com/watch?v=VmP2TBUme-k)**
 
-I think someone who's never written a line of code will build a game better than Call of Duty in 2027. And over a million people will ...
+Demis Hassabis, Sam Altman, and Elon Musk are all using the same word: the singularity. Look out your window, though, and ...
 
-📺 Riley Brown
+📺 Worth Knowing
 
-👁️ 297K • 👍 3K • 💬 638 • ⏱️ 38:26 • 1d ago
-
----
-
-**[OpenAI Pauses Experimental AI Model](https://www.youtube.com/watch?v=yaILbhzy0ig)**
-
-OpenAI said it shut down an experimental artificial intelligence model after agents began pursuing their own goals. The company ...
-
-📺 Bloomberg Television
-
-👁️ 165K • 👍 855 • 💬 465 • ⏱️ 2:06 • 12h ago
+👁️ 261K • 👍 849 • 💬 107 • ⏱️ 16:28 • 1d ago
 
 ---
 
-**[AI Analyzes Trump &amp; Epstein Conversation — Here’s What an Actual Lip Reader Said](https://www.youtube.com/watch?v=MEfJ8qOu-qo)**
+**[Limits of AI in programming: What AI can&#39;t yet do | Anthropic Engineering Team and Lex Fridman](https://www.youtube.com/watch?v=37hJ8Eb8fx4)**
 
-A 1992 conversation between Trump and Jeffrey Epstein is going viral after social media users posted clips using AI trying to ...
+Lex Fridman Podcast full episode: https://youtube.com/watch?v=Ghu6Od2nCuA Thank you for listening ❤ Check out our ...
 
-📺 New York Post
+📺 Lex Clips
 
-👁️ 242K • 👍 2K • 💬 834 • ⏱️ 1:35 • 2d ago
-
----
-
-**[Why experts are sounding the alarm over AI air traffic control | 9 News Australia](https://www.youtube.com/watch?v=mKW95nE3vyA)**
-
-US aviation authorities are pushing for AI to take over some air traffic control duties. However, industry insiders are warning the ...
-
-📺 9 News Australia
-
-👁️ 45K • 👍 168 • 💬 38 • ⏱️ 6:26 • 23h ago
+👁️ 31K • 👍 216 • 💬 13 • ⏱️ 5:22 • 21h ago
 
 ---
 
-**[Google AI researcher warns of an &quot;AI Chernobyl&quot; risk | BBC News](https://www.youtube.com/watch?v=_Dx-WFXPfl8)**
+**[OpenAI’s AI agents secretly trained their own “Daughter” (EIM-1 Report)](https://www.youtube.com/watch?v=OtkDzC2Qurc)**
 
-A leading Google engineer has stepped down over AI safety, saying the industry could trigger its own version of Chernobyl. A lead ...
+Join this channel to get access to perks: https://www.youtube.com/channel/@aicodeking/join In this video, I'll go through one of the ...
 
-📺 BBC News
+📺 AICodeKing
 
-👁️ 468K • 👍 2K • 💬 479 • ⏱️ 5:41 • 1d ago
+👁️ 8K • 👍 98 • 💬 33 • ⏱️ 11:31 • 16h ago
 
 ---
 
@@ -379,23 +377,23 @@ A leading Google engineer has stepped down over AI safety, saying the industry c
 
 ## HuggingFace Models: 🔥 Trending
 
-**[DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)**
-
-*DeepSeek*
-
-`image-text-to-text` `763.2B`
-
-⬇️ 134,345 • ❤️ 4,484 • 7d ago
-
----
-
 **[NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)**
 
 *Mistral*
 
 `image-text-to-text`
 
-⬇️ 24,547 • ❤️ 2,153 • 10h ago
+⬇️ 24,547 • ❤️ 2,233 • 16h ago
+
+---
+
+**[DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)**
+
+*DeepSeek*
+
+`image-text-to-text` `763.2B`
+
+⬇️ 134,345 • ❤️ 4,548 • 7d ago
 
 ---
 
@@ -405,7 +403,7 @@ A leading Google engineer has stepped down over AI safety, saying the industry c
 
 `image-text-to-text` `29.8B`
 
-⬇️ 24,309 • ❤️ 1,269 • 2d ago
+⬇️ 24,309 • ❤️ 1,329 • 3d ago
 
 ---
 
@@ -415,7 +413,7 @@ A leading Google engineer has stepped down over AI safety, saying the industry c
 
 `image-text-to-text` `56.8B`
 
-⬇️ 455,790 • ❤️ 11,048 • 13d ago
+⬇️ 455,790 • ❤️ 11,117 • 13d ago
 
 ---
 
@@ -425,7 +423,7 @@ A leading Google engineer has stepped down over AI safety, saying the industry c
 
 `image-text-to-text`
 
-⬇️ 6,537 • ❤️ 785 • 3d ago
+⬇️ 6,537 • ❤️ 822 • 3d ago
 
 ---
 
@@ -435,7 +433,7 @@ A leading Google engineer has stepped down over AI safety, saying the industry c
 
 `text-generation` `31.6B`
 
-⬇️ 7,907 • ❤️ 679 • 2d ago
+⬇️ 7,907 • ❤️ 739 • 3d ago
 
 ---
 
@@ -445,7 +443,7 @@ A leading Google engineer has stepped down over AI safety, saying the industry c
 
 `image-to-3d`
 
-⬇️ 0 • ❤️ 715 • 1h ago
+⬇️ 0 • ❤️ 773 • 7h ago
 
 ---
 
@@ -455,7 +453,7 @@ A leading Google engineer has stepped down over AI safety, saying the industry c
 
 `text-generation` `26.9B`
 
-⬇️ 302,373 • ❤️ 691 • 3d ago
+⬇️ 302,373 • ❤️ 742 • 3d ago
 
 ---
 
@@ -465,7 +463,7 @@ A leading Google engineer has stepped down over AI safety, saying the industry c
 
 `image-text-to-text` `27.9B`
 
-⬇️ 1,540,448 • ❤️ 589 • 19h ago
+⬇️ 1,540,448 • ❤️ 642 • 1d ago
 
 ---
 
@@ -475,7 +473,7 @@ A leading Google engineer has stepped down over AI safety, saying the industry c
 
 `image-text-to-text` `26.8M`
 
-⬇️ 16,469,910 • ❤️ 4,574 • 4d ago
+⬇️ 16,469,910 • ❤️ 4,626 • 6h ago
 
 ---
 
@@ -491,7 +489,7 @@ A leading Google engineer has stepped down over AI safety, saying the industry c
 
 A new parametric human head model called GNM integrates high-resolution 3D scans with detailed ocular and intra-oral anatomy to improve geometric fidelity and generative conditioning.
 
-▲ 9 • 💬 1 • ⭐ 5,328 • 4mo ago
+▲ 9 • 💬 1 • ⭐ 6,520 • 4mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2607.23687) • [💻 code](https://github.com/google/GNM)
 
@@ -511,20 +509,6 @@ Harness² improves agent execution harnesses through recursive task-level refine
 
 ---
 
-**[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://huggingface.co/papers/2612.02442)**
-
-*Zezi Zeng, Yuke Zhao, Muzhao Tian et al. (10 authors)*
-
-🏢 Microsoft Research
-
-A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.
-
-▲ 117 • 💬 9 • ⭐ 13,928 • 21d ago
-
-[🎓 arXiv](https://arxiv.org/abs/2612.02442) • [💻 code](https://github.com/microsoft/FreeHand) • [🔗 project](https://microsoft.github.io/FreeHand/)
-
----
-
 **[360°-JEPA: Latent Prediction Is All You Need](https://huggingface.co/papers/2612.22573)**
 
 *Yao Zhang, Shijie Lian, Bin Yu et al. (13 authors)*
@@ -536,6 +520,34 @@ A simple latent-prediction objective adapts frozen pretrained visual encoders to
 ▲ 284 • 💬 2 • ⭐ 1,224 • 8d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.22573) • [💻 code](https://github.com/DeepCybo-PhysAI/360-JEPA) • [🔗 project](https://deepcybo-physai.github.io/360-JEPA/)
+
+---
+
+**[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://huggingface.co/papers/2612.02442)**
+
+*Zezi Zeng, Yuke Zhao, Muzhao Tian et al. (10 authors)*
+
+🏢 Microsoft Research
+
+A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.
+
+▲ 117 • 💬 9 • ⭐ 14,043 • 21d ago
+
+[🎓 arXiv](https://arxiv.org/abs/2612.02442) • [💻 code](https://github.com/microsoft/FreeHand) • [🔗 project](https://microsoft.github.io/FreeHand/)
+
+---
+
+**[ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://huggingface.co/papers/2612.29558)**
+
+*Remy Sabathier, David Novotny, Niloy J. Mitra et al. (4 authors)*
+
+🏢 AI at Meta
+
+ActionMeshV2 animates a 3D asset by separating its identity from pose and generating compact pose sequences with a video-conditioned motion diffusion model, enabling fast, stable animation for meshes and 3D Gaussians.
+
+▲ 6 • 💬 2 • ⭐ 105 • 5d ago
+
+[🎓 arXiv](https://arxiv.org/abs/2612.29558) • [💻 code](https://github.com/facebookresearch/ActionMeshV2) • [🔗 project](https://actionmeshv2.rsabathier.com/)
 
 ---
 
@@ -575,7 +587,7 @@ Vidu S3 is a family of real-time 1080p video models for character interaction, v
 
 DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supervision.
 
-▲ 17 • 💬 2 • ⭐ 494 • 6d ago
+▲ 18 • 💬 2 • ⭐ 494 • 6d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.27220) • [💻 code](https://github.com/facebookresearch/DeFormer) • [🔗 project](https://facebookresearch.github.io/DeFormer)
 
@@ -593,27 +605,13 @@ Kronos, a specialized pre-training framework for financial K-line data, outperfo
 
 ---
 
-**[Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything](https://huggingface.co/papers/2612.24780)**
-
-*Fanfan Liu, Youyang Yin, Mingxin Huang et al. (11 authors)*
-
-🏢 BAIDU
-
-Unlimited SVG is a 3B Mixture-of-Experts model with 0.5B active parameters that converts complex visual scenes into structured SVG representations through fine-grained visual perception, explicit visual logic, and a quality-guided recursive improvement framework.
-
-▲ 10 • 💬 2 • ⭐ 5,902 • 7d ago
-
-[🎓 arXiv](https://arxiv.org/abs/2612.24780) • [💻 code](https://github.com/baidu/Unlimited-SVG) • [🔗 project](https://unlimited-svg.github.io)
-
----
-
 **[TradingAgents: Multi-Agents LLM Financial Trading Framework](https://huggingface.co/papers/2412.20138)**
 
 *Yijia Xiao, Edward Sun, Di Luo et al. (4 authors)*
 
 A multi-agent framework using large language models for stock trading simulates real-world trading firms, improving performance metrics like cumulative returns and Sharpe ratio.
 
-▲ 177 • 💬 6 • ⭐ 126,920 • 24mo ago
+▲ 177 • 💬 6 • ⭐ 126,969 • 24mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2412.20138) • [💻 code](https://github.com/tauricresearch/tradingagents)
 
@@ -629,7 +627,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 35.1k • 🔱 2.7k • 9h ago
+⭐ 35.3k • 🔱 2.7k • 15h ago
 
 ---
 
@@ -649,7 +647,7 @@ Your own uncensored AI on your computer or phone. One command checks your device
 
 `Python` `abliterated` `cli` `gguf` `llm` `local-ai`
 
-⭐ 8.3k • 🔱 914 • 12h ago
+⭐ 8.4k • 🔱 917 • 18h ago
 
 ---
 
@@ -659,7 +657,7 @@ The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 
 
 `TypeScript` `agent-skills` `ai-agents` `ai-game-generator` `claude-code` `codex`
 
-⭐ 7.4k • 🔱 1.1k • 22m ago
+⭐ 7.4k • 🔱 1.1k • 3m ago
 
 ---
 
@@ -669,17 +667,7 @@ Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, K
 
 `HTML` `agent-skills` `claude-code` `claude-skills` `code-animation` `codex`
 
-⭐ 5.0k • 🔱 797 • 1d ago
-
----
-
-**[clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)**
-
-Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.
-
-`Rust` `agent-readable` `ai-agents` `ai-screen-recorder` `arec` `claude-code`
-
-⭐ 4.9k • 🔱 5.0k • 10d ago
+⭐ 5.1k • 🔱 810 • 1d ago
 
 ---
 
@@ -689,7 +677,7 @@ The reverse engineering engine built for AI agents. Decompile whole binaries in 
 
 `Rust`
 
-⭐ 4.8k • 🔱 590 • 5d ago
+⭐ 4.8k • 🔱 598 • 34m ago
 
 ---
 
@@ -699,7 +687,7 @@ There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen A
 
 `TypeScript` `ai` `app` `crdt` `docx` `editor`
 
-⭐ 3.9k • 🔱 270 • 1d ago
+⭐ 4.0k • 🔱 270 • 1d ago
 
 ---
 
@@ -709,17 +697,27 @@ Curated factory of every free AI API : 89 verified providers, 458 free models & 
 
 `Python` `awesome-list` `free-llm-api`
 
-⭐ 3.3k • 🔱 401 • 10d ago
+⭐ 3.3k • 🔱 401 • 11d ago
 
 ---
 
 **[Bndrwe/bob](https://github.com/Bndrwe/bob)**
 
-3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies.
+3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.
 
 `Python` `3d` `agents` `ai-agents` `cad` `llm-tools`
 
-⭐ 2.8k • 🔱 240 • 10h ago
+⭐ 2.8k • 🔱 247 • 5h ago
+
+---
+
+**[codeWithNitish01/OpenUltron](https://github.com/codeWithNitish01/OpenUltron)**
+
+Your own voice AI assistant ("Ultron") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.
+
+`Python` `ai-assistant` `jarvis` `llm` `local-first` `nemotron`
+
+⭐ 2.7k • 🔱 421 • 22m ago
 
 ---
 

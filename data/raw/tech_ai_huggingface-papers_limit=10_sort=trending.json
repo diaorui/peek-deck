@@ -16,7 +16,7 @@
       "num_comments": 1,
       "published_at": "2026-07-25T20:00:00.000Z",
       "github_repo": "https://github.com/google/GNM",
-      "github_stars": 5328,
+      "github_stars": 6520,
       "project_page": null
     },
     {
@@ -39,25 +39,6 @@
       "project_page": "https://harness2.github.io/"
     },
     {
-      "id": "2612.02442",
-      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-      "authors": "Zezi Zeng, Yuke Zhao, Muzhao Tian et al. (10 authors)",
-      "organization_name": "MicrosoftResearch",
-      "organization_fullname": "Microsoft Research",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6529a4f2f1205983224fa513/PeuVr7jSuJflmDBBGxoDX.png",
-      "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
-      "ai_summary": "A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.",
-      "hf_url": "https://huggingface.co/papers/2612.02442",
-      "arxiv_url": "https://arxiv.org/abs/2612.02442",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02442.png",
-      "upvotes": 117,
-      "num_comments": 9,
-      "published_at": "2026-11-30T19:00:00.000Z",
-      "github_repo": "https://github.com/microsoft/FreeHand",
-      "github_stars": 13928,
-      "project_page": "https://microsoft.github.io/FreeHand/"
-    },
-    {
       "id": "2612.22573",
       "title": "360\u00b0-JEPA: Latent Prediction Is All You Need",
       "authors": "Yao Zhang, Shijie Lian, Bin Yu et al. (13 authors)",
@@ -75,6 +56,44 @@
       "github_repo": "https://github.com/DeepCybo-PhysAI/360-JEPA",
       "github_stars": 1224,
       "project_page": "https://deepcybo-physai.github.io/360-JEPA/"
+    },
+    {
+      "id": "2612.02442",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "authors": "Zezi Zeng, Yuke Zhao, Muzhao Tian et al. (10 authors)",
+      "organization_name": "MicrosoftResearch",
+      "organization_fullname": "Microsoft Research",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6529a4f2f1205983224fa513/PeuVr7jSuJflmDBBGxoDX.png",
+      "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
+      "ai_summary": "A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.",
+      "hf_url": "https://huggingface.co/papers/2612.02442",
+      "arxiv_url": "https://arxiv.org/abs/2612.02442",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02442.png",
+      "upvotes": 117,
+      "num_comments": 9,
+      "published_at": "2026-11-30T19:00:00.000Z",
+      "github_repo": "https://github.com/microsoft/FreeHand",
+      "github_stars": 14043,
+      "project_page": "https://microsoft.github.io/FreeHand/"
+    },
+    {
+      "id": "2612.29558",
+      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "authors": "Remy Sabathier, David Novotny, Niloy J. Mitra et al. (4 authors)",
+      "organization_name": "facebook",
+      "organization_fullname": "AI at Meta",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1592839207516-noauth.png",
+      "summary": "Animating a 3D asset should change how it moves, not what it is. Yet recent feed-forward video-to-4D methods either regenerate the 3D latent of the asset at every frame, which is costly and lets its shape degrade, or only generate motion specific to mesh vertices or 3D Gaussians. We introduce ActionMeshV2, which animates a given 3D asset to follow the motion of a video, by building on generic VecSet latents of pretrained 3D generators. Our key insight is to factorize this 3D latent into a fixed identity, describing the shape of the asset, and a compact pose, given by a sparse set of explicit deformation nodes on its surface. Specifically, a learned decoupler extracts an identity from the latent, and, its counterpart, the coupler combines it with the nodes of any new pose to recover the latent of the animated asset. Animation thus reduces to generating pose sequences, with a motion diffusion model conditioned on the video and on the identity extracted once from the reference. This motion space is compact, with only 128 nodes per frame instead of thousands of latent tokens, and representation-agnostic, so that a single motion diffusion model animates both meshes and 3D Gaussians. Moreover, since the identity is never generated, it cannot drift, even on long sequences. On ActionBench, ActionMeshV2 outperforms prior work for both representations while being 11x faster than ActionMesh end to end, and improves over it by up to 23% on long sequences.",
+      "ai_summary": "ActionMeshV2 animates a 3D asset by separating its identity from pose and generating compact pose sequences with a video-conditioned motion diffusion model, enabling fast, stable animation for meshes and 3D Gaussians.",
+      "hf_url": "https://huggingface.co/papers/2612.29558",
+      "arxiv_url": "https://arxiv.org/abs/2612.29558",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29558.png",
+      "upvotes": 6,
+      "num_comments": 2,
+      "published_at": "2026-12-16T19:00:00.000Z",
+      "github_repo": "https://github.com/facebookresearch/ActionMeshV2",
+      "github_stars": 105,
+      "project_page": "https://actionmeshv2.rsabathier.com/"
     },
     {
       "id": "2612.15631",
@@ -126,7 +145,7 @@
       "hf_url": "https://huggingface.co/papers/2612.27220",
       "arxiv_url": "https://arxiv.org/abs/2612.27220",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27220.png",
-      "upvotes": 17,
+      "upvotes": 18,
       "num_comments": 2,
       "published_at": "2026-12-15T19:00:00.000Z",
       "github_repo": "https://github.com/facebookresearch/DeFormer",
@@ -153,25 +172,6 @@
       "project_page": null
     },
     {
-      "id": "2612.24780",
-      "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
-      "authors": "Fanfan Liu, Youyang Yin, Mingxin Huang et al. (11 authors)",
-      "organization_name": "baidu",
-      "organization_fullname": "BAIDU",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/64f187a2cc1c03340ac30498/TYYUxK8xD1AxExFMWqbZD.png",
-      "summary": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabilities: fine-grained visual perception and explicit visual logic. Through fine-grained visual perception, Unlimited SVG accurately localizes visual elements even in crowded scenes, capturing shapes, colors, text, and fine lines across the canvas. Building on this perception, explicit visual logic organizes visual elements into interpretable graphical primitives and compositional layers, making their attributes and spatial relationships explicit. To develop these capabilities, we employ a quality-guided recursive improvement framework that combines rendering-based verification, positive-negative feedback learning, and reinforcement learning. We further introduce Unlimited SVG Bench, covering 500 images across 15 visual categories with 22,796 fine-grained evaluation questions. Unlimited SVG achieves an overall score of 68.6, outperforming Claude Opus 5.5 (46.6) and Qwen4 Max (45.8) and ranking behind only GPT-6.2 Astra (77.7) and Gemini 4 Carbon (76.4). The project page is available at~https://unlimited-svg.github.io.",
-      "ai_summary": "Unlimited SVG is a 3B Mixture-of-Experts model with 0.5B active parameters that converts complex visual scenes into structured SVG representations through fine-grained visual perception, explicit visual logic, and a quality-guided recursive improvement framework.",
-      "hf_url": "https://huggingface.co/papers/2612.24780",
-      "arxiv_url": "https://arxiv.org/abs/2612.24780",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.24780.png",
-      "upvotes": 10,
-      "num_comments": 2,
-      "published_at": "2026-12-14T19:00:00.000Z",
-      "github_repo": "https://github.com/baidu/Unlimited-SVG",
-      "github_stars": 5902,
-      "project_page": "https://unlimited-svg.github.io"
-    },
-    {
       "id": "2412.20138",
       "title": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
       "authors": "Yijia Xiao, Edward Sun, Di Luo et al. (4 authors)",
@@ -187,11 +187,11 @@
       "num_comments": 6,
       "published_at": "2024-12-28T07:54:06.000Z",
       "github_repo": "https://github.com/tauricresearch/tradingagents",
-      "github_stars": 126920,
+      "github_stars": 126969,
       "project_page": null
     }
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-21T19:40:49.211776+00:00"
+  "fetched_at": "2026-12-22T01:58:22.250549+00:00"
 }
