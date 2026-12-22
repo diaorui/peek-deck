@@ -3,24 +3,24 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-22T01:59:02.280094+00:00'
+updated: '2026-12-22T08:43:12.797802+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
-- news
-- social
 - cryptocurrency
 - videos
+- news
+- social
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Dec 22, 2026 01:58 UTC):** Ethereum price is $1,495.35. Price change: -0.9% (24h), +9.2% (7d), -13.2% (30d), -44.7% (90d), -49.9% (1y). Market cap is $181.77B (rank #2). All-time high is $4,946.05 (-70.0% from current price). Top headline: "Bitmine (BMNR) stops buying Ethereum (ETH) after reaching 5% supply goal, Tom Lee says" (CoinDesk).
+**Summary (as of Dec 22, 2026 08:43 UTC):** Ethereum price is $1,517.23. Price change: -2.1% (24h), +7.8% (7d), -14.3% (30d), -45.4% (90d), -50.5% (1y). Market cap is $179.27B (rank #2). All-time high is $4,946.05 (-70.4% from current price). Top headline: "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years" (CoinDesk).
 
-**Last Updated:** December 22, 2026 at 01:59 UTC  
+**Last Updated:** December 22, 2026 at 08:43 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -38,33 +38,33 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Price
 
-### $1,495.35
+### $1,517.23
 
 ---
 
 ## Ethereum Chart
 
-**24h:** -0.9%  
-**7d:** +9.2%  
-**30d:** -13.2%  
-**90d:** -44.7%  
-**1y:** -49.9%  
+**24h:** -2.1%  
+**7d:** +7.8%  
+**30d:** -14.3%  
+**90d:** -45.4%  
+**1y:** -50.5%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $181.77B
+**Market Cap:** $179.27B
 Rank #2
 
-**Circulating Supply:** 122,323,307 ETH
+**Circulating Supply:** 122,326,275 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--70.0%
+-70.4%
 
 **All-Time Low:** $0.43
-+343101.4%
++338366.8%
 
 ---
 
@@ -154,9 +154,9 @@ Why Ethereum should become post-quantum and post-AI in 2027, and what that means
 
 ## Google News: "ethereum"
 
-**[Bitmine (BMNR) stops buying Ethereum (ETH) after reaching 5% supply goal, Tom Lee says](https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss)**
+**[Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years](https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years)**
 
-CoinDesk • 9h ago
+CoinDesk • 3h ago
 
 ---
 
@@ -164,7 +164,13 @@ CoinDesk • 9h ago
 
 Bitmine Immersion Technologies purchased 6,548 ETH over the past week, bringing its holdings to approximately 6.12 million Ethereum.
 
-Yahoo Finance • 10h ago
+Yahoo Finance • 17h ago
+
+---
+
+**[Bitmine (BMNR) stops buying Ethereum (ETH) after reaching 5% supply goal, Tom Lee says](https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss)**
+
+CoinDesk • 15h ago
 
 ---
 
@@ -172,35 +178,27 @@ Yahoo Finance • 10h ago
 
 Seventeen months of uninterrupted buying puts Bitmine at exactly one-twentieth of Ethereum's supply, with most of it staked.
 
-The Block • 11h ago
+The Block • 18h ago
 
 ---
 
-**[Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase](https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase)**
+**[Bitcoin, Ethereum, XRP, Dogecoin Slide Amid 'Extreme Fear' Sentiment, but Top Analyst Believes the 'Worst](https://www.benzinga.com/crypto/cryptocurrency/26/12/64364064/bitcoin-ethereum-xrp-dogecoin-crypto-market-11)**
 
-Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy.
-
-Decrypt • 11h ago
+Benzinga • 6h ago
 
 ---
 
-**[Bitmine Crosses 5% of ETH Supply as Price Gains Outpace Its Weekly Buying](https://unchainedcrypto.com/bitmine-crosses-5-of-eth-supply-as-price-gains-outpace-its-weekly-buying/)**
+**[Bitcoin Fear, Ethereum’s Rebound and the Altcoin That Standard Chartered Thinks Could Explode: This Week in Crypto](https://www.tradingview.com/news/benzinga:5b463984f094b:0-bitcoin-fear-ethereum-s-rebound-and-the-altcoin-that-standard-chartered-thinks-could-explode-this-week-in-crypto/)**
 
-Bitmine's 76th straight weekly purchase was its smallest in at least three weeks, but it was enough to push the company past 5% of the 122.3 million ETH supply.
+Crypto markets swung between renewed optimism and familiar caution this week, as Bitcoin, Ethereum and several major tokens tried to recover from recent weakness.Meanwhile, analysts highlighted sharply different themes: record Bitcoin short interest, a potentially massive Arbitrum forecast, shiftin…
 
-unchainedcrypto.com • 9h ago
-
----
-
-**[ETH news: Ethereum plans to suspend a key security penalty over quantum attack fears](https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns)**
-
-CoinDesk • 13h ago
+TradingView • 1d ago
 
 ---
 
 **[Can Bitcoin, Ethereum, and XRP bulls defend key levels?](https://www.fxstreet.com/cryptocurrencies/news/top-3-price-prediction-bitcoin-ethereum-ripple-btc-eth-and-xrp-face-renewed-selling-202612210410)**
 
-FXStreet • 21h ago
+FXStreet • 1d ago
 
 ---
 
@@ -208,7 +206,7 @@ FXStreet • 21h ago
 
 Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
 
-Fortune • 8h ago
+Fortune • 15h ago
 
 ---
 
@@ -216,15 +214,13 @@ Fortune • 8h ago
 
 Who can claim ZIL on Ethereum after the Zilliqa freeze? Check which wallet and staking balances qualify and how exchanges will handle the move.
 
-CryptoSlate • 11h ago
+CryptoSlate • 18h ago
 
 ---
 
-**[Bitcoin, Ethereum, XRP, DOGE Could See a Santa Rally — But There's a Catch](https://www.tradingview.com/news/benzinga:1ad97f5e3094b:0-bitcoin-ethereum-xrp-doge-could-see-a-santa-rally-but-there-s-a-catch/)**
+**[Ethereum ETF Draws Fresh Capital as ETH Endures a 45% Quarterly Slide](https://www.tipranks.com/news/cryptocurrencies/ethereum-etf-draws-fresh-capital-as-eth-endures-a-45-quarterly-slide)**
 
-Bitcoin CRYPTO:BTCUSD, Ethereum CRYPTO:ETHUSD, XRP CRYPTO:XRPUSD and Dogecoin CRYPTO:DOGEUSD rebounded nearly 5% to 12% between Dec. 15 and Dec. 20, reviving hopes of a Santa Claus rally despite persistent bear market conditions.Historical data shows how the current bounce compares with the 2018 an…
-
-TradingView • 4h ago
+TipRanks • 22h ago
 
 ---
 
@@ -232,53 +228,33 @@ TradingView • 4h ago
 
 ## YouTube Videos: "ethereum"
 
-**[ETH Leading ALTs for a Christmas Rally](https://www.youtube.com/watch?v=sfCmziPpB_s)**
+**[BITCOIN WARNING: EVERYONE IS WRONG (Get Ready)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=2QhTU6cvnrs)**
 
-Bitcoin bounced. Ethereum brought receipts. BTC is still below its TBO Fast Line and its new support level needs a daily close to ...
-
-📺 Aaron Dishner aka Moonin Papa
-
-👁️ 7K • 👍 260 • 💬 33 • ⏱️ 17:21 • 2d ago
-
----
-
-**[ETHEREUM: BULLISH BREAKOUT HIGHER?🔥 (ETH Price Prediction)](https://www.youtube.com/watch?v=h-RMJSSBYFE)**
-
-ETHEREUM ETH PRICE PREDICTION 2026 Join my Premium Trading Group: https://whop.com/cilinix-crypto/cilinixpremium/ ...
-
-📺 Cilinix Crypto
-
-👁️ 815 • 👍 23 • 💬 1 • ⏱️ 4:59 • 1d ago
-
----
-
-**[Ethereum’s 2027 Plan Could Set a New Security Standard for Crypto](https://www.youtube.com/watch?v=qwiQ40HKHT8)**
-
-Our newest crypto analyst just started building his portfolio. With the market down, which tokens is he buying first? You can see his ...
-
-📺 Milk Road
-
-👁️ 3K • 👍 51 • 💬 39 • ⏱️ 15:35 • 1d ago
-
----
-
-**[Tom Lee &amp; Matt Hougan: A TSUNAMI Is Coming For BTC &amp; ETH | 2027 Crypto Prediction](https://www.youtube.com/watch?v=_ulCug9IvkE)**
-
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
-
-📺 Crypto Nutshell
-
-👁️ 12K • 👍 209 • 💬 5 • ⏱️ 23:27 • 1d ago
-
----
-
-**[BITCOIN PRICE TRAP: EXACT TARGET REVEALED (Warning)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=f9QlOOmNqT0)**
-
-BITCOIN PRICE TRAP: EXACT TARGET REVEALED (Warning)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+BITCOIN WARNING: EVERYONE IS WRONG (Get Ready)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
 
 📺 Crypto World
 
-👁️ 18K • 👍 392 • 💬 35 • ⏱️ 19:29 • 1d ago
+👁️ 8K • 👍 223 • 💬 34 • ⏱️ 22:32 • 6h ago
+
+---
+
+**[Ethereum Is Beating Bitcoin… 2027 ETH Price Prediction](https://www.youtube.com/watch?v=JESdFygz-58)**
+
+CoinGPT - my AI Trade Agent: reads any chart in seconds, shows you the levels that matter and tells you when to wait, free to start ...
+
+📺 Marzell Crypto
+
+👁️ 1K • 👍 18 • 💬 1 • ⏱️ 3:11 • 15h ago
+
+---
+
+**[The Insane Evolution of Ethereum](https://www.youtube.com/watch?v=EmUovb7yCfU)**
+
+Coin Bureau Telegram https://t.me/+oDVuC3lXllwwMzBh Get The Hottest Crypto Deals ...
+
+📺 Coin Bureau
+
+👁️ 7K • 👍 174 • 💬 1 • ⏱️ 1:26 • 11h ago
 
 ---
 
@@ -288,17 +264,17 @@ ETH is about to break a major level, and this hasn't happened in 4 years! GET a 
 
 📺 Crypto Megan
 
-👁️ 801 • 👍 20 • 💬 1 • ⏱️ 6:55 • 1d ago
+👁️ 889 • 👍 20 • 💬 1 • ⏱️ 6:55 • 1d ago
 
 ---
 
-**[Stocks Up 3%, Ethereum Up 5%. Why Is Bitcoin Stuck Below $47,600?](https://www.youtube.com/watch?v=scewgRww6tM)**
+**[The NEW Ethereum thesis CHANGED BMNR stock FOREVER?! (What you NEED to know)](https://www.youtube.com/watch?v=qdL_plDmQmo)**
 
-Last week US stocks went up about 3.3% and Ethereum went up almost 5%. But Bitcoin's week closed red. On Saturday and ...
+Bitcoin's December sell-off put AI and quantum risk back in the headlines. I look at what the labs said, why Vitalik's view of fee ...
 
-📺 Crypto Jargon
+📺 Elijah Cheng
 
-👁️ 6K • 👍 132 • 💬 31 • ⏱️ 6:46 • 13h ago
+👁️ 4K • 👍 79 • 💬 24 • ⏱️ 22:53 • 17h ago
 
 ---
 
@@ -308,7 +284,17 @@ My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe 
 
 📺 Crypto Nutshell
 
-👁️ 8K • 👍 120 • 💬 61 • ⏱️ 25:43 • 20h ago
+👁️ 9K • 👍 125 • 💬 61 • ⏱️ 25:43 • 1d ago
+
+---
+
+**[Ethereum To ZERO⁉️](https://www.youtube.com/watch?v=SCf8sPreTac)**
+
+Join Spoony Wielders Donation Address: yourfriendsommi.eth / yourfriendsommi.pls LiveStream Tips: ...
+
+📺 🌟yourfriendsommi
+
+👁️ 3K • 👍 165 • 💬 17 • ⏱️ 13:54 • 21h ago
 
 ---
 
@@ -318,17 +304,27 @@ Uphold | Your XRP, Working Harder Than Ever ▸ Sign Up to Uphold: https://uphol
 
 📺 Crypto Sensei
 
-👁️ 21K • 👍 474 • 💬 43 • ⏱️ 15:10 • 2d ago
+👁️ 21K • 👍 475 • 💬 43 • ⏱️ 15:10 • 2d ago
 
 ---
 
-**[🔴 LIVE Bitcoin (BTC) &amp; Ethereum (ETH) Price Action Trading | Small Account Challenge](https://www.youtube.com/watch?v=tpNUOSOiig4)**
+**[Bitcoin &amp; Ethereum Price Analysis Today | Market Trend &amp; Next Move | BTC &amp; ETH Price Prediction 2026](https://www.youtube.com/watch?v=8PsBhKGI1Ew)**
 
-AxT VIP CRYPTO TRADES COMMUNITY Community join karne ka complete process yahan check karein: ...
+Bitcoin & Ethereum Price Analysis Today | Market Trend & Next Move | BTC & ETH Price Prediction 2026 Premium on Telegram ...
 
-📺 AbhishekXTrades
+📺 Profit First
 
-👁️ 49K • 👍 502 • 💬 1 • ⏱️ 2:53:03 • 1d ago
+👁️ 898 • 👍 71 • ⏱️ 6:45 • 6h ago
+
+---
+
+**[Ethereum’s 2027 Plan Could Set a New Security Standard for Crypto](https://www.youtube.com/watch?v=qwiQ40HKHT8)**
+
+Our newest crypto analyst just started building his portfolio. With the market down, which tokens is he buying first? You can see his ...
+
+📺 Milk Road
+
+👁️ 4K • 👍 55 • 💬 39 • ⏱️ 15:35 • 1d ago
 
 ---
 

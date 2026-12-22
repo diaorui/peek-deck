@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-22T01:59:02.282499+00:00'
+updated: '2026-12-22T08:43:12.800653+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
+- videos
 - news
 - social
-- videos
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 22, 2026 01:58 UTC):** Top headline: "Go agentic across robotics domains with Gemini Helium and Google Antigravity" (Google for Developers Blog).
+**Summary (as of Dec 22, 2026 08:43 UTC):** Top headline: "Robots are already on the battlefield — and techno warfare is just around the corner" (New York Post).
 
-**Last Updated:** December 22, 2026 at 01:59 UTC  
+**Last Updated:** December 22, 2026 at 08:43 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -112,14 +112,6 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
-**[Go agentic across robotics domains with Gemini Helium and Google Antigravity](https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/)**
-
-Go agentic across robotics domains in Google Antigravity with plugins for interactive control, calibration, SysID, simulation, hardware design, and HRI gesture curations.
-
-Google for Developers Blog • 3d ago
-
----
-
 **[Robots are already on the battlefield — and techno warfare is just around the corner](https://nypost.com/2026/12/20/tech/robots-are-already-on-battlefields-and-techno-warfare-is-just-around-the-corner/)**
 
 “Battlefields in Ukraine are saturated with drones, and ground robots are playing larger and larger roles,” said one expert.
@@ -132,7 +124,15 @@ New York Post • 1d ago
 
 One robot can install 600 solar panels per day in tandem with a human coworker.
 
-Ars Technica • 5h ago
+Ars Technica • 12h ago
+
+---
+
+**[What’s Behind Agility Robotics’ (AGLT) Eye-Popping 57% Rally in Just 3 Days?](https://finance.yahoo.com/markets/stocks/articles/behind-agility-robotics-aglt-eye-040906251.html)**
+
+Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Delivering Huge Christmas Treats to Investors. Agility Robotics extended its winning streak to a third consecutive day on Monday, surging 19.87 percent to finish at $16.17 apiece after being added to Morgan Stanley’s Top 100 Humanoid robots list. The stock was already up 57 percent […]
+
+Yahoo Finance • 4h ago
 
 ---
 
@@ -140,15 +140,7 @@ Ars Technica • 5h ago
 
 The brain can incorporate sensory information from an extra robotic into its existing ‘map’ of the body almost immediately, researchers have shown, demonstrating its extraordinary adaptability.
 
-University of Cambridge • 15h ago
-
----
-
-**[Agility Robotics Targets 2027 Digit 5 Deliveries With $300 Million in Committed Orders](https://finance.yahoo.com/technology/ai/articles/agility-robotics-targets-2027-digit-221203852.html)**
-
-Agility Robotics (NASDAQ:AGLT) said it plans to begin early deliveries of its next-generation Digit 5 humanoid robot in the first half of 2027, as the newly public company works to convert customer interest into deployments and revenue. CEO Peggy Johnson said on a business update call that Agility
-
-Yahoo Finance • 1d ago
+University of Cambridge • 22h ago
 
 ---
 
@@ -166,23 +158,33 @@ Axios • 2d ago
 
 ---
 
-**[The Army is training a new kind of soldier for robot warfare. I visited the training ground.](https://www.businessinsider.com/army-robotics-training-school-inside-photos-2026-12)**
+**[The Army is training a new kind of soldier for robot warfare. The rules are still being written.](https://www.businessinsider.com/army-robotics-training-school-inside-photos-2026-12)**
 
 The US Army's Special Operations Command has a new five-month course to help soldiers become drone robotics experts. I visited.
 
-Business Insider • 15h ago
+Business Insider • 22h ago
 
 ---
 
 **[Agility Robotics Stock Hits New High as Morgan Stanley Puts Humanoids in Focus: What's Going On?](https://www.benzinga.com/trading-ideas/movers/26/12/64351846/agility-robotics-stock-hits-new-high-as-morgan-stanley-puts-humanoids-in-focus-whats-going-on)**
 
-Benzinga • 8h ago
+Benzinga • 14h ago
 
 ---
 
-**[Exoskeletons and Sock Robots to Aid Japan’s 100,000 Centenarians](https://www.wsj.com/tech/exoskeletons-and-sock-robots-to-aid-japans-100-000-centenarians-f34ca598)**
+**[The Sharkbots turn inventive imaginations into engineering prowess through robotics](https://bigislandnow.com/2026/12/20/the-sharkbots-turn-inventive-imaginations-into-engineering-prowess-through-robotics/)**
 
-WSJ • 3d ago
+As the West Hawai'i Explorations Academy Sharkbots prepare for the 2027 FIRST Robotics Competition, they are fundraising for their STEM lab and  travel expenses to the regionals in Honolulu.
+
+Big Island Now • 1d ago
+
+---
+
+**[Fundraising Underway To Send Howell Robotics Team To World Championship](https://www.whmi.com/news/article/howell-robotics-team-kilt-world-championships)**
+
+Howell Highlander Way Middle School's Team KILTS earned an advancement spot to the FIRST Championship in Houston, TX in April next year.
+
+WHMI • 22h ago
 
 ---
 
@@ -190,21 +192,21 @@ WSJ • 3d ago
 
 ## YouTube Videos: "robotics"
 
+**[Nobody Saw Tesla&#39;s INSANE New ROBOT Coming — Now the ENTIRE Industry Is in Shock!](https://www.youtube.com/watch?v=orpPilbF15o)**
+
+On December 3rd, everyone waited for Tesla's new Optimus V3 robot. It never came. But nine days later, a report claimed that ...
+
+📺 Tesla Insider Economics
+
+👁️ 6K • 👍 68 • 💬 9 • ⏱️ 20:47 • 17h ago
+
+---
+
 **[The Robot Dinosaur Escaped the Box 🦖 #robot #robotics #dinosaur #toys #ruko #unboxing #shorts](https://www.youtube.com/watch?v=6FlyLnqw7iE)**
 
 📺 Smarttoy Ruko
 
-👁️ 974K • 👍 5K • 💬 1 • ⏱️ 0:24 • 4d ago
-
----
-
-**[AI Just Solved Robotics.](https://www.youtube.com/watch?v=IrGmvFWh3MU)**
-
-AI just brought Robots into the future - they're suddenly good at real work. Ejaaz breaks down a new AI model from Physical ...
-
-📺 In the Loop AI
-
-👁️ 124K • 👍 1K • 💬 263 • ⏱️ 16:52 • 3d ago
+👁️ 994K • 👍 5K • 💬 2 • ⏱️ 0:24 • 4d ago
 
 ---
 
@@ -214,47 +216,25 @@ tts donations here/ https://streamlabs.com/ishowspeed FOLLOW ME http://link.me/i
 
 📺 IShowSpeed
 
-👁️ 1.5M • 👍 17K • 💬 1K • ⏱️ 8:11 • 1d ago
+👁️ 1.6M • 👍 18K • 💬 1K • ⏱️ 8:11 • 1d ago
 
 ---
 
-**[Robots are getting way too athletic 🤖](https://www.youtube.com/watch?v=TNGi-jwpv7Q)**
+**[AI Just Solved Robotics.](https://www.youtube.com/watch?v=IrGmvFWh3MU)**
 
-Robots are getting way too athletic #ishowspeed #jumping #robot #edit #shorts.
+AI just brought Robots into the future - they're suddenly good at real work. Ejaaz breaks down a new AI model from Physical ...
 
-📺 lutoredits
+📺 In the Loop AI
 
-👁️ 60K • 👍 1K • 💬 4 • ⏱️ 0:36 • 2d ago
-
----
-
-**[Elon Musk&#39;s New Optimus Robot UPGRADE Is Shocking Everyone!](https://www.youtube.com/watch?v=RBpQ_GfNCBU)**
-
-Tesla's Optimus Gen 3 humanoid robot is getting the biggest upgrade in its short history, and the focus is not on the face or the ...
-
-📺 States 2050
-
-👁️ 89K • 👍 1K • 💬 58 • ⏱️ 25:44 • 2d ago
+👁️ 126K • 👍 1K • 💬 263 • ⏱️ 16:52 • 3d ago
 
 ---
 
-**[Elon Musk&#39;s New Optimus Robot UPGRADE Is Shocking the Entire World!](https://www.youtube.com/watch?v=kyfsYucKh18)**
+**[This is Bianca Censori’s 10-foot-tall talking robot #biancacensori #aiart #artinstallation](https://www.youtube.com/watch?v=shVT2BUE050)**
 
-Elon Musk's new Optimus robot upgrade is shocking the entire world as Tesla showcases its latest advancements in humanoid ...
+📺 Nick vs Art World
 
-📺 Giga Foundry
-
-👁️ 128K • 👍 950 • 💬 166 • ⏱️ 11:38 • 5d ago
-
----
-
-**[Humanoid Robot Is READY! It Copies Your FACE! Human Like Face, Voice &amp; Memories SHOCK Everyone](https://www.youtube.com/watch?v=VsJpKCHhiB8)**
-
-Inside this video: a robot built from a scan of your face, a professor who made a robot twin of himself, and a company that says its ...
-
-📺 Robot Uncut
-
-👁️ 67K • 👍 408 • 💬 39 • ⏱️ 10:43 • 6d ago
+👁️ 613K • 👍 15K • 💬 2K • ⏱️ 0:45 • 5d ago
 
 ---
 
@@ -264,25 +244,41 @@ I built a little robot with a TFT face and IR sensors… and it clearly has favo
 
 📺 Nikola Tech
 
-👁️ 28K • 👍 141 • 💬 2 • ⏱️ 0:08 • 16h ago
+👁️ 40K • 👍 181 • 💬 2 • ⏱️ 0:08 • 23h ago
 
 ---
 
-**[This is Bianca Censori’s 10-foot-tall talking robot #biancacensori #aiart #artinstallation](https://www.youtube.com/watch?v=shVT2BUE050)**
+**[This Robot Pet Is Too Real 🤯 #shorts](https://www.youtube.com/watch?v=hwUDT9dPKZg)**
 
-📺 Nick vs Art World
+Funny Cat Moments, Cute Kittens, Hilarious Cat Fails, Crazy Cat Antics, Adorable Reactions & Unbelievable Cat Behaviors!
 
-👁️ 607K • 👍 15K • 💬 2K • ⏱️ 0:45 • 4d ago
+📺 Riyad Surur
+
+👁️ 2.6M • 👍 101K • 💬 1K • ⏱️ 0:20 • 5d ago
 
 ---
 
-**[Elon Musk&#39;s New Optimus Robot FOOTAGE Is Shocking the Entire World!](https://www.youtube.com/watch?v=8MtHnJdsdQ0)**
+**[Found an R1 Robot Dog After the Chase 🐾 #robot #robotdog #robotics #R1RobotDog #ruko #shorts](https://www.youtube.com/watch?v=KtVcTnoN2JE)**
 
-Tesla's new Optimus robot footage from the Battersea Power Station Christmas event in London has the entire world analyzing ...
+📺 Ruko Toy
 
-📺 Williamson
+👁️ 213K • 👍 1K • 💬 1 • ⏱️ 0:22 • 9h ago
 
-👁️ 310K • 👍 4K • 💬 351 • ⏱️ 29:09 • 6d ago
+---
+
+**[Who designed this charger?! #comedy #funny #ypr #robotics #engineering](https://www.youtube.com/watch?v=eCGHnMkW5kc)**
+
+📺 Ryan Kelly Comedy
+
+👁️ 421K • 👍 21K • 💬 478 • ⏱️ 0:15 • 9h ago
+
+---
+
+**[Two Mystery Boxes, One Robot Dog🐶 #robot #robotics #robotdog #ruko #unboxing #shorts](https://www.youtube.com/watch?v=3y-ArVMDZ_o)**
+
+📺 Smarttoy Ruko
+
+👁️ 548K • 👍 3K • 💬 1 • ⏱️ 0:24 • 2d ago
 
 ---
 
