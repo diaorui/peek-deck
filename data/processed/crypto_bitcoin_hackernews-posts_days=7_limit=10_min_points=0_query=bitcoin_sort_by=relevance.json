@@ -75,20 +75,6 @@
       "site_name": "msn.com"
     },
     {
-      "title": "I built a Bitcoin checkout for my printable study planner",
-      "url": "https://82efae99288e5c.app.lhr.life",
-      "hn_url": "https://news.ycombinator.com/item?id=50922965",
-      "author": "joseyarnold",
-      "points": 1,
-      "num_comments": 0,
-      "created_at": "2026-12-16T17:42:49Z",
-      "object_id": "50922965",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": "82efae99288e5c.app.lhr.life"
-    },
-    {
       "title": "Show HN: 16 years of Hacker News predictions (2010\u20132027) on a 3D timeline",
       "url": "https://momentlanes.app/?example=hn-predictions-history",
       "hn_url": "https://news.ycombinator.com/item?id=51007466",
@@ -143,9 +129,23 @@
       "description": "Behind the scenes of myNoise. Personal notes from the St\u00e9phane, the creator of myNoise.",
       "favicon": "https://mynoise.net/Pix/Favicon/apple-touch-icon.png",
       "site_name": "myNoise"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "hn_url": "https://news.ycombinator.com/item?id=50968353",
+      "author": "f6v",
+      "points": 1890,
+      "num_comments": 562,
+      "created_at": "2026-12-19T18:29:30Z",
+      "object_id": "50968353",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": null
     }
   ],
-  "total_hits": 11,
+  "total_hits": 10,
   "has_metadata": true,
-  "fetched_at": "2026-12-23T16:19:56.733875+00:00"
+  "fetched_at": "2026-12-23T21:26:59.514438+00:00"
 }
