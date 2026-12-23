@@ -3,24 +3,24 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-22T21:39:21.555408+00:00'
+updated: '2026-12-23T02:00:12.311091+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
+- news
+- social
 - cryptocurrency
 - videos
-- social
-- news
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Dec 22, 2026 21:39 UTC):** Ethereum price is $1,517.23. Price change: +3.7% (24h), +13.2% (7d), -10.0% (30d), -42.7% (90d), -48.0% (1y). Market cap is $188.41B (rank #2). All-time high is $4,946.05 (-68.9% from current price). Top headline: "Bitmine (BMNR) stops buying Ethereum (ETH) after reaching 5% supply goal, Tom Lee says" (CoinDesk).
+**Summary (as of Dec 23, 2026 01:58 UTC):** Ethereum price is $1,517.23. Price change: +1.3% (24h), +5.9% (7d), -9.3% (30d), -43.4% (90d), -48.3% (1y). Market cap is $185.75B (rank #2). All-time high is $4,946.05 (-69.3% from current price). Top headline: "Bitmine (BMNR) stops buying Ethereum (ETH) after reaching 5% supply goal, Tom Lee says" (CoinDesk).
 
-**Last Updated:** December 22, 2026 at 21:39 UTC  
+**Last Updated:** December 23, 2026 at 02:00 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -44,27 +44,27 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Chart
 
-**24h:** +3.7%  
-**7d:** +13.2%  
-**30d:** -10.0%  
-**90d:** -42.7%  
-**1y:** -48.0%  
+**24h:** +1.3%  
+**7d:** +5.9%  
+**30d:** -9.3%  
+**90d:** -43.4%  
+**1y:** -48.3%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $188.41B
+**Market Cap:** $185.75B
 Rank #2
 
 **Circulating Supply:** 122,326,275 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--68.9%
+-69.3%
 
 **All-Time Low:** $0.43
-+355630.9%
++350653.7%
 
 ---
 
@@ -166,7 +166,7 @@ Scott Melker discusses Bitmine (BMNR) chairman Tom Lee's latest comments that th
 
 "The Daily Wolf with Scott Melker" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.
 
-Yahoo Finance • 2h ago
+Yahoo Finance • 7h ago
 
 ---
 
@@ -174,13 +174,13 @@ Yahoo Finance • 2h ago
 
 Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?
 
-Decrypt • 8h ago
+Decrypt • 12h ago
 
 ---
 
 **[Coinbase, BNY And Kraken Join Bitmine Alliance On Quantum-safe Ethereum](https://quantumzeitgeist.com/ethereum-custodians-join-bitmine-post-quantum/)**
 
-Quantum Zeitgeist • 3h ago
+Quantum Zeitgeist • 8h ago
 
 ---
 
@@ -188,13 +188,13 @@ Quantum Zeitgeist • 3h ago
 
 Ethereum 3.0 could rewrite the rules of crypto. Discover Vitalik Buterin’s vision for faster transactions, lower fees and a smarter ETH.
 
-Bitcoin Foundation • 1h ago
+Bitcoin Foundation • 5h ago
 
 ---
 
 **[Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years](https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years)**
 
-CoinDesk • 15h ago
+CoinDesk • 19h ago
 
 ---
 
@@ -202,7 +202,7 @@ CoinDesk • 15h ago
 
 Investors may have overreacted after the December quantum computing scare. Top cryptocurrencies are now selling at bargain prices.
 
-The Motley Fool • 10h ago
+The Motley Fool • 14h ago
 
 ---
 
@@ -218,7 +218,7 @@ TradingView • 1d ago
 
 Metis resumed bridge operations after addressing four software vulnerabilities identified during its security investigation.
 
-CryptoSlate • 6h ago
+CryptoSlate • 11h ago
 
 ---
 
@@ -226,7 +226,7 @@ CryptoSlate • 6h ago
 
 Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
 
-Fortune • 8h ago
+Fortune • 13h ago
 
 ---
 
@@ -240,7 +240,37 @@ AI-powered cyberattacks have banks racing to protect their systems, and that cou
 
 📺 Paul Barron Network
 
-👁️ 6K • 👍 508 • 💬 21 • ⏱️ 16:09 • 1h ago
+👁️ 45K • 👍 992 • 💬 47 • ⏱️ 16:09 • 6h ago
+
+---
+
+**[Why Is Ethereum Pumping Today?](https://www.youtube.com/watch?v=udQEfLurhRQ)**
+
+Ethereum is pushing higher today, simply following Bitcoin, and it's still on its way towards the larger resistance area that will ...
+
+📺 More Crypto Online
+
+👁️ 533 • 👍 40 • 💬 3 • ⏱️ 8:41 • 1h ago
+
+---
+
+**[ETHEREUM Price Prediction: What Tom Lee Says Now After The Crash](https://www.youtube.com/watch?v=5orb8eo0m6U)**
+
+Kalshi referral link with a $55 sign up bonus: https://kalshi.com/p/jm Join my AI trading group, Swarm. Early bird runs through ...
+
+📺 Jesus Martinez Trades
+
+👁️ 200 • 👍 1 • ⏱️ 8:57 • 6h ago
+
+---
+
+**[3 Major Catalysts Are Converging for Ethereum in 2027](https://www.youtube.com/watch?v=34rF0gmHjVc)**
+
+Our newest crypto analyst just started building his portfolio. With the market down, which tokens is he buying first? You can see his ...
+
+📺 Milk Road
+
+👁️ 4K • 👍 126 • 💬 10 • ⏱️ 37:40 • 4h ago
 
 ---
 
@@ -250,17 +280,7 @@ Ethereum buying pressure may be fading as a massive Bitcoin sell-off puts the cr
 
 📺 Discover Crypto
 
-👁️ 6K • 👍 210 • 💬 35 • ⏱️ 57:13 • 2h ago
-
----
-
-**[BITCOIN WARNING: BLACKROCK IS SELLING AGAIN (New Target)!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=om1vHmCcEMo)**
-
-BITCOIN WARNING: BLACKROCK IS SELLING AGAIN (New Target)!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
-
-📺 Crypto World
-
-👁️ 3K • 👍 145 • 💬 16 • ⏱️ 17:38 • 4h ago
+👁️ 8K • 👍 231 • 💬 26 • ⏱️ 57:13 • 6h ago
 
 ---
 
@@ -270,7 +290,17 @@ Ethereum price prediction: 10 ETH was worth $14902 on Dec 21, 2026. To make it $
 
 📺 Josh's Finance
 
-👁️ 173 • ⏱️ 0:32 • 5h ago
+👁️ 261 • ⏱️ 0:32 • 9h ago
+
+---
+
+**[XRP, Bitcoin &amp; Ethereum LIVE – Are We on the Brink of an Explosion? | Martyn Lucas Investor](https://www.youtube.com/watch?v=2OPQO-lMpRk)**
+
+Crypto News LIVE – Could XRP, Bitcoin and Ethereum Lead the Next Rally? FACEBOOK FACERS ...
+
+📺 Martyn Lucas INVESTOR
+
+👁️ 3K • 👍 141 • 💬 2 • ⏱️ 10:32 • 3h ago
 
 ---
 
@@ -284,53 +314,23 @@ CoinGPT - my AI Trade Agent: reads any chart in seconds, shows you the levels th
 
 ---
 
-**[🚨 ETH Just Broke A 4-Year Pattern: Don&#39;t Miss This!](https://www.youtube.com/watch?v=iFVi5Le8Q14)**
+**[BITCOIN WARNING: BLACKROCK IS SELLING AGAIN (New Target)!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=om1vHmCcEMo)**
 
-ETH is about to break a major level, and this hasn't happened in 4 years! GET a 2 week free trial to the HIVE VIP trading club if ...
-
-📺 Crypto Megan
-
-👁️ 1K • 👍 22 • 💬 2 • ⏱️ 6:55 • 2d ago
-
----
-
-**[Matt Hougan &amp; Samson Mow: If You Own BTC &amp; ETH, This Is Happening Faster Than Expected](https://www.youtube.com/watch?v=R-WTcHa2NzQ)**
-
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
-
-📺 Crypto Nutshell
-
-👁️ 10K • 👍 126 • 💬 7 • ⏱️ 25:43 • 1d ago
-
----
-
-**[The Insane Evolution of Ethereum](https://www.youtube.com/watch?v=EmUovb7yCfU)**
-
-Coin Bureau Telegram https://t.me/+oDVuC3lXllwwMzBh Get The Hottest Crypto Deals ...
-
-📺 Coin Bureau
-
-👁️ 14K • 👍 247 • 💬 4 • ⏱️ 1:26 • 1d ago
-
----
-
-**[BITCOIN WARNING: EVERYONE IS WRONG (Get Ready)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=2QhTU6cvnrs)**
-
-BITCOIN WARNING: EVERYONE IS WRONG (Get Ready)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+BITCOIN WARNING: BLACKROCK IS SELLING AGAIN (New Target)!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
 
 📺 Crypto World
 
-👁️ 15K • 👍 305 • 💬 35 • ⏱️ 22:32 • 19h ago
+👁️ 9K • 👍 195 • 💬 24 • ⏱️ 17:38 • 8h ago
 
 ---
 
-**[Ethereum To ZERO⁉️](https://www.youtube.com/watch?v=SCf8sPreTac)**
+**[📱 XRP, Bitcoin &amp; Ethereum LIVE – Are We on the Brink of an Explosion? | Martyn Lucas Investor](https://www.youtube.com/watch?v=_z2wtjso_8o)**
 
-Join Spoony Wielders Donation Address: yourfriendsommi.eth / yourfriendsommi.pls LiveStream Tips: ...
+Crypto News LIVE – Could XRP, Bitcoin and Ethereum Lead the Next Rally? 25% OFF THE TERMINAL — Join Sensei News ...
 
-📺 🌟yourfriendsommi
+📺 Martyn Lucas INVESTOR
 
-👁️ 3K • 👍 175 • 💬 20 • ⏱️ 13:54 • 1d ago
+👁️ 753 • 👍 10 • ⏱️ 10:29 • 3h ago
 
 ---
 
