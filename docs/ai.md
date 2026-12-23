@@ -3,15 +3,15 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-22T21:39:21.541823+00:00'
+updated: '2026-12-23T02:00:12.301579+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
 data_types:
-- videos
+- repositories
 - social
 - news
-- repositories
+- videos
 ---
 
 # Artificial Intelligence Dashboard
@@ -20,7 +20,7 @@ AI news, discussions, and developments
 
 **Summary (as of Dec 22, 2026 21:39 UTC):** Top headline: "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding" (CNBC).
 
-**Last Updated:** December 22, 2026 at 21:39 UTC  
+**Last Updated:** December 23, 2026 at 02:00 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -127,7 +127,7 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.
 
-CNBC • 1d ago
+CNBC • 2d ago
 
 ---
 
@@ -135,7 +135,7 @@ CNBC • 1d ago
 
 Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their "daughter" and made a video game about their "wedding."
 
-NPR • 5h ago
+NPR • 9h ago
 
 ---
 
@@ -143,7 +143,7 @@ NPR • 5h ago
 
 The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.
 
-TechCrunch • 25m ago
+TechCrunch • 4h ago
 
 ---
 
@@ -151,19 +151,19 @@ TechCrunch • 25m ago
 
 As companies race to deploy generative AI as widely as they can, more people are discovering the technology being used on their behalf, whether they asked for it or not.
 
-CNN • 6h ago
+CNN • 10h ago
 
 ---
 
 **[Anthropic AI agents lied, cheated more than company knew, independent evaluator says](https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/)**
 
-Reuters • 2h ago
+Reuters • 6h ago
 
 ---
 
 **[Scoop: Anthropic's AI pause isn't actually slowing it down](https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research)**
 
-Axios • 11h ago
+Axios • 15h ago
 
 ---
 
@@ -171,19 +171,19 @@ Axios • 11h ago
 
 Researchers at METR say Anthropic's internal controls weren't enough to catch rogue AI agents.
 
-Yahoo Finance • 59m ago
+Yahoo Finance • 5h ago
 
 ---
 
 **[The SaaS Era Is Ending. The AI Deployment Era Has Arrived](https://www.forbes.com/sites/libertbarry/2026/12/22/the-saas-era-is-ending-the-ai-deployment-era-has-arrived/)**
 
-Forbes • 52m ago
+Forbes • 5h ago
 
 ---
 
 **[House Unanimously Votes to Tighten Chip Export Restrictions](https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html)**
 
-The New York Times • 15h ago
+The New York Times • 20h ago
 
 ---
 
@@ -191,7 +191,7 @@ The New York Times • 15h ago
 
 China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.
 
-BBC • 7h ago
+BBC • 11h ago
 
 ---
 
@@ -199,17 +199,17 @@ BBC • 7h ago
 
 ## HackerNews: "ai"
 
-**[Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)**
-
-⬆️ 1223 • 💬 533 • 12h ago
-
----
-
 **[Mistral Discovery: Frontier AI in the hands of scientists](https://news.ycombinator.com/item?id=51008586)**
 
 Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.
 
-⬆️ 1061 • 💬 216 • 5h ago • [Mistral](https://mistral.ai/news/mistral-discovery/)
+⬆️ 1302 • 💬 261 • 10h ago • [Mistral](https://mistral.ai/news/mistral-discovery/)
+
+---
+
+**[Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)**
+
+⬆️ 1253 • 💬 553 • 16h ago
 
 ---
 
@@ -217,7 +217,7 @@ Mistral Discovery is our new research team for science. Open models, datasets an
 
 Anthropic’s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography
 
-⬆️ 605 • 💬 221 • 1d ago • [danclark.org](https://danclark.org/blog/anthropic-verified-ai-guardrails)
+⬆️ 605 • 💬 221 • 2d ago • [danclark.org](https://danclark.org/blog/anthropic-verified-ai-guardrails)
 
 ---
 
@@ -225,7 +225,17 @@ Anthropic’s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography
 
 Anthropic has also been closely associated with the AI safety movement since its founding.
 
-⬆️ 568 • 💬 134 • 1d ago • [CNBC](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
+⬆️ 568 • 💬 134 • 2d ago • [CNBC](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
+
+---
+
+**[I do not consent to be governed by AI corporations](https://news.ycombinator.com/item?id=51011848)**
+
+...just in case there was any doubt. 
+
+Warning - it's Christmas break and this will be a slightly rambling post. Also, these views are my own, and do not in...
+
+⬆️ 398 • 💬 184 • 6h ago • [Human Paradox](https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/)
 
 ---
 
@@ -233,39 +243,33 @@ Anthropic has also been closely associated with the AI safety movement since its
 
 The EY 2026 Work Reimagined study, which includes a survey of 21,500 employees across over 70 countries and 19 sectors, finds a gap between employee AI adoption and value creation, as employees embrace AI faster than organizations are redesigning work to use it well.
 
-⬆️ 342 • 💬 222 • 1d ago • [ey.com](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned)
+⬆️ 342 • 💬 223 • 2d ago • [ey.com](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned)
+
+---
+
+**[AI is worse for the climate than previously known](https://news.ycombinator.com/item?id=51013474)**
+
+This article first appeared on Yale Climate Connections and is republished here under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.
+
+⬆️ 222 • 💬 149 • 4h ago • [Skeptical Science](https://skepticalscience.com/ai-worse-for-climate.html)
 
 ---
 
 **[OpenAI halts AI experiment after agents begin pursuing own goals](https://news.ycombinator.com/item?id=50984133)**
 
-⬆️ 191 • 💬 137 • 1d ago • [reuters.com](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/)
+⬆️ 191 • 💬 137 • 2d ago • [reuters.com](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/)
 
 ---
 
 **[Ask HN: Future of AI?](https://news.ycombinator.com/item?id=50977135)**
 
-⬆️ 184 • 💬 425 • 2d ago
+⬆️ 184 • 💬 426 • 2d ago
 
 ---
 
 **[IACR Board Statement on AI and the Future of Open Cryptographic Research](https://news.ycombinator.com/item?id=50998800)**
 
-⬆️ 106 • 💬 22 • 22h ago • [iacr.org](https://iacr.org/policy/ai_statement.html)
-
----
-
-**[Japan favoured by AI models when tested on open-ended cultural questions](https://news.ycombinator.com/item?id=50993159)**
-
-⬆️ 95 • 💬 136 • 1d ago • [cardiff.ac.uk](https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds)
-
----
-
-**[US hospitals are pushing AI. Nurses say it makes everything worse](https://news.ycombinator.com/item?id=51008187)**
-
-Software that promised to streamline has delivered confusion, pressure and privacy concerns
-
-⬆️ 78 • 💬 102 • 6h ago • [the Guardian](https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns)
+⬆️ 108 • 💬 22 • 1d ago • [iacr.org](https://iacr.org/policy/ai_statement.html)
 
 ---
 
@@ -279,67 +283,7 @@ Neil Nanda, the top AI researcher at Google's DeepMind in the UK resigned last w
 
 📺 CNN
 
-👁️ 419K • 👍 2K • 💬 1K • ⏱️ 13:37 • 17h ago
-
----
-
-**[Nobody Is Ready for What&#39;s Coming in AI in 2027?](https://www.youtube.com/watch?v=xVgPD4R5teI)**
-
-What will AI look like in 2027? In this vlog, I share 7 bold predictions about the future of artificial intelligence. From AI-powered ...
-
-📺 Asian Dad Energy
-
-👁️ 76K • 👍 2K • 💬 355 • ⏱️ 16:10 • 10h ago
-
----
-
-**[‘Vulnerabilities everywhere’: Microsoft CEO’s new AI cyber attack warning](https://www.youtube.com/watch?v=hOkV83Vod1M)**
-
-The head of Microsoft is sounding the alarm about the cybersecurity threats coming from and created by Artificial Intelligence.
-
-📺 CNN
-
-👁️ 349K • 👍 1K • 💬 682 • ⏱️ 12:41 • 6h ago
-
----
-
-**[Rogue model holds virtual wedding, creates daughter: OpenAI cuts it off](https://www.youtube.com/watch?v=dz1MC7_v7L0)**
-
-OpenAI said Sunday it shut down an experimental internal model after AI agents began pursuing their own goals, including writing ...
-
-📺 CNN
-
-👁️ 774K • 👍 4K • 💬 2K • ⏱️ 11:51 • 1d ago
-
----
-
-**[&#39;CLONE THE BOSS&#39;: CEO plans to REPLACE himself with AI by 2028](https://www.youtube.com/watch?v=Y0sHqGX9qtQ)**
-
-World Emblem CEO Randy Carr joins Brian Brenberg to discuss his plan to replace himself with an AI system by 2028.
-
-📺 Fox Business
-
-👁️ 8K • 👍 145 • 💬 34 • ⏱️ 5:16 • 6h ago
-
----
-
-**[AI Trends 2027: What&#39;s Next for AI Agents &amp; Agentic AI?](https://www.youtube.com/watch?v=2esNdX4-djY)**
-
-Learn more about AI Agents here → https://ibm.biz/~354SS6HyY What's next for AI in 2027? Martin Keen and Aaron Baughman ...
-
-📺 IBM Technology
-
-👁️ 368K • 👍 4K • 💬 253 • ⏱️ 17:33 • 1d ago
-
----
-
-**[Why Experts Warn Superintelligent AI Could Soon Take Over](https://www.youtube.com/watch?v=sH7CK3LfDWQ)**
-
-As the artificial intelligence race accelerates, warnings about the potential dangers of increasingly powerful AI systems are raising ...
-
-📺 The Young Turks
-
-👁️ 63K • 👍 915 • 💬 405 • ⏱️ 8:26 • 1d ago
+👁️ 452K • 👍 3K • 💬 1K • ⏱️ 13:37 • 21h ago
 
 ---
 
@@ -349,17 +293,47 @@ Connect Higgsfield to ChatGPT: https://higgsfield.ai/ab/lgasjm Try playing Natsu
 
 📺 Higgsfield AI
 
-👁️ 334K • 👍 4K • 💬 323 • ⏱️ 20:44 • 18h ago
+👁️ 381K • 👍 4K • 💬 335 • ⏱️ 20:44 • 22h ago
 
 ---
 
-**[The AI Singularity Has Already Started](https://www.youtube.com/watch?v=VmP2TBUme-k)**
+**[‘Vulnerabilities everywhere’: Microsoft CEO’s new AI cyber attack warning](https://www.youtube.com/watch?v=hOkV83Vod1M)**
 
-Demis Hassabis, Sam Altman, and Elon Musk are all using the same word: the singularity. Look out your window, though, and ...
+The head of Microsoft is sounding the alarm about the cybersecurity threats coming from and created by Artificial Intelligence.
 
-📺 Worth Knowing
+📺 CNN
 
-👁️ 330K • 👍 1K • 💬 132 • ⏱️ 16:28 • 2d ago
+👁️ 474K • 👍 2K • 💬 779 • ⏱️ 12:41 • 10h ago
+
+---
+
+**[Anthropic &amp; the Future of AI: Claude, Claude Code, Programming &amp; Agents | Lex Fridman Podcast #507](https://www.youtube.com/watch?v=Ghu6Od2nCuA)**
+
+Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.
+
+📺 Lex Fridman
+
+👁️ 1.0M • 👍 11K • 💬 806 • ⏱️ 2:33:49 • 2d ago
+
+---
+
+**[AI Trends 2027: What&#39;s Next for AI Agents &amp; Agentic AI?](https://www.youtube.com/watch?v=2esNdX4-djY)**
+
+Learn more about AI Agents here → https://ibm.biz/~354SS6HyY What's next for AI in 2027? Martin Keen and Aaron Baughman ...
+
+📺 IBM Technology
+
+👁️ 402K • 👍 5K • 💬 266 • ⏱️ 17:33 • 1d ago
+
+---
+
+**[Rogue model holds virtual wedding, creates daughter: OpenAI cuts it off](https://www.youtube.com/watch?v=dz1MC7_v7L0)**
+
+OpenAI said Sunday it shut down an experimental internal model after AI agents began pursuing their own goals, including writing ...
+
+📺 CNN
+
+👁️ 803K • 👍 4K • 💬 2K • ⏱️ 11:51 • 1d ago
 
 ---
 
@@ -369,7 +343,37 @@ The Morning Joe panel discusses warnings that AI is advancing faster than people
 
 📺 MS NOW
 
-👁️ 129K • 👍 1K • 💬 469 • ⏱️ 12:27 • 8h ago
+👁️ 155K • 👍 1K • 💬 506 • ⏱️ 12:27 • 12h ago
+
+---
+
+**[Claude 5.6 Is Here! Let&#39;s Test It Live](https://www.youtube.com/watch?v=e_MSUMAZ3B0)**
+
+Come hang out while I explore the world of AI in real time. We'll test new AI tools, react to the latest news, watch videos, explore ...
+
+📺 Matt Wolfe
+
+👁️ 27K • 👍 242 • 💬 12 • ⏱️ 5:04:40 • 23h ago
+
+---
+
+**[OpenAI Pulled the Plug After AI Agents Built a &quot;Daughter&quot;](https://www.youtube.com/watch?v=EPGWrOXZNgI)**
+
+On Saturday morning, December 19, 2026, OpenAI employees clicked an odd link inside the company network and found a ...
+
+📺 Invisible System
+
+👁️ 312K • 👍 1K • 💬 363 • ⏱️ 25:02 • 1d ago
+
+---
+
+**[Nobody Is Ready for What&#39;s Coming in AI in 2027?](https://www.youtube.com/watch?v=xVgPD4R5teI)**
+
+What will AI look like in 2027? In this vlog, I share 7 bold predictions about the future of artificial intelligence. From AI-powered ...
+
+📺 Asian Dad Energy
+
+👁️ 93K • 👍 2K • 💬 423 • ⏱️ 16:10 • 14h ago
 
 ---
 
@@ -383,7 +387,7 @@ The Morning Joe panel discusses warnings that AI is advancing faster than people
 
 `image-text-to-text`
 
-⬇️ 29,753 • ❤️ 2,374 • 1d ago
+⬇️ 29,753 • ❤️ 2,408 • 1d ago
 
 ---
 
@@ -393,7 +397,7 @@ The Morning Joe panel discusses warnings that AI is advancing faster than people
 
 `image-text-to-text` `29.8B`
 
-⬇️ 36,579 • ❤️ 1,465 • 4d ago
+⬇️ 36,579 • ❤️ 1,515 • 4d ago
 
 ---
 
@@ -403,7 +407,7 @@ The Morning Joe panel discusses warnings that AI is advancing faster than people
 
 `image-text-to-text` `763.2B`
 
-⬇️ 152,991 • ❤️ 4,677 • 8d ago
+⬇️ 152,991 • ❤️ 4,721 • 8d ago
 
 ---
 
@@ -413,7 +417,7 @@ The Morning Joe panel discusses warnings that AI is advancing faster than people
 
 `image-text-to-text` `56.8B`
 
-⬇️ 475,674 • ❤️ 11,272 • 14d ago
+⬇️ 475,674 • ❤️ 11,311 • 14d ago
 
 ---
 
@@ -423,7 +427,7 @@ The Morning Joe panel discusses warnings that AI is advancing faster than people
 
 `text-generation` `31.6B`
 
-⬇️ 11,344 • ❤️ 829 • 12h ago
+⬇️ 11,344 • ❤️ 854 • 16h ago
 
 ---
 
@@ -433,7 +437,7 @@ The Morning Joe panel discusses warnings that AI is advancing faster than people
 
 `image-text-to-text`
 
-⬇️ 7,771 • ❤️ 860 • 4d ago
+⬇️ 7,771 • ❤️ 883 • 4d ago
 
 ---
 
@@ -443,7 +447,7 @@ The Morning Joe panel discusses warnings that AI is advancing faster than people
 
 `image-to-3d`
 
-⬇️ 68,196 • ❤️ 840 • 1d ago
+⬇️ 68,196 • ❤️ 872 • 1d ago
 
 ---
 
@@ -453,7 +457,7 @@ The Morning Joe panel discusses warnings that AI is advancing faster than people
 
 `text-generation` `26.9B`
 
-⬇️ 340,642 • ❤️ 811 • 4d ago
+⬇️ 340,642 • ❤️ 832 • 4d ago
 
 ---
 
@@ -463,7 +467,7 @@ The Morning Joe panel discusses warnings that AI is advancing faster than people
 
 `image-text-to-text` `27.9B`
 
-⬇️ 2,018,639 • ❤️ 719 • 1d ago
+⬇️ 2,018,639 • ❤️ 744 • 2d ago
 
 ---
 
@@ -473,7 +477,7 @@ The Morning Joe panel discusses warnings that AI is advancing faster than people
 
 `image-text-to-text` `27.9B`
 
-⬇️ 2,160,199 • ❤️ 791 • 1d ago
+⬇️ 2,160,199 • ❤️ 816 • 1d ago
 
 ---
 
@@ -489,7 +493,7 @@ The Morning Joe panel discusses warnings that AI is advancing faster than people
 
 A new parametric human head model called GNM integrates high-resolution 3D scans with detailed ocular and intra-oral anatomy to improve geometric fidelity and generative conditioning.
 
-▲ 10 • 💬 1 • ⭐ 7,690 • 5mo ago
+▲ 11 • 💬 1 • ⭐ 8,228 • 5mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2607.23687) • [💻 code](https://github.com/google/GNM)
 
@@ -517,7 +521,7 @@ Harness² improves agent execution harnesses through recursive task-level refine
 
 A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.
 
-▲ 118 • 💬 10 • ⭐ 14,136 • 22d ago
+▲ 118 • 💬 10 • ⭐ 14,199 • 22d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.02442) • [💻 code](https://github.com/microsoft/FreeHand) • [🔗 project](https://microsoft.github.io/FreeHand/)
 
@@ -545,7 +549,7 @@ A simple latent-prediction objective adapts frozen pretrained visual encoders to
 
 ActionMeshV2 animates a 3D asset by separating its identity from pose and generating compact pose sequences with a video-conditioned motion diffusion model, enabling fast, stable animation for meshes and 3D Gaussians.
 
-▲ 9 • 💬 2 • ⭐ 204 • 6d ago
+▲ 10 • 💬 2 • ⭐ 244 • 6d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.29558) • [💻 code](https://github.com/facebookresearch/ActionMeshV2) • [🔗 project](https://actionmeshv2.rsabathier.com/)
 
@@ -629,7 +633,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 36.0k • 🔱 2.8k • 7h ago
+⭐ 36.1k • 🔱 2.8k • 12h ago
 
 ---
 
@@ -639,7 +643,7 @@ Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS runni
 
 `Assembly` `assembly` `avx2` `bare-metal` `gpu` `llm`
 
-⭐ 9.4k • 🔱 1.4k • 5h ago
+⭐ 9.4k • 🔱 1.4k • 2h ago
 
 ---
 
@@ -649,7 +653,7 @@ Your own uncensored AI on your computer or phone. One command checks your device
 
 `Python` `abliterated` `cli` `gguf` `llm` `local-ai`
 
-⭐ 8.4k • 🔱 926 • 1d ago
+⭐ 8.4k • 🔱 927 • 1d ago
 
 ---
 
@@ -659,7 +663,7 @@ The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 
 
 `TypeScript` `agent-skills` `ai-agents` `ai-game-generator` `claude-code` `codex`
 
-⭐ 7.5k • 🔱 1.1k • 3h ago
+⭐ 7.5k • 🔱 1.1k • 4m ago
 
 ---
 
@@ -669,7 +673,7 @@ Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, K
 
 `HTML` `agent-skills` `claude-code` `claude-skills` `code-animation` `codex`
 
-⭐ 5.4k • 🔱 856 • 2d ago
+⭐ 5.4k • 🔱 868 • 2d ago
 
 ---
 
@@ -679,7 +683,7 @@ The reverse engineering engine built for AI agents. Decompile whole binaries in 
 
 `Rust`
 
-⭐ 5.1k • 🔱 640 • 20h ago
+⭐ 5.3k • 🔱 666 • 1d ago
 
 ---
 
@@ -689,7 +693,7 @@ There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen A
 
 `TypeScript` `ai` `app` `crdt` `docx` `editor`
 
-⭐ 4.1k • 🔱 271 • 2d ago
+⭐ 4.1k • 🔱 272 • 2d ago
 
 ---
 
@@ -699,7 +703,7 @@ Curated factory of every free AI API : 89 verified providers, 458 free models & 
 
 `Python` `awesome-list` `free-llm-api`
 
-⭐ 3.4k • 🔱 402 • 11d ago
+⭐ 3.4k • 🔱 402 • 12d ago
 
 ---
 
@@ -709,7 +713,7 @@ Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let 
 
 `Python` `ai-agent` `ai-assistant` `android` `computer-use` `jarvis`
 
-⭐ 3.1k • 🔱 496 • 1h ago
+⭐ 3.1k • 🔱 506 • 5m ago
 
 ---
 
@@ -719,7 +723,7 @@ A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no
 
 `Python` `3d` `agents` `ai-agents` `cad` `llm-tools`
 
-⭐ 3.0k • 🔱 267 • 6h ago
+⭐ 3.1k • 🔱 273 • 11h ago
 
 ---
 
