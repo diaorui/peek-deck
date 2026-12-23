@@ -3,24 +3,24 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-22T21:39:21.549849+00:00'
+updated: '2026-12-23T02:00:12.307157+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
+- news
+- social
 - cryptocurrency
 - videos
-- social
-- news
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 22, 2026 21:39 UTC):** Bitcoin price is $47,858.34. Price change: +5.7% (24h), +8.3% (7d), -22.1% (30d), -43.5% (90d), -45.4% (1y). Market cap is $959.26B (rank #1). All-time high is $126,080.00 (-62.2% from current price). Crypto Fear & Greed Index is 12 (Extreme Fear). Top headline: "Shares of Korean's biggest bitcoin treasury jump 30% after firm plans to sell every BTC" (CoinDesk).
+**Summary (as of Dec 23, 2026 01:58 UTC):** Bitcoin price is $47,726.58. Price change: +3.9% (24h), +5.4% (7d), -21.0% (30d), -43.8% (90d), -46.2% (1y). Market cap is $948.14B (rank #1). All-time high is $126,080.00 (-62.6% from current price). Crypto Fear & Greed Index is 10 (Extreme Fear). Top headline: "Shares of Korean's biggest bitcoin treasury jump 30% after firm plans to sell every BTC" (CoinDesk).
 
-**Last Updated:** December 22, 2026 at 21:39 UTC  
+**Last Updated:** December 23, 2026 at 02:00 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,39 +40,39 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $47,858.34
+### $47,726.58
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** +5.7%  
-**7d:** +8.3%  
-**30d:** -22.1%  
-**90d:** -43.5%  
-**1y:** -45.4%  
+**24h:** +3.9%  
+**7d:** +5.4%  
+**30d:** -21.0%  
+**90d:** -43.8%  
+**1y:** -46.2%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $959.26B
+**Market Cap:** $948.14B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--62.2%
+-62.6%
 
 **All-Time Low:** $67.81
-+70194.9%
++69385.3%
 
 ---
 
 ## Fear & Greed Index
 
-### 12
+### 10
 **EXTREME FEAR**
 
 ---
@@ -159,7 +159,7 @@ What is going on with Bitcoin today?
 
 **[Shares of Korean's biggest bitcoin treasury jump 30% after firm plans to sell every BTC](https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc)**
 
-CoinDesk • 13h ago
+CoinDesk • 18h ago
 
 ---
 
@@ -175,7 +175,7 @@ Scott Melker discusses how a roughly $9.9 billion bitcoin (BTC-USD) options expi
 
 "The Daily Wolf with Scott Melker" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.
 
-Yahoo Finance • 39m ago
+Yahoo Finance • 5h ago
 
 ---
 
@@ -183,13 +183,13 @@ Yahoo Finance • 39m ago
 
 CNBC's Tanaya Macheel joins 'Closing Bell' to discuss Bitcoin's rough year and what may lie ahead.
 
-CNBC • 34m ago
+CNBC • 4h ago
 
 ---
 
 **[Bitcoin rises 6% to $47,580](https://www.reuters.com/technology/bitcoin-rises-6-47580-2026-12-22/)**
 
-Reuters • 9m ago
+Reuters • 4h ago
 
 ---
 
@@ -197,13 +197,13 @@ Reuters • 9m ago
 
 Facing the worst existential crisis in its history, bitcoin’s warring factions are having to learn how to work together.
 
-New York Magazine • 10h ago
+New York Magazine • 15h ago
 
 ---
 
 **[Anthropic Posts Quantum Notes on Bitcoin and Zcash](https://thedefiant.io/news/security/anthropic-posts-quantum-notes-on-bitcoin-and-zcash)**
 
-The Defiant • 20h ago
+The Defiant • 1d ago
 
 ---
 
@@ -211,13 +211,13 @@ The Defiant • 20h ago
 
 Bitmax, South Korea's largest publicly traded bitcoin holder, plans to sell its entire 551.5 BTC stack for USDT by December 31, locking in a loss of roughly 50.3%.
 
-Bitbo • 9h ago
+Bitbo • 14h ago
 
 ---
 
 **[Bitcoin Bears See More Pain Even After a 65% Plunge From Peak](https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-bears-see-more-pain-even-after-a-65-plunge-from-peak)**
 
-Bloomberg.com • 6h ago
+Bloomberg.com • 10h ago
 
 ---
 
@@ -225,7 +225,7 @@ Bloomberg.com • 6h ago
 
 Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.
 
-Decrypt • 6h ago
+Decrypt • 10h ago
 
 ---
 
@@ -271,6 +271,12 @@ Executable AnTT formal models of Bitcoin BIP-363 SHRINCS multi-key state binding
 
 ---
 
+**[South Korea's largest Bitcoin treasury firm quits BTC as new owner steps in](https://news.ycombinator.com/item?id=51016496)**
+
+⬆️ 1 • 💬 0 • 1h ago • [msn.com](https://www.msn.com/en-us/money/economy/south-korea-s-largest-bitcoin-treasury-firm-quits-btc-as-new-owner-steps-in/ar-AA2k8nKq)
+
+---
+
 **[I built a Bitcoin checkout for my printable study planner](https://news.ycombinator.com/item?id=50922965)**
 
 ⬆️ 1 • 💬 0 • 6d ago • [82efae99288e5c.app.lhr.life](https://82efae99288e5c.app.lhr.life)
@@ -279,7 +285,7 @@ Executable AnTT formal models of Bitcoin BIP-363 SHRINCS multi-key state binding
 
 **[Show HN: 16 years of Hacker News predictions (2010–2027) on a 3D timeline](https://news.ycombinator.com/item?id=51007466)**
 
-⬆️ 4 • 💬 1 • 6h ago • [momentlanes.app](https://momentlanes.app/?example=hn-predictions-history)
+⬆️ 4 • 💬 1 • 11h ago • [momentlanes.app](https://momentlanes.app/?example=hn-predictions-history)
 
 ---
 
@@ -299,25 +305,9 @@ Behind the scenes of myNoise. Personal notes from the Stéphane, the creator of 
 
 ---
 
-**[Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)**
-
-⬆️ 1889 • 💬 560 • 3d ago
-
----
-
 ---
 
 ## YouTube Videos: "bitcoin"
-
-**[Samson Mow Explains Why $10M Bitcoin is Coming Faster Than You Think](https://www.youtube.com/watch?v=fAMBn4x4Mww)**
-
-Samson Mow explains why he believes Bitcoin could eventually reach $1 million, $10 million, or even $100 million per coin as fiat ...
-
-📺 Simply Bitcoin
-
-👁️ 9K • 👍 355 • 💬 79 • ⏱️ 7:00 • 5h ago
-
----
 
 **[Generational Short Squeeze🚀Is The Bitcoin Bottom In?](https://www.youtube.com/watch?v=QSZi_RtW7SU)**
 
@@ -325,77 +315,27 @@ Crypto sentiment is stuck in extreme fear, and Bitcoin is trading back near its 
 
 📺 Paul Barron Network
 
-👁️ 18K • 👍 653 • 💬 81 • ⏱️ 18:17 • 3h ago
+👁️ 42K • 👍 914 • 💬 72 • ⏱️ 18:17 • 7h ago
 
 ---
 
-**[Nobody is stepping in to buy Bitcoin](https://www.youtube.com/watch?v=z-nrweCTOn0)**
+**[Samson Mow Explains Why $10M Bitcoin is Coming Faster Than You Think](https://www.youtube.com/watch?v=fAMBn4x4Mww)**
+
+Samson Mow explains why he believes Bitcoin could eventually reach $1 million, $10 million, or even $100 million per coin as fiat ...
+
+📺 Simply Bitcoin
+
+👁️ 17K • 👍 483 • 💬 89 • ⏱️ 7:00 • 9h ago
+
+---
+
+**[Bitcoin is about to have a very strange Christmas](https://www.youtube.com/watch?v=z-nrweCTOn0)**
 
 A $9.9 billion Bitcoin options expiry lands on December 25, when markets are mostly closed and liquidity is at its thinnest of the ...
 
 📺 Yahoo Finance
 
-👁️ 5K • 👍 240 • 💬 23 • ⏱️ 14:51 • 3h ago
-
----
-
-**[Bitcoin Whales Are Buying Like NEVER Before...](https://www.youtube.com/watch?v=YW3KSvLnvN0)**
-
-AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/ Clashpad.Fun - *Launch a Token. Reward the ...
-
-📺 CryptosRUs
-
-👁️ 17K • 👍 618 • 💬 93 • ⏱️ 54:55 • 6h ago
-
----
-
-**[NEW DATA CONFIRMS The Bitcoin CRASH Can’t STOP The Supply SHOCK?! | EP 1659](https://www.youtube.com/watch?v=7Bw19DEjmUw)**
-
-Bitcoin price looks a bit choppy but bilionaires are back to buying, cyberattack warnings increase, and leverage starts piling up for ...
-
-📺 Simply Bitcoin
-
-👁️ 18K • 👍 393 • 💬 57 • ⏱️ 56:56 • 1d ago
-
----
-
-**[Bitcoin is about to do something it has never done](https://www.youtube.com/watch?v=TaFt2wWcTpA)**
-
-Bitcoin is on track for the first back-to-back annual loss in its history. 2025 closed down about 6%, and 2026 is running close to ...
-
-📺 Yahoo Finance
-
-👁️ 39K • 👍 569 • 💬 105 • ⏱️ 14:52 • 1d ago
-
----
-
-**[Bitcoin’s $10K Bear Case, Surging Dollar &amp; Saylor’s Warning | News Block](https://www.youtube.com/watch?v=QfMZFkojNSI)**
-
-Bitcoin is on track for its worst year since 2022, with one strategist warning of a potential drop to $10000 next year. Meanwhile ...
-
-📺 Natalie Brunell
-
-👁️ 67K • 👍 1K • 💬 190 • ⏱️ 8:46 • 1d ago
-
----
-
-**[Bitcoin Just Hit the Same Cycle Window as 4 Past Market Bottoms](https://www.youtube.com/watch?v=cttChI0PhYI)**
-
-AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/ Play FPS Frontline ...
-
-📺 CryptosRus Extra
-
-👁️ 4K • 👍 69 • 💬 50 • ⏱️ 8:06 • 21h ago
-
----
-
-**[Bitcoin: The Capitulation Process](https://www.youtube.com/watch?v=2PoKzD_fWJQ)**
-
-Into The Cryptoverse Premium HOLIDAY SALE (USE CODE HOLIDAY)— Quantitative market analysis, proprietary risk metrics, ...
-
-📺 Benjamin Cowen
-
-👁️ 176K • 👍 6K • 💬 173 • ⏱️ 14:54 • 1d ago
+👁️ 17K • 👍 413 • 💬 51 • ⏱️ 14:51 • 7h ago
 
 ---
 
@@ -405,7 +345,67 @@ GET IN ON THE HOLIDAY TRADING EVENTS!
 
 📺 My Financial Friend
 
-👁️ 4K • 👍 245 • 💬 14 • ⏱️ 10:59 • 3h ago
+👁️ 10K • 👍 321 • 💬 27 • ⏱️ 10:59 • 7h ago
+
+---
+
+**[NEW DATA: We’ve NEVER Seen This Happen To BlackRock and Bitcoin Before… | EP 1660](https://www.youtube.com/watch?v=B2C0kzmaU9c)**
+
+Bitcoin price seems to be settling in at the bottom as open interest builds and DXY looks to be topping, while something we've ...
+
+📺 Simply Bitcoin
+
+👁️ 11K • 👍 249 • 💬 29 • ⏱️ 1:12:58 • 6h ago
+
+---
+
+**[Most Violent Bitcoin Bear Market? Is $43,000 the Bottom?](https://www.youtube.com/watch?v=N10gmGo0kaA)**
+
+Disclaimer: none of this is financial advice. Follow me on X for updates: http://www.X.com/AdamBLiv Bitcoin has accumulated 64% ...
+
+📺 Adam Livingston
+
+👁️ 7K • 👍 342 • 💬 69 • ⏱️ 10:37 • 7h ago
+
+---
+
+**[bitcoin MAJOR ALERT!!!!](https://www.youtube.com/watch?v=pm2TBWO6oHk)**
+
+Trade on Phemex Phemex Exchange ✔️ https://phemex.com/a/k/TylerS Trade on Bitunix ...
+
+📺 Tyler S
+
+👁️ 4K • 👍 315 • 💬 93 • ⏱️ 8:07 • 2h ago
+
+---
+
+**[XRP, Bitcoin &amp; Ethereum LIVE – Are We on the Brink of an Explosion? | Martyn Lucas Investor](https://www.youtube.com/watch?v=2OPQO-lMpRk)**
+
+Crypto News LIVE – Could XRP, Bitcoin and Ethereum Lead the Next Rally? FACEBOOK FACERS ...
+
+📺 Martyn Lucas INVESTOR
+
+👁️ 3K • 👍 141 • 💬 2 • ⏱️ 10:32 • 3h ago
+
+---
+
+**[NEW DATA CONFIRMS The Bitcoin CRASH Can’t STOP The Supply SHOCK?! | EP 1659](https://www.youtube.com/watch?v=7Bw19DEjmUw)**
+
+Bitcoin price looks a bit choppy but bilionaires are back to buying, cyberattack warnings increase, and leverage starts piling up for ...
+
+📺 Simply Bitcoin
+
+👁️ 18K • 👍 396 • 💬 57 • ⏱️ 56:56 • 1d ago
+
+---
+
+**[Bitcoin: The Capitulation Process](https://www.youtube.com/watch?v=2PoKzD_fWJQ)**
+
+Into The Cryptoverse Premium HOLIDAY SALE (USE CODE HOLIDAY)— Quantitative market analysis, proprietary risk metrics, ...
+
+📺 Benjamin Cowen
+
+👁️ 186K • 👍 7K • 💬 174 • ⏱️ 14:54 • 1d ago
 
 ---
 
