@@ -16,7 +16,7 @@
       "num_comments": 1,
       "published_at": "2026-07-25T20:00:00.000Z",
       "github_repo": "https://github.com/google/GNM",
-      "github_stars": 8228,
+      "github_stars": 8722,
       "project_page": null
     },
     {
@@ -39,6 +39,25 @@
       "project_page": "https://harness2.github.io/"
     },
     {
+      "id": "2612.35593",
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "authors": "Chang Nie, Xiaoyu Liu, Yuhao Ji et al. (6 authors)",
+      "organization_name": "nanjinguniv",
+      "organization_fullname": "Nanjing University",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/638f706ef1256a80d42880f9/6M6-JzwJGiLxjIJzvCflf.png",
+      "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning. Third, we pair a compact rolling context with on-demand recall of raw interaction history, bounding context length without losing memory details. Coupling these designs enables responsive desktop collaboration and reliable long-horizon computer use. We conduct experiments to validate the effectiveness of MiniSkydive. On desktop tasks, MiniSkydive matches deliberative CUAs on OSWorld-Verified with 18.4% fewer steps while surpassing the real-time CUA Freefall by 28.1%. On our controlled real-time benchmark Skydive-Arena, we reveal a clear gap between current open-source agents and closed-source Skydive, yet MiniSkydive still surpasses the real-time CUA Open-Skydive by 22.6% in normalized score. For streaming interaction on OmniInteract, it outperforms all full-duplex and omni-modal baselines (e.g., Gemini 2.5 Flash Live and MiniCPM-o 4.5) by at least 12.9% in Global IA-QTF1, delivering a more responsive and reliable user experience.",
+      "ai_summary": "",
+      "hf_url": "https://huggingface.co/papers/2612.35593",
+      "arxiv_url": "https://arxiv.org/abs/2612.35593",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.35593.png",
+      "upvotes": 80,
+      "num_comments": 3,
+      "published_at": "2026-12-20T19:00:00.000Z",
+      "github_repo": "https://github.com/MiG-NJU/MiniSkydive",
+      "github_stars": 851,
+      "project_page": "https://miniskydive.github.io/"
+    },
+    {
       "id": "2612.02442",
       "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
       "authors": "Zezi Zeng, Yuke Zhao, Muzhao Tian et al. (10 authors)",
@@ -54,7 +73,7 @@
       "num_comments": 10,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/microsoft/FreeHand",
-      "github_stars": 14199,
+      "github_stars": 14302,
       "project_page": "https://microsoft.github.io/FreeHand/"
     },
     {
@@ -69,7 +88,7 @@
       "hf_url": "https://huggingface.co/papers/2612.22573",
       "arxiv_url": "https://arxiv.org/abs/2612.22573",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22573.png",
-      "upvotes": 286,
+      "upvotes": 287,
       "num_comments": 2,
       "published_at": "2026-12-13T19:00:00.000Z",
       "github_repo": "https://github.com/DeepCybo-PhysAI/360-JEPA",
@@ -89,10 +108,10 @@
       "arxiv_url": "https://arxiv.org/abs/2612.29558",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29558.png",
       "upvotes": 11,
-      "num_comments": 2,
+      "num_comments": 3,
       "published_at": "2026-12-16T19:00:00.000Z",
       "github_repo": "https://github.com/facebookresearch/ActionMeshV2",
-      "github_stars": 244,
+      "github_stars": 282,
       "project_page": "https://actionmeshv2.rsabathier.com/"
     },
     {
@@ -134,6 +153,25 @@
       "project_page": "https://github.com/shengshu-ai/Vidu-S3"
     },
     {
+      "id": "2612.10354",
+      "title": "Nanolize Code with Agents",
+      "authors": "Yukang Chen, Weian Mao, Yi Ge et al. (14 authors)",
+      "organization_name": "nvidia",
+      "organization_fullname": "NVIDIA",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/65df9200dc3292a8983e5017/Vs5FPVCH-VZBipV3qKTuy.png",
+      "summary": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a selected subset) into compact, behavior-preserving implementations that cut downstream token cost. nanolize separates rewriting from verification. An agent rewrites the repository from scratch using a behavioral specification of the original. Tests and baseline outputs on the original repository are strengthened and frozen as behavior checks before testing any new code, verifying that the rewrite preserves the selected behavior. Across nine open-source repositories, including Detectron2, a well-known, large-scale computer vision framework, nanolize reduces code size measured in tokens by 45.3% on average while passing all 715 frozen behavior checks. Across 14 additional repositories spanning seven languages (including C, C++, Rust and Go), code size falls by 58.8% on average, passing all 603 frozen checks. On separate downstream Detectron2 understanding tasks, agents use 36.5% fewer tokens with the rewrite than with the original.",
+      "ai_summary": "",
+      "hf_url": "https://huggingface.co/papers/2612.10354",
+      "arxiv_url": "https://arxiv.org/abs/2612.10354",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10354.png",
+      "upvotes": 31,
+      "num_comments": 3,
+      "published_at": "2026-12-06T19:00:00.000Z",
+      "github_repo": "https://github.com/NVlabs/nanolize",
+      "github_stars": 1891,
+      "project_page": "https://nvlabs.github.io/nanolize/"
+    },
+    {
       "id": "2612.15631",
       "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
       "authors": "Zekai Zhang, Yanran Zhang, Shengming Yin et al. (8 authors)",
@@ -149,49 +187,11 @@
       "num_comments": 6,
       "published_at": "2026-12-08T19:00:00.000Z",
       "github_repo": "https://github.com/QwenLM/Qwen-SVG",
-      "github_stars": 3847,
+      "github_stars": 3872,
       "project_page": "https://qwen.ai/blog?id=qwen-svg&show-html=home"
-    },
-    {
-      "id": "2508.02739",
-      "title": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "authors": "Yu Shi, Zongliang Fu, Shuo Chen et al. (7 authors)",
-      "organization_name": null,
-      "organization_fullname": null,
-      "organization_avatar": null,
-      "summary": "The success of large-scale pre-training paradigm, exemplified by Large\nLanguage Models (LLMs), has inspired the development of Time Series Foundation\nModels (TSFMs). However, their application to financial candlestick (K-line)\ndata remains limited, often underperforming non-pre-trained architectures.\nMoreover, existing TSFMs often overlook crucial downstream tasks such as\nvolatility prediction and synthetic data generation. To address these\nlimitations, we propose Kronos, a unified, scalable pre-training framework\ntailored to financial K-line modeling. Kronos introduces a specialized\ntokenizer that discretizes continuous market information into token sequences,\npreserving both price dynamics and trade activity patterns. We pre-train Kronos\nusing an autoregressive objective on a massive, multi-market corpus of over 12\nbillion K-line records from 45 global exchanges, enabling it to learn nuanced\ntemporal and cross-asset representations. Kronos excels in a zero-shot setting\nacross a diverse set of financial tasks. On benchmark datasets, Kronos boosts\nprice series forecasting RankIC by 93% over the leading TSFM and 87% over the\nbest non-pre-trained baseline. It also achieves a 9% lower MAE in volatility\nforecasting and a 22% improvement in generative fidelity for synthetic K-line\nsequences. These results establish Kronos as a robust, versatile foundation\nmodel for end-to-end financial time series analysis. Our pre-trained model is\npublicly available at https://github.com/shiyu-coder/Kronos.",
-      "ai_summary": "Kronos, a specialized pre-training framework for financial K-line data, outperforms existing models in forecasting and synthetic data generation through a unique tokenizer and autoregressive pre-training on a large dataset.",
-      "hf_url": "https://huggingface.co/papers/2508.02739",
-      "arxiv_url": "https://arxiv.org/abs/2508.02739",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2508.02739.png",
-      "upvotes": 67,
-      "num_comments": 6,
-      "published_at": "2025-08-02T09:15:59.000Z",
-      "github_repo": "https://github.com/shiyu-coder/Kronos",
-      "github_stars": 50529,
-      "project_page": null
-    },
-    {
-      "id": "2412.20138",
-      "title": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
-      "authors": "Yijia Xiao, Edward Sun, Di Luo et al. (4 authors)",
-      "organization_name": null,
-      "organization_fullname": null,
-      "organization_avatar": null,
-      "summary": "Significant progress has been made in automated problem-solving using\nsocieties of agents powered by large language models (LLMs). In finance,\nefforts have largely focused on single-agent systems handling specific tasks or\nmulti-agent frameworks independently gathering data. However, the multi-agent\nsystems' potential to replicate real-world trading firms' collaborative\ndynamics remains underexplored. TradingAgents proposes a novel stock trading\nframework inspired by trading firms, featuring LLM-powered agents in\nspecialized roles such as fundamental analysts, sentiment analysts, technical\nanalysts, and traders with varied risk profiles. The framework includes Bull\nand Bear researcher agents assessing market conditions, a risk management team\nmonitoring exposure, and traders synthesizing insights from debates and\nhistorical data to make informed decisions. By simulating a dynamic,\ncollaborative trading environment, this framework aims to improve trading\nperformance. Detailed architecture and extensive experiments reveal its\nsuperiority over baseline models, with notable improvements in cumulative\nreturns, Sharpe ratio, and maximum drawdown, highlighting the potential of\nmulti-agent LLM frameworks in financial trading. TradingAgents is available at\nhttps://github.com/TauricResearch/TradingAgents.",
-      "ai_summary": "A multi-agent framework using large language models for stock trading simulates real-world trading firms, improving performance metrics like cumulative returns and Sharpe ratio.",
-      "hf_url": "https://huggingface.co/papers/2412.20138",
-      "arxiv_url": "https://arxiv.org/abs/2412.20138",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2412.20138.png",
-      "upvotes": 177,
-      "num_comments": 6,
-      "published_at": "2024-12-28T07:54:06.000Z",
-      "github_repo": "https://github.com/tauricresearch/tradingagents",
-      "github_stars": 127074,
-      "project_page": null
     }
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-23T08:39:10.350499+00:00"
+  "fetched_at": "2026-12-23T16:20:06.826976+00:00"
 }
