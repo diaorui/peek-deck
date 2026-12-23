@@ -3,14 +3,14 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-23T16:20:27.687622+00:00'
+updated: '2026-12-23T21:27:35.755614+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- cryptocurrency
-- news
 - videos
+- news
+- cryptocurrency
 - social
 ---
 
@@ -18,9 +18,9 @@ data_types:
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 23, 2026 16:20 UTC):** Bitcoin price is $47,019.78. Price change: +3.8% (24h), +4.3% (7d), -21.8% (30d), -44.4% (90d), -46.7% (1y). Market cap is $939.31B (rank #1). All-time high is $126,080.00 (-63.0% from current price). Crypto Fear & Greed Index is 10 (Extreme Fear). Top headline: "Bitcoin rises 6% to $47,580" (Reuters).
+**Summary (as of Dec 23, 2026 21:27 UTC):** Bitcoin price is $46,972.85. Price change: -3.8% (24h), +4.6% (7d), -21.6% (30d), -44.2% (90d), -46.6% (1y). Market cap is $942.63B (rank #1). All-time high is $126,080.00 (-62.8% from current price). Crypto Fear & Greed Index is 10 (Extreme Fear). Top headline: "Bitcoin Rallies After Anthropic Research on Quantum Threat" (Yahoo Finance).
 
-**Last Updated:** December 23, 2026 at 16:20 UTC  
+**Last Updated:** December 23, 2026 at 21:27 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,33 +40,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $47,019.78
+### $46,972.85
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** +3.8%  
-**7d:** +4.3%  
-**30d:** -21.8%  
-**90d:** -44.4%  
-**1y:** -46.7%  
+**24h:** -3.8%  
+**7d:** +4.6%  
+**30d:** -21.6%  
+**90d:** -44.2%  
+**1y:** -46.6%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $939.31B
+**Market Cap:** $942.63B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--63.0%
+-62.8%
 
 **All-Time Low:** $67.81
-+68732.0%
++68975.4%
 
 ---
 
@@ -157,39 +157,25 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
-**[Bitcoin rises 6% to $47,580](https://www.reuters.com/technology/bitcoin-rises-6-47580-2026-12-22/)**
+**[Bitcoin Rallies After Anthropic Research on Quantum Threat](https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-anthropic-research-quantum-055708069.html)**
 
-Reuters • 18h ago
+Bitcoin rallied after Anthropic published research on GitHub, a popular collaboration platform for software developers, examining how digital wallets could withstand the threat of quantum computing.
 
----
-
-**[Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia](https://finance.yahoo.com/video/markets-outlook-bitcoin-security-threats-sps-credit-rating-cut-of-nvidia-150733105.html)**
-
-Yahoo Finance Executive Editor Brian Sozzi discusses S&amp;P Global (SPGI) cutting Nvidia's  (NVDA) credit rating from AA to AA- with a negative outlook, citing management oversight, internal controls, and unresolved investigations. Tusk Ventures Founder and CEO, Bradley Tusk, joins the show to discuss Nvidia as well as market predictions for the tech space for 2027.
-
-Yahoo Finance • 1h ago
+Yahoo Finance • 12h ago
 
 ---
 
-**[Bitcoin Has Plunged 47% in 2026. Here Are 3 Reasons It Can Rebound in 2027.](https://www.fool.com/investing/2026/12/23/bitcoin-has-plunged-47-in-2026-here-are-3-reasons-it-can-rebound-in-2027/)**
+**[Strategy Buys More Bitcoin as Saylor Downplays Quantum Threat](https://finance.yahoo.com/markets/crypto/articles/strategy-buys-more-bitcoin-saylor-132846780.html)**
 
-Bitcoin's 2026 has been a crypto winter with a side of frostbite. Here is why the thaw could start next year.
+Strategy Inc. disclosed another Bitcoin purchase a day after Executive Chairman Michael Saylor argued that forcing holders of the cryptocurrency to adopt new security measures against the threat of quantum computing would do more harm than good.
 
-The Motley Fool • 43m ago
-
----
-
-**[Live updates: Bitcoin slips back to $46,000 as inflation data points to more rate hikes](https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data)**
-
-CoinDesk • 29m ago
+Yahoo Finance • 11h ago
 
 ---
 
-**[KBW downgrades Coinbase, sees bitcoin under continued pressure from cybersecurity fear](https://www.cnbc.com/2026/12/22/kbw-downgrades-coinbase.html)**
+**[Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes](https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data)**
 
-Coinbase Global is likely to keep struggling as uncertainties around AI-linked cyberattacks and the risks they pose to bitcoin remain top of mind, per KBW.
-
-CNBC • 1d ago
+CoinDesk • 59m ago
 
 ---
 
@@ -201,11 +187,29 @@ New York Magazine • 1d ago
 
 ---
 
-**[Bitcoin rallies after Anthropic research appears to temper quantum jitters](https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html)**
+**[Current price of Bitcoin for Dec. 23, 2026](https://fortune.com/article/price-of-bitcoin-12-23-2026/)**
 
-Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.
+Bitcoin runs on a P2P network instead of being controlled by the government, a bank, etc. It lets you send value directly to someone else without a middleman.
 
-CNBC • 17h ago
+Fortune • 9h ago
+
+---
+
+**[Bitcoin Bears See More Pain Even After a 65% Plunge From Peak](https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-bears-see-more-pain-even-after-a-65-plunge-from-peak)**
+
+Bloomberg.com • 1d ago
+
+---
+
+**[Bitcoin rises 6% to $47,580](https://www.reuters.com/technology/bitcoin-rises-6-47580-2026-12-22/)**
+
+Reuters • 23h ago
+
+---
+
+**[Bitcoin Is Making the Wrong Kind of History. Is It Time to Buy?](https://www.barrons.com/articles/bitcoin-ai-crypto-cybersecurity-tech-60fe7d79)**
+
+Barron's • 2h ago
 
 ---
 
@@ -213,21 +217,13 @@ CNBC • 17h ago
 
 Look Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for Bitcoin, saying six figures and a new all-time high could be on the horizon.
 
-Bitcoin Magazine • 17h ago
+Bitcoin Magazine • 22h ago
 
 ---
 
-**[Bitcoin’s Ghost of Christmas Past: Is the 2022 Crypto Winter Repeating Itself?](https://www.tradingview.com/news/benzinga:b67136a0f094b:0-bitcoin-s-ghost-of-christmas-past-is-the-2022-crypto-winter-repeating-itself/)**
+**[Bitcoin down 60% from its record high, faces a historic back-to-back annual loss](https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-latest-round-inflation-data-pce-price-index/card/bitcoin-down-60-from-its-record-high-faces-a-historic-back-to-back-annual-loss-EG3uus0avJ6dAeKHiKA2?mod=mw_robin)**
 
-This year’s Christmas feels a lot like 2022, with the bear market arguably at its worst. This leaves Bitcoin CRYPTO:BTCUSD investors with an interesting dilemma: accumulate, wait or walk away.Déjà vu at Christmas?Reeling from the FTX implosion, the cryptocurrency market was largely deserted by Chri…
-
-TradingView • 4h ago
-
----
-
-**[CleanSpark Is Decoupling From Bitcoin As It Sells Half Its Holdings](https://seekingalpha.com/article/4979914-cleanspark-is-decoupling-from-btc-as-it-sells-half-its-holdings)**
-
-Seeking Alpha • 3h ago
+MarketWatch • 3h ago
 
 ---
 
@@ -267,13 +263,7 @@ Executable AnTT formal models of Bitcoin BIP-363 SHRINCS multi-key state binding
 
 **[South Korea's largest Bitcoin treasury firm quits BTC as new owner steps in](https://news.ycombinator.com/item?id=51016496)**
 
-⬆️ 1 • 💬 0 • 15h ago • [msn.com](https://www.msn.com/en-us/money/economy/south-korea-s-largest-bitcoin-treasury-firm-quits-btc-as-new-owner-steps-in/ar-AA2k8nKq)
-
----
-
-**[I built a Bitcoin checkout for my printable study planner](https://news.ycombinator.com/item?id=50922965)**
-
-⬆️ 1 • 💬 0 • 6d ago • [82efae99288e5c.app.lhr.life](https://82efae99288e5c.app.lhr.life)
+⬆️ 1 • 💬 0 • 20h ago • [msn.com](https://www.msn.com/en-us/money/economy/south-korea-s-largest-bitcoin-treasury-firm-quits-btc-as-new-owner-steps-in/ar-AA2k8nKq)
 
 ---
 
@@ -303,7 +293,13 @@ Behind the scenes of myNoise. Personal notes from the Stéphane, the creator of 
 
 Behind the scenes of myNoise. Personal notes from the Stéphane, the creator of myNoise.
 
-⬆️ 2 • 💬 0 • 6h ago • [myNoise](https://mynoise.net/blog.php)
+⬆️ 2 • 💬 0 • 11h ago • [myNoise](https://mynoise.net/blog.php)
+
+---
+
+**[Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)**
+
+⬆️ 1890 • 💬 562 • 4d ago
 
 ---
 
@@ -311,103 +307,103 @@ Behind the scenes of myNoise. Personal notes from the Stéphane, the creator of 
 
 ## YouTube Videos: "bitcoin"
 
-**[Sunday Bitcoin Update: Is This Bitcoin Rebound Already Failing? | $900M ETF Exodus &amp; Extreme Fear!](https://www.youtube.com/watch?v=x9qPGraRiSc)**
+**[Bitcoin just got the answer it needed](https://www.youtube.com/watch?v=mrc5zJ52z_Q)**
 
-WEEX WWFC: https://www.weex.com/events/weex-trading-competition/wwfc-2026?vipCode=8six BTCC: ...
+Anthropic published 222 cryptography research notes written by Claude on December 22, and one of them reviews a December 7 ...
 
-📺 Crypto Lifer
+📺 Yahoo Finance
 
-👁️ 5K • 👍 281 • 💬 9 • ⏱️ 58:22 • 2d ago
-
----
-
-**[Bitcoin: The Capitulation Process](https://www.youtube.com/watch?v=2PoKzD_fWJQ)**
-
-Into The Cryptoverse Premium HOLIDAY SALE (USE CODE HOLIDAY)— Quantitative market analysis, proprietary risk metrics, ...
-
-📺 Benjamin Cowen
-
-👁️ 199K • 👍 7K • 💬 179 • ⏱️ 14:54 • 1d ago
+👁️ 12K • 👍 425 • 💬 78 • ⏱️ 14:51 • 3h ago
 
 ---
 
-**[Bitcoin: Why The Whales Are Secretly Buying Right Now! They Don&#39;t Want You To know this.....](https://www.youtube.com/watch?v=1s2iHX75LUY)**
+**[Bitcoin Breakout Brewing? Charts Say &quot;$60K&quot;...Why I Sold Solana](https://www.youtube.com/watch?v=fQVhMqh_zwA)**
 
-Bitcoin #BitcoinNews #bitcoinhack Kya Quantum Computers Bitcoin ko hack kar sakte hain? Kya Bitcoin ki value ZERO ho sakti ...
+Bitcoin is pressing a short-term wedge breakout, and Gareth Soloway opens his live, long-term Coinbase portfolio to show exactly ...
 
-📺 DeepakWadhwa.Official
+📺 Gareth Soloway
 
-👁️ 4K • 👍 266 • 💬 38 • ⏱️ 12:37 • 3h ago
-
----
-
-**[Situația crypto se schimbă radical din Ianuarie](https://www.youtube.com/watch?v=eGx9jdL9YyE)**
-
-Află ce tip de investitor ești și fii la curent cu piața, site GRATUIT: The Liquidity Map ...
-
-📺 Cristian Chifoi
-
-👁️ 16K • 👍 640 • 💬 55 • ⏱️ 10:13 • 1d ago
+👁️ 25K • 👍 1K • 💬 83 • ⏱️ 14:43 • 3h ago
 
 ---
 
-**[🚨 BIG UPDATE  ! BITCOIN DEAD OR NEW ALL TIME HIGH ? ALTCOINS ZERO ? GOLD SILVER - WHAT TO DO ?](https://www.youtube.com/watch?v=S3x4zx3z5bQ)**
+**[Bitcoin Surges 10% Amid Extreme Fear…Is the Bottom Finally IN?!](https://www.youtube.com/watch?v=VO8FO9rmMr0)**
 
-In this video, We will share the big update on Bitcoin & Crypto and Quantum computing and its impact ? We will also share the ...
+AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/ Clashpad.Fun - *Launch a Token. Reward the ...
 
-📺 Bitcoin Expert India
+📺 CryptosRUs
 
-👁️ 7K • 👍 472 • ⏱️ 20:01 • 6h ago
-
----
-
-**[I&#39;m Moving Half My Portfolio to This Bitcoin Strategy](https://www.youtube.com/watch?v=bE2qTN1S9Lg)**
-
-Get the free weekly market brief, read by 10000+ investors: https://onchainmind.io/brief On the 26th October, with Bitcoin at ...
-
-📺 On-Chain Mind
-
-👁️ 25K • 👍 657 • 💬 108 • ⏱️ 14:37 • 23h ago
+👁️ 15K • 👍 548 • 💬 34 • ⏱️ 42:04 • 6h ago
 
 ---
 
-**[🔴LIVE GOLD TRADING /XAUUSD LIVE /BTCUSDLIVE #crypto #goldtrading #livetrading #gold @tradesesikho](https://www.youtube.com/watch?v=b9fEA4BWLi0)**
+**[THIS IS THE MOST IMPORTANT BITCOIN VIDEO GOING INTO 2027](https://www.youtube.com/watch?v=jj1ED4q4j80)**
 
-LIVE GOLD TRADING /XAUUSD LIVE /BTCUSDLIVE #crypto #goldtrading #livetrading #gold‪ ⁨@tradesesikho ✓Best Forex‬ ...
+GET IN ON THE HOLIDAY TRADING EVENTS!
 
-📺 Trade Se Sikho
+📺 My Financial Friend
 
-👁️ 9K • 👍 466 • 21h ago
-
----
-
-**[🔴 LIVE GOLD TRADING | XAUUSD LIVE | BTC LIVE | FOREX LIVE 🚀 | BULLISH BULL MASTER](https://www.youtube.com/watch?v=qCzIDHai-lM)**
-
-LIVE GOLD TRADING | XAUUSD LIVE | BTC LIVE | FOREX LIVE Real-Time Gold, Bitcoin & Forex Market Analysis Price ...
-
-📺 Bullish Bull Master
-
-👁️ 58K • 👍 2K • 💬 2 • ⏱️ 3:03:47 • 2d ago
+👁️ 15K • 👍 387 • 💬 77 • ⏱️ 10:59 • 1d ago
 
 ---
 
-**[3-Min Recap: What Bitcoin&#39;s Crash Means for Your Altcoins 👀⚠️#shorts](https://www.youtube.com/watch?v=TNLTIIvmBBQ)**
+**[Samson Mow Explains Why $10M Bitcoin is Coming Faster Than You Think](https://www.youtube.com/watch?v=fAMBn4x4Mww)**
 
-Subscribe for Bitcoin and crypto market updates, exclusive trade alerts, and top trading strategies! Subscribe Now ...
+Samson Mow explains why he believes Bitcoin could eventually reach $1 million, $10 million, or even $100 million per coin as fiat ...
 
-📺 Crypto Crew University
+📺 Simply Bitcoin
 
-👁️ 22K • 👍 746 • 💬 22 • ⏱️ 2:54 • 1d ago
+👁️ 26K • 👍 635 • 💬 137 • ⏱️ 7:00 • 1d ago
 
 ---
 
-**[Portofolio Merah, Rungkad Rp15 Miliar⁉️Steven Anderson Bongkar Strategi Hadapi Bitcoin 2027](https://www.youtube.com/watch?v=YkPiOzZlrH4)**
+**[Bitcoin Has Now Hit 4 of the 5 Stages of a Bottom](https://www.youtube.com/watch?v=tGJfs_PoTjQ)**
 
-Steven Anderson Market bisa berubah kapan saja. Bitcoin dan crypto punya peluang, tetapi juga memiliki risiko. Begitu pula ...
+Join Learning Crypto: ...
 
-📺 kasisolusi
+📺 Crypto Tips
 
-👁️ 84K • 👍 383 • 💬 134 • ⏱️ 54:06 • 1d ago
+👁️ 16K • 👍 738 • 💬 83 • ⏱️ 14:35 • 4h ago
+
+---
+
+**[Generational Short Squeeze🚀Is The Bitcoin Bottom In?](https://www.youtube.com/watch?v=QSZi_RtW7SU)**
+
+Crypto sentiment is stuck in extreme fear, and Bitcoin is trading back near its January 2024 levels. We look at the short squeeze ...
+
+📺 Paul Barron Network
+
+👁️ 63K • 👍 1K • 💬 92 • ⏱️ 18:17 • 1d ago
+
+---
+
+**[Should you trust this bitcoin bounce...?](https://www.youtube.com/watch?v=It0m7qckdek)**
+
+Bitcoin is bouncing after Anthropic walked back its quantum cryptography concerns, and I break down whether you can trust this ...
+
+📺 100XClub
+
+👁️ 8K • 👍 471 • 💬 44 • ⏱️ 13:18 • 12h ago
+
+---
+
+**[When Will Bitcoin&#39;s Bull Run Be Confirmed?](https://www.youtube.com/watch?v=gUWikiMadsI)**
+
+My trades, as I make them: https://bacon.link/trade-journal Trade with me on our partner exchanges, no KYC to sign up: WEEX: ...
+
+📺 VirtualBacon
+
+👁️ 777 • 👍 27 • 💬 48 • ⏱️ 2:48 • 2h ago
+
+---
+
+**[&quot;Satoshi’s Armor&quot;: Why $50 Billion in Bitcoin Acts as an Early Warning System](https://www.youtube.com/watch?v=K39rjGINhWs)**
+
+Michael Saylor just weighed in on the roughly $50 billion in Bitcoin believed to belong to Satoshi Nakamoto—calling it "Satoshi's ...
+
+📺 Natalie Brunell
+
+👁️ 13K • 👍 299 • 💬 39 • ⏱️ 1:52 • 8h ago
 
 ---
 

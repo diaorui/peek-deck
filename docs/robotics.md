@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-23T16:20:27.696350+00:00'
+updated: '2026-12-23T21:27:35.765388+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- social
-- news
 - videos
+- news
+- social
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 23, 2026 16:20 UTC):** Top headline: "Europe bets on factory know-how in AI robot race against US, China" (Reuters).
+**Summary (as of Dec 23, 2026 21:27 UTC):** Top headline: "Europe bets on factory know-how in AI robot race against US, China" (Reuters).
 
-**Last Updated:** December 23, 2026 at 16:20 UTC  
+**Last Updated:** December 23, 2026 at 21:27 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -114,13 +114,13 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 **[Europe bets on factory know-how in AI robot race against US, China](https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/)**
 
-Reuters • 7h ago
+Reuters • 4h ago
 
 ---
 
 **[Robotics Company Figure Announces New Research Facility—and It Looks Creepy as Hell](https://gizmodo.com/robotics-company-figure-announces-new-research-facility-and-it-looks-creepy-as-hell-2000855404)**
 
-Gizmodo • 20h ago
+Gizmodo • 1d ago
 
 ---
 
@@ -140,17 +140,11 @@ IEEE Spectrum • 1d ago
 
 ---
 
-**[Meet Ardan, a ‘kooky-looking’ new AI-powered autonomous worker by Heirloom and Verne Robotics](https://www.wallpaper.com/tech/ardan-ai-powered-autonomous-worker-heir-loom-verne-robotics)**
+**[Wheeled Alpha robots log 222,000 runs across three factory tasks](https://interestingengineering.com/ai-robotics/humanoid-robot-alpha-wheeled-2027)**
 
-Your friendly plastic pal who’s fun to be with? Ardan is the non-threatening android designed to brighten up the workplace as it alleviates your workload
+Humanoid Alpha robot logs over 222,000 task runs and a new wheeled generation is due in early 2027, the London company says.
 
-Wallpaper* • 1d ago
-
----
-
-**[Agility Robotics Stock Hits New High as Morgan Stanley Puts Humanoids in Focus: What's Going On?](https://www.benzinga.com/trading-ideas/movers/26/12/64351846/agility-robotics-stock-hits-new-high-as-morgan-stanley-puts-humanoids-in-focus-whats-going-on)**
-
-Benzinga • 1d ago
+Interesting Engineering • 11h ago
 
 ---
 
@@ -158,7 +152,13 @@ Benzinga • 1d ago
 
 It's not dystopia. It's learning together
 
-TechRadar • 18h ago
+TechRadar • 23h ago
+
+---
+
+**[Agility Robotics Stock Hits New High as Morgan Stanley Puts Humanoids in Focus: What's Going On?](https://www.benzinga.com/trading-ideas/movers/26/12/64351846/agility-robotics-stock-hits-new-high-as-morgan-stanley-puts-humanoids-in-focus-whats-going-on)**
+
+Benzinga • 2d ago
 
 ---
 
@@ -166,23 +166,21 @@ TechRadar • 18h ago
 
 Figure AI's The Loop houses 400 humanoid robots that learn household tasks through continuous real-world training and shared experiences.
 
-Interesting Engineering • 13h ago
+Interesting Engineering • 18h ago
 
 ---
 
-**[Robots are already on the battlefield — and techno warfare is just around the corner](https://nypost.com/2026/12/20/tech/robots-are-already-on-battlefields-and-techno-warfare-is-just-around-the-corner/)**
+**[Bay Area robotics boom approaches, Cushman & Wakefield finds - San Francisco Business Times](https://www.bizjournals.com/sanfrancisco/news/2026/12/22/ai-robotics-leasing-bay-area-cushman-wakefield.html)**
 
-“Battlefields in Ukraine are saturated with drones, and ground robots are playing larger and larger roles,” said one expert.
-
-New York Post • 3d ago
+The Business Journals • 1d ago
 
 ---
 
-**[Robots build solar farms as US solar power growth faces labor shortage](https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/)**
+**[Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing](https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-moves-digit-051120928.html)**
 
-One robot can install 600 solar panels per day in tandem with a human coworker.
+Agility Robotics (NasdaqGM:AGLT) is moving its Digit humanoid robots from pilots into commercial deployments in logistics and automotive manufacturing. Customers such as Amazon and GXO are shifting to longer term Digit subscriptions that focus on warehouse and logistics workflows. The business plans to list via a SPAC transaction, adding a new potential route for investors to gain exposure to humanoid robotics. The shift of Digit into real world logistics and manufacturing work is important,...
 
-Ars Technica • 1d ago
+Yahoo Finance • 16h ago
 
 ---
 
@@ -196,7 +194,17 @@ Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Ber
 
 📺 Dwarkesh Patel
 
-👁️ 248K • 👍 2K • 💬 364 • ⏱️ 1:10:46 • 22h ago
+👁️ 285K • 👍 3K • 💬 388 • ⏱️ 1:10:46 • 1d ago
+
+---
+
+**[Each Robot Gets Crazier](https://www.youtube.com/watch?v=Teld-6wky0I)**
+
+Get a free 15-day trial of Odoo's all-in-one business solution and see how it can make your life easier! Check it out at ...
+
+📺 Linus Tech Tips
+
+👁️ 118K • 👍 4K • 💬 312 • ⏱️ 9:31 • 4h ago
 
 ---
 
@@ -214,7 +222,7 @@ AI just brought Robots into the future - they're suddenly good at real work. Eja
 
 📺 In the Loop AI
 
-👁️ 133K • 👍 2K • 💬 275 • ⏱️ 16:52 • 5d ago
+👁️ 134K • 👍 2K • 💬 277 • ⏱️ 16:52 • 5d ago
 
 ---
 
@@ -224,17 +232,7 @@ Figure has unveiled The Loop, a massive robotics research facility where 400 hum
 
 📺 DPCcars
 
-👁️ 4K • 👍 40 • 💬 5 • ⏱️ 3:03 • 20h ago
-
----
-
-**[China Unveils a New Humanoid Robot Soldier at Airshow China 2026](https://www.youtube.com/watch?v=y6YW2kElKjQ)**
-
-For business inquiries: info.prorobots@gmail.com ✓ Instagram: @pro_robotsChina has just revealed what the future of warfare ...
-
-📺 PRO ROBOTS
-
-👁️ 59K • 👍 434 • 💬 73 • ⏱️ 18:54 • 4d ago
+👁️ 5K • 👍 46 • 💬 9 • ⏱️ 3:03 • 1d ago
 
 ---
 
@@ -244,37 +242,17 @@ Tesla's Optimus Gen 3 humanoid robot is getting the biggest upgrade in its short
 
 📺 States 2050
 
-👁️ 122K • 👍 2K • 💬 70 • ⏱️ 25:44 • 3d ago
+👁️ 125K • 👍 2K • 💬 71 • ⏱️ 25:44 • 4d ago
 
 ---
 
-**[Robots are getting way too athletic 🤖](https://www.youtube.com/watch?v=TNGi-jwpv7Q)**
+**[China Unveils a New Humanoid Robot Soldier at Airshow China 2026](https://www.youtube.com/watch?v=y6YW2kElKjQ)**
 
-Robots are getting way too athletic #ishowspeed #jumping #robot #edit #shorts.
+For business inquiries: info.prorobots@gmail.com ✓ Instagram: @pro_robotsChina has just revealed what the future of warfare ...
 
-📺 lutoredits
+📺 PRO ROBOTS
 
-👁️ 83K • 👍 1K • 💬 4 • ⏱️ 0:36 • 3d ago
-
----
-
-**[iShowSpeed vs World&#39;s Most Athletic Robots..](https://www.youtube.com/watch?v=HvfY1vjP0EQ)**
-
-tts donations here/ https://streamlabs.com/ishowspeed FOLLOW ME http://link.me/ishowspeed MERCH - https://speed.store/ ...
-
-📺 IShowSpeed
-
-👁️ 2.1M • 👍 23K • 💬 1K • ⏱️ 8:11 • 2d ago
-
----
-
-**[China has built an army of robot soldiers, US military is preparing with AI | On The Brink](https://www.youtube.com/watch?v=qSDsf6AefNU)**
-
-China's military is developing humanoid robots capable of performing battlefield tasks, raising questions about how artificial ...
-
-📺 NewsNation
-
-👁️ 185K • 👍 1K • 💬 294 • ⏱️ 5:33 • 2d ago
+👁️ 61K • 👍 446 • 💬 75 • ⏱️ 18:54 • 4d ago
 
 ---
 
@@ -285,6 +263,24 @@ Things got CRAZY when iShowSpeed came face-to-face with a humanoid robot in Chin
 📺 Rizzz Cuts
 
 👁️ 90K • 💬 7 • ⏱️ 0:44 • 6d ago
+
+---
+
+**[iShowSpeed vs World&#39;s Most Athletic Robots..](https://www.youtube.com/watch?v=HvfY1vjP0EQ)**
+
+tts donations here/ https://streamlabs.com/ishowspeed FOLLOW ME http://link.me/ishowspeed MERCH - https://speed.store/ ...
+
+📺 IShowSpeed
+
+👁️ 2.2M • 👍 24K • 💬 2K • ⏱️ 8:11 • 3d ago
+
+---
+
+**[This is Bianca Censori’s 10-foot-tall talking robot #biancacensori #aiart #artinstallation](https://www.youtube.com/watch?v=shVT2BUE050)**
+
+📺 Nick vs Art World
+
+👁️ 656K • 👍 15K • 💬 2K • ⏱️ 0:45 • 6d ago
 
 ---
 
