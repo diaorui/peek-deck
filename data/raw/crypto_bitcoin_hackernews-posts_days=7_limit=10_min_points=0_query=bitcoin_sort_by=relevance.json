@@ -5,20 +5,6 @@
   "days": 7,
   "posts": [
     {
-      "title": "Show HN: Goldfish \u2013 A \u2013$20 open-source Bitcoin signer from off-the-shelf parts",
-      "url": "https://goldfish.getalby.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=50916159",
-      "author": "roland_alby",
-      "points": 7,
-      "num_comments": 1,
-      "created_at": "2026-12-16T07:39:19Z",
-      "object_id": "50916159",
-      "image": "https://goldfish.getalby.com/img/social/landing.png",
-      "description": "A ~$20 bitcoin signer, built from off-the-shelf parts. It reads your backup with its camera, signs through QR codes, and forgets everything when you unplug it.",
-      "favicon": "https://goldfish.getalby.com/apple-touch-icon.png",
-      "site_name": "Goldfish"
-    },
-    {
       "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Plan Dubbed 'Waystone'",
       "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
       "hn_url": "https://news.ycombinator.com/item?id=50953025",
@@ -143,9 +129,23 @@
       "description": "Behind the scenes of myNoise. Personal notes from the St\u00e9phane, the creator of myNoise.",
       "favicon": "https://mynoise.net/Pix/Favicon/apple-touch-icon.png",
       "site_name": "myNoise"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "hn_url": "https://news.ycombinator.com/item?id=50968353",
+      "author": "f6v",
+      "points": 1890,
+      "num_comments": 561,
+      "created_at": "2026-12-19T18:29:30Z",
+      "object_id": "50968353",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": null
     }
   ],
-  "total_hits": 11,
+  "total_hits": 10,
   "has_metadata": true,
-  "fetched_at": "2026-12-23T01:58:25.149739+00:00"
+  "fetched_at": "2026-12-23T08:39:00.343715+00:00"
 }

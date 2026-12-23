@@ -2,22 +2,22 @@
   "coin_id": "ethereum",
   "name": "Ethereum",
   "symbol": "ETH",
-  "current_price": 1518.69,
-  "market_cap": 185752067778,
-  "total_supply": 122326274.7600512,
-  "circulating_supply": 122326274.7600512,
+  "current_price": 1519.8,
+  "market_cap": 185915978919,
+  "total_supply": 122329229.58173625,
+  "circulating_supply": 122329229.58173625,
   "max_supply": null,
   "ath": {
     "price": 4946.05,
     "date": "2025-08-24T11:21:03.000Z",
-    "change_percent": -69.29489188342212
+    "change_percent": -69.27244973261492
   },
   "atl": {
     "price": 0.432979,
     "date": "2015-10-19T16:00:00.000Z",
-    "change_percent": 350653.7317052329
+    "change_percent": 350910.0951778262
   },
-  "price_change_24h_percent": 2.20209,
+  "price_change_24h_percent": 3.85448,
   "market_cap_rank": 2,
-  "fetched_at": "2026-12-23T01:58:26.199262+00:00"
+  "fetched_at": "2026-12-23T08:39:02.656987+00:00"
 }

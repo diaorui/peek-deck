@@ -5,32 +5,12 @@
   "search_query": "robotics",
   "articles": [
     {
-      "headline": "Meet Ardan, a \u2018kooky-looking\u2019 new AI-powered autonomous worker by Heirloom and Verne Robotics",
-      "source": "Wallpaper*",
-      "source_url": "https://www.wallpaper.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS0RKY0M1akxJVlprZGlTRG1hRHZ2U0RNeno5VXVUYXVoLVVnSENqZzFTcTVsVmwxUXB0aGFBLWtPbzhIUEd6aWwydmUzdFJjSTE3SUZ2R1NVSXhhVmdUNmxiczRqTC11UC1vYzYwblRrYThVSVNFaXQ3N1ZMOGoyMDlZY0NobS0zOVBhcjBfSHd5R0c5?oc=5",
-      "pub_date": 1797940800.0,
-      "article_url": "https://www.wallpaper.com/tech/ardan-ai-powered-autonomous-worker-heir-loom-verne-robotics",
-      "image": "https://cdn.mos.cms.futurecdn.net/MVQCDMy8PUbCCuFWAtMuDn-2560-80.png",
-      "description": "Your friendly plastic pal who\u2019s fun to be with? Ardan is the non-threatening android designed to brighten up the workplace as it alleviates your workload"
-    },
-    {
-      "headline": "Robots are already on the battlefield \u2014 and techno warfare is just around the corner",
-      "source": "New York Post",
-      "source_url": "https://nypost.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQXBhQVJFZDloTEZmTGVyY29DTjVmY2RGMWwwWnViS3I1a0JlUlVSTFZjZU9sazRZNjhHVXg4ZUYtWVFVMTFMM0I5M212SnJSLWJOQkMwMDZqOEJSeEFvV2VOUktGaWh5NnFVRlFkRDVEbFRzV25BTkpiWVRlUUtTV2E5RkhlbEFJWG1Jb3o4QXhXOUpDX29lOElKMVFJaXBrSUFiTDFoR0NCVzZNUEtDS3FwWjRidw?oc=5",
-      "pub_date": 1797775200.0,
-      "article_url": "https://nypost.com/2026/12/20/tech/robots-are-already-on-battlefields-and-techno-warfare-is-just-around-the-corner/",
-      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-w30dkd0gl-1797632403058.jpg?quality=75&strip=all&1797614455&w=1200",
-      "description": "\u201cBattlefields in Ukraine are saturated with drones, and ground robots are playing larger and larger roles,\u201d said one expert."
-    },
-    {
-      "headline": "People's Brains Can Easily Adapt to Robotic Thumb, Study Finds",
-      "source": "Gizmodo",
-      "source_url": "https://gizmodo.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQTRLRV94bm80bEVLdEpSbzFVT2hnc0d2T1BMMjAwS254OWVmWDZKVmJ6U3ROd2tSNHJmVGp1bTZPVVViNmJsdmtBaEs3RVhhYVVmdHBraTJLVWxqRUcyaVlETVNxYjM2Z0w4RVFKR2EwSXZGOEZCd2htcmpvaTdhQWJBby1mcFhkUEpucDZVYkRoNml2YTVIUWlaU1Rac1Q3dmN3b1puTUJJYlU2Qmc?oc=5",
-      "pub_date": 1797973825.0,
-      "article_url": "https://gizmodo.com/people-wore-a-robotic-extra-thumb-for-a-week-heres-what-it-did-to-their-brains-2000855348",
+      "headline": "Europe bets on factory know-how in AI robot race against US, China",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5",
+      "pub_date": 1798003297.0,
+      "article_url": "https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/",
       "image": null,
       "description": null
     },
@@ -45,44 +25,44 @@
       "description": "Today we're introducing The Loop, the largest research facility of its kind dedicated to studying real-world reinforcement learning at fleet scale."
     },
     {
-      "headline": "Robots build solar farms as US solar power growth faces labor shortage",
-      "source": "Ars Technica",
-      "source_url": "https://arstechnica.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2VTWWsydUk4bUViR3pBM2Z0T3h3bm93V0UtS3dNVWlfY3gzZ3lqQnoxdUtkUmRCRGpzZzBCUFFkVC1CaEd2OFVpQ2sxRVpBTy1mUHdUQVhaNVBQYkFMS2QtbjFfSVhLNURLMm1kQ3ZzQU9UdnA1UWdlenJlaERuMWh3ZVNyNjZoRF9zVHZ5cnBFUklyREpScXVCWHFSOHBvYnBGdE1aVWlXQQ?oc=5",
-      "pub_date": 1797884999.0,
-      "article_url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
-      "description": "One robot can install 600 solar panels per day in tandem with a human coworker."
+      "headline": "Meet Ardan, a \u2018kooky-looking\u2019 new AI-powered autonomous worker by Heirloom and Verne Robotics",
+      "source": "Wallpaper*",
+      "source_url": "https://www.wallpaper.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS0RKY0M1akxJVlprZGlTRG1hRHZ2U0RNeno5VXVUYXVoLVVnSENqZzFTcTVsVmwxUXB0aGFBLWtPbzhIUEd6aWwydmUzdFJjSTE3SUZ2R1NVSXhhVmdUNmxiczRqTC11UC1vYzYwblRrYThVSVNFaXQ3N1ZMOGoyMDlZY0NobS0zOVBhcjBfSHd5R0c5?oc=5",
+      "pub_date": 1797940800.0,
+      "article_url": "https://www.wallpaper.com/tech/ardan-ai-powered-autonomous-worker-heir-loom-verne-robotics",
+      "image": "https://cdn.mos.cms.futurecdn.net/MVQCDMy8PUbCCuFWAtMuDn-2560-80.png",
+      "description": "Your friendly plastic pal who\u2019s fun to be with? Ardan is the non-threatening android designed to brighten up the workplace as it alleviates your workload"
     },
     {
-      "headline": "From robotics to rail, these were Israel's 10 biggest Seed rounds of 2026",
-      "source": "CTech",
-      "source_url": "https://www.calcalistech.com",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WMnRGeE0xbFRsTVNrS3NzbFN3Vy1jS2JSaF9XU3NZN0RjQkZ6SFgzWXR0SlJ4UUUyLWdIOEJLRW83eGxLSkZLMF9lSWJLUS1MLXBkbVZNMEpibW9NODhyRlBVcFUyWnl5?oc=5",
-      "pub_date": 1797933300.0,
-      "article_url": "https://www.calcalistech.com/ctechnews/article/ryfiipvbqg",
-      "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/07/27/Hyf47kBrGx/Hyf47kBrGx_0_82_2007_1130_0_large.jpg",
-      "description": "Ten companies raised between $27 million and $71 million in disclosed Seed financing during 2026, as investors backed ambitious teams working across AI, defense, enterprise software and climate technology."
+      "headline": "Figure AI has 400 robots loading dishwashers and none of them are doing it well...yet",
+      "source": "TechRadar",
+      "source_url": "https://www.techradar.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLXRIRnpVendib2JDVUNJNUUwR0NEYzh4anFfUWN6VkZQV0FlMVFTLWlIOGJkSmFDSEc2anJyaFVaX1NtTjB1d1laX0t0dUl5aDhEVHFOVmZ0Q1pmNGpMLTJxNnVFc1FKVmtCbmRJTm83TGtNV19jZDY1N1hTSFNNUG9BTFdTbklrLTJvYmxKdGQyN0M4YWFaeUdzUTVRdmdvRmhqOVhJOFpQN3MwVUVFU1poXzBRQTRzNmlXTjFhaUJZYWZn?oc=5",
+      "pub_date": 1797976220.0,
+      "article_url": "https://www.techradar.com/science/robotics/figure-ai-has-400-robots-loading-dishwashers-and-none-of-them-are-doing-it-well-yet",
+      "image": "https://cdn.mos.cms.futurecdn.net/xvjWEJYrNhg2Jvo97muHic-2000-80.jpg",
+      "description": "It's not dystopia. It's learning together"
     },
     {
-      "headline": "China Is Teaching Its Robot Workers to Make Copies of Themselves",
-      "source": "Business Insider",
-      "source_url": "https://www.businessinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcGsyNU12ZG5lXzIyeUVRREJUbkNsdjJ0dzdpUGwtVVFnTXZLeDNVcElTbEJsLW81UFdRVW9kQkZlNmN3VnZQV1FEdFlkVFdIVkE3cC02dm42ck1LV08wWVZFV012dTQwSS1ycmpScHZxUHRiNVhrZ1VNcTVSbjE5bGt1RkxaT2w2dFZ1MjE1c3VDVDZwWmRUY0t1aG8yZXAtRXN0cGQ1LWVLY28?oc=5",
-      "pub_date": 1797924540.0,
-      "article_url": "https://www.businessinsider.com/china-teaching-robot-workers-make-copies-x-humanoid-tiangong-tianyi-2026-12",
-      "image": "https://i.insider.com/6b2a2203bf37b7eb32ee0022?width=1200&format=jpeg",
-      "description": "X-Humanoid said its Tianyi robots were helping to insert chips, use screwdrivers, and install small batteries in their Tiangong series."
+      "headline": "Robotics Company Figure Announces New Research Facility\u2014and It Looks Creepy as Hell",
+      "source": "Gizmodo",
+      "source_url": "https://gizmodo.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVZGVlV2Zi1XczdCSWhTbUlVSm1hUkxFU0V2VGphZEszT01aLUJrWVkwa1FkdEtkaE93MEI4VWc3VHhnWnJCdE53ekxQOHRWVXhtbFdHcEI3WWl3dGtZR1h5d3daWGR4ai1iZTQ5ODQwUTVmVHBZZlF2dUJja1BoWjZQWnVmcUR6Uy03cVpjbVpMOWI3UlBTN3hOci1OQ2ZHLTlvQUtrd3pPTGhONWk1bGZoX3o?oc=5",
+      "pub_date": 1797969601.0,
+      "article_url": "https://gizmodo.com/robotics-company-figure-announces-new-research-facility-and-it-looks-creepy-as-hell-2000855404",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "What\u2019s Behind Agility Robotics\u2019 (AGLT) Eye-Popping 57% Rally in Just 3 Days?",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNGtsT2F5c0RkeHBxUjlYcjBfQ2Nya0ZvU3Zkb1pvMXNxcFB6anZjaFJNdURKMXBLeGJlSWhXcW5sS2lCQXFkc0xNZnlIa0RkMWM3d29ka1RlTlZCQkVjWVNpSnE2RkZlZThzWHNOUTVqSDE3aXU0dXBpQXY1YzFnanVLQkdGTzBQVnpMeWRVTXM5UnJXRW9vU2hwaFY2dw?oc=5",
-      "pub_date": 1797912540.0,
-      "article_url": "https://finance.yahoo.com/markets/stocks/articles/behind-agility-robotics-aglt-eye-040906251.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/fac1acb23b546e48e23433d264664fb96d9415288d49be35b1dd0653c2894469/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F92277e300edeb2777fe21a4e5ac2924c.jpg",
-      "description": "Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Delivering Huge Christmas Treats to Investors. Agility Robotics extended its winning streak to a third consecutive day on Monday, surging 19.87 percent to finish at $16.17 apiece after being added to Morgan Stanley\u2019s Top 100 Humanoid robots list. The stock was already up 57 percent [\u2026]"
+      "headline": "China needs legal framework for robots, embodied AI, party journal says",
+      "source": "South China Morning Post",
+      "source_url": "https://www.scmp.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPek85YWNrX0Y0bVdEWXVuOWR6Ri1tSEwwYzY5Q2I1RkJnek9YSWZJcmpkUHN4bk9YVHdta25UY2ZXeW9vTVpmdVp1ZVZ3c2RNVVRhMERKQ3RSc2QxSnZndjUtRWpmclZGc3Y5eTVOZzZPSGpweVlQQTc2eHZ5dVlmZmluLUxFUE03YzNWc1NwaDdhMEpJZXlPMHY0TWpObHRVUmlWeUp1U1dpbG1MRVFmLVRheHF3SFpMcGdN0gG7AUFVX3lxTE5ObV9rTWlDNVY0bDhxRG4tNktEMF9BYmdEbDl2TS1HSGphY2MwZlZ2ek4yTDlWVTZ6LXBBZmxkMmZSV05fWENFRkNfM3g5bXRyY1RJSnlIREtVdFo4ZHh0NlRxSmc3Z1FQdm4zS05kcE9BTm1PZEMxQ2lCV3F6a0xzcDVJV29BeHVzVHFWV0VjcndWMEFsTW5RcndMb2pUaFFwVkV4VnU4WlNFSElMNlhuQ1ViZllhazBsTms?oc=5",
+      "pub_date": 1797944413.0,
+      "article_url": "https://www.scmp.com/tech/tech-trends/article/3379002/china-needs-legal-framework-robots-embodied-ai-party-journal-says",
+      "image": null,
+      "description": null
     },
     {
       "headline": "Automakers, suppliers bring AI and robotics to CES but are under pressure to turn hype into profit",
@@ -95,16 +75,36 @@
       "description": "Artificial intelligence and automation are an irresistible opportunity for automotive companies, but investment comes with risk."
     },
     {
-      "headline": "Elon Musk Predicts Al And Robotics Companies 'Will Be Bigger Than the U.S. Economy' And Says Tesla Shares",
-      "source": "Benzinga",
-      "source_url": "https://www.benzinga.com",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUkd2ZVlHRktyRElRLWlVZm1jMUJjOVdYY3ROVXdoc2k2dnJyZWx1OWNvNEo0N1Bja2ZHNXNyRVVmWlg1SzR3alNLbFdGMFFKU3AtQVd4S01PdnB6cnlqNUJReWYtWnZVNkFGRDZ1QlFTeWNhbUNiWC1QOGc5Z2FLcVZ4MzVZUk9qa3JSek9oWmg0WHVvckhpQ0lyY180Mjh4d2NSM1lWNnhRR0hheXlqXzMxLUZsb1l3bGVJNjVJcWZGWjEtNWxkLVlyUllqTThYTEd3ZlZkdHBzMkpwa2U1RzNGYkxYU3JFNlpYdFNpNkM2TENrY25DVjJzNA?oc=5",
-      "pub_date": 1797958811.0,
-      "article_url": "https://www.benzinga.com/news/26/12/64382466/elon-musk-predicts-al-and-robotics-companies-will-be-bigger-than-the-u-s-economy-and-says-tesla-shares-will-be-worth-a-lot",
-      "image": null,
-      "description": null
+      "headline": "Robots could plan complex movements in milliseconds with new CPU-powered method",
+      "source": "Interesting Engineering",
+      "source_url": "https://interestingengineering.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVHJOMHp2c3lRaENsV1FMdld3YzM5cVJFaWhOeG1tZWs3UFo1QjFadFh6dGR3ZWQxVERGdWlIX0dJdzFiLUNtMkxJVjU5Q1VqV0VLQ1JPcXpraG95ZFpCc2dMUkxjT3dveUo3djQ1UzZyMGt3MmloRkU1bS14emlEckVQU3J4WVlvVGZ1SGRrejFnSzdqc0JZTWF3NA?oc=5",
+      "pub_date": 1797911580.0,
+      "article_url": "https://interestingengineering.com/ai-robotics/rice-researchers-ultrafast-robot-motion-planning",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/humanoid-robot-in-factory.jpg",
+      "description": "Researchers use differential flatness and CPU parallelism to speed up robot motion planning, reducing calculations to milliseconds."
+    },
+    {
+      "headline": "Robots build solar farms as US solar power growth faces labor shortage",
+      "source": "Ars Technica",
+      "source_url": "https://arstechnica.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2VTWWsydUk4bUViR3pBM2Z0T3h3bm93V0UtS3dNVWlfY3gzZ3lqQnoxdUtkUmRCRGpzZzBCUFFkVC1CaEd2OFVpQ2sxRVpBTy1mUHdUQVhaNVBQYkFMS2QtbjFfSVhLNURLMm1kQ3ZzQU9UdnA1UWdlenJlaERuMWh3ZVNyNjZoRF9zVHZ5cnBFUklyREpScXVCWHFSOHBvYnBGdE1aVWlXQQ?oc=5",
+      "pub_date": 1797884999.0,
+      "article_url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
+      "description": "One robot can install 600 solar panels per day in tandem with a human coworker."
+    },
+    {
+      "headline": "China Is Teaching Its Robot Workers to Make Copies of Themselves",
+      "source": "Business Insider",
+      "source_url": "https://www.businessinsider.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcGsyNU12ZG5lXzIyeUVRREJUbkNsdjJ0dzdpUGwtVVFnTXZLeDNVcElTbEJsLW81UFdRVW9kQkZlNmN3VnZQV1FEdFlkVFdIVkE3cC02dm42ck1LV08wWVZFV012dTQwSS1ycmpScHZxUHRiNVhrZ1VNcTVSbjE5bGt1RkxaT2w2dFZ1MjE1c3VDVDZwWmRUY0t1aG8yZXAtRXN0cGQ1LWVLY28?oc=5",
+      "pub_date": 1797924540.0,
+      "article_url": "https://www.businessinsider.com/china-teaching-robot-workers-make-copies-x-humanoid-tiangong-tianyi-2026-12",
+      "image": "https://i.insider.com/6b2a2203bf37b7eb32ee0022?width=1200&format=jpeg",
+      "description": "X-Humanoid said its Tianyi robots were helping to insert chips, use screwdrivers, and install small batteries in their Tiangong series."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-22T21:39:14.236326+00:00"
+  "fetched_at": "2026-12-23T08:39:38.574100+00:00"
 }
