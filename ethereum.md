@@ -3,24 +3,24 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-23T02:00:12.311091+00:00'
+updated: '2026-12-23T08:39:40.600293+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
+- videos
+- cryptocurrency
 - news
 - social
-- cryptocurrency
-- videos
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Dec 23, 2026 01:58 UTC):** Ethereum price is $1,517.23. Price change: +1.3% (24h), +5.9% (7d), -9.3% (30d), -43.4% (90d), -48.3% (1y). Market cap is $185.75B (rank #2). All-time high is $4,946.05 (-69.3% from current price). Top headline: "Bitmine (BMNR) stops buying Ethereum (ETH) after reaching 5% supply goal, Tom Lee says" (CoinDesk).
+**Summary (as of Dec 23, 2026 08:39 UTC):** Ethereum price is $1,517.23. Price change: +3.5% (24h), +5.6% (7d), -9.6% (30d), -43.6% (90d), -48.4% (1y). Market cap is $185.92B (rank #2). All-time high is $4,946.05 (-69.3% from current price). Top headline: "Ethereum's plan to survive quantum computers favors its biggest ETH stakers" (CoinDesk).
 
-**Last Updated:** December 23, 2026 at 02:00 UTC  
+**Last Updated:** December 23, 2026 at 08:39 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -44,27 +44,27 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Chart
 
-**24h:** +1.3%  
-**7d:** +5.9%  
-**30d:** -9.3%  
-**90d:** -43.4%  
-**1y:** -48.3%  
+**24h:** +3.5%  
+**7d:** +5.6%  
+**30d:** -9.6%  
+**90d:** -43.6%  
+**1y:** -48.4%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $185.75B
+**Market Cap:** $185.92B
 Rank #2
 
-**Circulating Supply:** 122,326,275 ETH
+**Circulating Supply:** 122,329,230 ETH
 No max supply
 
 **All-Time High:** $4,946.05
 -69.3%
 
 **All-Time Low:** $0.43
-+350653.7%
++350910.1%
 
 ---
 
@@ -154,19 +154,31 @@ Why Ethereum should become post-quantum and post-AI in 2027, and what that means
 
 ## Google News: "ethereum"
 
-**[Bitmine (BMNR) stops buying Ethereum (ETH) after reaching 5% supply goal, Tom Lee says](https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss)**
+**[Ethereum's plan to survive quantum computers favors its biggest ETH stakers](https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers)**
 
-CoinDesk • 1d ago
+CoinDesk • 2h ago
 
 ---
 
-**[Bitmine may be done buying ethereum after reaching 5% goal](https://finance.yahoo.com/video/bitmine-may-done-buying-ethereum-190000031.html)**
+**[BMNR Has Billions In Staked Ethereum At Stake As It Leads Quantum Security Push With Coinbase, BNY](https://finance.yahoo.com/markets/crypto/articles/bmnr-billions-staked-ethereum-stake-063929402.html)**
 
-Scott Melker discusses Bitmine (BMNR) chairman Tom Lee's latest comments that the crypto firm may be done buying up ethereum (ETH-USD) after amassing 5% of the cryptocurrency's total supply.
+Tom Lee estimates Bitmine's staking generates about $206 million in annual revenue.
 
-"The Daily Wolf with Scott Melker" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.
+Yahoo Finance • 2h ago
 
-Yahoo Finance • 7h ago
+---
+
+**[Ethereum Devs Pick pq-orbit to Headline the Izar Upgrade](https://tech.yahoo.com/science/articles/ethereum-devs-pick-pq-orbit-062255316.html)**
+
+The stopgap design would move Ethereum's validators to quantum-safe signatures sooner, but with fewer of them voting at a time.
+
+Yahoo Tech • 2h ago
+
+---
+
+**[Bitmine (BMNR) stops buying Ethereum (ETH) after reaching 5% supply goal, Tom Lee says](https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss)**
+
+CoinDesk • 1d ago
 
 ---
 
@@ -174,27 +186,21 @@ Yahoo Finance • 7h ago
 
 Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?
 
-Decrypt • 12h ago
+Decrypt • 2d ago
 
 ---
 
-**[Coinbase, BNY And Kraken Join Bitmine Alliance On Quantum-safe Ethereum](https://quantumzeitgeist.com/ethereum-custodians-join-bitmine-post-quantum/)**
+**[Tom Lee's Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying](https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310)**
 
-Quantum Zeitgeist • 8h ago
+Seventeen months of uninterrupted buying puts Bitmine at exactly one-twentieth of Ethereum's supply, with most of it staked.
 
----
-
-**[Ethereum 3.0: Vitalik Buterin’s Plan to Rebuild ETH in 2027](https://bitcoinfoundation.org/news/ethereum/ethereum-3-0-vitalik-buterins-biggest-blockchain-overhaul-since-the-merge/)**
-
-Ethereum 3.0 could rewrite the rules of crypto. Discover Vitalik Buterin’s vision for faster transactions, lower fees and a smarter ETH.
-
-Bitcoin Foundation • 5h ago
+The Block • 1d ago
 
 ---
 
-**[Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years](https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years)**
+**[Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Sa](https://www.benzinga.com/crypto/cryptocurrency/26/12/64395689/bitcoin-ethereum-xrp-dogecoin-crypto-market-12)**
 
-CoinDesk • 19h ago
+Benzinga • 6h ago
 
 ---
 
@@ -202,7 +208,15 @@ CoinDesk • 19h ago
 
 Investors may have overreacted after the December quantum computing scare. Top cryptocurrencies are now selling at bargain prices.
 
-The Motley Fool • 14h ago
+The Motley Fool • 21h ago
+
+---
+
+**[Current price of Ethereum for Dec. 22, 2026](https://fortune.com/article/price-of-ethereum-12-22-2026/)**
+
+Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
+
+Fortune • 19h ago
 
 ---
 
@@ -211,22 +225,6 @@ The Motley Fool • 14h ago
 Bitcoin CRYPTO:BTCUSD, Ethereum CRYPTO:ETHUSD, XRP CRYPTO:XRPUSD and Dogecoin CRYPTO:DOGEUSD rebounded nearly 5% to 12% between Dec. 15 and Dec. 20, reviving hopes of a Santa Claus rally despite persistent bear market conditions.Historical data shows how the current bounce compares with the 2018 an…
 
 TradingView • 1d ago
-
----
-
-**[Metis says its Ethereum bridge is back online but a 12,025-token funding gap remains](https://cryptoslate.com/metis-says-its-ethereum-bridge-is-back-online-but-a-12025-token-funding-gap-remains/)**
-
-Metis resumed bridge operations after addressing four software vulnerabilities identified during its security investigation.
-
-CryptoSlate • 11h ago
-
----
-
-**[Current price of Ethereum for Dec. 22, 2026](https://fortune.com/article/price-of-ethereum-12-22-2026/)**
-
-Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
-
-Fortune • 13h ago
 
 ---
 
@@ -240,17 +238,7 @@ AI-powered cyberattacks have banks racing to protect their systems, and that cou
 
 📺 Paul Barron Network
 
-👁️ 45K • 👍 992 • 💬 47 • ⏱️ 16:09 • 6h ago
-
----
-
-**[Why Is Ethereum Pumping Today?](https://www.youtube.com/watch?v=udQEfLurhRQ)**
-
-Ethereum is pushing higher today, simply following Bitcoin, and it's still on its way towards the larger resistance area that will ...
-
-📺 More Crypto Online
-
-👁️ 533 • 👍 40 • 💬 3 • ⏱️ 8:41 • 1h ago
+👁️ 61K • 👍 1K • 💬 61 • ⏱️ 16:09 • 12h ago
 
 ---
 
@@ -260,7 +248,17 @@ Kalshi referral link with a $55 sign up bonus: https://kalshi.com/p/jm Join my A
 
 📺 Jesus Martinez Trades
 
-👁️ 200 • 👍 1 • ⏱️ 8:57 • 6h ago
+👁️ 643 • 👍 3 • ⏱️ 8:57 • 13h ago
+
+---
+
+**[Why Is Ethereum Pumping Today?](https://www.youtube.com/watch?v=udQEfLurhRQ)**
+
+Ethereum is pushing higher today, simply following Bitcoin, and it's still on its way towards the larger resistance area that will ...
+
+📺 More Crypto Online
+
+👁️ 4K • 👍 109 • 💬 16 • ⏱️ 8:41 • 8h ago
 
 ---
 
@@ -270,7 +268,17 @@ Our newest crypto analyst just started building his portfolio. With the market d
 
 📺 Milk Road
 
-👁️ 4K • 👍 126 • 💬 10 • ⏱️ 37:40 • 4h ago
+👁️ 9K • 👍 193 • 💬 22 • ⏱️ 37:40 • 11h ago
+
+---
+
+**[Ethereum Just Broke Out for Christmas!! 2027 ETH Price Prediction](https://www.youtube.com/watch?v=B03nhJMIPK8)**
+
+Ethereum just broke out for Christmas. ETH is back above $1541, the level I told you to watch, three days before Christmas.
+
+📺 Marzell Crypto
+
+👁️ 257 • 👍 11 • 💬 1 • ⏱️ 4:10 • 9h ago
 
 ---
 
@@ -280,7 +288,17 @@ Ethereum buying pressure may be fading as a massive Bitcoin sell-off puts the cr
 
 📺 Discover Crypto
 
-👁️ 8K • 👍 231 • 💬 26 • ⏱️ 57:13 • 6h ago
+👁️ 8K • 👍 235 • 💬 64 • ⏱️ 57:13 • 13h ago
+
+---
+
+**[RETAIL IS WRONG ABOUT ETH &amp; SOL! WHY XRP IS THE REAL PLAY! - YOU WILL NEVER HAVE TO SELL YOUR XRP!](https://www.youtube.com/watch?v=UpNSMsGDZfI)**
+
+RETAIL IS WRONG ABOUT ETH & SOL! WHY XRP IS THE REAL PLAY! - YOU WILL NEVER HAVE TO SELL YOUR XRP!
+
+📺 Common Sense Crypto
+
+👁️ 2K • 👍 238 • 💬 40 • ⏱️ 15:33 • 3h ago
 
 ---
 
@@ -290,17 +308,7 @@ Ethereum price prediction: 10 ETH was worth $14902 on Dec 21, 2026. To make it $
 
 📺 Josh's Finance
 
-👁️ 261 • ⏱️ 0:32 • 9h ago
-
----
-
-**[XRP, Bitcoin &amp; Ethereum LIVE – Are We on the Brink of an Explosion? | Martyn Lucas Investor](https://www.youtube.com/watch?v=2OPQO-lMpRk)**
-
-Crypto News LIVE – Could XRP, Bitcoin and Ethereum Lead the Next Rally? FACEBOOK FACERS ...
-
-📺 Martyn Lucas INVESTOR
-
-👁️ 3K • 👍 141 • 💬 2 • ⏱️ 10:32 • 3h ago
+👁️ 513 • 👍 1 • ⏱️ 0:32 • 16h ago
 
 ---
 
@@ -314,23 +322,13 @@ CoinGPT - my AI Trade Agent: reads any chart in seconds, shows you the levels th
 
 ---
 
-**[BITCOIN WARNING: BLACKROCK IS SELLING AGAIN (New Target)!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=om1vHmCcEMo)**
+**[XRP, Bitcoin &amp; Ethereum LIVE – Are We on the Brink of an Explosion? | Martyn Lucas Investor](https://www.youtube.com/watch?v=2OPQO-lMpRk)**
 
-BITCOIN WARNING: BLACKROCK IS SELLING AGAIN (New Target)!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
-
-📺 Crypto World
-
-👁️ 9K • 👍 195 • 💬 24 • ⏱️ 17:38 • 8h ago
-
----
-
-**[📱 XRP, Bitcoin &amp; Ethereum LIVE – Are We on the Brink of an Explosion? | Martyn Lucas Investor](https://www.youtube.com/watch?v=_z2wtjso_8o)**
-
-Crypto News LIVE – Could XRP, Bitcoin and Ethereum Lead the Next Rally? 25% OFF THE TERMINAL — Join Sensei News ...
+Crypto News LIVE – Could XRP, Bitcoin and Ethereum Lead the Next Rally? FACEBOOK FACERS ...
 
 📺 Martyn Lucas INVESTOR
 
-👁️ 753 • 👍 10 • ⏱️ 10:29 • 3h ago
+👁️ 7K • 👍 178 • 💬 2 • ⏱️ 10:32 • 10h ago
 
 ---
 
