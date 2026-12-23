@@ -5,42 +5,32 @@
   "search_query": "ethereum",
   "articles": [
     {
+      "headline": "EthBench: how well does AI understand Ethereum?",
+      "source": "ethereum.org",
+      "source_url": "https://blog.ethereum.org",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uMko5ZUNXbUh3aHFuZmcwTlVQVnUyclpVMkJZb21aNk1hS1g2MEsxUGJLZHluTDFLczZ1Q3dINm9fVmlRVGotVEUwQ3lxRGxzVUlzV0VJZnA?oc=5",
+      "pub_date": 1798026665.0,
+      "article_url": "https://blog.ethereum.org/2026/12/23/ethbench",
+      "image": "https://storage.googleapis.com/ethereum-hackmd/upload_90f3967f6315d2003af111659a89045c.png",
+      "description": "Today, we are sharing the first release of EthBench, a research benchmark designed to measure how well AI systems understand Ethereum. The initial suite..."
+    },
+    {
+      "headline": "Ethereum Foundation Tests AI Models on Protocol Code, With a High Score of 68.5 Out of 100",
+      "source": "Yahoo Tech",
+      "source_url": "https://tech.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUFJXNzF4cXBjajRzQWhSV0haV0FLbk9IcnhGRjFEeFFfWmN6YWdUZjI3NGJBRDFfZnI5MXVZU1hTbHVfbnVvdF8tT1hDUFoyTkFfUU4wcElpNFNhQ0pEeGZiUEh4WEh5UjAxTmR0Sks5dFVneFBxUEYyZG9rWXZuOGNvY3QxZGMzRzlVZy1mUm9WcFBOQ0dUbw?oc=5",
+      "pub_date": 1798039807.0,
+      "article_url": "https://tech.yahoo.com/ai/meta-ai/articles/ethereum-foundation-tests-ai-models-153007361.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/11f16947bf8c414bee492458494415489a6be18eb6b8aaedb83ebc355c930c79/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Funchained_510%2F8d6f01d531ad53cfe22565c0416221b0.png",
+      "description": "The first EthBench results show AI coding agents finishing nearly all of the Small tasks and about a fifth of the Large ones."
+    },
+    {
       "headline": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
       "source": "CoinDesk",
       "source_url": "https://www.coindesk.com",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMHFiaXRDOHRSOThOeG9vUGdra2gzRFFQeHdkZVltd3dKOXVzd1JIV2w0VG9PYVliYUMwNUZTN3c2QjI2TG9VRV83QzJKZWk1MmlSTk5GSU1OTmxoODdiUGlrcU00b2NSeHlLd285Q0JzWHFNS0FrUnh3dDN2dDI0OWQzZHZGQXN4YlFjaTlUY0hzMlVwb1BvVm13M2tuVGV0TWFQNUFZSkg1cy1iS09SUlMxLV9HZm8?oc=5",
       "pub_date": 1798005751.0,
       "article_url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "BMNR Has Billions In Staked Ethereum At Stake As It Leads Quantum Security Push With Coinbase, BNY",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNajdLeXhDX09xOEp5SjM4YjFpSXRZRzlORjVZbU5Tcy1fMlo5Rm1felNmYnJ0NERlTWhBMENfVERFNkc2WkJwczVPdjlEMFJpUlhOdFNhVzB1MlZtUXM1Mng1aU5BcDFqalFMVEZUMGZ2SlkyYVVRZVU2OE9wTzdHNkQ0MENpSnFuYzdsUk1FYUhZZHRtSDBRVG1HaXgwOFBtYmc?oc=5",
-      "pub_date": 1798007940.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bmnr-billions-staked-ethereum-stake-063929402.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/0edf9b2e11a9e2dda995f8d12d4b5bdfc811029a49f7c24d49d61198fee8a7af/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F0b48842bed1540cca47484bea27a71cf.jpg_up.jpg",
-      "description": "Tom Lee estimates Bitmine's staking generates about $206 million in annual revenue."
-    },
-    {
-      "headline": "Ethereum Devs Pick pq-orbit to Headline the Izar Upgrade",
-      "source": "Yahoo Tech",
-      "source_url": "https://tech.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVGRWRm1XMzNPMHd6dTdPMjdyblJGUGk5T2VLTGVUWVhiU2R4TkwwcUVIMnpVY01zcmVDb0Nnai0xX1d5SDh2WTJJU3hMLTV1R1NQdEZaSDd5OWhBaV8tdmlzNGl2TTU0RjZST1ptNmRIcXUxb3gtNnJYQjdsUjhyMFZab2FSbHpxV2c?oc=5",
-      "pub_date": 1798006920.0,
-      "article_url": "https://tech.yahoo.com/science/articles/ethereum-devs-pick-pq-orbit-062255316.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/8ce86637cb46fcba127605cffcff44c5a451a6d14ace0324bd9e18402982d39b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbankless_325%2F20bbe379d6077e7252c10bff57be7aea.png",
-      "description": "The stopgap design would move Ethereum's validators to quantum-safe signatures sooner, but with fewer of them voting at a time."
-    },
-    {
-      "headline": "Bitmine (BMNR) stops buying Ethereum (ETH) after reaching 5% supply goal, Tom Lee says",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSGlIVDhVcjV3Y2RQdUJkUnlFUmJXckR3aGZ1SnRJSjdDbzdNY0FsRUJaaWYyYjh1YXhXREhnaUk5S2liRGVFR1ZoMEkzblAwZHA0Z0dpdU5uemh2b29aUjBPeTlPTVBiSm5mNXh2Qmk3Q0xnd1BpM21LRG5Gd09SZGRxVWFFRy1iVUpBYkZUSXZTWWpDQVU3bzh5clFGczRNaHUwT01DdGNMWVhHLXdjcUtpY3hjVnJhV3dhNGVMM0NGSG8yMDhfVlhRYkJrekRZVzl2Mw?oc=5",
-      "pub_date": 1797871794.0,
-      "article_url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
       "image": null,
       "description": null
     },
@@ -55,14 +45,34 @@
       "description": "Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?"
     },
     {
-      "headline": "Tom Lee's Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
-      "source": "The Block",
-      "source_url": "https://www.theblock.co",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSjd1N2ZnMXlaMmgxLWxyUk5tSWRabkxYVWFNRjBBZmRmY0JUaUhSWktuYTI1Mm9GUEkwOEVuc2pXS3ZENXZvcS1HTHhTNk84WExJWF9GOGJUQ1JuMEtEa01kZ25JOTVrU2NHZmQ2eEFWcU1oYndHWTQ5cGgtXzZjemxXbWEyZ0FDMjMwcTcwR21GT0FCRGdKbHlBcFQ0emNYQ3pjdXNJOS1pNHU0bTViX3VURHlRTFphNW5aNTEwZzRBdFNlc1ZaZmpHeTJ6RVpnWU9PY1o1a0o1Zw?oc=5",
-      "pub_date": 1797864000.0,
-      "article_url": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2265781260-scaled.jpg",
-      "description": "Seventeen months of uninterrupted buying puts Bitmine at exactly one-twentieth of Ethereum's supply, with most of it staked."
+      "headline": "Bitmine (BMNR) stops buying Ethereum (ETH) after reaching 5% supply goal, Tom Lee says",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSGlIVDhVcjV3Y2RQdUJkUnlFUmJXckR3aGZ1SnRJSjdDbzdNY0FsRUJaaWYyYjh1YXhXREhnaUk5S2liRGVFR1ZoMEkzblAwZHA0Z0dpdU5uemh2b29aUjBPeTlPTVBiSm5mNXh2Qmk3Q0xnd1BpM21LRG5Gd09SZGRxVWFFRy1iVUpBYkZUSXZTWWpDQVU3bzh5clFGczRNaHUwT01DdGNMWVhHLXdjcUtpY3hjVnJhV3dhNGVMM0NGSG8yMDhfVlhRYkJrekRZVzl2Mw?oc=5",
+      "pub_date": 1797871794.0,
+      "article_url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Bitmine Hits \u2018Alchemy Of 5%\u2019 Goal: Tom Lee Claims BMNR Plays \u2018An Important Leadership Role\u2019 In Ethereum",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ0R4Qjd6LWF4RWpWRzh6djI3RlN3MVJ6RDVYNXB6MUx1Ml9aWDkzYzgtSjhvMkNMNnYxa3F1aVkzN2ZTc2FnVktqbjhwZTQ3a2o3MkM1SENQTEN5emRFUzQtQTQyX0dYZG4tM0EwMEE4RVlKVmRDbGxKTmdrM1hhSWtodDVCM0ljSTZzc1BickZUNk82RlpZ?oc=5",
+      "pub_date": 1797866707.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitmine-hits-alchemy-5-goal-152507417.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/150e1e1d0a50d1673a0ddf82617793340d9e4bc6e2cedd862a860c1107ecc08e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fc7c6655ebfd3ef12b9b885280447faa2.jpg",
+      "description": "Bitmine Immersion Technologies purchased 6,548 ETH over the past week, bringing its holdings to approximately 6.12 million Ethereum."
+    },
+    {
+      "headline": "Current price of Ethereum for Dec. 23, 2026",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94Yk9BRkVfM2JHWjJoTVg2S1pES08xa1dEMzRIZmJXY3FOWEtTWDI0anhqZFN4UHNFR1pRUmZXR3FXUGJfb21uejdNdU5vN3Q5NkpweWNxeGotcDE1Tk1VUTY1VEVRUEtl?oc=5",
+      "pub_date": 1798028100.0,
+      "article_url": "https://fortune.com/article/price-of-ethereum-12-23-2026/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-23.jpg?resize=1200,600",
+      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
     },
     {
       "headline": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects \u2018Brand New\u2019 Bull Market in 2027: Scaramucci Sa",
@@ -70,9 +80,19 @@
       "source_url": "https://www.benzinga.com",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUlNXLTlnM1JBbmlnTXQwb1hVZGVJaVhJamFRQ0NJUGhKa2N4Zk5hX3FLdHhxT1NCVEprTEJINDYwNjMzd3YyY1c5VU95QTVzLXppZU9raU54Um5ILUpyWUU5dnNGdmJvS0cxcmZkN3VPYmg2dnlRcXppcUFsNms3OEE0d3RSdG5MWUVoWlg0SnJlaU1Rb2tiazJHY0pyd044eE5DcHRKVmh2MHh2?oc=5",
       "pub_date": 1797991419.0,
-      "article_url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64395689/bitcoin-ethereum-xrp-dogecoin-crypto-market-12",
+      "article_url": null,
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Bitmine: A Speculative Buy On An Ethereum Recovery",
+      "source": "Seeking Alpha",
+      "source_url": "https://seekingalpha.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMUFOSnRCZDZaMHN6SUFROGE3cmdsc3FNWTVyYkNBVE5ublp6dUFjLXlReGptaEtmcFdabXZqUWJ0WnlrajQ3SUQ0cTZ0VjhVZi01R3F1aW5sQUVUNXA2cEVGNDRVWjdLdjdKRFpvM1RLbVpuWWVvQTQ5MVFDUVh4WHljc2VjOHFVN0I3N1ZianR4MlJq?oc=5",
+      "pub_date": 1798026734.0,
+      "article_url": "https://seekingalpha.com/article/4979910-bitmine-a-speculative-buy-on-an-ethereum-recovery",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1360442132/image_1360442132.jpg?io=getty-c-og",
+      "description": "The bull case for Bitmine (BMNR) stock: ETH holdings grew 50%, but dilution left ETH per share up only about 2%; Bitmine trades at a 16% discount to NAV."
     },
     {
       "headline": "Bitmine's Tom Lee Says the Crypto Market Sell-Off Is \"Largely Behind Us.\" Here's Why He's Right.",
@@ -83,28 +103,8 @@
       "article_url": "https://www.fool.com/investing/2026/12/22/bitmine-s-tom-lee-says-the-crypto-market-sell-off-is-largely-behind-us-here-s-why-he-s-right/",
       "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ff9f7a2c980b50173aece5edf3c8dcd00bf488619-1290x860.jpg&w=1200&op=resize",
       "description": "Investors may have overreacted after the December quantum computing scare. Top cryptocurrencies are now selling at bargain prices."
-    },
-    {
-      "headline": "Current price of Ethereum for Dec. 22, 2026",
-      "source": "Fortune",
-      "source_url": "https://fortune.com",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12dUVaRElFVHFNdmQ3a0VnNXVOZEpud2lGSm1QV0tyMENGVC0yUmg3OFVZcXRUbXJ2T0hUQkpVb0FIcE8tUkFIUzFxQ1c5WkZVdEREbEdaa0Z3T3RlOEtKaENzY3Q0Y2V6?oc=5",
-      "pub_date": 1797943500.0,
-      "article_url": "https://fortune.com/article/price-of-ethereum-12-22-2026/",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-22.jpg?resize=1200,600",
-      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
-    },
-    {
-      "headline": "Bitcoin, Ethereum, XRP, DOGE Could See a Santa Rally \u2014 But There's a Catch",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdFFOam1TNEdvMVA5YkJta0lrU3JJYmc4QXBEbnJuZS1YVTFTdmw1QTJWTGJ2aXA2eDBhVDhKaEJjVGpGSGxORlU2TG1qaHBaQVZTSXNhdnZhbm5YZTdLb09zT25WSWZ6dkxLd2dZdGNDTlBVMmpBRFlfaUVHLUUyT2d5dG5WclAzbVp4OFNMTlp2d1BUOE00UlpfUEc3dHJSYWhxc1FuanQ4QmlxNUs1T1d3YXkyZHQzRzM5QkxveEVrS19lZ3Rv?oc=5",
-      "pub_date": 1797886807.0,
-      "article_url": "https://www.tradingview.com/news/benzinga:1ad97f5e3094b:0-bitcoin-ethereum-xrp-doge-could-see-a-santa-rally-but-there-s-a-catch/",
-      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "description": "Bitcoin CRYPTO:BTCUSD, Ethereum CRYPTO:ETHUSD, XRP CRYPTO:XRPUSD and Dogecoin CRYPTO:DOGEUSD rebounded nearly 5% to 12% between Dec. 15 and Dec. 20, reviving hopes of a Santa Claus rally despite persistent bear market conditions.Historical data shows how the current bounce compares with the 2018 an\u2026"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-23T08:39:30.117197+00:00"
+  "fetched_at": "2026-12-23T16:20:21.018862+00:00"
 }

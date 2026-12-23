@@ -3,14 +3,14 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-23T08:39:40.600293+00:00'
+updated: '2026-12-23T16:20:27.693260+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
-- videos
 - cryptocurrency
 - news
+- videos
 - social
 ---
 
@@ -18,9 +18,9 @@ data_types:
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Dec 23, 2026 08:39 UTC):** Ethereum price is $1,517.23. Price change: +3.5% (24h), +5.6% (7d), -9.6% (30d), -43.6% (90d), -48.4% (1y). Market cap is $185.92B (rank #2). All-time high is $4,946.05 (-69.3% from current price). Top headline: "Ethereum's plan to survive quantum computers favors its biggest ETH stakers" (CoinDesk).
+**Summary (as of Dec 23, 2026 16:20 UTC):** Ethereum price is $1,517.23. Price change: +2.8% (24h), +4.5% (7d), -10.6% (30d), -44.2% (90d), -49.0% (1y). Market cap is $183.29B (rank #2). All-time high is $4,946.05 (-69.7% from current price). Top headline: "EthBench: how well does AI understand Ethereum?" (ethereum.org).
 
-**Last Updated:** December 23, 2026 at 08:39 UTC  
+**Last Updated:** December 23, 2026 at 16:20 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -44,27 +44,27 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Chart
 
-**24h:** +3.5%  
-**7d:** +5.6%  
-**30d:** -9.6%  
-**90d:** -43.6%  
-**1y:** -48.4%  
+**24h:** +2.8%  
+**7d:** +4.5%  
+**30d:** -10.6%  
+**90d:** -44.2%  
+**1y:** -49.0%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $185.92B
+**Market Cap:** $183.29B
 Rank #2
 
 **Circulating Supply:** 122,329,230 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--69.3%
+-69.7%
 
 **All-Time Low:** $0.43
-+350910.1%
++345949.1%
 
 ---
 
@@ -154,31 +154,25 @@ Why Ethereum should become post-quantum and post-AI in 2027, and what that means
 
 ## Google News: "ethereum"
 
+**[EthBench: how well does AI understand Ethereum?](https://blog.ethereum.org/2026/12/23/ethbench)**
+
+Today, we are sharing the first release of EthBench, a research benchmark designed to measure how well AI systems understand Ethereum. The initial suite...
+
+ethereum.org • 4h ago
+
+---
+
+**[Ethereum Foundation Tests AI Models on Protocol Code, With a High Score of 68.5 Out of 100](https://tech.yahoo.com/ai/meta-ai/articles/ethereum-foundation-tests-ai-models-153007361.html)**
+
+The first EthBench results show AI coding agents finishing nearly all of the Small tasks and about a fifth of the Large ones.
+
+Yahoo Tech • 50m ago
+
+---
+
 **[Ethereum's plan to survive quantum computers favors its biggest ETH stakers](https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers)**
 
-CoinDesk • 2h ago
-
----
-
-**[BMNR Has Billions In Staked Ethereum At Stake As It Leads Quantum Security Push With Coinbase, BNY](https://finance.yahoo.com/markets/crypto/articles/bmnr-billions-staked-ethereum-stake-063929402.html)**
-
-Tom Lee estimates Bitmine's staking generates about $206 million in annual revenue.
-
-Yahoo Finance • 2h ago
-
----
-
-**[Ethereum Devs Pick pq-orbit to Headline the Izar Upgrade](https://tech.yahoo.com/science/articles/ethereum-devs-pick-pq-orbit-062255316.html)**
-
-The stopgap design would move Ethereum's validators to quantum-safe signatures sooner, but with fewer of them voting at a time.
-
-Yahoo Tech • 2h ago
-
----
-
-**[Bitmine (BMNR) stops buying Ethereum (ETH) after reaching 5% supply goal, Tom Lee says](https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss)**
-
-CoinDesk • 1d ago
+CoinDesk • 10h ago
 
 ---
 
@@ -190,17 +184,39 @@ Decrypt • 2d ago
 
 ---
 
-**[Tom Lee's Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying](https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310)**
+**[Bitmine (BMNR) stops buying Ethereum (ETH) after reaching 5% supply goal, Tom Lee says](https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss)**
 
-Seventeen months of uninterrupted buying puts Bitmine at exactly one-twentieth of Ethereum's supply, with most of it staked.
-
-The Block • 1d ago
+CoinDesk • 1d ago
 
 ---
 
-**[Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Sa](https://www.benzinga.com/crypto/cryptocurrency/26/12/64395689/bitcoin-ethereum-xrp-dogecoin-crypto-market-12)**
+**[Bitmine Hits ‘Alchemy Of 5%’ Goal: Tom Lee Claims BMNR Plays ‘An Important Leadership Role’ In Ethereum](https://finance.yahoo.com/markets/crypto/articles/bitmine-hits-alchemy-5-goal-152507417.html)**
 
-Benzinga • 6h ago
+Bitmine Immersion Technologies purchased 6,548 ETH over the past week, bringing its holdings to approximately 6.12 million Ethereum.
+
+Yahoo Finance • 2d ago
+
+---
+
+**[Current price of Ethereum for Dec. 23, 2026](https://fortune.com/article/price-of-ethereum-12-23-2026/)**
+
+Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
+
+Fortune • 4h ago
+
+---
+
+**[Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Sa](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUlNXLTlnM1JBbmlnTXQwb1hVZGVJaVhJamFRQ0NJUGhKa2N4Zk5hX3FLdHhxT1NCVEprTEJINDYwNjMzd3YyY1c5VU95QTVzLXppZU9raU54Um5ILUpyWUU5dnNGdmJvS0cxcmZkN3VPYmg2dnlRcXppcUFsNms3OEE0d3RSdG5MWUVoWlg0SnJlaU1Rb2tiazJHY0pyd044eE5DcHRKVmh2MHh2?oc=5)**
+
+Benzinga • 14h ago
+
+---
+
+**[Bitmine: A Speculative Buy On An Ethereum Recovery](https://seekingalpha.com/article/4979910-bitmine-a-speculative-buy-on-an-ethereum-recovery)**
+
+The bull case for Bitmine (BMNR) stock: ETH holdings grew 50%, but dilution left ETH per share up only about 2%; Bitmine trades at a 16% discount to NAV.
+
+Seeking Alpha • 4h ago
 
 ---
 
@@ -208,23 +224,7 @@ Benzinga • 6h ago
 
 Investors may have overreacted after the December quantum computing scare. Top cryptocurrencies are now selling at bargain prices.
 
-The Motley Fool • 21h ago
-
----
-
-**[Current price of Ethereum for Dec. 22, 2026](https://fortune.com/article/price-of-ethereum-12-22-2026/)**
-
-Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
-
-Fortune • 19h ago
-
----
-
-**[Bitcoin, Ethereum, XRP, DOGE Could See a Santa Rally — But There's a Catch](https://www.tradingview.com/news/benzinga:1ad97f5e3094b:0-bitcoin-ethereum-xrp-doge-could-see-a-santa-rally-but-there-s-a-catch/)**
-
-Bitcoin CRYPTO:BTCUSD, Ethereum CRYPTO:ETHUSD, XRP CRYPTO:XRPUSD and Dogecoin CRYPTO:DOGEUSD rebounded nearly 5% to 12% between Dec. 15 and Dec. 20, reviving hopes of a Santa Claus rally despite persistent bear market conditions.Historical data shows how the current bounce compares with the 2018 an…
-
-TradingView • 1d ago
+The Motley Fool • 1d ago
 
 ---
 
@@ -238,7 +238,7 @@ AI-powered cyberattacks have banks racing to protect their systems, and that cou
 
 📺 Paul Barron Network
 
-👁️ 61K • 👍 1K • 💬 61 • ⏱️ 16:09 • 12h ago
+👁️ 71K • 👍 1K • 💬 83 • ⏱️ 16:09 • 20h ago
 
 ---
 
@@ -248,17 +248,7 @@ Kalshi referral link with a $55 sign up bonus: https://kalshi.com/p/jm Join my A
 
 📺 Jesus Martinez Trades
 
-👁️ 643 • 👍 3 • ⏱️ 8:57 • 13h ago
-
----
-
-**[Why Is Ethereum Pumping Today?](https://www.youtube.com/watch?v=udQEfLurhRQ)**
-
-Ethereum is pushing higher today, simply following Bitcoin, and it's still on its way towards the larger resistance area that will ...
-
-📺 More Crypto Online
-
-👁️ 4K • 👍 109 • 💬 16 • ⏱️ 8:41 • 8h ago
+👁️ 1K • 👍 4 • ⏱️ 8:57 • 20h ago
 
 ---
 
@@ -268,7 +258,7 @@ Our newest crypto analyst just started building his portfolio. With the market d
 
 📺 Milk Road
 
-👁️ 9K • 👍 193 • 💬 22 • ⏱️ 37:40 • 11h ago
+👁️ 12K • 👍 242 • 💬 90 • ⏱️ 37:35 • 19h ago
 
 ---
 
@@ -278,27 +268,17 @@ Ethereum just broke out for Christmas. ETH is back above $1541, the level I told
 
 📺 Marzell Crypto
 
-👁️ 257 • 👍 11 • 💬 1 • ⏱️ 4:10 • 9h ago
+👁️ 532 • 👍 16 • 💬 2 • ⏱️ 4:10 • 17h ago
 
 ---
 
-**[🚨ETHEREUM BUYING SPREE OVER?! MASSIVE BITCOIN SELL-OFF UNDERWAY!](https://www.youtube.com/watch?v=sF4gYZxFKkM)**
+**[Crypto Live Trading || 23 DEC ||  @MrStarSahil   #bitcoin #ethereum #cryptotrading #Priceaction](https://www.youtube.com/watch?v=B0XgkENEZ-s)**
 
-Ethereum buying pressure may be fading as a massive Bitcoin sell-off puts the crypto market on high alert! Today we break down ...
+TRADE IN CRYPTO AND GOLD SAFELY (CRYPTO/ Gold Token) :- https://india.delta.exchange/?code=JFWJTR Google ...
 
-📺 Discover Crypto
+📺 Mr Star Sahil
 
-👁️ 8K • 👍 235 • 💬 64 • ⏱️ 57:13 • 13h ago
-
----
-
-**[RETAIL IS WRONG ABOUT ETH &amp; SOL! WHY XRP IS THE REAL PLAY! - YOU WILL NEVER HAVE TO SELL YOUR XRP!](https://www.youtube.com/watch?v=UpNSMsGDZfI)**
-
-RETAIL IS WRONG ABOUT ETH & SOL! WHY XRP IS THE REAL PLAY! - YOU WILL NEVER HAVE TO SELL YOUR XRP!
-
-📺 Common Sense Crypto
-
-👁️ 2K • 👍 238 • 💬 40 • ⏱️ 15:33 • 3h ago
+👁️ 4K • 👍 687 • 56m ago
 
 ---
 
@@ -308,27 +288,47 @@ Ethereum price prediction: 10 ETH was worth $14902 on Dec 21, 2026. To make it $
 
 📺 Josh's Finance
 
-👁️ 513 • 👍 1 • ⏱️ 0:32 • 16h ago
+👁️ 643 • 👍 3 • ⏱️ 0:32 • 1d ago
 
 ---
 
-**[Ethereum Is Beating Bitcoin… 2027 ETH Price Prediction](https://www.youtube.com/watch?v=JESdFygz-58)**
+**[🚨ETHEREUM BUYING SPREE OVER?! MASSIVE BITCOIN SELL-OFF UNDERWAY!](https://www.youtube.com/watch?v=sF4gYZxFKkM)**
 
-CoinGPT - my AI Trade Agent: reads any chart in seconds, shows you the levels that matter and tells you when to wait, free to start ...
+Ethereum buying pressure may be fading as a massive Bitcoin sell-off puts the crypto market on high alert! Today we break down ...
 
-📺 Marzell Crypto
+📺 Discover Crypto
 
-👁️ 2K • 👍 23 • 💬 1 • ⏱️ 3:11 • 1d ago
+👁️ 9K • 👍 239 • 💬 64 • ⏱️ 57:13 • 21h ago
 
 ---
 
-**[XRP, Bitcoin &amp; Ethereum LIVE – Are We on the Brink of an Explosion? | Martyn Lucas Investor](https://www.youtube.com/watch?v=2OPQO-lMpRk)**
+**[RETAIL IS WRONG ABOUT ETH &amp; SOL! WHY XRP IS THE REAL PLAY! - YOU WILL NEVER HAVE TO SELL YOUR XRP!](https://www.youtube.com/watch?v=UpNSMsGDZfI)**
 
-Crypto News LIVE – Could XRP, Bitcoin and Ethereum Lead the Next Rally? FACEBOOK FACERS ...
+RETAIL IS WRONG ABOUT ETH & SOL! WHY XRP IS THE REAL PLAY! - YOU WILL NEVER HAVE TO SELL YOUR XRP!
 
-📺 Martyn Lucas INVESTOR
+📺 Common Sense Crypto
 
-👁️ 7K • 👍 178 • 💬 2 • ⏱️ 10:32 • 10h ago
+👁️ 8K • 👍 523 • 💬 41 • ⏱️ 15:33 • 11h ago
+
+---
+
+**[Why Is Ethereum Pumping Today?](https://www.youtube.com/watch?v=udQEfLurhRQ)**
+
+Ethereum is pushing higher today, simply following Bitcoin, and it's still on its way towards the larger resistance area that will ...
+
+📺 More Crypto Online
+
+👁️ 7K • 👍 152 • 💬 13 • ⏱️ 8:41 • 16h ago
+
+---
+
+**[🔥 Who Buys Ethereum Now? - ETH Crypto Analysis](https://www.youtube.com/watch?v=mhEyzZf6Q8g)**
+
+Try Premium for 7 days: https://the-bitcoin-strategy.com/r/gclwQh4n Data: CoinDesk and The Block (BitMine stop, Dec 21, 2026), ...
+
+📺 Bitcoin Strategy
+
+👁️ 2K • 👍 22 • 💬 3 • ⏱️ 10:11 • 19h ago
 
 ---
 

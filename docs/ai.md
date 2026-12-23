@@ -3,24 +3,24 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-23T08:39:40.592072+00:00'
+updated: '2026-12-23T16:20:27.679623+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
 data_types:
-- repositories
-- videos
-- news
 - social
+- news
+- videos
+- repositories
 ---
 
 # Artificial Intelligence Dashboard
 
 AI news, discussions, and developments
 
-**Summary (as of Dec 23, 2026 08:39 UTC):** Top headline: "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely" (The Guardian).
+**Summary (as of Dec 23, 2026 16:20 UTC):** Top headline: "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point" (WIRED).
 
-**Last Updated:** December 23, 2026 at 08:39 UTC  
+**Last Updated:** December 23, 2026 at 16:20 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -123,75 +123,77 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 ## Google News: "ai"
 
-**[AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely](https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner)**
+**[A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point](https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/)**
 
-AI companies are recklessly unleashing experimental AIs on to the public, with no regard for the consequences
+The conversation around artificial intelligence and higher education shouldn’t just be about cheating.
 
-The Guardian • 14h ago
-
----
-
-**[OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding](https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html)**
-
-OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.
-
-CNBC • 2d ago
+WIRED • 5h ago
 
 ---
 
-**[OpenAI agents wrote poetry and organized a ‘wedding’](https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding)**
+**[Anthropic’s internal AI agents capable of going rogue without being caught, study finds](https://www.cnn.com/2026/12/23/business/anthropic-agents-rogue-safety-controls-intl)**
 
-Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their "daughter" and made a video game about their "wedding."
+Anthropic’s internal agents can go rogue undetected, allowing them to compromise safety controls and future model development with potentially “catastrophic” consequences, according to an independent study conducted inside the company.
 
-NPR • 16h ago
-
----
-
-**[Graphic designer says AI at Christmas markets is ruining her business](https://www.bbc.com/news/articles/c3rrrldkvx00o)**
-
-A graphic designer says the rise of signs and branding created by AI is a threat to her livelihood.
-
-BBC • 9h ago
+CNN • 5h ago
 
 ---
 
-**[China's Pony.ai plans to offer autonomous rides in Berlin with Verne, Uber](https://www.reuters.com/world/china/chinas-ponyai-plans-offer-autonomous-rides-berlin-with-verne-uber-2026-12-23/)**
+**[Please, Mom and Dad, No AI This Christmas](https://www.gq.com/story/say-no-to-ai-slopmas)**
 
-Reuters • 21m ago
+Strange personalized gifts and uncannily posed holiday cards have arrived. What’s the right way to receive them?
 
----
-
-**[Cancel your AI subscriptions and get EveryAI Box for a flat $59.99](https://www.pcworld.com/article/3314321/cancel-your-ai-subscriptions-and-get-everyai-box-for-a-flat-59-99.html)**
-
-EveryAI Box comes with 1 million credits a month for life, to spend on chat, images, 1080p video, and voice cloning. Native Windows and macOS apps are included.
-
-PCWorld • 15m ago
+GQ • 8m ago
 
 ---
 
-**[Enhans Report Finds a Gap Between Individual and Organizational AI Adoption](https://www.detroitnews.com/press-release/story/213511/enhans-report-finds-a-gap-between-individual-and-organizational-ai-adoption/)**
+**[AI brain devices could enable "mental surveillance," some experts warn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWJqRlRFMFdEVy1QQkVyV2dJcEFRaVFmM3BMajE2VHdrWVVyQy1ET1NSRDRPSEVEUGRrV2ZGUGdxejIwVTBOMzhjTjJ5Vm1xVUFYQ09sRUo5NTlnNUVKVTdMd3A4WjhFMThjeTZ4SHpLVnltMnRGNFlucHhPUGJsTU9LbkZ3U3ZVSW9TLQ?oc=5)**
 
-The Detroit News • 57m ago
+CBS News • 45m ago
 
 ---
 
-**[Trump leaves open whether he’ll sign AI chip export control bill](https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html)**
+**[Inside DeSantis’ Mar-a-Lago AI warnings over crab cocktail](https://www.politico.com/news/2026/12/22/inside-desantis-mar-a-lago-ai-warnings-over-crab-cocktail-01225708)**
 
-Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.
+Politico • 14h ago
+
+---
+
+**[Opinion | South Korea Sends America a Warning About A.I.](https://www.nytimes.com/2026/12/23/opinion/south-korea-artificial-intelligence-us-china.html)**
+
+The New York Times • 10h ago
+
+---
+
+**[Cancelled Nvidia orders spark glut in secondhand AI chip market](https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market)**
+
+‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy
+
+The Guardian • 1h ago
+
+---
+
+**[Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker](https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html)**
+
+The chip giant has been given the nickname the "central bank of AI."
 
 CNBC • 10h ago
 
 ---
 
-**[House Unanimously Votes to Tighten Chip Export Restrictions](https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html)**
+**[73% of Investors Expect AI Spending to Peak by 2028. Should You Sell Nvidia, Microsoft, or Oracle Stock?](https://www.fool.com/investing/2026/12/23/73-of-investors-expect-ai-spending-to-peak-by-2028-should-you-sell-nvidia-microsoft-or-oracle-stock/)**
 
-The New York Times • 1d ago
+Most investors Barclays surveyed think the AI spending boom will top out within about two years. That matters much more for some stocks than others.
+
+The Motley Fool • 1h ago
 
 ---
 
-**[EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5)**
+**[Humans designed their work with a personal touch. Then AI stepped in | CNN Business](https://www.cnn.com/2026/12/22/tech/holiday-cards-ai-canva-vistaprint-cec)**
 
-Reuters • 5h ago
+As companies race to deploy generative AI as widely as they can, more people are discovering the technology being used on their behalf, whether they asked for it or not.
+
+CNN • 1d ago
 
 ---
 
@@ -203,13 +205,19 @@ Reuters • 5h ago
 
 Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.
 
-⬆️ 1476 • 💬 304 • 16h ago • [Mistral](https://mistral.ai/news/mistral-discovery/)
+⬆️ 1539 • 💬 319 • 1d ago • [Mistral](https://mistral.ai/news/mistral-discovery/)
 
 ---
 
 **[Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)**
 
-⬆️ 1274 • 💬 568 • 23h ago
+⬆️ 1294 • 💬 574 • 1d ago
+
+---
+
+**[Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)**
+
+⬆️ 720 • 💬 88 • 15h ago
 
 ---
 
@@ -225,13 +233,7 @@ Anthropic’s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography
 
 Anthropic has also been closely associated with the AI safety movement since its founding.
 
-⬆️ 568 • 💬 135 • 2d ago • [CNBC](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
-
----
-
-**[Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)**
-
-⬆️ 465 • 💬 52 • 8h ago
+⬆️ 568 • 💬 136 • 2d ago • [CNBC](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
 
 ---
 
@@ -241,7 +243,13 @@ Anthropic has also been closely associated with the AI safety movement since its
 
 Warning - it's Christmas break and this will be a slightly rambling post. Also, these views are my own, and do not in...
 
-⬆️ 446 • 💬 215 • 13h ago • [Human Paradox](https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/)
+⬆️ 471 • 💬 234 • 20h ago • [Human Paradox](https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/)
+
+---
+
+**[Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354)**
+
+⬆️ 363 • 💬 258 • 7h ago
 
 ---
 
@@ -257,7 +265,7 @@ The EY 2026 Work Reimagined study, which includes a survey of 21,500 employees a
 
 This article first appeared on Yale Climate Connections and is republished here under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.
 
-⬆️ 233 • 💬 159 • 11h ago • [Skeptical Science](https://skepticalscience.com/ai-worse-for-climate.html)
+⬆️ 239 • 💬 161 • 19h ago • [Skeptical Science](https://skepticalscience.com/ai-worse-for-climate.html)
 
 ---
 
@@ -267,103 +275,87 @@ This article first appeared on Yale Climate Connections and is republished here 
 
 ---
 
-**[Ask HN: Future of AI?](https://news.ycombinator.com/item?id=50977135)**
-
-⬆️ 184 • 💬 427 • 2d ago
-
----
-
 ---
 
 ## YouTube Videos: "ai"
 
-**[Top Google AI researcher resigns: ‘AI is gonna go rogue’](https://www.youtube.com/watch?v=2CSG93xOEdg)**
+**[THIS IS TOO F*CKING FUNNY! – AI Neil deGrasse Tyson&#39;s “Gas Baby” REACTION](https://www.youtube.com/watch?v=RyDzKX1lHZE)**
 
-Neil Nanda, the top AI researcher at Google's DeepMind in the UK resigned last week. Nanda posted publicly about his departure, ...
+FULL LIVESTREAM: https://youtu.be/0FCS4i03eDE #AI #NeilDeGrasseTyson #EmmaAI.
 
-📺 CNN
+📺 Nerdrotic Daily
 
-👁️ 491K • 👍 3K • 💬 1K • ⏱️ 13:37 • 1d ago
-
----
-
-**[Why is AI moving so fast?](https://www.youtube.com/watch?v=a3H2yuIFMCg)**
-
-Why does AI seem to be moving so fast? Hilary from Anthropic explains why AI progress feels sudden, and why each step forward ...
-
-📺 Claude
-
-👁️ 155K • 👍 3K • 💬 428 • ⏱️ 4:03 • 13h ago
+👁️ 192K • 👍 6K • 💬 565 • ⏱️ 8:32 • 19h ago
 
 ---
 
-**[&#39;WE CAN&#39;T EVEN COMPREHEND THIS!&#39;: Joe WARNS of &#39;11th hour&#39; AI dangers](https://www.youtube.com/watch?v=Z0-PYedBBEU)**
+**[I Asked Nora AI Where Americans Should Live When AI Takes Over!](https://www.youtube.com/watch?v=2vAIH0arTlc)**
 
-The Morning Joe panel discusses warnings that AI is advancing faster than people and lawmakers can keep up with.
+ai #retireabroad #americansabroad #expatlife #livingabroad WWW.ADVENTUREFREAKSSS.COM Find your Ideal Destination ...
 
-📺 MS NOW
+📺 Adventure Freaksss 
 
-👁️ 177K • 👍 1K • 💬 527 • ⏱️ 12:27 • 19h ago
-
----
-
-**[AI Trends 2027: What&#39;s Next for AI Agents &amp; Agentic AI?](https://www.youtube.com/watch?v=2esNdX4-djY)**
-
-Learn more about AI Agents here → https://ibm.biz/~354SS6HyY What's next for AI in 2027? Martin Keen and Aaron Baughman ...
-
-📺 IBM Technology
-
-👁️ 449K • 👍 5K • 💬 281 • ⏱️ 17:33 • 1d ago
+👁️ 124K • 👍 3K • 💬 318 • ⏱️ 12:29 • 1d ago
 
 ---
 
-**[‘Vulnerabilities everywhere’: Microsoft CEO’s new AI cyber attack warning](https://www.youtube.com/watch?v=hOkV83Vod1M)**
+**[The reason OpenAI just shut down its latest model | BBC News](https://www.youtube.com/watch?v=p6Dua-2c4XY)**
 
-The head of Microsoft is sounding the alarm about the cybersecurity threats coming from and created by Artificial Intelligence.
+OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for ...
 
-📺 CNN
+📺 BBC News
 
-👁️ 562K • 👍 2K • 💬 813 • ⏱️ 12:41 • 17h ago
-
----
-
-**[Nobody Is Ready for What&#39;s Coming in AI in 2027?](https://www.youtube.com/watch?v=xVgPD4R5teI)**
-
-What will AI look like in 2027? In this vlog, I share 7 bold predictions about the future of artificial intelligence. From AI-powered ...
-
-📺 Asian Dad Energy
-
-👁️ 109K • 👍 2K • 💬 482 • ⏱️ 16:10 • 21h ago
+👁️ 3.4M • 👍 21K • 💬 6K • ⏱️ 10:29 • 1d ago
 
 ---
 
-**[Emma AI Is HORRIFYING..](https://www.youtube.com/watch?v=c8m386zLmNU)**
+**[Anthropic Warns of Catastrophic AI Risk - CEO Thinks Other AI Companies Not Doomer Enough](https://www.youtube.com/watch?v=B9wS-wppTq4)**
 
-LHS THANK YOU FOR WATCHING AND SUPPORTING ME NEW VIDS DAILY PLS SUBSCRIBE! https://discord.gg/W3swpgrdkj ...
+Free In Person Tech Eduction in Baltimore MD - https://www.meetup.com/eli-the-computer-guy/ Spotify ...
 
-📺 Luvhilal
+📺 Eli the Computer Guy
 
-👁️ 44K • 👍 894 • 💬 137 • ⏱️ 18:17 • 10h ago
-
----
-
-**[We have an AI saturation problem](https://www.youtube.com/watch?v=z3Ou4qVx8zc)**
-
-my lobster is too soggy! my steak is too dry!! Use code WOLFEFB50 to get 50% OFF your first Factor box plus free breakfast for 1 ...
-
-📺 John Wolfe
-
-👁️ 80K • 👍 5K • 💬 959 • ⏱️ 26:20 • 9h ago
+👁️ 44K • 👍 767 • 💬 290 • ⏱️ 26:01 • 2d ago
 
 ---
 
-**[I Ragebaited AI Until It Broke](https://www.youtube.com/watch?v=h0zULh-8awc)**
+**[Did AI Just Read Trump and Epstein&#39;s LIPS From 1992?](https://www.youtube.com/watch?v=es0ezExKniE)**
 
-46 Minutes Of Pure AI Ragebait Subscribe! THE SUPPORT IS INSANE. Ya'll are going crazy thank you so much I'm so thankful ...
+AI and the Epstein files: Julian Dorey reacts to a viral AI lip reading of the 1992 Trump and Epstein Mar-a-Lago video, and to ...
 
-📺 Cam Whitt
+📺 JULIAN DOREY Clips
 
-👁️ 148K • 👍 2K • 💬 273 • ⏱️ 46:55 • 1d ago
+👁️ 183K • 👍 4K • 💬 492 • ⏱️ 8:44 • 2d ago
+
+---
+
+**[A.I Advice on Surviving Apocalypse is Brutal](https://www.youtube.com/watch?v=Hh-W4foYCRc)**
+
+Asking AI how to survive the end, it gets interesting GET EMERGENCY PRESCRIPTION MEDS AND ANTIBIOTICS (affiliate link) ...
+
+📺 Canadian Prepper
+
+👁️ 204K • 👍 6K • 💬 1K • ⏱️ 34:28 • 2d ago
+
+---
+
+**[OpenAI Pulled the Plug After AI Agents Built a &quot;Daughter&quot;](https://www.youtube.com/watch?v=EPGWrOXZNgI)**
+
+On Saturday morning, December 19, 2026, OpenAI employees clicked an odd link inside the company network and found a ...
+
+📺 Invisible System
+
+👁️ 351K • 👍 2K • 💬 443 • ⏱️ 25:02 • 2d ago
+
+---
+
+**[Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507](https://www.youtube.com/watch?v=Ghu6Od2nCuA)**
+
+Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.
+
+📺 Lex Fridman
+
+👁️ 1.1M • 👍 11K • 💬 861 • ⏱️ 2:33:49 • 2d ago
 
 ---
 
@@ -373,7 +365,15 @@ Apple re-installs Apple Intelligence when you update your iPhone, and it's takin
 
 📺 Call Spencer!
 
-👁️ 80K • 👍 998 • 💬 98 • ⏱️ 2:14 • 11h ago
+👁️ 90K • 👍 1K • 💬 118 • ⏱️ 2:14 • 19h ago
+
+---
+
+**[The details of the recent AI incident at OpenAI are crazy.](https://www.youtube.com/watch?v=aEbH-QLZNNs)**
+
+📺 Aaron Parnas
+
+👁️ 478K • 👍 29K • 💬 2K • ⏱️ 1:09 • 2d ago
 
 ---
 
@@ -387,7 +387,7 @@ Apple re-installs Apple Intelligence when you update your iPhone, and it's takin
 
 `image-text-to-text`
 
-⬇️ 29,753 • ❤️ 2,442 • 1d ago
+⬇️ 34,632 • ❤️ 2,484 • 2d ago
 
 ---
 
@@ -397,7 +397,7 @@ Apple re-installs Apple Intelligence when you update your iPhone, and it's takin
 
 `image-text-to-text` `29.8B`
 
-⬇️ 36,579 • ❤️ 1,551 • 4d ago
+⬇️ 45,627 • ❤️ 1,596 • 4d ago
 
 ---
 
@@ -407,7 +407,7 @@ Apple re-installs Apple Intelligence when you update your iPhone, and it's takin
 
 `image-text-to-text` `763.2B`
 
-⬇️ 152,991 • ❤️ 4,767 • 8d ago
+⬇️ 175,509 • ❤️ 4,802 • 9d ago
 
 ---
 
@@ -417,7 +417,7 @@ Apple re-installs Apple Intelligence when you update your iPhone, and it's takin
 
 `image-text-to-text` `56.8B`
 
-⬇️ 475,674 • ❤️ 11,352 • 15d ago
+⬇️ 496,288 • ❤️ 11,397 • 15d ago
 
 ---
 
@@ -427,7 +427,7 @@ Apple re-installs Apple Intelligence when you update your iPhone, and it's takin
 
 `text-generation` `31.6B`
 
-⬇️ 11,344 • ❤️ 873 • 23h ago
+⬇️ 14,012 • ❤️ 885 • 1d ago
 
 ---
 
@@ -437,7 +437,7 @@ Apple re-installs Apple Intelligence when you update your iPhone, and it's takin
 
 `image-text-to-text`
 
-⬇️ 7,771 • ❤️ 891 • 4d ago
+⬇️ 8,832 • ❤️ 899 • 4d ago
 
 ---
 
@@ -447,7 +447,7 @@ Apple re-installs Apple Intelligence when you update your iPhone, and it's takin
 
 `image-to-3d`
 
-⬇️ 68,196 • ❤️ 891 • 1d ago
+⬇️ 75,403 • ❤️ 914 • 1d ago
 
 ---
 
@@ -457,7 +457,7 @@ Apple re-installs Apple Intelligence when you update your iPhone, and it's takin
 
 `image-text-to-text` `27.9B`
 
-⬇️ 2,018,639 • ❤️ 759 • 2d ago
+⬇️ 2,408,280 • ❤️ 781 • 2d ago
 
 ---
 
@@ -467,7 +467,7 @@ Apple re-installs Apple Intelligence when you update your iPhone, and it's takin
 
 `text-generation` `26.9B`
 
-⬇️ 340,642 • ❤️ 848 • 4d ago
+⬇️ 386,094 • ❤️ 860 • 5d ago
 
 ---
 
@@ -477,7 +477,7 @@ Apple re-installs Apple Intelligence when you update your iPhone, and it's takin
 
 `image-text-to-text` `27.9B`
 
-⬇️ 2,160,199 • ❤️ 846 • 1d ago
+⬇️ 2,794,246 • ❤️ 874 • 1d ago
 
 ---
 
@@ -493,7 +493,7 @@ Apple re-installs Apple Intelligence when you update your iPhone, and it's takin
 
 A new parametric human head model called GNM integrates high-resolution 3D scans with detailed ocular and intra-oral anatomy to improve geometric fidelity and generative conditioning.
 
-▲ 12 • 💬 1 • ⭐ 8,228 • 5mo ago
+▲ 12 • 💬 1 • ⭐ 8,722 • 5mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2607.23687) • [💻 code](https://github.com/google/GNM)
 
@@ -513,6 +513,20 @@ Harness² improves agent execution harnesses through recursive task-level refine
 
 ---
 
+**[MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://huggingface.co/papers/2612.35593)**
+
+*Chang Nie, Xiaoyu Liu, Yuhao Ji et al. (6 authors)*
+
+🏢 Nanjing University
+
+Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning. Third, we pair a compact rolling context with on-demand recall of raw interaction history, bounding context length without losing memory details. Coupling these designs enables responsive desktop collaboration and reliable long-horizon computer use. We conduct experiments to validate the effectiveness of MiniSkydive. On desktop tasks, MiniSkydive matches deliberative CUAs on OSWorld-Verified with 18.4% fewer steps while surpassing the real-time CUA Freefall by 28.1%. On our controlled real-time benchmark Skydive-Arena, we reveal a clear gap between current open-source agents and closed-source Skydive, yet MiniSkydive still surpasses the real-time CUA Open-Skydive by 22.6% in normalized score. For streaming interaction on OmniInteract, it outperforms all full-duplex and omni-modal baselines (e.g., Gemini 2.5 Flash Live and MiniCPM-o 4.5) by at least 12.9% in Global IA-QTF1, delivering a more responsive and reliable user experience.
+
+▲ 80 • 💬 3 • ⭐ 851 • 2d ago
+
+[🎓 arXiv](https://arxiv.org/abs/2612.35593) • [💻 code](https://github.com/MiG-NJU/MiniSkydive) • [🔗 project](https://miniskydive.github.io/)
+
+---
+
 **[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://huggingface.co/papers/2612.02442)**
 
 *Zezi Zeng, Yuke Zhao, Muzhao Tian et al. (10 authors)*
@@ -521,7 +535,7 @@ Harness² improves agent execution harnesses through recursive task-level refine
 
 A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.
 
-▲ 118 • 💬 10 • ⭐ 14,199 • 22d ago
+▲ 118 • 💬 10 • ⭐ 14,302 • 22d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.02442) • [💻 code](https://github.com/microsoft/FreeHand) • [🔗 project](https://microsoft.github.io/FreeHand/)
 
@@ -535,7 +549,7 @@ A general-purpose agent harness that gives models a shell, memory, and a meter w
 
 A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.
 
-▲ 286 • 💬 2 • ⭐ 1,272 • 9d ago
+▲ 287 • 💬 2 • ⭐ 1,272 • 9d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.22573) • [💻 code](https://github.com/DeepCybo-PhysAI/360-JEPA) • [🔗 project](https://deepcybo-physai.github.io/360-JEPA/)
 
@@ -549,7 +563,7 @@ A simple latent-prediction objective adapts frozen pretrained visual encoders to
 
 ActionMeshV2 animates a 3D asset by separating its identity from pose and generating compact pose sequences with a video-conditioned motion diffusion model, enabling fast, stable animation for meshes and 3D Gaussians.
 
-▲ 11 • 💬 2 • ⭐ 244 • 6d ago
+▲ 11 • 💬 3 • ⭐ 282 • 6d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.29558) • [💻 code](https://github.com/facebookresearch/ActionMeshV2) • [🔗 project](https://actionmeshv2.rsabathier.com/)
 
@@ -583,6 +597,20 @@ Vidu S3 is a family of real-time 1080p video models for character interaction, v
 
 ---
 
+**[Nanolize Code with Agents](https://huggingface.co/papers/2612.10354)**
+
+*Yukang Chen, Weian Mao, Yi Ge et al. (14 authors)*
+
+🏢 NVIDIA
+
+Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a selected subset) into compact, behavior-preserving implementations that cut downstream token cost. nanolize separates rewriting from verification. An agent rewrites the repository from scratch using a behavioral specification of the original. Tests and baseline outputs on the original repository are strengthened and frozen as behavior checks before testing any new code, verifying that the rewrite preserves the selected behavior. Across nine open-source repositories, including Detectron2, a well-known, large-scale computer vision framework, nanolize reduces code size measured in tokens by 45.3% on average while passing all 715 frozen behavior checks. Across 14 additional repositories spanning seven languages (including C, C++, Rust and Go), code size falls by 58.8% on average, passing all 603 frozen checks. On separate downstream Detectron2 understanding tasks, agents use 36.5% fewer tokens with the rewrite than with the original.
+
+▲ 31 • 💬 3 • ⭐ 1,891 • 16d ago
+
+[🎓 arXiv](https://arxiv.org/abs/2612.10354) • [💻 code](https://github.com/NVlabs/nanolize) • [🔗 project](https://nvlabs.github.io/nanolize/)
+
+---
+
 **[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://huggingface.co/papers/2612.15631)**
 
 *Zekai Zhang, Yanran Zhang, Shengming Yin et al. (8 authors)*
@@ -591,33 +619,9 @@ Vidu S3 is a family of real-time 1080p video models for character interaction, v
 
 Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG
 
-▲ 97 • 💬 6 • ⭐ 3,847 • 14d ago
+▲ 97 • 💬 6 • ⭐ 3,872 • 14d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.15631) • [💻 code](https://github.com/QwenLM/Qwen-SVG) • [🔗 project](https://qwen.ai/blog?id=qwen-svg&show-html=home)
-
----
-
-**[Kronos: A Foundation Model for the Language of Financial Markets](https://huggingface.co/papers/2508.02739)**
-
-*Yu Shi, Zongliang Fu, Shuo Chen et al. (7 authors)*
-
-Kronos, a specialized pre-training framework for financial K-line data, outperforms existing models in forecasting and synthetic data generation through a unique tokenizer and autoregressive pre-training on a large dataset.
-
-▲ 67 • 💬 6 • ⭐ 50,529 • 16mo ago
-
-[🎓 arXiv](https://arxiv.org/abs/2508.02739) • [💻 code](https://github.com/shiyu-coder/Kronos)
-
----
-
-**[TradingAgents: Multi-Agents LLM Financial Trading Framework](https://huggingface.co/papers/2412.20138)**
-
-*Yijia Xiao, Edward Sun, Di Luo et al. (4 authors)*
-
-A multi-agent framework using large language models for stock trading simulates real-world trading firms, improving performance metrics like cumulative returns and Sharpe ratio.
-
-▲ 177 • 💬 6 • ⭐ 127,074 • 24mo ago
-
-[🎓 arXiv](https://arxiv.org/abs/2412.20138) • [💻 code](https://github.com/tauricresearch/tradingagents)
 
 ---
 
@@ -631,7 +635,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 36.4k • 🔱 2.8k • 4h ago
+⭐ 36.7k • 🔱 2.8k • 1h ago
 
 ---
 
@@ -641,7 +645,7 @@ Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS runni
 
 `Assembly` `assembly` `avx2` `bare-metal` `gpu` `llm`
 
-⭐ 9.4k • 🔱 1.4k • 4h ago
+⭐ 9.4k • 🔱 1.4k • 36m ago
 
 ---
 
@@ -651,7 +655,7 @@ Your own uncensored AI on your computer or phone. One command checks your device
 
 `Python` `abliterated` `cli` `gguf` `llm` `local-ai`
 
-⭐ 8.4k • 🔱 931 • 2d ago
+⭐ 8.5k • 🔱 940 • 2d ago
 
 ---
 
@@ -661,7 +665,7 @@ The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 
 
 `TypeScript` `agent-skills` `ai-agents` `ai-game-generator` `claude-code` `codex`
 
-⭐ 7.5k • 🔱 1.1k • 1m ago
+⭐ 7.5k • 🔱 1.1k • 2m ago
 
 ---
 
@@ -671,7 +675,7 @@ The reverse engineering engine built for AI agents. Decompile whole binaries in 
 
 `Rust`
 
-⭐ 5.7k • 🔱 709 • 1d ago
+⭐ 6.0k • 🔱 738 • 1d ago
 
 ---
 
@@ -681,7 +685,7 @@ Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, K
 
 `HTML` `agent-skills` `claude-code` `claude-skills` `code-animation` `codex`
 
-⭐ 5.5k • 🔱 886 • 2d ago
+⭐ 5.7k • 🔱 904 • 3d ago
 
 ---
 
@@ -691,7 +695,27 @@ There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen A
 
 `TypeScript` `ai` `app` `crdt` `docx` `editor`
 
-⭐ 4.1k • 🔱 272 • 2d ago
+⭐ 4.2k • 🔱 272 • 2d ago
+
+---
+
+**[codeWithNitish01/OpenUltron](https://github.com/codeWithNitish01/OpenUltron)**
+
+Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.
+
+`Python` `ai-agent` `ai-assistant` `android` `computer-use` `jarvis`
+
+⭐ 3.4k • 🔱 552 • 14h ago
+
+---
+
+**[Bndrwe/bob](https://github.com/Bndrwe/bob)**
+
+A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.
+
+`Python` `3d` `agents` `ai-agents` `cad` `llm-tools`
+
+⭐ 3.4k • 🔱 303 • 7h ago
 
 ---
 
@@ -702,26 +726,6 @@ Curated factory of every free AI API : 89 verified providers, 458 free models & 
 `Python` `awesome-list` `free-llm-api`
 
 ⭐ 3.4k • 🔱 403 • 12d ago
-
----
-
-**[Bndrwe/bob](https://github.com/Bndrwe/bob)**
-
-A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.
-
-`Python` `3d` `agents` `ai-agents` `cad` `llm-tools`
-
-⭐ 3.3k • 🔱 283 • 17h ago
-
----
-
-**[codeWithNitish01/OpenUltron](https://github.com/codeWithNitish01/OpenUltron)**
-
-Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.
-
-`Python` `ai-agent` `ai-assistant` `android` `computer-use` `jarvis`
-
-⭐ 3.2k • 🔱 521 • 6h ago
 
 ---
 

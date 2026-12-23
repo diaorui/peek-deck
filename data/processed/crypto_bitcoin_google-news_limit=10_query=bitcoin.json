@@ -5,24 +5,44 @@
   "search_query": "bitcoin",
   "articles": [
     {
-      "headline": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkkzRG9nZ2MyUm83ejA5OWM2VnVWejk5d0FiRzFySFhWeWcwYUMtUXN2MnpXemVzcGF2cGdHbjZ3bnZjcXNjU3FJTmhhM2pzUFh2Y2lXWmZzekpqZlJKeGtVZEFNWThXb1VRN2xRU1h2UzUzOElYcHo1bEpPSm5lZlBLeTYwNEZraDdpR1oxV0pkajRGLUpHUHptWjVsdE1KV0xQR2hVRdIBrAFBVV95cUxQY1NOZlUwRmxGbG56aUFsOTEycmp2UE5XMHVJZllmUmJVRnpSR0tYdWJXeDc3X0JvTE01WjBTblZueDZZRmNncm1ROUNFNGVzbC1wM0lMNHkwY0J2d3VqNHoxQldjNVlmM0QwRXVTZjJodS1HSElzSGIzTHE2SWRJT3FkZGpMNUE2YW1RaGVCa2tvbFR5RkNxNlVWMkpvMk1CZHUyeEpUUnhXX0pJ?oc=5",
-      "pub_date": 1797981478.0,
-      "article_url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108358532-1788457222211-gettyimages-2291772878-Bitcoin.jpeg?v=1788457238&w=1920&h=1080",
-      "description": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking."
+      "headline": "Bitcoin rises 6% to $47,580",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50T0NlcUVmVld5LU1jUXNuU21SdVhnalRUdlUtaGVuR0s4QU9EVXdiQXB6Tk5Ua1NYb1RjLWVENHNsaW9XWUo2QktYRDIxSGFtb2RQcEszRmZuNEI4cnBRdUVFdHpjN3dJbGxsamFRTXpyYW5GOHBB?oc=5",
+      "pub_date": 1797977503.0,
+      "article_url": "https://www.reuters.com/technology/bitcoin-rises-6-47580-2026-12-22/",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "Can Bitcoin Survive An AI-Dominated World? ARK\u2019s Brett Winton Says It Could Emerge Stronger",
+      "headline": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLVdianNDY042TWJTWktoYmFvcmEwdXlDLTlSZW1QVmF4ZE5Cdl95d2NRUlBuRUdfMExWM2lmUlB5Wm5aWkpya29iOHEzaFZwbGlodEY3WG1LTDNzLUNwQlE1S293b3JmcmF3QV9IVlZDV1h3U1JILUJ0aXZWSGptbFUtSkxQUHBOaTFmTm8xZUlNOVFTWDhFUzhULWdwYmRt?oc=5",
-      "pub_date": 1798012080.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-survive-ai-dominated-world-074801861.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/18b93495d1821824e2515d8b076bd11addce45066d8c4cedd71881ae32588b96/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Ff22b0568c1f253403dd92f20952d3c94",
-      "description": "A leading AI lab could attempt to dictate which problems people are qualified to think about, Ark\u2019s Winton warned."
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRi1qZ2xOQVVkekFwU1JIUU1IWUZfQ0ZudlBkS3JHRUZpZmtPeUE5aTcySEhYZW5ZVXRna285RUlBTzZTTG1MTk1HWFk0NGVNRi1hOVNHQXNWaGtGWmtVUUdYcFJXVTAzQm9NVmt5UzZaVXBrM0hIVXJyZDNZdUpMZS1SVi1OU21lM1R6Uk5sbjc1RHBhNnZrWG9iWWFUcGRNWmNockpsdFRzT2VDdl9tSVJRcnA2TjhRS2JN?oc=5",
+      "pub_date": 1798038453.0,
+      "article_url": "https://finance.yahoo.com/video/markets-outlook-bitcoin-security-threats-sps-credit-rating-cut-of-nvidia-150733105.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/82288b23741822aff88155ef65eec4c438f2db6ffdfedfb8fff513fadc5e0e75/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1798038393673_5088.jpg_6cc09b5dc9d50717984fa7c52881d2ebfcc3b6ae4a9b7881252bdfba4cc29b18.jpg",
+      "description": "Yahoo Finance Executive Editor Brian Sozzi discusses S&amp;P Global (SPGI) cutting Nvidia's  (NVDA) credit rating from AA to AA- with a negative outlook, citing management oversight, internal controls, and unresolved investigations. Tusk Ventures Founder and CEO, Bradley Tusk, joins the show to discuss Nvidia as well as market predictions for the tech space for 2027."
+    },
+    {
+      "headline": "Bitcoin Has Plunged 47% in 2026. Here Are 3 Reasons It Can Rebound in 2027.",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWE9nQjFWc3k1UnZoVjVWU24zdzVuTnN4NjJ0WnlBWU1vQlFabnNWYWVOWERDdGlRSkV0M2JhVDNZel9CcnE5LXA4cktUSXQ3ZmExY2tpTUNucHZJeUJyQkFUTjNSV1IwblNsblA5TURFMFkyR3RMMWRjNzJiSFRfVFRaMW4wWUpicGlEQzlJaFJkaWxRSkoxTmlSTzR3S1Z5YWtuc0txNGg5Y0RlV2JxUUREWlI5dw?oc=5",
+      "pub_date": 1798040222.0,
+      "article_url": "https://www.fool.com/investing/2026/12/23/bitcoin-has-plunged-47-in-2026-here-are-3-reasons-it-can-rebound-in-2027/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F03a47046923c4d5c0a8ad6dff271aaa717bf8791-1280x853.jpg&w=1200&op=resize",
+      "description": "Bitcoin's 2026 has been a crypto winter with a side of frostbite. Here is why the thaw could start next year."
+    },
+    {
+      "headline": "Live updates: Bitcoin slips back to $46,000 as inflation data points to more rate hikes",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaHIzSmpjaWJkRDNZbGtmUm5JalkyUTgzMmVkanpUbG1PbVZSbVpoVkpISjlVamJRV0dCaF9YbE94Y08zaFQyUkJBSlRuZEhuZHJwLTMxcmtLT3J4azJaZFdfOV9Yb1VYU2xiU1A0dVBGM3dEWVpHOGtCdHBoaHhJaEY2dEtJODV2Vmc0UENUckFBNUM4dldJU1Z6WmJ2THQ1VVZXM1VNb1BweDVrUHZvcUNB?oc=5",
+      "pub_date": 1798041066.0,
+      "article_url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
+      "image": null,
+      "description": null
     },
     {
       "headline": "KBW downgrades Coinbase, sees bitcoin under continued pressure from cybersecurity fear",
@@ -35,16 +55,6 @@
       "description": "Coinbase Global is likely to keep struggling as uncertainties around AI-linked cyberattacks and the risks they pose to bitcoin remain top of mind, per KBW."
     },
     {
-      "headline": "Bitcoin rises 6% to $47,580",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50T0NlcUVmVld5LU1jUXNuU21SdVhnalRUdlUtaGVuR0s4QU9EVXdiQXB6Tk5Ua1NYb1RjLWVENHNsaW9XWUo2QktYRDIxSGFtb2RQcEszRmZuNEI4cnBRdUVFdHpjN3dJbGxsamFRTXpyYW5GOHBB?oc=5",
-      "pub_date": 1797977503.0,
-      "article_url": "https://www.reuters.com/technology/bitcoin-rises-6-47580-2026-12-22/",
-      "image": null,
-      "description": null
-    },
-    {
       "headline": "\u2018Is Bitcoin Going to Make It?\u2019",
       "source": "New York Magazine",
       "source_url": "https://nymag.com",
@@ -55,56 +65,46 @@
       "description": "Facing the worst existential crisis in its history, bitcoin\u2019s warring factions are having to learn how to work together."
     },
     {
-      "headline": "South Korea's Bitmax to Sell All 551.5 BTC at a 50% Loss",
-      "source": "Bitbo",
-      "source_url": "https://bitbo.io",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LYkxpdnNTTUFuX1ZfdWRJQ05PbXZxcGE4N2NHWWJ4ck5Ub0lIbUJzTzVjbkN2N3FxY2tIREFHWnJUVThDY2JKejZhQXBnRC00UU5yUTgwUk52dw?oc=5",
-      "pub_date": 1797939900.0,
-      "article_url": "https://bitbo.io/news/bitmax-sell-all-bitcoin/",
-      "image": "https://bitbo.io/news/images/south-korea.jpg",
-      "description": "Bitmax, South Korea's largest publicly traded bitcoin holder, plans to sell its entire 551.5 BTC stack for USDT by December 31, locking in a loss of roughly 50.3%."
+      "headline": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkkzRG9nZ2MyUm83ejA5OWM2VnVWejk5d0FiRzFySFhWeWcwYUMtUXN2MnpXemVzcGF2cGdHbjZ3bnZjcXNjU3FJTmhhM2pzUFh2Y2lXWmZzekpqZlJKeGtVZEFNWThXb1VRN2xRU1h2UzUzOElYcHo1bEpPSm5lZlBLeTYwNEZraDdpR1oxV0pkajRGLUpHUHptWjVsdE1KV0xQR2hVRdIBrAFBVV95cUxQY1NOZlUwRmxGbG56aUFsOTEycmp2UE5XMHVJZllmUmJVRnpSR0tYdWJXeDc3X0JvTE01WjBTblZueDZZRmNncm1ROUNFNGVzbC1wM0lMNHkwY0J2d3VqNHoxQldjNVlmM0QwRXVTZjJodS1HSElzSGIzTHE2SWRJT3FkZGpMNUE2YW1RaGVCa2tvbFR5RkNxNlVWMkpvMk1CZHUyeEpUUnhXX0pJ?oc=5",
+      "pub_date": 1797981478.0,
+      "article_url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108358532-1788457222211-gettyimages-2291772878-Bitcoin.jpeg?v=1788457238&w=1920&h=1080",
+      "description": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking."
     },
     {
-      "headline": "Bitcoin Treasury Strategy Backfires? South Korea\u2019s Bitmax Plans $26M BTC Exit",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTXRxOGNyTFhjMzVqRFZmTVhKQWtQVHdlOFU0NmtOWHF5ZGdRSjVWUzVUaThfYWVTMFJDZE9TR01QNTdwdE4tWHBlanBDalcyY09ySnlfcDYzR3Z2UXYweDVtVE9nbXV4aHFoYUNzMENZZWx0R1JBUFowTFYzMVBXang4SzdyblJjd3dXdzBlVEljRnFGV3ViOEhOb2FzQnZuS0pTQnRENl9UZw?oc=5",
-      "pub_date": 1797937336.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-treasury-strategy-backfires-south-110216312.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/37e840a199d7114026aeec3ce2d03ff0260569a21f15cda220a0b7e621a7eb65/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fccn_928%2F20419673cc5f63a37409e2a610f8d818",
-      "description": "South Korea\u2019s largest publicly traded Bitcoin holder, Bitmax, plans to sell its entire 551.5 BTC portfolio for $25.77 million. The liquidation would result in a\u2026"
+      "headline": "Matt Crosby\u2019s Bitcoin 2027 Macro Outlook: New All-Time High On The Horizon",
+      "source": "Bitcoin Magazine",
+      "source_url": "https://bitcoinmagazine.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZHBZV291OWYxcHZHcmUxb1Jmc3RrbTJHU3hNRXB3aHNLa0FKUTdJOVlzVHNNZkVXTU1VRWdxYzFoeWhPTWk4eFpCcmh3OGxFTkFfbE1UQWRxa1ZKUEp2M2lXb2tYc2lhNGlUYWJTVm1ZTnhqVkNJU2tHTUVWNGloQjRLR3lhalhKb3ZObGZxZ2I4YlRYRXpQdlZXbW5lV19uUEJSSFRDUHV0T3M?oc=5",
+      "pub_date": 1797978634.0,
+      "article_url": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon-DMVCSLZjFzY.jpg",
+      "description": "Look Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for Bitcoin, saying six figures and a new all-time high could be on the horizon."
     },
     {
-      "headline": "Shares of Korean's biggest bitcoin treasury jump 30% after firm plans to sell every BTC",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNUtvaFp0UjhEc1lKZUZsOHlHSVR0OElNQUJzaTRRNm9waWZjZ0NjS2NEMERRTGdwMUgxdjNWWlZYMzBIb1ViQXZmeVppMTc5VTdOWm5HcUZ1ak5IdTNqd3dzSE9abk40RHliZVgwZmxwZk1QTjFCQVpnenQ5VksxWHJiZ09OVlJQcXRGRnFGSjFPbnhRYjhtOTVZR1hDNkFQSU9zZFJIVkNjZ0lpMlhwOHhtOTN6VFpGdXEtclNaMTVFTlRfLXR1X0RfV2cwcS02allPcA?oc=5",
-      "pub_date": 1797926126.0,
-      "article_url": null,
-      "image": null,
-      "description": null
+      "headline": "Bitcoin\u2019s Ghost of Christmas Past: Is the 2022 Crypto Winter Repeating Itself?",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSDdpS2JRR08yOTFVVmNyZTJIVDYxNFgyQkZKdGdZaVRKZ2duVW5RUl91bERtX1NFSnZTY25XdXY5VkYzLUhURmhQRzVCWWt4NGlBUDUzcm1ZVzBreGk5S0pWX28wOVRGSGtfTlBGTmNmek52U0VRTFhKWjZ1YjdTQ1BEYl9YandDQ3ZWZXI4YUVCVDhUVHdfMi1ZdUg3SHhSaElteFBWZ3lIaDRxZjNhVW5sQ0IybXljNF9TZkVyWHhoZ3AxSHFOc1VDTnRkWUxD?oc=5",
+      "pub_date": 1798027209.0,
+      "article_url": "https://www.tradingview.com/news/benzinga:b67136a0f094b:0-bitcoin-s-ghost-of-christmas-past-is-the-2022-crypto-winter-repeating-itself/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "This year\u2019s Christmas feels a lot like 2022, with the bear market arguably at its worst. This leaves Bitcoin CRYPTO:BTCUSD investors with an interesting dilemma: accumulate, wait or walk away.D\u00e9j\u00e0 vu at Christmas?Reeling from the FTX implosion, the cryptocurrency market was largely deserted by Chri\u2026"
     },
     {
-      "headline": "Strategy's Michael Saylor Opposes a Mandatory Post-Quantum Upgrade For Bitcoin. Here's Why He's [Right/Wrong].",
-      "source": "The Motley Fool",
-      "source_url": "https://www.fool.com",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPX2NZUk9zLTl3YUxFSGVPdEJYRkVVU1luYXZYZ2xtSkVwcHBFLUY4UGNPR3RYdFJ6WjZySy1HR2lRcnJreHl0cEFjblc0eXNYSkRlazNsQXBsRDFTVGtCRWNOT1ZsWmxwZnVMdU1kVnVwOEpNbDFndmtCa0dJZkdNOENSVmpVRTVYcG5sdC12QmlOck1wOEEtRjBJeGRfSko3dVl4VnF1UnUwSkR3cVRBN2xfVjY3dEo3MFRLOUVyWmpUcXB6TE5xdWdqLUxRaW9YZElYRkVjdzF6TEhXSHhvUk9FUQ?oc=5",
-      "pub_date": 1797993000.0,
-      "article_url": "https://www.fool.com/investing/2026/12/22/strategy-s-michael-saylor-opposes-a-mandatory-post-quantum-upgrade-for-bitcoin-here-s-why-he-s-right-wrong/",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa348554f5619b5fbd4d33b357e910ea5404fbf00-2309x1299.jpg&w=1200&op=resize",
-      "description": "Forcing a post-quantum overhaul on Bitcoin right now would spike fees and strain the network. Smarter wallet defenses are already available, cutting risk with fewer downsides."
-    },
-    {
-      "headline": "Bitcoin Outlook 2027: Will Prices Recover After the 2026 Crash?",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ0JFWFBWRW1WckZrQUljQlhsQVQ4RmJQM2E5Z2tWbjllaU9qUnZPMjA0ano5ZU9UbnJQUVRQcHVaY0JJa3NHQ3p5MlFvSnRka2g4NU5qRUVObjlUZkJ5c2plYVVRaUdzR1F6bWNhVjc3a2ZrOFZJeWh4cnlCV3FCMzZPOWs3LTNvUnE1d3k0NkRuVWZaOWNCUE1DcXdMRGwwOWRZTU9XZmV6OW9vV3FDYjZkdl8?oc=5",
-      "pub_date": 1797949605.0,
-      "article_url": "https://www.forbes.com/sites/murtuza-merchant/2026/12/22/bitcoins-worst-year-since-2022-what-holders-face-in-2027/",
+      "headline": "CleanSpark Is Decoupling From Bitcoin As It Sells Half Its Holdings",
+      "source": "Seeking Alpha",
+      "source_url": "https://seekingalpha.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVU5abHJ2WEdDajBrQm1IdGpidS1rUUhrTzdaQy13T1JJWGEzMlJXdmt2OVlyYkZ3QW1mb0ZFTURtUlJYTGVNMlZuM3A0Ym1USTFHREtSYmpLR1ZNNDRocDUyTXZjWGVGNHItLWpTbkthQlQ2eHRmbDRVeXkxRjNKZ3ZKRHlCclZFSTYtWUdiTTBZZHE2NnFVcFZiZEE2WG5wVjJOWHVpRQ?oc=5",
+      "pub_date": 1798029247.0,
+      "article_url": "https://seekingalpha.com/article/4979914-cleanspark-is-decoupling-from-btc-as-it-sells-half-its-holdings",
       "image": null,
       "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-23T08:39:24.353405+00:00"
+  "fetched_at": "2026-12-23T16:20:25.296683+00:00"
 }
