@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-23T02:00:12.313304+00:00'
+updated: '2026-12-23T08:39:40.602186+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- social
-- news
 - videos
+- news
+- social
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 22, 2026 21:39 UTC):** Top headline: "Meet Ardan, a ‘kooky-looking’ new AI-powered autonomous worker by Heirloom and Verne Robotics" (Wallpaper*).
+**Summary (as of Dec 23, 2026 08:39 UTC):** Top headline: "Europe bets on factory know-how in AI robot race against US, China" (Reuters).
 
-**Last Updated:** December 23, 2026 at 02:00 UTC  
+**Last Updated:** December 23, 2026 at 08:39 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -112,25 +112,9 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
-**[Meet Ardan, a ‘kooky-looking’ new AI-powered autonomous worker by Heirloom and Verne Robotics](https://www.wallpaper.com/tech/ardan-ai-powered-autonomous-worker-heir-loom-verne-robotics)**
+**[Europe bets on factory know-how in AI robot race against US, China](https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/)**
 
-Your friendly plastic pal who’s fun to be with? Ardan is the non-threatening android designed to brighten up the workplace as it alleviates your workload
-
-Wallpaper* • 14h ago
-
----
-
-**[Robots are already on the battlefield — and techno warfare is just around the corner](https://nypost.com/2026/12/20/tech/robots-are-already-on-battlefields-and-techno-warfare-is-just-around-the-corner/)**
-
-“Battlefields in Ukraine are saturated with drones, and ground robots are playing larger and larger roles,” said one expert.
-
-New York Post • 2d ago
-
----
-
-**[People's Brains Can Easily Adapt to Robotic Thumb, Study Finds](https://gizmodo.com/people-wore-a-robotic-extra-thumb-for-a-week-heres-what-it-did-to-their-brains-2000855348)**
-
-Gizmodo • 4h ago
+Reuters • 3h ago
 
 ---
 
@@ -142,35 +126,31 @@ Figure • 1d ago
 
 ---
 
-**[Robots build solar farms as US solar power growth faces labor shortage](https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/)**
+**[Meet Ardan, a ‘kooky-looking’ new AI-powered autonomous worker by Heirloom and Verne Robotics](https://www.wallpaper.com/tech/ardan-ai-powered-autonomous-worker-heir-loom-verne-robotics)**
 
-One robot can install 600 solar panels per day in tandem with a human coworker.
+Your friendly plastic pal who’s fun to be with? Ardan is the non-threatening android designed to brighten up the workplace as it alleviates your workload
 
-Ars Technica • 1d ago
-
----
-
-**[From robotics to rail, these were Israel's 10 biggest Seed rounds of 2026](https://www.calcalistech.com/ctechnews/article/ryfiipvbqg)**
-
-Ten companies raised between $27 million and $71 million in disclosed Seed financing during 2026, as investors backed ambitious teams working across AI, defense, enterprise software and climate technology.
-
-CTech • 16h ago
+Wallpaper* • 20h ago
 
 ---
 
-**[China Is Teaching Its Robot Workers to Make Copies of Themselves](https://www.businessinsider.com/china-teaching-robot-workers-make-copies-x-humanoid-tiangong-tianyi-2026-12)**
+**[Figure AI has 400 robots loading dishwashers and none of them are doing it well...yet](https://www.techradar.com/science/robotics/figure-ai-has-400-robots-loading-dishwashers-and-none-of-them-are-doing-it-well-yet)**
 
-X-Humanoid said its Tianyi robots were helping to insert chips, use screwdrivers, and install small batteries in their Tiangong series.
+It's not dystopia. It's learning together
 
-Business Insider • 18h ago
+TechRadar • 10h ago
 
 ---
 
-**[What’s Behind Agility Robotics’ (AGLT) Eye-Popping 57% Rally in Just 3 Days?](https://finance.yahoo.com/markets/stocks/articles/behind-agility-robotics-aglt-eye-040906251.html)**
+**[Robotics Company Figure Announces New Research Facility—and It Looks Creepy as Hell](https://gizmodo.com/robotics-company-figure-announces-new-research-facility-and-it-looks-creepy-as-hell-2000855404)**
 
-Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Delivering Huge Christmas Treats to Investors. Agility Robotics extended its winning streak to a third consecutive day on Monday, surging 19.87 percent to finish at $16.17 apiece after being added to Morgan Stanley’s Top 100 Humanoid robots list. The stock was already up 57 percent […]
+Gizmodo • 12h ago
 
-Yahoo Finance • 21h ago
+---
+
+**[China needs legal framework for robots, embodied AI, party journal says](https://www.scmp.com/tech/tech-trends/article/3379002/china-needs-legal-framework-robots-embodied-ai-party-journal-says)**
+
+South China Morning Post • 19h ago
 
 ---
 
@@ -182,9 +162,27 @@ Automotive News • 2d ago
 
 ---
 
-**[Elon Musk Predicts Al And Robotics Companies 'Will Be Bigger Than the U.S. Economy' And Says Tesla Shares](https://www.benzinga.com/news/26/12/64382466/elon-musk-predicts-al-and-robotics-companies-will-be-bigger-than-the-u-s-economy-and-says-tesla-shares-will-be-worth-a-lot)**
+**[Robots could plan complex movements in milliseconds with new CPU-powered method](https://interestingengineering.com/ai-robotics/rice-researchers-ultrafast-robot-motion-planning)**
 
-Benzinga • 9h ago
+Researchers use differential flatness and CPU parallelism to speed up robot motion planning, reducing calculations to milliseconds.
+
+Interesting Engineering • 1d ago
+
+---
+
+**[Robots build solar farms as US solar power growth faces labor shortage](https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/)**
+
+One robot can install 600 solar panels per day in tandem with a human coworker.
+
+Ars Technica • 1d ago
+
+---
+
+**[China Is Teaching Its Robot Workers to Make Copies of Themselves](https://www.businessinsider.com/china-teaching-robot-workers-make-copies-x-humanoid-tiangong-tianyi-2026-12)**
+
+X-Humanoid said its Tianyi robots were helping to insert chips, use screwdrivers, and install small batteries in their Tiangong series.
+
+Business Insider • 1d ago
 
 ---
 
@@ -192,81 +190,13 @@ Benzinga • 9h ago
 
 ## YouTube Videos: "robotics"
 
-**[The Robot Dinosaur Escaped the Box 🦖 #robot #robotics #dinosaur #toys #ruko #unboxing #shorts](https://www.youtube.com/watch?v=6FlyLnqw7iE)**
+**[400 Figure Humanoid Robots Are Learning Together](https://www.youtube.com/watch?v=QLHJBgnMLFo)**
 
-📺 Smarttoy Ruko
+Figure has unveiled The Loop, a massive robotics research facility where 400 humanoid robots continuously learn from their ...
 
-👁️ 1.1M • 👍 5K • 💬 2 • ⏱️ 0:24 • 5d ago
+📺 DPCcars
 
----
-
-**[Elon Musk&#39;s New Optimus Robot UPGRADE Is Shocking Everyone!](https://www.youtube.com/watch?v=RBpQ_GfNCBU)**
-
-Tesla's Optimus Gen 3 humanoid robot is getting the biggest upgrade in its short history, and the focus is not on the face or the ...
-
-📺 States 2050
-
-👁️ 114K • 👍 2K • 💬 67 • ⏱️ 25:44 • 3d ago
-
----
-
-**[AI Just Solved Robotics.](https://www.youtube.com/watch?v=IrGmvFWh3MU)**
-
-AI just brought Robots into the future - they're suddenly good at real work. Ejaaz breaks down a new AI model from Physical ...
-
-📺 In the Loop AI
-
-👁️ 131K • 👍 2K • 💬 269 • ⏱️ 16:52 • 4d ago
-
----
-
-**[China has built an army of robot soldiers, US military is preparing with AI | On The Brink](https://www.youtube.com/watch?v=qSDsf6AefNU)**
-
-China's military is developing humanoid robots capable of performing battlefield tasks, raising questions about how artificial ...
-
-📺 NewsNation
-
-👁️ 155K • 👍 891 • 💬 243 • ⏱️ 5:33 • 2d ago
-
----
-
-**[Step Right Up... For Our Most Realistic Robot Yet! | Wētā Workshop](https://www.youtube.com/watch?v=8u4KjvSGkoY)**
-
-Our Robotics department has been up to all sort of things this year, including developing our very own WētāBot: a robot we can ...
-
-📺 Wētā Workshop
-
-👁️ 156K • 👍 3K • 💬 291 • ⏱️ 5:06 • 1d ago
-
----
-
-**[Nobody Saw Tesla&#39;s INSANE New ROBOT Coming — Now the ENTIRE Industry Is in Shock!](https://www.youtube.com/watch?v=orpPilbF15o)**
-
-On December 3rd, everyone waited for Tesla's new Optimus V3 robot. It never came. But nine days later, a report claimed that ...
-
-📺 Tesla Insider Economics
-
-👁️ 7K • 👍 76 • 💬 7 • ⏱️ 20:47 • 1d ago
-
----
-
-**[iShowSpeed vs World&#39;s Most Athletic Robots..](https://www.youtube.com/watch?v=HvfY1vjP0EQ)**
-
-tts donations here/ https://streamlabs.com/ishowspeed FOLLOW ME http://link.me/ishowspeed MERCH - https://speed.store/ ...
-
-📺 IShowSpeed
-
-👁️ 2.0M • 👍 21K • 💬 1K • ⏱️ 8:11 • 2d ago
-
----
-
-**[Robots are getting way too athletic 🤖](https://www.youtube.com/watch?v=TNGi-jwpv7Q)**
-
-Robots are getting way too athletic #ishowspeed #jumping #robot #edit #shorts.
-
-📺 lutoredits
-
-👁️ 76K • 👍 1K • 💬 4 • ⏱️ 0:36 • 3d ago
+👁️ 2K • 👍 18 • 💬 2 • ⏱️ 3:03 • 12h ago
 
 ---
 
@@ -276,17 +206,83 @@ Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Ber
 
 📺 Dwarkesh Patel
 
-👁️ 137K • 👍 2K • 💬 275 • ⏱️ 1:10:46 • 8h ago
+👁️ 198K • 👍 2K • 💬 337 • ⏱️ 1:10:46 • 14h ago
 
 ---
 
-**[iShowSpeed vs ROBOT! 😭💀 One Kick Changed EVERYTHING! 🤖🔥 #Shorts](https://www.youtube.com/watch?v=i3AjyCxL9ck)**
+**[The Robot Dinosaur Escaped the Box 🦖 #robot #robotics #dinosaur #toys #ruko #unboxing #shorts](https://www.youtube.com/watch?v=6FlyLnqw7iE)**
 
-Things got CRAZY when iShowSpeed came face-to-face with a humanoid robot in China! Speed wanted to test how strong ...
+📺 Smarttoy Ruko
 
-📺 Rizzz Cuts
+👁️ 1.1M • 👍 5K • 💬 2 • ⏱️ 0:24 • 5d ago
 
-👁️ 89K • 💬 7 • ⏱️ 0:44 • 5d ago
+---
+
+**[Robots are being taught to create copies of themselves—the future is here.](https://www.youtube.com/watch?v=8zNuqUmgH9M)**
+
+📺 Aaron Parnas
+
+👁️ 106K • 👍 7K • 💬 763 • ⏱️ 0:53 • 18h ago
+
+---
+
+**[My Air Hockey Robot Beats Pros!](https://www.youtube.com/watch?v=AIaGzigoxgw)**
+
+I spent the last 8 months building an air hockey robot. It got kinda good. 0:00 Intro 0:36 Prototyping 03:18 Building the Robot 5:22 ...
+
+📺 Xander Naumenko
+
+👁️ 38K • 👍 1K • 💬 104 • ⏱️ 17:05 • 9h ago
+
+---
+
+**[Elon Musk&#39;s New Optimus Robot UPGRADE Is Shocking Everyone!](https://www.youtube.com/watch?v=RBpQ_GfNCBU)**
+
+Tesla's Optimus Gen 3 humanoid robot is getting the biggest upgrade in its short history, and the focus is not on the face or the ...
+
+📺 States 2050
+
+👁️ 119K • 👍 2K • 💬 69 • ⏱️ 25:44 • 3d ago
+
+---
+
+**[AI Just Solved Robotics.](https://www.youtube.com/watch?v=IrGmvFWh3MU)**
+
+AI just brought Robots into the future - they're suddenly good at real work. Ejaaz breaks down a new AI model from Physical ...
+
+📺 In the Loop AI
+
+👁️ 132K • 👍 2K • 💬 272 • ⏱️ 16:52 • 4d ago
+
+---
+
+**[iShowSpeed vs World&#39;s Most Athletic Robots..](https://www.youtube.com/watch?v=HvfY1vjP0EQ)**
+
+tts donations here/ https://streamlabs.com/ishowspeed FOLLOW ME http://link.me/ishowspeed MERCH - https://speed.store/ ...
+
+📺 IShowSpeed
+
+👁️ 2.1M • 👍 22K • 💬 1K • ⏱️ 8:11 • 2d ago
+
+---
+
+**[This Robot Pet Is Too Real 🤯 #shorts](https://www.youtube.com/watch?v=hwUDT9dPKZg)**
+
+Funny Cat Moments, Cute Kittens, Hilarious Cat Fails, Crazy Cat Antics, Adorable Reactions & Unbelievable Cat Behaviors!
+
+📺 Riyad Surur
+
+👁️ 2.9M • 👍 110K • 💬 1K • ⏱️ 0:20 • 6d ago
+
+---
+
+**[China’s $25K humanoid robot has legs. What does walking cost? 🤖](https://www.youtube.com/watch?v=7hRRZtuyE4M)**
+
+Inside the Machine #14 Watch the blink and the sideways glance. UBTECH's full-body UWORLD U1 Pro has legs, but it can't ...
+
+📺 Tropic AI
+
+👁️ 16K • 👍 158 • 💬 7 • ⏱️ 0:16 • 4d ago
 
 ---
 

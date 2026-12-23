@@ -3,24 +3,24 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-23T02:00:12.307157+00:00'
+updated: '2026-12-23T08:39:40.597001+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
+- videos
+- cryptocurrency
 - news
 - social
-- cryptocurrency
-- videos
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 23, 2026 01:58 UTC):** Bitcoin price is $47,726.58. Price change: +3.9% (24h), +5.4% (7d), -21.0% (30d), -43.8% (90d), -46.2% (1y). Market cap is $948.14B (rank #1). All-time high is $126,080.00 (-62.6% from current price). Crypto Fear & Greed Index is 10 (Extreme Fear). Top headline: "Shares of Korean's biggest bitcoin treasury jump 30% after firm plans to sell every BTC" (CoinDesk).
+**Summary (as of Dec 23, 2026 08:39 UTC):** Bitcoin price is $47,370.94. Price change: +4.1% (24h), +5.4% (7d), -21.1% (30d), -43.8% (90d), -46.2% (1y). Market cap is $951.00B (rank #1). All-time high is $126,080.00 (-62.5% from current price). Crypto Fear & Greed Index is 10 (Extreme Fear). Top headline: "Bitcoin rallies after Anthropic research appears to temper quantum jitters" (CNBC).
 
-**Last Updated:** December 23, 2026 at 02:00 UTC  
+**Last Updated:** December 23, 2026 at 08:39 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,15 +40,15 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $47,726.58
+### $47,370.94
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** +3.9%  
+**24h:** +4.1%  
 **7d:** +5.4%  
-**30d:** -21.0%  
+**30d:** -21.1%  
 **90d:** -43.8%  
 **1y:** -46.2%  
 
@@ -56,17 +56,17 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $948.14B
+**Market Cap:** $951.00B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--62.6%
+-62.5%
 
 **All-Time Low:** $67.81
-+69385.3%
++69588.8%
 
 ---
 
@@ -157,39 +157,33 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
-**[Shares of Korean's biggest bitcoin treasury jump 30% after firm plans to sell every BTC](https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc)**
+**[Bitcoin rallies after Anthropic research appears to temper quantum jitters](https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html)**
 
-CoinDesk • 18h ago
+Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.
 
----
-
-**[Bitcoin’s Wall Street Honeymoon Ends With $7 Billion ETF Exodus](https://www.bloomberg.com/news/articles/2026-12-21/bitcoin-s-wall-street-honeymoon-ends-with-7-billion-etf-exodus)**
-
-Bloomberg.com • 1d ago
+CNBC • 9h ago
 
 ---
 
-**[Could a $9.9 billion bitcoin options expiry on Christmas fuel volatility?](https://finance.yahoo.com/video/could-9-9-billion-bitcoin-210000115.html)**
+**[Can Bitcoin Survive An AI-Dominated World? ARK’s Brett Winton Says It Could Emerge Stronger](https://finance.yahoo.com/markets/crypto/articles/bitcoin-survive-ai-dominated-world-074801861.html)**
 
-Scott Melker discusses how a roughly $9.9 billion bitcoin (BTC-USD) options expiry on Christmas Day, when markets are generally closed, could mean a volatile, thin-liquidity holiday week.
+A leading AI lab could attempt to dictate which problems people are qualified to think about, Ark’s Winton warned.
 
-"The Daily Wolf with Scott Melker" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.
-
-Yahoo Finance • 5h ago
+Yahoo Finance • 51m ago
 
 ---
 
-**[Bitcoin's rough ride this year](https://www.cnbc.com/video/2026/12/22/bitcoins-rough-ride-this-year.html)**
+**[KBW downgrades Coinbase, sees bitcoin under continued pressure from cybersecurity fear](https://www.cnbc.com/2026/12/22/kbw-downgrades-coinbase.html)**
 
-CNBC's Tanaya Macheel joins 'Closing Bell' to discuss Bitcoin's rough year and what may lie ahead.
+Coinbase Global is likely to keep struggling as uncertainties around AI-linked cyberattacks and the risks they pose to bitcoin remain top of mind, per KBW.
 
-CNBC • 4h ago
+CNBC • 18h ago
 
 ---
 
 **[Bitcoin rises 6% to $47,580](https://www.reuters.com/technology/bitcoin-rises-6-47580-2026-12-22/)**
 
-Reuters • 4h ago
+Reuters • 10h ago
 
 ---
 
@@ -197,13 +191,7 @@ Reuters • 4h ago
 
 Facing the worst existential crisis in its history, bitcoin’s warring factions are having to learn how to work together.
 
-New York Magazine • 15h ago
-
----
-
-**[Anthropic Posts Quantum Notes on Bitcoin and Zcash](https://thedefiant.io/news/security/anthropic-posts-quantum-notes-on-bitcoin-and-zcash)**
-
-The Defiant • 1d ago
+New York Magazine • 21h ago
 
 ---
 
@@ -211,35 +199,41 @@ The Defiant • 1d ago
 
 Bitmax, South Korea's largest publicly traded bitcoin holder, plans to sell its entire 551.5 BTC stack for USDT by December 31, locking in a loss of roughly 50.3%.
 
-Bitbo • 14h ago
+Bitbo • 20h ago
 
 ---
 
-**[Bitcoin Bears See More Pain Even After a 65% Plunge From Peak](https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-bears-see-more-pain-even-after-a-65-plunge-from-peak)**
+**[Bitcoin Treasury Strategy Backfires? South Korea’s Bitmax Plans $26M BTC Exit](https://finance.yahoo.com/markets/crypto/articles/bitcoin-treasury-strategy-backfires-south-110216312.html)**
 
-Bloomberg.com • 10h ago
+South Korea’s largest publicly traded Bitcoin holder, Bitmax, plans to sell its entire 551.5 BTC portfolio for $25.77 million. The liquidation would result in a…
+
+Yahoo Finance • 21h ago
 
 ---
 
-**['Leverage Has Not Left the Market' as Bitcoin Holds Near $45K](https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k)**
+**[Shares of Korean's biggest bitcoin treasury jump 30% after firm plans to sell every BTC](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNUtvaFp0UjhEc1lKZUZsOHlHSVR0OElNQUJzaTRRNm9waWZjZ0NjS2NEMERRTGdwMUgxdjNWWlZYMzBIb1ViQXZmeVppMTc5VTdOWm5HcUZ1ak5IdTNqd3dzSE9abk40RHliZVgwZmxwZk1QTjFCQVpnenQ5VksxWHJiZ09OVlJQcXRGRnFGSjFPbnhRYjhtOTVZR1hDNkFQSU9zZFJIVkNjZ0lpMlhwOHhtOTN6VFpGdXEtclNaMTVFTlRfLXR1X0RfV2cwcS02allPcA?oc=5)**
 
-Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.
+CoinDesk • 1d ago
 
-Decrypt • 10h ago
+---
+
+**[Strategy's Michael Saylor Opposes a Mandatory Post-Quantum Upgrade For Bitcoin. Here's Why He's [Right/Wrong].](https://www.fool.com/investing/2026/12/22/strategy-s-michael-saylor-opposes-a-mandatory-post-quantum-upgrade-for-bitcoin-here-s-why-he-s-right-wrong/)**
+
+Forcing a post-quantum overhaul on Bitcoin right now would spike fees and strain the network. Smarter wallet defenses are already available, cutting risk with fewer downsides.
+
+The Motley Fool • 6h ago
+
+---
+
+**[Bitcoin Outlook 2027: Will Prices Recover After the 2026 Crash?](https://www.forbes.com/sites/murtuza-merchant/2026/12/22/bitcoins-worst-year-since-2022-what-holders-face-in-2027/)**
+
+Forbes • 18h ago
 
 ---
 
 ---
 
 ## HackerNews: "bitcoin"
-
-**[Show HN: Goldfish – A –$20 open-source Bitcoin signer from off-the-shelf parts](https://news.ycombinator.com/item?id=50916159)**
-
-A ~$20 bitcoin signer, built from off-the-shelf parts. It reads your backup with its camera, signs through QR codes, and forgets everything when you unplug it.
-
-⬆️ 7 • 💬 1 • 6d ago • [Goldfish](https://goldfish.getalby.com/)
-
----
 
 **[Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Plan Dubbed 'Waystone'](https://news.ycombinator.com/item?id=50953025)**
 
@@ -253,7 +247,7 @@ Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cr
 
 Open-source research lab for XOR secret sharing, verifiable Bitcoin key backups and BIP-39 entropy splitting. Self-contained, offline-first and reproducible. - hatgit/HatXOR
 
-⬆️ 2 • 💬 0 • 1d ago • [GitHub](https://github.com/hatgit/hatxor)
+⬆️ 2 • 💬 0 • 2d ago • [GitHub](https://github.com/hatgit/hatxor)
 
 ---
 
@@ -261,7 +255,7 @@ Open-source research lab for XOR secret sharing, verifiable Bitcoin key backups 
 
 Executable AnTT formal models of Bitcoin BIP-363 SHRINCS multi-key state binding and macOS Apple Silicon build script - quantumkets385/btc-pq-antt
 
-⬆️ 2 • 💬 0 • 3d ago • [GitHub](https://github.com/quantumkets385/btc-pq-antt)
+⬆️ 2 • 💬 0 • 4d ago • [GitHub](https://github.com/quantumkets385/btc-pq-antt)
 
 ---
 
@@ -273,7 +267,7 @@ Executable AnTT formal models of Bitcoin BIP-363 SHRINCS multi-key state binding
 
 **[South Korea's largest Bitcoin treasury firm quits BTC as new owner steps in](https://news.ycombinator.com/item?id=51016496)**
 
-⬆️ 1 • 💬 0 • 1h ago • [msn.com](https://www.msn.com/en-us/money/economy/south-korea-s-largest-bitcoin-treasury-firm-quits-btc-as-new-owner-steps-in/ar-AA2k8nKq)
+⬆️ 1 • 💬 0 • 8h ago • [msn.com](https://www.msn.com/en-us/money/economy/south-korea-s-largest-bitcoin-treasury-firm-quits-btc-as-new-owner-steps-in/ar-AA2k8nKq)
 
 ---
 
@@ -285,7 +279,7 @@ Executable AnTT formal models of Bitcoin BIP-363 SHRINCS multi-key state binding
 
 **[Show HN: 16 years of Hacker News predictions (2010–2027) on a 3D timeline](https://news.ycombinator.com/item?id=51007466)**
 
-⬆️ 4 • 💬 1 • 11h ago • [momentlanes.app](https://momentlanes.app/?example=hn-predictions-history)
+⬆️ 4 • 💬 1 • 17h ago • [momentlanes.app](https://momentlanes.app/?example=hn-predictions-history)
 
 ---
 
@@ -305,17 +299,23 @@ Behind the scenes of myNoise. Personal notes from the Stéphane, the creator of 
 
 ---
 
+**[Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)**
+
+⬆️ 1890 • 💬 561 • 3d ago
+
+---
+
 ---
 
 ## YouTube Videos: "bitcoin"
 
-**[Generational Short Squeeze🚀Is The Bitcoin Bottom In?](https://www.youtube.com/watch?v=QSZi_RtW7SU)**
+**[THIS IS THE MOST IMPORTANT BITCOIN VIDEO GOING INTO 2027](https://www.youtube.com/watch?v=jj1ED4q4j80)**
 
-Crypto sentiment is stuck in extreme fear, and Bitcoin is trading back near its January 2024 levels. We look at the short squeeze ...
+GET IN ON THE HOLIDAY TRADING EVENTS!
 
-📺 Paul Barron Network
+📺 My Financial Friend
 
-👁️ 42K • 👍 914 • 💬 72 • ⏱️ 18:17 • 7h ago
+👁️ 13K • 👍 356 • 💬 33 • ⏱️ 10:59 • 14h ago
 
 ---
 
@@ -325,47 +325,7 @@ Samson Mow explains why he believes Bitcoin could eventually reach $1 million, $
 
 📺 Simply Bitcoin
 
-👁️ 17K • 👍 483 • 💬 89 • ⏱️ 7:00 • 9h ago
-
----
-
-**[Bitcoin is about to have a very strange Christmas](https://www.youtube.com/watch?v=z-nrweCTOn0)**
-
-A $9.9 billion Bitcoin options expiry lands on December 25, when markets are mostly closed and liquidity is at its thinnest of the ...
-
-📺 Yahoo Finance
-
-👁️ 17K • 👍 413 • 💬 51 • ⏱️ 14:51 • 7h ago
-
----
-
-**[THIS IS THE MOST IMPORTANT BITCOIN VIDEO GOING INTO 2027](https://www.youtube.com/watch?v=jj1ED4q4j80)**
-
-GET IN ON THE HOLIDAY TRADING EVENTS!
-
-📺 My Financial Friend
-
-👁️ 10K • 👍 321 • 💬 27 • ⏱️ 10:59 • 7h ago
-
----
-
-**[NEW DATA: We’ve NEVER Seen This Happen To BlackRock and Bitcoin Before… | EP 1660](https://www.youtube.com/watch?v=B2C0kzmaU9c)**
-
-Bitcoin price seems to be settling in at the bottom as open interest builds and DXY looks to be topping, while something we've ...
-
-📺 Simply Bitcoin
-
-👁️ 11K • 👍 249 • 💬 29 • ⏱️ 1:12:58 • 6h ago
-
----
-
-**[Most Violent Bitcoin Bear Market? Is $43,000 the Bottom?](https://www.youtube.com/watch?v=N10gmGo0kaA)**
-
-Disclaimer: none of this is financial advice. Follow me on X for updates: http://www.X.com/AdamBLiv Bitcoin has accumulated 64% ...
-
-📺 Adam Livingston
-
-👁️ 7K • 👍 342 • 💬 69 • ⏱️ 10:37 • 7h ago
+👁️ 21K • 👍 547 • 💬 121 • ⏱️ 7:00 • 16h ago
 
 ---
 
@@ -375,37 +335,77 @@ Trade on Phemex Phemex Exchange ✔️ https://phemex.com/a/k/TylerS Trade on Bi
 
 📺 Tyler S
 
-👁️ 4K • 👍 315 • 💬 93 • ⏱️ 8:07 • 2h ago
+👁️ 12K • 👍 452 • 💬 102 • ⏱️ 8:07 • 9h ago
 
 ---
 
-**[XRP, Bitcoin &amp; Ethereum LIVE – Are We on the Brink of an Explosion? | Martyn Lucas Investor](https://www.youtube.com/watch?v=2OPQO-lMpRk)**
+**[Generational Short Squeeze🚀Is The Bitcoin Bottom In?](https://www.youtube.com/watch?v=QSZi_RtW7SU)**
 
-Crypto News LIVE – Could XRP, Bitcoin and Ethereum Lead the Next Rally? FACEBOOK FACERS ...
+Crypto sentiment is stuck in extreme fear, and Bitcoin is trading back near its January 2024 levels. We look at the short squeeze ...
 
-📺 Martyn Lucas INVESTOR
+📺 Paul Barron Network
 
-👁️ 3K • 👍 141 • 💬 2 • ⏱️ 10:32 • 3h ago
+👁️ 54K • 👍 1K • 💬 80 • ⏱️ 18:17 • 14h ago
 
 ---
 
-**[NEW DATA CONFIRMS The Bitcoin CRASH Can’t STOP The Supply SHOCK?! | EP 1659](https://www.youtube.com/watch?v=7Bw19DEjmUw)**
+**[Bitcoin is about to have a very strange Christmas](https://www.youtube.com/watch?v=z-nrweCTOn0)**
 
-Bitcoin price looks a bit choppy but bilionaires are back to buying, cyberattack warnings increase, and leverage starts piling up for ...
+A $9.9 billion Bitcoin options expiry lands on December 25, when markets are mostly closed and liquidity is at its thinnest of the ...
+
+📺 Yahoo Finance
+
+👁️ 24K • 👍 512 • 💬 52 • ⏱️ 14:51 • 14h ago
+
+---
+
+**[NEW DATA: We’ve NEVER Seen This Happen To BlackRock and Bitcoin Before… | EP 1660](https://www.youtube.com/watch?v=B2C0kzmaU9c)**
+
+Bitcoin price seems to be settling in at the bottom as open interest builds and DXY looks to be topping, while something we've ...
 
 📺 Simply Bitcoin
 
-👁️ 18K • 👍 396 • 💬 57 • ⏱️ 56:56 • 1d ago
+👁️ 13K • 👍 271 • 💬 30 • ⏱️ 1:12:58 • 13h ago
 
 ---
 
-**[Bitcoin: The Capitulation Process](https://www.youtube.com/watch?v=2PoKzD_fWJQ)**
+**[Bitcoin is about to do something it has never done](https://www.youtube.com/watch?v=TaFt2wWcTpA)**
 
-Into The Cryptoverse Premium HOLIDAY SALE (USE CODE HOLIDAY)— Quantitative market analysis, proprietary risk metrics, ...
+Bitcoin is on track for the first back-to-back annual loss in its history. 2025 closed down about 6%, and 2026 is running close to ...
+
+📺 Yahoo Finance
+
+👁️ 41K • 👍 578 • 💬 107 • ⏱️ 14:52 • 1d ago
+
+---
+
+**[Bitcoin: An Expression of Excess Liquidity](https://www.youtube.com/watch?v=XxW1KzUENe4)**
+
+Into The Cryptoverse Premium HOLIDAY SALE https://intothecryptoverse.com/?mcoupon=HOLIDAY Research, Direct Access ...
 
 📺 Benjamin Cowen
 
-👁️ 186K • 👍 7K • 💬 174 • ⏱️ 14:54 • 1d ago
+👁️ 98K • 👍 4K • 💬 167 • ⏱️ 12:18 • 10h ago
+
+---
+
+**[Bitcoin: This Unknown 4 Year Cycle Is Repeating](https://www.youtube.com/watch?v=V70Wi5bK9VE)**
+
+Learn The Investor Accelerator (TIA) Method to grow real long-term wealth → https://tiainvestor.com/tia-quiz/ TIA PRO ...
+
+📺 Jason Pizzino
+
+👁️ 11K • 👍 408 • 💬 36 • ⏱️ 33:21 • 6h ago
+
+---
+
+**[The Best Bitcoin Replay Protection Method (XBT, BTC)](https://www.youtube.com/watch?v=3ihJcwMP3zg)**
+
+Join Bitcoin University Premium: https://www.bitcoinuniversity.com/join In this video, I discuss my favorite replay protection (coin ...
+
+📺 Bitcoin University
+
+👁️ 5K • 👍 251 • 💬 124 • ⏱️ 23:48 • 15h ago
 
 ---
 
