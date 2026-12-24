@@ -3,24 +3,24 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-23T21:27:35.755614+00:00'
+updated: '2026-12-24T01:44:30.588553+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
+- social
 - videos
 - news
 - cryptocurrency
-- social
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 23, 2026 21:27 UTC):** Bitcoin price is $46,972.85. Price change: -3.8% (24h), +4.6% (7d), -21.6% (30d), -44.2% (90d), -46.6% (1y). Market cap is $942.63B (rank #1). All-time high is $126,080.00 (-62.8% from current price). Crypto Fear & Greed Index is 10 (Extreme Fear). Top headline: "Bitcoin Rallies After Anthropic Research on Quantum Threat" (Yahoo Finance).
+**Summary (as of Dec 24, 2026 01:44 UTC):** Bitcoin price is $47,179.72. Price change: -0.7% (24h), +3.0% (7d), -22.0% (30d), -44.2% (90d), -46.1% (1y). Market cap is $947.42B (rank #1). All-time high is $126,080.00 (-62.7% from current price). Crypto Fear & Greed Index is 13 (Extreme Fear). Top headline: "Bitcoin rallies after Anthropic research appears to temper quantum jitters" (CNBC).
 
-**Last Updated:** December 23, 2026 at 21:27 UTC  
+**Last Updated:** December 24, 2026 at 01:44 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,39 +40,39 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $46,972.85
+### $47,179.72
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** -3.8%  
-**7d:** +4.6%  
-**30d:** -21.6%  
+**24h:** -0.7%  
+**7d:** +3.0%  
+**30d:** -22.0%  
 **90d:** -44.2%  
-**1y:** -46.6%  
+**1y:** -46.1%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $942.63B
+**Market Cap:** $947.42B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--62.8%
+-62.7%
 
 **All-Time Low:** $67.81
-+68975.4%
++69326.3%
 
 ---
 
 ## Fear & Greed Index
 
-### 10
+### 13
 **EXTREME FEAR**
 
 ---
@@ -157,25 +157,33 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
-**[Bitcoin Rallies After Anthropic Research on Quantum Threat](https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-anthropic-research-quantum-055708069.html)**
+**[Bitcoin rallies after Anthropic research appears to temper quantum jitters](https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html)**
 
-Bitcoin rallied after Anthropic published research on GitHub, a popular collaboration platform for software developers, examining how digital wallets could withstand the threat of quantum computing.
+Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.
 
-Yahoo Finance • 12h ago
-
----
-
-**[Strategy Buys More Bitcoin as Saylor Downplays Quantum Threat](https://finance.yahoo.com/markets/crypto/articles/strategy-buys-more-bitcoin-saylor-132846780.html)**
-
-Strategy Inc. disclosed another Bitcoin purchase a day after Executive Chairman Michael Saylor argued that forcing holders of the cryptocurrency to adopt new security measures against the threat of quantum computing would do more harm than good.
-
-Yahoo Finance • 11h ago
+CNBC • 1d ago
 
 ---
 
-**[Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes](https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data)**
+**[Bitcoin rises 6% to $47,580](https://www.reuters.com/technology/bitcoin-rises-6-47580-2026-12-22/)**
 
-CoinDesk • 59m ago
+Reuters • 1d ago
+
+---
+
+**[Battered Bitcoin braces for $9 billion Christmas options expiry](https://www.latimes.com/business/story/2026-12-23/battered-bitcoin-braces-for-9-billion-christmas-options-expiry)**
+
+Bitcoin traders are bracing for one last bout of turbulence in a bruising year, with about $9 billion of options set to expire on Christmas Day as liquidity thins.
+
+Los Angeles Times • 1h ago
+
+---
+
+**[Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia](https://finance.yahoo.com/video/markets-outlook-bitcoin-security-threats-sps-credit-rating-cut-of-nvidia-150733105.html)**
+
+Yahoo Finance Executive Editor Brian Sozzi discusses S&amp;P Global (SPGI) cutting Nvidia's  (NVDA) credit rating from AA to AA- with a negative outlook, citing management oversight, internal controls, and unresolved investigations. Tusk Ventures Founder and CEO, Bradley Tusk, joins the show to discuss Nvidia as well as market predictions for the tech space for 2027.
+
+Yahoo Finance • 10h ago
 
 ---
 
@@ -187,11 +195,17 @@ New York Magazine • 1d ago
 
 ---
 
-**[Current price of Bitcoin for Dec. 23, 2026](https://fortune.com/article/price-of-bitcoin-12-23-2026/)**
+**[Bitcoin Is Making the Wrong Kind of History. Is It Time to Buy?](https://www.barrons.com/articles/bitcoin-ai-crypto-cybersecurity-tech-60fe7d79)**
 
-Bitcoin runs on a P2P network instead of being controlled by the government, a bank, etc. It lets you send value directly to someone else without a middleman.
+Barron's • 6h ago
 
-Fortune • 9h ago
+---
+
+**[Why Strategy's Lower Bitcoin Floor Isn't Good News for Stockholders](https://www.fool.com/investing/2026/12/23/why-strategy-s-lower-bitcoin-floor-isn-t-good-news-for-stockholders/)**
+
+A lower Bitcoin floor looks like good news for Strategy. But who's really paying for it?
+
+The Motley Fool • 14h ago
 
 ---
 
@@ -201,29 +215,19 @@ Bloomberg.com • 1d ago
 
 ---
 
-**[Bitcoin rises 6% to $47,580](https://www.reuters.com/technology/bitcoin-rises-6-47580-2026-12-22/)**
+**[Current price of Bitcoin for Dec. 23, 2026](https://fortune.com/article/price-of-bitcoin-12-23-2026/)**
 
-Reuters • 23h ago
+Bitcoin runs on a P2P network instead of being controlled by the government, a bank, etc. It lets you send value directly to someone else without a middleman.
 
----
-
-**[Bitcoin Is Making the Wrong Kind of History. Is It Time to Buy?](https://www.barrons.com/articles/bitcoin-ai-crypto-cybersecurity-tech-60fe7d79)**
-
-Barron's • 2h ago
+Fortune • 13h ago
 
 ---
 
-**[Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High On The Horizon](https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon)**
+**[Morgan Stanley Says Quantum Risk Doesn’t Break Bitcoin](https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin)**
 
-Look Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for Bitcoin, saying six figures and a new all-time high could be on the horizon.
+Morgan Stanley global digital asset strategist Felix Stratmann said Bitcoin lags Ethereum and Solana on quantum preparations, while arguing that the security risk does not invalidate the digital asset thesis.
 
-Bitcoin Magazine • 22h ago
-
----
-
-**[Bitcoin down 60% from its record high, faces a historic back-to-back annual loss](https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-latest-round-inflation-data-pce-price-index/card/bitcoin-down-60-from-its-record-high-faces-a-historic-back-to-back-annual-loss-EG3uus0avJ6dAeKHiKA2?mod=mw_robin)**
-
-MarketWatch • 3h ago
+Bitcoin Magazine • 8h ago
 
 ---
 
@@ -263,7 +267,7 @@ Executable AnTT formal models of Bitcoin BIP-363 SHRINCS multi-key state binding
 
 **[South Korea's largest Bitcoin treasury firm quits BTC as new owner steps in](https://news.ycombinator.com/item?id=51016496)**
 
-⬆️ 1 • 💬 0 • 20h ago • [msn.com](https://www.msn.com/en-us/money/economy/south-korea-s-largest-bitcoin-treasury-firm-quits-btc-as-new-owner-steps-in/ar-AA2k8nKq)
+⬆️ 1 • 💬 0 • 1d ago • [msn.com](https://www.msn.com/en-us/money/economy/south-korea-s-largest-bitcoin-treasury-firm-quits-btc-as-new-owner-steps-in/ar-AA2k8nKq)
 
 ---
 
@@ -293,13 +297,13 @@ Behind the scenes of myNoise. Personal notes from the Stéphane, the creator of 
 
 Behind the scenes of myNoise. Personal notes from the Stéphane, the creator of myNoise.
 
-⬆️ 2 • 💬 0 • 11h ago • [myNoise](https://mynoise.net/blog.php)
+⬆️ 2 • 💬 0 • 15h ago • [myNoise](https://mynoise.net/blog.php)
 
 ---
 
 **[Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)**
 
-⬆️ 1890 • 💬 562 • 4d ago
+⬆️ 1891 • 💬 562 • 4d ago
 
 ---
 
@@ -313,7 +317,7 @@ Anthropic published 222 cryptography research notes written by Claude on Decembe
 
 📺 Yahoo Finance
 
-👁️ 12K • 👍 425 • 💬 78 • ⏱️ 14:51 • 3h ago
+👁️ 31K • 👍 644 • 💬 99 • ⏱️ 14:51 • 7h ago
 
 ---
 
@@ -323,67 +327,27 @@ Bitcoin is pressing a short-term wedge breakout, and Gareth Soloway opens his li
 
 📺 Gareth Soloway
 
-👁️ 25K • 👍 1K • 💬 83 • ⏱️ 14:43 • 3h ago
+👁️ 60K • 👍 2K • 💬 90 • ⏱️ 14:43 • 7h ago
 
 ---
 
-**[Bitcoin Surges 10% Amid Extreme Fear…Is the Bottom Finally IN?!](https://www.youtube.com/watch?v=VO8FO9rmMr0)**
+**[Anthropic Just Saved Bitcoin?🔥Anchorage Digital INTERVIEW](https://www.youtube.com/watch?v=jXr-nIBr5yk)**
 
-AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/ Clashpad.Fun - *Launch a Token. Reward the ...
-
-📺 CryptosRUs
-
-👁️ 15K • 👍 548 • 💬 34 • ⏱️ 42:04 • 6h ago
-
----
-
-**[THIS IS THE MOST IMPORTANT BITCOIN VIDEO GOING INTO 2027](https://www.youtube.com/watch?v=jj1ED4q4j80)**
-
-GET IN ON THE HOLIDAY TRADING EVENTS!
-
-📺 My Financial Friend
-
-👁️ 15K • 👍 387 • 💬 77 • ⏱️ 10:59 • 1d ago
-
----
-
-**[Samson Mow Explains Why $10M Bitcoin is Coming Faster Than You Think](https://www.youtube.com/watch?v=fAMBn4x4Mww)**
-
-Samson Mow explains why he believes Bitcoin could eventually reach $1 million, $10 million, or even $100 million per coin as fiat ...
-
-📺 Simply Bitcoin
-
-👁️ 26K • 👍 635 • 💬 137 • ⏱️ 7:00 • 1d ago
-
----
-
-**[Bitcoin Has Now Hit 4 of the 5 Stages of a Bottom](https://www.youtube.com/watch?v=tGJfs_PoTjQ)**
-
-Join Learning Crypto: ...
-
-📺 Crypto Tips
-
-👁️ 16K • 👍 738 • 💬 83 • ⏱️ 14:35 • 4h ago
-
----
-
-**[Generational Short Squeeze🚀Is The Bitcoin Bottom In?](https://www.youtube.com/watch?v=QSZi_RtW7SU)**
-
-Crypto sentiment is stuck in extreme fear, and Bitcoin is trading back near its January 2024 levels. We look at the short squeeze ...
+Anthropic's new cryptography notes on Bitcoin and Zcash sent crypto higher, but Vitalik Buterin is urging caution. Anchorage ...
 
 📺 Paul Barron Network
 
-👁️ 63K • 👍 1K • 💬 92 • ⏱️ 18:17 • 1d ago
+👁️ 14K • 👍 469 • 💬 24 • ⏱️ 27:25 • 5h ago
 
 ---
 
-**[Should you trust this bitcoin bounce...?](https://www.youtube.com/watch?v=It0m7qckdek)**
+**[Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF](https://www.youtube.com/watch?v=f7g-rZ9sQXQ)**
 
-Bitcoin is bouncing after Anthropic walked back its quantum cryptography concerns, and I break down whether you can trust this ...
+Bitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin treasury companies like ...
 
-📺 100XClub
+📺 Bitcoin Magazine
 
-👁️ 8K • 👍 471 • 💬 44 • ⏱️ 13:18 • 12h ago
+👁️ 449 • 👍 15 • ⏱️ 22:46 • 2h ago
 
 ---
 
@@ -393,17 +357,57 @@ My trades, as I make them: https://bacon.link/trade-journal Trade with me on our
 
 📺 VirtualBacon
 
-👁️ 777 • 👍 27 • 💬 48 • ⏱️ 2:48 • 2h ago
+👁️ 6K • 👍 70 • 💬 16 • ⏱️ 2:48 • 6h ago
 
 ---
 
-**[&quot;Satoshi’s Armor&quot;: Why $50 Billion in Bitcoin Acts as an Early Warning System](https://www.youtube.com/watch?v=K39rjGINhWs)**
+**[THIS IS THE MOST IMPORTANT BITCOIN VIDEO GOING INTO 2027](https://www.youtube.com/watch?v=jj1ED4q4j80)**
 
-Michael Saylor just weighed in on the roughly $50 billion in Bitcoin believed to belong to Satoshi Nakamoto—calling it "Satoshi's ...
+GET IN ON THE HOLIDAY TRADING EVENTS!
 
-📺 Natalie Brunell
+📺 My Financial Friend
 
-👁️ 13K • 👍 299 • 💬 39 • ⏱️ 1:52 • 8h ago
+👁️ 16K • 👍 397 • 💬 77 • ⏱️ 10:59 • 1d ago
+
+---
+
+**[Bitcoin Has Now Hit 4 of the 5 Stages of a Bottom](https://www.youtube.com/watch?v=tGJfs_PoTjQ)**
+
+Join Learning Crypto: ...
+
+📺 Crypto Tips
+
+👁️ 33K • 👍 1K • 💬 90 • ⏱️ 14:35 • 8h ago
+
+---
+
+**[Samson Mow Explains Why $10M Bitcoin is Coming Faster Than You Think](https://www.youtube.com/watch?v=fAMBn4x4Mww)**
+
+Samson Mow explains why he believes Bitcoin could eventually reach $1 million, $10 million, or even $100 million per coin as fiat ...
+
+📺 Simply Bitcoin
+
+👁️ 27K • 👍 647 • 💬 139 • ⏱️ 7:00 • 1d ago
+
+---
+
+**[Bitcoin Surges 10% Amid Extreme Fear…Is the Bottom Finally IN?!](https://www.youtube.com/watch?v=VO8FO9rmMr0)**
+
+AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/ Clashpad.Fun - *Launch a Token. Reward the ...
+
+📺 CryptosRUs
+
+👁️ 17K • 👍 592 • 💬 34 • ⏱️ 42:04 • 10h ago
+
+---
+
+**[BITCOIN LIQUIDATION RISK: Exact Prediction Revealed!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=Pe4zhNUo7ME)**
+
+BITCOIN LIQUIDATION RISK: Exact Prediction Revealed!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+
+📺 Crypto World
+
+👁️ 4K • 👍 163 • 💬 19 • ⏱️ 21:04 • 4h ago
 
 ---
 

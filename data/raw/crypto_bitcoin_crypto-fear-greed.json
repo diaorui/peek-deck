@@ -1,13 +1,8 @@
 {
-  "current_value": 10,
+  "current_value": 13,
   "current_classification": "Extreme Fear",
-  "current_timestamp": 1797984000,
+  "current_timestamp": 1798070400,
   "historical": [
-    {
-      "value": 24,
-      "timestamp": 1766448000,
-      "classification": "Extreme Fear"
-    },
     {
       "value": 24,
       "timestamp": 1766534400,
@@ -1832,7 +1827,12 @@
       "value": 10,
       "timestamp": 1797984000,
       "classification": "Extreme Fear"
+    },
+    {
+      "value": 13,
+      "timestamp": 1798070400,
+      "classification": "Extreme Fear"
     }
   ],
-  "fetched_at": "2026-12-23T16:19:56.192896+00:00"
+  "fetched_at": "2026-12-24T01:43:56.571483+00:00"
 }

@@ -15,16 +15,6 @@
       "description": null
     },
     {
-      "headline": "Robotics Company Figure Announces New Research Facility\u2014and It Looks Creepy as Hell",
-      "source": "Gizmodo",
-      "source_url": "https://gizmodo.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVZGVlV2Zi1XczdCSWhTbUlVSm1hUkxFU0V2VGphZEszT01aLUJrWVkwa1FkdEtkaE93MEI4VWc3VHhnWnJCdE53ekxQOHRWVXhtbFdHcEI3WWl3dGtZR1h5d3daWGR4ai1iZTQ5ODQwUTVmVHBZZlF2dUJja1BoWjZQWnVmcUR6Uy03cVpjbVpMOWI3UlBTN3hOci1OQ2ZHLTlvQUtrd3pPTGhONWk1bGZoX3o?oc=5",
-      "pub_date": 1797969601.0,
-      "article_url": "https://gizmodo.com/robotics-company-figure-announces-new-research-facility-and-it-looks-creepy-as-hell-2000855404",
-      "image": null,
-      "description": null
-    },
-    {
       "headline": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale",
       "source": "Figure",
       "source_url": "https://www.figure.ai",
@@ -45,44 +35,34 @@
       "description": "Advances in humanoids, embodied AI, and battlefield robots round out the list"
     },
     {
-      "headline": "Wheeled Alpha robots log 222,000 runs across three factory tasks",
-      "source": "Interesting Engineering",
-      "source_url": "https://interestingengineering.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEFrTDVsUEFQRHhZWDR0N1ZFVGsxbnNGUENoZjRkYi12SnA2ZWx6RWZKNzRxV2t6VmtON0pIOVFtYU5yMTJMSENiazFmLVVldUh3NldUYkNxVVJMTE9xV0VkMURXbHJKcVB4MUJ3UlJTc1FqSnhlMlJDV3h3Q1FCUGd3akdTRlU?oc=5",
-      "pub_date": 1798018620.0,
-      "article_url": "https://interestingengineering.com/ai-robotics/humanoid-robot-alpha-wheeled-2027",
-      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Alpha-wheeled.jpg",
-      "description": "Humanoid Alpha robot logs over 222,000 task runs and a new wheeled generation is due in early 2027, the London company says."
-    },
-    {
-      "headline": "Figure AI has 400 robots loading dishwashers and none of them are doing it well...yet",
-      "source": "TechRadar",
-      "source_url": "https://www.techradar.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLXRIRnpVendib2JDVUNJNUUwR0NEYzh4anFfUWN6VkZQV0FlMVFTLWlIOGJkSmFDSEc2anJyaFVaX1NtTjB1d1laX0t0dUl5aDhEVHFOVmZ0Q1pmNGpMLTJxNnVFc1FKVmtCbmRJTm83TGtNV19jZDY1N1hTSFNNUG9BTFdTbklrLTJvYmxKdGQyN0M4YWFaeUdzUTVRdmdvRmhqOVhJOFpQN3MwVUVFU1poXzBRQTRzNmlXTjFhaUJZYWZn?oc=5",
-      "pub_date": 1797976220.0,
-      "article_url": "https://www.techradar.com/science/robotics/figure-ai-has-400-robots-loading-dishwashers-and-none-of-them-are-doing-it-well-yet",
-      "image": "https://cdn.mos.cms.futurecdn.net/xvjWEJYrNhg2Jvo97muHic-2000-80.jpg",
-      "description": "It's not dystopia. It's learning together"
-    },
-    {
-      "headline": "Agility Robotics Stock Hits New High as Morgan Stanley Puts Humanoids in Focus: What's Going On?",
-      "source": "Benzinga",
-      "source_url": "https://www.benzinga.com",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSDFySVpxaWJtd0tPSVJDYXE5TzNIV0tVN0ZXOTNlTUEtTjh0SVFpM19FRktGdFIzN01kUy1lQmRybGE1dXQ5VjE2NzV4d1FjSGprWVNXNzREQWVUZGhXTTFNN1JZSGV1UThHVFR2a3hXVnFDU0dsdlhLNDdTSS1SZ2tFbDFKd2ZnQl9fWHkzbHdRN3hpLWU5djBDd1hjbmV2ZHA0WnlxM2RnZVFtdy0xWXJKbGl2Zi1UX1N6Qk9kejA4TGxKZ0trbGlKSlAzZFJCU0Rib1E3Q3JsRjRBbW1BYXprYlVCMU1STnc?oc=5",
-      "pub_date": 1797875744.0,
-      "article_url": "https://www.benzinga.com/trading-ideas/movers/26/12/64351846/agility-robotics-stock-hits-new-high-as-morgan-stanley-puts-humanoids-in-focus-whats-going-on",
+      "headline": "Robotics Company Figure Announces New Research Facility\u2014and It Looks Creepy as Hell",
+      "source": "Gizmodo",
+      "source_url": "https://gizmodo.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVZGVlV2Zi1XczdCSWhTbUlVSm1hUkxFU0V2VGphZEszT01aLUJrWVkwa1FkdEtkaE93MEI4VWc3VHhnWnJCdE53ekxQOHRWVXhtbFdHcEI3WWl3dGtZR1h5d3daWGR4ai1iZTQ5ODQwUTVmVHBZZlF2dUJja1BoWjZQWnVmcUR6Uy03cVpjbVpMOWI3UlBTN3hOci1OQ2ZHLTlvQUtrd3pPTGhONWk1bGZoX3o?oc=5",
+      "pub_date": 1797969601.0,
+      "article_url": "https://gizmodo.com/robotics-company-figure-announces-new-research-facility-and-it-looks-creepy-as-hell-2000855404",
       "image": null,
       "description": null
     },
     {
-      "headline": "Figure AI builds robot training hub with 400 humanoids working nonstop",
-      "source": "Interesting Engineering",
-      "source_url": "https://interestingengineering.com",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWms5RTRBdU11ZXhySkZwRlVDSUNxNEZ4VkE0bjJQRTJCTjA4QmRwcFNVY0owMGhzSGl1amZWMDhUUzFsU1kyWkM0aWhYZ0I3cG96aG9wSUd5MFE2QnVvUDIzaURQS19hNXlLQ1ZiRGx3MlVNVlc1S3NJOXE5YmM5Y2dhRzE4NjBQRXB4UGZn?oc=5",
-      "pub_date": 1797995760.0,
-      "article_url": "https://interestingengineering.com/ai-robotics/figure-ai-the-loop-400-humanoid-robots",
-      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Figure-AI-The-Loop.jpg",
-      "description": "Figure AI's The Loop houses 400 humanoid robots that learn household tasks through continuous real-world training and shared experiences."
+      "headline": "These Two Startups\u2019 Robots May Seem Boring But They\u2019re Earning Strong Revenue",
+      "source": "The Information",
+      "source_url": "https://www.theinformation.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT2h1cVVFajA1R2ZHMDBBektwMUF4b1BuZjhuNlNUSExRYkxQdE9YeTIwQkx2VTlsdWVteE5ZMWdGSV9pXzJYVmFjUTR4M2FKdmFRWmVyMzRCNTBVS0JRUzgzVFFpYklhT2hfZUdXVU5ZZlVqamZ1Yk1wZ2RvbWg2QWV3R2ZxcTdnVk1DRXAtUkVITzlaQmpmQnZZRGRkTkV3TVNDN25EcmtqNFM2RkVzZFZoelg?oc=5",
+      "pub_date": 1798056060.0,
+      "article_url": "https://www.theinformation.com/newsletters/the-electric/two-startups-robots-may-seem-boring-earning-strong-revenue",
+      "image": "https://tii.imgix.net/production/articles/18426/f4af6050-a99b-4764-be40-cd5660a2bb50-QXJWVD.jpeg?fm=jpg&auto=compress&w=1200&frame=0",
+      "description": "For 11 years, Karl Iagnemma worked at a string of startups attempting to deliver driverless cars that could go anywhere. None of the efforts succeeded. Then, in 2024, he settled on a product that he says has been much more of a commercial sure thing\u2014driverless forklifts."
+    },
+    {
+      "headline": "Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbnJWVjFoUzc3UnF3czlSV1h4RVNFeFJ2MFFhSXR4ZEhtOTZmXzVRWVNGNTRoWWM4WWt0OVZVdm9jREt5ajBjQlF4V093d3JBVXNaaVppSEdwemFiYUcxWk9OWUdhTVJqMVFtRV84UHQ5RENNWFhiVm96QnQ4Z1g2Y0stZHgzOVNLRFVGQVoyVXJ5T3c2Q3A5c29XTTA3TWM?oc=5",
+      "pub_date": 1798002660.0,
+      "article_url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-moves-digit-051120928.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/63716565ebb160136948d580006923133638709010c1ad8a23ec99841e72d121/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Ff3fe598c37375f317d411f77b6895621.jpg",
+      "description": "Agility Robotics (NasdaqGM:AGLT) is moving its Digit humanoid robots from pilots into commercial deployments in logistics and automotive manufacturing. Customers such as Amazon and GXO are shifting to longer term Digit subscriptions that focus on warehouse and logistics workflows. The business plans to list via a SPAC transaction, adding a new potential route for investors to gain exposure to humanoid robotics. The shift of Digit into real world logistics and manufacturing work is important,..."
     },
     {
       "headline": "Bay Area robotics boom approaches, Cushman & Wakefield finds - San Francisco Business Times",
@@ -95,16 +75,36 @@
       "description": null
     },
     {
-      "headline": "Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbnJWVjFoUzc3UnF3czlSV1h4RVNFeFJ2MFFhSXR4ZEhtOTZmXzVRWVNGNTRoWWM4WWt0OVZVdm9jREt5ajBjQlF4V093d3JBVXNaaVppSEdwemFiYUcxWk9OWUdhTVJqMVFtRV84UHQ5RENNWFhiVm96QnQ4Z1g2Y0stZHgzOVNLRFVGQVoyVXJ5T3c2Q3A5c29XTTA3TWM?oc=5",
-      "pub_date": 1798002660.0,
-      "article_url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-moves-digit-051120928.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/63716565ebb160136948d580006923133638709010c1ad8a23ec99841e72d121/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Ff3fe598c37375f317d411f77b6895621.jpg",
-      "description": "Agility Robotics (NasdaqGM:AGLT) is moving its Digit humanoid robots from pilots into commercial deployments in logistics and automotive manufacturing. Customers such as Amazon and GXO are shifting to longer term Digit subscriptions that focus on warehouse and logistics workflows. The business plans to list via a SPAC transaction, adding a new potential route for investors to gain exposure to humanoid robotics. The shift of Digit into real world logistics and manufacturing work is important,..."
+      "headline": "Robots build solar farms as US solar power growth faces labor shortage",
+      "source": "Ars Technica",
+      "source_url": "https://arstechnica.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2VTWWsydUk4bUViR3pBM2Z0T3h3bm93V0UtS3dNVWlfY3gzZ3lqQnoxdUtkUmRCRGpzZzBCUFFkVC1CaEd2OFVpQ2sxRVpBTy1mUHdUQVhaNVBQYkFMS2QtbjFfSVhLNURLMm1kQ3ZzQU9UdnA1UWdlenJlaERuMWh3ZVNyNjZoRF9zVHZ5cnBFUklyREpScXVCWHFSOHBvYnBGdE1aVWlXQQ?oc=5",
+      "pub_date": 1797884999.0,
+      "article_url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
+      "description": "One robot can install 600 solar panels per day in tandem with a human coworker."
+    },
+    {
+      "headline": "From robotics to rail, these were Israel's 10 biggest Seed rounds of 2026",
+      "source": "CTech",
+      "source_url": "https://www.calcalistech.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WMnRGeE0xbFRsTVNrS3NzbFN3Vy1jS2JSaF9XU3NZN0RjQkZ6SFgzWXR0SlJ4UUUyLWdIOEJLRW83eGxLSkZLMF9lSWJLUS1MLXBkbVZNMEpibW9NODhyRlBVcFUyWnl5?oc=5",
+      "pub_date": 1797933300.0,
+      "article_url": "https://www.calcalistech.com/ctechnews/article/ryfiipvbqg",
+      "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/07/27/Hyf47kBrGx/Hyf47kBrGx_0_82_2007_1130_0_large.jpg",
+      "description": "Ten companies raised between $27 million and $71 million in disclosed Seed financing during 2026, as investors backed ambitious teams working across AI, defense, enterprise software and climate technology."
+    },
+    {
+      "headline": "Brain adapts to robotic \u2018Third Thumb\u2019 almost instantly, study finds",
+      "source": "University of Cambridge",
+      "source_url": "https://www.cam.ac.uk",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR1ltZFdHdjNVQ18wV2MzWVBzMndXZW9reFdyc0ZfRFFQQ3NjYmpMcDlPR2lRTnVzeE9ISEZSTlgtSERqZnh2LVhuTXlLYUR2bmE0QjBCSlMxRVNfakRiWllwUGJVbUtRUXppZXFpZ2NIODBHNEJtbDY2N05KNFhFX3E4ak4xWGQxZG9tS1c3QWllWnV6M19rakIyVjBGT1lCOVE?oc=5",
+      "pub_date": 1797847200.0,
+      "article_url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "image": "https://www.cam.ac.ukTHIRD_THUMB_2024_2 dp.jpg",
+      "description": "The brain can incorporate sensory information from an extra robotic into its existing \u2018map\u2019 of the body almost immediately, researchers have shown, demonstrating its extraordinary adaptability."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-23T21:27:24.653379+00:00"
+  "fetched_at": "2026-12-24T01:44:16.865106+00:00"
 }

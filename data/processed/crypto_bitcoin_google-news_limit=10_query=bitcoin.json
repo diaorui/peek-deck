@@ -5,64 +5,14 @@
   "search_query": "bitcoin",
   "articles": [
     {
-      "headline": "Bitcoin Rallies After Anthropic Research on Quantum Threat",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSkxJNE9DejlfVFpoUDdmREIxdGhUTzhmQlk0MGtTd2RoeVQ5VHJzMXVtdlZnaHJkYmRjd3NacTlMQ0RVbWtTTGVmZFU1dlBJd1locnE4T2FDQnkzTzhseEt0aDNuLWxOY2wyVWZGeXBvdldYcUMwRkpaU2hiNWtGTzh6aTlQZm9TTTIxU1FEX1RtVFJxbndEdmVwUTJuMjlpaV9ETUpzTFZMWTA?oc=5",
-      "pub_date": 1798017417.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-anthropic-research-quantum-055708069.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/c13ebc94accdf777746929880ddb3adee4b35b5d1dd99bc002fa3264a948d780/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_holding_pen_162%2F30e2fac9a036f4738b0e36f9800171d6.jpg",
-      "description": "Bitcoin rallied after Anthropic published research on GitHub, a popular collaboration platform for software developers, examining how digital wallets could withstand the threat of quantum computing."
-    },
-    {
-      "headline": "Strategy Buys More Bitcoin as Saylor Downplays Quantum Threat",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcnlVWndnRnpxZFFRWkpGX2FpaFpOZU55dmtSQi1CYjVUNTVINmNHSUQ3OVZUVUVkLTRlczVQN0Z3M2NhX0lBdXFGU0s5VXhpQi1KdlREb3Jfb2lUcVJwbXIzN3JpMG55MTFlQnBZMzRCdTJRcVFwU1pVbFZTcGlOc1M4eVlUN0VfQndGeGlyRld1dHJGNENSckZLcW9ycms?oc=5",
-      "pub_date": 1798019690.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/strategy-buys-more-bitcoin-saylor-132846780.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/e02ae7cb327948d1d04ea9f287cdd366b6870d8863e24a5c9afd2ad33428cc75/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_holding_pen_162%2F30abda559c0177f2d95fcb4a59a6350a.jpg",
-      "description": "Strategy Inc. disclosed another Bitcoin purchase a day after Executive Chairman Michael Saylor argued that forcing holders of the cryptocurrency to adopt new security measures against the threat of quantum computing would do more harm than good."
-    },
-    {
-      "headline": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaHIzSmpjaWJkRDNZbGtmUm5JalkyUTgzMmVkanpUbG1PbVZSbVpoVkpISjlVamJRV0dCaF9YbE94Y08zaFQyUkJBSlRuZEhuZHJwLTMxcmtLT3J4azJaZFdfOV9Yb1VYU2xiU1A0dVBGM3dEWVpHOGtCdHBoaHhJaEY2dEtJODV2Vmc0UENUckFBNUM4dldJU1Z6WmJ2THQ1VVZXM1VNb1BweDVrUHZvcUNB?oc=5",
-      "pub_date": 1798057696.0,
-      "article_url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "\u2018Is Bitcoin Going to Make It?\u2019",
-      "source": "New York Magazine",
-      "source_url": "https://nymag.com",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51Unh2M0JVNGJqaktJLVBOakNudk0xY1pseF9MX3pEd2NtaXNlWHpwN0V0RDFIeGpSdzd0eWRKTkd4MUJPb1p4djhPdVFHV0V4b3IxLTN0enllY3ZKRTVsdEpiOEtWSVhxRWg1RTg4eVZNajdCTnFTeg?oc=5",
-      "pub_date": 1797937208.0,
-      "article_url": "https://nymag.com/intelligencer/article/bitcoin-security-risk-ai.html",
-      "image": "https://pyxis.nymag.com/v1/imgs/5f3/833/bf5b9173cac3fa57d4aacae707939b2a4f-col1-bitcoin-final.1x.rsocial.w1200.png",
-      "description": "Facing the worst existential crisis in its history, bitcoin\u2019s warring factions are having to learn how to work together."
-    },
-    {
-      "headline": "Current price of Bitcoin for Dec. 23, 2026",
-      "source": "Fortune",
-      "source_url": "https://fortune.com",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wb0pmbXNXb1V6TzU1aXlITk1Udzk5Wm04NXdubG5ZNHZ1VDBGUmRpZmNVQk5nWlp0UW5Wc0pWUlNrbkczUENOa1B4X2x4U1FGMGxYTUd1bHFTSlFZTjVZcHpYYktWUW8?oc=5",
-      "pub_date": 1798028100.0,
-      "article_url": "https://fortune.com/article/price-of-bitcoin-12-23-2026/",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Bitcoin-Dec-23.jpg?resize=1200,600",
-      "description": "Bitcoin runs on a P2P network instead of being controlled by the government, a bank, etc. It lets you send value directly to someone else without a middleman."
-    },
-    {
-      "headline": "Bitcoin Bears See More Pain Even After a 65% Plunge From Peak",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObzVRNnJualZ2c0N5NG9MNm1xRmxtLWNWWFhFVEVZcW9TOGdveHpUWjhweUMwYXkxaHpoM3FXejlmU2dMTHdnLUtjZnNkUlpfUG1yRzlxQkhnVTU3cDNQc2Y2R28xZm5yTXRVSm5GTFF3TWR2SWFGcUV1d3FvZjJ6UngxU013TWwwWWlqSldDZ0VydVQzRml6VW93TVZObE5oNHltWjZXZnd3T2FIbDhRUg?oc=5",
-      "pub_date": 1797953060.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-bears-see-more-pain-even-after-a-65-plunge-from-peak",
-      "image": null,
-      "description": null
+      "headline": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkkzRG9nZ2MyUm83ejA5OWM2VnVWejk5d0FiRzFySFhWeWcwYUMtUXN2MnpXemVzcGF2cGdHbjZ3bnZjcXNjU3FJTmhhM2pzUFh2Y2lXWmZzekpqZlJKeGtVZEFNWThXb1VRN2xRU1h2UzUzOElYcHo1bEpPSm5lZlBLeTYwNEZraDdpR1oxV0pkajRGLUpHUHptWjVsdE1KV0xQR2hVRdIBrAFBVV95cUxQY1NOZlUwRmxGbG56aUFsOTEycmp2UE5XMHVJZllmUmJVRnpSR0tYdWJXeDc3X0JvTE01WjBTblZueDZZRmNncm1ROUNFNGVzbC1wM0lMNHkwY0J2d3VqNHoxQldjNVlmM0QwRXVTZjJodS1HSElzSGIzTHE2SWRJT3FkZGpMNUE2YW1RaGVCa2tvbFR5RkNxNlVWMkpvMk1CZHUyeEpUUnhXX0pJ?oc=5",
+      "pub_date": 1797981478.0,
+      "article_url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108358532-1788457222211-gettyimages-2291772878-Bitcoin.jpeg?v=1788457238&w=1920&h=1080",
+      "description": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking."
     },
     {
       "headline": "Bitcoin rises 6% to $47,580",
@@ -75,6 +25,36 @@
       "description": null
     },
     {
+      "headline": "Battered Bitcoin braces for $9 billion Christmas options expiry",
+      "source": "Los Angeles Times",
+      "source_url": "https://www.latimes.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV1NKcU5NblhvWVdSRWtDemh1RS1ZVmh3Ui1FUE53Y3k4U3BkYlQxTndLS29CVzFQVHl6bk9IZWR2aElMbW9SRi1YVEpLaFNVNEpDd0czM3dwb1BIMmRZU2ZiVjdqSXBCTjRmMkdTQkNQMWh5Wk9PTkdqRDEtVUp4Z2JyRE9ORjVRWFdkRDVEZWdzQ05jUXhTNjRpaU9TSXZOTVVWZFFiWkhsUWFXaEZRM3lB?oc=5",
+      "pub_date": 1798070071.0,
+      "article_url": "https://www.latimes.com/business/story/2026-12-23/battered-bitcoin-braces-for-9-billion-christmas-options-expiry",
+      "image": "https://ca-times.brightspotcdn.com/dims4/default/7382f6a/2147483647/strip/true/crop/2000x1050+0+142/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F1c%2Fbe%2Fd25747a1559d022875b84deaa53c%2F1x-1.jpg",
+      "description": "Bitcoin traders are bracing for one last bout of turbulence in a bruising year, with about $9 billion of options set to expire on Christmas Day as liquidity thins."
+    },
+    {
+      "headline": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRi1qZ2xOQVVkekFwU1JIUU1IWUZfQ0ZudlBkS3JHRUZpZmtPeUE5aTcySEhYZW5ZVXRna285RUlBTzZTTG1MTk1HWFk0NGVNRi1hOVNHQXNWaGtGWmtVUUdYcFJXVTAzQm9NVmt5UzZaVXBrM0hIVXJyZDNZdUpMZS1SVi1OU21lM1R6Uk5sbjc1RHBhNnZrWG9iWWFUcGRNWmNockpsdFRzT2VDdl9tSVJRcnA2TjhRS2JN?oc=5",
+      "pub_date": 1798038453.0,
+      "article_url": "https://finance.yahoo.com/video/markets-outlook-bitcoin-security-threats-sps-credit-rating-cut-of-nvidia-150733105.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/82288b23741822aff88155ef65eec4c438f2db6ffdfedfb8fff513fadc5e0e75/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1798038393673_5088.jpg_6cc09b5dc9d50717984fa7c52881d2ebfcc3b6ae4a9b7881252bdfba4cc29b18.jpg",
+      "description": "Yahoo Finance Executive Editor Brian Sozzi discusses S&amp;P Global (SPGI) cutting Nvidia's  (NVDA) credit rating from AA to AA- with a negative outlook, citing management oversight, internal controls, and unresolved investigations. Tusk Ventures Founder and CEO, Bradley Tusk, joins the show to discuss Nvidia as well as market predictions for the tech space for 2027."
+    },
+    {
+      "headline": "\u2018Is Bitcoin Going to Make It?\u2019",
+      "source": "New York Magazine",
+      "source_url": "https://nymag.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51Unh2M0JVNGJqaktJLVBOakNudk0xY1pseF9MX3pEd2NtaXNlWHpwN0V0RDFIeGpSdzd0eWRKTkd4MUJPb1p4djhPdVFHV0V4b3IxLTN0enllY3ZKRTVsdEpiOEtWSVhxRWg1RTg4eVZNajdCTnFTeg?oc=5",
+      "pub_date": 1797937208.0,
+      "article_url": "https://nymag.com/intelligencer/article/bitcoin-security-risk-ai.html",
+      "image": "https://pyxis.nymag.com/v1/imgs/5f3/833/bf5b9173cac3fa57d4aacae707939b2a4f-col1-bitcoin-final.1x.rsocial.w1200.png",
+      "description": "Facing the worst existential crisis in its history, bitcoin\u2019s warring factions are having to learn how to work together."
+    },
+    {
       "headline": "Bitcoin Is Making the Wrong Kind of History. Is It Time to Buy?",
       "source": "Barron's",
       "source_url": "https://www.barrons.com",
@@ -85,26 +65,46 @@
       "description": null
     },
     {
-      "headline": "Matt Crosby\u2019s Bitcoin 2027 Macro Outlook: New All-Time High On The Horizon",
-      "source": "Bitcoin Magazine",
-      "source_url": "https://bitcoinmagazine.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZHBZV291OWYxcHZHcmUxb1Jmc3RrbTJHU3hNRXB3aHNLa0FKUTdJOVlzVHNNZkVXTU1VRWdxYzFoeWhPTWk4eFpCcmh3OGxFTkFfbE1UQWRxa1ZKUEp2M2lXb2tYc2lhNGlUYWJTVm1ZTnhqVkNJU2tHTUVWNGloQjRLR3lhalhKb3ZObGZxZ2I4YlRYRXpQdlZXbW5lV19uUEJSSFRDUHV0T3M?oc=5",
-      "pub_date": 1797978634.0,
-      "article_url": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon-DMVCSLZjFzY.jpg",
-      "description": "Look Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for Bitcoin, saying six figures and a new all-time high could be on the horizon."
+      "headline": "Why Strategy's Lower Bitcoin Floor Isn't Good News for Stockholders",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTGJHSFpqRGFJZEo2LUI0bTMtSWl1Ukg0cnNXZmlndTAyZVJSZUZ2TW9KM1hkUGdaNmpNU0JaREV2aVlPeEFKTzhWa1YyNElEMFVncURPenNySlJtLVVkRTdVX3QtNDIweDZoQVE3d0p4THdGY2pBZDd5TUo2X2ZvWW9zRHk3TmZvbUozZFhVMWNMQm1Jeld3Z2V3RVNMMVljYXh2cnJOV2c4ckdZWkkw?oc=5",
+      "pub_date": 1798023602.0,
+      "article_url": "https://www.fool.com/investing/2026/12/23/why-strategy-s-lower-bitcoin-floor-isn-t-good-news-for-stockholders/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb122efd4328ac8bdc7f1787fb668a537df9487a1-2550x1514.jpg&w=1200&op=resize",
+      "description": "A lower Bitcoin floor looks like good news for Strategy. But who's really paying for it?"
     },
     {
-      "headline": "Bitcoin down 60% from its record high, faces a historic back-to-back annual loss",
-      "source": "MarketWatch",
-      "source_url": "https://www.marketwatch.com",
-      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNRHcxcHIzSWVGcDVwVnpNbmJneFlSUGZucjg2VV9QU0RaRWJmanJwYm5pU0RoZnVsaldKM0FqTFlOMTE0UjFHQUF4RGMwQ1o2TTMtcjY1b2JRTGhqeTJ3LVNQTjZFbURrOUxHblVqRVNuVEd3aTFiX3I3UVJYMW9sRV9rOU9LVFcwUnM5TWQ1TFQ3clk3R19GV0tJQzBLcDdmSWJpZ2R2SEpxMXhjZ1Rkd3pzdWc0ZEluT1FjYTRSeXVvVVZtR3VVNzY0ekluc0NIcTBUaUlyME40SjF1TV9Qa1ZHZ2ljWjNxcGpCRHllVE1oLUg5ckFfWkJHS2NPeDNpZmh4ZXpGd0ltYngtVzlpNEVIMFROZ3hWMEg1djZ2MEM0MUUzT2NqRFVNLU9uSF9fLXV0MXR2aXpYU1ZlbHZ3MmZpSGVvX285UTVCZGlkSWN2QlpsWUxsd0JFSzU?oc=5",
-      "pub_date": 1798047900.0,
-      "article_url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-latest-round-inflation-data-pce-price-index/card/bitcoin-down-60-from-its-record-high-faces-a-historic-back-to-back-annual-loss-EG3uus0avJ6dAeKHiKA2?mod=mw_robin",
+      "headline": "Bitcoin Bears See More Pain Even After a 65% Plunge From Peak",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObzVRNnJualZ2c0N5NG9MNm1xRmxtLWNWWFhFVEVZcW9TOGdveHpUWjhweUMwYXkxaHpoM3FXejlmU2dMTHdnLUtjZnNkUlpfUG1yRzlxQkhnVTU3cDNQc2Y2R28xZm5yTXRVSm5GTFF3TWR2SWFGcUV1d3FvZjJ6UngxU013TWwwWWlqSldDZ0VydVQzRml6VW93TVZObE5oNHltWjZXZnd3T2FIbDhRUg?oc=5",
+      "pub_date": 1797953060.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-bears-see-more-pain-even-after-a-65-plunge-from-peak",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Current price of Bitcoin for Dec. 23, 2026",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wb0pmbXNXb1V6TzU1aXlITk1Udzk5Wm04NXdubG5ZNHZ1VDBGUmRpZmNVQk5nWlp0UW5Wc0pWUlNrbkczUENOa1B4X2x4U1FGMGxYTUd1bHFTSlFZTjVZcHpYYktWUW8?oc=5",
+      "pub_date": 1798028100.0,
+      "article_url": "https://fortune.com/article/price-of-bitcoin-12-23-2026/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Bitcoin-Dec-23.jpg?resize=1200,600",
+      "description": "Bitcoin runs on a P2P network instead of being controlled by the government, a bank, etc. It lets you send value directly to someone else without a middleman."
+    },
+    {
+      "headline": "Morgan Stanley Says Quantum Risk Doesn\u2019t Break Bitcoin",
+      "source": "Bitcoin Magazine",
+      "source_url": "https://bitcoinmagazine.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qQ0J2aWJZbmI5b0pnV0ZlZUNCWlhxQWZta0R2ZkoxbVpscDY0S1FfQnBjeEd2OHUwZ3lwYkJfdjUtelhSWmN5Rk1mUWFiT2hjcFJ1VjA1dlFYV2RUSDNtNl93eFVTNGN6QXBfcnA3eVAtZDd1LURsOVI3TQ?oc=5",
+      "pub_date": 1798046310.0,
+      "article_url": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/NSA-Asked-OpenAI-and-Anthropic-to-Pause-Cryptography-Research-Report.jpg",
+      "description": "Morgan Stanley global digital asset strategist Felix Stratmann said Bitcoin lags Ethereum and Solana on quantum preparations, while arguing that the security risk does not invalidate the digital asset thesis."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-23T21:27:24.317821+00:00"
+  "fetched_at": "2026-12-24T01:44:12.996006+00:00"
 }

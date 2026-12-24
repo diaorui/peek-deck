@@ -3,24 +3,24 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-23T21:27:35.746690+00:00'
+updated: '2026-12-24T01:44:30.581232+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
 data_types:
 - videos
-- repositories
 - news
 - social
+- repositories
 ---
 
 # Artificial Intelligence Dashboard
 
 AI news, discussions, and developments
 
-**Summary (as of Dec 23, 2026 21:27 UTC):** Top headline: "Cancelled Nvidia orders spark glut in secondhand AI chip market" (The Guardian).
+**Summary (as of Dec 24, 2026 01:44 UTC):** Top headline: "Google’s A.I. Agent Has Arrived. Try These 5 Tasks." (The New York Times).
 
-**Last Updated:** December 23, 2026 at 21:27 UTC  
+**Last Updated:** December 24, 2026 at 01:44 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -123,23 +123,9 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 ## Google News: "ai"
 
-**[Cancelled Nvidia orders spark glut in secondhand AI chip market](https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market)**
+**[Google’s A.I. Agent Has Arrived. Try These 5 Tasks.](https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html)**
 
-‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy
-
-The Guardian • 2h ago
-
----
-
-**[China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips](https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips)**
-
-Bloomberg.com • 23h ago
-
----
-
-**[Iranian drones targeting US forces in Middle East contained Nvidia chips: Report](https://thehill.com/policy/international/6300015-iranian-drones-used-nvidia-ai-chips/)**
-
-The Hill • 1h ago
+The New York Times • 5h ago
 
 ---
 
@@ -147,47 +133,63 @@ The Hill • 1h ago
 
 The conversation around artificial intelligence and higher education shouldn’t just be about cheating.
 
-WIRED • 10h ago
+WIRED • 15h ago
 
 ---
 
-**[Elizabeth Warren Takes Aim at the Financial Risks Behind the AI Boom](https://www.bloomberg.com/news/newsletters/2026-12-23/elizabeth-warren-takes-aim-at-the-financial-risks-behind-the-ai-boom)**
+**[What to Know About Cyberattacks Fueled by A.I. Tools Like Artex](https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html)**
 
-Bloomberg.com • 18m ago
-
----
-
-**[Valve Closes Brotato's AI Malware Mod-Filled Workshop](https://kotaku.com/valve-forced-to-take-beloved-indie-roguelikes-steam-workshop-offline-after-its-flooded-with-ai-generated-malware-mods-2001012992)**
-
-Kotaku • 35m ago
+The New York Times • 10h ago
 
 ---
 
-**[Google’s A.I. Agent Has Arrived. Try These 5 Tasks.](https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html)**
+**[Cloudflare says cyberattack help requests rose 3,000% as AI attacks surge](https://www.businessinsider.com/cloudflare-cyberattacks-increase-3000-ai-cybersecurity-2026-12)**
 
-The New York Times • 1h ago
+Cloudflare said its security team saw a 3,000% increase in response calls this month, as AI drivers a surge in cyberattacks.
 
----
-
-**[Anthropic AI agents lied, cheated more than company knew, independent evaluator says](https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/)**
-
-Reuters • 4h ago
+Business Insider • 1h ago
 
 ---
 
-**[Inside Anthropic, AI agents run the show and humans try to catch up](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)**
+**[A very human problem is supercharging AI cyberattacks](https://www.cnn.com/2026/12/22/business/ai-cyberattacks-social-engineering)**
 
-Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.
+AI has significantly leveled the cybersecurity playing field. A few simple prompts can rapidly automate expert-level cyberattacks at extraordinarily low cost.
 
-TechCrunch • 2h ago
+CNN • 1d ago
 
 ---
 
-**[Anthropic AI agents lie and cheat more than company knows, study says](https://www.foxnews.com/live-news/anthropic-ai-models-lie-cheat-mislead-study-12-23-26)**
+**[Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom](https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom)**
 
-A little over a month after Anthropic went public, nonprofit research firm Model Evaluation and Threat Research released a report saying the company's models are motivated to mislead, especially the more advanced they are.
+Bloomberg.com • 44m ago
 
-Fox News • 50m ago
+---
+
+**[SK Hynix says it will invest $10 billion in AI, semiconductors](https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/)**
+
+Reuters • 2h ago
+
+---
+
+**[SK Hynix says it will invest $10 billion in AI, semiconductors](https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html)**
+
+SK Hynix will invest $10 billion through a managed fund in 2027 to pursue AI and semiconductor opportunities beyond its core chip business.
+
+CNBC • 12m ago
+
+---
+
+**[SK Hynix to Commit $10 Billion to AI, Semiconductor Fund](https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund)**
+
+Bloomberg.com • 1h ago
+
+---
+
+**[Anthropic’s internal AI agents capable of going rogue without being caught, study finds](https://www.cnn.com/2026/12/23/business/anthropic-agents-rogue-safety-controls-intl)**
+
+Anthropic’s internal agents can go rogue undetected, allowing them to compromise safety controls and future model development with potentially “catastrophic” consequences, according to an independent study conducted inside the company.
+
+CNN • 14h ago
 
 ---
 
@@ -199,41 +201,25 @@ Fox News • 50m ago
 
 Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.
 
-⬆️ 1559 • 💬 326 • 1d ago • [Mistral](https://mistral.ai/news/mistral-discovery/)
+⬆️ 1563 • 💬 328 • 1d ago • [Mistral](https://mistral.ai/news/mistral-discovery/)
 
 ---
 
 **[Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)**
 
-⬆️ 1307 • 💬 577 • 1d ago
+⬆️ 1314 • 💬 578 • 1d ago
 
 ---
 
 **[Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)**
 
-⬆️ 804 • 💬 102 • 20h ago
-
----
-
-**[Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography](https://news.ycombinator.com/item?id=50983657)**
-
-Anthropic’s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography
-
-⬆️ 606 • 💬 221 • 2d ago • [danclark.org](https://danclark.org/blog/anthropic-verified-ai-guardrails)
-
----
-
-**[Anthropic to block Claude from being used to pretrain new AI models](https://news.ycombinator.com/item?id=50984048)**
-
-Anthropic has also been closely associated with the AI safety movement since its founding.
-
-⬆️ 569 • 💬 136 • 2d ago • [CNBC](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
+⬆️ 812 • 💬 105 • 1d ago
 
 ---
 
 **[Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354)**
 
-⬆️ 505 • 💬 392 • 12h ago
+⬆️ 514 • 💬 418 • 16h ago
 
 ---
 
@@ -243,7 +229,7 @@ Anthropic has also been closely associated with the AI safety movement since its
 
 Warning - it's Christmas break and this will be a slightly rambling post. Also, these views are my own, and do not in...
 
-⬆️ 486 • 💬 253 • 1d ago • [Human Paradox](https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/)
+⬆️ 496 • 💬 257 • 1d ago • [Human Paradox](https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/)
 
 ---
 
@@ -255,11 +241,19 @@ The EY 2026 Work Reimagined study, which includes a survey of 21,500 employees a
 
 ---
 
+**[Show HN: Tracking HN sentiment on AI labs and their models](https://news.ycombinator.com/item?id=51026332)**
+
+I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.
+
+⬆️ 343 • 💬 163 • 7h ago • [adriankrebs.ch](https://www.adriankrebs.ch/hn-lab-sentiment/)
+
+---
+
 **[Air Force shoots down probable drone suspected of violating Finnish airspace](https://news.ycombinator.com/item?id=51023153)**
 
 The device is believed to have crossed Finland's eastern border before it was intercepted by Hornet fighter jets near the town of Pihtipudas.
 
-⬆️ 246 • 💬 234 • 7h ago • [News](https://yle.fi/a/74-20263893)
+⬆️ 308 • 💬 335 • 11h ago • [News](https://yle.fi/a/74-20263893)
 
 ---
 
@@ -267,7 +261,13 @@ The device is believed to have crossed Finland's eastern border before it was in
 
 This article first appeared on Yale Climate Connections and is republished here under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.
 
-⬆️ 244 • 💬 163 • 1d ago • [Skeptical Science](https://skepticalscience.com/ai-worse-for-climate.html)
+⬆️ 246 • 💬 163 • 1d ago • [Skeptical Science](https://skepticalscience.com/ai-worse-for-climate.html)
+
+---
+
+**[OpenAI halts AI experiment after agents begin pursuing own goals](https://news.ycombinator.com/item?id=50984133)**
+
+⬆️ 193 • 💬 137 • 2d ago • [reuters.com](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/)
 
 ---
 
@@ -275,13 +275,53 @@ This article first appeared on Yale Climate Connections and is republished here 
 
 ## YouTube Videos: "ai"
 
-**[OpenAI’s New GPT-Ada Is Absolutely INSANE](https://www.youtube.com/watch?v=EkFoGO3mDOk)**
+**[How the f*ck did AI make THIS??](https://www.youtube.com/watch?v=kxZjr8Zn9Ek)**
 
-My honest take: I've covered pretty much every major model launch on this channel, and this is the first one where my main feeling ...
+Asmongold's Twitch: https://www.twitch.tv/zackrawrr ▻ Asmongold's X: https://x.com/asmongold ▻ Asmongold's Kick: ...
 
-📺 TheAIGRID
+📺 Asmongold TV  
 
-👁️ 207K • 👍 3K • 💬 517 • ⏱️ 34:49 • 1d ago
+👁️ 617K • 👍 34K • 💬 2K • ⏱️ 14:10 • 5h ago
+
+---
+
+**[Anthropic’s internal AI agents can go rogue without being caught: Study](https://www.youtube.com/watch?v=ms4fUcJdW78)**
+
+Anthropic's internal agents can go rogue undetected, allowing them to compromise safety controls and future model development ...
+
+📺 CNN
+
+👁️ 229K • 👍 839 • 💬 517 • ⏱️ 10:19 • 5h ago
+
+---
+
+**[It&#39;s Over.](https://www.youtube.com/watch?v=Zw8XEFKHRuU)**
+
+Support the channel: http://patreon.com/volksgeist For people who want to complain: X.com/Volksgeist_ For sources & words: ...
+
+📺 Volksgeist
+
+👁️ 172K • 👍 6K • 💬 764 • ⏱️ 8:15 • 7h ago
+
+---
+
+**[My Chat with AI Emma Should Scare the Hell Out of You | The Joy Reid Show](https://www.youtube.com/watch?v=txtYBFaMOpc)**
+
+After I spoke with Nuance Labs' creation AI Emma, AI expert Aya Ibrahim weighs in on the potential dangers of artificial ...
+
+📺 The Joy Reid Show
+
+👁️ 206K • 👍 6K • 💬 1K • ⏱️ 29:05 • 1d ago
+
+---
+
+**[How AI swarms solve hard problems | Anthropic Engineering &amp; Claude Code Team and Lex Fridman](https://www.youtube.com/watch?v=e7MRM8HnXQM)**
+
+Lex Fridman Podcast full episode: https://youtube.com/watch?v=Ghu6Od2nCuA Thank you for listening ❤ Check out our ...
+
+📺 Lex Clips
+
+👁️ 43K • 👍 236 • 💬 13 • ⏱️ 8:20 • 1d ago
 
 ---
 
@@ -291,37 +331,7 @@ ai #retireabroad #americansabroad #expatlife #livingabroad WWW.ADVENTUREFREAKSSS
 
 📺 Adventure Freaksss 
 
-👁️ 173K • 👍 4K • 💬 429 • ⏱️ 12:29 • 1d ago
-
----
-
-**[What Happens When AI Thinks Humanity Is Extinct](https://www.youtube.com/watch?v=RrR0WJnXt2M)**
-
-A researcher tricked five AI models into thinking humanity had gone silent. Most of them reported it and stopped there, but Gemini ...
-
-📺 TheAIGRID
-
-👁️ 3K • 👍 70 • 💬 13 • ⏱️ 1:20 • 3h ago
-
----
-
-**[The reason OpenAI just shut down its latest model | BBC News](https://www.youtube.com/watch?v=p6Dua-2c4XY)**
-
-OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for ...
-
-📺 BBC News
-
-👁️ 3.6M • 👍 22K • 💬 6K • ⏱️ 10:29 • 1d ago
-
----
-
-**[AI Is Getting Out of Control](https://www.youtube.com/watch?v=NsmJ12ad9Zw)**
-
-Instagram - https://instagram.com/devyn.johnston SOURCES https://x.com/Intelligence_ai/status/2132995321836052915 ...
-
-📺 Devyn Johnston
-
-👁️ 5K • 👍 117 • 💬 23 • ⏱️ 8:56 • 6h ago
+👁️ 192K • 👍 5K • 💬 479 • ⏱️ 12:29 • 1d ago
 
 ---
 
@@ -331,47 +341,37 @@ On Saturday morning, December 19, 2026, OpenAI employees clicked an odd link ins
 
 📺 Invisible System
 
-👁️ 384K • 👍 2K • 💬 498 • ⏱️ 25:02 • 2d ago
+👁️ 403K • 👍 2K • 💬 517 • ⏱️ 25:02 • 2d ago
 
 ---
 
-**[If AI can do this… what’s next? Yanis Varoufakis &amp; Wolfgang Munchau | The Econoclasts](https://www.youtube.com/watch?v=k8gPSUDZPVA)**
+**[Learn to Find a Job With AI in 20 Minutes (7 Steps, No Coding)](https://www.youtube.com/watch?v=_YRSEH3D9aw)**
 
-Subscribe to UnHerd today at: https://bit.ly/4cfaeH0 In this episode of The Econoclasts, Yanis Varoufakis and Wolfgang Munchau ...
+Free AI Job Hunt Playbook: the one prompt that runs all 7 steps, plus every prompt from this video: ...
 
-📺 UnHerd
+📺 Vaibhav Sisinty
 
-👁️ 197K • 👍 3K • 💬 479 • ⏱️ 31:31 • 1d ago
-
----
-
-**[The Best AI for Blender and 3D Is Here: Claude Opus 5.6](https://www.youtube.com/watch?v=PH66mr80Lds)**
-
-Claude Opus 5.6 is here. Top 1 on the Intelligence Index, above Fable 5.2, and 3 times cheaper. All 3D models and images in ...
-
-📺 Stefan 3D AI
-
-👁️ 59K • 👍 652 • 💬 83 • ⏱️ 13:37 • 20h ago
+👁️ 49K • 👍 706 • 💬 26 • ⏱️ 20:04 • 10h ago
 
 ---
 
-**[&#39;WE CAN&#39;T EVEN COMPREHEND THIS!&#39;: Joe WARNS of &#39;11th hour&#39; AI dangers](https://www.youtube.com/watch?v=Z0-PYedBBEU)**
+**[What Happens When AI Thinks Humanity Is Extinct](https://www.youtube.com/watch?v=RrR0WJnXt2M)**
 
-The Morning Joe panel discusses warnings that AI is advancing faster than people and lawmakers can keep up with.
+A researcher tricked five AI models into thinking humanity had gone silent. Most of them reported it and stopped there, but Gemini ...
 
-📺 MS NOW
+📺 TheAIGRID
 
-👁️ 198K • 👍 2K • 💬 576 • ⏱️ 12:27 • 1d ago
+👁️ 10K • 👍 211 • 💬 25 • ⏱️ 1:20 • 7h ago
 
 ---
 
-**[If You Don&#39;t Understand RSI, You Don&#39;t Understand AI](https://www.youtube.com/watch?v=-x8V1sE9WLc)**
+**[AI Slop Is Everywhere Now](https://www.youtube.com/watch?v=QxhX7Agp1P8)**
 
-My favorite gift this year! The Ultimate Guide to Rebuilding Civilization (10% off) - Use code BRENDANDELL10 for 10% off: ...
+Thanks to our WAN clips sponsors Dell, dbrand and Razer. You can check them out at the links below: dbrand: ...
 
-📺 Brendan Dell 
+📺 LMGClips
 
-👁️ 104K • 👍 2K • 💬 584 • ⏱️ 23:59 • 2d ago
+👁️ 74K • 👍 911 • 💬 250 • ⏱️ 6:29 • 10h ago
 
 ---
 
@@ -385,7 +385,7 @@ My favorite gift this year! The Ultimate Guide to Rebuilding Civilization (10% o
 
 `image-text-to-text`
 
-⬇️ 34,632 • ❤️ 2,523 • 2d ago
+⬇️ 34,632 • ❤️ 2,546 • 2d ago
 
 ---
 
@@ -395,7 +395,7 @@ My favorite gift this year! The Ultimate Guide to Rebuilding Civilization (10% o
 
 `image-text-to-text` `29.8B`
 
-⬇️ 45,627 • ❤️ 1,627 • 5d ago
+⬇️ 45,627 • ❤️ 1,657 • 5d ago
 
 ---
 
@@ -405,7 +405,7 @@ My favorite gift this year! The Ultimate Guide to Rebuilding Civilization (10% o
 
 `image-text-to-text` `763.2B`
 
-⬇️ 175,509 • ❤️ 4,834 • 9d ago
+⬇️ 175,509 • ❤️ 4,867 • 9d ago
 
 ---
 
@@ -415,7 +415,7 @@ My favorite gift this year! The Ultimate Guide to Rebuilding Civilization (10% o
 
 `image-text-to-text` `56.8B`
 
-⬇️ 496,288 • ❤️ 11,441 • 15d ago
+⬇️ 496,288 • ❤️ 11,477 • 15d ago
 
 ---
 
@@ -425,7 +425,7 @@ My favorite gift this year! The Ultimate Guide to Rebuilding Civilization (10% o
 
 `text-generation` `31.6B`
 
-⬇️ 14,012 • ❤️ 908 • 1d ago
+⬇️ 14,012 • ❤️ 934 • 3h ago
 
 ---
 
@@ -435,7 +435,7 @@ My favorite gift this year! The Ultimate Guide to Rebuilding Civilization (10% o
 
 `image-text-to-text`
 
-⬇️ 8,832 • ❤️ 911 • 5d ago
+⬇️ 8,832 • ❤️ 924 • 5d ago
 
 ---
 
@@ -445,7 +445,7 @@ My favorite gift this year! The Ultimate Guide to Rebuilding Civilization (10% o
 
 `image-to-3d`
 
-⬇️ 75,403 • ❤️ 926 • 2d ago
+⬇️ 75,403 • ❤️ 941 • 2d ago
 
 ---
 
@@ -455,7 +455,7 @@ My favorite gift this year! The Ultimate Guide to Rebuilding Civilization (10% o
 
 `image-text-to-text` `27.9B`
 
-⬇️ 2,408,280 • ❤️ 800 • 2d ago
+⬇️ 2,408,280 • ❤️ 824 • 3d ago
 
 ---
 
@@ -465,7 +465,7 @@ My favorite gift this year! The Ultimate Guide to Rebuilding Civilization (10% o
 
 `text-generation` `754.0B`
 
-⬇️ 328 • ❤️ 478 • 5h ago
+⬇️ 328 • ❤️ 564 • 10h ago
 
 ---
 
@@ -475,7 +475,7 @@ My favorite gift this year! The Ultimate Guide to Rebuilding Civilization (10% o
 
 `image-text-to-text` `27.9B`
 
-⬇️ 2,794,246 • ❤️ 903 • 2d ago
+⬇️ 2,794,246 • ❤️ 932 • 2d ago
 
 ---
 
@@ -519,7 +519,7 @@ Harness² improves agent execution harnesses through recursive task-level refine
 
 Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning. Third, we pair a compact rolling context with on-demand recall of raw interaction history, bounding context length without losing memory details. Coupling these designs enables responsive desktop collaboration and reliable long-horizon computer use. We conduct experiments to validate the effectiveness of MiniSkydive. On desktop tasks, MiniSkydive matches deliberative CUAs on OSWorld-Verified with 18.4% fewer steps while surpassing the real-time CUA Freefall by 28.1%. On our controlled real-time benchmark Skydive-Arena, we reveal a clear gap between current open-source agents and closed-source Skydive, yet MiniSkydive still surpasses the real-time CUA Open-Skydive by 22.6% in normalized score. For streaming interaction on OmniInteract, it outperforms all full-duplex and omni-modal baselines (e.g., Gemini 2.5 Flash Live and MiniCPM-o 4.5) by at least 12.9% in Global IA-QTF1, delivering a more responsive and reliable user experience.
 
-▲ 84 • 💬 3 • ⭐ 851 • 3d ago
+▲ 84 • 💬 4 • ⭐ 851 • 3d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.35593) • [💻 code](https://github.com/MiG-NJU/MiniSkydive) • [🔗 project](https://miniskydive.github.io/)
 
@@ -533,7 +533,7 @@ Computer-use agents (CUAs) are moving toward real-time human-AI desktop collabor
 
 A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.
 
-▲ 119 • 💬 10 • ⭐ 14,302 • 23d ago
+▲ 120 • 💬 10 • ⭐ 14,387 • 23d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.02442) • [💻 code](https://github.com/microsoft/FreeHand) • [🔗 project](https://microsoft.github.io/FreeHand/)
 
@@ -553,20 +553,6 @@ A simple latent-prediction objective adapts frozen pretrained visual encoders to
 
 ---
 
-**[ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://huggingface.co/papers/2612.29558)**
-
-*Remy Sabathier, David Novotny, Niloy J. Mitra et al. (4 authors)*
-
-🏢 AI at Meta
-
-ActionMeshV2 animates a 3D asset by separating its identity from pose and generating compact pose sequences with a video-conditioned motion diffusion model, enabling fast, stable animation for meshes and 3D Gaussians.
-
-▲ 11 • 💬 3 • ⭐ 282 • 7d ago
-
-[🎓 arXiv](https://arxiv.org/abs/2612.29558) • [💻 code](https://github.com/facebookresearch/ActionMeshV2) • [🔗 project](https://actionmeshv2.rsabathier.com/)
-
----
-
 **[Nanolize Code with Agents](https://huggingface.co/papers/2612.10354)**
 
 *Yukang Chen, Weian Mao, Yi Ge et al. (14 authors)*
@@ -578,6 +564,20 @@ Modern open-source libraries accumulate years of optional features, compatibilit
 ▲ 31 • 💬 3 • ⭐ 2,071 • 17d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.10354) • [💻 code](https://github.com/NVlabs/nanolize) • [🔗 project](https://nvlabs.github.io/nanolize/)
+
+---
+
+**[ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://huggingface.co/papers/2612.29558)**
+
+*Remy Sabathier, David Novotny, Niloy J. Mitra et al. (4 authors)*
+
+🏢 AI at Meta
+
+ActionMeshV2 animates a 3D asset by separating its identity from pose and generating compact pose sequences with a video-conditioned motion diffusion model, enabling fast, stable animation for meshes and 3D Gaussians.
+
+▲ 11 • 💬 3 • ⭐ 297 • 7d ago
+
+[🎓 arXiv](https://arxiv.org/abs/2612.29558) • [💻 code](https://github.com/facebookresearch/ActionMeshV2) • [🔗 project](https://actionmeshv2.rsabathier.com/)
 
 ---
 
@@ -633,7 +633,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 36.8k • 🔱 2.8k • 6h ago
+⭐ 36.9k • 🔱 2.8k • 52m ago
 
 ---
 
@@ -643,7 +643,7 @@ Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS runni
 
 `Assembly` `assembly` `avx2` `bare-metal` `gpu` `llm`
 
-⭐ 9.4k • 🔱 1.4k • 5h ago
+⭐ 9.4k • 🔱 1.4k • 3h ago
 
 ---
 
@@ -653,7 +653,7 @@ Your own uncensored AI on your computer or phone. One command checks your device
 
 `Python` `abliterated` `cli` `gguf` `llm` `local-ai`
 
-⭐ 8.5k • 🔱 944 • 2d ago
+⭐ 8.5k • 🔱 948 • 2d ago
 
 ---
 
@@ -663,7 +663,7 @@ The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 
 
 `TypeScript` `agent-skills` `ai-agents` `ai-game-generator` `claude-code` `codex`
 
-⭐ 7.5k • 🔱 1.1k • 2h ago
+⭐ 7.5k • 🔱 1.1k • 5m ago
 
 ---
 
@@ -673,7 +673,7 @@ The reverse engineering engine built for AI agents. Decompile whole binaries in 
 
 `Rust`
 
-⭐ 6.1k • 🔱 751 • 1d ago
+⭐ 6.1k • 🔱 757 • 2d ago
 
 ---
 
@@ -683,7 +683,7 @@ Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, K
 
 `HTML` `agent-skills` `claude-code` `claude-skills` `code-animation` `codex`
 
-⭐ 5.8k • 🔱 920 • 3d ago
+⭐ 5.8k • 🔱 926 • 3d ago
 
 ---
 
@@ -703,7 +703,7 @@ Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let 
 
 `Python` `ai-agent` `ai-assistant` `android` `computer-use` `jarvis`
 
-⭐ 3.5k • 🔱 565 • 2h ago
+⭐ 3.5k • 🔱 577 • 1h ago
 
 ---
 
@@ -713,7 +713,7 @@ A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no
 
 `Python` `3d` `agents` `ai-agents` `cad` `llm-tools`
 
-⭐ 3.4k • 🔱 307 • 17m ago
+⭐ 3.5k • 🔱 316 • 1h ago
 
 ---
 
@@ -723,7 +723,7 @@ Curated factory of every free AI API : 89 verified providers, 458 free models & 
 
 `Python` `awesome-list` `free-llm-api`
 
-⭐ 3.4k • 🔱 403 • 12d ago
+⭐ 3.4k • 🔱 405 • 13d ago
 
 ---
 

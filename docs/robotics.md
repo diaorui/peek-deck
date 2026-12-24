@@ -3,7 +3,7 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-23T21:27:35.765388+00:00'
+updated: '2026-12-24T01:44:30.596305+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
@@ -17,9 +17,9 @@ data_types:
 
 Robotics research and industry news
 
-**Summary (as of Dec 23, 2026 21:27 UTC):** Top headline: "Europe bets on factory know-how in AI robot race against US, China" (Reuters).
+**Summary (as of Dec 24, 2026 01:44 UTC):** Top headline: "Europe bets on factory know-how in AI robot race against US, China" (Reuters).
 
-**Last Updated:** December 23, 2026 at 21:27 UTC  
+**Last Updated:** December 24, 2026 at 01:44 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -114,13 +114,7 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 **[Europe bets on factory know-how in AI robot race against US, China](https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/)**
 
-Reuters • 4h ago
-
----
-
-**[Robotics Company Figure Announces New Research Facility—and It Looks Creepy as Hell](https://gizmodo.com/robotics-company-figure-announces-new-research-facility-and-it-looks-creepy-as-hell-2000855404)**
-
-Gizmodo • 1d ago
+Reuters • 8h ago
 
 ---
 
@@ -128,7 +122,7 @@ Gizmodo • 1d ago
 
 Today we're introducing The Loop, the largest research facility of its kind dedicated to studying real-world reinforcement learning at fleet scale.
 
-Figure • 1d ago
+Figure • 2d ago
 
 ---
 
@@ -140,33 +134,25 @@ IEEE Spectrum • 1d ago
 
 ---
 
-**[Wheeled Alpha robots log 222,000 runs across three factory tasks](https://interestingengineering.com/ai-robotics/humanoid-robot-alpha-wheeled-2027)**
+**[Robotics Company Figure Announces New Research Facility—and It Looks Creepy as Hell](https://gizmodo.com/robotics-company-figure-announces-new-research-facility-and-it-looks-creepy-as-hell-2000855404)**
 
-Humanoid Alpha robot logs over 222,000 task runs and a new wheeled generation is due in early 2027, the London company says.
-
-Interesting Engineering • 11h ago
+Gizmodo • 1d ago
 
 ---
 
-**[Figure AI has 400 robots loading dishwashers and none of them are doing it well...yet](https://www.techradar.com/science/robotics/figure-ai-has-400-robots-loading-dishwashers-and-none-of-them-are-doing-it-well-yet)**
+**[These Two Startups’ Robots May Seem Boring But They’re Earning Strong Revenue](https://www.theinformation.com/newsletters/the-electric/two-startups-robots-may-seem-boring-earning-strong-revenue)**
 
-It's not dystopia. It's learning together
+For 11 years, Karl Iagnemma worked at a string of startups attempting to deliver driverless cars that could go anywhere. None of the efforts succeeded. Then, in 2024, he settled on a product that he says has been much more of a commercial sure thing—driverless forklifts.
 
-TechRadar • 23h ago
-
----
-
-**[Agility Robotics Stock Hits New High as Morgan Stanley Puts Humanoids in Focus: What's Going On?](https://www.benzinga.com/trading-ideas/movers/26/12/64351846/agility-robotics-stock-hits-new-high-as-morgan-stanley-puts-humanoids-in-focus-whats-going-on)**
-
-Benzinga • 2d ago
+The Information • 5h ago
 
 ---
 
-**[Figure AI builds robot training hub with 400 humanoids working nonstop](https://interestingengineering.com/ai-robotics/figure-ai-the-loop-400-humanoid-robots)**
+**[Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing](https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-moves-digit-051120928.html)**
 
-Figure AI's The Loop houses 400 humanoid robots that learn household tasks through continuous real-world training and shared experiences.
+Agility Robotics (NasdaqGM:AGLT) is moving its Digit humanoid robots from pilots into commercial deployments in logistics and automotive manufacturing. Customers such as Amazon and GXO are shifting to longer term Digit subscriptions that focus on warehouse and logistics workflows. The business plans to list via a SPAC transaction, adding a new potential route for investors to gain exposure to humanoid robotics. The shift of Digit into real world logistics and manufacturing work is important,...
 
-Interesting Engineering • 18h ago
+Yahoo Finance • 20h ago
 
 ---
 
@@ -176,11 +162,27 @@ The Business Journals • 1d ago
 
 ---
 
-**[Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing](https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-moves-digit-051120928.html)**
+**[Robots build solar farms as US solar power growth faces labor shortage](https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/)**
 
-Agility Robotics (NasdaqGM:AGLT) is moving its Digit humanoid robots from pilots into commercial deployments in logistics and automotive manufacturing. Customers such as Amazon and GXO are shifting to longer term Digit subscriptions that focus on warehouse and logistics workflows. The business plans to list via a SPAC transaction, adding a new potential route for investors to gain exposure to humanoid robotics. The shift of Digit into real world logistics and manufacturing work is important,...
+One robot can install 600 solar panels per day in tandem with a human coworker.
 
-Yahoo Finance • 16h ago
+Ars Technica • 2d ago
+
+---
+
+**[From robotics to rail, these were Israel's 10 biggest Seed rounds of 2026](https://www.calcalistech.com/ctechnews/article/ryfiipvbqg)**
+
+Ten companies raised between $27 million and $71 million in disclosed Seed financing during 2026, as investors backed ambitious teams working across AI, defense, enterprise software and climate technology.
+
+CTech • 1d ago
+
+---
+
+**[Brain adapts to robotic ‘Third Thumb’ almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds)**
+
+The brain can incorporate sensory information from an extra robotic into its existing ‘map’ of the body almost immediately, researchers have shown, demonstrating its extraordinary adaptability.
+
+University of Cambridge • 2d ago
 
 ---
 
@@ -194,7 +196,15 @@ Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Ber
 
 📺 Dwarkesh Patel
 
-👁️ 285K • 👍 3K • 💬 388 • ⏱️ 1:10:46 • 1d ago
+👁️ 308K • 👍 3K • 💬 413 • ⏱️ 1:10:46 • 1d ago
+
+---
+
+**[This Robot Dog Caught Their Attention🐶 #robot #robotics #robotdog #ruko #gift #foryou](https://www.youtube.com/watch?v=UDHQ-SRpgPE)**
+
+📺 Smarttoy Ruko
+
+👁️ 2K • 👍 41 • ⏱️ 0:24 • 1h ago
 
 ---
 
@@ -204,7 +214,17 @@ Get a free 15-day trial of Odoo's all-in-one business solution and see how it ca
 
 📺 Linus Tech Tips
 
-👁️ 118K • 👍 4K • 💬 312 • ⏱️ 9:31 • 4h ago
+👁️ 233K • 👍 5K • 💬 400 • ⏱️ 9:31 • 8h ago
+
+---
+
+**[AI Just Solved Robotics.](https://www.youtube.com/watch?v=IrGmvFWh3MU)**
+
+AI just brought Robots into the future - they're suddenly good at real work. Ejaaz breaks down a new AI model from Physical ...
+
+📺 In the Loop AI
+
+👁️ 135K • 👍 2K • 💬 279 • ⏱️ 16:52 • 5d ago
 
 ---
 
@@ -216,13 +236,13 @@ Get a free 15-day trial of Odoo's all-in-one business solution and see how it ca
 
 ---
 
-**[AI Just Solved Robotics.](https://www.youtube.com/watch?v=IrGmvFWh3MU)**
+**[Elon Musk&#39;s New Optimus Robot UPGRADE Is Shocking Everyone!](https://www.youtube.com/watch?v=RBpQ_GfNCBU)**
 
-AI just brought Robots into the future - they're suddenly good at real work. Ejaaz breaks down a new AI model from Physical ...
+Tesla's Optimus Gen 3 humanoid robot is getting the biggest upgrade in its short history, and the focus is not on the face or the ...
 
-📺 In the Loop AI
+📺 States 2050
 
-👁️ 134K • 👍 2K • 💬 277 • ⏱️ 16:52 • 5d ago
+👁️ 126K • 👍 2K • 💬 74 • ⏱️ 25:44 • 4d ago
 
 ---
 
@@ -232,37 +252,7 @@ Figure has unveiled The Loop, a massive robotics research facility where 400 hum
 
 📺 DPCcars
 
-👁️ 5K • 👍 46 • 💬 9 • ⏱️ 3:03 • 1d ago
-
----
-
-**[Elon Musk&#39;s New Optimus Robot UPGRADE Is Shocking Everyone!](https://www.youtube.com/watch?v=RBpQ_GfNCBU)**
-
-Tesla's Optimus Gen 3 humanoid robot is getting the biggest upgrade in its short history, and the focus is not on the face or the ...
-
-📺 States 2050
-
-👁️ 125K • 👍 2K • 💬 71 • ⏱️ 25:44 • 4d ago
-
----
-
-**[China Unveils a New Humanoid Robot Soldier at Airshow China 2026](https://www.youtube.com/watch?v=y6YW2kElKjQ)**
-
-For business inquiries: info.prorobots@gmail.com ✓ Instagram: @pro_robotsChina has just revealed what the future of warfare ...
-
-📺 PRO ROBOTS
-
-👁️ 61K • 👍 446 • 💬 75 • ⏱️ 18:54 • 4d ago
-
----
-
-**[iShowSpeed vs ROBOT! 😭💀 One Kick Changed EVERYTHING! 🤖🔥 #Shorts](https://www.youtube.com/watch?v=i3AjyCxL9ck)**
-
-Things got CRAZY when iShowSpeed came face-to-face with a humanoid robot in China! Speed wanted to test how strong ...
-
-📺 Rizzz Cuts
-
-👁️ 90K • 💬 7 • ⏱️ 0:44 • 6d ago
+👁️ 6K • 👍 48 • 💬 11 • ⏱️ 3:03 • 1d ago
 
 ---
 
@@ -276,11 +266,23 @@ tts donations here/ https://streamlabs.com/ishowspeed FOLLOW ME http://link.me/i
 
 ---
 
-**[This is Bianca Censori’s 10-foot-tall talking robot #biancacensori #aiart #artinstallation](https://www.youtube.com/watch?v=shVT2BUE050)**
+**[China Unveils a New Humanoid Robot Soldier at Airshow China 2026](https://www.youtube.com/watch?v=y6YW2kElKjQ)**
 
-📺 Nick vs Art World
+For business inquiries: info.prorobots@gmail.com ✓ Instagram: @pro_robotsChina has just revealed what the future of warfare ...
 
-👁️ 656K • 👍 15K • 💬 2K • ⏱️ 0:45 • 6d ago
+📺 PRO ROBOTS
+
+👁️ 63K • 👍 454 • 💬 75 • ⏱️ 18:54 • 4d ago
+
+---
+
+**[Robots are getting way too athletic 🤖](https://www.youtube.com/watch?v=TNGi-jwpv7Q)**
+
+Robots are getting way too athletic #ishowspeed #jumping #robot #edit #shorts.
+
+📺 lutoredits
+
+👁️ 86K • 👍 1K • 💬 4 • ⏱️ 0:36 • 4d ago
 
 ---
 
