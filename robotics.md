@@ -3,13 +3,13 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-24T08:22:58.421508+00:00'
+updated: '2026-12-24T15:51:18.219033+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- videos
 - social
+- videos
 - news
 ---
 
@@ -17,9 +17,9 @@ data_types:
 
 Robotics research and industry news
 
-**Summary (as of Dec 24, 2026 08:22 UTC):** Top headline: "Europe bets on factory know-how in AI robot race against US, China" (Reuters).
+**Summary (as of Dec 24, 2026 15:51 UTC):** Top headline: "Renesas to Develop Humanoid Chips With Robotics Startup Atom" (Bloomberg.com).
 
-**Last Updated:** December 24, 2026 at 08:22 UTC  
+**Last Updated:** December 24, 2026 at 15:51 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -112,9 +112,9 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
-**[Europe bets on factory know-how in AI robot race against US, China](https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/)**
+**[Renesas to Develop Humanoid Chips With Robotics Startup Atom](https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom)**
 
-Reuters • 15h ago
+Bloomberg.com • 10h ago
 
 ---
 
@@ -126,6 +126,12 @@ IEEE Spectrum • 2d ago
 
 ---
 
+**[China’s robot takeover](https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1)**
+
+Financial Times • 14h ago
+
+---
+
 **[Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale](https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale)**
 
 Today we're introducing The Loop, the largest research facility of its kind dedicated to studying real-world reinforcement learning at fleet scale.
@@ -134,37 +140,23 @@ Figure • 2d ago
 
 ---
 
+**[Renesas and robotics startup Atom agree to develop humanoid robot chips](https://www.reuters.com/technology/renesas-robotics-startup-atom-agree-develop-humanoid-robot-chips-2026-12-24/)**
+
+Reuters • 8h ago
+
+---
+
 **[China’s robotics industry hungers for high-quality data – and a way to find it](https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth)**
 
-South China Morning Post • 5h ago
+South China Morning Post • 12h ago
 
 ---
 
-**[China’s robot takeover](https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1)**
+**[The Next Big AI Winners May Be Robots That Do This One Thing](https://investorplace.com/hypergrowthinvesting/2026/12/the-next-big-ai-winners-may-be-robots-that-do-this-one-thing/)**
 
-Financial Times • 7h ago
+Path Robotics grew recurring revenue 17-fold in 18 months. Its AI-powered welding robots reveal a growing investment opportunity in American manufacturing.
 
----
-
-**[Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing](https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-moves-digit-051120928.html)**
-
-Agility Robotics (NasdaqGM:AGLT) is moving its Digit humanoid robots from pilots into commercial deployments in logistics and automotive manufacturing. Customers such as Amazon and GXO are shifting to longer term Digit subscriptions that focus on warehouse and logistics workflows. The business plans to list via a SPAC transaction, adding a new potential route for investors to gain exposure to humanoid robotics. The shift of Digit into real world logistics and manufacturing work is important,...
-
-Yahoo Finance • 1d ago
-
----
-
-**[Renesas to Develop Humanoid Chips With Robotics Startup Atom](https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom)**
-
-Bloomberg.com • 2h ago
-
----
-
-**[Robots build solar farms as US solar power growth faces labor shortage](https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/)**
-
-One robot can install 600 solar panels per day in tandem with a human coworker.
-
-Ars Technica • 2d ago
+InvestorPlace • 1d ago
 
 ---
 
@@ -174,11 +166,19 @@ Gizmodo • 1d ago
 
 ---
 
+**[Figure AI builds robot training hub with 400 humanoids working nonstop](https://interestingengineering.com/ai-robotics/figure-ai-the-loop-400-humanoid-robots)**
+
+Figure AI's The Loop houses 400 humanoid robots that learn household tasks through continuous real-world training and shared experiences.
+
+Interesting Engineering • 1d ago
+
+---
+
 **[Exclusive: Foundry Robotics Secures $40M from Palmer Luckey’s Erebor](https://www.tectonicdefense.com/exclusive-foundry-robotics-secures-40m-from-palmer-luckeys-erebor/)**
 
 Looks like Palmer Claus is getting an early start on his Christmas deliveries—and the stockings hung up in the new-age robo-factories are getting mighty
 
-Tectonic Defense • 15h ago
+Tectonic Defense • 22h ago
 
 ---
 
@@ -186,101 +186,93 @@ Tectonic Defense • 15h ago
 
 ## YouTube Videos: "robotics"
 
-**[Are the big labs about to eat robotics? – Sergey Levine](https://www.youtube.com/watch?v=ZEheHVY89Iw)**
+**[He Netted the Giant Saw… Then Took It Apart #shorts #robot #robots #robotbattle #robotfighting](https://www.youtube.com/watch?v=b4EVW7JAu_I)**
 
-Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Berkeley. He did some of the foundational work on ...
+📺 Iron Clash Arena
 
-📺 Dwarkesh Patel
-
-👁️ 331K • 👍 3K • 💬 429 • ⏱️ 1:10:46 • 1d ago
+👁️ 447K • 👍 2K • 💬 7 • ⏱️ 0:11 • 4d ago
 
 ---
 
-**[Each Robot Gets Crazier](https://www.youtube.com/watch?v=Teld-6wky0I)**
+**[🦍 Five Sisters Built a Powerful ROBOT! 😱 MONSTER BEAR vs GIANT LEOPARD | The Ultimate Battle!](https://www.youtube.com/watch?v=R6X4f7sBZsM)**
 
-Get a free 15-day trial of Odoo's all-in-one business solution and see how it can make your life easier! Check it out at ...
+Five Sisters Built a Powerful ROBOT! MONSTER BEAR vs GIANT LEOPARD | The Ultimate Battle! Topic:- GIANT ROBOT ...
 
-📺 Linus Tech Tips
+📺 The StoryZone X
 
-👁️ 312K • 👍 6K • 💬 469 • ⏱️ 9:31 • 15h ago
-
----
-
-**[Figure AI Built a Factory of 400 Robot Workers!](https://www.youtube.com/watch?v=CMeo-kO1Vdw)**
-
-400 humanoid robots. One shared AI brain. And a surprising mission: learning how to do your household chores!** Figure AI is ...
-
-📺 Curious Matters
-
-👁️ 138 • 👍 7 • ⏱️ 1:34 • 2h ago
+👁️ 169K • 💬 4 • ⏱️ 9:51 • 3d ago
 
 ---
 
-**[Elon Musk&#39;s New Optimus Robot UPGRADE Is Shocking Everyone!](https://www.youtube.com/watch?v=RBpQ_GfNCBU)**
+**[Check out my latest video! #robot #robotics #technology #engineering #robots](https://www.youtube.com/watch?v=0h0cpyS_vRQ)**
 
-Tesla's Optimus Gen 3 humanoid robot is getting the biggest upgrade in its short history, and the focus is not on the face or the ...
+📺 ChaldeanLabs
 
-📺 States 2050
-
-👁️ 128K • 👍 2K • 💬 76 • ⏱️ 25:44 • 4d ago
+👁️ 2K • 👍 31 • 💬 1 • ⏱️ 0:12 • 4h ago
 
 ---
 
-**[Boston Dynamics Just Upgraded Atlas Robot With Google&#39;s AI Brain (Now It Thinks)](https://www.youtube.com/watch?v=DwEVDYwIliI)**
+**[Two 20-year-olds are building robots to replant forests](https://www.youtube.com/watch?v=Z3VhrZJ2M3Q)**
 
-Boston Dynamics gave Atlas a new AI brain built on Google's Gemini, and the robot can now read a work order, plan a ...
+In Portugal, Marta and Sebastião are working with Claude to build Trovador, a robot designed to climb hard-to-reach terrain and ...
 
-📺 MACHINEKIND
+📺 Claude
 
-👁️ 36K • 👍 380 • 💬 49 • ⏱️ 14:59 • 1d ago
-
----
-
-**[China Unveils a New Humanoid Robot Soldier at Airshow China 2026](https://www.youtube.com/watch?v=y6YW2kElKjQ)**
-
-For business inquiries: info.prorobots@gmail.com ✓ Instagram: @pro_robotsChina has just revealed what the future of warfare ...
-
-📺 PRO ROBOTS
-
-👁️ 66K • 👍 467 • 💬 78 • ⏱️ 18:54 • 4d ago
+👁️ 359K • 👍 5K • 💬 386 • ⏱️ 2:51 • 4d ago
 
 ---
 
-**[Robots are being taught to create copies of themselves—the future is here.](https://www.youtube.com/watch?v=8zNuqUmgH9M)**
+**[These Robot Dogs Are Getting Too Advanced 😳🤖#RobotDogs #Robotics #FutureTech #Technology #Shorts](https://www.youtube.com/watch?v=WOev4w6FXkc)**
 
-📺 Aaron Parnas
+📺 TheBarbarianKing
 
-👁️ 114K • 👍 7K • 💬 801 • ⏱️ 0:53 • 1d ago
-
----
-
-**[AI Just Solved Robotics.](https://www.youtube.com/watch?v=IrGmvFWh3MU)**
-
-AI just brought Robots into the future - they're suddenly good at real work. Ejaaz breaks down a new AI model from Physical ...
-
-📺 In the Loop AI
-
-👁️ 136K • 👍 2K • 💬 279 • ⏱️ 16:52 • 5d ago
+👁️ 33K • 💬 78 • ⏱️ 0:11 • 1d ago
 
 ---
 
-**[Deployable Toggle Mech | 13722A | Vex Override #vexrobotics #robotics #engineering](https://www.youtube.com/watch?v=C3P1nDqt0wM)**
+**[Check out my latest video! #robot #robotics #technology #engineering #robots](https://www.youtube.com/watch?v=sJvr7N1bByY)**
 
-Ppl be asking me so yea #robot.
+📺 ChaldeanLabs
 
-📺 Suscraft
-
-👁️ 1K • 👍 71 • 💬 2 • ⏱️ 2:37 • 5h ago
+👁️ 1K • 👍 28 • ⏱️ 0:12 • 3h ago
 
 ---
 
-**[Step Right Up... For Our Most Realistic Robot Yet! | Wētā Workshop](https://www.youtube.com/watch?v=8u4KjvSGkoY)**
+**[Everything That Moves Will Be Robotic #Shorts](https://www.youtube.com/watch?v=io3Q5n-As6E)**
 
-Our Robotics department has been up to all sort of things this year, including developing our very own WētāBot: a robot we can ...
+NVIDIA founder Jensen Huang tells Cleo Abram that everything that moves will be robotic soon, from cars to humanoid robots.
 
-📺 Wētā Workshop
+📺 RYT
 
-👁️ 216K • 👍 4K • 💬 362 • ⏱️ 5:06 • 2d ago
+👁️ 16K • 👍 299 • 💬 135 • ⏱️ 0:57 • 18h ago
+
+---
+
+**[India Shocked The Entire World 🌎 #win 🇮🇳 #robotics #competition #shorts](https://www.youtube.com/watch?v=71MjaRHLbbE)**
+
+RahiMalik #RahiMalikOfficial #RahiMalikIndia #RahiMalikYouTube #RahiMalikYT #RahiMalikVlogs #RahiMalikCreator ...
+
+📺 Rahi malik
+
+👁️ 144K • 👍 4K • 💬 44 • ⏱️ 0:47 • 4d ago
+
+---
+
+**[HUMANOID X UNREAL at Techfest, IIT Bombay 🤖 #dance #robot #shorts](https://www.youtube.com/watch?v=WSGHG-jUOes)**
+
+The HUMANOID X UNREAL act is now available for live shows, along with many more exciting performances featuring robots!
+
+📺 Bunny_Baby16
+
+👁️ 1.7M • 👍 27K • 💬 217 • ⏱️ 0:50 • 5d ago
+
+---
+
+**[🤖 The Future of Badminton Training Is Here! 🏸 #SportsTechnology #Robot #Innovation #FutureTechnology](https://www.youtube.com/watch?v=3GN2dpEvb6g)**
+
+📺 Mainland Chin
+
+👁️ 4.4M • 👍 60K • 💬 1K • ⏱️ 0:34 • 5d ago
 
 ---
 
