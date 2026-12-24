@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-24T01:44:30.596305+00:00'
+updated: '2026-12-24T08:22:58.421508+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
 - videos
-- news
 - social
+- news
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 24, 2026 01:44 UTC):** Top headline: "Europe bets on factory know-how in AI robot race against US, China" (Reuters).
+**Summary (as of Dec 24, 2026 08:22 UTC):** Top headline: "Europe bets on factory know-how in AI robot race against US, China" (Reuters).
 
-**Last Updated:** December 24, 2026 at 01:44 UTC  
+**Last Updated:** December 24, 2026 at 08:22 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -114,7 +114,15 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 **[Europe bets on factory know-how in AI robot race against US, China](https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/)**
 
-Reuters • 8h ago
+Reuters • 15h ago
+
+---
+
+**[The Top 5 Robotics Stories of 2026](https://spectrum.ieee.org/top-robots-stories-2026)**
+
+Advances in humanoids, embodied AI, and battlefield robots round out the list
+
+IEEE Spectrum • 2d ago
 
 ---
 
@@ -126,25 +134,15 @@ Figure • 2d ago
 
 ---
 
-**[The Top 5 Robotics Stories of 2026](https://spectrum.ieee.org/top-robots-stories-2026)**
+**[China’s robotics industry hungers for high-quality data – and a way to find it](https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth)**
 
-Advances in humanoids, embodied AI, and battlefield robots round out the list
-
-IEEE Spectrum • 1d ago
+South China Morning Post • 5h ago
 
 ---
 
-**[Robotics Company Figure Announces New Research Facility—and It Looks Creepy as Hell](https://gizmodo.com/robotics-company-figure-announces-new-research-facility-and-it-looks-creepy-as-hell-2000855404)**
+**[China’s robot takeover](https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1)**
 
-Gizmodo • 1d ago
-
----
-
-**[These Two Startups’ Robots May Seem Boring But They’re Earning Strong Revenue](https://www.theinformation.com/newsletters/the-electric/two-startups-robots-may-seem-boring-earning-strong-revenue)**
-
-For 11 years, Karl Iagnemma worked at a string of startups attempting to deliver driverless cars that could go anywhere. None of the efforts succeeded. Then, in 2024, he settled on a product that he says has been much more of a commercial sure thing—driverless forklifts.
-
-The Information • 5h ago
+Financial Times • 7h ago
 
 ---
 
@@ -152,13 +150,13 @@ The Information • 5h ago
 
 Agility Robotics (NasdaqGM:AGLT) is moving its Digit humanoid robots from pilots into commercial deployments in logistics and automotive manufacturing. Customers such as Amazon and GXO are shifting to longer term Digit subscriptions that focus on warehouse and logistics workflows. The business plans to list via a SPAC transaction, adding a new potential route for investors to gain exposure to humanoid robotics. The shift of Digit into real world logistics and manufacturing work is important,...
 
-Yahoo Finance • 20h ago
+Yahoo Finance • 1d ago
 
 ---
 
-**[Bay Area robotics boom approaches, Cushman & Wakefield finds - San Francisco Business Times](https://www.bizjournals.com/sanfrancisco/news/2026/12/22/ai-robotics-leasing-bay-area-cushman-wakefield.html)**
+**[Renesas to Develop Humanoid Chips With Robotics Startup Atom](https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom)**
 
-The Business Journals • 1d ago
+Bloomberg.com • 2h ago
 
 ---
 
@@ -170,19 +168,17 @@ Ars Technica • 2d ago
 
 ---
 
-**[From robotics to rail, these were Israel's 10 biggest Seed rounds of 2026](https://www.calcalistech.com/ctechnews/article/ryfiipvbqg)**
+**[Robotics Company Figure Announces New Research Facility—and It Looks Creepy as Hell](https://gizmodo.com/robotics-company-figure-announces-new-research-facility-and-it-looks-creepy-as-hell-2000855404)**
 
-Ten companies raised between $27 million and $71 million in disclosed Seed financing during 2026, as investors backed ambitious teams working across AI, defense, enterprise software and climate technology.
-
-CTech • 1d ago
+Gizmodo • 1d ago
 
 ---
 
-**[Brain adapts to robotic ‘Third Thumb’ almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds)**
+**[Exclusive: Foundry Robotics Secures $40M from Palmer Luckey’s Erebor](https://www.tectonicdefense.com/exclusive-foundry-robotics-secures-40m-from-palmer-luckeys-erebor/)**
 
-The brain can incorporate sensory information from an extra robotic into its existing ‘map’ of the body almost immediately, researchers have shown, demonstrating its extraordinary adaptability.
+Looks like Palmer Claus is getting an early start on his Christmas deliveries—and the stockings hung up in the new-age robo-factories are getting mighty
 
-University of Cambridge • 2d ago
+Tectonic Defense • 15h ago
 
 ---
 
@@ -196,15 +192,7 @@ Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Ber
 
 📺 Dwarkesh Patel
 
-👁️ 308K • 👍 3K • 💬 413 • ⏱️ 1:10:46 • 1d ago
-
----
-
-**[This Robot Dog Caught Their Attention🐶 #robot #robotics #robotdog #ruko #gift #foryou](https://www.youtube.com/watch?v=UDHQ-SRpgPE)**
-
-📺 Smarttoy Ruko
-
-👁️ 2K • 👍 41 • ⏱️ 0:24 • 1h ago
+👁️ 331K • 👍 3K • 💬 429 • ⏱️ 1:10:46 • 1d ago
 
 ---
 
@@ -214,25 +202,17 @@ Get a free 15-day trial of Odoo's all-in-one business solution and see how it ca
 
 📺 Linus Tech Tips
 
-👁️ 233K • 👍 5K • 💬 400 • ⏱️ 9:31 • 8h ago
+👁️ 312K • 👍 6K • 💬 469 • ⏱️ 9:31 • 15h ago
 
 ---
 
-**[AI Just Solved Robotics.](https://www.youtube.com/watch?v=IrGmvFWh3MU)**
+**[Figure AI Built a Factory of 400 Robot Workers!](https://www.youtube.com/watch?v=CMeo-kO1Vdw)**
 
-AI just brought Robots into the future - they're suddenly good at real work. Ejaaz breaks down a new AI model from Physical ...
+400 humanoid robots. One shared AI brain. And a surprising mission: learning how to do your household chores!** Figure AI is ...
 
-📺 In the Loop AI
+📺 Curious Matters
 
-👁️ 135K • 👍 2K • 💬 279 • ⏱️ 16:52 • 5d ago
-
----
-
-**[The Robot Dinosaur Escaped the Box 🦖 #robot #robotics #dinosaur #toys #ruko #unboxing #shorts](https://www.youtube.com/watch?v=6FlyLnqw7iE)**
-
-📺 Smarttoy Ruko
-
-👁️ 1.1M • 👍 6K • 💬 2 • ⏱️ 0:24 • 6d ago
+👁️ 138 • 👍 7 • ⏱️ 1:34 • 2h ago
 
 ---
 
@@ -242,27 +222,17 @@ Tesla's Optimus Gen 3 humanoid robot is getting the biggest upgrade in its short
 
 📺 States 2050
 
-👁️ 126K • 👍 2K • 💬 74 • ⏱️ 25:44 • 4d ago
+👁️ 128K • 👍 2K • 💬 76 • ⏱️ 25:44 • 4d ago
 
 ---
 
-**[400 Figure Humanoid Robots Are Learning Together](https://www.youtube.com/watch?v=QLHJBgnMLFo)**
+**[Boston Dynamics Just Upgraded Atlas Robot With Google&#39;s AI Brain (Now It Thinks)](https://www.youtube.com/watch?v=DwEVDYwIliI)**
 
-Figure has unveiled The Loop, a massive robotics research facility where 400 humanoid robots continuously learn from their ...
+Boston Dynamics gave Atlas a new AI brain built on Google's Gemini, and the robot can now read a work order, plan a ...
 
-📺 DPCcars
+📺 MACHINEKIND
 
-👁️ 6K • 👍 48 • 💬 11 • ⏱️ 3:03 • 1d ago
-
----
-
-**[iShowSpeed vs World&#39;s Most Athletic Robots..](https://www.youtube.com/watch?v=HvfY1vjP0EQ)**
-
-tts donations here/ https://streamlabs.com/ishowspeed FOLLOW ME http://link.me/ishowspeed MERCH - https://speed.store/ ...
-
-📺 IShowSpeed
-
-👁️ 2.2M • 👍 24K • 💬 2K • ⏱️ 8:11 • 3d ago
+👁️ 36K • 👍 380 • 💬 49 • ⏱️ 14:59 • 1d ago
 
 ---
 
@@ -272,17 +242,45 @@ For business inquiries: info.prorobots@gmail.com ✓ Instagram: @pro_robotsChina
 
 📺 PRO ROBOTS
 
-👁️ 63K • 👍 454 • 💬 75 • ⏱️ 18:54 • 4d ago
+👁️ 66K • 👍 467 • 💬 78 • ⏱️ 18:54 • 4d ago
 
 ---
 
-**[Robots are getting way too athletic 🤖](https://www.youtube.com/watch?v=TNGi-jwpv7Q)**
+**[Robots are being taught to create copies of themselves—the future is here.](https://www.youtube.com/watch?v=8zNuqUmgH9M)**
 
-Robots are getting way too athletic #ishowspeed #jumping #robot #edit #shorts.
+📺 Aaron Parnas
 
-📺 lutoredits
+👁️ 114K • 👍 7K • 💬 801 • ⏱️ 0:53 • 1d ago
 
-👁️ 86K • 👍 1K • 💬 4 • ⏱️ 0:36 • 4d ago
+---
+
+**[AI Just Solved Robotics.](https://www.youtube.com/watch?v=IrGmvFWh3MU)**
+
+AI just brought Robots into the future - they're suddenly good at real work. Ejaaz breaks down a new AI model from Physical ...
+
+📺 In the Loop AI
+
+👁️ 136K • 👍 2K • 💬 279 • ⏱️ 16:52 • 5d ago
+
+---
+
+**[Deployable Toggle Mech | 13722A | Vex Override #vexrobotics #robotics #engineering](https://www.youtube.com/watch?v=C3P1nDqt0wM)**
+
+Ppl be asking me so yea #robot.
+
+📺 Suscraft
+
+👁️ 1K • 👍 71 • 💬 2 • ⏱️ 2:37 • 5h ago
+
+---
+
+**[Step Right Up... For Our Most Realistic Robot Yet! | Wētā Workshop](https://www.youtube.com/watch?v=8u4KjvSGkoY)**
+
+Our Robotics department has been up to all sort of things this year, including developing our very own WētāBot: a robot we can ...
+
+📺 Wētā Workshop
+
+👁️ 216K • 👍 4K • 💬 362 • ⏱️ 5:06 • 2d ago
 
 ---
 
