@@ -5,12 +5,12 @@
   "search_query": "robotics",
   "articles": [
     {
-      "headline": "Europe bets on factory know-how in AI robot race against US, China",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5",
-      "pub_date": 1798046210.0,
-      "article_url": "https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/",
+      "headline": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZXVqUHJXU3pGMUd1VmFIR1VxbWpfdGNjVXlsRUtpN0cxQ3JLS2p0R3lGam9xeENSNTFTM3ZmRGlVYk9ZR0Zwc0Vnc1ZDLUZGbWw4bzBOSmRyRGtIVzdPSlFqRGVNZTJFUFVDWUNhTGVBVzkzcHBuZk5GMklSTld0Z3dGR3o4Q1phUXJKU2VCZDBVNU5POEF0Nnk4TFJwVmFCVjBGaGRaY0ptWmlBQ0VxWg?oc=5",
+      "pub_date": 1798089840.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom",
       "image": null,
       "description": null
     },
@@ -25,6 +25,16 @@
       "description": "Advances in humanoids, embodied AI, and battlefield robots round out the list"
     },
     {
+      "headline": "China\u2019s robot takeover",
+      "source": "Financial Times",
+      "source_url": "https://www.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTTZ5TzBfcy14aTRmbFJRYnlLVlpkTkQ0Q0hKTW9zeEphUVhwVXVTYldMVFdqckFyTkxOQU1NSzl3SEVkWXM1STVNOE1hYnQzajlhR25kN3NQdkYtVnBtTHlUeUpyNzdrSVk2TVdlNm1QTmt2V3JTTHRKMGtTQmZZaGJ0d0Y?oc=5",
+      "pub_date": 1798074007.0,
+      "article_url": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale",
       "source": "Figure",
       "source_url": "https://www.figure.ai",
@@ -33,6 +43,16 @@
       "article_url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
       "image": "https://images.ctfassets.net/qx5k8y1u9drj/6wIP07DhNASJtHhhJP7IIY/f34112716eecc690b3e6c79ed63880a7/Open_Graph_Image_-_1200x630.png",
       "description": "Today we're introducing The Loop, the largest research facility of its kind dedicated to studying real-world reinforcement learning at fleet scale."
+    },
+    {
+      "headline": "Renesas and robotics startup Atom agree to develop humanoid robot chips",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR3ozQmRMS0x6ay0xLWt6RFA0aFl5THB1a0VydTVxNDFZM1MxLUU5RnZQRkh1VFVwaENlei11OENSQ1cxNWhDNzNocmpHRndrXy1tb09TWXlDYjhOMUJ5UVlkTjdkRXBsYXdBcDFWa1VpNzMza1dtQS1DT192VFVlMlljU0RsOG5aZ19uU1BkMmJaNDVCV2xpb1VLN0dwWWV0WWZZaVJwYUhFN25yQ2hOMA?oc=5",
+      "pub_date": 1798097651.0,
+      "article_url": "https://www.reuters.com/technology/renesas-robotics-startup-atom-agree-develop-humanoid-robot-chips-2026-12-24/",
+      "image": null,
+      "description": null
     },
     {
       "headline": "China\u2019s robotics industry hungers for high-quality data \u2013 and a way to find it",
@@ -45,44 +65,14 @@
       "description": null
     },
     {
-      "headline": "China\u2019s robot takeover",
-      "source": "Financial Times",
-      "source_url": "https://www.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTTZ5TzBfcy14aTRmbFJRYnlLVlpkTkQ0Q0hKTW9zeEphUVhwVXVTYldMVFdqckFyTkxOQU1NSzl3SEVkWXM1STVNOE1hYnQzajlhR25kN3NQdkYtVnBtTHlUeUpyNzdrSVk2TVdlNm1QTmt2V3JTTHRKMGtTQmZZaGJ0d0Y?oc=5",
-      "pub_date": 1798074250.0,
-      "article_url": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbnJWVjFoUzc3UnF3czlSV1h4RVNFeFJ2MFFhSXR4ZEhtOTZmXzVRWVNGNTRoWWM4WWt0OVZVdm9jREt5ajBjQlF4V093d3JBVXNaaVppSEdwemFiYUcxWk9OWUdhTVJqMVFtRV84UHQ5RENNWFhiVm96QnQ4Z1g2Y0stZHgzOVNLRFVGQVoyVXJ5T3c2Q3A5c29XTTA3TWM?oc=5",
-      "pub_date": 1798002660.0,
-      "article_url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-moves-digit-051120928.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/63716565ebb160136948d580006923133638709010c1ad8a23ec99841e72d121/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Ff3fe598c37375f317d411f77b6895621.jpg",
-      "description": "Agility Robotics (NasdaqGM:AGLT) is moving its Digit humanoid robots from pilots into commercial deployments in logistics and automotive manufacturing. Customers such as Amazon and GXO are shifting to longer term Digit subscriptions that focus on warehouse and logistics workflows. The business plans to list via a SPAC transaction, adding a new potential route for investors to gain exposure to humanoid robotics. The shift of Digit into real world logistics and manufacturing work is important,..."
-    },
-    {
-      "headline": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZXVqUHJXU3pGMUd1VmFIR1VxbWpfdGNjVXlsRUtpN0cxQ3JLS2p0R3lGam9xeENSNTFTM3ZmRGlVYk9ZR0Zwc0Vnc1ZDLUZGbWw4bzBOSmRyRGtIVzdPSlFqRGVNZTJFUFVDWUNhTGVBVzkzcHBuZk5GMklSTld0Z3dGR3o4Q1phUXJKU2VCZDBVNU5POEF0Nnk4TFJwVmFCVjBGaGRaY0ptWmlBQ0VxWg?oc=5",
-      "pub_date": 1798089840.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Robots build solar farms as US solar power growth faces labor shortage",
-      "source": "Ars Technica",
-      "source_url": "https://arstechnica.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2VTWWsydUk4bUViR3pBM2Z0T3h3bm93V0UtS3dNVWlfY3gzZ3lqQnoxdUtkUmRCRGpzZzBCUFFkVC1CaEd2OFVpQ2sxRVpBTy1mUHdUQVhaNVBQYkFMS2QtbjFfSVhLNURLMm1kQ3ZzQU9UdnA1UWdlenJlaERuMWh3ZVNyNjZoRF9zVHZ5cnBFUklyREpScXVCWHFSOHBvYnBGdE1aVWlXQQ?oc=5",
-      "pub_date": 1797884999.0,
-      "article_url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
-      "description": "One robot can install 600 solar panels per day in tandem with a human coworker."
+      "headline": "The Next Big AI Winners May Be Robots That Do This One Thing",
+      "source": "InvestorPlace",
+      "source_url": "https://investorplace.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2NyTUVHUFgydDNneWxsRTN2MElZTWhmU3U4bFBqVnh2OE1WNUZHaDBmejducVl5clZNbWdFZENBLUxYUTQzUENzQS1iTjVDY25OR3RVYW1ERFBaNU9JRnFTNDRleDkwbnF5OEVEWW13ODRsemhwRlV3OFNYZ2x3ZDJ3TXJTZHNvS1FKMEljckZwamhsYWpfQ3llNkhzaG0yNGRpU2h0cWg1Y193RWhKa09EYXhyODg?oc=5",
+      "pub_date": 1798038479.0,
+      "article_url": "https://investorplace.com/hypergrowthinvesting/2026/12/the-next-big-ai-winners-may-be-robots-that-do-this-one-thing/",
+      "image": "https://investorplace.com/wp-content/uploads/2025/04/us-flag-industrial-ai-robotics-1024x576.png",
+      "description": "Path Robotics grew recurring revenue 17-fold in 18 months. Its AI-powered welding robots reveal a growing investment opportunity in American manufacturing."
     },
     {
       "headline": "Robotics Company Figure Announces New Research Facility\u2014and It Looks Creepy as Hell",
@@ -93,6 +83,16 @@
       "article_url": "https://gizmodo.com/robotics-company-figure-announces-new-research-facility-and-it-looks-creepy-as-hell-2000855404",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Figure AI builds robot training hub with 400 humanoids working nonstop",
+      "source": "Interesting Engineering",
+      "source_url": "https://interestingengineering.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWms5RTRBdU11ZXhySkZwRlVDSUNxNEZ4VkE0bjJQRTJCTjA4QmRwcFNVY0owMGhzSGl1amZWMDhUUzFsU1kyWkM0aWhYZ0I3cG96aG9wSUd5MFE2QnVvUDIzaURQS19hNXlLQ1ZiRGx3MlVNVlc1S3NJOXE5YmM5Y2dhRzE4NjBQRXB4UGZn?oc=5",
+      "pub_date": 1797995760.0,
+      "article_url": "https://interestingengineering.com/ai-robotics/figure-ai-the-loop-400-humanoid-robots",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Figure-AI-The-Loop.jpg",
+      "description": "Figure AI's The Loop houses 400 humanoid robots that learn household tasks through continuous real-world training and shared experiences."
     },
     {
       "headline": "Exclusive: Foundry Robotics Secures $40M from Palmer Luckey\u2019s Erebor",
@@ -106,5 +106,5 @@
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-24T08:22:56.160154+00:00"
+  "fetched_at": "2026-12-24T15:51:03.380723+00:00"
 }
