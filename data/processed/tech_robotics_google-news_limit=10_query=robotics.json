@@ -15,16 +15,6 @@
       "description": null
     },
     {
-      "headline": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale",
-      "source": "Figure",
-      "source_url": "https://www.figure.ai",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUWp5aDJNdHQ3cmdna2tpelR5V2luY0hUUFVLTlp5NlV1emdIQ3A3cHRqZ2xpNnN5cTZsQ24tU1VFa0xlY2hyaDRfUWFILWg0Yi0xbFB5X1JpbUZMOXo5c0FCOVNxV2hac2hQYmdTU1RFb1lTWE04eWJsdVF5T202RWRhcW01YXIxQVQtT3h4U2V2S2V6OFI0dVh2ckc?oc=5",
-      "pub_date": 1797897600.0,
-      "article_url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
-      "image": "https://images.ctfassets.net/qx5k8y1u9drj/6wIP07DhNASJtHhhJP7IIY/f34112716eecc690b3e6c79ed63880a7/Open_Graph_Image_-_1200x630.png",
-      "description": "Today we're introducing The Loop, the largest research facility of its kind dedicated to studying real-world reinforcement learning at fleet scale."
-    },
-    {
       "headline": "The Top 5 Robotics Stories of 2026",
       "source": "IEEE Spectrum",
       "source_url": "https://spectrum.ieee.org",
@@ -35,24 +25,34 @@
       "description": "Advances in humanoids, embodied AI, and battlefield robots round out the list"
     },
     {
-      "headline": "Robotics Company Figure Announces New Research Facility\u2014and It Looks Creepy as Hell",
-      "source": "Gizmodo",
-      "source_url": "https://gizmodo.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVZGVlV2Zi1XczdCSWhTbUlVSm1hUkxFU0V2VGphZEszT01aLUJrWVkwa1FkdEtkaE93MEI4VWc3VHhnWnJCdE53ekxQOHRWVXhtbFdHcEI3WWl3dGtZR1h5d3daWGR4ai1iZTQ5ODQwUTVmVHBZZlF2dUJja1BoWjZQWnVmcUR6Uy03cVpjbVpMOWI3UlBTN3hOci1OQ2ZHLTlvQUtrd3pPTGhONWk1bGZoX3o?oc=5",
-      "pub_date": 1797969601.0,
-      "article_url": "https://gizmodo.com/robotics-company-figure-announces-new-research-facility-and-it-looks-creepy-as-hell-2000855404",
+      "headline": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale",
+      "source": "Figure",
+      "source_url": "https://www.figure.ai",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUWp5aDJNdHQ3cmdna2tpelR5V2luY0hUUFVLTlp5NlV1emdIQ3A3cHRqZ2xpNnN5cTZsQ24tU1VFa0xlY2hyaDRfUWFILWg0Yi0xbFB5X1JpbUZMOXo5c0FCOVNxV2hac2hQYmdTU1RFb1lTWE04eWJsdVF5T202RWRhcW01YXIxQVQtT3h4U2V2S2V6OFI0dVh2ckc?oc=5",
+      "pub_date": 1797897600.0,
+      "article_url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+      "image": "https://images.ctfassets.net/qx5k8y1u9drj/6wIP07DhNASJtHhhJP7IIY/f34112716eecc690b3e6c79ed63880a7/Open_Graph_Image_-_1200x630.png",
+      "description": "Today we're introducing The Loop, the largest research facility of its kind dedicated to studying real-world reinforcement learning at fleet scale."
+    },
+    {
+      "headline": "China\u2019s robotics industry hungers for high-quality data \u2013 and a way to find it",
+      "source": "South China Morning Post",
+      "source_url": "https://www.scmp.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQTV2YmlGaDg3UTl0ZWptYXR4RWJLY3N3dmVnLUlDMmx3Z0otN1BZR1MzdlpaRzNEb0RDYTVaVE9kclFXcVluaHRZOWtLd1VuRGRFUC1wUXZsbkNOWDgzUXRNeHRlQklFNUdLd0tZZmR0VWgwcjEtcGx1VFYzdTRoWjVsdUdSREhJb0hkWk14VnQ2NThOdHota1RJYlpuNTVzMmVMS0EwWm5QRHFQaEdkeXVMLURxblh4c1VyRExFMlVONFFnaFFmWlNDONIBywFBVV95cUxOVWpSdzdUeEZHeUlaRlBmd2VRUjlUYkwzREtaMFZLTW9HVERPUm9sMG5YalItMlE2Sjl2SThxcmpOcURWUVl3cWhEczBaQXFELXZPRUVyYkRfbHVjTWhUWDliczNVYlM0SHJ6ODlNak5JS2w4V2l1Sk9VU0lHTzEtTi1zNnpQRE5GOGhWOHlyRVU0WTFyaERWWTZPQ1FzdlBfMVJLYndpNWtNcWlpNkFjZnczVUtabDZPTEhBekcyTW9DVmd1V3NEVjJGNA?oc=5",
+      "pub_date": 1798081216.0,
+      "article_url": "https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth",
       "image": null,
       "description": null
     },
     {
-      "headline": "These Two Startups\u2019 Robots May Seem Boring But They\u2019re Earning Strong Revenue",
-      "source": "The Information",
-      "source_url": "https://www.theinformation.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT2h1cVVFajA1R2ZHMDBBektwMUF4b1BuZjhuNlNUSExRYkxQdE9YeTIwQkx2VTlsdWVteE5ZMWdGSV9pXzJYVmFjUTR4M2FKdmFRWmVyMzRCNTBVS0JRUzgzVFFpYklhT2hfZUdXVU5ZZlVqamZ1Yk1wZ2RvbWg2QWV3R2ZxcTdnVk1DRXAtUkVITzlaQmpmQnZZRGRkTkV3TVNDN25EcmtqNFM2RkVzZFZoelg?oc=5",
-      "pub_date": 1798056060.0,
-      "article_url": "https://www.theinformation.com/newsletters/the-electric/two-startups-robots-may-seem-boring-earning-strong-revenue",
-      "image": "https://tii.imgix.net/production/articles/18426/f4af6050-a99b-4764-be40-cd5660a2bb50-QXJWVD.jpeg?fm=jpg&auto=compress&w=1200&frame=0",
-      "description": "For 11 years, Karl Iagnemma worked at a string of startups attempting to deliver driverless cars that could go anywhere. None of the efforts succeeded. Then, in 2024, he settled on a product that he says has been much more of a commercial sure thing\u2014driverless forklifts."
+      "headline": "China\u2019s robot takeover",
+      "source": "Financial Times",
+      "source_url": "https://www.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTTZ5TzBfcy14aTRmbFJRYnlLVlpkTkQ0Q0hKTW9zeEphUVhwVXVTYldMVFdqckFyTkxOQU1NSzl3SEVkWXM1STVNOE1hYnQzajlhR25kN3NQdkYtVnBtTHlUeUpyNzdrSVk2TVdlNm1QTmt2V3JTTHRKMGtTQmZZaGJ0d0Y?oc=5",
+      "pub_date": 1798074250.0,
+      "article_url": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1",
+      "image": null,
+      "description": null
     },
     {
       "headline": "Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing",
@@ -65,12 +65,12 @@
       "description": "Agility Robotics (NasdaqGM:AGLT) is moving its Digit humanoid robots from pilots into commercial deployments in logistics and automotive manufacturing. Customers such as Amazon and GXO are shifting to longer term Digit subscriptions that focus on warehouse and logistics workflows. The business plans to list via a SPAC transaction, adding a new potential route for investors to gain exposure to humanoid robotics. The shift of Digit into real world logistics and manufacturing work is important,..."
     },
     {
-      "headline": "Bay Area robotics boom approaches, Cushman & Wakefield finds - San Francisco Business Times",
-      "source": "The Business Journals",
-      "source_url": "https://www.bizjournals.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdEYzQmY5V1Zsb3NKQkpPV0llWENjcUxWY1RheUhBbUUyaXo1cE1fRkV4TkpfclR2WVo5VmFBUElWUUhULWxKZGxvZlZ3eGQxOFpUd2lPN2lHRUhWR1UxOEUyU3VWYmtOdWVFa2VUZVB5Wm0yc1A0Z1JyMHdxNkhMYnk5aTBpR3BNSnRsMUE2dGNHUm5JbS0wdXFKcjFIeHB3dG5SX3FCRVRFUVVQ?oc=5",
-      "pub_date": 1797949920.0,
-      "article_url": "https://www.bizjournals.com/sanfrancisco/news/2026/12/22/ai-robotics-leasing-bay-area-cushman-wakefield.html",
+      "headline": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZXVqUHJXU3pGMUd1VmFIR1VxbWpfdGNjVXlsRUtpN0cxQ3JLS2p0R3lGam9xeENSNTFTM3ZmRGlVYk9ZR0Zwc0Vnc1ZDLUZGbWw4bzBOSmRyRGtIVzdPSlFqRGVNZTJFUFVDWUNhTGVBVzkzcHBuZk5GMklSTld0Z3dGR3o4Q1phUXJKU2VCZDBVNU5POEF0Nnk4TFJwVmFCVjBGaGRaY0ptWmlBQ0VxWg?oc=5",
+      "pub_date": 1798089840.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom",
       "image": null,
       "description": null
     },
@@ -85,26 +85,26 @@
       "description": "One robot can install 600 solar panels per day in tandem with a human coworker."
     },
     {
-      "headline": "From robotics to rail, these were Israel's 10 biggest Seed rounds of 2026",
-      "source": "CTech",
-      "source_url": "https://www.calcalistech.com",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WMnRGeE0xbFRsTVNrS3NzbFN3Vy1jS2JSaF9XU3NZN0RjQkZ6SFgzWXR0SlJ4UUUyLWdIOEJLRW83eGxLSkZLMF9lSWJLUS1MLXBkbVZNMEpibW9NODhyRlBVcFUyWnl5?oc=5",
-      "pub_date": 1797933300.0,
-      "article_url": "https://www.calcalistech.com/ctechnews/article/ryfiipvbqg",
-      "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/07/27/Hyf47kBrGx/Hyf47kBrGx_0_82_2007_1130_0_large.jpg",
-      "description": "Ten companies raised between $27 million and $71 million in disclosed Seed financing during 2026, as investors backed ambitious teams working across AI, defense, enterprise software and climate technology."
+      "headline": "Robotics Company Figure Announces New Research Facility\u2014and It Looks Creepy as Hell",
+      "source": "Gizmodo",
+      "source_url": "https://gizmodo.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVZGVlV2Zi1XczdCSWhTbUlVSm1hUkxFU0V2VGphZEszT01aLUJrWVkwa1FkdEtkaE93MEI4VWc3VHhnWnJCdE53ekxQOHRWVXhtbFdHcEI3WWl3dGtZR1h5d3daWGR4ai1iZTQ5ODQwUTVmVHBZZlF2dUJja1BoWjZQWnVmcUR6Uy03cVpjbVpMOWI3UlBTN3hOci1OQ2ZHLTlvQUtrd3pPTGhONWk1bGZoX3o?oc=5",
+      "pub_date": 1797969601.0,
+      "article_url": "https://gizmodo.com/robotics-company-figure-announces-new-research-facility-and-it-looks-creepy-as-hell-2000855404",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "Brain adapts to robotic \u2018Third Thumb\u2019 almost instantly, study finds",
-      "source": "University of Cambridge",
-      "source_url": "https://www.cam.ac.uk",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR1ltZFdHdjNVQ18wV2MzWVBzMndXZW9reFdyc0ZfRFFQQ3NjYmpMcDlPR2lRTnVzeE9ISEZSTlgtSERqZnh2LVhuTXlLYUR2bmE0QjBCSlMxRVNfakRiWllwUGJVbUtRUXppZXFpZ2NIODBHNEJtbDY2N05KNFhFX3E4ak4xWGQxZG9tS1c3QWllWnV6M19rakIyVjBGT1lCOVE?oc=5",
-      "pub_date": 1797847200.0,
-      "article_url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-      "image": "https://www.cam.ac.ukTHIRD_THUMB_2024_2 dp.jpg",
-      "description": "The brain can incorporate sensory information from an extra robotic into its existing \u2018map\u2019 of the body almost immediately, researchers have shown, demonstrating its extraordinary adaptability."
+      "headline": "Exclusive: Foundry Robotics Secures $40M from Palmer Luckey\u2019s Erebor",
+      "source": "Tectonic Defense",
+      "source_url": "https://www.tectonicdefense.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVFRyUXVzSjcySmJkbUctQ0ptbjduOTJWb2FWRnRxQk9lNEZLT1JIVXA0RnpPdk9QQ1pxTWIwdjlqRm5DaGYxVHExSGVlN0pZQktZSldhV1RYUzl3QjZZUjlGN21FSEhMVUlzQ0ZoenFWVkJEVHBtSmMtVU4xZWlxaTVhTzNneHdUSHZFVDVxN3FOWEtIVkFSckxGckdoTmc?oc=5",
+      "pub_date": 1798046173.0,
+      "article_url": "https://www.tectonicdefense.com/exclusive-foundry-robotics-secures-40m-from-palmer-luckeys-erebor/",
+      "image": "https://www.tectonicdefense.com/wp-content/uploads/2026/12/foundryroboticserebor.jpg",
+      "description": "Looks like Palmer Claus is getting an early start on his Christmas deliveries\u2014and the stockings hung up in the new-age robo-factories are getting mighty"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-24T01:44:16.865106+00:00"
+  "fetched_at": "2026-12-24T08:22:56.160154+00:00"
 }
