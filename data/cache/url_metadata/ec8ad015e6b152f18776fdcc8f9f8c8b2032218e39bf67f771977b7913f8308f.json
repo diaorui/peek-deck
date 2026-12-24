@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-24T01:43:57.079849+00:00",
+  "data": {
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "title": "Hacker News sentiment towards AI labs",
+    "description": "I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.",
+    "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
+    "favicon": "https://www.adriankrebs.ch/favicon.svg?v=2",
+    "site_name": null,
+    "author": null,
+    "keywords": null
+  }
+}
