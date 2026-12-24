@@ -19,6 +19,20 @@
       "site_name": "Decrypt"
     },
     {
+      "title": "Notes on a design for a Bitcoin cryptography upgrade",
+      "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade",
+      "hn_url": "https://news.ycombinator.com/item?id=51032204",
+      "author": "lexandstuff",
+      "points": 2,
+      "num_comments": 0,
+      "created_at": "2026-12-24T02:23:28Z",
+      "object_id": "51032204",
+      "image": "https://opengraph.githubassets.com/b287b3f146653696bfc5018f7fc2577c072eea5acb7f70b9fb5916574e6e1928/anthropics/crypto-notes",
+      "description": "Contribute to anthropics/crypto-notes development by creating an account on GitHub.",
+      "favicon": "https://github.githubassets.com/favicons/favicon.png",
+      "site_name": "GitHub"
+    },
+    {
       "title": "Zero-knowledge proofs that an XOR seed split recovers your Bitcoin key",
       "url": "https://github.com/hatgit/hatxor",
       "hn_url": "https://news.ycombinator.com/item?id=50985924",
@@ -129,23 +143,9 @@
       "description": "Behind the scenes of myNoise. Personal notes from the St\u00e9phane, the creator of myNoise.",
       "favicon": "https://mynoise.net/Pix/Favicon/apple-touch-icon.png",
       "site_name": "myNoise"
-    },
-    {
-      "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "hn_url": "https://news.ycombinator.com/item?id=50968353",
-      "author": "f6v",
-      "points": 1891,
-      "num_comments": 562,
-      "created_at": "2026-12-19T18:29:30Z",
-      "object_id": "50968353",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": null
     }
   ],
-  "total_hits": 10,
+  "total_hits": 11,
   "has_metadata": true,
-  "fetched_at": "2026-12-24T01:43:57.128138+00:00"
+  "fetched_at": "2026-12-24T08:22:20.198557+00:00"
 }

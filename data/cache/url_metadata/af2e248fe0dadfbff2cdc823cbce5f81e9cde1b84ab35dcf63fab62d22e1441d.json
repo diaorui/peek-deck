@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-24T08:22:19.729148+00:00",
+  "data": {
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "title": "Firecracker vs. gVisor for AI Agent Sandboxes | E2B",
+    "description": "Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.",
+    "image": "https://e2b.dev/api/og?title=Firecracker%20vs.%20gVisor%20for%20AI%20Agent%20Sandboxes",
+    "favicon": "https://e2b.dev/apple-icon.png?apple-icon.2h_70q4cu8mj-.png",
+    "site_name": "E2B",
+    "author": "basement.studio",
+    "keywords": null
+  }
+}

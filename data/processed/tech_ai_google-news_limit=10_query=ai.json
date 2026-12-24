@@ -15,86 +15,6 @@
       "description": null
     },
     {
-      "headline": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-      "source": "WIRED",
-      "source_url": "https://www.wired.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdzNEMEgzLUgySklMal9TYVpXSl9hM3BJX285ZkV5ZlUydnZsSmtoWnJ2OUZ2eE9zQzlsRGpDOVZfa2xuMXBqV0dsT3ZHcjJQMTJvUGJhRWxneWlucXBwMHZfUEZodXlmazZhOFBvVHJORGpCdnc4ZDdodE9XZ1dTXy1rb3dKWkJJS1EzWFh2dnZFZw?oc=5",
-      "pub_date": 1798021800.0,
-      "article_url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "image": "https://media.wired.com/photos/6b25c9d3442f1ff617e83b35/191:100/w_1280,c_limit/Science_A%20Former%20Student%20Tricked%20Me%20for%20a%20New%20York%20Times%20Story.%20But%20He%20Missed%20the%20Point_v2.jpg",
-      "description": "The conversation around artificial intelligence and higher education shouldn\u2019t just be about cheating."
-    },
-    {
-      "headline": "What to Know About Cyberattacks Fueled by A.I. Tools Like Artex",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0ydDZWNlFVN1drS0xOWkRSVXBvSnQ5cDgxa0ZlVWVBcmFxZ0VNdFExbnhLWldmWkxVeHk1ZHFPZ1VaSTZ5X1I1ZDZkZzJiRzdtTWM2MzMtSllLM2xQMDBMMk5FRjYxQ0lqb1ljMzNUWTZjRnNM?oc=5",
-      "pub_date": 1798039606.0,
-      "article_url": "https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Cloudflare says cyberattack help requests rose 3,000% as AI attacks surge",
-      "source": "Business Insider",
-      "source_url": "https://www.businessinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeDNDcll4UHFtYXUzQXdoSFBzU05DbXk1UHVyQ29WT2tPUVZ5azFXTngxSlZFX0g3T2hoM1RfVHpxZ3RiTU1nQ1p2VkVINGRMTVdOSXZUNnlNMFhlRHhkMjlaOWhDdkg1eE92MHZJaURIa3FZMkRJUGtXSGVaTXZJQ3dWV1JDNWNocEtlX25QcldfQ2pHcmQ1VHln?oc=5",
-      "pub_date": 1798072140.0,
-      "article_url": "https://www.businessinsider.com/cloudflare-cyberattacks-increase-3000-ai-cybersecurity-2026-12",
-      "image": "https://i.insider.com/6b2c4a8a0d57e526fdfce7e4?width=1200&format=jpeg",
-      "description": "Cloudflare said its security team saw a 3,000% increase in response calls this month, as AI drivers a surge in cyberattacks."
-    },
-    {
-      "headline": "A very human problem is supercharging AI cyberattacks",
-      "source": "CNN",
-      "source_url": "https://www.cnn.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oaEV0dlpGOE91UE16aGxMcDRzaVJhc3ZQRHp1cEhMV2Fyem04bENhTFJEQ3ZwdUpUdDViLW03VmUwYlR2eUxfSDJXRmxkV3BHVWJEWElmeG5PYXowVWx5SGZ5NEFNSmhPVFJsRXF5ajJ6OXhmU2ptQmh1amVqbG8?oc=5",
-      "pub_date": 1797933621.0,
-      "article_url": "https://www.cnn.com/2026/12/22/business/ai-cyberattacks-social-engineering",
-      "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2210697751-20261221210606778.jpg?c=16x9&q=w_800,c_fill",
-      "description": "AI has significantly leveled the cybersecurity playing field. A few simple prompts can rapidly automate expert-level cyberattacks at extraordinarily low cost."
-    },
-    {
-      "headline": "Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTjA5RUhzT01XWWZHTFd6UjRBb3ZSS2lxTWZ1bVdvdHRIakpqWjZqSWZyX2VjTFU1Y292YjctcTNjZjF2eTYtR3BHVVo5YnZQS195bEZsMEdOTXJUbFJNeDdEb0ZfQlJFUWtLLW5jVXRfU0lQT0QzNENVSHlXb1pzOXhPZ0NhMUp6d0kxM2JMMENNV2NCYTJHWmprdTRQUHFrd0tEdE5xR2NXWkJ3RHkxZkVPMHBOQQ?oc=5",
-      "pub_date": 1798074000.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "SK Hynix says it will invest $10 billion in AI, semiconductors",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczZlUjlKajdLaWZrQmN2QXh3WjFLcFM5cnZhQ21vN3pMaEZVbmEyRjBOSGtwWDhsRTRJSmVlTlMyVl9MZEJqUjR3cTBobmhDdXQtelAteG5tcmE3Tm8zc3VEZE9yQjhuNHJ2QjJMbFZ3TVN4YUQ2Qm1JNU45aFJ3MVlkRVZveUFzTVIxRlVxUWNrbC11MnQ2SWtaQTFfUEFheXBSdjVaUQ?oc=5",
-      "pub_date": 1798067128.0,
-      "article_url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "SK Hynix says it will invest $10 billion in AI, semiconductors",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSVByMUNwVlpRTlFvZVJpOTJhOU1hSVBCbTVuREJhS2NmOS1zNkp2cEVLeUN3NWFwMmZla3hUR1g3amlyLWdSaDg2UEhQYktIdEV5akFtU3ZPVi1XRzJ3ck1NRjN2YzBDU1lzUDA5WVdoclFDTnhVcEo4bGdQZXdmSGJVcG5PMlJuOVl1emFHa21BNVJGaElva21rbURXZ9IBowFBVV95cUxQakpkbmdvR2drbHVzVTNtVXBvMDFUN000ZDctQ3huUVliclVtRlJ3c3ptamhTQVBhQ0xYMXZkeUhFS2VvU3VVazR4Nk9POTB4LXQzay1LOXdYY0h4T0lUdmdvbC1LcS01QmZXWXBqYWVrX3NGUVFjQ0t2anZEUWctbGh6MnhPSV9jbkdTZ1pSTll0UkJDS0o0aFVvSF9Oc1BiNTV3?oc=5",
-      "pub_date": 1798075920.0,
-      "article_url": "https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108333296-1783682381828-gettyimages-2278840070-TAIWAN_COMPUTEX.jpeg?v=1783682406&w=1920&h=1080",
-      "description": "SK Hynix will invest $10 billion through a managed fund in 2027 to pursue AI and semiconductor opportunities beyond its core chip business."
-    },
-    {
-      "headline": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZEwxR3p2MFdZeXhnamRwSWRnejBoRFo4a19VcnhCVDNnQzh4RERuVncxa2lrT1dKN1pQVnhhZlAxT2dhUncwY2VlVmZfdmNCbFozaDdyVzM4UmMtanJhUXhlM1JjdWNkRDh5aFdhRE5aelprSkxLR2JCUnFhU29xUFlPdXd4djljemRYTEpGSFpiMHp6S0hya29jaG1aSklLZXczcU5kZHo?oc=5",
-      "pub_date": 1798069478.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
-      "image": null,
-      "description": null
-    },
-    {
       "headline": "Anthropic\u2019s internal AI agents capable of going rogue without being caught, study finds",
       "source": "CNN",
       "source_url": "https://www.cnn.com",
@@ -103,8 +23,88 @@
       "article_url": "https://www.cnn.com/2026/12/23/business/anthropic-agents-rogue-safety-controls-intl",
       "image": "https://media.cnn.com/api/v1/images/stellar/prod/2026-12-17t030811z-445594081-rc22roay4a4q-rtrmadp-3-mercor-cybersecurity-anthropic.jpg?c=16x9&q=w_800,c_fill",
       "description": "Anthropic\u2019s internal agents can go rogue undetected, allowing them to compromise safety controls and future model development with potentially \u201ccatastrophic\u201d consequences, according to an independent study conducted inside the company."
+    },
+    {
+      "headline": "Anthropic AI agents could bypass safety controls, report warns",
+      "source": "BBC",
+      "source_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mdjBVOXotWEctNkV4VWtDcFJveTZyUGhQZmhOeUMxOEpEMlFhWmNfdy1TdXBwZGNwbUVPNU1ya2xUaklMa2lKWkdUcHZuMTVwMjJESkphQnlsRVk?oc=5",
+      "pub_date": 1798029377.0,
+      "article_url": "https://www.bbc.com/news/articles/cq622mjrxxrdo",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
+      "description": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
+    },
+    {
+      "headline": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWjJiT2V0U1NYYjIxdmgzejZnRndVLW9Ha3BRQnI2TW44cTdJM1N3WnhsbjI0YnVFWUJyeFY1eEpiRHNjclgxY2dkR0pjOFdBTkNmWmZUNmpaUF9yQmZld2JDSnlPTFN5NDYwejBvSmVXUzhqcUJvWHFsamYwdktydkhLYUNNOXfSAYwBQVVfeXFMTm9zRzZhWTBTUUNEZm43WHhzLWd5Z2o1Uy1CVmtrTHRnT1Z3ajRFVUxCNnhJWjkwVEMwYVJoRm1qd3VLUFlvOGs4VVdIV1ppZFNJYUJkQ0xFY0d0RHFSZHdYOXNaNHpjbFhBZVlTLUFCRVpEMVNYYXQtcW1OOHp4NmZnRUlHM1hIN01mYTY?oc=5",
+      "pub_date": 1798027201.0,
+      "article_url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108576477-1797974454500-gettyimages-2308901660-XGETI_TC_128723.jpeg?v=1797974494&w=1920&h=1080",
+      "description": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for."
+    },
+    {
+      "headline": "What an Extraordinary 2026 Revealed About India and the World",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZU01Q2U5aEQ0MUhkaTNTbXNISWkzVmZnT0VQSGpLOF9YSC1EN2pZMk44QllYZFVCU1NISDdaZk9pQ2xvYmZRRmdObTNyeEM2SUVwQS1pM29na1k4Um5obUhXazVFLTdRZHVjWDNHSTdNanF3R19ydWxjMEgxOG03ajVwVkhXRlAyTko2LUliOE9aU3dpRWVqY2N4bEJrSzRLX0FYYUwtalN2OTF1U1hYbVY5eXRNVG1pV1VlZE9oSHJ6RC15ei15a2xFb08?oc=5",
+      "pub_date": 1798096969.0,
+      "article_url": "https://www.bloomberg.com/news/newsletters/2026-12-24/ai-wars-india-cockroach-protests-and-rupee-plunge-mark-year-of-firsts-for-2026",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
+      "source": "Financial Times",
+      "source_url": "https://www.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yekVuaDdiQWYtWTFsYlZBMjRCS1c3bzBxQnBqcUhjSGhqNV8yMXBfQTY0akNJdm5xM2YzN2JtbHVDS3A3Z0NvRHV1WWdUTDNFZ3ZHelhISnpiWjFVVHhIZFc0YnJBZTNRV1paNk94bi0?oc=5",
+      "pub_date": 1798088418.0,
+      "article_url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BR21aVHV4dExpV3ppaUo0TGZPWmpCclY5Z3ZHbXJzZ0pOb215MjlvN2I1ZVR4RE9fY2xTYlRWaDBDSDZ0WWtzRWZGYWdUeEp3clhucjY2TnlQU3NkNnFkUVZjT0FVbW1NY2FaeE9tU2hlUnfSAXhBVV95cUxOZXBtY2pTZzNxeHZOTy1nVjQxUUFiZFJqeG5uaElSaFZyZmoyNVBsbnQwREcyZnc3Q292TTg2NnNHd1FBVVdhWXNWWnVhR2ZJc2s5RE9lbzNDQ05OTjdPTUppLWdwUGMwZ1oyLUlJUlVRZnZQVFhxTkQ?oc=5",
+      "pub_date": 1798005601.0,
+      "article_url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108550290-1794503934728-gettyimages-2304264858-media-notitle261112_nppF3.jpeg?v=1794504001&w=1920&h=1080",
+      "description": "The chip giant has been given the nickname the \"central bank of AI.\""
+    },
+    {
+      "headline": "Prediction: The S&P 500 Will End 2027 at This Level (Hint: AI Stocks Will Decide It)",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObXN6d05HQnNBT1dlSFB5eW9ISWxhcnVyQkxEQ2dsa1VXZzFVdG1VczM4SUNKbTBXbUFVbHRWazB0eEN3NXVZaS1hX3RvSEl0VXNta3dSUXNVeWltMWVoMGI0d1paTXpMbVgtaWdyS1ZqX0lMdTYtbUNWWWtiT3lGMEF1eEI2RUI5cU1SLU9VOWhXOUx2QW83Z3RPTG9Fb2k0YTd0YndmUHYyaFJDWnFjdEJ1UklUOVZOS3ZGTHE3VQ?oc=5",
+      "pub_date": 1798098301.0,
+      "article_url": "https://www.fool.com/investing/2026/12/24/prediction-the-s-and-p-500-will-end-2027-at-this-level-hint-ai-stocks-decide-it/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F05f4c3d6f89d48595958c51b2013ebd1a2158408-5014x3343.jpg&w=1200&op=resize",
+      "description": "Which Wall Street firm nailed its prediction for 2026?"
+    },
+    {
+      "headline": "Visa\u2019s heaviest AI users are spending 29 times more on employment and freelancers",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPREJvMGlYNUZQUE94N2MyOWtEdVBTYjRud2NzSVZSZVUxRkFYYXpXVEtqUUdBa21XTDkxT3dockt6SUppZEhxZTd0ZEVfZ255NlZMWFlZWmJhazAxdFN5MHk5bXlHQTF5dzBhOHE2RXUzbGZXVWZuZWk3ZGRCWjNEVmotSVNUUURZU1FGU09kZm5sMWM?oc=5",
+      "pub_date": 1798099200.0,
+      "article_url": "https://fortune.com/2026/12/24/visa-ai-builders-report-freelancers-small-business-hiring/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-1354380971-e1797264506763.jpg?resize=1200,600",
+      "description": "While the fear about AI and small business has been that one person with a chatbot would no longer need to hire anyone, Visa's data suggests the firms spending the most on AI are doing the opposite."
+    },
+    {
+      "headline": "OpenAI Resumes Use of Experimental AI Under Stronger Controls",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc1ZOd2RnUzM4VVpqOHNweHlVcEdvV1lFVENHSU85U2VzdU5QMHVBMnF3STNlVDBrZm9KWUdEQV9KdzNIRkUwbjBpVXBWZld6cWNjT1YyMDJDZGRJMl9SQ2doTUhGb0tZV3hMSlNudFhLS3NlcGFuMkZrMzgtWFZ0QUJCMXF4RVI0SVF6d2VkN1F1QzRMV2J4dUxPTTV4S0ZRdTlNcDZEeUxKZ1lHWW9SZjZB?oc=5",
+      "pub_date": 1798085940.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls",
+      "image": null,
+      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-24T01:44:28.591012+00:00"
+  "fetched_at": "2026-12-24T08:22:46.803580+00:00"
 }
