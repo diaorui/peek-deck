@@ -5,6 +5,36 @@
   "search_query": "robotics",
   "articles": [
     {
+      "headline": "Europe bets on factory know-how in AI robot race against US, China",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5",
+      "pub_date": 1798046210.0,
+      "article_url": "https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Exclusive: Foundry Robotics Secures $40M from Palmer Luckey\u2019s Erebor",
+      "source": "Tectonic Defense",
+      "source_url": "https://www.tectonicdefense.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVFRyUXVzSjcySmJkbUctQ0ptbjduOTJWb2FWRnRxQk9lNEZLT1JIVXA0RnpPdk9QQ1pxTWIwdjlqRm5DaGYxVHExSGVlN0pZQktZSldhV1RYUzl3QjZZUjlGN21FSEhMVUlzQ0ZoenFWVkJEVHBtSmMtVU4xZWlxaTVhTzNneHdUSHZFVDVxN3FOWEtIVkFSckxGckdoTmc?oc=5",
+      "pub_date": 1798046173.0,
+      "article_url": "https://www.tectonicdefense.com/exclusive-foundry-robotics-secures-40m-from-palmer-luckeys-erebor/",
+      "image": "https://www.tectonicdefense.com/wp-content/uploads/2026/12/foundryroboticserebor.jpg",
+      "description": "Looks like Palmer Claus is getting an early start on his Christmas deliveries\u2014and the stockings hung up in the new-age robo-factories are getting mighty"
+    },
+    {
+      "headline": "Santa's new helpers: Robots, AI and autonomous trucks",
+      "source": "Axios",
+      "source_url": "https://www.axios.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOVptdWRZc1R3bVgyV0VMeFlxTHB4MDJsMFFLOEo1aERKb043UThXYVd3VGhxcFlZMGppQ1phR3E1NkVxcDh5aWpGQ2xpc1pPeE5yMEJtWDhhNG1RTFNEYkJSbnVDVWhMZG1ycHhRU2wxOWJtWjdtdGMxbzlVOTdQTTRxMGI1UQ?oc=5",
+      "pub_date": 1798109204.0,
+      "article_url": "https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
       "source": "Bloomberg.com",
       "source_url": "https://www.bloomberg.com",
@@ -15,21 +45,51 @@
       "description": null
     },
     {
-      "headline": "The Top 5 Robotics Stories of 2026",
+      "headline": "Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbnJWVjFoUzc3UnF3czlSV1h4RVNFeFJ2MFFhSXR4ZEhtOTZmXzVRWVNGNTRoWWM4WWt0OVZVdm9jREt5ajBjQlF4V093d3JBVXNaaVppSEdwemFiYUcxWk9OWUdhTVJqMVFtRV84UHQ5RENNWFhiVm96QnQ4Z1g2Y0stZHgzOVNLRFVGQVoyVXJ5T3c2Q3A5c29XTTA3TWM?oc=5",
+      "pub_date": 1798002660.0,
+      "article_url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-moves-digit-051120928.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/63716565ebb160136948d580006923133638709010c1ad8a23ec99841e72d121/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Ff3fe598c37375f317d411f77b6895621.jpg",
+      "description": "Agility Robotics (NasdaqGM:AGLT) is moving its Digit humanoid robots from pilots into commercial deployments in logistics and automotive manufacturing. Customers such as Amazon and GXO are shifting to longer term Digit subscriptions that focus on warehouse and logistics workflows. The business plans to list via a SPAC transaction, adding a new potential route for investors to gain exposure to humanoid robotics. The shift of Digit into real world logistics and manufacturing work is important,..."
+    },
+    {
+      "headline": "Cofounder of bankrupt robot vacuum maker iRobot says Elon Musk\u2019s vision of robots is \u2018pure fantasy\u2019",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVUpIZXNjYnREMk93N3FsREpzTkl3TUxqSTlCdFM1Qzg5bWxMXzNEZk1kUndfVVRYMm5jeDkwcWRoTHRyS2hLeWN5S1RzTUZmZ251ZXowRkJnVTNVcDRWem5rWmtBekswck5YQ1BwcGZVSk5vdmxReTNnSUV2OTE2SHhRUi11SDctZVgzWUxtMy1wSE52b0s0TG82bE40TnZ5MWxjTnRHdUxHVXYwVFprMjJ0TTdGclg3bGZmM25vTEdQWHJhOXRmNmxsanhpZ3c4eEcw?oc=5",
+      "pub_date": 1798114200.0,
+      "article_url": "https://fortune.com/article/mit-roboticist-irobot-cofounder-rodney-brooks-humanoid-robots-elon-musk-optimus-vision-pure-fantasy-thinking/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2025/09/GettyImages-816884748-e1759159588379.jpg?resize=1200,600",
+      "description": "Rodney Brooks said future \u201chumanoid\u201d robots will have wheels and multiple arms."
+    },
+    {
+      "headline": "Wheels Over Legs: How Humanoid Robots Are Finally Getting to Work",
       "source": "IEEE Spectrum",
       "source_url": "https://spectrum.ieee.org",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8ydnBJUVVqQ09NaWxXaW1kdTZVdWNWMjZUM3Q1TGZyUGJEbnVrZldTWGx5VDdSaXVhd1ljYXh0UmF6Q2d1NUswSnFIcDZsWVAzUmxsSUU4U3ZxaW9QMkE?oc=5",
-      "pub_date": 1797926400.0,
-      "article_url": "https://spectrum.ieee.org/top-robots-stories-2026",
-      "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68941855&width=1200&height=600&coordinates=0%2C199%2C0%2C69",
-      "description": "Advances in humanoids, embodied AI, and battlefield robots round out the list"
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IUDVmZDBZbWRTWHE2ZjNGZ2diMkt0VUYwbFpROG80RV9oRWlKMFBNXzE1ajNnbURKVzNvb0JXa3F3ZzJacXhLWFNyT3ZTXzF2ckt2aHVHbS16Q2NH?oc=5",
+      "pub_date": 1798012800.0,
+      "article_url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68933859&width=1200&height=600&coordinates=0%2C255%2C0%2C256",
+      "description": "2027 will see more wheeled humanoids in a bid to improve safety"
+    },
+    {
+      "headline": "New Air Force org aims to unify service-wide drone, robotics work",
+      "source": "DefenseScoop",
+      "source_url": "https://defensescoop.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU2ZzT0I0a25ycFk0Qi1MT3ZDUS0xekZ4WWdZSDF1Mlp2WlZyY1pZUXEwR1JlN2FsQW9Eb3RGY0dTVUQ4M3g1OVF1X3BuUURNUGVPMXZkVXdic2ZUM2xNT1JfdTZXTk9jbnRWSmFmMExJMTBic3lMWGxBMmV6NDNVRU1UWHA2c1VRbDVhZzJYQlpBODB5MGwwWjNGTGJBaUpfVEI0?oc=5",
+      "pub_date": 1798063759.0,
+      "article_url": "https://defensescoop.com/2026/12/23/new-air-force-org-aims-to-unify-service-wide-drone-robotics-work/",
+      "image": "https://defensescoop.com/wp-content/uploads/sites/8/2026/12/500h_q95-8.jpg",
+      "description": "The service cut the ribbon on the Autonomous Warfare Integration Cell in December 2026, an Air Force spokesperson said."
     },
     {
       "headline": "China\u2019s robot takeover",
       "source": "Financial Times",
       "source_url": "https://www.ft.com",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTTZ5TzBfcy14aTRmbFJRYnlLVlpkTkQ0Q0hKTW9zeEphUVhwVXVTYldMVFdqckFyTkxOQU1NSzl3SEVkWXM1STVNOE1hYnQzajlhR25kN3NQdkYtVnBtTHlUeUpyNzdrSVk2TVdlNm1QTmt2V3JTTHRKMGtTQmZZaGJ0d0Y?oc=5",
-      "pub_date": 1798074007.0,
+      "pub_date": 1798074250.0,
       "article_url": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1",
       "image": null,
       "description": null
@@ -43,68 +103,8 @@
       "article_url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
       "image": "https://images.ctfassets.net/qx5k8y1u9drj/6wIP07DhNASJtHhhJP7IIY/f34112716eecc690b3e6c79ed63880a7/Open_Graph_Image_-_1200x630.png",
       "description": "Today we're introducing The Loop, the largest research facility of its kind dedicated to studying real-world reinforcement learning at fleet scale."
-    },
-    {
-      "headline": "Renesas and robotics startup Atom agree to develop humanoid robot chips",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR3ozQmRMS0x6ay0xLWt6RFA0aFl5THB1a0VydTVxNDFZM1MxLUU5RnZQRkh1VFVwaENlei11OENSQ1cxNWhDNzNocmpHRndrXy1tb09TWXlDYjhOMUJ5UVlkTjdkRXBsYXdBcDFWa1VpNzMza1dtQS1DT192VFVlMlljU0RsOG5aZ19uU1BkMmJaNDVCV2xpb1VLN0dwWWV0WWZZaVJwYUhFN25yQ2hOMA?oc=5",
-      "pub_date": 1798097651.0,
-      "article_url": "https://www.reuters.com/technology/renesas-robotics-startup-atom-agree-develop-humanoid-robot-chips-2026-12-24/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "China\u2019s robotics industry hungers for high-quality data \u2013 and a way to find it",
-      "source": "South China Morning Post",
-      "source_url": "https://www.scmp.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQTV2YmlGaDg3UTl0ZWptYXR4RWJLY3N3dmVnLUlDMmx3Z0otN1BZR1MzdlpaRzNEb0RDYTVaVE9kclFXcVluaHRZOWtLd1VuRGRFUC1wUXZsbkNOWDgzUXRNeHRlQklFNUdLd0tZZmR0VWgwcjEtcGx1VFYzdTRoWjVsdUdSREhJb0hkWk14VnQ2NThOdHota1RJYlpuNTVzMmVMS0EwWm5QRHFQaEdkeXVMLURxblh4c1VyRExFMlVONFFnaFFmWlNDONIBywFBVV95cUxOVWpSdzdUeEZHeUlaRlBmd2VRUjlUYkwzREtaMFZLTW9HVERPUm9sMG5YalItMlE2Sjl2SThxcmpOcURWUVl3cWhEczBaQXFELXZPRUVyYkRfbHVjTWhUWDliczNVYlM0SHJ6ODlNak5JS2w4V2l1Sk9VU0lHTzEtTi1zNnpQRE5GOGhWOHlyRVU0WTFyaERWWTZPQ1FzdlBfMVJLYndpNWtNcWlpNkFjZnczVUtabDZPTEhBekcyTW9DVmd1V3NEVjJGNA?oc=5",
-      "pub_date": 1798081216.0,
-      "article_url": "https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "The Next Big AI Winners May Be Robots That Do This One Thing",
-      "source": "InvestorPlace",
-      "source_url": "https://investorplace.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2NyTUVHUFgydDNneWxsRTN2MElZTWhmU3U4bFBqVnh2OE1WNUZHaDBmejducVl5clZNbWdFZENBLUxYUTQzUENzQS1iTjVDY25OR3RVYW1ERFBaNU9JRnFTNDRleDkwbnF5OEVEWW13ODRsemhwRlV3OFNYZ2x3ZDJ3TXJTZHNvS1FKMEljckZwamhsYWpfQ3llNkhzaG0yNGRpU2h0cWg1Y193RWhKa09EYXhyODg?oc=5",
-      "pub_date": 1798038479.0,
-      "article_url": "https://investorplace.com/hypergrowthinvesting/2026/12/the-next-big-ai-winners-may-be-robots-that-do-this-one-thing/",
-      "image": "https://investorplace.com/wp-content/uploads/2025/04/us-flag-industrial-ai-robotics-1024x576.png",
-      "description": "Path Robotics grew recurring revenue 17-fold in 18 months. Its AI-powered welding robots reveal a growing investment opportunity in American manufacturing."
-    },
-    {
-      "headline": "Robotics Company Figure Announces New Research Facility\u2014and It Looks Creepy as Hell",
-      "source": "Gizmodo",
-      "source_url": "https://gizmodo.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVZGVlV2Zi1XczdCSWhTbUlVSm1hUkxFU0V2VGphZEszT01aLUJrWVkwa1FkdEtkaE93MEI4VWc3VHhnWnJCdE53ekxQOHRWVXhtbFdHcEI3WWl3dGtZR1h5d3daWGR4ai1iZTQ5ODQwUTVmVHBZZlF2dUJja1BoWjZQWnVmcUR6Uy03cVpjbVpMOWI3UlBTN3hOci1OQ2ZHLTlvQUtrd3pPTGhONWk1bGZoX3o?oc=5",
-      "pub_date": 1797969601.0,
-      "article_url": "https://gizmodo.com/robotics-company-figure-announces-new-research-facility-and-it-looks-creepy-as-hell-2000855404",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Figure AI builds robot training hub with 400 humanoids working nonstop",
-      "source": "Interesting Engineering",
-      "source_url": "https://interestingengineering.com",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWms5RTRBdU11ZXhySkZwRlVDSUNxNEZ4VkE0bjJQRTJCTjA4QmRwcFNVY0owMGhzSGl1amZWMDhUUzFsU1kyWkM0aWhYZ0I3cG96aG9wSUd5MFE2QnVvUDIzaURQS19hNXlLQ1ZiRGx3MlVNVlc1S3NJOXE5YmM5Y2dhRzE4NjBQRXB4UGZn?oc=5",
-      "pub_date": 1797995760.0,
-      "article_url": "https://interestingengineering.com/ai-robotics/figure-ai-the-loop-400-humanoid-robots",
-      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Figure-AI-The-Loop.jpg",
-      "description": "Figure AI's The Loop houses 400 humanoid robots that learn household tasks through continuous real-world training and shared experiences."
-    },
-    {
-      "headline": "Exclusive: Foundry Robotics Secures $40M from Palmer Luckey\u2019s Erebor",
-      "source": "Tectonic Defense",
-      "source_url": "https://www.tectonicdefense.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVFRyUXVzSjcySmJkbUctQ0ptbjduOTJWb2FWRnRxQk9lNEZLT1JIVXA0RnpPdk9QQ1pxTWIwdjlqRm5DaGYxVHExSGVlN0pZQktZSldhV1RYUzl3QjZZUjlGN21FSEhMVUlzQ0ZoenFWVkJEVHBtSmMtVU4xZWlxaTVhTzNneHdUSHZFVDVxN3FOWEtIVkFSckxGckdoTmc?oc=5",
-      "pub_date": 1798046173.0,
-      "article_url": "https://www.tectonicdefense.com/exclusive-foundry-robotics-secures-40m-from-palmer-luckeys-erebor/",
-      "image": "https://www.tectonicdefense.com/wp-content/uploads/2026/12/foundryroboticserebor.jpg",
-      "description": "Looks like Palmer Claus is getting an early start on his Christmas deliveries\u2014and the stockings hung up in the new-age robo-factories are getting mighty"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-24T15:51:03.380723+00:00"
+  "fetched_at": "2026-12-24T21:04:11.777523+00:00"
 }

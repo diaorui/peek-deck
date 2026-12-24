@@ -8,9 +8,9 @@
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/sculta",
       "preview_image": "https://opengraph.githubassets.com/98f3fa1c569455f899030bf727d7202d928cfe08eafa08377605c664903a09d6/wrong-nebula/sculta",
-      "stars": 37359,
-      "stars_display": "37.4k",
-      "forks": 2866,
+      "stars": 37490,
+      "stars_display": "37.5k",
+      "forks": 2883,
       "forks_display": "2.9k",
       "language": "Rust",
       "topics": [
@@ -30,7 +30,7 @@
       "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "url": "https://github.com/alesha-pro/llm.asm",
       "preview_image": "https://opengraph.githubassets.com/6acae72ec815118e404735729a0b77908c961cb3420b225fc243456ae2eeef06/alesha-pro/llm.asm",
-      "stars": 9473,
+      "stars": 9490,
       "stars_display": "9.5k",
       "forks": 1411,
       "forks_display": "1.4k",
@@ -42,7 +42,7 @@
         "gpu",
         "llm"
       ],
-      "updated_at": "2026-12-24T15:40:17Z"
+      "updated_at": "2026-12-24T15:53:22Z"
     },
     {
       "full_name": "51bodila/all-uncensored-ai",
@@ -52,10 +52,10 @@
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "preview_image": "https://opengraph.githubassets.com/08b7fe315e23a963fe158ce3589477052b4099fa598795de591850eb452051ac/51bodila/all-uncensored-ai",
-      "stars": 8587,
+      "stars": 8599,
       "stars_display": "8.6k",
-      "forks": 962,
-      "forks_display": "962",
+      "forks": 963,
+      "forks_display": "963",
       "language": "Python",
       "topics": [
         "abliterated",
@@ -74,7 +74,7 @@
       "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
       "url": "https://github.com/nexu-io/opengame",
       "preview_image": "https://repository-images.githubusercontent.com/1471624301/e913bd79-c296-47cb-a727-ff4124bedcf2",
-      "stars": 7608,
+      "stars": 7631,
       "stars_display": "7.6k",
       "forks": 1142,
       "forks_display": "1.1k",
@@ -86,7 +86,7 @@
         "claude-code",
         "codex"
       ],
-      "updated_at": "2026-12-24T15:46:36Z"
+      "updated_at": "2026-12-24T20:38:47Z"
     },
     {
       "full_name": "sai2fast/zword",
@@ -96,10 +96,10 @@
       "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "url": "https://github.com/sai2fast/zword",
       "preview_image": "https://repository-images.githubusercontent.com/1486665636/975339f9-79a4-4542-9bd7-7bb284deba36",
-      "stars": 6320,
-      "stars_display": "6.3k",
-      "forks": 787,
-      "forks_display": "787",
+      "stars": 6357,
+      "stars_display": "6.4k",
+      "forks": 791,
+      "forks_display": "791",
       "language": "Rust",
       "topics": [],
       "updated_at": "2026-12-22T01:24:34Z"
@@ -112,10 +112,10 @@
       "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code \u2014 $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
       "url": "https://github.com/doorlessai/explainer-video",
       "preview_image": "https://opengraph.githubassets.com/01c22ae54a1e75900f6aca8ec2d40fdb01ec278a71d9e06cd3e749e9232d585e/doorlessai/explainer-video",
-      "stars": 6092,
-      "stars_display": "6.1k",
-      "forks": 966,
-      "forks_display": "966",
+      "stars": 6158,
+      "stars_display": "6.2k",
+      "forks": 978,
+      "forks_display": "978",
       "language": "HTML",
       "topics": [
         "agent-skills",
@@ -127,6 +127,28 @@
       "updated_at": "2026-12-24T02:51:44Z"
     },
     {
+      "full_name": "future-agi/omega",
+      "name": "omega",
+      "owner": "future-agi",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/147392366?v=4",
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "url": "https://github.com/future-agi/omega",
+      "preview_image": "https://opengraph.githubassets.com/4ba4aefd23541724680d817f334c6a060f95b4123cb458c2316e4dda6765ee1d/future-agi/omega",
+      "stars": 4585,
+      "stars_display": "4.6k",
+      "forks": 114,
+      "forks_display": "114",
+      "language": "TypeScript",
+      "topics": [
+        "agent-framework",
+        "ai-agents",
+        "autonomous-agents",
+        "mcp",
+        "multi-agent"
+      ],
+      "updated_at": "2026-12-24T20:57:11Z"
+    },
+    {
       "full_name": "mrnote-ai/MRNote",
       "name": "MRNote",
       "owner": "mrnote-ai",
@@ -134,7 +156,7 @@
       "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
       "url": "https://github.com/mrnote-ai/MRNote",
       "preview_image": "https://opengraph.githubassets.com/ed28d401eccdce646081856e98dfa2a7c22e1f1438c7a0f14c61d3f9b2b9aab5/mrnote-ai/MRNote",
-      "stars": 4268,
+      "stars": 4285,
       "stars_display": "4.3k",
       "forks": 273,
       "forks_display": "273",
@@ -149,26 +171,26 @@
       "updated_at": "2026-12-20T16:28:04Z"
     },
     {
-      "full_name": "future-agi/omega",
-      "name": "omega",
-      "owner": "future-agi",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/147392366?v=4",
-      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-      "url": "https://github.com/future-agi/omega",
-      "preview_image": "https://opengraph.githubassets.com/4ba4aefd23541724680d817f334c6a060f95b4123cb458c2316e4dda6765ee1d/future-agi/omega",
-      "stars": 4173,
-      "stars_display": "4.2k",
-      "forks": 112,
-      "forks_display": "112",
-      "language": "TypeScript",
+      "full_name": "codeWithNitish01/OpenUltron",
+      "name": "OpenUltron",
+      "owner": "codeWithNitish01",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/268613056?v=4",
+      "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
+      "url": "https://github.com/codeWithNitish01/OpenUltron",
+      "preview_image": "https://opengraph.githubassets.com/1b98efb52c4cc03250bc9e9046706ee43503c9534ca3c2d4919b444e764b69a2/codeWithNitish01/OpenUltron",
+      "stars": 3819,
+      "stars_display": "3.8k",
+      "forks": 612,
+      "forks_display": "612",
+      "language": "Python",
       "topics": [
-        "agent-framework",
-        "ai-agents",
-        "autonomous-agents",
-        "mcp",
-        "multi-agent"
+        "ai-agent",
+        "ai-assistant",
+        "android",
+        "computer-use",
+        "jarvis"
       ],
-      "updated_at": "2026-12-24T15:01:25Z"
+      "updated_at": "2026-12-24T20:54:11Z"
     },
     {
       "full_name": "Bndrwe/bob",
@@ -178,10 +200,10 @@
       "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
       "url": "https://github.com/Bndrwe/bob",
       "preview_image": "https://opengraph.githubassets.com/fb2b597c8b936373e8312c5ff732cad7884b32817045b86741f609feb674f311/Bndrwe/bob",
-      "stars": 3759,
+      "stars": 3807,
       "stars_display": "3.8k",
-      "forks": 337,
-      "forks_display": "337",
+      "forks": 340,
+      "forks_display": "340",
       "language": "Python",
       "topics": [
         "3d",
@@ -190,35 +212,13 @@
         "cad",
         "llm-tools"
       ],
-      "updated_at": "2026-12-24T00:36:11Z"
-    },
-    {
-      "full_name": "codeWithNitish01/OpenUltron",
-      "name": "OpenUltron",
-      "owner": "codeWithNitish01",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/268613056?v=4",
-      "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
-      "url": "https://github.com/codeWithNitish01/OpenUltron",
-      "preview_image": "https://opengraph.githubassets.com/1b98efb52c4cc03250bc9e9046706ee43503c9534ca3c2d4919b444e764b69a2/codeWithNitish01/OpenUltron",
-      "stars": 3716,
-      "stars_display": "3.7k",
-      "forks": 597,
-      "forks_display": "597",
-      "language": "Python",
-      "topics": [
-        "ai-agent",
-        "ai-assistant",
-        "android",
-        "computer-use",
-        "jarvis"
-      ],
-      "updated_at": "2026-12-24T15:18:52Z"
+      "updated_at": "2026-12-24T16:53:00Z"
     }
   ],
   "query": "ai",
   "search_query": "ai created:>2026-11-24",
   "days": 30,
   "limit": 10,
-  "total_count": 771109,
-  "fetched_at": "2026-12-24T15:50:38.893520+00:00"
+  "total_count": 775749,
+  "fetched_at": "2026-12-24T21:03:43.847937+00:00"
 }
