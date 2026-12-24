@@ -5,6 +5,16 @@
   "search_query": "bitcoin",
   "articles": [
     {
+      "headline": "BTC price analysis: Focus on triangular pattern",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR29qc3JjRlNnNHpBeHdLcHFOcTZVMjB6Rk9kVUlUOExKWHhUOHBuY0hHT2tXamJ4Q2dPd3RyVDY5aE5idUJmWjQtc1NMaUhOYkdnOE03RV91U3N4TUd1VXJLYVVkTEtrMG5oTE9vS2c2X044R3ZxTkhaYUZueS02bG1BMmVIU254UDRLUzV1cjhPbGZXQ2w4WGVJWDJCbW8zd2VMWG92b3dQSWtkcGd3MkQ2TTZMVENwMF9BYU00NENHU0RnUFgyS0lrTlk4UHM?oc=5",
+      "pub_date": 1798098072.0,
+      "article_url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
       "source": "CNBC",
       "source_url": "https://www.cnbc.com",
@@ -15,54 +25,24 @@
       "description": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking."
     },
     {
-      "headline": "BTC news: What Anthropic's Claude found when it examined bitcoin's quantum backup plan",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPelZ0VmdDR2EzNUFDTGw4N1RuUzVqb2U1a2QzWDdLZnRCTzVkVzlpZXFRU3YzOWtwSmxMVE1aeEtPN3Y3cGYteU5qMDJDdWM4YlROV1VQdUp2emgyUi1YLVdSRjZtTFo5bjBsRmpLTUtOdW81d3czczN2V0VnWTBibmpObjJsV2R1NTh5NDhqZVFRN2pnbGtDR3B4dDBaTTlMVGt0a091cmNlOF9zbU1hT19veDRyaDMyVUh0emdYOGw?oc=5",
-      "pub_date": 1798010779.0,
-      "article_url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
-      "image": null,
-      "description": null
+      "headline": "Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdFIzd0ttdEdMY0IzcFZGTk5QX0pnRGdNZzZMSHpGaTJQR1Q2YXdzN0JoU09VelNvNkkwYlNpWVdNZzk2MkxIdnZ6MGlJczBEUnVCVExDTmZyWjh0M21SX2dKT2JlV0tzbl9PaEtBSzhyOE5MUkRmNHVCalBEcW1IeUt6eDQyeGZJWnRqZXRSU2ZEY1B5dmJoNXZla1ZDSXJNd0VZdVBoSTNMTDduR0ktdU5PV0FIdUxLQWc?oc=5",
+      "pub_date": 1798126322.0,
+      "article_url": "https://www.fool.com/investing/2026/12/24/gold-s-35-slide-and-bitcoin-s-brutal-drawdown-the-myth-of-the-perfect-hedge/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc1c1b171578713f3619bde9579b57b1944f4086e-2236x1341.jpg&w=1200&op=resize",
+      "description": "A rough year for two popular inflation hedges hides a decade of impressive purchasing-power gains."
     },
     {
-      "headline": "Bitcoin Rallies After Anthropic Research on Quantum Threat",
+      "headline": "Large Bitcoin Holders Are Buying Again. Will Wall Street Follow?",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSkxJNE9DejlfVFpoUDdmREIxdGhUTzhmQlk0MGtTd2RoeVQ5VHJzMXVtdlZnaHJkYmRjd3NacTlMQ0RVbWtTTGVmZFU1dlBJd1locnE4T2FDQnkzTzhseEt0aDNuLWxOY2wyVWZGeXBvdldYcUMwRkpaU2hiNWtGTzh6aTlQZm9TTTIxU1FEX1RtVFJxbndEdmVwUTJuMjlpaV9ETUpzTFZMWTA?oc=5",
-      "pub_date": 1798017417.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-anthropic-research-quantum-055708069.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/c13ebc94accdf777746929880ddb3adee4b35b5d1dd99bc002fa3264a948d780/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_holding_pen_162%2F30e2fac9a036f4738b0e36f9800171d6.jpg",
-      "description": "Bitcoin rallied after Anthropic published research on GitHub, a popular collaboration platform for software developers, examining how digital wallets could withstand the threat of quantum computing."
-    },
-    {
-      "headline": "Bitcoin\u2019s Santa Rally Faces A Hurdle \u2013 Coinbase Premium Turns Negative Again As Traders Dump At A Loss",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWpDbHdiZnZFbGEtNWVqaTZES1BYekdtSTNVd1BzMHdfVDhJUkRGS1JwLUtNNE1Ld09OdlliREZUV0poTDlUQ21WT3VENVZzWTM2WEx5TUQtOVFtS09SSzRCQ2tuUjhBQmVORmV5WlI1dlN4N3VnVzBELWRDY3VTclhFOVM5M0s1VDJrRjBLYW5WOHBQYVJCTkhKQ21YQQ?oc=5",
-      "pub_date": 1798092300.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-santa-rally-faces-hurdle-060549117.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/efe4fd24d9fe5eba21603253cc7adc35cb61c2e64bf4991fa142ceb2ed4a8f7a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fdd12a2cbfbcf0ad20876fbdc6f4cadb6.jpg",
-      "description": "Bitcoin is trading at a discount on Coinbase relative to Binance, indicating continued selling pressure from U.S.-based investors, according to CryptoQuant data."
-    },
-    {
-      "headline": "BTC news: Bitcoin\u2019s quantum security plans face a $1 fee for small balances",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQmpVdFVodWpNeXUxa1lHeFpURktBLVpoV1djMEFadXo4QWtUT3o3Z2VWMUc4UFdTRExkOFd1UGVrRU1NblRsbVppTFNGdEduMXdaMEFJSzc1S1ZWaTJpc0pxajNoZkx6UmVLOFpPS2Y1M2tpaVVHWmVzRW5DVFM3YXhqVmxKVHRMV2RjZjRaMGRoMndmZ0duTTdDczJkci0xUU5ha3BfQTFlTE5ZNHppa2NaeTdiNU1LdGZIMw?oc=5",
-      "pub_date": 1798092212.0,
-      "article_url": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "BTC price analysis: Focus on triangular pattern",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR29qc3JjRlNnNHpBeHdLcHFOcTZVMjB6Rk9kVUlUOExKWHhUOHBuY0hHT2tXamJ4Q2dPd3RyVDY5aE5idUJmWjQtc1NMaUhOYkdnOE03RV91U3N4TUd1VXJLYVVkTEtrMG5oTE9vS2c2X044R3ZxTkhaYUZueS02bG1BMmVIU254UDRLUzV1cjhPbGZXQ2w4WGVJWDJCbW8zd2VMWG92b3dQSWtkcGd3MkQ2TTZMVENwMF9BYU00NENHU0RnUFgyS0lrTlk4UHM?oc=5",
-      "pub_date": 1798098072.0,
-      "article_url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
-      "image": null,
-      "description": null
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd2hZQ00yRXoyTG5Jc1BEVVI2NF9GZXViZ1V3a2tpR0lOcFRDUExjY0VCVnhIcUZvMndha0w2cnJWTHJmYzAwUkxXbHBLb2IxUmxVSXhPRnktaGVGWUJwODJkTnNwaURrRTJkN2N2aGpQa1dndDdsUHdfYmtwZlBKUmNmYjlwcFhQZFFiQVdKMkVOX1BPUUNualJBSUtRWjVD?oc=5",
+      "pub_date": 1798123306.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/large-bitcoin-holders-buying-again-144146615.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/157972332ffba3ec4c204b1f481ae00c02ab22a633952eba4ed9e05080278c04/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2Fdb92f341e7608f755b882096337c9d22.png",
+      "description": "Large Bitcoin holders added over 80,000 BTC before Christmas, while spot ETFs have lost nearly $2 billion in December."
     },
     {
       "headline": "Bitcoin Is Making the Wrong Kind of History. Is It Time to Buy?",
@@ -75,36 +55,56 @@
       "description": null
     },
     {
-      "headline": "Current price of Bitcoin for Dec. 23, 2026",
+      "headline": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
+      "source": "Bitcoin Magazine",
+      "source_url": "https://bitcoinmagazine.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYzF6UV94TzBFODJubzloTVNGMFR5cUx0STk5RVBBdU1yOXBEOTBCZktWZ0VCeElwV3ZMUUt6M0FmNnFVZXBiLTZSQWVUWFZZMHFvNmNlNk1YZFVKVFlFY2RtVUZyQV9fSTZUUWFabmllNUNIMUhzY2tzN0c2V1FtRTNuMnJWcHViRVAtM1VTUUV0QWFqbW9aVm9xSG9TLTh5?oc=5",
+      "pub_date": 1798067720.0,
+      "article_url": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf-f7g-rZ9sQXQ.jpg",
+      "description": "Bitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin treasury companies like Strategy, Strive and Metaplanet."
+    },
+    {
+      "headline": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+      "source": "Decrypt",
+      "source_url": "https://decrypt.co",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSUxDVzBjdkJGLVFieWRySzZvUzk2VEZ1bTJCVTJza1hnWEpIbERmeVNsOGZkNno5c3EwdU5TMDhNTHZkc1pFTkNTZ3NrU1NQRkFMSmxlc2VhdFdOS2JwWDExbnFaQzVkeDdnT3AzSWVTcVB2UUswQzRDa0NiakczZUhGajh1cVNjU3F3eDA0MFU0a0JGb00xOHNrZw?oc=5",
+      "pub_date": 1798056062.0,
+      "article_url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/07/Bitcoin-chart-decrypt-style-01-gID_7.png",
+      "description": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors."
+    },
+    {
+      "headline": "Bitcoin ETFs Lost $6.5 Billion in a Month. Who Buys in 2027?",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUVQWjBPOHdTbTlJZXhsU0xxaVcyN29fNTd6R3ZRemQ3eUotUkdpMGFXaXNVeUdqZGpxcldBZEh3WlMwU19ERGZmaEkwZHZDVnRNWTFtOURhVnlyMzRyd1l5NVQwMEJTd1BrTWdjV2VNUFlnZWg1U0xsOHFpZHhsN1F2Nko5Ym9lenJPYzQzQWtVVmJwbHppaFVKdkhnZWlrdDV1OHFfVFBRbzdiN0FlX1RJWDYwQQ?oc=5",
+      "pub_date": 1798122585.0,
+      "article_url": "https://www.tradingview.com/news/newsbtc:e38725f17094b:0-bitcoin-etfs-lost-6-5-billion-in-a-month-who-buys-in-2027/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "Key takeawaysUS spot Bitcoin ETFs took in $19.8 million on Wednesday. BlackRock\u2019s fund alone brought in $58.7 million. Take it out of the tally and the rest of the market lost $38.9 million.A day earlier, Coinbase published its 2027 crypto market outlook. It expects ETFs to overtake companies that\u2026"
+    },
+    {
+      "headline": "Current price of Bitcoin for December 24, 2026",
       "source": "Fortune",
       "source_url": "https://fortune.com",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wb0pmbXNXb1V6TzU1aXlITk1Udzk5Wm04NXdubG5ZNHZ1VDBGUmRpZmNVQk5nWlp0UW5Wc0pWUlNrbkczUENOa1B4X2x4U1FGMGxYTUd1bHFTSlFZTjVZcHpYYktWUW8?oc=5",
-      "pub_date": 1798028100.0,
-      "article_url": "https://fortune.com/article/price-of-bitcoin-12-23-2026/",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Bitcoin-Dec-23.jpg?resize=1200,600",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91bXVod0traUJmN2xad2U0V3hyc3lvdkxYa0t2c2QyVFpxT2RpbFh6U1dmeXdzakVkdDR2T21vdmNyOG1DTXVNLWh2UERMZ0dIYm5KckdxUTNoRVVBY2hEa01tUDB5VDg?oc=5",
+      "pub_date": 1798113600.0,
+      "article_url": "https://fortune.com/article/price-of-bitcoin-12-24-2026/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Bitcoin-Dec-24.jpg?resize=1200,600",
       "description": "Bitcoin runs on a P2P network instead of being controlled by the government, a bank, etc. It lets you send value directly to someone else without a middleman."
     },
     {
-      "headline": "Battered Bitcoin Braces for $9 Billion Christmas Options Expiry",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZlJ5aVNsa0pVN0l2M2c1Rk5lQm9ScE0yaXUzWko0bDdtVFMtcjA3amRhMDFqRk5YaWprWkpEZ0gwczRHekV2U1pCQkRudDR3S2ptSVR5Q3JqYng5cjM4RTNDYVpJMkFTUDlmWlctWWVSYlktU3QzQzJHMWwyWUdKWjM2ak1BNUtOTWptUDVidFpiU3NrMjNHci1uRWt5QzV5NTRfTzVIUjhpU3ZfbmhqQ0pSdw?oc=5",
-      "pub_date": 1798062491.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-23/battered-bitcoin-braces-for-9-billion-christmas-options-expiry",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Bitcoin down 60% from its record high, faces a historic back-to-back annual loss",
-      "source": "MarketWatch",
-      "source_url": "https://www.marketwatch.com",
-      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNckdJN19JYzlKN0JjSUgyeEpBS2RHVmhPRU5fbHRZeDNhQmdRb1kxNXNOX29vemgwNV9FVk5nazQwRUVTOU1HUllnbGJHTEM5Rll1T0hyOXVERWJKamlScGdaS0RGLTB2eHJkR00tbHZiWVdRZzlaWXVqRDVtNmJEb3FvbXM0dG4yX2JqWlRoTC1LRW1ORUZVcGZ3eHlwRkJ1TEZBa3dhNlFLcGZlcGFNZmVSS3dXUHZvUDVjWUtJUE12dXJONEJXZzB0Mi13MzVFdV9tVlphNk5MZGtxd0Zhb2Z5bHVBb2ZFMWs4ME00Yl8wNjRoalhyTkY1YWFSa3J4SEIycGQ4VUxqN3QyVGgwSlB2dUlMSlk4MzJFSzdobFlHMmMzMGMtZFpPclJucE00eUNhdUNxbnVnOGZPWXdwb0lRSTB3MkVPenBz?oc=5",
-      "pub_date": 1798047900.0,
-      "article_url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-latest-round-inflation-data-pce-price-index/card/bitcoin-down-60-from-its-record-high-faces-a-historic-back-to-back-annual-loss-EG3uus0avJ6dAeKHiKA2",
-      "image": null,
-      "description": null
+      "headline": "He wanted to pay millions in bitcoin taxes. Israel blocked him, then fined him",
+      "source": "Ynetnews",
+      "source_url": "https://www.ynetnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83bFZtcmFhXzBJQjR5QjRxNHNXN1hXeWhob1V2ZERISkx6b0lvU2hIaHZwekMyRkpVa0g2RVM4a2x0QW5vdEhoeVgwY19qdmR4U2hJdUZzOGRFUlVSTDRidnFR?oc=5",
+      "pub_date": 1798090597.0,
+      "article_url": "https://www.ynetnews.com/business/article/hkknbskwmg",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2022/05/12/r1xDfN5I5/r1xDfN5I5_0_154_3000_1689_0_large.jpg",
+      "description": "Bitcoin entrepreneur is seeking 1.8 million shekel refund after banking restrictions delayed payment of more than 28 million shekels in capital gains tax; he alleges authorities prevented him from paying while continuing to impose interest and penalties"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-24T08:22:55.637451+00:00"
+  "fetched_at": "2026-12-24T15:51:00.055946+00:00"
 }

@@ -5,6 +5,20 @@
   "days": 7,
   "posts": [
     {
+      "title": "Notes on a design for a Bitcoin cryptography upgrade",
+      "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade",
+      "hn_url": "https://news.ycombinator.com/item?id=51032204",
+      "author": "lexandstuff",
+      "points": 3,
+      "num_comments": 0,
+      "created_at": "2026-12-24T02:23:28Z",
+      "object_id": "51032204",
+      "image": "https://opengraph.githubassets.com/b287b3f146653696bfc5018f7fc2577c072eea5acb7f70b9fb5916574e6e1928/anthropics/crypto-notes",
+      "description": "Contribute to anthropics/crypto-notes development by creating an account on GitHub.",
+      "favicon": "https://github.githubassets.com/favicons/favicon.png",
+      "site_name": "GitHub"
+    },
+    {
       "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Plan Dubbed 'Waystone'",
       "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
       "hn_url": "https://news.ycombinator.com/item?id=50953025",
@@ -19,14 +33,14 @@
       "site_name": "Decrypt"
     },
     {
-      "title": "Notes on a design for a Bitcoin cryptography upgrade",
+      "title": "Anthropic: Notes on a design for a Bitcoin cryptography upgrade",
       "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade",
-      "hn_url": "https://news.ycombinator.com/item?id=51032204",
-      "author": "lexandstuff",
+      "hn_url": "https://news.ycombinator.com/item?id=51038634",
+      "author": "sheepscreek",
       "points": 2,
       "num_comments": 0,
-      "created_at": "2026-12-24T02:23:28Z",
-      "object_id": "51032204",
+      "created_at": "2026-12-24T15:13:59Z",
+      "object_id": "51038634",
       "image": "https://opengraph.githubassets.com/b287b3f146653696bfc5018f7fc2577c072eea5acb7f70b9fb5916574e6e1928/anthropics/crypto-notes",
       "description": "Contribute to anthropics/crypto-notes development by creating an account on GitHub.",
       "favicon": "https://github.githubassets.com/favicons/favicon.png",
@@ -75,6 +89,20 @@
       "site_name": "reuters.com"
     },
     {
+      "title": "Show HN: Experimental post-quantum Bitcoin-style blockchain in PHP 8.3 (ML-DSA)",
+      "url": "https://github.com/Croasdell/btc-php-quantum-proof",
+      "hn_url": "https://news.ycombinator.com/item?id=51035103",
+      "author": "iancroasdell",
+      "points": 1,
+      "num_comments": 0,
+      "created_at": "2026-12-24T09:03:04Z",
+      "object_id": "51035103",
+      "image": "https://opengraph.githubassets.com/06883a2620876c6e13f9872f89a4b1323871745595d040703b6eada44d5c96b0/Croasdell/btc-php-quantum-proof",
+      "description": "Contribute to Croasdell/btc-php-quantum-proof development by creating an account on GitHub.",
+      "favicon": "https://github.githubassets.com/favicons/favicon.png",
+      "site_name": "GitHub"
+    },
+    {
       "title": "South Korea's largest Bitcoin treasury firm quits BTC as new owner steps in",
       "url": "https://www.msn.com/en-us/money/economy/south-korea-s-largest-bitcoin-treasury-firm-quits-btc-as-new-owner-steps-in/ar-AA2k8nKq",
       "hn_url": "https://news.ycombinator.com/item?id=51016496",
@@ -115,37 +143,9 @@
       "description": "The Dutch Senate passed a new Box 3 wealth tax system that taxes bitcoin held in a personal wallet on its yearly change in value from 2029, while a switch to taxing gains at sale from 2030 needs a new bill.",
       "favicon": "https://cdn-ileamcn.nitrocdn.com/BngESKHdyFjXuZbvyAhEMmtQtwLKSKkU/assets/images/optimized/rev-846bf38/bitcoinmagazine.com/wp-content/uploads/2024/09/cropped-Bitcoin-Magazine-glyph-black-01-180x180.png",
       "site_name": "Bitcoin Magazine"
-    },
-    {
-      "title": "Not biting that Apple: why we stopped paying for App Store ads",
-      "url": "https://mynoise.net/blog.php",
-      "hn_url": "https://news.ycombinator.com/item?id=50935074",
-      "author": "audiosampling",
-      "points": 4,
-      "num_comments": 2,
-      "created_at": "2026-12-17T12:57:27Z",
-      "object_id": "50935074",
-      "image": "https://mynoise.net/Pix/card_logo.png",
-      "description": "Behind the scenes of myNoise. Personal notes from the St\u00e9phane, the creator of myNoise.",
-      "favicon": "https://mynoise.net/Pix/Favicon/apple-touch-icon.png",
-      "site_name": "myNoise"
-    },
-    {
-      "title": "MyNoise: Not Biting That Apple",
-      "url": "https://mynoise.net/blog.php",
-      "hn_url": "https://news.ycombinator.com/item?id=51020786",
-      "author": "citywide-fondue",
-      "points": 2,
-      "num_comments": 0,
-      "created_at": "2026-12-23T09:54:09Z",
-      "object_id": "51020786",
-      "image": "https://mynoise.net/Pix/card_logo.png",
-      "description": "Behind the scenes of myNoise. Personal notes from the St\u00e9phane, the creator of myNoise.",
-      "favicon": "https://mynoise.net/Pix/Favicon/apple-touch-icon.png",
-      "site_name": "myNoise"
     }
   ],
   "total_hits": 11,
   "has_metadata": true,
-  "fetched_at": "2026-12-24T08:22:20.198557+00:00"
+  "fetched_at": "2026-12-24T15:50:40.944544+00:00"
 }
