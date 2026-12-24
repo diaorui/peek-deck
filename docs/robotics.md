@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-24T15:51:18.219033+00:00'
+updated: '2026-12-24T21:04:14.030381+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- social
 - videos
 - news
+- social
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 24, 2026 15:51 UTC):** Top headline: "Renesas to Develop Humanoid Chips With Robotics Startup Atom" (Bloomberg.com).
+**Summary (as of Dec 24, 2026 21:04 UTC):** Top headline: "Europe bets on factory know-how in AI robot race against US, China" (Reuters).
 
-**Last Updated:** December 24, 2026 at 15:51 UTC  
+**Last Updated:** December 24, 2026 at 21:04 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -112,23 +112,67 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
-**[Renesas to Develop Humanoid Chips With Robotics Startup Atom](https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom)**
+**[Europe bets on factory know-how in AI robot race against US, China](https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/)**
 
-Bloomberg.com • 10h ago
+Reuters • 1d ago
 
 ---
 
-**[The Top 5 Robotics Stories of 2026](https://spectrum.ieee.org/top-robots-stories-2026)**
+**[Exclusive: Foundry Robotics Secures $40M from Palmer Luckey’s Erebor](https://www.tectonicdefense.com/exclusive-foundry-robotics-secures-40m-from-palmer-luckeys-erebor/)**
 
-Advances in humanoids, embodied AI, and battlefield robots round out the list
+Looks like Palmer Claus is getting an early start on his Christmas deliveries—and the stockings hung up in the new-age robo-factories are getting mighty
 
-IEEE Spectrum • 2d ago
+Tectonic Defense • 1d ago
+
+---
+
+**[Santa's new helpers: Robots, AI and autonomous trucks](https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks)**
+
+Axios • 10h ago
+
+---
+
+**[Renesas to Develop Humanoid Chips With Robotics Startup Atom](https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom)**
+
+Bloomberg.com • 15h ago
+
+---
+
+**[Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing](https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-moves-digit-051120928.html)**
+
+Agility Robotics (NasdaqGM:AGLT) is moving its Digit humanoid robots from pilots into commercial deployments in logistics and automotive manufacturing. Customers such as Amazon and GXO are shifting to longer term Digit subscriptions that focus on warehouse and logistics workflows. The business plans to list via a SPAC transaction, adding a new potential route for investors to gain exposure to humanoid robotics. The shift of Digit into real world logistics and manufacturing work is important,...
+
+Yahoo Finance • 1d ago
+
+---
+
+**[Cofounder of bankrupt robot vacuum maker iRobot says Elon Musk’s vision of robots is ‘pure fantasy’](https://fortune.com/article/mit-roboticist-irobot-cofounder-rodney-brooks-humanoid-robots-elon-musk-optimus-vision-pure-fantasy-thinking/)**
+
+Rodney Brooks said future “humanoid” robots will have wheels and multiple arms.
+
+Fortune • 8h ago
+
+---
+
+**[Wheels Over Legs: How Humanoid Robots Are Finally Getting to Work](https://spectrum.ieee.org/wheeled-humanoid-robot)**
+
+2027 will see more wheeled humanoids in a bid to improve safety
+
+IEEE Spectrum • 1d ago
+
+---
+
+**[New Air Force org aims to unify service-wide drone, robotics work](https://defensescoop.com/2026/12/23/new-air-force-org-aims-to-unify-service-wide-drone-robotics-work/)**
+
+The service cut the ribbon on the Autonomous Warfare Integration Cell in December 2026, an Air Force spokesperson said.
+
+DefenseScoop • 22h ago
 
 ---
 
 **[China’s robot takeover](https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1)**
 
-Financial Times • 14h ago
+Financial Times • 20h ago
 
 ---
 
@@ -140,139 +184,105 @@ Figure • 2d ago
 
 ---
 
-**[Renesas and robotics startup Atom agree to develop humanoid robot chips](https://www.reuters.com/technology/renesas-robotics-startup-atom-agree-develop-humanoid-robot-chips-2026-12-24/)**
-
-Reuters • 8h ago
-
----
-
-**[China’s robotics industry hungers for high-quality data – and a way to find it](https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth)**
-
-South China Morning Post • 12h ago
-
----
-
-**[The Next Big AI Winners May Be Robots That Do This One Thing](https://investorplace.com/hypergrowthinvesting/2026/12/the-next-big-ai-winners-may-be-robots-that-do-this-one-thing/)**
-
-Path Robotics grew recurring revenue 17-fold in 18 months. Its AI-powered welding robots reveal a growing investment opportunity in American manufacturing.
-
-InvestorPlace • 1d ago
-
----
-
-**[Robotics Company Figure Announces New Research Facility—and It Looks Creepy as Hell](https://gizmodo.com/robotics-company-figure-announces-new-research-facility-and-it-looks-creepy-as-hell-2000855404)**
-
-Gizmodo • 1d ago
-
----
-
-**[Figure AI builds robot training hub with 400 humanoids working nonstop](https://interestingengineering.com/ai-robotics/figure-ai-the-loop-400-humanoid-robots)**
-
-Figure AI's The Loop houses 400 humanoid robots that learn household tasks through continuous real-world training and shared experiences.
-
-Interesting Engineering • 1d ago
-
----
-
-**[Exclusive: Foundry Robotics Secures $40M from Palmer Luckey’s Erebor](https://www.tectonicdefense.com/exclusive-foundry-robotics-secures-40m-from-palmer-luckeys-erebor/)**
-
-Looks like Palmer Claus is getting an early start on his Christmas deliveries—and the stockings hung up in the new-age robo-factories are getting mighty
-
-Tectonic Defense • 22h ago
-
----
-
 ---
 
 ## YouTube Videos: "robotics"
 
-**[He Netted the Giant Saw… Then Took It Apart #shorts #robot #robots #robotbattle #robotfighting](https://www.youtube.com/watch?v=b4EVW7JAu_I)**
+**[Each Robot Gets Crazier](https://www.youtube.com/watch?v=Teld-6wky0I)**
 
-📺 Iron Clash Arena
+Get a free 15-day trial of Odoo's all-in-one business solution and see how it can make your life easier! Check it out at ...
 
-👁️ 447K • 👍 2K • 💬 7 • ⏱️ 0:11 • 4d ago
+📺 Linus Tech Tips
 
----
-
-**[🦍 Five Sisters Built a Powerful ROBOT! 😱 MONSTER BEAR vs GIANT LEOPARD | The Ultimate Battle!](https://www.youtube.com/watch?v=R6X4f7sBZsM)**
-
-Five Sisters Built a Powerful ROBOT! MONSTER BEAR vs GIANT LEOPARD | The Ultimate Battle! Topic:- GIANT ROBOT ...
-
-📺 The StoryZone X
-
-👁️ 169K • 💬 4 • ⏱️ 9:51 • 3d ago
+👁️ 427K • 👍 8K • 💬 566 • ⏱️ 9:31 • 1d ago
 
 ---
 
-**[Check out my latest video! #robot #robotics #technology #engineering #robots](https://www.youtube.com/watch?v=0h0cpyS_vRQ)**
+**[Elon Musk&#39;s New Optimus Robot UPGRADE Is Shocking Everyone!](https://www.youtube.com/watch?v=rWg2vri8eak)**
 
-📺 ChaldeanLabs
+Elon Musk claims Tesla's new Optimus Gen 3 robot will be the most advanced humanoid on Earth, with nothing else even close.
 
-👁️ 2K • 👍 31 • 💬 1 • ⏱️ 0:12 • 4h ago
+📺 Tyrone
 
----
-
-**[Two 20-year-olds are building robots to replant forests](https://www.youtube.com/watch?v=Z3VhrZJ2M3Q)**
-
-In Portugal, Marta and Sebastião are working with Claude to build Trovador, a robot designed to climb hard-to-reach terrain and ...
-
-📺 Claude
-
-👁️ 359K • 👍 5K • 💬 386 • ⏱️ 2:51 • 4d ago
+👁️ 17K • 👍 198 • 💬 3 • ⏱️ 29:03 • 1d ago
 
 ---
 
-**[These Robot Dogs Are Getting Too Advanced 😳🤖#RobotDogs #Robotics #FutureTech #Technology #Shorts](https://www.youtube.com/watch?v=WOev4w6FXkc)**
+**[This is the most advanced robot hand ever invented #Shorts](https://www.youtube.com/watch?v=Pxr9pfTA1EQ)**
 
-📺 TheBarbarianKing
+This is the most advanced robot hand ever invented. It's the tendon-based NEO hand from 1X. And it sounds wild to say…but this ...
 
-👁️ 33K • 💬 78 • ⏱️ 0:11 • 1d ago
+📺 Kallaway
 
----
-
-**[Check out my latest video! #robot #robotics #technology #engineering #robots](https://www.youtube.com/watch?v=sJvr7N1bByY)**
-
-📺 ChaldeanLabs
-
-👁️ 1K • 👍 28 • ⏱️ 0:12 • 3h ago
+👁️ 529K • 👍 21K • 💬 878 • ⏱️ 1:25 • 1d ago
 
 ---
 
-**[Everything That Moves Will Be Robotic #Shorts](https://www.youtube.com/watch?v=io3Q5n-As6E)**
+**[AI Just Solved Robotics.](https://www.youtube.com/watch?v=IrGmvFWh3MU)**
 
-NVIDIA founder Jensen Huang tells Cleo Abram that everything that moves will be robotic soon, from cars to humanoid robots.
+AI just brought Robots into the future - they're suddenly good at real work. Ejaaz breaks down a new AI model from Physical ...
 
-📺 RYT
+📺 In the Loop AI
 
-👁️ 16K • 👍 299 • 💬 135 • ⏱️ 0:57 • 18h ago
-
----
-
-**[India Shocked The Entire World 🌎 #win 🇮🇳 #robotics #competition #shorts](https://www.youtube.com/watch?v=71MjaRHLbbE)**
-
-RahiMalik #RahiMalikOfficial #RahiMalikIndia #RahiMalikYouTube #RahiMalikYT #RahiMalikVlogs #RahiMalikCreator ...
-
-📺 Rahi malik
-
-👁️ 144K • 👍 4K • 💬 44 • ⏱️ 0:47 • 4d ago
+👁️ 137K • 👍 2K • 💬 281 • ⏱️ 16:52 • 6d ago
 
 ---
 
-**[HUMANOID X UNREAL at Techfest, IIT Bombay 🤖 #dance #robot #shorts](https://www.youtube.com/watch?v=WSGHG-jUOes)**
+**[How to build a humanoid robot shoulder](https://www.youtube.com/watch?v=VdmKPN8AAm8)**
 
-The HUMANOID X UNREAL act is now available for live shows, along with many more exciting performances featuring robots!
+How do you build a robotic arm that can reach in almost any direction without ripping apart its own internal wiring? Starting with a ...
 
-📺 Bunny_Baby16
+📺 Technology Within
 
-👁️ 1.7M • 👍 27K • 💬 217 • ⏱️ 0:50 • 5d ago
+👁️ 58K • 👍 2K • 💬 63 • ⏱️ 2:59 • 4d ago
 
 ---
 
-**[🤖 The Future of Badminton Training Is Here! 🏸 #SportsTechnology #Robot #Innovation #FutureTechnology](https://www.youtube.com/watch?v=3GN2dpEvb6g)**
+**[Are the big labs about to eat robotics? – Sergey Levine](https://www.youtube.com/watch?v=ZEheHVY89Iw)**
 
-📺 Mainland Chin
+Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Berkeley. He did some of the foundational work on ...
 
-👁️ 4.4M • 👍 60K • 💬 1K • ⏱️ 0:34 • 5d ago
+📺 Dwarkesh Patel
+
+👁️ 365K • 👍 3K • 💬 477 • ⏱️ 1:10:46 • 2d ago
+
+---
+
+**[China Unveils a New Humanoid Robot Soldier at Airshow China 2026](https://www.youtube.com/watch?v=y6YW2kElKjQ)**
+
+For business inquiries: info.prorobots@gmail.com ✓ Instagram: @pro_robotsChina has just revealed what the future of warfare ...
+
+📺 PRO ROBOTS
+
+👁️ 71K • 👍 500 • 💬 83 • ⏱️ 18:54 • 5d ago
+
+---
+
+**[Elon Musk&#39;s New Optimus Robot UPGRADE Is Shocking Everyone!](https://www.youtube.com/watch?v=RBpQ_GfNCBU)**
+
+Tesla's Optimus Gen 3 humanoid robot is getting the biggest upgrade in its short history, and the focus is not on the face or the ...
+
+📺 States 2050
+
+👁️ 131K • 👍 2K • 💬 79 • ⏱️ 25:44 • 5d ago
+
+---
+
+**[Boston Dynamics Just Upgraded Atlas Robot With Google&#39;s AI Brain (Now It Thinks)](https://www.youtube.com/watch?v=DwEVDYwIliI)**
+
+Boston Dynamics gave Atlas a new AI brain built on Google's Gemini, and the robot can now read a work order, plan a ...
+
+📺 MACHINEKIND
+
+👁️ 38K • 👍 412 • 💬 63 • ⏱️ 14:59 • 1d ago
+
+---
+
+**[Who designed this charger?! #comedy #funny #ypr #robotics #engineering](https://www.youtube.com/watch?v=eCGHnMkW5kc)**
+
+📺 Ryan Kelly Comedy
+
+👁️ 1.3M • 👍 51K • 💬 993 • ⏱️ 0:15 • 2d ago
 
 ---
 

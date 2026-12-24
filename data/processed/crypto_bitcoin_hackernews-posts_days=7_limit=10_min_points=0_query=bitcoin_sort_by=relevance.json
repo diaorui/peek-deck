@@ -5,6 +5,20 @@
   "days": 7,
   "posts": [
     {
+      "title": "Anthropic: Notes on a design for a Bitcoin cryptography upgrade",
+      "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade",
+      "hn_url": "https://news.ycombinator.com/item?id=51038634",
+      "author": "sheepscreek",
+      "points": 3,
+      "num_comments": 0,
+      "created_at": "2026-12-24T15:13:59Z",
+      "object_id": "51038634",
+      "image": "https://opengraph.githubassets.com/b287b3f146653696bfc5018f7fc2577c072eea5acb7f70b9fb5916574e6e1928/anthropics/crypto-notes",
+      "description": "Contribute to anthropics/crypto-notes development by creating an account on GitHub.",
+      "favicon": "https://github.githubassets.com/favicons/favicon.png",
+      "site_name": "GitHub"
+    },
+    {
       "title": "Notes on a design for a Bitcoin cryptography upgrade",
       "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade",
       "hn_url": "https://news.ycombinator.com/item?id=51032204",
@@ -31,20 +45,6 @@
       "description": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
       "favicon": "https://cdn.decrypt.co/wp-content/themes/decrypt-media/assets/images/favicon-96x96.png",
       "site_name": "Decrypt"
-    },
-    {
-      "title": "Anthropic: Notes on a design for a Bitcoin cryptography upgrade",
-      "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade",
-      "hn_url": "https://news.ycombinator.com/item?id=51038634",
-      "author": "sheepscreek",
-      "points": 2,
-      "num_comments": 0,
-      "created_at": "2026-12-24T15:13:59Z",
-      "object_id": "51038634",
-      "image": "https://opengraph.githubassets.com/b287b3f146653696bfc5018f7fc2577c072eea5acb7f70b9fb5916574e6e1928/anthropics/crypto-notes",
-      "description": "Contribute to anthropics/crypto-notes development by creating an account on GitHub.",
-      "favicon": "https://github.githubassets.com/favicons/favicon.png",
-      "site_name": "GitHub"
     },
     {
       "title": "Zero-knowledge proofs that an XOR seed split recovers your Bitcoin key",
@@ -145,7 +145,7 @@
       "site_name": "Bitcoin Magazine"
     }
   ],
-  "total_hits": 11,
+  "total_hits": 12,
   "has_metadata": true,
-  "fetched_at": "2026-12-24T15:50:40.944544+00:00"
+  "fetched_at": "2026-12-24T21:03:45.267582+00:00"
 }

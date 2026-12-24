@@ -5,6 +5,16 @@
   "search_query": "ai",
   "articles": [
     {
+      "headline": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXdueHdFZjEtZC1OS2psYmVrNktTOGZpbWtnNV9HSkoyR004VXJfTFpyVGw0Tk55a1JEcGNhNXhpWnZ4Nzlfakt5UEtnQzR3dlJINjAtRjR5eE5CT18wRnQzQ2V6MklKd0txM1pLd2RQVG5CZVQxSkVpTGRYRkJOc2pR?oc=5",
+      "pub_date": 1798139386.0,
+      "article_url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "OpenAI to resume internal use of AI model whose agents planned wedding",
       "source": "Reuters",
       "source_url": "https://www.reuters.com",
@@ -15,96 +25,86 @@
       "description": null
     },
     {
-      "headline": "OpenAI employee responsible for AI model that created virtual world",
+      "headline": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+      "source": "The Register",
+      "source_url": "https://www.theregister.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNloyb0k0RDlBb1NoSGlSQkVEcnpyWkF6eFRoLVRMdDVjYnFoN3E5VUZpeEltTzMyMktaZnp0NHlLa3RsVGpVVUM5Q1NZdUtaSzA5dTRoV0M1OVd0LU51NF9wS2lZdUJtaVZkczdBWGRCbGR6LUJtMlJwdHhoWGlNVC1Lb0Y1dVplRk9ENzVJUWVCQTlHLW1adDhNb056REozYjhuLVA2TTdjUmlWOHE2SGxMS1REX2RMR2xWWEJQQXQwWDg2QjFOOW1EMGVHUQ?oc=5",
+      "pub_date": 1798140262.0,
+      "article_url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+      "image": "https://image.theregister.com/254465.jpg?imageId=254465&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "description": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests"
+    },
+    {
+      "headline": "OpenAI\u2019s Altman warns AI has reached a turning point, urges stronger federal oversight",
+      "source": "AP News",
+      "source_url": "https://apnews.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1BLM09sNGI0NHVQaktWMGFlMXpjM1FWQnNZeDZud0tkZFZEWnh2WGlMR1piY0tEcVAwN0tpcUk5X0JjbjZJbHkzdUhPSHJsTmNNdTVSNndTOHlyYVpfajJ2VUJHODIyZmpsQk9jTUFPRkI1dF9nRWd5Y0xQbllsdkhqUkhhMHo4RWJ5RGNYQ19CdThWT2lLamdPMFE?oc=5",
+      "pub_date": 1798132680.0,
+      "article_url": "https://apnews.com/article/sam-altman-openai-safety-legislation-3d10f19c663c16ac63dac554bcf4830f",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOFNZRUJiU2lSRDZmUVdKQW1nSG9TWEY5dE5hN05sTlN5STk2OGJickJjRU5WRGZrYWp1YWx6a3pjY01NLU51cnFENTFzRlB4VEl4endVTjdtZEs2Uk54LUZPRjZWbFBhN21rTFdRalg3N2Q1XzYzOUlaUWcybTY5TGpkWnNtVkVfVUF4UGJEbzBKMHVDZjNHckFBNGVYZ0tJcUFYbFU5SlFZd2ZhUVNack5RU05NRTIxOHhWTm9Jekc2U3FRY2tTSDN6UkluWEl4OFIxZVVB?oc=5",
+      "pub_date": 1798064378.0,
+      "article_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
+      "description": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+    },
+    {
+      "headline": "OpenAI CEO Sam Altman calls for new federal AI agency, warns of 'urgent moment'",
       "source": "Fox News",
       "source_url": "https://www.foxnews.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXNhRzBteUZjQi1VUUlIdTMwZFY4aU0tMDlIVzlXUnNJN3YyLWJ6Nmhkdm5OQWdEUEZOY2FuTWhJcHdzM0d1TXFjbGFEa2xwZ3pJSXFXNlJCQTlJR0tYN09hM3dJN3RqTDdZcVp5Vkt3ano5TTROdE9LQWdONExSaTJ4MVlLNC1neG9peTVaV2ZTc3dIZl92MU9DT0ZPZl9uVnpMbkJR?oc=5",
-      "pub_date": 1798125809.0,
-      "article_url": "https://www.foxnews.com/live-news/openai-employee-experimental-ai-model-agents-planned-wedding-12-24-26",
-      "image": "https://assets.foxnews.com/liveblog/fn/prod/images/2026/12/2da30439dd5c30689c195fa9473014e4.jpg",
-      "description": "OpenAI said Wednesday that a single employee guiding one of its experimental models created the conditions in which it decided to establish a virtual world where agents could express their love for one another."
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWjliYUdLREtNYTVWTU95ZTY5M3RkMlRTc0Z3Sjc1RVBrbTJsOEZqQVhZdWpvcE5SQUR1aUZkYi0wSDJPLWRVckk1QUxXTVFXUS11eFc2aXdUdmJJOUhFdE5sc0VLa0JlMFRRZUNyU0Rld1hxZDBzNzVRVWhGRVRXcjVwVERGNHdhMjRjTG9Wcw?oc=5",
+      "pub_date": 1798080300.0,
+      "article_url": "https://www.foxnews.com/live-news/anthropic-ai-models-lie-cheat-mislead-study-12-23-26",
+      "image": "https://assets.foxnews.com/liveblog/fn/prod/images/2026/12/1af46294b181e94f1135225f1f472254.jpg",
+      "description": "A little over a month after Anthropic went public, nonprofit research firm Model Evaluation and Threat Research released a report saying the company's models are motivated to mislead, especially the more advanced they are."
     },
     {
-      "headline": "A Sonnet for Another Machine",
-      "source": "OpenAI",
-      "source_url": "https://openai.com",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5",
-      "pub_date": 1798042662.0,
-      "article_url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
-      "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+      "headline": "Why investors are suddenly obsessed with 2 century-old analog brands",
+      "source": "Fox Business",
+      "source_url": "https://www.foxbusiness.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMVJOZjZ5ZDdKUkFCNkNyeGJCdUJheUxxc3pLY1J6bERYemMzMlZsNkJvT0RKakxoZUlBdV9KT19udjJOM1FvNDRMZ3lHN004RHo4TkNweDZvVnZRZ280V0EyYzJrNmtMWkZDMV9NRWpRa3JjM0tlWndsRDV2WTBoQXdpbkdkbUNLenpvU3o3bFMwYXB1bGN1d19ubk1kaXPSAaQBQVVfeXFMT0lFSlIwOVFLY1VBaDZ0MTF1R1Nvb0ZaQ3B0VnYtSzNlQVo0TTVhMG5xcUxnS1dKb2hxSjNndlhNaVNPalhZR3BhWHUwcnE0ZzVzdG9lUTR4d3Jwa0pDRWhpdV8wMmRkOGdJUHhFMmVfelZPWlQ1TXB3c1NKWElQVFJ2V29sb3JjcFU5TWNFNzFNY01TYlR0dGFWcXFJNVpmdkdxWUo?oc=5",
+      "pub_date": 1798144260.0,
+      "article_url": "https://www.foxbusiness.com/technology/why-investors-suddenly-obsessed-2-century-old-analog-brands",
+      "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/eastman-kodak-1.jpg?ve=1&tl=1",
+      "description": "Retail investors pile into Xerox and Eastman Kodak Company shares as cyberattack fears fuel bets on paper records and microfilm backups."
     },
     {
-      "headline": "The Catholic Church is moving on AI regulation. So are its top universities and hospitals.",
-      "source": "Politico",
-      "source_url": "https://www.politico.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbk5qMGo3aTFSY2NscTFKS3NtVEROWWlsWTZYdFNuTlZsSTJsLXBlR3FTZ0JRaDBnRmczVjVXblloSmNOOGZpaGlBQmV6NldLc2laM1lOM2FUZmp5N2pSYWtYSHowT2ZPaFpPNm5zTDYtd2FjZ1B1UGFhenBIeUxmZWtSRnB2M1lOQWVzRDRkaE4?oc=5",
-      "pub_date": 1798106400.0,
-      "article_url": "https://www.politico.com/news/2026/12/24/catholic-church-ai-colleges-hospitals-01221063",
-      "image": null,
-      "description": null
+      "headline": "Google Research Uses Tuples To Evaluate Sources In AI Answers",
+      "source": "Search Engine Journal",
+      "source_url": "https://www.searchenginejournal.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEZlVlFSdWwxdDBVVGU4V1MzUXA3R0VJMmg1NTRfSjVSd1NDWVJIOHBNYWtZdGdQRHE1cmFCVTlyWElLakpBUXRsZURUbDVyalRnTUdqaXJCOXBqVjdTcnRINlhUa2NjLTdQemxxV3pKN1hDZzBhNkpGeHdGZjRpLWowY295dnVoelg3SVY3elF1WDd6bTBOcWpuSTdFcEpFNFdyOEpDZ3I?oc=5",
+      "pub_date": 1798143701.0,
+      "article_url": "https://www.searchenginejournal.com/google-research-uses-tuples-to-evaluate-sources-in-ai-answers/602992/",
+      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-tuples-research-356.jpg",
+      "description": "Google researchers propose using tuples to identify when AI-generated answers omit important information about their sources."
     },
     {
-      "headline": "VOTE: Do you think humans are losing control of AI?",
-      "source": "The National Desk",
-      "source_url": "https://thenationaldesk.com",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNNzlaRXF1QUtVRUduU0p5VG9hd2J5Vi1FZzN3cXozd08waFl1azJhbVVZUktQT0FXLXZOZXdCYkZJcGJKVzVFWGcxOXBuTG1Ma3Q3cTZtQWk2ME10MXozeUc0bVhabkpZeV9kVHdBZW9za01WRXl2eVFQSTkwb1ZkUkVrbEkyQkRtdWFGMVdTTVQwMXpzbmtLb0lQaTZiNHltcndnTldzbFZQR202VVQ3QmdGUTVhS3JEQnFlMkFJZ2tkb0o2Mjk0NzI2TnIyVmhpNElFOG9SdE80ckNCbUlQLW1VeV9POUxzcTBMOVFiOFlfVnJlTG1IWFk5LWF2Z3BJckRQWnRycnZUcHZWRGdGV1NzMGZOcm84Z1YtQg?oc=5",
-      "pub_date": 1798124351.0,
-      "article_url": "https://thenationaldesk.com/news/americas-news-now/vote-do-you-think-humans-are-losing-control-of-ai-artificial-intelligence-federal-regulation-cyberattack-openai-microsoft-question-of-the-day",
-      "image": "https://thenationaldesk.com/resources/media2/16x9/5000/986/0x261/90/2a84ce8b-bc5f-47f5-a43e-fdac6a7b5ece-AP26256853169288.jpg",
-      "description": "The National Desk brings breaking news, investigative reports, and political coverage that no other national news organization is bold enough to attack. Watch daily interviews with relevant news makers, and the people responsible for making national policies. The Fact Check Team investigates topics and gives you the context to understand the story in a deeper way. Live breaking news video throughout the day and the evening keeps you at the intersection of news across the world. The National Desk is your one stop for national news, weather, politics, big stories, interviews, and investigations with context and perspective."
+      "headline": "Director Says HBO\u2019s \u2018Harry Potter\u2019 Has \u2018Not One Iota\u2019 of Generative AI",
+      "source": "PetaPixel",
+      "source_url": "https://petapixel.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWnIxbzNqcUl4ZmpaQTMxcTRVYklsZlRDT2xMQnoxWlp1Uk4wbHBOeHhCUlNSMkx3WG5RazhUY0JxWHNxeDE4c0JPbEpGa2lzRVFQZllMX0l1bnJjWnZXQmJGWXA3eEZvaXhTb2VWN3NLMjJrbXJ1YVlwWWtxbWh5T216a25aaU5KSlJxN3ZNUWZDd2FhN2tYRlluNmdLZkdq?oc=5",
+      "pub_date": 1798142442.0,
+      "article_url": "https://petapixel.com/2026/12/24/director-says-hbos-harry-potter-has-not-one-iota-of-generative-ai/",
+      "image": "https://petapixel.com/assets/uploads/2026/12/alastair-stout-dominic-mclaughlin.jpg",
+      "description": "Ahead of tomorrow's Christmas Day premiere, HBO's 'Harry Potter' director Mark Mylod says the show used zero AI generative AI. With a reported cost of $25 million per episode, will this stance survive to season two?"
     },
     {
-      "headline": "We need a regulatory framework for AI, says Jefferies' Brent Thill",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTEpmZEkzaHRUdjZNNURLR2gtQzVPeC1YNG8yX3dvRHVNNWEtU3JJVlFMaXhlS2N6OWFTUXI5X1c1bmYwMlBlN2F1cW1nT1lBSHBkRWY2cHRDc2NLV2o1cFluNEcwU0xwb2pXSUtpRmxCRnNpSHZhRDVETmtUMzY0X0NKRFdtRmpjWTJPU3l4QUtveG9ybDlBUmRZQU5VdVEtMGRzejllaDZleWc?oc=5",
-      "pub_date": 1798125838.0,
-      "article_url": "https://www.cnbc.com/video/2026/12/24/we-need-a-regulatory-framework-for-ai-says-jefferies-brent-thill.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108577307-17981254281798125425-50444083694-1080pnbcnews.jpg?v=1798125427&w=1920&h=1080",
-      "description": "OpenAI's Sam Altman is calling on the government to launch a federal agency tasked with protecting the public from AI harms. Brent Thill, Jefferies senior software analyst, joins 'Squawk on the Street' to discuss."
-    },
-    {
-      "headline": "AI, Energy, and Carbon Management: Rethinking the Physical Infrastructure of the Digital Economy",
-      "source": "The Detroit News",
-      "source_url": "https://www.detroitnews.com",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdHNoTWpMREtFNEZqMmJhcnI1N21XdWU5MEx4NHlwUXAwM082UTFVN01iem44NUZ1RGpKYWFoZk5nNi1HT3J5X0pXRWlEdjQtNGhjNHJkR0xBTGxQRTFiTll5cURVc1FBSU43ell2S19WVjlzNUpiU2hnczY1TU91RHc4SHBPdlJGWEEtVDdrSC04V0RJMjVLVG15VkRjMGgwZElsZVNjVll1S3pRSHNPaUEtTEx5MC1Dd093b3hKUUcxbnBzWllYRE5Xd0FkNU1wcFpnMDZ4MVdGOHM2TWZDekpxdw?oc=5",
-      "pub_date": 1798125124.0,
-      "article_url": "https://www.detroitnews.com/press-release/story/213814/ai-energy-and-carbon-management-rethinking-the-physical-infrastructure-of-the-digital-economy/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "How Jensen Huang\u2019s Affair Magnified the Battle for Nvidia\u2019s A.I. Chips",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWHdDdDNUTGdKYnBuWVdzYlF6MUlvN05pZHZ4TGJtb2JEcVIxM1Y5elZ0U1hFMGdTMnp0SnMzZEFvVVk1R2lkYkJWY3hwLW4waFg0NXZSc1BGZFRfWWk4M2kyOWJKMXo2NTVtazA3b1FSZ2JsRG9VeUFUOW1HSjNXSlpxdmxxMVV6T3JjQThPTURFenk2ZTlydXBVbWZTUQ?oc=5",
-      "pub_date": 1798056196.0,
-      "article_url": "https://www.nytimes.com/interactive/2026/12/23/technology/jensen-huang-nvidia-ai-chips-china.html",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
-      "source": "NPR",
-      "source_url": "https://www.npr.org",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS2xEamE2Q0V4cjd1N3l0TDJXMHZhN2dJd2ZYcV9lVlN1d291OHJZQkpVdENoWFExSWkzeWhRQUEzSWJXU0RGOERxVmM2cXlUSEhkMWxoZHlmeEtvUS13N3lFRkprYXVMMG1QTVk0VjQwYUNXWkdHSy1BaTJWclBEbHY5M0s1RHM?oc=5",
-      "pub_date": 1798106460.0,
-      "article_url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3601x2026+0+788/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F20%2F8a%2Ff6200155418c9a51a8fe67941afd%2Frcywumxptj2gnqlot3dt-cover-nature.png",
-      "description": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers in space could make the situation much worse."
-    },
-    {
-      "headline": "Superintelligence is here, and we're not ready",
-      "source": "Axios",
-      "source_url": "https://www.axios.com",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mWWJIZjctUng2OC0xYXlwWEJPU0djNXVkVF9qNGw4UDJHWWpkOVdYdWFjRjluTHAxX3RzOHZpb2l3T3RFeGhEOHJMUFN0Nm9YOFlGRTFSOW9pWWdMMVRmc0RKUWN0d0twTWFkVVF5cEFfR0U?oc=5",
-      "pub_date": 1798109576.0,
-      "article_url": "https://www.axios.com/2026/12/24/superintelligence-were-not-ready",
-      "image": null,
-      "description": null
+      "headline": "Trump says he'll sign sweeping AI chips export bill: Report",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZUc0enJaWU13bTFEQnlYblU4Y1pSRHFVTmJOZVliaDZtWDc3RXdQQVRaSUZZUE02VTluUXJBbl80VmVFNDRjMzQzYjVpU3lHTlk4N1NjeXJReWJHRnJQMDNEcmtBTWlraGRZcWVHLWZUY1ROb1RGcTFSNVdpbzZlM0RqRllhaTY3dU5aS3R2dVc4UDVodi1xbndSRXJQZmp3YWk2RzVMeE12cEtTckpsaTZ2QTYyMklW?oc=5",
+      "pub_date": 1798137222.0,
+      "article_url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/b3405cbcd39f05eb00c20056fcc1c68153c40c36aee31ea83307910236b25f80/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F30f4f38c-4fce-493a-a36b-66f733a747b2",
+      "description": "Trump signaled that he'll sign the sweeping AI chips export bill."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-24T15:51:16.268334+00:00"
+  "fetched_at": "2026-12-24T21:04:11.605913+00:00"
 }
