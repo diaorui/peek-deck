@@ -5,6 +5,20 @@
   "days": 7,
   "posts": [
     {
+      "title": "The battle for Bitcoin's future is about to begin",
+      "url": "https://www.washingtonpost.com/opinions/2026/12/25/ai-bitcoin-digital-currency-is-dead-long-may-it-live/",
+      "hn_url": "https://news.ycombinator.com/item?id=51052450",
+      "author": "bookofjoe",
+      "points": 7,
+      "num_comments": 2,
+      "created_at": "2026-12-25T18:40:29Z",
+      "object_id": "51052450",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/YRWH67LTKZENPOGD4AK2T2SLYU.jpg&w=1440",
+      "description": "Artificial intelligence is revealing the digital currency\u2019s greatest strength to be its greatest weakness, too.",
+      "favicon": "https://www.washingtonpost.com/touch-icon-iphone.png",
+      "site_name": "The Washington Post"
+    },
+    {
       "title": "Anthropic: Notes on a design for a Bitcoin cryptography upgrade",
       "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade",
       "hn_url": "https://news.ycombinator.com/item?id=51038634",
@@ -107,7 +121,7 @@
       "url": "https://news.ycombinator.com/item?id=50968353",
       "hn_url": "https://news.ycombinator.com/item?id=50968353",
       "author": "f6v",
-      "points": 1892,
+      "points": 1893,
       "num_comments": 564,
       "created_at": "2026-12-19T18:29:30Z",
       "object_id": "50968353",
@@ -131,7 +145,7 @@
       "site_name": "signalcheckerhq.org"
     }
   ],
-  "total_hits": 9,
+  "total_hits": 10,
   "has_metadata": true,
-  "fetched_at": "2026-12-25T16:16:27.262398+00:00"
+  "fetched_at": "2026-12-25T21:26:40.106346+00:00"
 }

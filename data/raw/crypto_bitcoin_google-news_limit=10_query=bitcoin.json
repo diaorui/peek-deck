@@ -5,54 +5,24 @@
   "search_query": "bitcoin",
   "articles": [
     {
-      "headline": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkkzRG9nZ2MyUm83ejA5OWM2VnVWejk5d0FiRzFySFhWeWcwYUMtUXN2MnpXemVzcGF2cGdHbjZ3bnZjcXNjU3FJTmhhM2pzUFh2Y2lXWmZzekpqZlJKeGtVZEFNWThXb1VRN2xRU1h2UzUzOElYcHo1bEpPSm5lZlBLeTYwNEZraDdpR1oxV0pkajRGLUpHUHptWjVsdE1KV0xQR2hVRdIBrAFBVV95cUxQY1NOZlUwRmxGbG56aUFsOTEycmp2UE5XMHVJZllmUmJVRnpSR0tYdWJXeDc3X0JvTE01WjBTblZueDZZRmNncm1ROUNFNGVzbC1wM0lMNHkwY0J2d3VqNHoxQldjNVlmM0QwRXVTZjJodS1HSElzSGIzTHE2SWRJT3FkZGpMNUE2YW1RaGVCa2tvbFR5RkNxNlVWMkpvMk1CZHUyeEpUUnhXX0pJ?oc=5",
-      "pub_date": 1797981478.0,
-      "article_url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108358532-1788457222211-gettyimages-2291772878-Bitcoin.jpeg?v=1788457238&w=1920&h=1080",
-      "description": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking."
-    },
-    {
-      "headline": "BTC price analysis: Focus on triangular pattern",
+      "headline": "China\u2019s bitcoin mining ban could reach factories supplying BTC miners worldwide",
       "source": "CoinDesk",
       "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR29qc3JjRlNnNHpBeHdLcHFOcTZVMjB6Rk9kVUlUOExKWHhUOHBuY0hHT2tXamJ4Q2dPd3RyVDY5aE5idUJmWjQtc1NMaUhOYkdnOE03RV91U3N4TUd1VXJLYVVkTEtrMG5oTE9vS2c2X044R3ZxTkhaYUZueS02bG1BMmVIU254UDRLUzV1cjhPbGZXQ2w4WGVJWDJCbW8zd2VMWG92b3dQSWtkcGd3MkQ2TTZMVENwMF9BYU00NENHU0RnUFgyS0lrTlk4UHM?oc=5",
-      "pub_date": 1798098072.0,
-      "article_url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTV9vY3FuRXJzTjlMSXFvYVpSQWp3SXg3QkJ5cTZLTXlZd0hWTEpab0ljSHlqeUNHMWpHSGxxeDBYczNOVWJUeURSRGNxNFNoWDJrbGpOVVJqMXRUc1RMZzJBSlJiOW1MUnZ5ckhVcUYyQjkzdjdiNXBFUGZhenMzNHdITzQwZkVqTG1ncDV4VDVpRDhqNFhpdkJfUi1tVUtDeUg1WDdMeV9PZ2h0SUtfR1FncnhCcHRO?oc=5",
+      "pub_date": 1798181119.0,
+      "article_url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
       "image": null,
       "description": null
     },
     {
-      "headline": "Bitcoin ETFs Post First Losing Year As Fees And Brokerages Bite",
+      "headline": "\u2018The Most Insanely Bullish News Ever\u2019\u2014Anthropic Reveals Bitcoin Game-Changer As Price Suddenly Soars Along With Tiny Rival Zcash",
       "source": "Forbes",
       "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY2pRRjhGN3dHNDVTMGU1N1lWWmFiWXpLQW9hM0NlQkhkUkMwLXFCbFBFTWdQZXFncGhlZV9RWXBTZklRNkRDY2lfZF9iSjgxYzUwZzg5cGN1dG5MdXNYYmlZcmx4QXowdzZyVl94OTBwaW1qQ2lrZDlvWjhPeVZpTWdVTUtmYm5uN3hoVFpqWlRFeHpVVzRIQkVjMkVWR0hiVlYybEkzZzNIeEV0Nzlaakx3?oc=5",
-      "pub_date": 1798213245.0,
-      "article_url": "https://www.forbes.com/sites/murtuza-merchant/2026/12/25/bitcoin-etfs-just-had-their-first-losing-year-now-what/",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ3RGcEZTWi1LZ085MEtMY01tdF9kVEZ4ZWZfYjhMQ0s2TVlvUHFuNUVpQmVVVXZXejRiV2kwTl9FYUtRN1FKVmJZSGdxUGJwUnZMOUR1ZjVmYUFIdmRlNTk0NDJud2E2c01HMEVaVDNkeFNfaUgxTmdiUFdTUmRrbnpWUmtjbS10SmxrLUtjTGYweVp4MmxPRGt6OGtBX2cybE9FVVM0ejVXdUpNMzdvbWYwZkNYRFFkbWh5Yjk2TEVfanBQeHVNeHJzRzMwb2tTMTZKX0FZUkhnTnVwVEdN?oc=5",
+      "pub_date": 1798114440.0,
+      "article_url": "https://www.forbes.com/sites/digital-assets/2026/12/24/anthropic-reveals-bitcoin-game-changer-as-price-suddenly-soars-along-with-tiny-rival-zcash/",
       "image": null,
       "description": null
-    },
-    {
-      "headline": "Why Bitcoin\u2019s Strongest Protection May Not Suit Someone With Only $50 of BTC",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOWxvWXk1TTUzUFVrdGhXWENjamRPQ0wtZjNISlp1aS12akduSUkzMFJVVXAxOWJnTFkyY0hiTHEwZHZpNTUwUGxfVy0xckZzazYxOW94NWJPVmFpVFRTdWdnaVAybFhxdmhNM3lya1RLWC01MkNGUEpYYUZ6V1kyU2tYNzBQWW9NVUZJ?oc=5",
-      "pub_date": 1798208100.0,
-      "article_url": "https://finance.yahoo.com/video/why-bitcoin-strongest-protection-may-141500231.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/670d8ca5635a43f70739b05e62797f9f221f04f74a6e197d5203fd91a9e30238/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Funchained_510%2F6e64a92f5d201fc7464ea412c9a33388.png",
-      "description": "Samson Mow, CEO of JAN3, would use the stricter Waystone plan right now, but argues that newcomers with small balances could benefit from cheaper transactions that use Bitcoin\u2019s current signatures. From Unchained, the no-hype resource for all things crypto."
-    },
-    {
-      "headline": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse\u2014I Can\u2019t Stop Buying the Torque",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRl9UZ2dkLXdRcHp1ZVktcUVmWF8xMVJEc2ZvbGl4U3o5OE5sNUdxYU9lWTlDY0RSV20yWlY2YzVXTlN5RDBnOThmVVJkRW9hUm45cC1UVmtsa2lJZHNHd1J6czBEOGpfbDhic0Q2UTRZZFRnWW9EX1RZUmV5T2NmeW8td0FRclFwVmVLRmFpdWYzTFdjcWpIYXp1b25xVVBncWk1cw?oc=5",
-      "pub_date": 1798211627.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/strategy-bleeding-bitcoin-while-bears-151347259.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/3672829faebf75fbeee5737886f198c14ef5d40951bc65dfd98f12f48c9c3910/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F72fbdbe5775abf01c6e94b9e24d0506d",
-      "description": "The stock is down more than half this year, critics call it a death spiral, and one investor keeps buying anyway. Why does a retirement account owner prefer this leveraged Bitcoin bet over a simple ETF?"
     },
     {
       "headline": "Opinion | The battle for bitcoin\u2019s future is about to begin",
@@ -63,6 +33,26 @@
       "article_url": "https://www.washingtonpost.com/opinions/2026/12/25/ai-bitcoin-digital-currency-is-dead-long-may-it-live/",
       "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/YRWH67LTKZENPOGD4AK2T2SLYU.jpg&w=1440",
       "description": "Artificial intelligence is revealing the digital currency\u2019s greatest strength to be its greatest weakness, too."
+    },
+    {
+      "headline": "Bitcoin\u2019s Worst Nightmare: Satoshi\u2019s Return and a $52 Billion Paradox",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVC1vMzkxTVpSeldGQzRuZF9yeXFKeWhoek5rVnJ1REVmOHNaVnJEYzhXWl9fRG1aQU00Z1QwcUl3QjFabjE1X1lZR2NhQTZIWS1yWGtjcnVqcmgxS1pGSUJSaDN0ZkcwM0xmRzVJdVcxVDEwVHUwdkJ6WEZhOW85QWUtMzhQTXdYRDhpcWt4UkRtZ0MteFhBZWx4Smg4WkZJdDM0ZmdR?oc=5",
+      "pub_date": 1798158600.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-worst-nightmare-satoshi-return-003053865.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/067e4fadc9cfc04d60002189c503d97cbf80548ac0b9c6b9e8162707564dfbbd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2Fe4c5404d8b76da99a0c612cebca935bf.jpg",
+      "description": "Satoshi Nakamoto could trigger a Bitcoin crash without selling a single coin. Protecting a $52 billion fortune from quantum threats could be enough."
+    },
+    {
+      "headline": "Texas city near Houston is eyeing a ban on Bitcoin ATMs as scams skyrocket",
+      "source": "Chron",
+      "source_url": "https://www.chron.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aTV92X042TTBCUFBrU0lEb0o4OTBWZDlsM1oyVUZvZlJIb0I5Um9LN0lVYjJEUGRnUVF0MlB1b0RsMV9QNnhxTkFZVWJZRWZFWlRSRkxqeHZyeXNqTWxLdXpNdnZPSU43NmJHZkFwU0RDRW5Td2o1Rg?oc=5",
+      "pub_date": 1798159272.0,
+      "article_url": "https://www.chron.com/news/article/texas-bitcoin-atm-ban-22596801.php",
+      "image": null,
+      "description": null
     },
     {
       "headline": "Bitcoin Has Never Done This Before. Could This Be the Biggest \"Buy\" Signal Ever?",
@@ -80,7 +70,7 @@
       "source_url": "https://gizmodo.com",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTTFRNGtvNGM1UGdPeUp4N09JZXlGY1htS3hlV1J0WVBkaFRsTmpnZE9uend2SXA4aXpiTjBXc1J2enRESjBmV003bi1PTG9YRkRDR19LQ042cjFsLVBGWjVXajh4RUJCV2RMMEF4MnpFei04elFCbERSX1ZGcnhmRE81Smh2QkdoZF9wMEFTNA?oc=5",
       "pub_date": 1798203643.0,
-      "article_url": null,
+      "article_url": "https://gizmodo.com/2026-was-cryptos-worst-year-ever-and-it-isnt-even-close-2000854214",
       "image": null,
       "description": null
     },
@@ -95,16 +85,26 @@
       "description": null
     },
     {
-      "headline": "Texas city near Houston is eyeing a ban on Bitcoin ATMs as scams skyrocket",
-      "source": "Chron",
-      "source_url": "https://www.chron.com",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aTV92X042TTBCUFBrU0lEb0o4OTBWZDlsM1oyVUZvZlJIb0I5Um9LN0lVYjJEUGRnUVF0MlB1b0RsMV9QNnhxTkFZVWJZRWZFWlRSRkxqeHZyeXNqTWxLdXpNdnZPSU43NmJHZkFwU0RDRW5Td2o1Rg?oc=5",
-      "pub_date": 1798159272.0,
-      "article_url": null,
-      "image": null,
-      "description": null
+      "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SMlZEalFuN2dmTmJLM1FRMm9waWpTcEJ0c0pmMUluVnByWVoyRGZGSkQ1SE53VnNpRkdVZm94azdyR1E1bC1JTDl4ekczMEdqMWdfd01sZWdmZ0REdEQzRWhOdUFLNWNBRVRzWlBZZGIxaWgzMG90Yk5LaUJSUdIBgwFBVV95cUxQVlpzSmdOb2NwcmZGYk45UTRjUms5aDlUd3FVZmZZOFhMdmF5d2VINEJDVC0xc2dlQmVEdXllUDhYNGlya0EzYlc2ckpNRFhYc1hNTDFCX1hWZVoyZ1JLcEx5YjhsRUxiSFlCVXNGd3FYTUxQam93d2QtU25PZGFXMEpNTQ?oc=5",
+      "pub_date": 1798048093.0,
+      "article_url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108262123-1770318565681-gettyimages-1329055819-bitcoin-chart.jpeg?v=1775058450&w=1920&h=1080",
+      "description": "Bitcoin\u2019s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing."
+    },
+    {
+      "headline": "Bitcoin: The Fed Stole Christmas",
+      "source": "Bitcoin Magazine",
+      "source_url": "https://bitcoinmagazine.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5V3RRUGZsUVhvR0dUMFlURE9zX3VHdHdFNmNPY0pDSnR5bnhWcV9rZno0dkxZUFdqWjNMeldpWk5uRnd5bDg5M0lJOXpIdWVaS2VYRFA2VHA1R2ZGdjZDMC12ODZsbnJpNjZ0Sk4tU21weVcw?oc=5",
+      "pub_date": 1798207205.0,
+      "article_url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/bitcoin-the-fed-stole-christmas-HZxDYo7v8Co.jpg",
+      "description": "BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-25T16:16:50.938999+00:00"
+  "fetched_at": "2026-12-25T21:27:03.063276+00:00"
 }
