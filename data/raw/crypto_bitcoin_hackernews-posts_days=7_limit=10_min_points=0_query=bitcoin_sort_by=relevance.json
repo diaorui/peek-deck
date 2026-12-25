@@ -33,20 +33,6 @@
       "site_name": "GitHub"
     },
     {
-      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Plan Dubbed 'Waystone'",
-      "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-      "hn_url": "https://news.ycombinator.com/item?id=50953025",
-      "author": "robrain",
-      "points": 2,
-      "num_comments": 1,
-      "created_at": "2026-12-18T15:51:48Z",
-      "object_id": "50953025",
-      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/Bitcoin-B2-decrypt-style-gID_7.png",
-      "description": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
-      "favicon": "https://cdn.decrypt.co/wp-content/themes/decrypt-media/assets/images/favicon-96x96.png",
-      "site_name": "Decrypt"
-    },
-    {
       "title": "Zero-knowledge proofs that an XOR seed split recovers your Bitcoin key",
       "url": "https://github.com/hatgit/hatxor",
       "hn_url": "https://news.ycombinator.com/item?id=50985924",
@@ -73,20 +59,6 @@
       "description": "Executable AnTT formal models of Bitcoin BIP-363 SHRINCS multi-key state binding and macOS Apple Silicon build script - quantumkets385/btc-pq-antt",
       "favicon": "https://github.githubassets.com/favicons/favicon.png",
       "site_name": "GitHub"
-    },
-    {
-      "title": "Bitcoin likely to remain subdued next year after a painful 2026",
-      "url": "https://www.reuters.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-2026-12-18/",
-      "hn_url": "https://news.ycombinator.com/item?id=50950370",
-      "author": "aghuang",
-      "points": 2,
-      "num_comments": 0,
-      "created_at": "2026-12-18T12:14:44Z",
-      "object_id": "50950370",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": "reuters.com"
     },
     {
       "title": "Show HN: Experimental post-quantum Bitcoin-style blockchain in PHP 8.3 (ML-DSA)",
@@ -131,21 +103,35 @@
       "site_name": "momentlanes.app"
     },
     {
-      "title": "Dutch Senate Passes Tax on Unrealized Crypto Gains from 2029",
-      "url": "https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029",
-      "hn_url": "https://news.ycombinator.com/item?id=50949830",
-      "author": "jxntb73",
+      "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "hn_url": "https://news.ycombinator.com/item?id=50968353",
+      "author": "f6v",
+      "points": 1892,
+      "num_comments": 564,
+      "created_at": "2026-12-19T18:29:30Z",
+      "object_id": "50968353",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": null
+    },
+    {
+      "title": "Altcoins in the December 2026 crash: 12 coins, real prices, leverage",
+      "url": "https://signalcheckerhq.org/research/altcoins-crash-december-2026/",
+      "hn_url": "https://news.ycombinator.com/item?id=51039139",
+      "author": "signalcheckerhq",
       "points": 2,
-      "num_comments": 1,
-      "created_at": "2026-12-18T11:08:49Z",
-      "object_id": "50949830",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Pics-57.jpg",
-      "description": "The Dutch Senate passed a new Box 3 wealth tax system that taxes bitcoin held in a personal wallet on its yearly change in value from 2029, while a switch to taxing gains at sale from 2030 needs a new bill.",
-      "favicon": "https://cdn-ileamcn.nitrocdn.com/BngESKHdyFjXuZbvyAhEMmtQtwLKSKkU/assets/images/optimized/rev-846bf38/bitcoinmagazine.com/wp-content/uploads/2024/09/cropped-Bitcoin-Magazine-glyph-black-01-180x180.png",
-      "site_name": "Bitcoin Magazine"
+      "num_comments": 0,
+      "created_at": "2026-12-24T15:55:13Z",
+      "object_id": "51039139",
+      "image": "https://signalcheckerhq.org/assets/img/og/research-alt-dec-2026.webp",
+      "description": "Bitcoin fell 31.5%, the most of 12 coins, and all 11 altcoins came back faster. On real Coinbase prices, 50% of 10x longs opened Dec 1\u201311 were liquidated within a week.",
+      "favicon": "https://signalcheckerhq.org/assets/img/app-180.png",
+      "site_name": "signalcheckerhq.org"
     }
   ],
-  "total_hits": 12,
+  "total_hits": 9,
   "has_metadata": true,
-  "fetched_at": "2026-12-25T08:39:38.464781+00:00"
+  "fetched_at": "2026-12-25T16:16:27.262398+00:00"
 }
