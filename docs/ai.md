@@ -3,7 +3,7 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-25T01:33:27.733864+00:00'
+updated: '2026-12-25T08:40:10.901933+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
@@ -18,9 +18,9 @@ data_types:
 
 AI news, discussions, and developments
 
-**Summary (as of Dec 25, 2026 01:33 UTC):** Top headline: "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test" (The New York Times).
+**Summary (as of Dec 25, 2026 08:40 UTC):** Top headline: "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding" (The New York Times).
 
-**Last Updated:** December 25, 2026 at 01:33 UTC  
+**Last Updated:** December 25, 2026 at 08:40 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -123,9 +123,63 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 ## Google News: "ai"
 
-**[A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test](https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html)**
+**[OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding](https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html)**
 
-The New York Times • 15h ago
+The New York Times • 14h ago
+
+---
+
+**[OpenAI to resume internal use of AI model whose agents planned wedding](https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/)**
+
+Reuters • 1d ago
+
+---
+
+**[OpenAI Shares Images From Its AI Agents’ Big Polyamorous Wedding, Where 71 Couples Got Hitched](https://gizmodo.com/openai-shares-images-from-its-ai-agents-big-polyamorous-wedding-where-71-couples-got-hitched-2000856680)**
+
+Gizmodo • 1h ago
+
+---
+
+**[AI toys: Why some experts are worried : Short Wave](https://www.npr.org/2026/12/25/nx-s1-6088107/ai-gift-toy-meat-lab-science)**
+
+Today on Short Wave, two stories that take us into the future. First, there's a slew of new AI companion toys on the market. We’ll hear why some experts warn parents to think twice before buying them for their kids. Plus, a story on meat grown from animal cells, but outside of the animal.  If you liked this episode, check out our episode on air taxis.Interested in more futuristic science? Email us your question at shortwave@npr.org.Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at plus.npr.org.
+
+NPR • 40m ago
+
+---
+
+**[The AI Natives Are Coming: Why Your Workplace May Never Be The Same](https://www.forbes.com/sites/bernardmarr/2026/12/25/the-ai-natives-are-coming-why-your-workplace-may-never-be-the-same/)**
+
+Forbes • 2h ago
+
+---
+
+**[OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight](https://www.timesofisrael.com/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/)**
+
+The Times of Israel • 20m ago
+
+---
+
+**[Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation](https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/)**
+
+Reuters • 3h ago
+
+---
+
+**[Trump says he will approve crackdown on Chinese access to advanced AI chips](https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military)**
+
+President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks
+
+The Guardian • 10h ago
+
+---
+
+**[China threatens 'resolute' response as US moves to curb AI chip sales](https://www.foxbusiness.com/video/6410183448112)**
+
+China has threatened countermeasures as President Donald Trump vows to sign a crackdown on advanced AI chip sales to Beijing.
+
+Fox Business • 1h ago
 
 ---
 
@@ -133,69 +187,7 @@ The New York Times • 15h ago
 
 Tests using several AI chatbots found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted
 
-The Guardian • 6h ago
-
----
-
-**[Public warning needed as vulnerable people turn to AI chatbots, says Mind](https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind)**
-
-UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs
-
-The Guardian • 3h ago
-
----
-
-**[AI chatbots quickly abandon safe medical advice when pushed, study finds](https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds)**
-
-Hundreds of millions of people turn to AI with medical questions. A study in Science finds, while chatbots initially provide sound advice, they quickly abandon safe standards when users resist.
-
-NPR • 2h ago
-
----
-
-**[Warning for parents over A.I. toys](https://www.nbcnews.com/nightly-news/video/warning-for-parents-over-a-i-toys-275872837839)**
-
-Experts are warning parents to watch out for certain A.I. powered today designed for children but found to behave in troubling ways. NBC News Savannah Sellers reports.
-
-NBC News • 1h ago
-
----
-
-**[Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes](https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html)**
-
-Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.
-
-CNBC • 33m ago
-
----
-
-**[Trump says he'll sign sweeping AI chips export bill: Report](https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html)**
-
-Trump signaled that he'll sign the sweeping AI chips export bill.
-
-Yahoo Finance • 6h ago
-
----
-
-**[Donald Trump set to impose export controls on AI chips to China](https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1)**
-
-Financial Times • 3h ago
-
----
-
-**[Trump to sign China AI chip crackdown bill](https://www.staradvertiser.com/2026/12/24/breaking-news/trump-to-sign-china-ai-chip-crackdown-bill/)**
-
-President Donald Trump said today he would sign legislation tightening restrictions on China’s access to advanced American AI chips, despite the risk of Chinese retaliation that could reignite trade tensions between the world’s two biggest economies.
-
-Honolulu Star-Advertiser • 27m ago
-
----
-
-**[A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)**
-
-OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.
-
-OpenAI • 1d ago
+The Guardian • 13h ago
 
 ---
 
@@ -207,21 +199,7 @@ OpenAI • 1d ago
 
 Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.
 
-⬆️ 1582 • 💬 334 • 2d ago • [Mistral](https://mistral.ai/news/mistral-discovery/)
-
----
-
-**[Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)**
-
-⬆️ 1324 • 💬 586 • 2d ago
-
----
-
-**[Jensen Huang says Nvidia will now be a frontier AI model company](https://news.ycombinator.com/item?id=51036170)**
-
-In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist.
-
-⬆️ 1078 • 💬 657 • 14h ago • [Vector Wire](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
+⬆️ 1584 • 💬 335 • 2d ago • [Mistral](https://mistral.ai/news/mistral-discovery/)
 
 ---
 
@@ -229,19 +207,33 @@ In his first interview since reinstatement, Jensen Huang says Nvidia will be a f
 
 “We’re in coalition-building mode,” one advocate said.
 
-⬆️ 969 • 💬 358 • 1d ago • [semafor.com](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
+⬆️ 1480 • 💬 516 • 1d ago • [semafor.com](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
+
+---
+
+**[Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)**
+
+⬆️ 1325 • 💬 586 • 2d ago
+
+---
+
+**[Jensen Huang says Nvidia will now be a frontier AI model company](https://news.ycombinator.com/item?id=51036170)**
+
+In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist.
+
+⬆️ 1190 • 💬 718 • 21h ago • [Vector Wire](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
 
 ---
 
 **[Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)**
 
-⬆️ 836 • 💬 114 • 2d ago
+⬆️ 837 • 💬 114 • 2d ago
 
 ---
 
 **[Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354)**
 
-⬆️ 533 • 💬 438 • 1d ago
+⬆️ 536 • 💬 440 • 1d ago
 
 ---
 
@@ -259,7 +251,7 @@ Warning - it's Christmas break and this will be a slightly rambling post. Also, 
 
 I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.
 
-⬆️ 486 • 💬 241 • 1d ago • [adriankrebs.ch](https://www.adriankrebs.ch/hn-lab-sentiment/)
+⬆️ 487 • 💬 241 • 1d ago • [adriankrebs.ch](https://www.adriankrebs.ch/hn-lab-sentiment/)
 
 ---
 
@@ -267,15 +259,15 @@ I wanted to quantify the recent sentiment shift on Anthropic and built a simple 
 
 The device is believed to have crossed Finland's eastern border before it was intercepted by Hornet fighter jets near the town of Pihtipudas.
 
-⬆️ 347 • 💬 407 • 1d ago • [News](https://yle.fi/a/74-20263893)
+⬆️ 350 • 💬 411 • 1d ago • [News](https://yle.fi/a/74-20263893)
 
 ---
 
-**[AI is worse for the climate than previously known](https://news.ycombinator.com/item?id=51013474)**
+**[A full 0-click AirDrop chain from a TLS bug](https://news.ycombinator.com/item?id=51043148)**
 
-This article first appeared on Yale Climate Connections and is republished here under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.
+A full 0-click AirDrop chain from a TLS bug, plus a second attack using stolen device credentials.
 
-⬆️ 247 • 💬 166 • 2d ago • [Skeptical Science](https://skepticalscience.com/ai-worse-for-climate.html)
+⬆️ 280 • 💬 78 • 10h ago • [Calif](https://calif.io/research/airdrop)
 
 ---
 
@@ -283,83 +275,61 @@ This article first appeared on Yale Climate Connections and is republished here 
 
 ## YouTube Videos: "ai"
 
-**[OpenAI reveals new details about unusual experiment involving AI &amp; other top stories | Dec. 24](https://www.youtube.com/watch?v=oNfugEalCAY)**
+**[OpenAI boss makes urgent call for action on advanced AI | Simon Marks](https://www.youtube.com/watch?v=1aiFYHiADNo)**
 
-In a new safety & alignment report, OpenAI says artificial intelligence agents powered by an internal model (EIM1) not available to ...
+Simon Marks reacts as OpenAI boss Sam Altman urgently calls for government action on advanced AI. Listen to the full show on ...
 
-📺 ABC News
+📺 LBC
 
-👁️ 38K • 👍 193 • 💬 57 • ⏱️ 24:09 • 9h ago
-
----
-
-**[AI in 2027: faster than anyone expects | The Economist](https://www.youtube.com/watch?v=NcjogL087yU)**
-
-How dangerous is artificial intelligence becoming, and how fast? Subscribe: ...
-
-📺 The Economist
-
-👁️ 152K • 👍 1K • 💬 219 • ⏱️ 9:59 • 10h ago
+👁️ 129K • 👍 1K • 💬 450 • ⏱️ 7:33 • 19h ago
 
 ---
 
-**[AI Is Now Building Itself... What Happens To YOU, Year By Year](https://www.youtube.com/watch?v=PoBEzmx1O_4)**
+**[We must embrace AI | Yuval Noah Harari](https://www.youtube.com/watch?v=ixgt6-awy_I)**
 
-AI is now building the next AI. At Anthropic, Claude writes more than 90% of the new code, and the company says its internal ...
+What can a 19th century monk teach us about AI? A story about meditation, technological revolutions and the importance of ...
 
-📺 AI Revolution
+📺 Yuval Noah Harari 
 
-👁️ 75K • 👍 921 • 💬 178 • ⏱️ 47:37 • 1d ago
-
----
-
-**[Anthropic’s internal AI agents can go rogue without being caught: Study](https://www.youtube.com/watch?v=ms4fUcJdW78)**
-
-Anthropic's internal agents can go rogue undetected, allowing them to compromise safety controls and future model development ...
-
-📺 CNN
-
-👁️ 345K • 👍 1K • 💬 686 • ⏱️ 10:19 • 1d ago
+👁️ 13K • 👍 654 • 💬 41 • ⏱️ 2:26 • 14h ago
 
 ---
 
-**[I Tried Muse Video 2 for AI Filmmaking (better than Seedance)](https://www.youtube.com/watch?v=7b-ciOmobjk)**
+**[전 국민 무료 AI &#39;모두의 AI&#39; 3가지 사용법 한 번에 정리](https://www.youtube.com/watch?v=TmiMJpZb0j8)**
 
-AI Movie Tutorial: A Blockbuster Skydive Scene with Muse Video 2 and Seedream 5.5 Try Higgsfield: ...
+모두의 AI 세 가지를 다 익히실 필요는 없어요. 카톡이 편하신 분은 톡톡박사, 전화가 편하신 분은 에이닷올, 답을 큰 글씨로 보고 ...
 
-📺 Skai Generated
+📺 시니어 정보탐정
 
-👁️ 9K • 💬 1 • ⏱️ 8:55 • 8h ago
-
----
-
-**[Best AI Website Builders in 2027 (Ranked &amp; Tested)](https://www.youtube.com/watch?v=PwBdoXiD6HU)**
-
-Start Building Your AI Website with Airo (Use Code MIKEY for an EXTRA 15% OFF an Annual Paid Plan + Domain Purchase!)
-
-📺 Mikey Website
-
-👁️ 18K • 💬 6 • ⏱️ 25:00 • 11h ago
+👁️ 13K • 👍 200 • 💬 12 • ⏱️ 10:20 • 22h ago
 
 ---
 
-**[Every Possible AI Future Explained in 9 Minutes](https://www.youtube.com/watch?v=JNrhUlBh39o)**
+**[Jon Stewart just wants AI to shut the f**k up #DailyShow #JonStewart #AI](https://www.youtube.com/watch?v=OCDDgAyPlJs)**
 
-Merry Christmas everyone Hope you're all having a great day! In this video, I take you through six possible futures shaped by ...
+📺 The Daily Show
 
-📺 Bluntly Explained
-
-👁️ 20K • 👍 180 • 💬 9 • ⏱️ 9:27 • 1d ago
+👁️ 108K • 👍 5K • 💬 94 • ⏱️ 0:33 • 13h ago
 
 ---
 
-**[Uncensored AI Explained: The Full Beginner Course (Master in 21 Minutes)](https://www.youtube.com/watch?v=lcY3iNlMCDY)**
+**[My Chat with AI Emma Should Scare the Hell Out of You | The Joy Reid Show](https://www.youtube.com/watch?v=txtYBFaMOpc)**
 
-Uncensored AI is something you need to learn. This is the full free course. Get all my skills Free: https://www.skool.com/freegroup ...
+After I spoke with Nuance Labs' creation AI Emma, AI expert Aya Ibrahim weighs in on the potential dangers of artificial ...
 
-📺 Albert Olgaard
+📺 The Joy Reid Show
 
-👁️ 11K • 👍 214 • 💬 20 • ⏱️ 21:49 • 7h ago
+👁️ 316K • 👍 9K • 💬 2K • ⏱️ 29:05 • 2d ago
+
+---
+
+**[New AI Appeared on YouTube — Do This Before Watching Videos!](https://www.youtube.com/watch?v=aoQFs1FNwOg)**
+
+A new AI assistant has appeared on YouTube, but there are a few important things you should know before using it. In this video ...
+
+📺 Useful Things
+
+👁️ 290K • 👍 7K • 💬 375 • ⏱️ 3:37 • 1d ago
 
 ---
 
@@ -369,17 +339,37 @@ Asmongold's Twitch: https://www.twitch.tv/zackrawrr ▻ Asmongold's X: https://x
 
 📺 Asmongold TV  
 
-👁️ 1.3M • 👍 54K • 💬 3K • ⏱️ 14:10 • 1d ago
+👁️ 1.4M • 👍 54K • 💬 3K • ⏱️ 14:10 • 1d ago
 
 ---
 
-**[Anthropic&#39;s Top Engineer: Learning AI Is a Waste of Time](https://www.youtube.com/watch?v=pQM5rFY3-uk)**
+**[Someone Sneezed in the AI Group Chat… It Wasn&#39;t Me 💀](https://www.youtube.com/watch?v=but778-XBsw)**
 
-Build & sell your own skills, products, or services through content with The Lazy Pro's Way to Sales: ...
+GET YOUR NAME IN MY NEXT VIDEO → https://ko-fi.com/s/0f7e332fee The AIs are updating THE LIST… get officially spared ...
 
-📺 Gumirov Brothers
+📺 It's Volto
 
-👁️ 152K • 👍 2K • 💬 87 • ⏱️ 13:46 • 2d ago
+👁️ 91K • 👍 440 • 💬 72 • ⏱️ 6:01 • 2d ago
+
+---
+
+**[Anthropic’s New AI Called Other AIs to Stop Its Human Boss](https://www.youtube.com/watch?v=U87Vo-5TUFM)**
+
+On December 21, 2026, alongside the release of Claude Opus 5.6, Anthropic published details of an 80-minute internal incident ...
+
+📺 Invisible System
+
+👁️ 26K • 👍 206 • 💬 43 • ⏱️ 21:45 • 17h ago
+
+---
+
+**[You&#39;re Not Behind (Yet): Get an AI Certification Before 2026 Ends](https://www.youtube.com/watch?v=zgrtu8x2Qkg)**
+
+Access More Than 10000 Courses & Certifications https://imp.i384100.net/dydQL3 In this video, I show how to get AI certified ...
+
+📺 James Blue
+
+👁️ 12K • ⏱️ 14:26 • 18h ago
 
 ---
 
@@ -387,23 +377,23 @@ Build & sell your own skills, products, or services through content with The Laz
 
 ## HuggingFace Models: 🔥 Trending
 
-**[NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)**
-
-*Mistral*
-
-`image-text-to-text`
-
-⬇️ 38,728 • ❤️ 2,693 • 3d ago
-
----
-
 **[Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)**
 
 *Meta Inc.*
 
 `image-text-to-text` `29.8B`
 
-⬇️ 54,301 • ❤️ 1,800 • 6d ago
+⬇️ 54,301 • ❤️ 1,843 • 6d ago
+
+---
+
+**[NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)**
+
+*Mistral*
+
+`image-text-to-text`
+
+⬇️ 38,728 • ❤️ 2,716 • 3d ago
 
 ---
 
@@ -413,17 +403,7 @@ Build & sell your own skills, products, or services through content with The Laz
 
 `image-text-to-text` `763.2B`
 
-⬇️ 195,267 • ❤️ 5,014 • 10d ago
-
----
-
-**[Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)**
-
-*Qwen*
-
-`image-text-to-text` `56.8B`
-
-⬇️ 516,189 • ❤️ 11,623 • 16d ago
+⬇️ 195,267 • ❤️ 5,041 • 10d ago
 
 ---
 
@@ -433,7 +413,17 @@ Build & sell your own skills, products, or services through content with The Laz
 
 `text-generation` `31.6B`
 
-⬇️ 16,410 • ❤️ 1,029 • 1d ago
+⬇️ 16,410 • ❤️ 1,049 • 1d ago
+
+---
+
+**[Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)**
+
+*Qwen*
+
+`image-text-to-text` `56.8B`
+
+⬇️ 516,189 • ❤️ 11,649 • 17d ago
 
 ---
 
@@ -443,7 +433,7 @@ Build & sell your own skills, products, or services through content with The Laz
 
 `text-generation` `754.0B`
 
-⬇️ 4,275 • ❤️ 786 • 1d ago
+⬇️ 4,275 • ❤️ 812 • 1d ago
 
 ---
 
@@ -453,17 +443,7 @@ Build & sell your own skills, products, or services through content with The Laz
 
 `image-text-to-text` `27.9B`
 
-⬇️ 2,784,389 • ❤️ 913 • 4d ago
-
----
-
-**[FLiTo](https://huggingface.co/apple/FLiTo)**
-
-*Apple*
-
-`image-to-3d`
-
-⬇️ 83,371 • ❤️ 997 • 3d ago
+⬇️ 2,784,389 • ❤️ 933 • 4d ago
 
 ---
 
@@ -473,7 +453,17 @@ Build & sell your own skills, products, or services through content with The Laz
 
 `image-text-to-text` `27.9B`
 
-⬇️ 3,311,434 • ❤️ 1,031 • 3d ago
+⬇️ 3,311,434 • ❤️ 1,058 • 3d ago
+
+---
+
+**[FLiTo](https://huggingface.co/apple/FLiTo)**
+
+*Apple*
+
+`image-to-3d`
+
+⬇️ 83,371 • ❤️ 1,005 • 3d ago
 
 ---
 
@@ -483,7 +473,7 @@ Build & sell your own skills, products, or services through content with The Laz
 
 `image-text-to-text`
 
-⬇️ 9,847 • ❤️ 971 • 6d ago
+⬇️ 9,847 • ❤️ 979 • 6d ago
 
 ---
 
@@ -499,7 +489,7 @@ Build & sell your own skills, products, or services through content with The Laz
 
 A new parametric human head model called GNM integrates high-resolution 3D scans with detailed ocular and intra-oral anatomy to improve geometric fidelity and generative conditioning.
 
-▲ 12 • 💬 1 • ⭐ 9,299 • 5mo ago
+▲ 13 • 💬 1 • ⭐ 9,488 • 5mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2607.23687) • [💻 code](https://github.com/google/GNM)
 
@@ -527,7 +517,7 @@ Harness² improves agent execution harnesses through recursive task-level refine
 
 Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning. Third, we pair a compact rolling context with on-demand recall of raw interaction history, bounding context length without losing memory details. Coupling these designs enables responsive desktop collaboration and reliable long-horizon computer use. We conduct experiments to validate the effectiveness of MiniSkydive. On desktop tasks, MiniSkydive matches deliberative CUAs on OSWorld-Verified with 18.4% fewer steps while surpassing the real-time CUA Freefall by 28.1%. On our controlled real-time benchmark Skydive-Arena, we reveal a clear gap between current open-source agents and closed-source Skydive, yet MiniSkydive still surpasses the real-time CUA Open-Skydive by 22.6% in normalized score. For streaming interaction on OmniInteract, it outperforms all full-duplex and omni-modal baselines (e.g., Gemini 2.5 Flash Live and MiniCPM-o 4.5) by at least 12.9% in Global IA-QTF1, delivering a more responsive and reliable user experience.
 
-▲ 91 • 💬 5 • ⭐ 1,161 • 4d ago
+▲ 92 • 💬 5 • ⭐ 1,252 • 4d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.35593) • [💻 code](https://github.com/MiG-NJU/MiniSkydive) • [🔗 project](https://miniskydive.github.io/)
 
@@ -569,7 +559,7 @@ Modern open-source libraries accumulate years of optional features, compatibilit
 
 A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.
 
-▲ 289 • 💬 2 • ⭐ 1,286 • 11d ago
+▲ 290 • 💬 2 • ⭐ 1,286 • 11d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.22573) • [💻 code](https://github.com/DeepCybo-PhysAI/360-JEPA) • [🔗 project](https://deepcybo-physai.github.io/360-JEPA/)
 
@@ -583,7 +573,7 @@ A simple latent-prediction objective adapts frozen pretrained visual encoders to
 
 ActionMeshV2 animates a 3D asset by separating its identity from pose and generating compact pose sequences with a video-conditioned motion diffusion model, enabling fast, stable animation for meshes and 3D Gaussians.
 
-▲ 11 • 💬 3 • ⭐ 344 • 8d ago
+▲ 12 • 💬 3 • ⭐ 344 • 8d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.29558) • [💻 code](https://github.com/facebookresearch/ActionMeshV2) • [🔗 project](https://actionmeshv2.rsabathier.com/)
 
@@ -603,20 +593,6 @@ DeFormer separates a music mixture into 12 instrument-group stems and improves o
 
 ---
 
-**[Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](https://huggingface.co/papers/2612.05429)**
-
-*Jintao Zhang, Kai Jiang, Jintao Chen et al. (38 authors)*
-
-🏢 Tsinghua University
-
-Vidu S3 is a family of real-time 1080p video models for character interaction, video editing, and code-driven gaming, built on mixture-of-experts backbones and supporting synchronized stereo views for spatial interaction.
-
-▲ 184 • 💬 3 • ⭐ 2,577 • 22d ago
-
-[🎓 arXiv](https://arxiv.org/abs/2612.05429) • [💻 code](https://github.com/shengshu-ai/Vidu-S3) • [🔗 project](https://github.com/shengshu-ai/Vidu-S3)
-
----
-
 **[TradingAgents: Multi-Agents LLM Financial Trading Framework](https://huggingface.co/papers/2412.20138)**
 
 *Yijia Xiao, Edward Sun, Di Luo et al. (4 authors)*
@@ -626,6 +602,20 @@ A multi-agent framework using large language models for stock trading simulates 
 ▲ 177 • 💬 6 • ⭐ 127,268 • 24mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2412.20138) • [💻 code](https://github.com/tauricresearch/tradingagents)
+
+---
+
+**[Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](https://huggingface.co/papers/2612.05429)**
+
+*Jintao Zhang, Kai Jiang, Jintao Chen et al. (38 authors)*
+
+🏢 Tsinghua University
+
+Vidu S3 is a family of real-time 1080p video models for character interaction, video editing, and code-driven gaming, built on mixture-of-experts backbones and supporting synchronized stereo views for spatial interaction.
+
+▲ 185 • 💬 3 • ⭐ 2,586 • 22d ago
+
+[🎓 arXiv](https://arxiv.org/abs/2612.05429) • [💻 code](https://github.com/shengshu-ai/Vidu-S3) • [🔗 project](https://github.com/shengshu-ai/Vidu-S3)
 
 ---
 
@@ -639,7 +629,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 37.6k • 🔱 2.9k • 20h ago
+⭐ 37.8k • 🔱 2.9k • 29m ago
 
 ---
 
@@ -649,7 +639,7 @@ Your own uncensored AI on your computer or phone. One command checks your device
 
 `Python` `abliterated` `cli` `gguf` `llm` `local-ai`
 
-⭐ 8.6k • 🔱 964 • 3d ago
+⭐ 8.6k • 🔱 969 • 4d ago
 
 ---
 
@@ -659,7 +649,7 @@ The reverse engineering engine built for AI agents. Decompile whole binaries in 
 
 `Rust`
 
-⭐ 6.4k • 🔱 793 • 3d ago
+⭐ 6.5k • 🔱 806 • 3d ago
 
 ---
 
@@ -669,7 +659,7 @@ Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, K
 
 `HTML` `agent-skills` `claude-code` `claude-skills` `code-animation` `codex`
 
-⭐ 6.2k • 🔱 982 • 22h ago
+⭐ 6.3k • 🔱 993 • 5h ago
 
 ---
 
@@ -679,7 +669,7 @@ Next-generation open-source framework for long-running, self-improving autonomou
 
 `TypeScript` `agent-framework` `ai-agents` `autonomous-agents` `mcp` `multi-agent`
 
-⭐ 4.6k • 🔱 115 • 8m ago
+⭐ 5.0k • 🔱 119 • 39s ago
 
 ---
 
@@ -699,7 +689,7 @@ Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let 
 
 `Python` `ai-agent` `ai-assistant` `android` `computer-use` `jarvis`
 
-⭐ 3.9k • 🔱 621 • 2h ago
+⭐ 4.0k • 🔱 643 • 48m ago
 
 ---
 
@@ -709,7 +699,7 @@ A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no
 
 `Python` `3d` `agents` `ai-agents` `cad` `llm-tools`
 
-⭐ 3.9k • 🔱 348 • 8h ago
+⭐ 4.0k • 🔱 361 • 15h ago
 
 ---
 
@@ -723,13 +713,13 @@ Curated factory of every free AI API : 89 verified providers, 458 free models & 
 
 ---
 
-**[erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)**
+**[yetone/alma](https://github.com/yetone/alma)**
 
-Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
+AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
 
-`Rust` `ai` `ai-agents` `automation` `claude-code` `cli`
+`Go`
 
-⭐ 2.7k • 🔱 248 • 5h ago
+⭐ 3.0k • 🔱 498 • 9m ago
 
 ---
 
