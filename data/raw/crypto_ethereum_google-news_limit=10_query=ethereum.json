@@ -15,6 +15,16 @@
       "description": "Today, we are sharing the first release of EthBench, a research benchmark designed to measure how well AI systems understand Ethereum. The initial suite..."
     },
     {
+      "headline": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NbHVTQkVkNWZ2UGI5S2VENGJhTGVucGhvU3l1cU1jLWQtY2Z3Mm5NbXhyUVQ5am1NelBlV0hYTnpMbVZTcHFQdmFNVTRSd3IwdGh3YkdRdlc5WW5yaFhlLWVGaFNzUWZzbGRXLTdoQXdjd9IBd0FVX3lxTE9NSnJXSUY4c2RxdkJ5ZW9pNmxtVlBjbWJjYkhyM0hWRjREMDJRTGMxb3BreFd5aVlYZHFkWDVRbUd2TTJSdlVybUI4NGJqNmx4X3FPUDdncTZDMlR6M1B2Q3o3XzRtVkRUSEFDU0pfaTVFWmlqbHY0?oc=5",
+      "pub_date": 1798071360.0,
+      "article_url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/107326322-1698772881165-IMG_8209.jpg?v=1698773377&w=1920&h=1080",
+      "description": "Bitmine is down about 51% this year, while ether is down 48%."
+    },
+    {
       "headline": "We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com",
@@ -30,9 +40,39 @@
       "source_url": "https://www.coindesk.com",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMHFiaXRDOHRSOThOeG9vUGdra2gzRFFQeHdkZVltd3dKOXVzd1JIV2w0VG9PYVliYUMwNUZTN3c2QjI2TG9VRV83QzJKZWk1MmlSTk5GSU1OTmxoODdiUGlrcU00b2NSeHlLd285Q0JzWHFNS0FrUnh3dDN2dDI0OWQzZHZGQXN4YlFjaTlUY0hzMlVwb1BvVm13M2tuVGV0TWFQNUFZSkg1cy1iS09SUlMxLV9HZm8?oc=5",
       "pub_date": 1798005751.0,
-      "article_url": null,
+      "article_url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Ethereum or Solana: Which Could Deliver the Bigger Recovery in 2027?",
+      "source": "24/7 Wall St.",
+      "source_url": "https://247wallst.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVVN5SEVvUzZzME9zX2JKd3pYSnlCX0dQVFM4ZDMwbkdlSVdlM2RmaF9teGhsS0tfanNGSXI5RkNfTFlLNDg1VVhSWTBGdzFjei10bVc2UGxuVDJRQUZ2Rjg0SERUMVFGT05WOElCaE9uanlIeHZicDJjOEo1YTdoT21iMkFoOWhkNXdrVktKMXlBUUVzcUQxZG9nU0xkYW9zeUVaWFdPeURrNXo1eGhmNEFaRTN2NXJfc0xkcDcyLTlUajg?oc=5",
+      "pub_date": 1798225620.0,
+      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/12/25/ethereum-or-solana-which-could-deliver-the-bigger-recovery-in-2027/",
+      "image": "https://247wallst.com/wp-content/uploads/2026/09/shutterstock-2225884003-huge-licensed-scaled.jpg",
+      "description": "Ethereum and Solana are down about half in 2026. We compare which could deliver the bigger 2027 recovery and which is more realistic."
+    },
+    {
+      "headline": "Eric Trump Said 'You Can Thank Me Later' Hours After $186M Ethereum Payout to Trump-Linked Wallets, ProPu",
+      "source": "Benzinga",
+      "source_url": "https://www.benzinga.com",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPNzJzMTZFN3YwdEVlMDMxWWVGQmZ0ZENTTE80X3pPMy0zZXJUTDAwMTI4dkJCRmJuWV9wdDF3VGx1amc1T29BQWpXSzZEN25aMWp5NlhzOWNGTFdQdXF1SHRQSVZQMzZJamlsdUw2NWhKS0l3MUNkaFQ5TUhyakRHUkxLcDJBaXRmY3JqWlBpbU1jX0pSd3pSaUdrSDFZUjRzTWpXb2hERTRTRHV4UmpvR1lRYTdXRnZyMUxJTkQzY0tGdW0yc1NlQmNSU2RjcWNKY1NqS2h6bjRtc0FCTEtDcUF0RUgwcTlKLTZmaEJNeXhXQUV1OVUyVkd0bDM5YXlqWktkMQ?oc=5",
+      "pub_date": 1798043120.0,
+      "article_url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64408789/eric-trump-said-you-can-thank-me-later-hours-after-186m-ethereum-payout-to-trump-linked-wallets-propublica-finds",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "If You Gifted Your Family $100 In Bitcoin, Dogecoin And Ethereum Last Christmas, Here's How Much They Would Have This Christmas",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNRFYyM1FoZGVfOXRDLTFFUkM4QWtZMEwtT2UtWHVOT0FQX2RNc0xWY1pXY3hrT3lXUjJMS0VodmJQMjFORG9PcXp0X3VWdm5JZVBzeGVWRDhKTTBMaU5fOXRDbWlpZ0NUTl9ROE1oang0SFZuZ1pKMFpWMlNZcWs2cXREOEFVQzNiaWlTLVAtVS1Hdzd2UjkzM1VrNjdRMVkxTmZkSEhyaTkteVpjalZ3dkJ1Vk1nOW1HQ2ptMFFvVWVTWjRaNkdlU25pSXIzdlJUcElfeEtXZ3VZejJ6S0JvUWNoMFUwNHNMWXlxeGhZN2U1YlJyNm9QdXQ0OXlwLVhaRjRSV0o2OTg4TWxmbk1jRA?oc=5",
+      "pub_date": 1798207205.0,
+      "article_url": "https://www.tradingview.com/news/benzinga:b8e453d1f094b:0-if-you-gifted-your-family-100-in-bitcoin-dogecoin-and-ethereum-last-christmas-here-s-how-much-they-would-have-this-christmas/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "A cryptocurrency gift to a family member can include major cryptos like Bitcoin CRYPTO:BTCUSD, Dogecoin CRYPTO:DOGEUSD and Ethereum CRYPTO:ETHUSD.Here\u2019s a look at how much cryptocurrency given for Christmas in 2025 would be worth on Dec. 23, ahead of Christmas, rather than projecting its value on C\u2026"
     },
     {
       "headline": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
@@ -45,24 +85,14 @@
       "description": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list."
     },
     {
-      "headline": "Eric Trump Said 'You Can Thank Me Later' Hours After $186M Ethereum Payout to Trump-Linked Wallets, ProPu",
-      "source": "Benzinga",
-      "source_url": "https://www.benzinga.com",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPNzJzMTZFN3YwdEVlMDMxWWVGQmZ0ZENTTE80X3pPMy0zZXJUTDAwMTI4dkJCRmJuWV9wdDF3VGx1amc1T29BQWpXSzZEN25aMWp5NlhzOWNGTFdQdXF1SHRQSVZQMzZJamlsdUw2NWhKS0l3MUNkaFQ5TUhyakRHUkxLcDJBaXRmY3JqWlBpbU1jX0pSd3pSaUdrSDFZUjRzTWpXb2hERTRTRHV4UmpvR1lRYTdXRnZyMUxJTkQzY0tGdW0yc1NlQmNSU2RjcWNKY1NqS2h6bjRtc0FCTEtDcUF0RUgwcTlKLTZmaEJNeXhXQUV1OVUyVkd0bDM5YXlqWktkMQ?oc=5",
-      "pub_date": 1798043120.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Why Are Validators Unstaking Ethereum, and What Could It Mean for the Price?",
-      "source": "24/7 Wall St.",
-      "source_url": "https://247wallst.com",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdEkxOG1VOEtHb1RXcXpzMXJkU2psTkZGQlZXR0ZmaExhVHQxZGpjb29tYS1xZUozak12UklkTWpBTThQeHJuclBJNmdKUWJCMXlWekxkYmZMT1FkM1B2Q1lxR016c1dnWTFiMjl1WTFkZC1JcTlacUNwVjlGRkNuNFljd3N2MXNtQkEwNFU5UlQwVWZfY1BHelBLTlF1NVdpQU5fZ3RCWUNUZF9xemF3R09rNEFPUVB0b3I3MUNYZmtpMDI0TExKaTVWV1VmUQ?oc=5",
-      "pub_date": 1798213380.0,
-      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/12/25/why-are-validators-unstaking-ethereum-and-what-could-it-mean-for-the-price/",
-      "image": "https://247wallst.com/wp-content/uploads/2026/01/shutterstock-2206084205-huge-licensed-scaled.jpg",
-      "description": "Ethereum's exit queue holds 1.6 million ETH. Here's how consolidation differs from unstaking and what exits could mean for ETH."
+      "headline": "What Is an Ethereum Access List? How Transactions Declare Storage Access",
+      "source": "FinanceFeeds",
+      "source_url": "https://financefeeds.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jYnBSbzBDd25EM05MSldtZ3JneWZWT0dsQ2NpcW90XzVFMTZuMm5mWFR4dHV2RDVxNGltSnFzM2RnTXVHaW1qcUpyUFpGcDdmMEZJNXA0czlfelgxWktUNjNkM1NDeWpqYU5sQWdZQ2RlRFlIQWZjb25sOTlPZw?oc=5",
+      "pub_date": 1798213285.0,
+      "article_url": "https://financefeeds.com/ethereum-access-list-transaction-storage-access/",
+      "image": "https://financefeeds.com/wp-content/uploads/2026/12/Gemini_Generated_Image_6aae9d50680eb1b8-1000x563.jpeg",
+      "description": "Learn what an Ethereum access list is, how it works, and why transactions use it to declare account access and manage gas costs."
     },
     {
       "headline": "Ethereum Outperforms Bitcoin as U.S. Spot Fund Flows Diverge and Lending Apps Withstand Crash",
@@ -73,38 +103,8 @@
       "article_url": "https://www.tipranks.com/news/ethereum-outperforms-bitcoin-as-u-s-spot-fund-flows-diverge-and-lending-apps-withstand-crash",
       "image": null,
       "description": null
-    },
-    {
-      "headline": "Ethereum Foundation tests whether AI can handle the network's future upgrades",
-      "source": "The Block",
-      "source_url": "https://www.theblock.co",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLWQwNjF2eTdPRXFEejlJTGF1VEt1cEZuX0xiQm9QZzdHSFhsdkVGSk0tdFpDMG1kbTB1X0tHT2JSTFptQVpNT3NfRC02REZlcTVfZlZnX1MtMzJVX3pRSWdoZG1ibDJfSzJFeTBnaXBIb0prQ1pwUVlOSDYySjVwUU9OZmliSFlMOWdCT3B3eGZ2d19NeVNoaW1jTm5UQXBYOTg4eW0xTlA0czlnV3lzbmxfQ0FQOGR5SUZQX0JWVVNpSlY4cDY1azhB?oc=5",
-      "pub_date": 1798037700.0,
-      "article_url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-951165810-scaled.jpg",
-      "description": "The Foundation released a research benchmark that allows developers to assess AI-generated code against unpublished network changes."
-    },
-    {
-      "headline": "Current price of Ethereum for Dec. 23, 2026",
-      "source": "Fortune",
-      "source_url": "https://fortune.com",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94Yk9BRkVfM2JHWjJoTVg2S1pES08xa1dEMzRIZmJXY3FOWEtTWDI0anhqZFN4UHNFR1pRUmZXR3FXUGJfb21uejdNdU5vN3Q5NkpweWNxeGotcDE1Tk1VUTY1VEVRUEtl?oc=5",
-      "pub_date": 1798028100.0,
-      "article_url": "https://fortune.com/article/price-of-ethereum-12-23-2026/",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-23.jpg?resize=1200,600",
-      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
-    },
-    {
-      "headline": "Ethereum (ETH) Price Prediction: Ethereum holds $1,572.86 as rebound tests resistance after a weak-volume bounce",
-      "source": "Blockchain News",
-      "source_url": "https://blockchain.news",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRG9tMHBPT1J5UTNxRTctdkRBZlVtRzItWGxaRmNPanRzVXlyazg5cTVhMVZMdHJ1OVlGZXVhR2VVVFRiRHQxbW5mUW1jLXdYSFlsV215SFJBS1luMGNRWU42MU9fMzdydDNqUGhGVlRvR1h2NXdmZFdyYkVDNGNSY0dTWmxGUjRlNm1ickctY2JXUEt2OE1PX0lXT2pXUQ?oc=5",
-      "pub_date": 1798182120.0,
-      "article_url": "https://blockchain.news/news/20261225-price-prediction-eth-ethereum-holds-157286-as-rebound-tests",
-      "image": "https://image.blockchain.news:443/image/4888C8C06C69C937D41409E0DD3C644CD29D2913F0422E39B0814B96B333883D.jpg",
-      "description": "Ethereum traded at $1,572.86, up 1.96% on the day, but the move came on low spot volume and below the 50-day and 200-day averages. Binance derivatives data..."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-25T16:16:46.512653+00:00"
+  "fetched_at": "2026-12-25T21:26:59.385487+00:00"
 }

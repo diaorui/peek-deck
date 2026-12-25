@@ -39,25 +39,6 @@
       "project_page": "https://harness2.github.io/"
     },
     {
-      "id": "2612.35593",
-      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-      "authors": "Chang Nie, Xiaoyu Liu, Yuhao Ji et al. (6 authors)",
-      "organization_name": "nanjinguniv",
-      "organization_fullname": "Nanjing University",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/638f706ef1256a80d42880f9/6M6-JzwJGiLxjIJzvCflf.png",
-      "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning. Third, we pair a compact rolling context with on-demand recall of raw interaction history, bounding context length without losing memory details. Coupling these designs enables responsive desktop collaboration and reliable long-horizon computer use. We conduct experiments to validate the effectiveness of MiniSkydive. On desktop tasks, MiniSkydive matches deliberative CUAs on OSWorld-Verified with 18.4% fewer steps while surpassing the real-time CUA Freefall by 28.1%. On our controlled real-time benchmark Skydive-Arena, we reveal a clear gap between current open-source agents and closed-source Skydive, yet MiniSkydive still surpasses the real-time CUA Open-Skydive by 22.6% in normalized score. For streaming interaction on OmniInteract, it outperforms all full-duplex and omni-modal baselines (e.g., Gemini 2.5 Flash Live and MiniCPM-o 4.5) by at least 12.9% in Global IA-QTF1, delivering a more responsive and reliable user experience.",
-      "ai_summary": "",
-      "hf_url": "https://huggingface.co/papers/2612.35593",
-      "arxiv_url": "https://arxiv.org/abs/2612.35593",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.35593.png",
-      "upvotes": 92,
-      "num_comments": 6,
-      "published_at": "2026-12-20T19:00:00.000Z",
-      "github_repo": "https://github.com/MiG-NJU/MiniSkydive",
-      "github_stars": 1252,
-      "project_page": "https://miniskydive.github.io/"
-    },
-    {
       "id": "2612.10354",
       "title": "Nanolize Code with Agents",
       "authors": "Yukang Chen, Weian Mao, Yi Ge et al. (14 authors)",
@@ -75,6 +56,25 @@
       "github_repo": "https://github.com/NVlabs/nanolize",
       "github_stars": 2805,
       "project_page": "https://nvlabs.github.io/nanolize/"
+    },
+    {
+      "id": "2612.35593",
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "authors": "Chang Nie, Xiaoyu Liu, Yuhao Ji et al. (6 authors)",
+      "organization_name": "nanjinguniv",
+      "organization_fullname": "Nanjing University",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/638f706ef1256a80d42880f9/6M6-JzwJGiLxjIJzvCflf.png",
+      "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning. Third, we pair a compact rolling context with on-demand recall of raw interaction history, bounding context length without losing memory details. Coupling these designs enables responsive desktop collaboration and reliable long-horizon computer use. We conduct experiments to validate the effectiveness of MiniSkydive. On desktop tasks, MiniSkydive matches deliberative CUAs on OSWorld-Verified with 18.4% fewer steps while surpassing the real-time CUA Freefall by 28.1%. On our controlled real-time benchmark Skydive-Arena, we reveal a clear gap between current open-source agents and closed-source Skydive, yet MiniSkydive still surpasses the real-time CUA Open-Skydive by 22.6% in normalized score. For streaming interaction on OmniInteract, it outperforms all full-duplex and omni-modal baselines (e.g., Gemini 2.5 Flash Live and MiniCPM-o 4.5) by at least 12.9% in Global IA-QTF1, delivering a more responsive and reliable user experience.",
+      "ai_summary": "",
+      "hf_url": "https://huggingface.co/papers/2612.35593",
+      "arxiv_url": "https://arxiv.org/abs/2612.35593",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.35593.png",
+      "upvotes": 92,
+      "num_comments": 6,
+      "published_at": "2026-12-20T19:00:00.000Z",
+      "github_repo": "https://github.com/MiG-NJU/MiniSkydive",
+      "github_stars": 1364,
+      "project_page": "https://miniskydive.github.io/"
     },
     {
       "id": "2612.02442",
@@ -134,6 +134,25 @@
       "project_page": "https://actionmeshv2.rsabathier.com/"
     },
     {
+      "id": "2612.41443",
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "authors": "Guian Fang, Dongyue Lu, Shengju Qian et al. (10 authors)",
+      "organization_name": "showlab",
+      "organization_fullname": "Show Lab",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1671779505215-63a55320ce5763e06f78519c.png",
+      "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely without one at inference. For the input, VAE-Free In-Context Structure Conditioning learns geometry from references with randomly changed colours and reuses the encoded structure across denoising steps, while a user-set adherence strength decides how closely each reference is followed, even after distillation to four steps. For the output, a Feature-Coupled Streaming Decoder maps the internal features of the frozen backbone straight to pixels with 2D convolutions and fuses them over time to keep motion smooth. At the same overall quality as an otherwise identical model with the 3D VAE, PixRenderer runs twice as fast on a single GPU, needs nearly half the peak memory, and responds 2.3x sooner. On two workstation GPUs, it reaches real time at 25.65 FPS. It also outperforms streaming renderers of similar size in general rendering, long-horizon rollouts, and geometry-conflict control, showing that speed need not come at the expense of quality or control.",
+      "ai_summary": "PixRenderer is a VAE-free streaming generative renderer that uses structure conditioning and direct feature-to-pixel decoding to achieve faster, lower-memory, controllable photorealistic rendering without sacrificing quality.",
+      "hf_url": "https://huggingface.co/papers/2612.41443",
+      "arxiv_url": "https://arxiv.org/abs/2612.41443",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41443.png",
+      "upvotes": 24,
+      "num_comments": 1,
+      "published_at": "2026-12-23T19:00:00.000Z",
+      "github_repo": "https://github.com/Enderfga/PixRenderer",
+      "github_stars": 55,
+      "project_page": "https://enderfga.cn/PixRenderer/"
+    },
+    {
       "id": "2412.20138",
       "title": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
       "authors": "Yijia Xiao, Edward Sun, Di Luo et al. (4 authors)",
@@ -170,28 +189,9 @@
       "github_repo": "https://github.com/facebookresearch/DeFormer",
       "github_stars": 837,
       "project_page": "https://facebookresearch.github.io/DeFormer"
-    },
-    {
-      "id": "2612.05429",
-      "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
-      "authors": "Jintao Zhang, Kai Jiang, Jintao Chen et al. (38 authors)",
-      "organization_name": "Tsinghua",
-      "organization_fullname": "Tsinghua University",
-      "organization_avatar": "/avatars/orgs/628735cbc83a2d6ab8d14a66.svg",
-      "summary": "We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual references. Users can ask characters to move, handle objects, or change clothes and backgrounds during a stream. Vidu S3-Editing edits incoming video streams, covering clothing changes, style transfer, background replacement, subject replacement, local editing, and visual effects. Vidu S3-Game turns game descriptions into playable worlds: agents write and update the game code, while a streaming video model renders low-fidelity RGB gameplay in a chosen visual style. All three models support synchronized left- and right-eye views for spatial interaction. Starting December 7, 2026, the model weights will be available on Hugging Face (https://huggingface.co/GensPI/Vidu-S3) and the code on GitHub (https://github.com/shengshu-ai/Vidu-S3).",
-      "ai_summary": "Vidu S3 is a family of real-time 1080p video models for character interaction, video editing, and code-driven gaming, built on mixture-of-experts backbones and supporting synchronized stereo views for spatial interaction.",
-      "hf_url": "https://huggingface.co/papers/2612.05429",
-      "arxiv_url": "https://arxiv.org/abs/2612.05429",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05429.png",
-      "upvotes": 185,
-      "num_comments": 3,
-      "published_at": "2026-12-02T19:00:00.000Z",
-      "github_repo": "https://github.com/shengshu-ai/Vidu-S3",
-      "github_stars": 2586,
-      "project_page": "https://github.com/shengshu-ai/Vidu-S3"
     }
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-25T16:16:24.478702+00:00"
+  "fetched_at": "2026-12-25T21:26:50.108873+00:00"
 }
