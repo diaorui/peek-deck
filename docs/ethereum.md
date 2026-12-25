@@ -3,24 +3,24 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-24T21:04:14.027377+00:00'
+updated: '2026-12-25T01:33:27.744687+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
 - videos
 - news
-- cryptocurrency
 - social
+- cryptocurrency
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Dec 24, 2026 21:04 UTC):** Ethereum price is $1,558.92. Price change: +1.8% (24h), +2.0% (7d), -8.6% (30d), -42.6% (90d), -46.8% (1y). Market cap is $188.99B (rank #2). All-time high is $4,946.05 (-68.8% from current price). Top headline: "EthBench: how well does AI understand Ethereum?" (ethereum.org).
+**Summary (as of Dec 25, 2026 01:33 UTC):** Ethereum price is $1,558.92. Price change: +1.9% (24h), -0.0% (7d), -7.5% (30d), -41.8% (90d), -46.7% (1y). Market cap is $190.98B (rank #2). All-time high is $4,946.05 (-68.4% from current price). Top headline: "EthBench: how well does AI understand Ethereum?" (ethereum.org).
 
-**Last Updated:** December 24, 2026 at 21:04 UTC  
+**Last Updated:** December 25, 2026 at 01:33 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -44,27 +44,27 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Chart
 
-**24h:** +1.8%  
-**7d:** +2.0%  
-**30d:** -8.6%  
-**90d:** -42.6%  
-**1y:** -46.8%  
+**24h:** +1.9%  
+**7d:** -0.0%  
+**30d:** -7.5%  
+**90d:** -41.8%  
+**1y:** -46.7%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $188.99B
+**Market Cap:** $190.98B
 Rank #2
 
 **Circulating Supply:** 122,332,152 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--68.8%
+-68.4%
 
 **All-Time Low:** $0.43
-+356700.2%
++360554.9%
 
 ---
 
@@ -162,6 +162,38 @@ ethereum.org • 1d ago
 
 ---
 
+**[Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto](https://www.nasdaq.com/articles/crypto-market-today-dec-24-bitcoin-ethereum-and-solana-climb-wall-streets-holiday-optimism)**
+
+Nasdaq • 2h ago
+
+---
+
+**[Ether Isn’t Another Bitcoin – You’re Betting on What People Pay to Use Ethereum](https://www.moneycrashers.com/how-ethereum-works/)**
+
+Ether pays for apps on Ethereum and has no supply cap, so it isn’t scarce the way bitcoin is. Learn what moves its value and how to judge it before you buy.
+
+Money Crashers • 4h ago
+
+---
+
+**[Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto](https://www.fool.com/coverage/stock-market-today/2026/12/24/crypto-market-today-dec-24-bitcoin-ethereum-and-solana-climb-as-wall-street-s-holiday-optimism-spills-into-crypto/)**
+
+Easing trade tensions and renewed investor confidence helped lift cryptocurrencies, although questions remain about whether the recovery can carry into 2027.
+
+The Motley Fool • 3h ago
+
+---
+
+**[Bitmine may be done buying ethereum after reaching 5% goal](https://finance.yahoo.com/video/bitmine-may-done-buying-ethereum-190000031.html)**
+
+Scott Melker discusses Bitmine (BMNR) chairman Tom Lee's latest comments that the crypto firm may be done buying up ethereum (ETH-USD) after amassing 5% of the cryptocurrency's total supply.
+
+"The Daily Wolf with Scott Melker" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.
+
+Yahoo Finance • 2d ago
+
+---
+
 **[Ethereum's plan to survive quantum computers favors its biggest ETH stakers](https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers)**
 
 CoinDesk • 1d ago
@@ -174,14 +206,6 @@ Benzinga • 1d ago
 
 ---
 
-**[BMNR Has Billions In Staked Ethereum At Stake As It Leads Quantum Security Push With Coinbase, BNY](https://finance.yahoo.com/markets/crypto/articles/bmnr-billions-staked-ethereum-stake-063929402.html)**
-
-Tom Lee estimates Bitmine's staking generates about $206 million in annual revenue.
-
-Yahoo Finance • 1d ago
-
----
-
 **[The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats](https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats)**
 
 Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.
@@ -190,23 +214,11 @@ Decrypt • 1d ago
 
 ---
 
-**[Should You Buy Ether (Ethereum) While It's Down 70%? The Answer Might Surprise You.](https://www.fool.com/investing/2026/12/24/should-you-buy-ether-ethereum-down-70-answer-surprise-you/)**
+**[Does Chainlink Still Need Ethereum to Recover Before LINK Can Rally?](https://247wallst.com/investing/cryptocurrency/2026/12/24/does-chainlink-still-need-ethereum-to-recover-before-link-can-rally/)**
 
-Ethereum is evolving, but there is no guarantee it will lead to significant upside.
+LINK and ETH still tend to move together most days, but LINK has rallied on its own before. Here's what their correlation reveals.
 
-The Motley Fool • 8h ago
-
----
-
-**[Aave Activates Dynamic Borrow Caps on Ethereum Core](https://thedefiant.io/news/defi/aave-activates-dynamic-borrow-caps-on-ethereum-core)**
-
-The Defiant • 17h ago
-
----
-
-**[Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC cools after 6% bounce while ETH, XRP consolidate](https://www.fxstreet.com/cryptocurrencies/news/top-3-price-prediction-bitcoin-ethereum-ripple-btc-cools-after-6-bounce-while-eth-xrp-consolidate-202612230323)**
-
-FXStreet • 1d ago
+24/7 Wall St. • 2h ago
 
 ---
 
@@ -214,13 +226,7 @@ FXStreet • 1d ago
 
 Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
 
-Fortune • 9h ago
-
----
-
-**[Ethereum Outperforms Bitcoin as U.S. Spot Fund Flows Diverge and Lending Apps Withstand Crash](https://www.tipranks.com/news/ethereum-outperforms-bitcoin-as-u-s-spot-fund-flows-diverge-and-lending-apps-withstand-crash)**
-
-TipRanks • 1d ago
+Fortune • 13h ago
 
 ---
 
@@ -234,27 +240,17 @@ My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe 
 
 📺 Crypto Nutshell
 
-👁️ 3K • 👍 72 • 💬 39 • ⏱️ 22:45 • 4h ago
+👁️ 6K • 👍 89 • 💬 33 • ⏱️ 22:45 • 8h ago
 
 ---
 
-**[Ethereum Is Bouncing. Here&#39;s the Zone I&#39;m Really Watching in January](https://www.youtube.com/watch?v=dyhyDDlsgfI)**
+**[Something Is VERY Wrong With Tom Lee&#39;s Ethereum Trade](https://www.youtube.com/watch?v=40j8KbwNogc)**
 
-Ethereum is up more than 20% from the December low, and money is flowing back into the ETFs. Here is why I still don't see a ...
+Tom Lee spent months telling everyone Ethereum was massively undervalued at $3000, so seeing BitMine suddenly stop buying ...
 
-📺 More Crypto Online
+📺 No Bs Crypto
 
-👁️ 7K • 👍 199 • 💬 10 • ⏱️ 14:25 • 17h ago
-
----
-
-**[BITCOIN PRICE TRAP REPEATING AGAIN (Prepare Now)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=6pRgPIdqvA4)**
-
-BITCOIN PRICE TRAP REPEATING AGAIN (Prepare Now)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
-
-📺 Crypto World
-
-👁️ 407 • 👍 34 • 💬 21 • ⏱️ 22:56 • 32m ago
+👁️ 10K • 👍 181 • 💬 81 • ⏱️ 15:24 • 8h ago
 
 ---
 
@@ -268,43 +264,13 @@ Kalshi referral link with a $55 sign up bonus: https://kalshi.com/p/jm Join my A
 
 ---
 
-**[Something Is VERY Wrong With Tom Lee&#39;s Ethereum Trade](https://www.youtube.com/watch?v=40j8KbwNogc)**
+**[Ethereum Is Bouncing. Here&#39;s the Zone I&#39;m Really Watching in January](https://www.youtube.com/watch?v=dyhyDDlsgfI)**
 
-Tom Lee spent months telling everyone Ethereum was massively undervalued at $3000, so seeing BitMine suddenly stop buying ...
+Ethereum is up more than 20% from the December low, and money is flowing back into the ETFs. Here is why I still don't see a ...
 
-📺 No Bs Crypto
+📺 More Crypto Online
 
-👁️ 3K • 👍 106 • 💬 74 • ⏱️ 15:24 • 3h ago
-
----
-
-**[If You Hold XRP, Ethereum or Anything But Bitcoin, Coinbase&#39;s CEO Just Turned on You](https://www.youtube.com/watch?v=ddQ0gHVnkGo)**
-
-Coinbase CEO Brian Armstrong just called most crypto "noise and speculation." If you hold XRP, Ethereum or anything but Bitcoin, ...
-
-📺 Dana Love, PhD
-
-👁️ 47K • 👍 1K • 💬 217 • ⏱️ 20:10 • 1d ago
-
----
-
-**[Ethereum&#39;s Biggest Catalyst Ever?🚀Bitmine ETH Stimulus](https://www.youtube.com/watch?v=xa0HOyKKXuM)**
-
-AI-powered cyberattacks have banks racing to protect their systems, and that could hand Ethereum its first chance to lead a macro ...
-
-📺 Paul Barron Network
-
-👁️ 93K • 👍 2K • 💬 97 • ⏱️ 16:09 • 2d ago
-
----
-
-**[BMNR Just Hit 5% of ALL Ethereum! ETH&#39;s Next Move Could Be MASSIVE!](https://www.youtube.com/watch?v=GkqvHirMz4k)**
-
-Ethereum (ETH), Bitcoin (BTC), BitMine (BMNR), Tom Lee, quantum-resistant crypto, and the 2027 crypto bull market are in focus ...
-
-📺 Big Time Trades
-
-👁️ 3K • 👍 66 • 💬 12 • ⏱️ 18:28 • 21h ago
+👁️ 8K • 👍 201 • 💬 10 • ⏱️ 14:25 • 22h ago
 
 ---
 
@@ -314,7 +280,47 @@ Pro Trader Lawton Ho breaks down Bitcoin's push toward $50000, the downsloping t
 
 📺 Verified Investing
 
-👁️ 331 • 👍 37 • 💬 1 • ⏱️ 10:16 • 1h ago
+👁️ 3K • 👍 67 • 💬 3 • ⏱️ 10:16 • 6h ago
+
+---
+
+**[If You Hold XRP, Ethereum or Anything But Bitcoin, Coinbase&#39;s CEO Just Turned on You](https://www.youtube.com/watch?v=ddQ0gHVnkGo)**
+
+Coinbase CEO Brian Armstrong just called most crypto "noise and speculation." If you hold XRP, Ethereum or anything but Bitcoin, ...
+
+📺 Dana Love, PhD
+
+👁️ 49K • 👍 1K • 💬 220 • ⏱️ 20:10 • 1d ago
+
+---
+
+**[Would I Buy Ethereum Under $1,000?](https://www.youtube.com/watch?v=okKtJb6QRoI)**
+
+Would I buy ETH under 1K? I would love to buy ETH at 999 bucks. I remember vividly when ETH went down below 100 bucks ...
+
+📺 VirtualBacon
+
+👁️ 1K • 👍 18 • 💬 1 • ⏱️ 0:25 • 8h ago
+
+---
+
+**[Ethereum Price Prediction: What 10 ETH Needs to Hit $1M](https://www.youtube.com/watch?v=58AEfVt4VZk)**
+
+Ethereum price prediction: 10 ETH was worth $14902 on Dec 21, 2026. To make it $1 million, ETH has to hit $100000. That's a ...
+
+📺 Josh's Finance
+
+👁️ 1K • 👍 4 • ⏱️ 0:32 • 2d ago
+
+---
+
+**[BMNR Just Hit 5% of ALL Ethereum! ETH&#39;s Next Move Could Be MASSIVE!](https://www.youtube.com/watch?v=GkqvHirMz4k)**
+
+Ethereum (ETH), Bitcoin (BTC), BitMine (BMNR), Tom Lee, quantum-resistant crypto, and the 2027 crypto bull market are in focus ...
+
+📺 Big Time Trades
+
+👁️ 3K • 👍 68 • 💬 12 • ⏱️ 18:28 • 1d ago
 
 ---
 
@@ -324,7 +330,7 @@ Our newest crypto analyst just started building his portfolio. With the market d
 
 📺 Milk Road
 
-👁️ 17K • 👍 302 • 💬 76 • ⏱️ 37:35 • 2d ago
+👁️ 18K • 👍 311 • 💬 77 • ⏱️ 37:35 • 2d ago
 
 ---
 

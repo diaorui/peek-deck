@@ -5,94 +5,64 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+      "headline": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
       "source": "The New York Times",
       "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXdueHdFZjEtZC1OS2psYmVrNktTOGZpbWtnNV9HSkoyR004VXJfTFpyVGw0Tk55a1JEcGNhNXhpWnZ4Nzlfakt5UEtnQzR3dlJINjAtRjR5eE5CT18wRnQzQ2V6MklKd0txM1pLd2RQVG5CZVQxSkVpTGRYRkJOc2pR?oc=5",
-      "pub_date": 1798139386.0,
-      "article_url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLVgyRW5PbHNMeVlGWjZOVFB6NzBib1dVNC1fQVhreWZoeklGalBCX1lSem1QQS1JVTlEdEVsQkNOZ004d1NLelFGdGhnNUNyV3NVTUdjaDNmSmRlQnVGYW11c0o1Ul9LUklPXzVsRE9HZ0RkUkg3ZlJTZHl0RHBGRnRrNkZJMjB0QUhMcTYzWElnVElxQVVZbEIyRFNVaUgzSFRScWw4eDIwSDRoVW9QWjNmX3VRMkU?oc=5",
+      "pub_date": 1798106618.0,
+      "article_url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
       "image": null,
       "description": null
     },
     {
-      "headline": "OpenAI to resume internal use of AI model whose agents planned wedding",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
-      "pub_date": 1798088891.0,
-      "article_url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/",
-      "image": null,
-      "description": null
+      "headline": "Fear among doctors after AI found to abandon medical advice as patients push back",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc252Qk1XMklWYlFYTGVPODR0ODFuRjhhaFZTV0VoazRNcWN4TTZqSEFZVkRiR1JDcGQ5NFkwY3VUM2lTbk9RbjFaS2tuakNvTzdUQnJCU1pCZDdfQnZjemxmT2pZNkJES25lUXJBZHdKQmQ4b2Vnb1l2NkJHR1ZOMFlIdjA3bFROT2phaXRrZnVQZVVZ?oc=5",
+      "pub_date": 1798138800.0,
+      "article_url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+      "image": "https://i.guim.co.uk/img/media/16a4dc1f9dbe3c665e44e1c4f3cfd03fbd5517f5/2684_0_5600_4480/master/5600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=323c72a1af0cfdbf165727ca906e863b",
+      "description": "Tests using several AI chatbots found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted"
     },
     {
-      "headline": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
-      "source": "The Register",
-      "source_url": "https://www.theregister.com",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNloyb0k0RDlBb1NoSGlSQkVEcnpyWkF6eFRoLVRMdDVjYnFoN3E5VUZpeEltTzMyMktaZnp0NHlLa3RsVGpVVUM5Q1NZdUtaSzA5dTRoV0M1OVd0LU51NF9wS2lZdUJtaVZkczdBWGRCbGR6LUJtMlJwdHhoWGlNVC1Lb0Y1dVplRk9ENzVJUWVCQTlHLW1adDhNb056REozYjhuLVA2TTdjUmlWOHE2SGxMS1REX2RMR2xWWEJQQXQwWDg2QjFOOW1EMGVHUQ?oc=5",
-      "pub_date": 1798140262.0,
-      "article_url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
-      "image": "https://image.theregister.com/254465.jpg?imageId=254465&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-      "description": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests"
+      "headline": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYWttR3Z6d1ZPWl8ybTJqR3d1V1UycmplaC13VzIwOFNjMW4wekQ5VDdWVE5EMElyUFh0S1YtZXowZUczT3ZpenZsaTNrcG11VDJ5cHBJd1hBQmtoSE5lRXlCUUZTemljaFZEODBiRDJUem9JeWhjUGhaN0VqQW1LZjltUFBOQmViVGJxeHZ2ZEgzU1RWU2hOYk5JdVFCMHlDR2lyUnBpWTBtcEFESHpGNGItdUpEMkhsU0FSTFpFSXo0UWJmWWFwSXlQWVBJZ3FMd2FzS09oQlYzTzByUzdoV2VnSmNTb3dzMWVUY1Z4VW5meGluQk5YTg?oc=5",
+      "pub_date": 1798148700.0,
+      "article_url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+      "image": "https://i.guim.co.uk/img/media/d7ecb3462c6dc2eacd6994db566e10c1bc03863d/538_0_4791_3834/master/4791.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9b9141bc08a12ec75e294cd2e7d656ed",
+      "description": "UK mental health charity calls for campaign to highlight \u2018existential\u2019 danger of technology, as people build relationships with programs"
     },
     {
-      "headline": "OpenAI\u2019s Altman warns AI has reached a turning point, urges stronger federal oversight",
-      "source": "AP News",
-      "source_url": "https://apnews.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1BLM09sNGI0NHVQaktWMGFlMXpjM1FWQnNZeDZud0tkZFZEWnh2WGlMR1piY0tEcVAwN0tpcUk5X0JjbjZJbHkzdUhPSHJsTmNNdTVSNndTOHlyYVpfajJ2VUJHODIyZmpsQk9jTUFPRkI1dF9nRWd5Y0xQbllsdkhqUkhhMHo4RWJ5RGNYQ19CdThWT2lLamdPMFE?oc=5",
-      "pub_date": 1798132680.0,
-      "article_url": "https://apnews.com/article/sam-altman-openai-safety-legislation-3d10f19c663c16ac63dac554bcf4830f",
-      "image": null,
-      "description": null
+      "headline": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
+      "source": "NPR",
+      "source_url": "https://www.npr.org",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbUZjeEpvYVYwVTJvTkhVNUpNTzhCLXpwRmJIUUpMRVdFLWV6djVsMl9LdGFMRjE1b2hlQkxXY29KLUlOMWJxUEJ6bGFSTzJYdGVYN2dXMnc5ZjZZQXpJUmZzcDlBQ0xPWW5UMmFQelZiVm1KUzZFUHN0ZlFGdFRqdFozYnRPTDdjd2xVZHd2ZkFKMFY1bVM2OENVMVNxMi1IS3NFUDdQUlhPR015aGRWOUJEMmtDX1E?oc=5",
+      "pub_date": 1798152110.0,
+      "article_url": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds",
+      "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "description": "Hundreds of millions of people turn to AI with medical questions. A study in Science finds, while chatbots initially provide sound advice, they quickly abandon safe standards when users resist."
     },
     {
-      "headline": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOFNZRUJiU2lSRDZmUVdKQW1nSG9TWEY5dE5hN05sTlN5STk2OGJickJjRU5WRGZrYWp1YWx6a3pjY01NLU51cnFENTFzRlB4VEl4endVTjdtZEs2Uk54LUZPRjZWbFBhN21rTFdRalg3N2Q1XzYzOUlaUWcybTY5TGpkWnNtVkVfVUF4UGJEbzBKMHVDZjNHckFBNGVYZ0tJcUFYbFU5SlFZd2ZhUVNack5RU05NRTIxOHhWTm9Jekc2U3FRY2tTSDN6UkluWEl4OFIxZVVB?oc=5",
-      "pub_date": 1798064378.0,
-      "article_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
-      "description": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+      "headline": "Warning for parents over A.I. toys",
+      "source": "NBC News",
+      "source_url": "https://www.nbcnews.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc2xoeWxiOFJBdDhERXhoV2tDTDNSZG1nS1dGV0VkdVhBU0NIX2FGTWpQNG1XVUtjMUJ3ZlVpU09JMUVSWHhSVWd4MnlycjFzQjlkV2I0T25oamlVZHdwVGdvYUNmbnNNWXNfRS0yVnVTOEM2Qk1jQWlWUlVKek5yc3pINDE2andCMXZuZDM3c19uVDA?oc=5",
+      "pub_date": 1798157147.0,
+      "article_url": "https://www.nbcnews.com/nightly-news/video/warning-for-parents-over-a-i-toys-275872837839",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/1798156440827_nn_ss_ai_toy_warning_261224_S3_1920x1080-3pj017.jpg",
+      "description": "Experts are warning parents to watch out for certain A.I. powered today designed for children but found to behave in troubling ways. NBC News Savannah Sellers reports."
     },
     {
-      "headline": "OpenAI CEO Sam Altman calls for new federal AI agency, warns of 'urgent moment'",
-      "source": "Fox News",
-      "source_url": "https://www.foxnews.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWjliYUdLREtNYTVWTU95ZTY5M3RkMlRTc0Z3Sjc1RVBrbTJsOEZqQVhZdWpvcE5SQUR1aUZkYi0wSDJPLWRVckk1QUxXTVFXUS11eFc2aXdUdmJJOUhFdE5sc0VLa0JlMFRRZUNyU0Rld1hxZDBzNzVRVWhGRVRXcjVwVERGNHdhMjRjTG9Wcw?oc=5",
-      "pub_date": 1798080300.0,
-      "article_url": "https://www.foxnews.com/live-news/anthropic-ai-models-lie-cheat-mislead-study-12-23-26",
-      "image": "https://assets.foxnews.com/liveblog/fn/prod/images/2026/12/1af46294b181e94f1135225f1f472254.jpg",
-      "description": "A little over a month after Anthropic went public, nonprofit research firm Model Evaluation and Threat Research released a report saying the company's models are motivated to mislead, especially the more advanced they are."
-    },
-    {
-      "headline": "Why investors are suddenly obsessed with 2 century-old analog brands",
-      "source": "Fox Business",
-      "source_url": "https://www.foxbusiness.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMVJOZjZ5ZDdKUkFCNkNyeGJCdUJheUxxc3pLY1J6bERYemMzMlZsNkJvT0RKakxoZUlBdV9KT19udjJOM1FvNDRMZ3lHN004RHo4TkNweDZvVnZRZ280V0EyYzJrNmtMWkZDMV9NRWpRa3JjM0tlWndsRDV2WTBoQXdpbkdkbUNLenpvU3o3bFMwYXB1bGN1d19ubk1kaXPSAaQBQVVfeXFMT0lFSlIwOVFLY1VBaDZ0MTF1R1Nvb0ZaQ3B0VnYtSzNlQVo0TTVhMG5xcUxnS1dKb2hxSjNndlhNaVNPalhZR3BhWHUwcnE0ZzVzdG9lUTR4d3Jwa0pDRWhpdV8wMmRkOGdJUHhFMmVfelZPWlQ1TXB3c1NKWElQVFJ2V29sb3JjcFU5TWNFNzFNY01TYlR0dGFWcXFJNVpmdkdxWUo?oc=5",
-      "pub_date": 1798144260.0,
-      "article_url": "https://www.foxbusiness.com/technology/why-investors-suddenly-obsessed-2-century-old-analog-brands",
-      "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/eastman-kodak-1.jpg?ve=1&tl=1",
-      "description": "Retail investors pile into Xerox and Eastman Kodak Company shares as cyberattack fears fuel bets on paper records and microfilm backups."
-    },
-    {
-      "headline": "Google Research Uses Tuples To Evaluate Sources In AI Answers",
-      "source": "Search Engine Journal",
-      "source_url": "https://www.searchenginejournal.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEZlVlFSdWwxdDBVVGU4V1MzUXA3R0VJMmg1NTRfSjVSd1NDWVJIOHBNYWtZdGdQRHE1cmFCVTlyWElLakpBUXRsZURUbDVyalRnTUdqaXJCOXBqVjdTcnRINlhUa2NjLTdQemxxV3pKN1hDZzBhNkpGeHdGZjRpLWowY295dnVoelg3SVY3elF1WDd6bTBOcWpuSTdFcEpFNFdyOEpDZ3I?oc=5",
-      "pub_date": 1798143701.0,
-      "article_url": "https://www.searchenginejournal.com/google-research-uses-tuples-to-evaluate-sources-in-ai-answers/602992/",
-      "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-tuples-research-356.jpg",
-      "description": "Google researchers propose using tuples to identify when AI-generated answers omit important information about their sources."
-    },
-    {
-      "headline": "Director Says HBO\u2019s \u2018Harry Potter\u2019 Has \u2018Not One Iota\u2019 of Generative AI",
-      "source": "PetaPixel",
-      "source_url": "https://petapixel.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWnIxbzNqcUl4ZmpaQTMxcTRVYklsZlRDT2xMQnoxWlp1Uk4wbHBOeHhCUlNSMkx3WG5RazhUY0JxWHNxeDE4c0JPbEpGa2lzRVFQZllMX0l1bnJjWnZXQmJGWXA3eEZvaXhTb2VWN3NLMjJrbXJ1YVlwWWtxbWh5T216a25aaU5KSlJxN3ZNUWZDd2FhN2tYRlluNmdLZkdq?oc=5",
-      "pub_date": 1798142442.0,
-      "article_url": "https://petapixel.com/2026/12/24/director-says-hbos-harry-potter-has-not-one-iota-of-generative-ai/",
-      "image": "https://petapixel.com/assets/uploads/2026/12/alastair-stout-dominic-mclaughlin.jpg",
-      "description": "Ahead of tomorrow's Christmas Day premiere, HBO's 'Harry Potter' director Mark Mylod says the show used zero AI generative AI. With a reported cost of $25 million per episode, will this stance survive to season two?"
+      "headline": "Tech CEO\u2019s top interview tip: Be ready to explain how you caught AI mistakes",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fRFUyMTBPY2lpN1dieDlqMDlPUWk5M2JyZS1wOE0yQk9NSVIzcmx3S1I0N2tXcGdDdTV1LS02aGw4VWtxTUQ4c29feS0yNkpxTkRkZDZMVE5vU0doWklzYmJXTXY4NWszOUxQYThHT1ZGYUXSAXhBVV95cUxOVUpKTWVEYkNVQjBfUURzZXhfTE80VmVYdU5fT3g1ZVJlVEhqNDlwdnJiVHNaTWx6bGZ6ZWxKNFhhTzZ1STJoeGJQNXljNEFVXy1zX0tiMnBTbmNQUFA4M0Zxb3VYRV8xYkVfQUVqTEpfeDZFTVgybzg?oc=5",
+      "pub_date": 1798160400.0,
+      "article_url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/107273684-1689778222281-young-black-man-in-a-job-interview-2023-04-03-22-51-46-utc.jpg?v=1690293615&w=1920&h=1080",
+      "description": "Spotting AI\u2019s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say."
     },
     {
       "headline": "Trump says he'll sign sweeping AI chips export bill: Report",
@@ -103,8 +73,38 @@
       "article_url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
       "image": "https://s.yimg.com/lo/mysterio/api/b3405cbcd39f05eb00c20056fcc1c68153c40c36aee31ea83307910236b25f80/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F30f4f38c-4fce-493a-a36b-66f733a747b2",
       "description": "Trump signaled that he'll sign the sweeping AI chips export bill."
+    },
+    {
+      "headline": "Donald Trump set to impose export controls on AI chips to China",
+      "source": "Financial Times",
+      "source_url": "https://www.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORGNOb253V05wTjdCek1DMHVQRzVwQTJ3SmVPZlpoMXA3dWRlcjJTVUxjaTR6NnIyd1FRSHhaWU1ZbE0zVF9VS2FVb1BNcTZxWkpVakpXRWEwTVVjcFBBT18tbWI3R3V5Zm9nTnF4RXFacENMemg1Qi13YXZtcjVPRUE1cTQ?oc=5",
+      "pub_date": 1798150174.0,
+      "article_url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Trump to sign China AI chip crackdown bill",
+      "source": "Honolulu Star-Advertiser",
+      "source_url": "https://www.staradvertiser.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbzBNM2RaZHpFTnJTaDBhS1hFRzhLRlR3VzhFN3dLVm5BcXB6LTUzaGZpRVZfakU2TExrT0pzd3QyZ0tLRmJmdzNaeTJoeWNZbUFoMEFxbGNKY1dlV1A0a2Zoc2Q2dDRJbUNBQ25DRkg4bHVLMXJPbEN1aXlfSTR2bXRHenZIVkxFYk43UnBxdkcwUHUwN2laTFVLaG1YTjVH?oc=5",
+      "pub_date": 1798160781.0,
+      "article_url": "https://www.staradvertiser.com/2026/12/24/breaking-news/trump-to-sign-china-ai-chip-crackdown-bill/",
+      "image": "https://www.staradvertiser.com/wp-content/uploads/2026/12/web1_2026-12-24T183807Z_668103709_RC2G8PAL3JDY_RTRMADP_3_USA-TRUMP-CHINA-LEGISLATION.JPG",
+      "description": "President Donald Trump said today he would sign legislation tightening restrictions on China\u2019s access to advanced American AI chips, despite the risk of Chinese retaliation that could reignite trade tensions between the world\u2019s two biggest economies."
+    },
+    {
+      "headline": "A Sonnet for Another Machine",
+      "source": "OpenAI",
+      "source_url": "https://openai.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5",
+      "pub_date": 1798042662.0,
+      "article_url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
+      "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-24T21:04:11.605913+00:00"
+  "fetched_at": "2026-12-25T01:33:25.718674+00:00"
 }

@@ -5,16 +5,6 @@
   "search_query": "bitcoin",
   "articles": [
     {
-      "headline": "BTC price analysis: Focus on triangular pattern",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR29qc3JjRlNnNHpBeHdLcHFOcTZVMjB6Rk9kVUlUOExKWHhUOHBuY0hHT2tXamJ4Q2dPd3RyVDY5aE5idUJmWjQtc1NMaUhOYkdnOE03RV91U3N4TUd1VXJLYVVkTEtrMG5oTE9vS2c2X044R3ZxTkhaYUZueS02bG1BMmVIU254UDRLUzV1cjhPbGZXQ2w4WGVJWDJCbW8zd2VMWG92b3dQSWtkcGd3MkQ2TTZMVENwMF9BYU00NENHU0RnUFgyS0lrTlk4UHM?oc=5",
-      "pub_date": 1798098072.0,
-      "article_url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
-      "image": null,
-      "description": null
-    },
-    {
       "headline": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
       "source": "CNBC",
       "source_url": "https://www.cnbc.com",
@@ -25,34 +15,24 @@
       "description": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking."
     },
     {
-      "headline": "The future is becoming bitcoin's biggest challenge",
+      "headline": "How Two Bitcoin Address Types Could Revive the Fight Over Satoshi\u2019s Coins",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORUFkZXJ3NVcyYXRjM0hQTTI5MTNuamg1UWpCR1JsWU9TQUctSU41UGVHRVdpM0UwdGMyZFVPdnU3dFRUVDhGbmJUQVJmNk1LSXNDN3dzT3ZCYi1FMHkxSzRqLXJJNmhEX0h3VU9rRnFTT09NbkhiWTJ5bXJKekk1cjFwSnc5aU1WTE1rd0F4VDZ6bTQ?oc=5",
-      "pub_date": 1798142400.0,
-      "article_url": "https://finance.yahoo.com/video/future-becoming-bitcoins-biggest-challenge-200000781.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/4f7e65acfbfc620f0068400f3d3e157c4ac694664f857a8932fb09c0d0a59eb2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1798127701147_5534.jpg_221565759f2d49bab52b8e3cc039d423fe7b8ac12c4a4f537bf82d601fcf0359.jpg",
-      "description": "Scott Melker discusses seven of the biggest trends seen across the crypto space in 2026, including the NSA's warning about the future of quantum computing that rocked the crypto world overnight.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto."
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS2g0YjFVcnJqME5lNHFjNS1ZVlhQTHFvNElfSzNKODdkY05veDVrQ3k3bDNJTklsRWlfREx4dEx6MmVpQ3FHVGFQd0VMalg5UzY4bWJTR3JZUHk4TlVjazg5MzVCVTlhWkJOWUt2N1ZwM1UxUnMwaUFTQng1Mlh2QVlOV3o?oc=5",
+      "pub_date": 1798157700.0,
+      "article_url": "https://finance.yahoo.com/video/two-bitcoin-address-types-could-001500437.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/1b1d67f1d1e150430555dd60b1262b2529dbebca4d1830413d722aa65a39e61a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Funchained_510%2F11d159abcb6fcffa3dbab34470c7c524.png",
+      "description": "Cory Klippsten, founder and CEO of Swan, warns that sorting bitcoin into old and new addresses would make it easier to argue, 10 years from now, that Satoshi\u2019s unmoved coins are lost and can be used. From Unchained, the no-hype resource for all things crypto."
     },
     {
-      "headline": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVUNQZXVqc2M5bU51UEw5b0pQMXkwNmplUmZ5TGZJMVN6RUt1aVJmSjgyLUxhTkV0M3FmWkJVYnBmeVF0SVVnZm04WmxUaE45QmZqLWJ6R1BDbVk2aXJjQnlhcVdaNFNNS1ZCcjQ1NUN2VlFjdWxhR1lWb3JZZkt2UnNPZDJ1ZWlfRnZZblozeFAxRlJQN0ZRN3kxQnA?oc=5",
-      "pub_date": 1798142274.0,
-      "article_url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Inside Russia\u2019s $480 Million Dark Web Bitcoin Economy",
+      "headline": "Bitcoin\u2019s Worst Nightmare: Satoshi\u2019s Return and a $52 Billion Paradox",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSktqOEoyRzQtdUFWYUJlQjlNc3hTU1BkcjRtNkQwYTFJTnlQWmRmaGhmZlc5cXhKcTRReEFRRGZWcnVNUnRCanBtbG9Ub0xFYzJjTXBYOHJIQk5mcEQxRzVOa0ZmOU85S3B1cGc0NjdKNkh1VVJQakRMM0YzTFNNOEU4dGlRUlgyb1RvZlpObnFxb09zaHlJellCQQ?oc=5",
-      "pub_date": 1798141149.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/inside-russia-480-million-dark-193909454.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/082a101e44db4a3fad98b42907dd6474278d337ef2fb434e680a119200e91870/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2F210f7f1c09b21a80965730aea317f0ee.png",
-      "description": "An exclusive investigation reveals how Russia\u2019s dark web moved $480 million in Bitcoin despite Western crackdowns and the shutdown of Hydra."
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVC1vMzkxTVpSeldGQzRuZF9yeXFKeWhoek5rVnJ1REVmOHNaVnJEYzhXWl9fRG1aQU00Z1QwcUl3QjFabjE1X1lZR2NhQTZIWS1yWGtjcnVqcmgxS1pGSUJSaDN0ZkcwM0xmRzVJdVcxVDEwVHUwdkJ6WEZhOW85QWUtMzhQTXdYRDhpcWt4UkRtZ0MteFhBZWx4Smg4WkZJdDM0ZmdR?oc=5",
+      "pub_date": 1798158600.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-worst-nightmare-satoshi-return-003053865.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/067e4fadc9cfc04d60002189c503d97cbf80548ac0b9c6b9e8162707564dfbbd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2Fe4c5404d8b76da99a0c612cebca935bf.jpg",
+      "description": "Satoshi Nakamoto could trigger a Bitcoin crash without selling a single coin. Protecting a $52 billion fortune from quantum threats could be enough."
     },
     {
       "headline": "Prediction: Bitcoin Will Hit a Price of $100,000 in 2027",
@@ -65,24 +45,14 @@
       "description": "Bitcoin could double in value next year, but it will likely need help from Washington lawmakers."
     },
     {
-      "headline": "Battered Bitcoin braces for $9 billion Christmas options expiry",
-      "source": "Los Angeles Times",
-      "source_url": "https://www.latimes.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV1NKcU5NblhvWVdSRWtDemh1RS1ZVmh3Ui1FUE53Y3k4U3BkYlQxTndLS29CVzFQVHl6bk9IZWR2aElMbW9SRi1YVEpLaFNVNEpDd0czM3dwb1BIMmRZU2ZiVjdqSXBCTjRmMkdTQkNQMWh5Wk9PTkdqRDEtVUp4Z2JyRE9ORjVRWFdkRDVEZWdzQ05jUXhTNjRpaU9TSXZOTVVWZFFiWkhsUWFXaEZRM3lB?oc=5",
-      "pub_date": 1798070071.0,
-      "article_url": "https://www.latimes.com/business/story/2026-12-23/battered-bitcoin-braces-for-9-billion-christmas-options-expiry",
-      "image": "https://ca-times.brightspotcdn.com/dims4/default/7382f6a/2147483647/strip/true/crop/2000x1050+0+142/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F1c%2Fbe%2Fd25747a1559d022875b84deaa53c%2F1x-1.jpg",
-      "description": "Bitcoin traders are bracing for one last bout of turbulence in a bruising year, with about $9 billion of options set to expire on Christmas Day as liquidity thins."
-    },
-    {
-      "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SMlZEalFuN2dmTmJLM1FRMm9waWpTcEJ0c0pmMUluVnByWVoyRGZGSkQ1SE53VnNpRkdVZm94azdyR1E1bC1JTDl4ekczMEdqMWdfd01sZWdmZ0REdEQzRWhOdUFLNWNBRVRzWlBZZGIxaWgzMG90Yk5LaUJSUdIBgwFBVV95cUxQVlpzSmdOb2NwcmZGYk45UTRjUms5aDlUd3FVZmZZOFhMdmF5d2VINEJDVC0xc2dlQmVEdXllUDhYNGlya0EzYlc2ckpNRFhYc1hNTDFCX1hWZVoyZ1JLcEx5YjhsRUxiSFlCVXNGd3FYTUxQam93d2QtU25PZGFXMEpNTQ?oc=5",
-      "pub_date": 1798048093.0,
-      "article_url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108262123-1770318565681-gettyimages-1329055819-bitcoin-chart.jpeg?v=1775058450&w=1920&h=1080",
-      "description": "Bitcoin\u2019s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing."
+      "headline": "Current price of Bitcoin for December 24, 2026",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91bXVod0traUJmN2xad2U0V3hyc3lvdkxYa0t2c2QyVFpxT2RpbFh6U1dmeXdzakVkdDR2T21vdmNyOG1DTXVNLWh2UERMZ0dIYm5KckdxUTNoRVVBY2hEa01tUDB5VDg?oc=5",
+      "pub_date": 1798113749.0,
+      "article_url": "https://fortune.com/article/price-of-bitcoin-12-24-2026/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Bitcoin-Dec-24.jpg?resize=1200,600",
+      "description": "Bitcoin runs on a P2P network instead of being controlled by the government, a bank, etc. It lets you send value directly to someone else without a middleman."
     },
     {
       "headline": "Bitcoin Is Making the Wrong Kind of History. Is It Time to Buy?",
@@ -95,16 +65,46 @@
       "description": null
     },
     {
-      "headline": "Bitcoin Price Surrenders Part of Tuesday\u2019s Rally Past $48,000 After Hot November PCE Report",
+      "headline": "How To Talk Bitcoin To Your Relatives Over The Holidays",
       "source": "Bitcoin Magazine",
       "source_url": "https://bitcoinmagazine.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQby1oRWVpWFZOclprWmlLOWtUdHFqYUI2bTNycVhjZXp3MUlZdlIzbklfM1NPSmxaTTRkUzA5Y1lVb09YWjhOdlBXb0o4Qnp1S1RubmJ1dzRab2lab1JWMHNET3BaMGVBaWVDSlY4dmIzY3p2V1dua1dlaEd1T0IydElEbWF0bzljcjNaXy1mdGVPLXM2RDljdk1IYXl2czQ0RW82bkFybXNHR0JCcDZqRFRYU0wteFJsaEthTkNIUW10QQ?oc=5",
-      "pub_date": 1798044396.0,
-      "article_url": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Soars-Above-46000-as-Strategy-MSTR-and-Strive-ASST-Jump-10.jpg",
-      "description": "The bitcoin price fell to a low of $46,073 on Wednesday after November PCE inflation topped forecasts, paring a Tuesday rally that carried it to $49,500."
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdXJVU0ExMlZaYTNvaFo2TlhnZzBmTFd2LUZQQ2h2MkZCQUt1NDZRSjdXeVpJU0ktd1FxTVZPeTQ4Vm5vNGdkVXlWblBPcmZQX1NxWjlVVW5ZVG05U28yZ2JQNkctTjV0NEVOWjJWeHNzVGNfVWVsUDlDNnJIRFkzWnV1V2oxaDB6dm1yTmRxQ215dmh4?oc=5",
+      "pub_date": 1798140624.0,
+      "article_url": "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/how-to-talk-bitcoin-to-your-relatives-over-the-holidays-xngz2HxH5_U.jpg",
+      "description": "Grace Remington and Sean Hagan bring you BMTV's survival guide for the only Bitcoiner at the Christmas dinner table."
+    },
+    {
+      "headline": "Bitcoin rebounds to near $50K amid broader market rise, easing quantum worries (BTC-USD)",
+      "source": "Seeking Alpha",
+      "source_url": "https://seekingalpha.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVmpyaVMtNTU1ZmNEdnhQNVJ4ajJhbWxGUVhiVW00WlVuSFBXejVLQ1l2V2ZZbVI3NWlCNWpFTGFnV29rZWtwaU5hMXhJUm5YTnJScS0zRjUtYU50VkhwNnNucnZDTGJGd0haSnp6Vjc3MlVUOFZLVmtkMjlKV1lDaHpCdkUza0R3U3BqR1RsVWN0WTBrdmZWVGxrWHJUZjNnMmRtR3NqaEh3OEVGU1VNc0FJZGE?oc=5",
+      "pub_date": 1798131653.0,
+      "article_url": "https://seekingalpha.com/news/4686657-bitcoin-rebounds-to-near-50k-amid-broader-market-rise-easing-quantum-worries",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1310263594/image_1310263594.jpg?io=getty-c-og",
+      "description": "Bitcoin (BTC-USD) rebounded to near the $50K mark amid a broader market rise and easing quantum worries."
+    },
+    {
+      "headline": "Michael Saylor's Strategy Kept Buying Bitcoin This Week. Today the Stock Is Rising 7% and Is Up 23% in a Week",
+      "source": "24/7 Wall St.",
+      "source_url": "https://247wallst.com",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSWF5U2FBS2hMLTB4TEJjQzFjWmRsbmhCakstQnF4OWRQWUpkSWlEMWpuR24xVnQxcnJrVDJKYUNKeTl5U1REcUs0WW9pYTlQTHJPMFRkZ1VlLVY4WWlOUUZvMzJIX2h1c0xYbF9IcWVORlpUZ0hrUWZLanl4NVdSNS12cDV0QURsVmRXQ0Z5OWd1aXBhbWlqYjMyMnltYWNjc21IMU1ERnNhblBjem9LbE1MVWZwMHZXYml3ZDVJLW9ka3RmQnN3bXBaWDhCWlE1RGw1NllreFN6YnVfQmc3QlZVaw?oc=5",
+      "pub_date": 1798131000.0,
+      "article_url": "https://247wallst.com/investing/2026/12/24/michael-saylors-strategy-kept-buying-bitcoin-this-week-today-the-stock-is-rising-7-and-is-up-23-in-a-week/",
+      "image": "https://247wallst.com/wp-content/uploads/2025/01/GettyImages-1321733357-scaled.jpg",
+      "description": "Strategy's stock is outrunning Bitcoin itself, and quantum fears and thin holiday trading are only part of the story. The real question is what the company's debt-fueled buying machine means for shareholders when the next earnings report lands."
+    },
+    {
+      "headline": "Bitcoin Could Hit $50,000 on Christmas and Still Leave 95% of Calls Worthless",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcmhLenFrSzUwVm8zU1dremZCYlQ2T01oclprbElrYU5pNUd4eVAtc1BLQWJPNU5ya0x6bTRXVFJLTXdiTXk4ZFhZaHhPbHNfN0xSTGxKczRQc29BLXFDMEFSYXkxS0ZfVy00QkYzUzdSZTVycTVRdW01S3Noc3ktd3ZxSFI1R3I3VnQ5d1JCZG4teE1ONmRzM3RpTnlPNTNxN05VTUg2cmw2aEpSWWhWb0psR1BoaExfZkxwVm9IemhpYl9IYktLOXhnUFZ0QQ?oc=5",
+      "pub_date": 1798120231.0,
+      "article_url": "https://www.tradingview.com/news/newsbtc:0be151afc094b:0-bitcoin-could-hit-50-000-on-christmas-and-still-leave-95-of-calls-worthless/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "Key takeawaysBitcoin could settle at $50,000 on Christmas morning and still leave more than 95% of the calls expiring on Deribit worthless.Roughly $9.48 billion in Bitcoin options expire at 08:00 UTC on December 25. Calls, which give buyers the right to buy at a fixed price, account for almost two\u2026"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-24T21:04:08.163515+00:00"
+  "fetched_at": "2026-12-25T01:33:24.056238+00:00"
 }
