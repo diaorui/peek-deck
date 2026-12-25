@@ -35,7 +35,7 @@
       "num_comments": 5,
       "published_at": "2026-10-08T20:00:00.000Z",
       "github_repo": "https://github.com/google-research/harness2",
-      "github_stars": 33129,
+      "github_stars": 33202,
       "project_page": "https://harness2.github.io/"
     },
     {
@@ -73,7 +73,7 @@
       "num_comments": 10,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/microsoft/FreeHand",
-      "github_stars": 14484,
+      "github_stars": 14542,
       "project_page": "https://microsoft.github.io/FreeHand/"
     },
     {
@@ -92,7 +92,7 @@
       "num_comments": 3,
       "published_at": "2026-12-06T19:00:00.000Z",
       "github_repo": "https://github.com/NVlabs/nanolize",
-      "github_stars": 2252,
+      "github_stars": 2470,
       "project_page": "https://nvlabs.github.io/nanolize/"
     },
     {
@@ -111,7 +111,7 @@
       "num_comments": 2,
       "published_at": "2026-12-13T19:00:00.000Z",
       "github_repo": "https://github.com/DeepCybo-PhysAI/360-JEPA",
-      "github_stars": 1284,
+      "github_stars": 1286,
       "project_page": "https://deepcybo-physai.github.io/360-JEPA/"
     },
     {
@@ -130,7 +130,7 @@
       "num_comments": 3,
       "published_at": "2026-12-16T19:00:00.000Z",
       "github_repo": "https://github.com/facebookresearch/ActionMeshV2",
-      "github_stars": 322,
+      "github_stars": 344,
       "project_page": "https://actionmeshv2.rsabathier.com/"
     },
     {
@@ -149,7 +149,7 @@
       "num_comments": 3,
       "published_at": "2026-12-15T19:00:00.000Z",
       "github_repo": "https://github.com/facebookresearch/DeFormer",
-      "github_stars": 821,
+      "github_stars": 831,
       "project_page": "https://facebookresearch.github.io/DeFormer"
     },
     {
@@ -187,11 +187,11 @@
       "num_comments": 6,
       "published_at": "2024-12-28T07:54:06.000Z",
       "github_repo": "https://github.com/tauricresearch/tradingagents",
-      "github_stars": 127224,
+      "github_stars": 127268,
       "project_page": null
     }
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-24T21:03:43.432040+00:00"
+  "fetched_at": "2026-12-25T01:32:57.859001+00:00"
 }
