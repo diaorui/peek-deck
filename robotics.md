@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-25T16:16:59.620531+00:00'
+updated: '2026-12-25T21:27:13.891160+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- news
-- videos
 - social
+- videos
+- news
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 25, 2026 16:16 UTC):** Top headline: "Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces" (Fortune).
+**Summary (as of Dec 25, 2026 21:27 UTC):** Top headline: "Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces" (Fortune).
 
-**Last Updated:** December 25, 2026 at 16:16 UTC  
+**Last Updated:** December 25, 2026 at 21:27 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -116,7 +116,7 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 "In that [robot] form, the patients felt no shame in expressing their answers," John Healy says.
 
-Fortune • 7h ago
+Fortune • 12h ago
 
 ---
 
@@ -128,31 +128,53 @@ IEEE Spectrum • 2d ago
 
 ---
 
+**[Europe bets on factory know-how in AI robot race against US, China](https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/)**
+
+Reuters • 2d ago
+
+---
+
+**[Season's Greetings in Video Form From Your Robot Friends Around the Globe](https://spectrum.ieee.org/video-friday-christmas-robot-2026)**
+
+Your weekly selection of awesome robot holiday videos
+
+IEEE Spectrum • 4h ago
+
+---
+
+**[Santa Delivers Big Gains for Agility Robotics (AGLT) Investors](https://finance.yahoo.com/markets/stocks/articles/santa-delivers-big-gains-agility-115202489.html)**
+
+Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Investors Are Buying in this Santa Claus Rally. Agility Robotics soared by 22.83 on Thursday to finish at $17.86 apiece as investors resumed buying positions amid a Santa Claus rally further supported by its addition to Morgan Stanley’s Top 100 Humanoid robots list. According to […]
+
+Yahoo Finance • 9h ago
+
+---
+
+**[Foundry Robotics plans to double workforce after $40 million financing from Palmer Luckey's bank](https://www.bizjournals.com/sanfrancisco/news/2026/12/23/foundry-robotics-erebor-funding-emeryville.html)**
+
+The Business Journals • 1d ago
+
+---
+
+**[Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale](https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale)**
+
+Today we're introducing The Loop, the largest research facility of its kind dedicated to studying real-world reinforcement learning at fleet scale.
+
+Figure • 3d ago
+
+---
+
 **[Santa's new helpers: Robots, AI and autonomous trucks](https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks)**
 
 Axios • 1d ago
 
 ---
 
-**[Foundry Robotics plans to double workforce after $40 million financing from Palmer Luckey's bank](https://news.google.com/rss/articles/CBMipwFBVV95cUxNb3QwOGhIYmo2cHpxNWhZTWtOcVZTeldGZUp3QkFuZGQyYTBDUXo2ZDVTR2JXMVVEN2F2akh0Wm5QNGNIUWgxWW5XTWc1RDc2aFB4NDhCMU9SeF9sVmlyTUt3ZlRfTmlZN3hHVTItaGVoRUw2bnlUZjdBb2R5MGxGdWt4WTl6R0xhN2h6TFptXzNBODFtQ1lfMnRhQVZvYnJjRnNpaERMOA?oc=5)**
+**[IDF’s new pixelated beret signals a shift toward robotic warfare](https://www.ynetnews.com/article/ryjvmyo11ql)**
 
-The Business Journals • 1d ago
+The IDF has chosen a light turquoise, video game-inspired beret for its emerging robotics branch, which will bring together artificial intelligence, unmanned aircraft and vessels, and robotic systems operating across land, air and sea
 
----
-
-**[New Air Force org aims to unify service-wide drone, robotics work](https://defensescoop.com/2026/12/23/new-air-force-org-aims-to-unify-service-wide-drone-robotics-work/)**
-
-The service cut the ribbon on the Autonomous Warfare Integration Cell in December 2026, an Air Force spokesperson said.
-
-DefenseScoop • 1d ago
-
----
-
-**[Top Robotics Stocks to Add to Your Portfolio for 2027](https://finance.yahoo.com/markets/stocks/articles/top-robotics-stocks-add-portfolio-131400074.html)**
-
-Robotics is poised for steady growth in 2027. Consider AVAV, CDNS, TER and ADSK for potential market dominance across sectors.
-
-Yahoo Finance • 1d ago
+Ynetnews • 1d ago
 
 ---
 
@@ -164,29 +186,19 @@ Live Science • 1d ago
 
 ---
 
-**[Large-scale clinical validation of a large language model-driven embodied intelligence system for autonomous robotic ultrasound](https://www.nature.com/articles/s41551-026-01856-8)**
-
-Nature • 3d ago
-
----
-
-**[Masayoshi Son's Robotics Portfolio: 2 Nasdaq Stocks - SOFTBANK GRP UNSP/ADR by Softbank Group Corp (OTC:S](https://www.benzinga.com/trading-ideas/long-ideas/26/12/64433657/masayoshi-son-robotics-stocks)**
-
-Benzinga • 1d ago
-
----
-
-**[Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing](https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-moves-digit-051120928.html)**
-
-Agility Robotics (NasdaqGM:AGLT) is moving its Digit humanoid robots from pilots into commercial deployments in logistics and automotive manufacturing. Customers such as Amazon and GXO are shifting to longer term Digit subscriptions that focus on warehouse and logistics workflows. The business plans to list via a SPAC transaction, adding a new potential route for investors to gain exposure to humanoid robotics. The shift of Digit into real world logistics and manufacturing work is important,...
-
-Yahoo Finance • 2d ago
-
----
-
 ---
 
 ## YouTube Videos: "robotics"
+
+**[iShowSpeed vs World&#39;s Most Athletic Robots..](https://www.youtube.com/watch?v=HvfY1vjP0EQ)**
+
+tts donations here/ https://streamlabs.com/ishowspeed FOLLOW ME http://link.me/ishowspeed MERCH - https://speed.store/ ...
+
+📺 IShowSpeed
+
+👁️ 2.4M • 👍 26K • 💬 2K • ⏱️ 8:11 • 5d ago
+
+---
 
 **[Elon Musk&#39;s New Optimus Robot UPGRADE Is Shocking Everyone!](https://www.youtube.com/watch?v=rWg2vri8eak)**
 
@@ -194,27 +206,7 @@ Elon Musk claims Tesla's new Optimus Gen 3 robot will be the most advanced human
 
 📺 Tyrone
 
-👁️ 20K • 👍 223 • 💬 3 • ⏱️ 29:03 • 1d ago
-
----
-
-**[Each Robot Gets Crazier](https://www.youtube.com/watch?v=Teld-6wky0I)**
-
-Get a free 15-day trial of Odoo's all-in-one business solution and see how it can make your life easier! Check it out at ...
-
-📺 Linus Tech Tips
-
-👁️ 496K • 👍 9K • 💬 613 • ⏱️ 9:31 • 1d ago
-
----
-
-**[AI Robot vs 20 Humans, does what experts warned.](https://www.youtube.com/watch?v=3Hbs3_YUa9s)**
-
-AI Robot. Is AI dangerous? Can we trust AI? AI Agents and AGI. Jubilee Surrounded. Huge thanks to Petr Lebedev aka ...
-
-📺 Inside Robots
-
-👁️ 312K • 👍 5K • 💬 2K • ⏱️ 16:27 • 6d ago
+👁️ 20K • 👍 227 • 💬 4 • ⏱️ 29:03 • 2d ago
 
 ---
 
@@ -224,47 +216,25 @@ For business inquiries: info.prorobots@gmail.com ✓ Instagram: @pro_robotsChina
 
 📺 PRO ROBOTS
 
-👁️ 81K • 👍 546 • 💬 92 • ⏱️ 18:54 • 6d ago
+👁️ 85K • 👍 561 • 💬 97 • ⏱️ 18:54 • 6d ago
 
 ---
 
-**[Are the big labs about to eat robotics? – Sergey Levine](https://www.youtube.com/watch?v=ZEheHVY89Iw)**
+**[Each Robot Gets Crazier](https://www.youtube.com/watch?v=Teld-6wky0I)**
 
-Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Berkeley. He did some of the foundational work on ...
+Get a free 15-day trial of Odoo's all-in-one business solution and see how it can make your life easier! Check it out at ...
 
-📺 Dwarkesh Patel
+📺 Linus Tech Tips
 
-👁️ 397K • 👍 3K • 💬 487 • ⏱️ 1:10:46 • 2d ago
-
----
-
-**[iShowSpeed vs World&#39;s Most Athletic Robots..](https://www.youtube.com/watch?v=HvfY1vjP0EQ)**
-
-tts donations here/ https://streamlabs.com/ishowspeed FOLLOW ME http://link.me/ishowspeed MERCH - https://speed.store/ ...
-
-📺 IShowSpeed
-
-👁️ 2.4M • 👍 25K • 💬 2K • ⏱️ 8:11 • 4d ago
+👁️ 513K • 👍 9K • 💬 625 • ⏱️ 9:31 • 2d ago
 
 ---
 
-**[This is the most advanced robot hand ever invented #Shorts](https://www.youtube.com/watch?v=Pxr9pfTA1EQ)**
+**[Two Mystery Boxes, One Robot Dog🐶 #robot #robotics #robotdog #ruko #unboxing #shorts](https://www.youtube.com/watch?v=3y-ArVMDZ_o)**
 
-This is the most advanced robot hand ever invented. It's the tendon-based NEO hand from 1X. And it sounds wild to say…but this ...
+📺 Smarttoy Ruko
 
-📺 Kallaway
-
-👁️ 596K • 👍 23K • 💬 983 • ⏱️ 1:25 • 2d ago
-
----
-
-**[Step Right Up... For Our Most Realistic Robot Yet! | Wētā Workshop](https://www.youtube.com/watch?v=8u4KjvSGkoY)**
-
-Our Robotics department has been up to all sort of things this year, including developing our very own WētāBot: a robot we can ...
-
-📺 Wētā Workshop
-
-👁️ 240K • 👍 4K • 💬 402 • ⏱️ 5:06 • 3d ago
+👁️ 872K • 👍 4K • 💬 1 • ⏱️ 0:24 • 5d ago
 
 ---
 
@@ -274,17 +244,47 @@ Tesla's Optimus Gen 3 humanoid robot is getting the biggest upgrade in its short
 
 📺 States 2050
 
-👁️ 137K • 👍 2K • 💬 84 • ⏱️ 25:44 • 5d ago
+👁️ 139K • 👍 2K • 💬 87 • ⏱️ 25:44 • 6d ago
 
 ---
 
-**[Next-Gen Tesla Optimus 3.0 Hand Destroy All Humanoid Robots!](https://www.youtube.com/watch?v=tAIZbKiSQkM)**
+**[Are the big labs about to eat robotics? – Sergey Levine](https://www.youtube.com/watch?v=ZEheHVY89Iw)**
 
-Next-Gen Tesla Optimus 3.0 Hand Destroy All Humanoid Robots! Tesla Optimus Gen 3 could redefine the future of humanoid ...
+Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Berkeley. He did some of the foundational work on ...
 
-📺 TESLA CAR WORLD
+📺 Dwarkesh Patel
 
-👁️ 46K • 👍 439 • 💬 44 • ⏱️ 12:36 • 2d ago
+👁️ 405K • 👍 4K • 💬 489 • ⏱️ 1:10:46 • 3d ago
+
+---
+
+**[China’s $25K humanoid robot has legs. What does walking cost? 🤖](https://www.youtube.com/watch?v=7hRRZtuyE4M)**
+
+Inside the Machine #14 Watch the blink and the sideways glance. UBTECH's full-body UWORLD U1 Pro has legs, but it can't ...
+
+📺 Tropic AI
+
+👁️ 18K • 👍 170 • 💬 7 • ⏱️ 0:16 • 6d ago
+
+---
+
+**[Step Right Up... For Our Most Realistic Robot Yet! | Wētā Workshop](https://www.youtube.com/watch?v=8u4KjvSGkoY)**
+
+Our Robotics department has been up to all sort of things this year, including developing our very own WētāBot: a robot we can ...
+
+📺 Wētā Workshop
+
+👁️ 244K • 👍 5K • 💬 406 • ⏱️ 5:06 • 4d ago
+
+---
+
+**[My Robot Rejected Me… But Not Her 💔🤖 #diyelectronics #nikolatech #diy](https://www.youtube.com/watch?v=rmycGl8JA-M)**
+
+I built a little robot with a TFT face and IR sensors… and it clearly has favourites Bring one hand near it and you get an angry ...
+
+📺 Nikola Tech
+
+👁️ 135K • 👍 394 • 💬 2 • ⏱️ 0:08 • 4d ago
 
 ---
 
