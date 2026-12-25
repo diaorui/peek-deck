@@ -3,7 +3,7 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-25T01:33:27.747100+00:00'
+updated: '2026-12-25T08:40:10.920316+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
@@ -17,9 +17,9 @@ data_types:
 
 Robotics research and industry news
 
-**Summary (as of Dec 25, 2026 01:33 UTC):** Top headline: "Europe bets on factory know-how in AI robot race against US, China" (Reuters).
+**Summary (as of Dec 25, 2026 08:39 UTC):** Top headline: "Renesas to Develop Humanoid Chips With Robotics Startup Atom" (Bloomberg.com).
 
-**Last Updated:** December 25, 2026 at 01:33 UTC  
+**Last Updated:** December 25, 2026 at 08:40 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -112,25 +112,23 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
+**[Renesas to Develop Humanoid Chips With Robotics Startup Atom](https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom)**
+
+Bloomberg.com • 1d ago
+
+---
+
 **[Europe bets on factory know-how in AI robot race against US, China](https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/)**
 
 Reuters • 1d ago
 
 ---
 
-**[Wheels Over Legs: How Humanoid Robots Are Finally Getting to Work](https://spectrum.ieee.org/wheeled-humanoid-robot)**
+**[Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces](http://fortune.com/2026/12/25/elderly-prefer-robots-healthcare-intel-robotics-chief-if-faces/)**
 
-2027 will see more wheeled humanoids in a bid to improve safety
+"In that [robot] form, the patients felt no shame in expressing their answers," John Healy says.
 
-IEEE Spectrum • 1d ago
-
----
-
-**[Cofounder of bankrupt robot vacuum maker iRobot says Elon Musk’s vision of robots is ‘pure fantasy’](https://fortune.com/article/mit-roboticist-irobot-cofounder-rodney-brooks-humanoid-robots-elon-musk-optimus-vision-pure-fantasy-thinking/)**
-
-Rodney Brooks said future “humanoid” robots will have wheels and multiple arms.
-
-Fortune • 13h ago
+Fortune • 11m ago
 
 ---
 
@@ -144,15 +142,7 @@ Tectonic Defense • 1d ago
 
 **[Santa's new helpers: Robots, AI and autonomous trucks](https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks)**
 
-Axios • 14h ago
-
----
-
-**[Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing](https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-moves-digit-051120928.html)**
-
-Agility Robotics (NasdaqGM:AGLT) is moving its Digit humanoid robots from pilots into commercial deployments in logistics and automotive manufacturing. Customers such as Amazon and GXO are shifting to longer term Digit subscriptions that focus on warehouse and logistics workflows. The business plans to list via a SPAC transaction, adding a new potential route for investors to gain exposure to humanoid robotics. The shift of Digit into real world logistics and manufacturing work is important,...
-
-Yahoo Finance • 1d ago
+Axios • 21h ago
 
 ---
 
@@ -164,11 +154,27 @@ DefenseScoop • 1d ago
 
 ---
 
+**[Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing](https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-moves-digit-051120928.html)**
+
+Agility Robotics (NasdaqGM:AGLT) is moving its Digit humanoid robots from pilots into commercial deployments in logistics and automotive manufacturing. Customers such as Amazon and GXO are shifting to longer term Digit subscriptions that focus on warehouse and logistics workflows. The business plans to list via a SPAC transaction, adding a new potential route for investors to gain exposure to humanoid robotics. The shift of Digit into real world logistics and manufacturing work is important,...
+
+Yahoo Finance • 2d ago
+
+---
+
+**[Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws](https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/)**
+
+Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?
+
+Ars Technica • 2d ago
+
+---
+
 **[New 'living' robotic muscle could lead to more lifelike androids in the future](https://www.livescience.com/technology/robotics/new-living-robotic-muscle-could-lead-to-more-lifelike-androids-in-the-future)**
 
 Researchers have developed a weird-looking robotic muscle that could lead to more lifelike robots in the future.
 
-Live Science • 14h ago
+Live Science • 21h ago
 
 ---
 
@@ -176,15 +182,7 @@ Live Science • 14h ago
 
 The IDF has chosen a light turquoise, video game-inspired beret for its emerging robotics branch, which will bring together artificial intelligence, unmanned aircraft and vessels, and robotic systems operating across land, air and sea
 
-Ynetnews • 6h ago
-
----
-
-**[These Two Startups’ Robots May Seem Boring But They’re Earning Strong Revenue](https://www.theinformation.com/newsletters/the-electric/two-startups-robots-may-seem-boring-earning-strong-revenue)**
-
-For 11 years, Karl Iagnemma worked at a string of startups attempting to deliver driverless cars that could go anywhere. None of the efforts succeeded. Then, in 2024, he settled on a product that he says has been much more of a commercial sure thing—driverless forklifts.
-
-The Information • 1d ago
+Ynetnews • 13h ago
 
 ---
 
@@ -198,7 +196,7 @@ Get a free 15-day trial of Odoo's all-in-one business solution and see how it ca
 
 📺 Linus Tech Tips
 
-👁️ 454K • 👍 9K • 💬 585 • ⏱️ 9:31 • 1d ago
+👁️ 475K • 👍 9K • 💬 597 • ⏱️ 9:31 • 1d ago
 
 ---
 
@@ -212,23 +210,13 @@ AI just brought Robots into the future - they're suddenly good at real work. Eja
 
 ---
 
-**[iShowSpeed vs World&#39;s Most Athletic Robots..](https://www.youtube.com/watch?v=HvfY1vjP0EQ)**
+**[Elon Musk&#39;s New Optimus Robot UPGRADE Is Shocking Everyone!](https://www.youtube.com/watch?v=rWg2vri8eak)**
 
-tts donations here/ https://streamlabs.com/ishowspeed FOLLOW ME http://link.me/ishowspeed MERCH - https://speed.store/ ...
+Elon Musk claims Tesla's new Optimus Gen 3 robot will be the most advanced humanoid on Earth, with nothing else even close.
 
-📺 IShowSpeed
+📺 Tyrone
 
-👁️ 2.3M • 👍 25K • 💬 2K • ⏱️ 8:11 • 4d ago
-
----
-
-**[Are the big labs about to eat robotics? – Sergey Levine](https://www.youtube.com/watch?v=ZEheHVY89Iw)**
-
-Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Berkeley. He did some of the foundational work on ...
-
-📺 Dwarkesh Patel
-
-👁️ 375K • 👍 3K • 💬 478 • ⏱️ 1:10:46 • 2d ago
+👁️ 19K • 👍 215 • 💬 3 • ⏱️ 29:03 • 1d ago
 
 ---
 
@@ -238,47 +226,17 @@ AI Robot. Is AI dangerous? Can we trust AI? AI Agents and AGI. Jubilee Surrounde
 
 📺 Inside Robots
 
-👁️ 275K • 👍 4K • 💬 1K • ⏱️ 16:27 • 6d ago
+👁️ 287K • 👍 4K • 💬 1K • ⏱️ 16:27 • 6d ago
 
 ---
 
-**[How to build a humanoid robot shoulder](https://www.youtube.com/watch?v=VdmKPN8AAm8)**
+**[Are the big labs about to eat robotics? – Sergey Levine](https://www.youtube.com/watch?v=ZEheHVY89Iw)**
 
-How do you build a robotic arm that can reach in almost any direction without ripping apart its own internal wiring? Starting with a ...
+Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Berkeley. He did some of the foundational work on ...
 
-📺 Technology Within
+📺 Dwarkesh Patel
 
-👁️ 58K • 👍 2K • 💬 63 • ⏱️ 2:59 • 4d ago
-
----
-
-**[I Made an Unbeatable Air Hockey Robot](https://www.youtube.com/watch?v=AIaGzigoxgw)**
-
-I spent the last 8 months building an air hockey robot. It got kinda good. 0:00 Intro 0:36 Prototyping 03:18 Building the Robot 5:22 ...
-
-📺 Xander Naumenko
-
-👁️ 174K • 👍 3K • 💬 183 • ⏱️ 17:05 • 2d ago
-
----
-
-**[This is the most advanced robot hand ever invented #Shorts](https://www.youtube.com/watch?v=Pxr9pfTA1EQ)**
-
-This is the most advanced robot hand ever invented. It's the tendon-based NEO hand from 1X. And it sounds wild to say…but this ...
-
-📺 Kallaway
-
-👁️ 548K • 👍 21K • 💬 904 • ⏱️ 1:25 • 1d ago
-
----
-
-**[Boston Dynamics Just Upgraded Atlas Robot With Google&#39;s AI Brain (Now It Thinks)](https://www.youtube.com/watch?v=DwEVDYwIliI)**
-
-Boston Dynamics gave Atlas a new AI brain built on Google's Gemini, and the robot can now read a work order, plan a ...
-
-📺 MACHINEKIND
-
-👁️ 39K • 👍 418 • 💬 70 • ⏱️ 14:59 • 2d ago
+👁️ 387K • 👍 3K • 💬 483 • ⏱️ 1:10:46 • 2d ago
 
 ---
 
@@ -288,7 +246,47 @@ For business inquiries: info.prorobots@gmail.com ✓ Instagram: @pro_robotsChina
 
 📺 PRO ROBOTS
 
-👁️ 75K • 👍 512 • 💬 85 • ⏱️ 18:54 • 5d ago
+👁️ 78K • 👍 531 • 💬 92 • ⏱️ 18:54 • 5d ago
+
+---
+
+**[This is the most advanced robot hand ever invented #Shorts](https://www.youtube.com/watch?v=Pxr9pfTA1EQ)**
+
+This is the most advanced robot hand ever invented. It's the tendon-based NEO hand from 1X. And it sounds wild to say…but this ...
+
+📺 Kallaway
+
+👁️ 573K • 👍 22K • 💬 944 • ⏱️ 1:25 • 2d ago
+
+---
+
+**[Step Right Up... For Our Most Realistic Robot Yet! | Wētā Workshop](https://www.youtube.com/watch?v=8u4KjvSGkoY)**
+
+Our Robotics department has been up to all sort of things this year, including developing our very own WētāBot: a robot we can ...
+
+📺 Wētā Workshop
+
+👁️ 236K • 👍 4K • 💬 397 • ⏱️ 5:06 • 3d ago
+
+---
+
+**[Elon Musk&#39;s New Optimus Robot UPGRADE Is Shocking Everyone!](https://www.youtube.com/watch?v=RBpQ_GfNCBU)**
+
+Tesla's Optimus Gen 3 humanoid robot is getting the biggest upgrade in its short history, and the focus is not on the face or the ...
+
+📺 States 2050
+
+👁️ 134K • 👍 2K • 💬 81 • ⏱️ 25:44 • 5d ago
+
+---
+
+**[iShowSpeed vs World&#39;s Most Athletic Robots..](https://www.youtube.com/watch?v=HvfY1vjP0EQ)**
+
+tts donations here/ https://streamlabs.com/ishowspeed FOLLOW ME http://link.me/ishowspeed MERCH - https://speed.store/ ...
+
+📺 IShowSpeed
+
+👁️ 2.3M • 👍 25K • 💬 2K • ⏱️ 8:11 • 4d ago
 
 ---
 
