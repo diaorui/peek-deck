@@ -3,24 +3,24 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-25T01:33:27.740291+00:00'
+updated: '2026-12-25T08:40:10.910740+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
+- cryptocurrency
 - videos
 - news
 - social
-- cryptocurrency
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 25, 2026 01:33 UTC):** Bitcoin price is $48,987.55. Price change: +4.7% (24h), +4.8% (7d), -18.5% (30d), -41.6% (90d), -43.5% (1y). Market cap is $992.33B (rank #1). All-time high is $126,080.00 (-60.9% from current price). Crypto Fear & Greed Index is 15 (Extreme Fear). Top headline: "Bitcoin rallies after Anthropic research appears to temper quantum jitters" (CNBC).
+**Summary (as of Dec 25, 2026 08:40 UTC):** Bitcoin price is $49,200.00. Price change: +3.2% (24h), +5.8% (7d), -17.8% (30d), -41.0% (90d), -43.0% (1y). Market cap is $1001.84B (rank #1). All-time high is $126,080.00 (-60.5% from current price). Crypto Fear & Greed Index is 15 (Extreme Fear). Top headline: "BTC price analysis: Focus on triangular pattern" (CoinDesk).
 
-**Last Updated:** December 25, 2026 at 01:33 UTC  
+**Last Updated:** December 25, 2026 at 08:40 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,33 +40,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $48,987.55
+### $49,200.00
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** +4.7%  
-**7d:** +4.8%  
-**30d:** -18.5%  
-**90d:** -41.6%  
-**1y:** -43.5%  
+**24h:** +3.2%  
+**7d:** +5.8%  
+**30d:** -17.8%  
+**90d:** -41.0%  
+**1y:** -43.0%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $992.33B
+**Market Cap:** $1001.84B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--60.9%
+-60.5%
 
 **All-Time Low:** $67.81
-+72614.9%
++73314.0%
 
 ---
 
@@ -157,6 +157,18 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
+**[BTC price analysis: Focus on triangular pattern](https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next)**
+
+CoinDesk • 1d ago
+
+---
+
+**[Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease](https://www.bloomberg.com/news/articles/2026-12-24/bitcoin-climbs-above-48-000-as-oil-drops-quantum-concerns-ease)**
+
+Bloomberg.com • 15h ago
+
+---
+
 **[Bitcoin rallies after Anthropic research appears to temper quantum jitters](https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html)**
 
 Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.
@@ -165,27 +177,31 @@ CNBC • 2d ago
 
 ---
 
-**[How Two Bitcoin Address Types Could Revive the Fight Over Satoshi’s Coins](https://finance.yahoo.com/video/two-bitcoin-address-types-could-001500437.html)**
+**[BTC news: What Anthropic's Claude found when it examined bitcoin's quantum backup plan](https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers)**
 
-Cory Klippsten, founder and CEO of Swan, warns that sorting bitcoin into old and new addresses would make it easier to argue, 10 years from now, that Satoshi’s unmoved coins are lost and can be used. From Unchained, the no-hype resource for all things crypto.
+CoinDesk • 2d ago
+
+---
+
+**[Bitcoin Has Never Done This Before. Could This Be the Biggest "Buy" Signal Ever?](https://www.fool.com/investing/2026/12/25/bitcoin-has-never-done-this-before-could-this-be-the-biggest-buy-signal-ever/)**
+
+Could Bitcoin recover in 2027?
+
+The Motley Fool • 40m ago
+
+---
+
+**[Bitcoin Is About to Do Something It Has Never Done. Can 2027 Fix It?](https://finance.yahoo.com/markets/crypto/articles/bitcoin-something-never-done-2027-070727537.html)**
+
+Bitcoin is on track for its first two losing years in a row. Rate hikes and weak demand cloud a 2027 rebound.
 
 Yahoo Finance • 1h ago
 
 ---
 
-**[Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox](https://finance.yahoo.com/markets/crypto/articles/bitcoin-worst-nightmare-satoshi-return-003053865.html)**
+**[China’s bitcoin mining ban could reach factories supplying BTC miners worldwide](https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines)**
 
-Satoshi Nakamoto could trigger a Bitcoin crash without selling a single coin. Protecting a $52 billion fortune from quantum threats could be enough.
-
-Yahoo Finance • 1h ago
-
----
-
-**[Prediction: Bitcoin Will Hit a Price of $100,000 in 2027](https://www.fool.com/investing/2026/12/24/prediction-bitcoin-will-hit-a-price-of-usd100-000-in-2027/)**
-
-Bitcoin could double in value next year, but it will likely need help from Washington lawmakers.
-
-The Motley Fool • 15h ago
+CoinDesk • 1h ago
 
 ---
 
@@ -193,13 +209,7 @@ The Motley Fool • 15h ago
 
 Bitcoin runs on a P2P network instead of being controlled by the government, a bank, etc. It lets you send value directly to someone else without a middleman.
 
-Fortune • 13h ago
-
----
-
-**[Bitcoin Is Making the Wrong Kind of History. Is It Time to Buy?](https://www.barrons.com/articles/bitcoin-ai-crypto-cybersecurity-tech-60fe7d79)**
-
-Barron's • 1d ago
+Fortune • 12h ago
 
 ---
 
@@ -207,31 +217,13 @@ Barron's • 1d ago
 
 Grace Remington and Sean Hagan bring you BMTV's survival guide for the only Bitcoiner at the Christmas dinner table.
 
-Bitcoin Magazine • 6h ago
+Bitcoin Magazine • 13h ago
 
 ---
 
-**[Bitcoin rebounds to near $50K amid broader market rise, easing quantum worries (BTC-USD)](https://seekingalpha.com/news/4686657-bitcoin-rebounds-to-near-50k-amid-broader-market-rise-easing-quantum-worries)**
+**[Bitcoin Is Making the Wrong Kind of History. Is It Time to Buy?](https://www.barrons.com/articles/bitcoin-ai-crypto-cybersecurity-tech-60fe7d79)**
 
-Bitcoin (BTC-USD) rebounded to near the $50K mark amid a broader market rise and easing quantum worries.
-
-Seeking Alpha • 8h ago
-
----
-
-**[Michael Saylor's Strategy Kept Buying Bitcoin This Week. Today the Stock Is Rising 7% and Is Up 23% in a Week](https://247wallst.com/investing/2026/12/24/michael-saylors-strategy-kept-buying-bitcoin-this-week-today-the-stock-is-rising-7-and-is-up-23-in-a-week/)**
-
-Strategy's stock is outrunning Bitcoin itself, and quantum fears and thin holiday trading are only part of the story. The real question is what the company's debt-fueled buying machine means for shareholders when the next earnings report lands.
-
-24/7 Wall St. • 8h ago
-
----
-
-**[Bitcoin Could Hit $50,000 on Christmas and Still Leave 95% of Calls Worthless](https://www.tradingview.com/news/newsbtc:0be151afc094b:0-bitcoin-could-hit-50-000-on-christmas-and-still-leave-95-of-calls-worthless/)**
-
-Key takeawaysBitcoin could settle at $50,000 on Christmas morning and still leave more than 95% of the calls expiring on Deribit worthless.Roughly $9.48 billion in Bitcoin options expire at 08:00 UTC on December 25. Calls, which give buyers the right to buy at a fixed price, account for almost two…
-
-TradingView • 11h ago
+Barron's • 14h ago
 
 ---
 
@@ -243,7 +235,7 @@ TradingView • 11h ago
 
 Contribute to anthropics/crypto-notes development by creating an account on GitHub.
 
-⬆️ 4 • 💬 0 • 10h ago • [GitHub](https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade)
+⬆️ 4 • 💬 0 • 17h ago • [GitHub](https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade)
 
 ---
 
@@ -251,7 +243,7 @@ Contribute to anthropics/crypto-notes development by creating an account on GitH
 
 Contribute to anthropics/crypto-notes development by creating an account on GitHub.
 
-⬆️ 3 • 💬 0 • 23h ago • [GitHub](https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade)
+⬆️ 3 • 💬 0 • 1d ago • [GitHub](https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade)
 
 ---
 
@@ -267,7 +259,7 @@ Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cr
 
 Open-source research lab for XOR secret sharing, verifiable Bitcoin key backups and BIP-39 entropy splitting. Self-contained, offline-first and reproducible. - hatgit/HatXOR
 
-⬆️ 2 • 💬 0 • 3d ago • [GitHub](https://github.com/hatgit/hatxor)
+⬆️ 2 • 💬 0 • 4d ago • [GitHub](https://github.com/hatgit/hatxor)
 
 ---
 
@@ -275,7 +267,7 @@ Open-source research lab for XOR secret sharing, verifiable Bitcoin key backups 
 
 Executable AnTT formal models of Bitcoin BIP-363 SHRINCS multi-key state binding and macOS Apple Silicon build script - quantumkets385/btc-pq-antt
 
-⬆️ 2 • 💬 0 • 5d ago • [GitHub](https://github.com/quantumkets385/btc-pq-antt)
+⬆️ 2 • 💬 0 • 6d ago • [GitHub](https://github.com/quantumkets385/btc-pq-antt)
 
 ---
 
@@ -289,7 +281,7 @@ Executable AnTT formal models of Bitcoin BIP-363 SHRINCS multi-key state binding
 
 Contribute to Croasdell/btc-php-quantum-proof development by creating an account on GitHub.
 
-⬆️ 1 • 💬 0 • 16h ago • [GitHub](https://github.com/Croasdell/btc-php-quantum-proof)
+⬆️ 1 • 💬 0 • 23h ago • [GitHub](https://github.com/Croasdell/btc-php-quantum-proof)
 
 ---
 
@@ -323,7 +315,7 @@ Bitcoin just fell from $126000 to under $41000, about two-thirds of its value go
 
 📺 Simply Bitcoin
 
-👁️ 16K • 👍 601 • 💬 57 • ⏱️ 12:23 • 7h ago
+👁️ 23K • 👍 739 • 💬 62 • ⏱️ 12:23 • 14h ago
 
 ---
 
@@ -333,7 +325,7 @@ Into The Cryptoverse Premium SALE (Use Code HOLIDAY at checkout) — Quantitativ
 
 📺 Benjamin Cowen
 
-👁️ 72K • 👍 3K • 💬 154 • ⏱️ 16:46 • 5h ago
+👁️ 118K • 👍 4K • 💬 169 • ⏱️ 16:46 • 12h ago
 
 ---
 
@@ -343,27 +335,7 @@ KALSHI: Claim Your Exclusive $50 BONUS Today! https://kalshi.com/p/bitcoinnewsal
 
 📺 Bitcoin News Alerts
 
-👁️ 1K • 👍 82 • 💬 53 • ⏱️ 12:40 • 4h ago
-
----
-
-**[Something Weird Is Happening to Bitcoin Right Now](https://www.youtube.com/watch?v=5XzLuaUjjCs)**
-
-Ellis Osborn says the AI IPOs pulled capital out of Bitcoin. Next, he expects the people who got rich on them to start buying it.
-
-📺 True North
-
-👁️ 6K • 👍 159 • 💬 57 • ⏱️ 52:04 • 11h ago
-
----
-
-**[Bitcoin Breakout Brewing? Charts Say &quot;$60K&quot;...Why I Sold Solana](https://www.youtube.com/watch?v=fQVhMqh_zwA)**
-
-Bitcoin is pressing a short-term wedge breakout, and Gareth Soloway opens his live, long-term Coinbase portfolio to show exactly ...
-
-📺 Gareth Soloway
-
-👁️ 105K • 👍 3K • 💬 140 • ⏱️ 14:43 • 1d ago
+👁️ 4K • 👍 139 • 💬 60 • ⏱️ 12:40 • 11h ago
 
 ---
 
@@ -373,7 +345,7 @@ Unlock $14550 as a new user on Bitbase (sign-up & trading bonuses): ...
 
 📺 Altcoin Daily
 
-👁️ 55K • 👍 1K • 💬 79 • ⏱️ 9:28 • 1d ago
+👁️ 57K • 👍 1K • 💬 71 • ⏱️ 9:28 • 1d ago
 
 ---
 
@@ -383,17 +355,37 @@ Anthropic published 222 cryptography research notes written by Claude on Decembe
 
 📺 Yahoo Finance
 
-👁️ 51K • 👍 913 • 💬 124 • ⏱️ 14:51 • 1d ago
+👁️ 53K • 👍 933 • 💬 129 • ⏱️ 14:51 • 1d ago
 
 ---
 
-**[BITCOIN: GET READY NOW!!!!!!!](https://www.youtube.com/watch?v=rgU79s8rvyg)**
+**[You Can&#39;t Retire Early With Bitcoin if You Don&#39;t Understand This!](https://www.youtube.com/watch?v=CzJMbc6J_x0)**
 
-Bitcoin what now.
+Mark Moss joins us to reveal how Bitcoiners can build wealth beyond simply stacking sats. Inspired by Michael Saylor's strategy, ...
 
-📺 MMCrypto
+📺 Simply Bitcoin
 
-👁️ 40K • 👍 2K • 💬 232 • ⏱️ 4:39 • 9h ago
+👁️ 13K • 👍 312 • 💬 61 • ⏱️ 15:50 • 21h ago
+
+---
+
+**[Bitcoin Breakout Brewing? Charts Say &quot;$60K&quot;...Why I Sold Solana](https://www.youtube.com/watch?v=fQVhMqh_zwA)**
+
+Bitcoin is pressing a short-term wedge breakout, and Gareth Soloway opens his live, long-term Coinbase portfolio to show exactly ...
+
+📺 Gareth Soloway
+
+👁️ 107K • 👍 3K • 💬 136 • ⏱️ 14:43 • 1d ago
+
+---
+
+**[Michael Saylor: &quot;The Real Reason Strategy Refuses to Sell Bitcoin&quot;](https://www.youtube.com/watch?v=vj3ec6uN0Jk)**
+
+My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
+
+📺 Crypto Nutshell
+
+👁️ 3K • 👍 59 • 💬 5 • ⏱️ 23:36 • 3h ago
 
 ---
 
@@ -403,17 +395,17 @@ Join the Crypto Kids Club: https://t.me/CryptoKidsClubBot WEEX: https://cryptoki
 
 📺 Crypto Kid
 
-👁️ 3K • 👍 153 • 💬 30 • ⏱️ 16:07 • 4h ago
+👁️ 7K • 👍 227 • 💬 30 • ⏱️ 16:07 • 11h ago
 
 ---
 
-**[Bitcoin Could EXPLODE To $68K In January! ₿🚀](https://www.youtube.com/watch?v=tLb4azmdc1A)**
+**[Bitcoin Surges 10% Amid Extreme Fear…Is the Bottom Finally IN?!](https://www.youtube.com/watch?v=VO8FO9rmMr0)**
 
-Bitcoin Could EXPLODE To $68K In January! ₿   ❤️ Josh New Discord [JOIN NOW] ▻ https://stockswithjosh.com Trading View ...
+AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/ Clashpad.Fun - *Launch a Token. Reward the ...
 
-📺 Stocks with Josh
+📺 CryptosRUs
 
-👁️ 2K • 👍 96 • 💬 4 • ⏱️ 0:53 • 4h ago
+👁️ 23K • 👍 700 • 💬 72 • ⏱️ 42:04 • 1d ago
 
 ---
 

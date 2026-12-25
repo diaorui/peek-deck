@@ -5,6 +5,26 @@
   "search_query": "bitcoin",
   "articles": [
     {
+      "headline": "BTC price analysis: Focus on triangular pattern",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR29qc3JjRlNnNHpBeHdLcHFOcTZVMjB6Rk9kVUlUOExKWHhUOHBuY0hHT2tXamJ4Q2dPd3RyVDY5aE5idUJmWjQtc1NMaUhOYkdnOE03RV91U3N4TUd1VXJLYVVkTEtrMG5oTE9vS2c2X044R3ZxTkhaYUZueS02bG1BMmVIU254UDRLUzV1cjhPbGZXQ2w4WGVJWDJCbW8zd2VMWG92b3dQSWtkcGd3MkQ2TTZMVENwMF9BYU00NENHU0RnUFgyS0lrTlk4UHM?oc=5",
+      "pub_date": 1798098072.0,
+      "article_url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZW1IZzRhUjBQYThMOEtyOGhKTEd2Zkk2QWw2R3ViNG9xZE9ISHJXNU9ZeXlEckFwMzc4aHNjNE1lSGtZaVhIY0hWWFN1MW8yTlJaNkRMYlBJOGFIOVlnY29qaEk1NlRLaGNXdjliQWw0SGZGMXFQR0owRDhZZURtV1JJNDNjRlAzZFlfb2ZpSlN5aFhLX1ZjQ2ZkOWRKcU1XYjBkNGVrTi1MX1QyWTJObVdYMA?oc=5",
+      "pub_date": 1798132203.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-24/bitcoin-climbs-above-48-000-as-oil-drops-quantum-concerns-ease",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
       "source": "CNBC",
       "source_url": "https://www.cnbc.com",
@@ -15,54 +35,54 @@
       "description": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking."
     },
     {
-      "headline": "How Two Bitcoin Address Types Could Revive the Fight Over Satoshi\u2019s Coins",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS2g0YjFVcnJqME5lNHFjNS1ZVlhQTHFvNElfSzNKODdkY05veDVrQ3k3bDNJTklsRWlfREx4dEx6MmVpQ3FHVGFQd0VMalg5UzY4bWJTR3JZUHk4TlVjazg5MzVCVTlhWkJOWUt2N1ZwM1UxUnMwaUFTQng1Mlh2QVlOV3o?oc=5",
-      "pub_date": 1798157700.0,
-      "article_url": "https://finance.yahoo.com/video/two-bitcoin-address-types-could-001500437.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/1b1d67f1d1e150430555dd60b1262b2529dbebca4d1830413d722aa65a39e61a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Funchained_510%2F11d159abcb6fcffa3dbab34470c7c524.png",
-      "description": "Cory Klippsten, founder and CEO of Swan, warns that sorting bitcoin into old and new addresses would make it easier to argue, 10 years from now, that Satoshi\u2019s unmoved coins are lost and can be used. From Unchained, the no-hype resource for all things crypto."
+      "headline": "BTC news: What Anthropic's Claude found when it examined bitcoin's quantum backup plan",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPelZ0VmdDR2EzNUFDTGw4N1RuUzVqb2U1a2QzWDdLZnRCTzVkVzlpZXFRU3YzOWtwSmxMVE1aeEtPN3Y3cGYteU5qMDJDdWM4YlROV1VQdUp2emgyUi1YLVdSRjZtTFo5bjBsRmpLTUtOdW81d3czczN2V0VnWTBibmpObjJsV2R1NTh5NDhqZVFRN2pnbGtDR3B4dDBaTTlMVGt0a091cmNlOF9zbU1hT19veDRyaDMyVUh0emdYOGw?oc=5",
+      "pub_date": 1798010779.0,
+      "article_url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "Bitcoin\u2019s Worst Nightmare: Satoshi\u2019s Return and a $52 Billion Paradox",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVC1vMzkxTVpSeldGQzRuZF9yeXFKeWhoek5rVnJ1REVmOHNaVnJEYzhXWl9fRG1aQU00Z1QwcUl3QjFabjE1X1lZR2NhQTZIWS1yWGtjcnVqcmgxS1pGSUJSaDN0ZkcwM0xmRzVJdVcxVDEwVHUwdkJ6WEZhOW85QWUtMzhQTXdYRDhpcWt4UkRtZ0MteFhBZWx4Smg4WkZJdDM0ZmdR?oc=5",
-      "pub_date": 1798158600.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-worst-nightmare-satoshi-return-003053865.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/067e4fadc9cfc04d60002189c503d97cbf80548ac0b9c6b9e8162707564dfbbd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2Fe4c5404d8b76da99a0c612cebca935bf.jpg",
-      "description": "Satoshi Nakamoto could trigger a Bitcoin crash without selling a single coin. Protecting a $52 billion fortune from quantum threats could be enough."
-    },
-    {
-      "headline": "Prediction: Bitcoin Will Hit a Price of $100,000 in 2027",
+      "headline": "Bitcoin Has Never Done This Before. Could This Be the Biggest \"Buy\" Signal Ever?",
       "source": "The Motley Fool",
       "source_url": "https://www.fool.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNERIc3VKeDVTRXU2TmdiM2RKeFhkbWVfN1pSLU5OdEo3UE5LZUZKdFZHM2VIWklCSXc3cXdTUnFWMGx4VTVVSGd1QUd1N2wyOEtoTEJCd21sVzlldjVKVXpwVk54MklMWmJuTWJiVkMyX3FwdjMydGdDYkZhRnFRZnV3OHA2Q1FVOTZZX1dkTW5RUmJtSDJHVTNWQTZuR2xKakE?oc=5",
-      "pub_date": 1798106761.0,
-      "article_url": "https://www.fool.com/investing/2026/12/24/prediction-bitcoin-will-hit-a-price-of-usd100-000-in-2027/",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F38a8a2f7eba00e58a27299ca54e6d894f0efb4ed-1280x720.jpg&w=1200&op=resize",
-      "description": "Bitcoin could double in value next year, but it will likely need help from Washington lawmakers."
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeFB0ZGVMZUJQUnpiYmNRaVZqT05nZTEtcTBPT0dfMHpxSXBBd3ZtbDhUZ1N2Yk9fTzhQODZUR0VYUmV2SmtiMEg2V2J0Tm44aGJpWURyQVktNlNLRVcyYlM2UTk3aHpzd0ktSlc1MlBXWG5vVEtfRW81THBLdk5IWEJueU01VUVjSy1FZUVDXzl1clI2NWZMUUVLZ25nTUY2QVQ4R0ttdXdlYTZGd3hvdnZCNkZuRHc1SFBJ?oc=5",
+      "pub_date": 1798185602.0,
+      "article_url": "https://www.fool.com/investing/2026/12/25/bitcoin-has-never-done-this-before-could-this-be-the-biggest-buy-signal-ever/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F011146d714d26c09329b3be7d157674101421501-2128x1409.jpg&w=1200&op=resize",
+      "description": "Could Bitcoin recover in 2027?"
+    },
+    {
+      "headline": "Bitcoin Is About to Do Something It Has Never Done. Can 2027 Fix It?",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT1hPaEdEY2d0ckw4amgxOGpOU2pHa2ZqWW1hV3VYZjNPeVlRTVE1dFlBM19qTWJpbGNIcExrQjFnWGFyZVdINzZxV3RrM1FtNS1ZZF9qWnZZMElFUnM3QTQ1Rk9EOGFtQUoyYk1BMjBRTkl3TE9BbWZBU09WejB6TzBESlE0YmJlaTZ5TmZNV25yN05WRHNzaUw1X0VuNnc?oc=5",
+      "pub_date": 1798182420.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-something-never-done-2027-070727537.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/38c120e24d43064b950f9be2deb899cef842fe742fd6a59b824e15cf91afa725/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2F963e366eefda26649e76c1c042d9471f.jpg",
+      "description": "Bitcoin is on track for its first two losing years in a row. Rate hikes and weak demand cloud a 2027 rebound."
+    },
+    {
+      "headline": "China\u2019s bitcoin mining ban could reach factories supplying BTC miners worldwide",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTV9vY3FuRXJzTjlMSXFvYVpSQWp3SXg3QkJ5cTZLTXlZd0hWTEpab0ljSHlqeUNHMWpHSGxxeDBYczNOVWJUeURSRGNxNFNoWDJrbGpOVVJqMXRUc1RMZzJBSlJiOW1MUnZ5ckhVcUYyQjkzdjdiNXBFUGZhenMzNHdITzQwZkVqTG1ncDV4VDVpRDhqNFhpdkJfUi1tVUtDeUg1WDdMeV9PZ2h0SUtfR1FncnhCcHRO?oc=5",
+      "pub_date": 1798181119.0,
+      "article_url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
+      "image": null,
+      "description": null
     },
     {
       "headline": "Current price of Bitcoin for December 24, 2026",
       "source": "Fortune",
       "source_url": "https://fortune.com",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91bXVod0traUJmN2xad2U0V3hyc3lvdkxYa0t2c2QyVFpxT2RpbFh6U1dmeXdzakVkdDR2T21vdmNyOG1DTXVNLWh2UERMZ0dIYm5KckdxUTNoRVVBY2hEa01tUDB5VDg?oc=5",
-      "pub_date": 1798113749.0,
+      "pub_date": 1798143965.0,
       "article_url": "https://fortune.com/article/price-of-bitcoin-12-24-2026/",
       "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Bitcoin-Dec-24.jpg?resize=1200,600",
       "description": "Bitcoin runs on a P2P network instead of being controlled by the government, a bank, etc. It lets you send value directly to someone else without a middleman."
-    },
-    {
-      "headline": "Bitcoin Is Making the Wrong Kind of History. Is It Time to Buy?",
-      "source": "Barron's",
-      "source_url": "https://www.barrons.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPekhWcFhCRkJQbEhvMEQzT3VrazBqYXZ4dWVwT2RkOXdtMF9HRHdoclN6M2hxQlRMdnFhTngwcDdEeGN4U3RtaTBBdXV6cUxhTnZHMFBSYUtyVWg1QjR2eERWLXdpaVhvRC15WEoyakhBOVhhTktXSGNoR0xTMEttWF93YUs?oc=5",
-      "pub_date": 1798052561.0,
-      "article_url": "https://www.barrons.com/articles/bitcoin-ai-crypto-cybersecurity-tech-60fe7d79",
-      "image": null,
-      "description": null
     },
     {
       "headline": "How To Talk Bitcoin To Your Relatives Over The Holidays",
@@ -75,36 +95,16 @@
       "description": "Grace Remington and Sean Hagan bring you BMTV's survival guide for the only Bitcoiner at the Christmas dinner table."
     },
     {
-      "headline": "Bitcoin rebounds to near $50K amid broader market rise, easing quantum worries (BTC-USD)",
-      "source": "Seeking Alpha",
-      "source_url": "https://seekingalpha.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVmpyaVMtNTU1ZmNEdnhQNVJ4ajJhbWxGUVhiVW00WlVuSFBXejVLQ1l2V2ZZbVI3NWlCNWpFTGFnV29rZWtwaU5hMXhJUm5YTnJScS0zRjUtYU50VkhwNnNucnZDTGJGd0haSnp6Vjc3MlVUOFZLVmtkMjlKV1lDaHpCdkUza0R3U3BqR1RsVWN0WTBrdmZWVGxrWHJUZjNnMmRtR3NqaEh3OEVGU1VNc0FJZGE?oc=5",
-      "pub_date": 1798131653.0,
-      "article_url": "https://seekingalpha.com/news/4686657-bitcoin-rebounds-to-near-50k-amid-broader-market-rise-easing-quantum-worries",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1310263594/image_1310263594.jpg?io=getty-c-og",
-      "description": "Bitcoin (BTC-USD) rebounded to near the $50K mark amid a broader market rise and easing quantum worries."
-    },
-    {
-      "headline": "Michael Saylor's Strategy Kept Buying Bitcoin This Week. Today the Stock Is Rising 7% and Is Up 23% in a Week",
-      "source": "24/7 Wall St.",
-      "source_url": "https://247wallst.com",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSWF5U2FBS2hMLTB4TEJjQzFjWmRsbmhCakstQnF4OWRQWUpkSWlEMWpuR24xVnQxcnJrVDJKYUNKeTl5U1REcUs0WW9pYTlQTHJPMFRkZ1VlLVY4WWlOUUZvMzJIX2h1c0xYbF9IcWVORlpUZ0hrUWZLanl4NVdSNS12cDV0QURsVmRXQ0Z5OWd1aXBhbWlqYjMyMnltYWNjc21IMU1ERnNhblBjem9LbE1MVWZwMHZXYml3ZDVJLW9ka3RmQnN3bXBaWDhCWlE1RGw1NllreFN6YnVfQmc3QlZVaw?oc=5",
-      "pub_date": 1798131000.0,
-      "article_url": "https://247wallst.com/investing/2026/12/24/michael-saylors-strategy-kept-buying-bitcoin-this-week-today-the-stock-is-rising-7-and-is-up-23-in-a-week/",
-      "image": "https://247wallst.com/wp-content/uploads/2025/01/GettyImages-1321733357-scaled.jpg",
-      "description": "Strategy's stock is outrunning Bitcoin itself, and quantum fears and thin holiday trading are only part of the story. The real question is what the company's debt-fueled buying machine means for shareholders when the next earnings report lands."
-    },
-    {
-      "headline": "Bitcoin Could Hit $50,000 on Christmas and Still Leave 95% of Calls Worthless",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcmhLenFrSzUwVm8zU1dremZCYlQ2T01oclprbElrYU5pNUd4eVAtc1BLQWJPNU5ya0x6bTRXVFJLTXdiTXk4ZFhZaHhPbHNfN0xSTGxKczRQc29BLXFDMEFSYXkxS0ZfVy00QkYzUzdSZTVycTVRdW01S3Noc3ktd3ZxSFI1R3I3VnQ5d1JCZG4teE1ONmRzM3RpTnlPNTNxN05VTUg2cmw2aEpSWWhWb0psR1BoaExfZkxwVm9IemhpYl9IYktLOXhnUFZ0QQ?oc=5",
-      "pub_date": 1798120231.0,
-      "article_url": "https://www.tradingview.com/news/newsbtc:0be151afc094b:0-bitcoin-could-hit-50-000-on-christmas-and-still-leave-95-of-calls-worthless/",
-      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "description": "Key takeawaysBitcoin could settle at $50,000 on Christmas morning and still leave more than 95% of the calls expiring on Deribit worthless.Roughly $9.48 billion in Bitcoin options expire at 08:00 UTC on December 25. Calls, which give buyers the right to buy at a fixed price, account for almost two\u2026"
+      "headline": "Bitcoin Is Making the Wrong Kind of History. Is It Time to Buy?",
+      "source": "Barron's",
+      "source_url": "https://www.barrons.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPekhWcFhCRkJQbEhvMEQzT3VrazBqYXZ4dWVwT2RkOXdtMF9HRHdoclN6M2hxQlRMdnFhTngwcDdEeGN4U3RtaTBBdXV6cUxhTnZHMFBSYUtyVWg1QjR2eERWLXdpaVhvRC15WEoyakhBOVhhTktXSGNoR0xTMEttWF93YUs?oc=5",
+      "pub_date": 1798136400.0,
+      "article_url": "https://www.barrons.com/articles/bitcoin-ai-crypto-cybersecurity-tech-60fe7d79",
+      "image": null,
+      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-25T01:33:24.056238+00:00"
+  "fetched_at": "2026-12-25T08:40:00.562572+00:00"
 }
