@@ -15,6 +15,26 @@
       "description": "As artificial intelligence forces its way into every area of human life, many teachers and students of the humanities in America shudder to imagine a future when universities give up on things like art, literature or politics."
     },
     {
+      "headline": "A Sonnet for Another Machine",
+      "source": "OpenAI",
+      "source_url": "https://openai.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5",
+      "pub_date": 1798042662.0,
+      "article_url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
+      "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+    },
+    {
+      "headline": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXdueHdFZjEtZC1OS2psYmVrNktTOGZpbWtnNV9HSkoyR004VXJfTFpyVGw0Tk55a1JEcGNhNXhpWnZ4Nzlfakt5UEtnQzR3dlJINjAtRjR5eE5CT18wRnQzQ2V6MklKd0txM1pLd2RQVG5CZVQxSkVpTGRYRkJOc2pR?oc=5",
+      "pub_date": 1798138486.0,
+      "article_url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "Your AI Agent Isn\u2019t Working for You",
       "source": "The Atlantic",
       "source_url": "https://www.theatlantic.com",
@@ -25,54 +45,14 @@
       "description": null
     },
     {
-      "headline": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXNiYXJfNU13bms4cFZxMzd4RGFDd0tMNmdJZm16dlBwVUl0OTVyaGNMbUY1Y0tiZGdlNGhFLUpwcU10UjRjazdWOVJ1X1ZnVzRJS1ZyWnF4OFZEbnYtZWdzdlIxeEtFUHlTVWpjcTdvamdfTzNQMTZxQS1rRklQTzU1VnF5RDRHX0xTSHpzaUVFM1JxdWt1WmpBRWR5Qk9GTEhzdTUxRXBXd3M?oc=5",
-      "pub_date": 1798309512.0,
-      "article_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
-      "description": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
-    },
-    {
-      "headline": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGJCNFBQbEc2YXJLREJTMVpRLUxLQXJBOU5EWjlPN2RaVG9vYUxwbmp5ZTh4bk9jX3NHbDNvdk1LcnRod0VaTF9qMmVjRjM0VXhmSGNLeHBXcXY3S3hXRHNsOTd0dmh3N3F3cS1rbjRLWExvR2xmNWE1anRFc0pERWtrczZfdFlN?oc=5",
-      "pub_date": 1798229930.0,
-      "article_url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Can the US block China\u2019s access to AI chips?",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObzVjU1hWcVZhMkNSemdDaU1Ta1JJQndCVXhGcEczclExdXIwYjEybWJxRkczcXdFemprWjVpdWxSZ0tuaDZmQmYzeHdMS2FIN3I5M2lNTl8yOFJZNEFjZHYwVE1pWTRyNVFlN182cVcxUDgxekVaSUVVWnhaV3JIYWpDa2NlQ2VfYXZGaUZFMHBqUHlKenNkN1M2RkRTNlHSAaQBQVVfeXFMUGlxLWRzSTNoUHFHS296SzN5MUl0WE53WGxhQV85bmU2dVdrOXMyblp5RjBEU0VIS29rN0l5MUZDeDh6cEJDeHlBaGp2c3BodUNyMlN1cFVqTGRrMmxOVTJUR29EVy1IQmk3X1QyYnk2dDlZSUFGc0RjMDBvRzNiZDhPbFg3UDNwMEJxNmoxSU1yLVlmdlFUdDdjSnVFXzlDaWpMUGg?oc=5",
-      "pub_date": 1798311979.0,
-      "article_url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798310873.jpg?resize=1619%2C1080&quality=80",
-      "description": "Trump says he will sign a bill tightening export controls."
-    },
-    {
-      "headline": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeUh4QXlUWWpwNkFrLXdpUWI5aE50TzFqRDMzbkFmNDNuT0ZYR280Y2NqNWJWalJSOUd2ZldJT1RxakVRNlNyYk9FZjJVUkE4R0ZDMERKLUhVOG5HMGtzcUNWT3RicFJ6cllwTVlHc3BzemJUT1FKdFNSaWhiNEtpUDgxclpmY2dhdFF2WVZfMTliZw?oc=5",
-      "pub_date": 1798148460.0,
-      "article_url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-      "image": "https://i.guim.co.uk/img/media/d3a7866cee00d701a5d12b00ded213298af4ce35/1492_1554_4937_3950/master/4937.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4eddfc6258704c834b7d3d330c8bff42",
-      "description": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks"
-    },
-    {
-      "headline": "North Texas veterans with vision loss turn to free AI glasses",
-      "source": "Dallas News",
-      "source_url": "https://www.dallasnews.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMFFQUF85VlNWVXNpV0F5UGZmVHZQZ051Q1QzeGludVJSMHRmTWcwR0YyWlNjYVRWRGFreWNWck9IV0xVVjhLRl9DdDdHMGhtWV9hY3FLNXZ2MFpuY25HRVg4NnNqMnptcmd2MW1aUjlaV0JOaXdweU9zZDl1anNYWmE4cWJWazB2NWtvaWR3eXc3dVA2a1BCaVdpd0ZDOVVu?oc=5",
-      "pub_date": 1798311943.0,
-      "article_url": "https://www.dallasnews.com/news/article/free-meta-ai-glasses-help-north-texas-veterans-22584241.php",
-      "image": null,
-      "description": null
+      "headline": "AI Can't Decode Russian Number Station's Broadcasts",
+      "source": "Newser",
+      "source_url": "https://www.newser.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMUNHVENTVEdHeUM1R3YzQjdIWVFHeDUwUlVFa2I5cG12MERSVXRwZlBRVjhzQWVjdkRQeWVxZm1ENjZsVmpGVUlhMWhJekQxNll1UUQycEVOQTlLbGkzT2J2X1FzQVdra3ZWeU16U1ljY3NMcmgyLUVBcmRZMm5jcW9CSVdab2dZOGdVOEd0bmcyN0tl?oc=5",
+      "pub_date": 1798324680.0,
+      "article_url": "https://www.newser.com/story/402232/ai-cant-decode-russian-number-stations-broadcasts.html",
+      "image": "https://cdn.newser.com/image/1732455-12-20261226170803.jpeg",
+      "description": "AI analysis did turn up a few clues about Russia's 'Buzzer' station"
     },
     {
       "headline": "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
@@ -85,6 +65,16 @@
       "description": "Syz Group\u2019s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand"
     },
     {
+      "headline": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLVgyRW5PbHNMeVlGWjZOVFB6NzBib1dVNC1fQVhreWZoeklGalBCX1lSem1QQS1JVTlEdEVsQkNOZ004d1NLelFGdGhnNUNyV3NVTUdjaDNmSmRlQnVGYW11c0o1Ul9LUklPXzVsRE9HZ0RkUkg3ZlJTZHl0RHBGRnRrNkZJMjB0QUhMcTYzWElnVElxQVVZbEIyRFNVaUgzSFRScWw4eDIwSDRoVW9QWjNmX3VRMkU?oc=5",
+      "pub_date": 1798106618.0,
+      "article_url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "She sold her likeness to an AI firm \u2014 then watched her bot go viral",
       "source": "The Washington Post",
       "source_url": "https://www.washingtonpost.com",
@@ -95,16 +85,26 @@
       "description": "California dancer and actress Courtney Goffney on what it\u2019s like to be the face of \u201cEmma,\u201d a viral AI avatar by Nuance Labs."
     },
     {
-      "headline": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLVgyRW5PbHNMeVlGWjZOVFB6NzBib1dVNC1fQVhreWZoeklGalBCX1lSem1QQS1JVTlEdEVsQkNOZ004d1NLelFGdGhnNUNyV3NVTUdjaDNmSmRlQnVGYW11c0o1Ul9LUklPXzVsRE9HZ0RkUkg3ZlJTZHl0RHBGRnRrNkZJMjB0QUhMcTYzWElnVElxQVVZbEIyRFNVaUgzSFRScWw4eDIwSDRoVW9QWjNmX3VRMkU?oc=5",
-      "pub_date": 1798106618.0,
-      "article_url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
-      "image": null,
-      "description": null
+      "headline": "Faith leaders warn AI personhood would harm society",
+      "source": "NPR",
+      "source_url": "https://www.npr.org",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0VOMUtBNTVWVG5VVEhjSGNJc1NVWDBidkp0cjZFU1p5Q0ExUEpNQjl0TEtJeDh5YUFnQjZiX1RkTXlwMDFzY1A2R05CdHdYRzVUZzlGZE4zcjN3b2hreGpsZXBkeU5VRF8zelgtVy1mSlE1V3RFNXlzVmpuSXVkM2RQdXpGNGgwYlg4WE9YSGlRdlpQU3NaSnJKRnZDUk5kOW01Mw?oc=5",
+      "pub_date": 1798237400.0,
+      "article_url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1372x772+0+72/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2F8b%2F7ab6a7224ada98ab634663532d01%2Fap25254644570367.jpg",
+      "description": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter."
+    },
+    {
+      "headline": "If AI is so good, why is no one using it? | Eduardo Porter",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTFjMzhDeDNoTnhPVmU3SlBiZWpEejc1MGFrQTI4dkszN0FoeHJHbEhLYUJBWFpaN1pmTEdreWNfVENKLWdhZE9Ta1NodkpZZlp0dnhycWRuN2dsREZlSm9ucWFNOGVuSUEzRGd3eXI4Tkp4ek15WTh0bl9SRlZ4THkwejJjX1BIRWc?oc=5",
+      "pub_date": 1798300680.0,
+      "article_url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "image": "https://i.guim.co.uk/img/media/d28c74501d24d7ffd145b235c9b782435d12c168/7_56_3951_3162/master/3951.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=805e18bb2f800af54e088e49cf6de701",
+      "description": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-26T19:33:56.379268+00:00"
+  "fetched_at": "2026-12-26T23:25:15.918207+00:00"
 }

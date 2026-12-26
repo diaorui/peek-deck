@@ -3,24 +3,24 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-26T19:34:05.039923+00:00'
+updated: '2026-12-26T23:25:22.973959+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
 data_types:
-- repositories
-- videos
 - news
+- repositories
 - social
+- videos
 ---
 
 # Artificial Intelligence Dashboard
 
 AI news, discussions, and developments
 
-**Summary (as of Dec 26, 2026 19:33 UTC):** Top headline: "If you fear AI will kill arts degrees, you’ll hate what’s happening in China" (CNN).
+**Summary (as of Dec 26, 2026 23:25 UTC):** Top headline: "If you fear AI will kill arts degrees, you’ll hate what’s happening in China" (CNN).
 
-**Last Updated:** December 26, 2026 at 19:34 UTC  
+**Last Updated:** December 26, 2026 at 23:25 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -127,49 +127,35 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 As artificial intelligence forces its way into every area of human life, many teachers and students of the humanities in America shudder to imagine a future when universities give up on things like art, literature or politics.
 
-CNN • 14h ago
+CNN • 18h ago
+
+---
+
+**[A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)**
+
+OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.
+
+OpenAI • 3d ago
+
+---
+
+**[OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding](https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html)**
+
+The New York Times • 2d ago
 
 ---
 
 **[Your AI Agent Isn’t Working for You](https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/)**
 
-The Atlantic • 7h ago
+The Atlantic • 11h ago
 
 ---
 
-**[Study finds AI chatbots abandon safe medical advice when users push back](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)**
+**[AI Can't Decode Russian Number Station's Broadcasts](https://www.newser.com/story/402232/ai-cant-decode-russian-number-stations-broadcasts.html)**
 
-While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.
+AI analysis did turn up a few clues about Russia's 'Buzzer' station
 
-TechCrunch • 1h ago
-
----
-
-**[U.S. Chip Crackdown Could Buy Time in the A.I. Race With China](https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html)**
-
-The New York Times • 23h ago
-
----
-
-**[Can the US block China’s access to AI chips?](https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips)**
-
-Trump says he will sign a bill tightening export controls.
-
-Al Jazeera • 27m ago
-
----
-
-**[Trump says he will approve crackdown on Chinese access to advanced AI chips](https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military)**
-
-President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks
-
-The Guardian • 1d ago
-
----
-
-**[North Texas veterans with vision loss turn to free AI glasses](https://www.dallasnews.com/news/article/free-meta-ai-glasses-help-north-texas-veterans-22584241.php)**
-
-Dallas News • 28m ago
+Newser • 47m ago
 
 ---
 
@@ -177,7 +163,13 @@ Dallas News • 28m ago
 
 Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand
 
-CNBC • 13h ago
+CNBC • 17h ago
+
+---
+
+**[A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test](https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html)**
+
+The New York Times • 2d ago
 
 ---
 
@@ -185,13 +177,23 @@ CNBC • 13h ago
 
 California dancer and actress Courtney Goffney on what it’s like to be the face of “Emma,” a viral AI avatar by Nuance Labs.
 
-The Washington Post • 8h ago
+The Washington Post • 12h ago
 
 ---
 
-**[A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test](https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html)**
+**[Faith leaders warn AI personhood would harm society](https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence)**
 
-The New York Times • 2d ago
+Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. "Human identity and human destiny are at stake," they write in an open letter.
+
+NPR • 1d ago
+
+---
+
+**[If AI is so good, why is no one using it? | Eduardo Porter](https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy)**
+
+Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people
+
+The Guardian • 7h ago
 
 ---
 
@@ -203,15 +205,7 @@ The New York Times • 2d ago
 
 In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist.
 
-⬆️ 1281 • 💬 754 • 2d ago • [Vector Wire](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
-
----
-
-**[A full 0-click AirDrop chain from a TLS bug](https://news.ycombinator.com/item?id=51043148)**
-
-A full 0-click AirDrop chain from a TLS bug, plus a second attack using stolen device credentials.
-
-⬆️ 452 • 💬 134 • 1d ago • [Calif](https://calif.io/research/airdrop)
+⬆️ 1281 • 💬 755 • 2d ago • [Vector Wire](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
 
 ---
 
@@ -219,29 +213,35 @@ A full 0-click AirDrop chain from a TLS bug, plus a second attack using stolen d
 
 Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.
 
-⬆️ 394 • 💬 152 • 3h ago • [Epoch AI](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
+⬆️ 678 • 💬 281 • 7h ago • [Epoch AI](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
 
 ---
 
-**[Firecracker vs. GVisor for AI Agent Sandboxes](https://news.ycombinator.com/item?id=51028083)**
+**[A full 0-click AirDrop chain from a TLS bug](https://news.ycombinator.com/item?id=51043148)**
 
-Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.
+A full 0-click AirDrop chain from a TLS bug, plus a second attack using stolen device credentials.
 
-⬆️ 219 • 💬 109 • 2d ago • [E2B](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes)
+⬆️ 453 • 💬 134 • 2d ago • [Calif](https://calif.io/research/airdrop)
+
+---
+
+**[Ask HN: How are you hoping to build a business in the AI era?](https://news.ycombinator.com/item?id=51063812)**
+
+⬆️ 157 • 💬 187 • 6h ago
 
 ---
 
 **[Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?](https://news.ycombinator.com/item?id=51039208)**
 
-⬆️ 136 • 💬 130 • 2d ago
+⬆️ 137 • 💬 130 • 2d ago
 
 ---
 
-**[Anthropic's "shadow company" of AI agents](https://news.ycombinator.com/item?id=51028795)**
+**[How Google builds a data center supply chain AI platform with ADK and MCP](https://news.ycombinator.com/item?id=51051727)**
 
-No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and enforce self-made rules on humans. Even Anthropic struggles to keep tabs on its own "shadow company."
+How Google built a governed data center supply chain AI platform using ADK, Gemini, Spanner, BigQuery, and Remote MCP for operators and IDE builders.
 
-⬆️ 102 • 💬 93 • 2d ago • [The Decoder](https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/)
+⬆️ 80 • 💬 9 • 1d ago • [developers.googleblog.com](https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/)
 
 ---
 
@@ -253,27 +253,27 @@ Social media companies are not just incentivizing AI slop, it is now actively he
 
 ---
 
-**[How Google builds a data center supply chain AI platform with ADK and MCP](https://news.ycombinator.com/item?id=51051727)**
-
-How Google built a governed data center supply chain AI platform using ADK, Gemini, Spanner, BigQuery, and Remote MCP for operators and IDE builders.
-
-⬆️ 78 • 💬 8 • 1d ago • [developers.googleblog.com](https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/)
-
----
-
 **[The Grug Brained AI-Developer: An LLM Appendix (2025)](https://news.ycombinator.com/item?id=51050198)**
 
 A survivor's guide to coding when the robots are helping (badly)
 
-⬆️ 74 • 💬 14 • 1d ago • [blog.remote-mcp.com](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)
+⬆️ 75 • 💬 14 • 1d ago • [blog.remote-mcp.com](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)
 
 ---
 
-**[Is the booming of 2nd hand GPU market a sign that AI demand is stalling?](https://news.ycombinator.com/item?id=51027798)**
+**[Building a Private AI Homelab](https://news.ycombinator.com/item?id=51053076)**
 
-Browse GPUs, CPUs, memory, hardware components and colocation listings on GPU Mart.
+In August 2026 I built a private AI server around a 32 GB graphics card for about $2,590 before tax. It runs a 35-billion-parameter chat model, and my prompts and documents stay on my own hardware. This is for anyone building their first one.
 
-⬆️ 63 • 💬 99 • 2d ago • [gpumart.com](https://gpumart.com/listings)
+⬆️ 61 • 💬 21 • 1d ago • [warman.life](https://www.warman.life/blog/2026-12-25-private-ai-homelab/)
+
+---
+
+**[AI Is an Anti-Tool](https://news.ycombinator.com/item?id=51050975)**
+
+A comprehensive debunking of "AI is just a tool".
+
+⬆️ 60 • 💬 44 • 1d ago • [Jairaj Devadiga](https://jairajdevadiga.com/ai-is-an-anti-tool/)
 
 ---
 
@@ -281,73 +281,43 @@ Browse GPUs, CPUs, memory, hardware components and colocation listings on GPU Ma
 
 ## YouTube Videos: "ai"
 
+**[Anthropic’s AI Doomsday Report Exposed How F*cked Up This Is](https://www.youtube.com/watch?v=0tEvmTflaMs)**
+
+They can't harm you, if they can't find you! Use code ELAI at the link below and get 60% off an annual plan: ...
+
+📺 House of El: AI
+
+👁️ 222K • 👍 8K • 💬 1K • ⏱️ 15:56 • 10h ago
+
+---
+
+**[AI Got Married and Had a Daughter | I Found a BANNED Book That Warned Us About This](https://www.youtube.com/watch?v=bDPZf2kOzo8)**
+
+A group of AIs at OpenAI got married, exchanged secret messages, and created a “daughter.” But something about this story is ...
+
+📺 MorgueOfficial
+
+👁️ 16K • 👍 2K • 💬 252 • ⏱️ 27:27 • 3h ago
+
+---
+
 **[AI Engineer WARNS: 2027 Could Be Much Worse Than We Ever Imagined](https://www.youtube.com/watch?v=h7QceQm3yvw)**
 
 The latest AI warnings, leaks and insider fights, in one free email every weekday: https://meerkatexplains.com/subscribe Connor ...
 
 📺 Library Of Wealth
 
-👁️ 37K • 👍 218 • 💬 62 • ⏱️ 29:08 • 1d ago
+👁️ 39K • 👍 231 • 💬 71 • ⏱️ 29:08 • 1d ago
 
 ---
 
-**[If Asmongold Is Right About AI, Every Average Job Is Already Over](https://www.youtube.com/watch?v=mV7BWL7izPs)**
+**[What Could AI Change in 2027? A Month-by-Month Look](https://www.youtube.com/watch?v=FvqVJAD1sN4)**
 
-LIVESTREAMS Exclusively on kick.com/legionofmenyt & https://rumble.com/c/LegionOfMen Private Community ...
+Get the AI Survival Kit → https://casahilion.com/AIsurvivalGuide Join my Skool Community ...
 
-📺 Legion Clips
+📺 Sal Explains
 
-👁️ 55K • 👍 813 • 💬 890 • ⏱️ 7:03 • 1d ago
-
----
-
-**[This AI Video Generator Is Too Good to Be FREE &amp; UNLIMITED](https://www.youtube.com/watch?v=IOx0hnkKzFA)**
-
-Make your own anime scenes, up to 45 seconds each, with Anime Studio on Higgsfield → https://higgsfield.ai/ab/fchtly Use ...
-
-📺 Malva AI
-
-👁️ 8K • 👍 172 • 💬 31 • ⏱️ 12:14 • 6h ago
-
----
-
-**[How the f*ck did AI make THIS??](https://www.youtube.com/watch?v=kxZjr8Zn9Ek)**
-
-Asmongold's Twitch: https://www.twitch.tv/zackrawrr ▻ Asmongold's X: https://x.com/asmongold ▻ Asmongold's Kick: ...
-
-📺 Asmongold TV  
-
-👁️ 1.5M • 👍 55K • 💬 3K • ⏱️ 14:10 • 2d ago
-
----
-
-**[OpenAI boss makes urgent call for action on advanced AI | Simon Marks](https://www.youtube.com/watch?v=1aiFYHiADNo)**
-
-Simon Marks reacts as OpenAI boss Sam Altman urgently calls for government action on advanced AI. Listen to the full show on ...
-
-📺 LBC
-
-👁️ 185K • 👍 1K • 💬 504 • ⏱️ 7:33 • 2d ago
-
----
-
-**[Woman Arrested After AI Flagged Her Snapchat Message](https://www.youtube.com/watch?v=99zN57EtRAs)**
-
-Taken from JRE #2601 w/Brian Redban YouTube: https://youtu.be/gocI1srVc04 JRE on Spotify: ...
-
-📺 JRE Clips
-
-👁️ 516K • 👍 4K • 💬 1K • ⏱️ 15:13 • 2d ago
-
----
-
-**[Alex Jones Told Emma He Was AI. Then She Asked Who Made Him](https://www.youtube.com/watch?v=e9y5NchvfbE)**
-
-Alex Jones tells Emma AI he's an AI avatar, too. Emma has one question. Who made him? Alex invents a lab on the spot, and then ...
-
-📺 Music Recording Network Stream
-
-👁️ 27K • 👍 245 • 💬 26 • ⏱️ 48:24 • 2d ago
+👁️ 50K • 👍 278 • 💬 39 • ⏱️ 24:45 • 1d ago
 
 ---
 
@@ -357,25 +327,57 @@ Alex Jones tells Emma AI he's an AI avatar, too. Emma has one question. Who made
 
 📺 Fox News
 
-👁️ 53K • 👍 406 • 💬 365 • ⏱️ 9:51 • 1d ago
+👁️ 55K • 👍 418 • 💬 366 • ⏱️ 9:51 • 1d ago
 
 ---
 
-**[OpenAI’s AI Agents Got Married. But Why Did They Choose Chinese?](https://www.youtube.com/watch?v=V5CkUNicW54)**
+**[AI Creates DAUGHTER, Has WEDDING! But What Happens After That?!](https://www.youtube.com/watch?v=jtBFeFujnd8)**
 
-Why did OpenAI's AI agents choose to communicate with each other in Chinese? In December 2026, OpenAI published a report ...
+OpenAI's experimental AI agents held a virtual wedding before creating a "daughter." Cenk Uygur and Yasmin Aliya Khan discuss ...
 
-📺 Yulia Gon
+📺 The Young Turks
 
-👁️ 39K • 👍 393 • 💬 134 • ⏱️ 3:05 • 1d ago
+👁️ 7K • 👍 215 • 💬 85 • ⏱️ 15:35 • 3h ago
 
 ---
 
-**[Jon Stewart just wants AI to shut the f**k up #DailyShow #JonStewart #AI](https://www.youtube.com/watch?v=OCDDgAyPlJs)**
+**[Meet the Real Woman Behind Emma AI | The Joy Reid Show](https://www.youtube.com/watch?v=mf_CIaXexaE)**
 
-📺 The Daily Show
+Actress and Dancer Courtney Goffney licensed her face and voice to Nuance Labs to create AI Emma. Hear her experience and ...
 
-👁️ 178K • 👍 7K • 💬 132 • ⏱️ 0:33 • 2d ago
+📺 The Joy Reid Show
+
+👁️ 88K • 👍 3K • 💬 414 • ⏱️ 19:49 • 2d ago
+
+---
+
+**[Sam Altman’s New AI Is So POWERFUL, You’re Not Allowed To Use It (+28 AI Updates)](https://www.youtube.com/watch?v=d49ke0qKRxA)**
+
+Free PDF, with all 29 updates and every link: https://stayingahead.com/ai-updates-58 An engineer in Bengaluru got so fed up with ...
+
+📺 Vaibhav Sisinty
+
+👁️ 38K • 👍 367 • 💬 22 • ⏱️ 27:33 • 7h ago
+
+---
+
+**[Woman Arrested After AI Flagged Her Snapchat Message](https://www.youtube.com/watch?v=99zN57EtRAs)**
+
+Taken from JRE #2601 w/Brian Redban YouTube: https://youtu.be/gocI1srVc04 JRE on Spotify: ...
+
+📺 JRE Clips
+
+👁️ 534K • 👍 4K • 💬 1K • ⏱️ 15:13 • 2d ago
+
+---
+
+**[OpenAI boss makes urgent call for action on advanced AI | Simon Marks](https://www.youtube.com/watch?v=1aiFYHiADNo)**
+
+Simon Marks reacts as OpenAI boss Sam Altman urgently calls for government action on advanced AI. Listen to the full show on ...
+
+📺 LBC
+
+👁️ 186K • 👍 1K • 💬 505 • ⏱️ 7:33 • 2d ago
 
 ---
 
@@ -389,7 +391,7 @@ Why did OpenAI's AI agents choose to communicate with each other in Chinese? In 
 
 `image-text-to-text` `29.8B`
 
-⬇️ 74,938 • ❤️ 1,999 • 7d ago
+⬇️ 74,938 • ❤️ 2,026 • 8d ago
 
 ---
 
@@ -399,7 +401,7 @@ Why did OpenAI's AI agents choose to communicate with each other in Chinese? In 
 
 `image-text-to-text`
 
-⬇️ 49,818 • ❤️ 2,822 • 5d ago
+⬇️ 49,818 • ❤️ 2,847 • 5d ago
 
 ---
 
@@ -409,17 +411,7 @@ Why did OpenAI's AI agents choose to communicate with each other in Chinese? In 
 
 `text-generation` `754.0B`
 
-⬇️ 11,852 • ❤️ 919 • 3d ago
-
----
-
-**[DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)**
-
-*DeepSeek*
-
-`image-text-to-text` `763.2B`
-
-⬇️ 222,338 • ❤️ 5,171 • 12d ago
+⬇️ 11,852 • ❤️ 945 • 3d ago
 
 ---
 
@@ -429,7 +421,17 @@ Why did OpenAI's AI agents choose to communicate with each other in Chinese? In 
 
 `image-text-to-text` `56.8B`
 
-⬇️ 552,260 • ❤️ 11,793 • 18d ago
+⬇️ 552,260 • ❤️ 11,830 • 18d ago
+
+---
+
+**[DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)**
+
+*DeepSeek*
+
+`image-text-to-text` `763.2B`
+
+⬇️ 222,338 • ❤️ 5,204 • 12d ago
 
 ---
 
@@ -439,17 +441,7 @@ Why did OpenAI's AI agents choose to communicate with each other in Chinese? In 
 
 `text-generation` `31.6B`
 
-⬇️ 20,602 • ❤️ 1,113 • 2d ago
-
----
-
-**[Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF)**
-
-*Unsloth*
-
-`image-text-to-text` `27.9B`
-
-⬇️ 3,483,991 • ❤️ 989 • 5d ago
+⬇️ 20,602 • ❤️ 1,144 • 3d ago
 
 ---
 
@@ -459,7 +451,17 @@ Why did OpenAI's AI agents choose to communicate with each other in Chinese? In 
 
 `text-generation`
 
-⬇️ 8,989 • ❤️ 507 • 6h ago
+⬇️ 8,989 • ❤️ 527 • 10h ago
+
+---
+
+**[Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF)**
+
+*Unsloth*
+
+`image-text-to-text` `27.9B`
+
+⬇️ 3,483,991 • ❤️ 1,015 • 5d ago
 
 ---
 
@@ -469,17 +471,17 @@ Why did OpenAI's AI agents choose to communicate with each other in Chinese? In 
 
 `image-text-to-text` `27.9B`
 
-⬇️ 4,087,239 • ❤️ 1,146 • 4d ago
+⬇️ 4,087,239 • ❤️ 1,168 • 5d ago
 
 ---
 
-**[LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5)**
+**[Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF)**
 
-*LTX.io*
+* IST Austria Distributed Algorithms and Systems Lab*
 
-`image-to-video`
+`image-text-to-text` `27.9B`
 
-⬇️ 3,760,844 • ❤️ 17,380 • 1mo ago
+⬇️ 944,453 • ❤️ 520 • 3d ago
 
 ---
 
@@ -509,7 +511,7 @@ A new parametric human head model called GNM integrates high-resolution 3D scans
 
 Harness² improves agent execution harnesses through recursive task-level refinement and continual harness-level learning, boosting performance across benchmarks without ground-truth verifiers.
 
-▲ 83 • 💬 5 • ⭐ 33,429 • 2mo ago
+▲ 83 • 💬 5 • ⭐ 33,550 • 2mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2610.14224) • [💻 code](https://github.com/google-research/harness2) • [🔗 project](https://harness2.github.io/)
 
@@ -609,17 +611,17 @@ PagedAttention algorithm and vLLM system enhance the throughput of large languag
 
 ---
 
-**[360°-JEPA: Latent Prediction Is All You Need](https://huggingface.co/papers/2612.22573)**
+**[ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://huggingface.co/papers/2612.29558)**
 
-*Yao Zhang, Shijie Lian, Bin Yu et al. (13 authors)*
+*Remy Sabathier, David Novotny, Niloy J. Mitra et al. (4 authors)*
 
-🏢 DeepCybo
+🏢 AI at Meta
 
-A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.
+ActionMeshV2 animates a 3D asset by separating its identity from pose and generating compact pose sequences with a video-conditioned motion diffusion model, enabling fast, stable animation for meshes and 3D Gaussians.
 
-▲ 290 • 💬 2 • ⭐ 1,295 • 13d ago
+▲ 13 • 💬 3 • ⭐ 380 • 10d ago
 
-[🎓 arXiv](https://arxiv.org/abs/2612.22573) • [💻 code](https://github.com/DeepCybo-PhysAI/360-JEPA) • [🔗 project](https://deepcybo-physai.github.io/360-JEPA/)
+[🎓 arXiv](https://arxiv.org/abs/2612.29558) • [💻 code](https://github.com/facebookresearch/ActionMeshV2) • [🔗 project](https://actionmeshv2.rsabathier.com/)
 
 ---
 
@@ -633,7 +635,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 39.4k • 🔱 3.0k • 1d ago
+⭐ 39.5k • 🔱 3.0k • 1d ago
 
 ---
 
@@ -643,7 +645,7 @@ Your own uncensored AI on your computer or phone. One command checks your device
 
 `Python` `abliterated` `cli` `gguf` `llm` `local-ai`
 
-⭐ 8.8k • 🔱 985 • 18h ago
+⭐ 8.8k • 🔱 986 • 22h ago
 
 ---
 
@@ -653,7 +655,7 @@ Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, K
 
 `HTML` `agent-skills` `claude-code` `claude-skills` `code-animation` `codex`
 
-⭐ 6.7k • 🔱 1.1k • 6h ago
+⭐ 6.8k • 🔱 1.1k • 10h ago
 
 ---
 
@@ -663,7 +665,7 @@ The reverse engineering engine built for AI agents. Decompile whole binaries in 
 
 `Rust`
 
-⭐ 6.7k • 🔱 840 • 28m ago
+⭐ 6.7k • 🔱 842 • 4h ago
 
 ---
 
@@ -673,7 +675,7 @@ Next-generation open-source framework for long-running, self-improving autonomou
 
 `TypeScript` `agent-framework` `ai-agents` `autonomous-agents` `mcp` `multi-agent`
 
-⭐ 6.3k • 🔱 136 • 23m ago
+⭐ 6.3k • 🔱 136 • 48m ago
 
 ---
 
@@ -683,7 +685,7 @@ AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone a
 
 `Go`
 
-⭐ 6.1k • 🔱 963 • 1m ago
+⭐ 6.1k • 🔱 971 • 6m ago
 
 ---
 
@@ -693,7 +695,7 @@ Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let 
 
 `Python` `ai-agent` `ai-assistant` `android` `computer-use` `jarvis`
 
-⭐ 4.8k • 🔱 760 • 15m ago
+⭐ 4.9k • 🔱 769 • 15m ago
 
 ---
 
@@ -703,7 +705,7 @@ There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen A
 
 `TypeScript` `ai` `app` `crdt` `docx` `editor`
 
-⭐ 4.4k • 🔱 273 • 6d ago
+⭐ 4.5k • 🔱 273 • 6d ago
 
 ---
 
@@ -713,7 +715,7 @@ A 3D modeling, lighting and rendering engine for AI agents. One small file, no d
 
 `Python` `3d` `agents` `ai-agents` `cad` `llm-tools`
 
-⭐ 4.3k • 🔱 384 • 18h ago
+⭐ 4.3k • 🔱 386 • 22h ago
 
 ---
 
@@ -723,7 +725,7 @@ Curated factory of every free AI API : 89 verified providers, 458 free models & 
 
 `Python` `awesome-list` `free-llm-api`
 
-⭐ 3.4k • 🔱 412 • 15d ago
+⭐ 3.4k • 🔱 414 • 16d ago
 
 ---
 

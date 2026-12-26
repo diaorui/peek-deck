@@ -3,24 +3,24 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-26T19:34:05.048768+00:00'
+updated: '2026-12-26T23:25:22.978828+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- videos
-- cryptocurrency
 - news
 - social
+- cryptocurrency
+- videos
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 26, 2026 19:34 UTC):** Bitcoin price is $49,219.12. Price change: +0.2% (24h), +6.6% (7d), -17.4% (30d), -40.8% (90d), -43.7% (1y). Market cap is $995.12B (rank #1). All-time high is $126,080.00 (-60.8% from current price). Crypto Fear & Greed Index is 15 (Extreme Fear). Top headline: "Opinion | The battle for bitcoin’s future is about to begin" (The Washington Post).
+**Summary (as of Dec 26, 2026 23:25 UTC):** Bitcoin price is $49,219.12. Price change: -1.2% (24h), +6.1% (7d), -17.7% (30d), -41.0% (90d), -43.9% (1y). Market cap is $991.19B (rank #1). All-time high is $126,080.00 (-60.9% from current price). Crypto Fear & Greed Index is 15 (Extreme Fear). Top headline: "Opinion | The battle for bitcoin’s future is about to begin" (The Washington Post).
 
-**Last Updated:** December 26, 2026 at 19:34 UTC  
+**Last Updated:** December 26, 2026 at 23:25 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -46,27 +46,27 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Chart
 
-**24h:** +0.2%  
-**7d:** +6.6%  
-**30d:** -17.4%  
-**90d:** -40.8%  
-**1y:** -43.7%  
+**24h:** -1.2%  
+**7d:** +6.1%  
+**30d:** -17.7%  
+**90d:** -41.0%  
+**1y:** -43.9%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $995.12B
+**Market Cap:** $991.19B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--60.8%
+-60.9%
 
 **All-Time Low:** $67.81
-+72821.4%
++72533.8%
 
 ---
 
@@ -169,43 +169,35 @@ The Washington Post • 1d ago
 
 Debate over lost coins, encryption takes on urgency
 
-Newser • 21h ago
+Newser • 1d ago
 
 ---
 
-**[Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds](https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds)**
+**[Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027](https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/)**
 
-CoinDesk • 2h ago
+Bitcoin's return above $50,000 and a surge in ETF inflows offer fresh signs of stability, although lingering investor caution could test the market's recovery heading into 2027.
 
----
-
-**[China plans another drastic Bitcoin move after 5 years](https://finance.yahoo.com/markets/crypto/articles/china-plans-another-drastic-bitcoin-181500637.html)**
-
-China proposes expanding the definition of crypto mining activities.
-
-Yahoo Finance • 1h ago
+The Motley Fool • 1h ago
 
 ---
 
-**[US spot bitcoin ETFs head for first year of net outflows after $7.45 billion exit](https://finance.yahoo.com/markets/crypto/articles/us-spot-bitcoin-etfs-head-162950203.html)**
+**[Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like?](https://finance.yahoo.com/markets/crypto/articles/bitcoin-lost-nearly-half-value-175352124.html)**
 
-US spot bitcoin exchange-traded funds (ETFs) are set to end 2026 with their first calendar year of net outflows. Investors pulled a net $7.45 billion from the funds this year through Thursday, December 24, according to Farside Investors data.The funds took in $35.25 billion in 2024, their launch year, and ...
+Every past Bitcoin crash was followed by a rebound, but a bounce rarely repairs the damage. Three 2027 scenarios, from ETF flows to Fed rates, show how steep the climb back could be, and only one gets investors whole.
 
-Yahoo Finance • 3h ago
+Yahoo Finance • 1d ago
 
 ---
 
-**['Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls](https://www.fool.com/investing/2026/12/25/shark-tank-star-kevin-o-leary-just-issued-a-blunt-warning-to-the-bitcoin-bulls/)**
+**[Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life](https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life)**
 
-The prominent start-up and venture investor, who has long been bullish on Bitcoin, has begun to sour on the world's largest cryptocurrency.
-
-The Motley Fool • 1d ago
+CoinDesk • 10h ago
 
 ---
 
 **[Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’](https://www.forbes.com/sites/digital-assets/2026/12/25/satoshi-nakamoto-mystery-suddenly-deepens-as-bitcoin-price-braces-for-massive-2027-shock/)**
 
-Forbes • 23h ago
+Forbes • 1d ago
 
 ---
 
@@ -217,17 +209,23 @@ CNBC • 3d ago
 
 ---
 
+**[Beyond Bitcoin: Why Wall Street Is Warming to Hyperliquid's HYPE in the Crypto Winter](https://www.benzinga.com/crypto/26/12/64441776/beyond-bitcoin-why-wall-street-is-warming-to-hyperliquids-hype-in-the-crypto-winter)**
+
+Benzinga • 6h ago
+
+---
+
 **[Old ASRock Bitcoin Mining Motherboard Gets A Second Life, Becomes A 72GB VRAM Local AI Inference Server To Process 600K Emails, All For Just $1,600](https://wccftech.com/asrock-bitcoin-mining-motherboard-72gb-vram-local-ai-server-1600/)**
 
 An old ASRock H510 Pro BTC+ Bitcoin mining motherboard gets a second life as a $1,600 local AI server with six Intel Arc B580 GPUs and 72GB of combined VRAM
 
-Wccftech • 9h ago
+Wccftech • 13h ago
 
 ---
 
-**[Beyond Bitcoin: Why Wall Street Is Warming to Hyperliquid's HYPE in the Crypto Winter](https://www.benzinga.com/crypto/26/12/64441776/beyond-bitcoin-why-wall-street-is-warming-to-hyperliquids-hype-in-the-crypto-winter)**
+**[Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash](https://beincrypto.com/arthur-hayes-ai-bubble-bitcoin-crash-prediction/)**
 
-Benzinga • 3h ago
+BeInCrypto • 4h ago
 
 ---
 
@@ -255,7 +253,7 @@ Contribute to anthropics/crypto-notes development by creating an account on GitH
 
 A folder of static files as a bootable x86-64 HTTPS server of a few KB. Serves https://15kb.org/ - FileSherlock/k15
 
-⬆️ 3 • 💬 2 • 5h ago • [GitHub](https://github.com/FileSherlock/k15/tree/bounty)
+⬆️ 3 • 💬 2 • 9h ago • [GitHub](https://github.com/FileSherlock/k15/tree/bounty)
 
 ---
 
@@ -295,9 +293,27 @@ Contribute to Croasdell/btc-php-quantum-proof development by creating an account
 
 ---
 
+**[A common dietary fat may be fueling chronic itching](https://news.ycombinator.com/item?id=51066237)**
+
+A breakdown product of a common dietary fat may be a hidden trigger behind chronic itching in psoriasis and eczema. Scientists discovered that the molecule activates a receptor on sensory nerves, setting off a chain reaction that produces itch. Disrupting this pathway significantly reduced itching in mice.
+
+⬆️ 5 • 💬 0 • 2h ago • [ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261214215235.htm)
+
+---
+
 ---
 
 ## YouTube Videos: "bitcoin"
+
+**[⁠This 1997 Book Predicted Exactly What Bitcoin Will Do NEXT](https://www.youtube.com/watch?v=roCg21KpYjI)**
+
+In 1997, more than a decade before anyone heard the word "Bitcoin," two men wrote a book that described it: money built on ...
+
+📺 Simply Bitcoin
+
+👁️ 30K • 👍 1K • 💬 53 • ⏱️ 14:00 • 9h ago
+
+---
 
 **[BITCOIN JUST CRASHED.... BUT EVERYONE IS MISSING SOMETHING HUGE!!](https://www.youtube.com/watch?v=wwVVTASbUsE)**
 
@@ -305,7 +321,17 @@ TRADE ON BYDFI, YUBIT, ETC! THE LINKTREE HAS ALL THE LINKS YOU NEED! https://lin
 
 📺 My Financial Friend
 
-👁️ 11K • 👍 354 • 💬 34 • ⏱️ 14:56 • 6h ago
+👁️ 15K • 👍 412 • 💬 40 • ⏱️ 14:56 • 10h ago
+
+---
+
+**[BITCOIN LIQUIDATIONS PENDING: TIME IS RUNNING OUT!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=KudN_vW_jJA)**
+
+BITCOIN LIQUIDATIONS PENDING: TIME IS RUNNING OUT!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+
+📺 Crypto World
+
+👁️ 4K • 👍 156 • 💬 28 • ⏱️ 17:53 • 3h ago
 
 ---
 
@@ -315,17 +341,17 @@ TRADE ON BYDFI, YUBIT, ETC! THE LINKTREE HAS ALL THE LINKS YOU NEED! https://lin
 
 📺 Simply Bitcoin
 
-👁️ 32K • 👍 1K • 💬 152 • ⏱️ 59:58 • 1d ago
+👁️ 34K • 👍 1K • 💬 156 • ⏱️ 59:58 • 1d ago
 
 ---
 
-**[BITCOIN: This Is HUGE... And NOBODY Is Paying Attention!](https://www.youtube.com/watch?v=vDOJXo0T8m4)**
+**[Matt Hougan :&quot;&quot;People Don’t Know How Massive 2027 Will Be for Crypto&quot;](https://www.youtube.com/watch?v=VJNMVTazM2w)**
 
-Opening Statement & Video Context 0:00-3:59 The Cyclical Deadline Is Almost Upon Us 3:59-8:15 The First Bottom Confirmation ...
+My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
 
-📺 Wolves of Crypto
+📺 Crypto Nutshell
 
-👁️ 7K • 👍 328 • 💬 36 • ⏱️ 16:12 • 7h ago
+👁️ 14K • 👍 266 • 💬 22 • ⏱️ 23:19 • 7h ago
 
 ---
 
@@ -335,7 +361,17 @@ GET A BITBOX HERE! https://bitbox.swiss/cheersjoe Code: CHEERSJOE 2026 nearly ma
 
 📺 Joe Nakamoto
 
-👁️ 1K • 👍 155 • 💬 28 • ⏱️ 12:59 • 1h ago
+👁️ 11K • 👍 361 • 💬 86 • ⏱️ 12:59 • 5h ago
+
+---
+
+**[BITCOIN: This Is HUGE... And NOBODY Is Paying Attention!](https://www.youtube.com/watch?v=vDOJXo0T8m4)**
+
+Opening Statement & Video Context 0:00-3:59 The Cyclical Deadline Is Almost Upon Us 3:59-8:15 The First Bottom Confirmation ...
+
+📺 Wolves of Crypto
+
+👁️ 9K • 👍 372 • 💬 46 • ⏱️ 16:12 • 11h ago
 
 ---
 
@@ -345,37 +381,17 @@ Bitcoin just fell from $126000 to under $41000, about two-thirds of its value go
 
 📺 Simply Bitcoin
 
-👁️ 36K • 👍 929 • 💬 98 • ⏱️ 12:23 • 2d ago
+👁️ 37K • 👍 942 • 💬 98 • ⏱️ 12:23 • 2d ago
 
 ---
 
-**[You Won&#39;t Believe WHO Spent $500M on A SECRET ATTACK on Bitcoin...](https://www.youtube.com/watch?v=QssbFL_H9qM)**
+**[Bloomberg’s Eric Balchunas: The Greatest Crypto Reset Has Begun](https://www.youtube.com/watch?v=EXma4Dr5aLM)**
 
-Bitcoin's quantum security debate took another turn after Anthropic published Claude's research notes reviewing a proposed ...
+Crypto Veteran Eric Balchunas reveals 2027 crypto forecast & MORE!. Follow: https://x.com/EricBalchunas Eric's Book: ...
 
-📺 Simply Bitcoin
+📺 Altcoin Daily
 
-👁️ 44K • 👍 2K • 💬 101 • ⏱️ 14:29 • 2d ago
-
----
-
-**[🚀 Bitcoin Just Broke A Record On This Line](https://www.youtube.com/watch?v=bmOLssLyBis)**
-
-Automatic Copy Trading: https://the-bitcoin-strategy.com/r/blJgZ3ZZ On December 5, 2026, Bitcoin was 37 % below its 200-week ...
-
-📺 Bitcoin Strategy
-
-👁️ 2K • 👍 43 • 💬 4 • ⏱️ 6:55 • 7h ago
-
----
-
-**[Bitcoin Is Trapping Everyone](https://www.youtube.com/watch?v=eHloFkQXKK8)**
-
-Bitcoin Is Trapping Everyone FREE Crypto Updates & Trade Setups on Telegram: https://t.me/mistercryptolimited ⭐ Trade ...
-
-📺 Mister Crypto
-
-👁️ 6K • 👍 133 • 💬 21 • ⏱️ 8:45 • 12h ago
+👁️ 59K • 👍 1K • 💬 83 • ⏱️ 43:03 • 1d ago
 
 ---
 
@@ -385,17 +401,7 @@ Into The Cryptoverse Premium SALE (Use Code HOLIDAY at checkout) — Quantitativ
 
 📺 Benjamin Cowen
 
-👁️ 152K • 👍 5K • 💬 155 • ⏱️ 13:24 • 1d ago
-
----
-
-**[Bank Run!! The Real Reason Crypto Is A Ticking Time Bomb](https://www.youtube.com/watch?v=LBqES_buHO8)**
-
-Unlock $14550 as a new user on Bitbase (sign-up & trading bonuses): ...
-
-📺 Altcoin Daily
-
-👁️ 65K • 👍 2K • 💬 92 • ⏱️ 9:28 • 2d ago
+👁️ 161K • 👍 5K • 💬 159 • ⏱️ 13:24 • 1d ago
 
 ---
 

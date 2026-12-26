@@ -5,16 +5,6 @@
   "search_query": "ethereum",
   "articles": [
     {
-      "headline": "EthBench: how well does AI understand Ethereum?",
-      "source": "ethereum.org",
-      "source_url": "https://blog.ethereum.org",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uMko5ZUNXbUh3aHFuZmcwTlVQVnUyclpVMkJZb21aNk1hS1g2MEsxUGJLZHluTDFLczZ1Q3dINm9fVmlRVGotVEUwQ3lxRGxzVUlzV0VJZnA?oc=5",
-      "pub_date": 1798026665.0,
-      "article_url": "https://blog.ethereum.org/2026/12/23/ethbench",
-      "image": "https://storage.googleapis.com/ethereum-hackmd/upload_90f3967f6315d2003af111659a89045c.png",
-      "description": "Today, we are sharing the first release of EthBench, a research benchmark designed to measure how well AI systems understand Ethereum. The initial suite..."
-    },
-    {
       "headline": "We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com",
@@ -33,16 +23,6 @@
       "article_url": "https://www.fool.com/investing/2026/12/26/bitmine-is-done-buying-ethereum-that-s-why-i-m-not-buying-bitmine/",
       "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F818599a79429fe3f4e5a6e7d9e463a112e336d7b-1290x860.jpg&w=1200&op=resize",
       "description": "With its 5% target reached, the largest Ethereum treasury company has stopped adding to its position. So what's the case for buying Bitmine now?"
-    },
-    {
-      "headline": "Are Bitcoin & Ethereum Preparing For Another Crash?",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHdKTmUwZVUzR1RoUVg5QXluQU55UmlEaWVDRVBqZ0k0aFVLekctbVRuQnhyWHVJYTR5MW1qTi13LWJQTFZoaUl0WmFDeU9OcnlCVU1EQndfQnk0SlhVY2dsc1dNQ3JPVFlCRFQ5cXhfN2w5WlhjZXN1Q3Nna29ZajRxSEpzY1ZTQ3RGS2M3RVlOaXNIQXpyWGNQZFcza3I2WE83SXFjLXpBTktw?oc=5",
-      "pub_date": 1798270260.0,
-      "article_url": "https://www.tradingview.com/news/coinpedia:1cce842a5094b:0-are-bitcoin-ethereum-preparing-for-another-crash/",
-      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "description": "Bitcoin\u2019s next move could test investors\u2019 patience, with bearish technical signals clashing against longer-term recovery expectations.Meanwhile, Ethereum faces fresh uncertainty, BitMine\u2019s compensation controversy raises eyebrows, and three market commentators offer competing perspectives on what 2\u2026"
     },
     {
       "headline": "Russia\u2019s largest bank opens bitcoin and ether trading to all clients",
@@ -65,6 +45,26 @@
       "description": "Ethereum beat Bitcoin over both completed halving cycles but has lagged since 2021. Here's how their returns and drawdowns compare."
     },
     {
+      "headline": "Are Bitcoin & Ethereum Preparing For Another Crash?",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHdKTmUwZVUzR1RoUVg5QXluQU55UmlEaWVDRVBqZ0k0aFVLekctbVRuQnhyWHVJYTR5MW1qTi13LWJQTFZoaUl0WmFDeU9OcnlCVU1EQndfQnk0SlhVY2dsc1dNQ3JPVFlCRFQ5cXhfN2w5WlhjZXN1Q3Nna29ZajRxSEpzY1ZTQ3RGS2M3RVlOaXNIQXpyWGNQZFcza3I2WE83SXFjLXpBTktw?oc=5",
+      "pub_date": 1798270260.0,
+      "article_url": "https://www.tradingview.com/news/coinpedia:1cce842a5094b:0-are-bitcoin-ethereum-preparing-for-another-crash/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "Bitcoin\u2019s next move could test investors\u2019 patience, with bearish technical signals clashing against longer-term recovery expectations.Meanwhile, Ethereum faces fresh uncertainty, BitMine\u2019s compensation controversy raises eyebrows, and three market commentators offer competing perspectives on what 2\u2026"
+    },
+    {
+      "headline": "Ethereum Foundation tests whether AI can handle the network's future upgrades",
+      "source": "The Block",
+      "source_url": "https://www.theblock.co",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLWQwNjF2eTdPRXFEejlJTGF1VEt1cEZuX0xiQm9QZzdHSFhsdkVGSk0tdFpDMG1kbTB1X0tHT2JSTFptQVpNT3NfRC02REZlcTVfZlZnX1MtMzJVX3pRSWdoZG1ibDJfSzJFeTBnaXBIb0prQ1pwUVlOSDYySjVwUU9OZmliSFlMOWdCT3B3eGZ2d19NeVNoaW1jTm5UQXBYOTg4eW0xTlA0czlnV3lzbmxfQ0FQOGR5SUZQX0JWVVNpSlY4cDY1azhB?oc=5",
+      "pub_date": 1798037749.0,
+      "article_url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-951165810-scaled.jpg",
+      "description": "The Foundation released a research benchmark that allows developers to assess AI-generated code against unpublished network changes."
+    },
+    {
       "headline": "Lido Faces $289 Million Ethereum Validator Migration After Launchnodes Security Breach",
       "source": "FinanceFeeds",
       "source_url": "https://financefeeds.com",
@@ -85,16 +85,6 @@
       "description": "Ethereum's staking exit queue is nearly 8x its entry queue, with exits taking over 22 days while new validators get in within three days."
     },
     {
-      "headline": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-      "source": "Decrypt",
-      "source_url": "https://decrypt.co",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSkE1N3lJTVQyQzFRTmF0QTZvV1dIUGZfQmpyMWU5MnJib2d1dDNJWjk0MFpCQ3NoaTh6a29PNlZfZlFsXzh6QVhZLTlScFplR3RWdlhUWHpSNUtwTXRhOXdRWHpzRXdhQUhNWlJrenRlZTJ2ZzJ4aTFJRkpFZkRuMzQyUEJuVUZ2a2FPb1ZRb2pPcXZCMGZCRTY2S1RuN2RkQ0N3a0oyVHF2UQ?oc=5",
-      "pub_date": 1798059663.0,
-      "article_url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Ethereum-decrypt-style-04-gID_7.jpg",
-      "description": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list."
-    },
-    {
       "headline": "Eric Trump Said 'You Can Thank Me Later' Hours After $186M Ethereum Payout to Trump-Linked Wallets, ProPu",
       "source": "Benzinga",
       "source_url": "https://www.benzinga.com",
@@ -103,8 +93,18 @@
       "article_url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64408789/eric-trump-said-you-can-thank-me-later-hours-after-186m-ethereum-payout-to-trump-linked-wallets-propublica-finds",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+      "source": "Decrypt",
+      "source_url": "https://decrypt.co",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSkE1N3lJTVQyQzFRTmF0QTZvV1dIUGZfQmpyMWU5MnJib2d1dDNJWjk0MFpCQ3NoaTh6a29PNlZfZlFsXzh6QVhZLTlScFplR3RWdlhUWHpSNUtwTXRhOXdRWHpzRXdhQUhNWlJrenRlZTJ2ZzJ4aTFJRkpFZkRuMzQyUEJuVUZ2a2FPb1ZRb2pPcXZCMGZCRTY2S1RuN2RkQ0N3a0oyVHF2UQ?oc=5",
+      "pub_date": 1798059663.0,
+      "article_url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Ethereum-decrypt-style-04-gID_7.jpg",
+      "description": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-26T19:33:58.848997+00:00"
+  "fetched_at": "2026-12-26T23:25:16.708151+00:00"
 }

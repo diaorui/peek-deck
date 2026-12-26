@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-26T23:24:59.800525+00:00",
+  "data": {
+    "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
+    "title": "Building a private AI homelab \u2014 What to buy, what it costs now, and how to lock it down \u2014 Warman Notes",
+    "description": "In August 2026 I built a private AI server around a 32 GB graphics card for about $2,590 before tax. It runs a 35-billion-parameter chat model, and my prompts and documents stay on my own hardware. This is for anyone building their first one.",
+    "image": null,
+    "favicon": "https://www.warman.life/favicon.ico?favicon.0x3dzn~oxb6tn.ico",
+    "site_name": null,
+    "author": null,
+    "keywords": null
+  }
+}
