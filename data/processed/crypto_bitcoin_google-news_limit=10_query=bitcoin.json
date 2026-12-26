@@ -5,6 +5,16 @@
   "search_query": "bitcoin",
   "articles": [
     {
+      "headline": "Opinion | The battle for bitcoin\u2019s future is about to begin",
+      "source": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa1Rqb1MxOVBHanBzRjIyY1duTl8ycHl5T0xWQTMyVTZxSFFzaS1FZmVJS204OXNwVEZ2SC0zMjZGZkNEblRwWFVNbGlnMU1RNm9OaC01T1NCcmNuVjlkYjBYdUJoYlk2RklnOXhVM3FSTkxDdEllT1diRWVKc0FfMVU0cnZxZFRsSUxTdXpJMHB5Z0QtLUtWdENHUE0tQlEtdVRjN01zcw?oc=5",
+      "pub_date": 1798199218.0,
+      "article_url": "https://www.washingtonpost.com/opinions/2026/12/25/ai-bitcoin-digital-currency-is-dead-long-may-it-live/",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/YRWH67LTKZENPOGD4AK2T2SLYU.jpg&w=1440",
+      "description": "Artificial intelligence is revealing the digital currency\u2019s greatest strength to be its greatest weakness, too."
+    },
+    {
       "headline": "China\u2019s bitcoin mining ban could reach factories supplying BTC miners worldwide",
       "source": "CoinDesk",
       "source_url": "https://www.coindesk.com",
@@ -15,24 +25,14 @@
       "description": null
     },
     {
-      "headline": "\u2018The Most Insanely Bullish News Ever\u2019\u2014Anthropic Reveals Bitcoin Game-Changer As Price Suddenly Soars Along With Tiny Rival Zcash",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ3RGcEZTWi1LZ085MEtMY01tdF9kVEZ4ZWZfYjhMQ0s2TVlvUHFuNUVpQmVVVXZXejRiV2kwTl9FYUtRN1FKVmJZSGdxUGJwUnZMOUR1ZjVmYUFIdmRlNTk0NDJud2E2c01HMEVaVDNkeFNfaUgxTmdiUFdTUmRrbnpWUmtjbS10SmxrLUtjTGYweVp4MmxPRGt6OGtBX2cybE9FVVM0ejVXdUpNMzdvbWYwZkNYRFFkbWh5Yjk2TEVfanBQeHVNeHJzRzMwb2tTMTZKX0FZUkhnTnVwVEdN?oc=5",
-      "pub_date": 1798114440.0,
-      "article_url": "https://www.forbes.com/sites/digital-assets/2026/12/24/anthropic-reveals-bitcoin-game-changer-as-price-suddenly-soars-along-with-tiny-rival-zcash/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Opinion | The battle for bitcoin\u2019s future is about to begin",
-      "source": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa1Rqb1MxOVBHanBzRjIyY1duTl8ycHl5T0xWQTMyVTZxSFFzaS1FZmVJS204OXNwVEZ2SC0zMjZGZkNEblRwWFVNbGlnMU1RNm9OaC01T1NCcmNuVjlkYjBYdUJoYlk2RklnOXhVM3FSTkxDdEllT1diRWVKc0FfMVU0cnZxZFRsSUxTdXpJMHB5Z0QtLUtWdENHUE0tQlEtdVRjN01zcw?oc=5",
-      "pub_date": 1798199218.0,
-      "article_url": "https://www.washingtonpost.com/opinions/2026/12/25/ai-bitcoin-digital-currency-is-dead-long-may-it-live/",
-      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/YRWH67LTKZENPOGD4AK2T2SLYU.jpg&w=1440",
-      "description": "Artificial intelligence is revealing the digital currency\u2019s greatest strength to be its greatest weakness, too."
+      "headline": "'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbXJab2lhQzFQNkZDRjRiUVdjR2RDQnA2RVRtV3hIYmUzUzhDNDNPREZBUXJmS1h4UHFlbThITks3Uk10ZkdaR1JtMWFwTFJ4UGdHQXlSVEdIS2dJbEViMTN2UEpEdkR1WVFwTHpHMjJVX2hHaFd6eS1nMWJkT3NuVmhtOWpqQTVkODB0OF9OOWt6RmRFSnJXd1VxWV9PZVpDa0Jnc2lvUG5SR1V4emg2V20tVEMtYzI1YlRmT2Zn?oc=5",
+      "pub_date": 1798220581.0,
+      "article_url": "https://www.fool.com/investing/2026/12/25/shark-tank-star-kevin-o-leary-just-issued-a-blunt-warning-to-the-bitcoin-bulls/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb122efd4328ac8bdc7f1787fb668a537df9487a1-2550x1514.jpg&w=1200&op=resize",
+      "description": "The prominent start-up and venture investor, who has long been bullish on Bitcoin, has begun to sour on the world's largest cryptocurrency."
     },
     {
       "headline": "Bitcoin\u2019s Worst Nightmare: Satoshi\u2019s Return and a $52 Billion Paradox",
@@ -45,44 +45,24 @@
       "description": "Satoshi Nakamoto could trigger a Bitcoin crash without selling a single coin. Protecting a $52 billion fortune from quantum threats could be enough."
     },
     {
-      "headline": "Texas city near Houston is eyeing a ban on Bitcoin ATMs as scams skyrocket",
-      "source": "Chron",
-      "source_url": "https://www.chron.com",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aTV92X042TTBCUFBrU0lEb0o4OTBWZDlsM1oyVUZvZlJIb0I5Um9LN0lVYjJEUGRnUVF0MlB1b0RsMV9QNnhxTkFZVWJZRWZFWlRSRkxqeHZyeXNqTWxLdXpNdnZPSU43NmJHZkFwU0RDRW5Td2o1Rg?oc=5",
-      "pub_date": 1798159272.0,
-      "article_url": "https://www.chron.com/news/article/texas-bitcoin-atm-ban-22596801.php",
+      "headline": "Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 \u2018Shock\u2019",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUk9hVjFocW9UbkNLTU1yVFBMVk5LQmdlNV81QWlfQTF1ZVBFejJxZkhkRzVjUUNDUGJWQjJXUVZUNlVmQi1ZZVhCLWN3RG1WbUEzMUNuenlvOWY5WEFkTGxud2d3eThKaDdRekxPem5yLTk1TUZacjZLdDR4WVRUNEdhYVdNTnFuMHdibThBMEFrMEJVMERVck9hRWhXM0IzT19ONnJ4eFhIUXluc0tFV0NhQzc3SXpZYXVSaHVHYTA5b2h6VXdIV1JzVnZnTmtOQ3E1Yi1tZTNEY2FV?oc=5",
+      "pub_date": 1798229263.0,
+      "article_url": "https://www.forbes.com/sites/digital-assets/2026/12/25/satoshi-nakamoto-mystery-suddenly-deepens-as-bitcoin-price-braces-for-massive-2027-shock/",
       "image": null,
       "description": null
     },
     {
-      "headline": "Bitcoin Has Never Done This Before. Could This Be the Biggest \"Buy\" Signal Ever?",
-      "source": "The Motley Fool",
-      "source_url": "https://www.fool.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeFB0ZGVMZUJQUnpiYmNRaVZqT05nZTEtcTBPT0dfMHpxSXBBd3ZtbDhUZ1N2Yk9fTzhQODZUR0VYUmV2SmtiMEg2V2J0Tm44aGJpWURyQVktNlNLRVcyYlM2UTk3aHpzd0ktSlc1MlBXWG5vVEtfRW81THBLdk5IWEJueU01VUVjSy1FZUVDXzl1clI2NWZMUUVLZ25nTUY2QVQ4R0ttdXdlYTZGd3hvdnZCNkZuRHc1SFBJ?oc=5",
-      "pub_date": 1798185602.0,
-      "article_url": "https://www.fool.com/investing/2026/12/25/bitcoin-has-never-done-this-before-could-this-be-the-biggest-buy-signal-ever/",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F011146d714d26c09329b3be7d157674101421501-2128x1409.jpg&w=1200&op=resize",
-      "description": "Could Bitcoin recover in 2027?"
-    },
-    {
-      "headline": "Crypto\u2019s Worst Year Ever: Hacks, Scandals, and Bitcoin\u2019s Crash",
-      "source": "Gizmodo",
-      "source_url": "https://gizmodo.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTTFRNGtvNGM1UGdPeUp4N09JZXlGY1htS3hlV1J0WVBkaFRsTmpnZE9uend2SXA4aXpiTjBXc1J2enRESjBmV003bi1PTG9YRkRDR19LQ042cjFsLVBGWjVXajh4RUJCV2RMMEF4MnpFei04elFCbERSX1ZGcnhmRE81Smh2QkdoZF9wMEFTNA?oc=5",
-      "pub_date": 1798203643.0,
-      "article_url": "https://gizmodo.com/2026-was-cryptos-worst-year-ever-and-it-isnt-even-close-2000854214",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZW1IZzRhUjBQYThMOEtyOGhKTEd2Zkk2QWw2R3ViNG9xZE9ISHJXNU9ZeXlEckFwMzc4aHNjNE1lSGtZaVhIY0hWWFN1MW8yTlJaNkRMYlBJOGFIOVlnY29qaEk1NlRLaGNXdjliQWw0SGZGMXFQR0owRDhZZURtV1JJNDNjRlAzZFlfb2ZpSlN5aFhLX1ZjQ2ZkOWRKcU1XYjBkNGVrTi1MX1QyWTJObVdYMA?oc=5",
-      "pub_date": 1798132203.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-24/bitcoin-climbs-above-48-000-as-oil-drops-quantum-concerns-ease",
-      "image": null,
-      "description": null
+      "headline": "AI Advances Push Toward Bitcoin Battle",
+      "source": "Newser",
+      "source_url": "https://www.newser.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUkZzSVNPLXpNaDJQWHJRZTgzUGNsU0RiUXVObm5vREZ0QVBET25FQTVmUHhsNTBYbFlnNU12TC1lMVVpWHNOd0ZkQTlVdlVCTURJWlRxLURESGUtc1I4aTFaQVdxNmNDREtubTlSNTRUeG9LSEZEdHBJNUpMcjNNT1hTaVdldw?oc=5",
+      "pub_date": 1798237020.0,
+      "article_url": "https://www.newser.com/story/402298/ai-advances-push-toward-bitcoin-battle.html",
+      "image": "https://cdn.newser.com/image/1732683-12-20261225164703.jpeg",
+      "description": "Debate over lost coins, encryption takes on urgency"
     },
     {
       "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
@@ -95,16 +75,36 @@
       "description": "Bitcoin\u2019s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing."
     },
     {
-      "headline": "Bitcoin: The Fed Stole Christmas",
-      "source": "Bitcoin Magazine",
-      "source_url": "https://bitcoinmagazine.com",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5V3RRUGZsUVhvR0dUMFlURE9zX3VHdHdFNmNPY0pDSnR5bnhWcV9rZno0dkxZUFdqWjNMeldpWk5uRnd5bDg5M0lJOXpIdWVaS2VYRFA2VHA1R2ZGdjZDMC12ODZsbnJpNjZ0Sk4tU21weVcw?oc=5",
-      "pub_date": 1798207205.0,
-      "article_url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/bitcoin-the-fed-stole-christmas-HZxDYo7v8Co.jpg",
-      "description": "BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas."
+      "headline": "Crypto\u2019s Worst Year Ever: Hacks, Scandals, and Bitcoin\u2019s Crash",
+      "source": "Gizmodo",
+      "source_url": "https://gizmodo.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTTFRNGtvNGM1UGdPeUp4N09JZXlGY1htS3hlV1J0WVBkaFRsTmpnZE9uend2SXA4aXpiTjBXc1J2enRESjBmV003bi1PTG9YRkRDR19LQ042cjFsLVBGWjVXajh4RUJCV2RMMEF4MnpFei04elFCbERSX1ZGcnhmRE81Smh2QkdoZF9wMEFTNA?oc=5",
+      "pub_date": 1798203643.0,
+      "article_url": "https://gizmodo.com/2026-was-cryptos-worst-year-ever-and-it-isnt-even-close-2000854214",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Texas city near Houston is eyeing a ban on Bitcoin ATMs as scams skyrocket",
+      "source": "Chron",
+      "source_url": "https://www.chron.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aTV92X042TTBCUFBrU0lEb0o4OTBWZDlsM1oyVUZvZlJIb0I5Um9LN0lVYjJEUGRnUVF0MlB1b0RsMV9QNnhxTkFZVWJZRWZFWlRSRkxqeHZyeXNqTWxLdXpNdnZPSU43NmJHZkFwU0RDRW5Td2o1Rg?oc=5",
+      "pub_date": 1798159272.0,
+      "article_url": "https://www.chron.com/news/article/texas-bitcoin-atm-ban-22596801.php",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Bitcoin nears $50,000 as risk rally and quantum hopes lift crypto",
+      "source": "Investing.com",
+      "source_url": "https://www.investing.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM0VTQUVxYXR4VlJjZEc5NFJuNzdRVV95eTFVLUdWaWhGbEU3OVFoUEhfVWFVNXdJbjI1U0xiYjJSMWt5YV9TV2l5anFXSDJmTXVrVDNQcG53d3pvamJMZWQ2cV9Tc1BIa18wSUpEa2Q2MTV2d2ROOFFRclJEOE1mZEpZbHNEd29pTUZ0U1JkVzJnQ2V2Z3NXMk4yVmZfRU9CbkQxSFpSQUtoUmZHVjRqUEJB?oc=5",
+      "pub_date": 1798188005.0,
+      "article_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
+      "image": null,
+      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-25T21:27:03.063276+00:00"
+  "fetched_at": "2026-12-26T01:30:55.148938+00:00"
 }

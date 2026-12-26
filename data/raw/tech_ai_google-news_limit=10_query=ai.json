@@ -5,6 +5,36 @@
   "search_query": "ai",
   "articles": [
     {
+      "headline": "Pope Leo\u2019s Christmas message: \u2018Wake-up call\u2019 needed on AI",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zZklXNFM4dXpWbDRKdHExX3BuNXVXVHRPVkV3Z0cyTkxOQjdsa2RQZ09ZMFhZVEJWUVpsdmFvNGhFdTdydmg2Qk42STV1azJLXzBnNEhGUnZVb0lBU0JTSVFPNUxnbmRwREtUTDFsTWNDcDR1NUdQLU5Xaw?oc=5",
+      "pub_date": 1798197492.0,
+      "article_url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
+      "image": "https://media.cnn.com/api/v1/images/stellar/prod/ap26359400014266.jpg?c=16x9&q=w_800,c_fill",
+      "description": "Pope Leo says the world needs a \u201cwake-up call\u201d about the advances of technology and disregard for international law, using his Christmas Day message to warn about the risks of artificial intelligence and misuse of power."
+    },
+    {
+      "headline": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
+      "pub_date": 1798233485.0,
+      "article_url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Pope Leo XIV warns of AI risks in Christmas Day message",
+      "source": "Mashable",
+      "source_url": "https://mashable.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mQ1U4NER5RkJhRVJXdWdueTllNzhXRllzMkdNMWdWSDhYRHJWdlhvcWIwbjZLWVNaLTN5eXRxNnJZVkMzMTdmVzlwVGtEN0FQRDYxbnE2ZExyS1hDRDJmSWpoQTVYYUxtUVJBWVluR0JCTVI5ZWVMVDdFemI?oc=5",
+      "pub_date": 1798228375.0,
+      "article_url": "https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026",
+      "image": "https://helios-i.mashable.com/imagery/articles/01zudeJ2sO9SHNZ0cq5Ej9J/hero-image.fill.size_1200x675.v1798220665.jpg",
+      "description": "The first American pope has made artificial intelligence a central concern of his papacy."
+    },
+    {
       "headline": "AI is accelerating cyberattacks. The playbook looks familiar",
       "source": "CNBC",
       "source_url": "https://www.cnbc.com",
@@ -15,96 +45,66 @@
       "description": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics."
     },
     {
-      "headline": "South Korea says suspected AI hack exposes data of 860,000 travellers",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
-      "pub_date": 1798180633.0,
-      "article_url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
-      "image": null,
-      "description": null
+      "headline": "A Sonnet for Another Machine",
+      "source": "OpenAI",
+      "source_url": "https://openai.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5",
+      "pub_date": 1798042662.0,
+      "article_url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
+      "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
     },
     {
-      "headline": "\u2018Hacking has been democratised\u2019: banks face onslaught of AI-assisted attacks",
-      "source": "Financial Times",
-      "source_url": "https://www.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ0RXTlg3bGFzUkZEN05Qbk5tZ1BLWlZiUENHVDFXNXFpeVhHTTl5Y3pSaUg5eFl5V1lsaWFPU2Q4UzN1cjZqWG5mRGRVWXpFaWhqRnJrOUtEQk9NSUNYVkQ4NnZFYjZaMDhYa1BLNmtnMUhfM1NnSnZoeXNMd1hRazhSRTc?oc=5",
-      "pub_date": 1798174818.0,
-      "article_url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?syn-25a6b1a6=1",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
-      "pub_date": 1798208031.0,
-      "article_url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Pope Leo, in Christmas Day message, urges world to \"wake up\" for human dignity amid wars, rise in AI",
-      "source": "CBS News",
-      "source_url": "https://www.cbsnews.com",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LTUNIMWhHYzMzWlRkcjlsRFJwWENYMkxMbGdrT3hWVS0yZUpfQkZnYUM3bm82QVU2aDBUVG03REJUd2hKdmFRUmoxRWQ1ZEVMSXRJVDJ6dHVtS2I0TFFSTEI1OExtZ0k2UlJtOFpEWjRUSzJvLXY4?oc=5",
-      "pub_date": 1798203600.0,
-      "article_url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai/",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/34a20830-fe28-4efe-8814-724bc871514a/thumbnail/1200x630/bb9a7e762f2db7e177d662a8515e8ef4/gettyimages-2310733048.jpg",
-      "description": "He also emphasized the need to recognize human dignity and warned against prioritizing economic interests over human life."
-    },
-    {
-      "headline": "Pope Leo XIV Again Warns of AI in Christmas Day Message",
-      "source": "Rolling Stone",
-      "source_url": "https://www.rollingstone.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOEpZNkRkWlFVWk5oeko2V2dyenRaNUszOERIblJWckVEYXBCNGt3SkZ2N1NMcG5sLTByNFdKb1BMa0RzQUlLLV9yV2JrZGRaazBSQXM1cm1PSDR3T2o0d0duQlRLdkZvM3BMQXVJTkkxV1VrcmFOaVVUVi1kQ0R1bjBHRENXSkNPVE9Vd2dZTjh5bVpGLVIwemVia2U3THdSRE53YUdCVE1lNWM?oc=5",
-      "pub_date": 1798233579.0,
-      "article_url": "https://www.rollingstone.com/culture/culture-news/pope-leo-xiv-ai-warning-christmas-day-message-1235683489/",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2311656854.jpg?w=1600&h=900&crop=1",
-      "description": "Pope Leo XIV once again issued a warning about artificial intelligence in the pontiff\u2019s Christmas Day message."
-    },
-    {
-      "headline": "King\u2019s Christmas address warns against letting \u2018white heat\u2019 of AI eclipse \u2018light of humanity\u2019",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU0Y3RFg2QUN0LUVLbDdzbEJUbVNBbW92TVQzZnBvdTVVZWttYkhFTXFvN0laSVpUNm5kN2hnQVo4QkV5UGR6aXpkVWZ3QzV6TjNOMXNPT3oxc1NHNDVsaDJjbzlZeFFFT21GOGQ4Wk1FckZPZDVtcEFtTW5PbEZsbkVMRDFHZ1VTN2hkUi1mQTBQc0hHSnlhV1ByaTg1RV84M1NmUDFVQjRHaWtmZlJaNkdmMUZaOHBZLUxhUUl3T2ExS05LSjlKN2pSV2s2dnZxUFE?oc=5",
-      "pub_date": 1798216860.0,
-      "article_url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
-      "image": "https://i.guim.co.uk/img/media/ad40eba8098c56bf2ac875480e9d25d1185988a8/508_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fe8ea7e397a19434a010fd5d1371eb3b",
-      "description": "Charles says AI has potential for \u2018tremendous good and also great harm\u2019 in first seasonal broadcast recorded at Highgrove House"
-    },
-    {
-      "headline": "King Charles calls for humanity amid the growth of AI in Christmas message",
-      "source": "NBC News",
-      "source_url": "https://www.nbcnews.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTlfTVJyaFJ0dERaRXpTT2ZHeEFScDJYaWdNWE5DVkpFV2NiZGRwTDdsNnBwZEtFZVVZSzJpNDM5Mm9rVzMtR0dUS3JhYmdFM3RnczZMRjR4bkhGWGgyRnNWd2d5Y1hmVkhlMUhiLVRQb0FGVTY0SEJfMWRiYzcyUkppbFg1cW9IazFVNEtqVno2ZWhDYUxyVTR6MDkwS0c1ZmNrTGdrNVFZOVlDRFlaSldaZ0QzNnBh?oc=5",
-      "pub_date": 1798230255.0,
-      "article_url": "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999",
-      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/king-charles-wide-j3u2h1.jpg",
-      "description": "King Charles III called for \u201cselfless humanity\u201d in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time."
-    },
-    {
-      "headline": "King Charles Warns of A.I. Dangers in Christmas Address",
+      "headline": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
       "source": "The New York Times",
       "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYzM5b3lNZDZTYTYySWdPODV1a1VLV3ZzYUI4bE1rMXB2V3plbndiSDVLVHFZM21pbGxCX2lxaE1hNFVzN0w1VTItNHRjUDJwcEVZckEzZjFtWTdXRTZXeTRaV2hwdTdaZ0NzMHlrY1hHVXBLRVl5RUZZaEhUQjhkbGJNaG81RWVCdms4?oc=5",
-      "pub_date": 1798219992.0,
-      "article_url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXdueHdFZjEtZC1OS2psYmVrNktTOGZpbWtnNV9HSkoyR004VXJfTFpyVGw0Tk55a1JEcGNhNXhpWnZ4Nzlfakt5UEtnQzR3dlJINjAtRjR5eE5CT18wRnQzQ2V6MklKd0txM1pLd2RQVG5CZVQxSkVpTGRYRkJOc2pR?oc=5",
+      "pub_date": 1798137055.0,
+      "article_url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
       "image": null,
       "description": null
     },
     {
-      "headline": "Don't Blink! Three Ways AI Is Quietly Taking Money Out Of Your Pockets",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeF8tQTdNVHVvUy1lSmVLYmctc3hiVUNGZ3lCVlJjX0Fsbm1PVE8zYWY3V2Y4d3Y4MDNOc0tEX0FKVk1BUG1Za3o4NDZMVjVaZE8xMF9LOG0xOEhmYnBOWlc2MUYxV3dYam50Y0hoZFhlNmktbmUtMFp6ajk5Y0V0enBuaVFBMVpnVnBleW96SHR4cmtEZF8yOUhXbkNoeGpIWDdlM3lfeldDM1U1OG9nWVp1S3E2YnRrVThmOThxWQ?oc=5",
-      "pub_date": 1798231055.0,
-      "article_url": "https://www.forbes.com/sites/dougmelville/2026/12/25/dont-blink-three-ways-ai-is-quietly-taking-money-out-of-your-pockets/",
+      "headline": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQjIyWHFVNXpqeFJQblo5eFd6QXp4UzB1ME1hRkZFZlBSWkVvRzZOd3EyRkZKbGFoUTBRbHIzSlE4Mm9XVlJmQTJsMlFTd0JjdUllVHRVSTdHMk81V0UzajdrbUw3SG1UU2dWbmpWUlNKc3k1bWpkbEJ0NldIRGZOdEk4d29FekRKU1VsRk1NX1p2SDdWc0JrU1ZvTVVuOC1rNnZET0JSVUZnRGM?oc=5",
+      "pub_date": 1798150378.0,
+      "article_url": "https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Brooks and Capehart on what to expect from Congress, Trump and AI in 2027",
+      "source": "PBS",
+      "source_url": "https://www.pbs.org",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSnBFVGhHLVRpYzlxeFlXbWtFcGI3d1BOS2pDdElHUnNLRnNoZWFLeTRjaDJKaVlFNVhpdGttQy1qcG9wVk84ZHZyby01Y1E1VHNCb2RQT0NuQlFZeWVFWldST2ZMeDUzU3NxTlJSU2Y1WmxtM2RFWkhWR0JHT05fbThXV3FmZ2pFZXN1eHc4aFZZMDh2dFVVOC16RWpESmdqVG1YSUNPc3JKUQ?oc=5",
+      "pub_date": 1798241753.0,
+      "article_url": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-what-to-expect-from-congress-trump-and-ai-in-2027",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "AI Disaster Deadlines",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAyUDFRMGJkQ0ZIMElrcFlCSXp2ZkxNVTVKcTFUa2lDTTFpSVoyc2lMa3UxWXlTZnJpVzlrVldEWXdGTmFUNXM2b2g5ekhuT3BXV0ZiTUZSc2o0dXJJU0pKb29OcXVtT3FZRW9lYUZ3dmNLRUMtZlZJeF90NjJOZ9IBgwFBVV95cUxPUzIxUm1QU2ZfbTRDaUYwZ1VIdTFWZFlSZko5bXFMbXFCMjA2VlRFWEZQWlVibWVpTkRmdUVxb2J4SDJQbWFYMWxmekRiakEwOFB0cUhtYk9FQU0yZmUxT0FBY2R4dGM1LWRBVU9fN2ZjTmNvdzZ5S1hTMC03X1BZbHFuVQ?oc=5",
+      "pub_date": 1798242299.0,
+      "article_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798241469.jpg?resize=1920%2C1080&quality=80",
+      "description": "Four powerful people put a date on an AI disaster, all within two weeks."
+    },
+    {
+      "headline": "German voice actors who fear being dubbed out of existence by AI",
+      "source": "Yahoo",
+      "source_url": "https://www.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcllISl93SVRZbmNlM1U4SWhFckdHU3FrTTlCbWxuNE5sTGJDNjh5Nmo4eFY2Y3RiWG9MRXc2U0xOal8xWlIyRkJ1UXhKeEtORDFjSkJUZDhJbTdnZmNvYnJoaTBRSU9tTFNkOUt3YXdaZFZaTGliT0ZmQzBOSEprNVJZM0w4YzItcWxCVkFrNjc?oc=5",
+      "pub_date": 1798244100.0,
+      "article_url": "https://www.yahoo.com/news/world/articles/german-voice-actors-fear-being-001511982.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/eea61c698501876b46d33d5fb85da7838ad5321b29c6dcfbbc52829ac74aaa06/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F896f40c0c6a8df074f2fd3cba608766f.jpg",
+      "description": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-25T21:27:11.677352+00:00"
+  "fetched_at": "2026-12-26T01:30:52.307248+00:00"
 }

@@ -35,7 +35,7 @@
       "num_comments": 5,
       "published_at": "2026-10-08T20:00:00.000Z",
       "github_repo": "https://github.com/google-research/harness2",
-      "github_stars": 33280,
+      "github_stars": 33342,
       "project_page": "https://harness2.github.io/"
     },
     {
@@ -54,7 +54,7 @@
       "num_comments": 3,
       "published_at": "2026-12-06T19:00:00.000Z",
       "github_repo": "https://github.com/NVlabs/nanolize",
-      "github_stars": 2805,
+      "github_stars": 3033,
       "project_page": "https://nvlabs.github.io/nanolize/"
     },
     {
@@ -96,25 +96,6 @@
       "project_page": "https://microsoft.github.io/FreeHand/"
     },
     {
-      "id": "2612.22573",
-      "title": "360\u00b0-JEPA: Latent Prediction Is All You Need",
-      "authors": "Yao Zhang, Shijie Lian, Bin Yu et al. (13 authors)",
-      "organization_name": "DeepCybo",
-      "organization_fullname": "DeepCybo",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/65ec01fd770aa0e25d9374dc/QOsz6P_7AxyqGrjsRHTGk.png",
-      "summary": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled panoramas via a remarkably simple objective---predicting momentum-teacher representations along aligned physical rays, instantiated as either continuous embeddings or learned prototype distributions. One pass over 85k panoramas takes just 1.5 GPU-hours, leaves deployment inference cost unchanged, and more than doubles polar semantic retention while boosting depth accuracy by over 10 points on DINOv3-L. Disentangling target form from coordinate transport reveals that predicting already visible rays across rotated frames drives most of the gain by directly suppressing projection-induced feature drift. Without task priors or architectural customization, the same recipe improves rotated segmentation across 15 of 16 diverse pretrained backbones---and even upgrades task-distilled panoramic encoders---while scaling monotonically across six DINOv3 capacities from 21M to 6.7B parameters to reach 54.98 upright and 54.49 rotated mIoU, virtually closing the orientation gap. Finally, we introduce 360RepBench, evaluating frozen representations across 14 perception, geometric, and restoration tracks powered by our 30,000-pair PanoEnhance-10K dataset.",
-      "ai_summary": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360\u00b0 panoramas, improving geometric and semantic performance without changing inference cost.",
-      "hf_url": "https://huggingface.co/papers/2612.22573",
-      "arxiv_url": "https://arxiv.org/abs/2612.22573",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22573.png",
-      "upvotes": 290,
-      "num_comments": 2,
-      "published_at": "2026-12-13T19:00:00.000Z",
-      "github_repo": "https://github.com/DeepCybo-PhysAI/360-JEPA",
-      "github_stars": 1290,
-      "project_page": "https://deepcybo-physai.github.io/360-JEPA/"
-    },
-    {
       "id": "2612.29558",
       "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
       "authors": "Remy Sabathier, David Novotny, Niloy J. Mitra et al. (4 authors)",
@@ -134,6 +115,25 @@
       "project_page": "https://actionmeshv2.rsabathier.com/"
     },
     {
+      "id": "2612.22573",
+      "title": "360\u00b0-JEPA: Latent Prediction Is All You Need",
+      "authors": "Yao Zhang, Shijie Lian, Bin Yu et al. (13 authors)",
+      "organization_name": "DeepCybo",
+      "organization_fullname": "DeepCybo",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/65ec01fd770aa0e25d9374dc/QOsz6P_7AxyqGrjsRHTGk.png",
+      "summary": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled panoramas via a remarkably simple objective---predicting momentum-teacher representations along aligned physical rays, instantiated as either continuous embeddings or learned prototype distributions. One pass over 85k panoramas takes just 1.5 GPU-hours, leaves deployment inference cost unchanged, and more than doubles polar semantic retention while boosting depth accuracy by over 10 points on DINOv3-L. Disentangling target form from coordinate transport reveals that predicting already visible rays across rotated frames drives most of the gain by directly suppressing projection-induced feature drift. Without task priors or architectural customization, the same recipe improves rotated segmentation across 15 of 16 diverse pretrained backbones---and even upgrades task-distilled panoramic encoders---while scaling monotonically across six DINOv3 capacities from 21M to 6.7B parameters to reach 54.98 upright and 54.49 rotated mIoU, virtually closing the orientation gap. Finally, we introduce 360RepBench, evaluating frozen representations across 14 perception, geometric, and restoration tracks powered by our 30,000-pair PanoEnhance-10K dataset.",
+      "ai_summary": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360\u00b0 panoramas, improving geometric and semantic performance without changing inference cost.",
+      "hf_url": "https://huggingface.co/papers/2612.22573",
+      "arxiv_url": "https://arxiv.org/abs/2612.22573",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22573.png",
+      "upvotes": 290,
+      "num_comments": 2,
+      "published_at": "2026-12-13T19:00:00.000Z",
+      "github_repo": "https://github.com/DeepCybo-PhysAI/360-JEPA",
+      "github_stars": 1295,
+      "project_page": "https://deepcybo-physai.github.io/360-JEPA/"
+    },
+    {
       "id": "2612.41443",
       "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
       "authors": "Guian Fang, Dongyue Lu, Shengju Qian et al. (10 authors)",
@@ -146,7 +146,7 @@
       "arxiv_url": "https://arxiv.org/abs/2612.41443",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41443.png",
       "upvotes": 24,
-      "num_comments": 1,
+      "num_comments": 2,
       "published_at": "2026-12-23T19:00:00.000Z",
       "github_repo": "https://github.com/Enderfga/PixRenderer",
       "github_stars": 55,
@@ -168,30 +168,30 @@
       "num_comments": 6,
       "published_at": "2024-12-28T07:54:06.000Z",
       "github_repo": "https://github.com/tauricresearch/tradingagents",
-      "github_stars": 127325,
+      "github_stars": 127368,
       "project_page": null
     },
     {
-      "id": "2612.27220",
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "authors": "Or Tal, Yossi Adi",
-      "organization_name": "meta-llama",
-      "organization_fullname": "Meta Llama",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/646cf8084eefb026fb8fd8bc/oCTqufkdTkjyGodsx1vo1.png",
-      "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of separating a given mixture to 12 instrument group tracks (stems). Expanding the task from 4 to 12 demands greater sensitivity to instrument-specific cues due to finer distinctions in the target distribution, e.g., sparsity, spectral (or timbral) entanglement, etc. DeFormer addresses these challenges by combining an architecture that extends cross-source interaction during separation with a training recipe adapted to sparse and skewed supervision. On our held-out set, DeFormer reaches 6.59 dB mean cSDR over 12 targets, 1.06 dB ahead of the closest of four baselines we retrain at the same target count. DeFormer also demonstrates a notable gap in subjective performance on both general audio quality and adjacent source bleeding, measured in a conducted human study involving domain-expert annotators with professional music production backgrounds.",
-      "ai_summary": "DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supervision.",
-      "hf_url": "https://huggingface.co/papers/2612.27220",
-      "arxiv_url": "https://arxiv.org/abs/2612.27220",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27220.png",
-      "upvotes": 18,
-      "num_comments": 3,
-      "published_at": "2026-12-15T19:00:00.000Z",
-      "github_repo": "https://github.com/facebookresearch/DeFormer",
-      "github_stars": 837,
-      "project_page": "https://facebookresearch.github.io/DeFormer"
+      "id": "2309.06180",
+      "title": "Efficient Memory Management for Large Language Model Serving with\n  PagedAttention",
+      "authors": "Woosuk Kwon, Zhuohan Li, Siyuan Zhuang et al. (9 authors)",
+      "organization_name": null,
+      "organization_fullname": null,
+      "organization_avatar": null,
+      "summary": "High throughput serving of large language models (LLMs) requires batching\nsufficiently many requests at a time. However, existing systems struggle\nbecause the key-value cache (KV cache) memory for each request is huge and\ngrows and shrinks dynamically. When managed inefficiently, this memory can be\nsignificantly wasted by fragmentation and redundant duplication, limiting the\nbatch size. To address this problem, we propose PagedAttention, an attention\nalgorithm inspired by the classical virtual memory and paging techniques in\noperating systems. On top of it, we build vLLM, an LLM serving system that\nachieves (1) near-zero waste in KV cache memory and (2) flexible sharing of KV\ncache within and across requests to further reduce memory usage. Our\nevaluations show that vLLM improves the throughput of popular LLMs by\n2-4times with the same level of latency compared to the state-of-the-art\nsystems, such as FasterTransformer and Orca. The improvement is more pronounced\nwith longer sequences, larger models, and more complex decoding algorithms.\nvLLM's source code is publicly available at\nhttps://github.com/vllm-project/vllm",
+      "ai_summary": "PagedAttention algorithm and vLLM system enhance the throughput of large language models by efficiently managing memory and reducing waste in the key-value cache.",
+      "hf_url": "https://huggingface.co/papers/2309.06180",
+      "arxiv_url": "https://arxiv.org/abs/2309.06180",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2309.06180.png",
+      "upvotes": 84,
+      "num_comments": 2,
+      "published_at": "2023-09-12T08:50:04.000Z",
+      "github_repo": "https://github.com/vllm-project/vllm",
+      "github_stars": 86094,
+      "project_page": null
     }
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-25T21:26:50.108873+00:00"
+  "fetched_at": "2026-12-26T01:30:30.980270+00:00"
 }
