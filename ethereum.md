@@ -3,24 +3,24 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-25T21:27:13.887762+00:00'
+updated: '2026-12-26T01:30:57.449606+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
-- social
-- cryptocurrency
-- videos
 - news
+- social
+- videos
+- cryptocurrency
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Dec 25, 2026 21:26 UTC):** Ethereum price is $1,584.82. Price change: +1.3% (24h), +0.9% (7d), -6.6% (30d), -41.3% (90d), -46.2% (1y). Market cap is $192.67B (rank #2). All-time high is $4,946.05 (-68.2% from current price). Top headline: "EthBench: how well does AI understand Ethereum?" (ethereum.org).
+**Summary (as of Dec 26, 2026 01:30 UTC):** Ethereum price is $1,584.82. Price change: +1.8% (24h), +3.3% (7d), -4.2% (30d), -40.8% (90d), -46.0% (1y). Market cap is $194.56B (rank #2). All-time high is $4,946.05 (-67.8% from current price). Top headline: "EthBench: how well does AI understand Ethereum?" (ethereum.org).
 
-**Last Updated:** December 25, 2026 at 21:27 UTC  
+**Last Updated:** December 26, 2026 at 01:30 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -44,27 +44,27 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Chart
 
-**24h:** +1.3%  
-**7d:** +0.9%  
-**30d:** -6.6%  
-**90d:** -41.3%  
-**1y:** -46.2%  
+**24h:** +1.8%  
+**7d:** +3.3%  
+**30d:** -4.2%  
+**90d:** -40.8%  
+**1y:** -46.0%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $192.67B
+**Market Cap:** $194.56B
 Rank #2
 
 **Circulating Supply:** 122,335,083 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--68.2%
+-67.8%
 
 **All-Time Low:** $0.43
-+363638.2%
++367241.1%
 
 ---
 
@@ -166,7 +166,7 @@ ethereum.org • 2d ago
 
 Bitmine is down about 51% this year, while ether is down 48%.
 
-CNBC • 1d ago
+CNBC • 2d ago
 
 ---
 
@@ -174,7 +174,7 @@ CNBC • 1d ago
 
 A hypothetical $1,000 XRP purchase would grow to $1,839 in ChatGPT’s central scenario by Christmas 2027. Ethereum finishes second at $1,590, ahead of Bitcoin at…
 
-Yahoo Finance • 9h ago
+Yahoo Finance • 13h ago
 
 ---
 
@@ -188,21 +188,7 @@ CoinDesk • 2d ago
 
 Ethereum and Solana are down about half in 2026. We compare which could deliver the bigger 2027 recovery and which is more realistic.
 
-24/7 Wall St. • 2h ago
-
----
-
-**[Eric Trump Said 'You Can Thank Me Later' Hours After $186M Ethereum Payout to Trump-Linked Wallets, ProPu](https://www.benzinga.com/crypto/cryptocurrency/26/12/64408789/eric-trump-said-you-can-thank-me-later-hours-after-186m-ethereum-payout-to-trump-linked-wallets-propublica-finds)**
-
-Benzinga • 2d ago
-
----
-
-**[If You Gifted Your Family $100 In Bitcoin, Dogecoin And Ethereum Last Christmas, Here's How Much They Would Have This Christmas](https://www.tradingview.com/news/benzinga:b8e453d1f094b:0-if-you-gifted-your-family-100-in-bitcoin-dogecoin-and-ethereum-last-christmas-here-s-how-much-they-would-have-this-christmas/)**
-
-A cryptocurrency gift to a family member can include major cryptos like Bitcoin CRYPTO:BTCUSD, Dogecoin CRYPTO:DOGEUSD and Ethereum CRYPTO:ETHUSD.Here’s a look at how much cryptocurrency given for Christmas in 2025 would be worth on Dec. 23, ahead of Christmas, rather than projecting its value on C…
-
-TradingView • 7h ago
+24/7 Wall St. • 6h ago
 
 ---
 
@@ -214,17 +200,33 @@ Decrypt • 2d ago
 
 ---
 
-**[What Is an Ethereum Access List? How Transactions Declare Storage Access](https://financefeeds.com/ethereum-access-list-transaction-storage-access/)**
+**[Ethereum Access List Explained: EIP-2930 and Gas Costs](https://financefeeds.com/ethereum-access-list-transaction-storage-access/)**
 
 Learn what an Ethereum access list is, how it works, and why transactions use it to declare account access and manage gas costs.
 
-FinanceFeeds • 5h ago
+FinanceFeeds • 9h ago
 
 ---
 
-**[Ethereum Outperforms Bitcoin as U.S. Spot Fund Flows Diverge and Lending Apps Withstand Crash](https://www.tipranks.com/news/ethereum-outperforms-bitcoin-as-u-s-spot-fund-flows-diverge-and-lending-apps-withstand-crash)**
+**[Eric Trump Said 'You Can Thank Me Later' Hours After $186M Ethereum Payout to Trump-Linked Wallets, ProPu](https://www.benzinga.com/crypto/cryptocurrency/26/12/64408789/eric-trump-said-you-can-thank-me-later-hours-after-186m-ethereum-payout-to-trump-linked-wallets-propublica-finds)**
 
-TipRanks • 2d ago
+Benzinga • 2d ago
+
+---
+
+**[Should You Buy Ether (Ethereum) While It's Down 70%? The Answer Might Surprise You.](https://www.fool.com/investing/2026/12/24/should-you-buy-ether-ethereum-down-70-answer-surprise-you/)**
+
+Ethereum is evolving, but there is no guarantee it will lead to significant upside.
+
+The Motley Fool • 1d ago
+
+---
+
+**[If You Gifted Your Family $100 In Bitcoin, Dogecoin And Ethereum Last Christmas, Here's How Much They Would Have This Christmas](https://www.tradingview.com/news/benzinga:b8e453d1f094b:0-if-you-gifted-your-family-100-in-bitcoin-dogecoin-and-ethereum-last-christmas-here-s-how-much-they-would-have-this-christmas/)**
+
+A cryptocurrency gift to a family member can include major cryptos like Bitcoin CRYPTO:BTCUSD, Dogecoin CRYPTO:DOGEUSD and Ethereum CRYPTO:ETHUSD.Here’s a look at how much cryptocurrency given for Christmas in 2025 would be worth on Dec. 23, ahead of Christmas, rather than projecting its value on C…
+
+TradingView • 11h ago
 
 ---
 
@@ -238,7 +240,7 @@ Tom Lee spent months telling everyone Ethereum was massively undervalued at $300
 
 📺 No Bs Crypto
 
-👁️ 20K • 👍 311 • 💬 50 • ⏱️ 15:24 • 1d ago
+👁️ 22K • 👍 334 • 💬 55 • ⏱️ 15:24 • 1d ago
 
 ---
 
@@ -248,17 +250,7 @@ My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe 
 
 📺 Crypto Nutshell
 
-👁️ 10K • 👍 118 • 💬 30 • ⏱️ 22:45 • 1d ago
-
----
-
-**[BITCOIN UPDATE: BLACKROCK STARTED BUYING HERE!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=A2inSFhmzHY)**
-
-BITCOIN UPDATE: BLACKROCK STARTED BUYING HERE!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
-
-📺 Crypto World
-
-👁️ 830 • 👍 73 • 💬 39 • ⏱️ 21:51 • 1h ago
+👁️ 11K • 👍 125 • 💬 30 • ⏱️ 22:45 • 1d ago
 
 ---
 
@@ -268,7 +260,17 @@ Just imagine how insane the cryptocurrency market is going to be in the middle o
 
 📺 The Modern Investor
 
-👁️ 5K • 👍 397 • 💬 90 • ⏱️ 32:53 • 10h ago
+👁️ 6K • 👍 423 • 💬 61 • ⏱️ 32:53 • 14h ago
+
+---
+
+**[Ethereum Is Beating Bitcoin. Here&#39;s Why It Can Still Drop to $1,000](https://www.youtube.com/watch?v=nU811qmptvM)**
+
+In December, Bitcoin has lost about 17% and Ethereum only 6%. So is this finally Ethereum's time? I checked it: since 2015, ...
+
+📺 More Crypto Online
+
+👁️ 436 • 👍 63 • 💬 2 • ⏱️ 10:30 • 1h ago
 
 ---
 
@@ -278,27 +280,17 @@ Try Premium for 7 days: https://the-bitcoin-strategy.com/r/dqF7jBsH Data: EIP-85
 
 📺 Bitcoin Strategy
 
-👁️ 48 • 👍 5 • 💬 1 • ⏱️ 12:15 • 1h ago
+👁️ 445 • 👍 8 • 💬 1 • ⏱️ 12:15 • 5h ago
 
 ---
 
-**[CAN ETHEREUM TURN BULLISH NOW? (ETH Price Prediction)](https://www.youtube.com/watch?v=oxuKPFeNAOo)**
+**[BITCOIN UPDATE: BLACKROCK STARTED BUYING HERE!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=A2inSFhmzHY)**
 
-ETHEREUM ETH PRICE PREDICTION 2026 Join my Premium Trading Group: https://whop.com/cilinix-crypto/cilinixpremium/ ...
+BITCOIN UPDATE: BLACKROCK STARTED BUYING HERE!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
 
-📺 Cilinix Crypto
+📺 Crypto World
 
-👁️ 607 • 👍 13 • 💬 13 • ⏱️ 5:01 • 9h ago
-
----
-
-**[ETH 4-year cycle CHANGED EVERYTHING for BMNR Valuation (HERE&#39;s WHAT I&#39;M DOING)](https://www.youtube.com/watch?v=G6ySIasPy8c)**
-
-I trimmed Bitmine to buy Nebius even though I think ETH may have bottomed in the $1200s. I work through what it takes for BMNR ...
-
-📺 Elijah Cheng
-
-👁️ 8K • 👍 103 • 💬 19 • ⏱️ 22:05 • 1d ago
+👁️ 6K • 👍 218 • 💬 32 • ⏱️ 21:51 • 5h ago
 
 ---
 
@@ -308,7 +300,27 @@ VOTE HERE   https://www.youtube.com/@FamilyHobbiesandCards/posts SEND AN XMAS CA
 
 📺 CRYPTO with KLAUS
 
-👁️ 4K • 👍 197 • 💬 83 • ⏱️ 20:16 • 6h ago
+👁️ 6K • 👍 221 • 💬 61 • ⏱️ 20:16 • 10h ago
+
+---
+
+**[If You Hold XRP, Ethereum or Anything But Bitcoin, Coinbase&#39;s CEO Just Turned on You](https://www.youtube.com/watch?v=ddQ0gHVnkGo)**
+
+Coinbase CEO Brian Armstrong just called most crypto "noise and speculation." If you hold XRP, Ethereum or anything but Bitcoin, ...
+
+📺 Dana Love, PhD
+
+👁️ 57K • 👍 1K • 💬 238 • ⏱️ 20:10 • 2d ago
+
+---
+
+**[ETH 4-year cycle CHANGED EVERYTHING for BMNR Valuation (HERE&#39;s WHAT I&#39;M DOING)](https://www.youtube.com/watch?v=G6ySIasPy8c)**
+
+I trimmed Bitmine to buy Nebius even though I think ETH may have bottomed in the $1200s. I work through what it takes for BMNR ...
+
+📺 Elijah Cheng
+
+👁️ 8K • 👍 106 • 💬 19 • ⏱️ 22:05 • 1d ago
 
 ---
 
@@ -318,17 +330,7 @@ Join the Crypto Kids Club: https://t.me/CryptoKidsClubBot WEEX: https://cryptoki
 
 📺 Crypto Kid
 
-👁️ 12K • 👍 286 • 💬 39 • ⏱️ 16:07 • 1d ago
-
----
-
-**[Ethereum Is Bouncing. Here&#39;s the Zone I&#39;m Really Watching in January](https://www.youtube.com/watch?v=dyhyDDlsgfI)**
-
-Ethereum is up more than 20% from the December low, and money is flowing back into the ETFs. Here is why I still don't see a ...
-
-📺 More Crypto Online
-
-👁️ 9K • 👍 217 • 💬 10 • ⏱️ 14:25 • 1d ago
+👁️ 13K • 👍 287 • 💬 40 • ⏱️ 16:07 • 1d ago
 
 ---
 
