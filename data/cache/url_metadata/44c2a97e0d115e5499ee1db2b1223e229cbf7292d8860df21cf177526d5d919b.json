@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-26T15:04:26.097564+00:00",
+  "data": {
+    "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+    "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP- Google Developers Blog",
+    "description": "How Google built a governed data center supply chain AI platform using ADK, Gemini, Spanner, BigQuery, and Remote MCP for operators and IDE builders.",
+    "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/meta_hydrogen_1200x630.2e16d0ba.fill-1200x600.jpg",
+    "favicon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png",
+    "site_name": null,
+    "author": null,
+    "keywords": null
+  }
+}

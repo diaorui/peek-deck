@@ -12,7 +12,7 @@
       "hf_url": "https://huggingface.co/papers/2607.23687",
       "arxiv_url": "https://arxiv.org/abs/2607.23687",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2607.23687.png",
-      "upvotes": 13,
+      "upvotes": 14,
       "num_comments": 1,
       "published_at": "2026-07-25T20:00:00.000Z",
       "github_repo": "https://github.com/google/GNM",
@@ -35,7 +35,7 @@
       "num_comments": 5,
       "published_at": "2026-10-08T20:00:00.000Z",
       "github_repo": "https://github.com/google-research/harness2",
-      "github_stars": 33342,
+      "github_stars": 33429,
       "project_page": "https://harness2.github.io/"
     },
     {
@@ -54,7 +54,7 @@
       "num_comments": 3,
       "published_at": "2026-12-06T19:00:00.000Z",
       "github_repo": "https://github.com/NVlabs/nanolize",
-      "github_stars": 3033,
+      "github_stars": 3280,
       "project_page": "https://nvlabs.github.io/nanolize/"
     },
     {
@@ -92,27 +92,8 @@
       "num_comments": 10,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/microsoft/FreeHand",
-      "github_stars": 14671,
+      "github_stars": 14762,
       "project_page": "https://microsoft.github.io/FreeHand/"
-    },
-    {
-      "id": "2612.22573",
-      "title": "360\u00b0-JEPA: Latent Prediction Is All You Need",
-      "authors": "Yao Zhang, Shijie Lian, Bin Yu et al. (13 authors)",
-      "organization_name": "DeepCybo",
-      "organization_fullname": "DeepCybo",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/65ec01fd770aa0e25d9374dc/QOsz6P_7AxyqGrjsRHTGk.png",
-      "summary": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled panoramas via a remarkably simple objective---predicting momentum-teacher representations along aligned physical rays, instantiated as either continuous embeddings or learned prototype distributions. One pass over 85k panoramas takes just 1.5 GPU-hours, leaves deployment inference cost unchanged, and more than doubles polar semantic retention while boosting depth accuracy by over 10 points on DINOv3-L. Disentangling target form from coordinate transport reveals that predicting already visible rays across rotated frames drives most of the gain by directly suppressing projection-induced feature drift. Without task priors or architectural customization, the same recipe improves rotated segmentation across 15 of 16 diverse pretrained backbones---and even upgrades task-distilled panoramic encoders---while scaling monotonically across six DINOv3 capacities from 21M to 6.7B parameters to reach 54.98 upright and 54.49 rotated mIoU, virtually closing the orientation gap. Finally, we introduce 360RepBench, evaluating frozen representations across 14 perception, geometric, and restoration tracks powered by our 30,000-pair PanoEnhance-10K dataset.",
-      "ai_summary": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360\u00b0 panoramas, improving geometric and semantic performance without changing inference cost.",
-      "hf_url": "https://huggingface.co/papers/2612.22573",
-      "arxiv_url": "https://arxiv.org/abs/2612.22573",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22573.png",
-      "upvotes": 290,
-      "num_comments": 2,
-      "published_at": "2026-12-13T19:00:00.000Z",
-      "github_repo": "https://github.com/DeepCybo-PhysAI/360-JEPA",
-      "github_stars": 1295,
-      "project_page": "https://deepcybo-physai.github.io/360-JEPA/"
     },
     {
       "id": "2412.20138",
@@ -130,7 +111,7 @@
       "num_comments": 6,
       "published_at": "2024-12-28T07:54:06.000Z",
       "github_repo": "https://github.com/tauricresearch/tradingagents",
-      "github_stars": 127368,
+      "github_stars": 127417,
       "project_page": null
     },
     {
@@ -164,7 +145,7 @@
       "hf_url": "https://huggingface.co/papers/2612.41443",
       "arxiv_url": "https://arxiv.org/abs/2612.41443",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41443.png",
-      "upvotes": 24,
+      "upvotes": 29,
       "num_comments": 2,
       "published_at": "2026-12-23T19:00:00.000Z",
       "github_repo": "https://github.com/Enderfga/PixRenderer",
@@ -189,9 +170,28 @@
       "github_repo": "https://github.com/vllm-project/vllm",
       "github_stars": 86094,
       "project_page": null
+    },
+    {
+      "id": "2612.22573",
+      "title": "360\u00b0-JEPA: Latent Prediction Is All You Need",
+      "authors": "Yao Zhang, Shijie Lian, Bin Yu et al. (13 authors)",
+      "organization_name": "DeepCybo",
+      "organization_fullname": "DeepCybo",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/65ec01fd770aa0e25d9374dc/QOsz6P_7AxyqGrjsRHTGk.png",
+      "summary": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled panoramas via a remarkably simple objective---predicting momentum-teacher representations along aligned physical rays, instantiated as either continuous embeddings or learned prototype distributions. One pass over 85k panoramas takes just 1.5 GPU-hours, leaves deployment inference cost unchanged, and more than doubles polar semantic retention while boosting depth accuracy by over 10 points on DINOv3-L. Disentangling target form from coordinate transport reveals that predicting already visible rays across rotated frames drives most of the gain by directly suppressing projection-induced feature drift. Without task priors or architectural customization, the same recipe improves rotated segmentation across 15 of 16 diverse pretrained backbones---and even upgrades task-distilled panoramic encoders---while scaling monotonically across six DINOv3 capacities from 21M to 6.7B parameters to reach 54.98 upright and 54.49 rotated mIoU, virtually closing the orientation gap. Finally, we introduce 360RepBench, evaluating frozen representations across 14 perception, geometric, and restoration tracks powered by our 30,000-pair PanoEnhance-10K dataset.",
+      "ai_summary": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360\u00b0 panoramas, improving geometric and semantic performance without changing inference cost.",
+      "hf_url": "https://huggingface.co/papers/2612.22573",
+      "arxiv_url": "https://arxiv.org/abs/2612.22573",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22573.png",
+      "upvotes": 290,
+      "num_comments": 2,
+      "published_at": "2026-12-13T19:00:00.000Z",
+      "github_repo": "https://github.com/DeepCybo-PhysAI/360-JEPA",
+      "github_stars": 1295,
+      "project_page": "https://deepcybo-physai.github.io/360-JEPA/"
     }
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-26T08:14:51.654636+00:00"
+  "fetched_at": "2026-12-26T15:04:33.046847+00:00"
 }

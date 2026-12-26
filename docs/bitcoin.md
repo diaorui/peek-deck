@@ -3,14 +3,14 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-26T08:15:04.856275+00:00'
+updated: '2026-12-26T15:05:02.541179+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
+- social
 - news
 - videos
-- social
 - cryptocurrency
 ---
 
@@ -18,9 +18,9 @@ data_types:
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 26, 2026 08:15 UTC):** Bitcoin price is $49,000.00. Price change: -2.2% (24h), +6.1% (7d), -17.8% (30d), -41.0% (90d), -44.0% (1y). Market cap is $990.73B (rank #1). All-time high is $126,080.00 (-61.0% from current price). Crypto Fear & Greed Index is 15 (Extreme Fear). Top headline: "Opinion | The battle for bitcoin’s future is about to begin" (The Washington Post).
+**Summary (as of Dec 26, 2026 15:04 UTC):** Bitcoin price is $48,979.55. Price change: -0.4% (24h), +6.2% (7d), -17.7% (30d), -41.0% (90d), -43.9% (1y). Market cap is $992.08B (rank #1). All-time high is $126,080.00 (-60.9% from current price). Crypto Fear & Greed Index is 15 (Extreme Fear). Top headline: "Opinion | The battle for bitcoin’s future is about to begin" (The Washington Post).
 
-**Last Updated:** December 26, 2026 at 08:15 UTC  
+**Last Updated:** December 26, 2026 at 15:05 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,33 +40,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $49,000.00
+### $48,979.55
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** -2.2%  
-**7d:** +6.1%  
-**30d:** -17.8%  
+**24h:** -0.4%  
+**7d:** +6.2%  
+**30d:** -17.7%  
 **90d:** -41.0%  
-**1y:** -44.0%  
+**1y:** -43.9%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $990.73B
+**Market Cap:** $992.08B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--61.0%
+-60.9%
 
 **All-Time Low:** $67.81
-+72499.9%
++72598.7%
 
 ---
 
@@ -161,7 +161,7 @@ What is going on with Bitcoin today?
 
 Artificial intelligence is revealing the digital currency’s greatest strength to be its greatest weakness, too.
 
-The Washington Post • 20h ago
+The Washington Post • 1d ago
 
 ---
 
@@ -169,7 +169,13 @@ The Washington Post • 20h ago
 
 Debate over lost coins, encryption takes on urgency
 
-Newser • 9h ago
+Newser • 16h ago
+
+---
+
+**[Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life](https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life)**
+
+CoinDesk • 2h ago
 
 ---
 
@@ -177,7 +183,7 @@ Newser • 9h ago
 
 The prominent start-up and venture investor, who has long been bullish on Bitcoin, has begun to sour on the world's largest cryptocurrency.
 
-The Motley Fool • 14h ago
+The Motley Fool • 21h ago
 
 ---
 
@@ -185,39 +191,21 @@ The Motley Fool • 14h ago
 
 A hypothetical $1,000 XRP purchase would grow to $1,839 in ChatGPT’s central scenario by Christmas 2027. Ethereum finishes second at $1,590, ahead of Bitcoin at…
 
-Yahoo Finance • 20h ago
+Yahoo Finance • 1d ago
 
 ---
 
 **[Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’](https://www.forbes.com/sites/digital-assets/2026/12/25/satoshi-nakamoto-mystery-suddenly-deepens-as-bitcoin-price-braces-for-massive-2027-shock/)**
 
-Forbes • 12h ago
+Forbes • 18h ago
 
 ---
 
-**[Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand](https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html)**
+**[Old ASRock Bitcoin Mining Motherboard Gets A Second Life, Becomes A 72GB VRAM Local AI Inference Server To Process 600K Emails, All For Just $1,600](https://wccftech.com/asrock-bitcoin-mining-motherboard-72gb-vram-local-ai-server-1600/)**
 
-Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.
+An old ASRock H510 Pro BTC+ Bitcoin mining motherboard gets a second life as a $1,600 local AI server with six Intel Arc B580 GPUs and 72GB of combined VRAM
 
-CNBC • 2d ago
-
----
-
-**[Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life](https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life)**
-
-CoinDesk • 6h ago
-
----
-
-**[Crypto’s Worst Year Ever: Hacks, Scandals, and Bitcoin’s Crash](https://gizmodo.com/2026-was-cryptos-worst-year-ever-and-it-isnt-even-close-2000854214)**
-
-Gizmodo • 19h ago
-
----
-
-**[Where is Bitcoin price headed now?](https://www.fxstreet.com/cryptocurrencies/news/breaking-bitcoin-reclaims-50-000-as-selling-pressure-wanes-202612251007)**
-
-FXStreet • 22h ago
+Wccftech • 5h ago
 
 ---
 
@@ -225,7 +213,23 @@ FXStreet • 22h ago
 
 The SEC's crypto guidance, a fight over stablecoin rewards, Tether's first full audit, and a record exchange hack were among the year's biggest developments.
 
-The Block • 13h ago
+The Block • 20h ago
+
+---
+
+**[Bitcoin: The Fed Stole Christmas](https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas)**
+
+BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas.
+
+Bitcoin Magazine • 1d ago
+
+---
+
+**[Are Bitcoin & Ethereum Preparing For Another Crash?](https://www.tradingview.com/news/coinpedia:1cce842a5094b:0-are-bitcoin-ethereum-preparing-for-another-crash/)**
+
+Bitcoin’s next move could test investors’ patience, with bearish technical signals clashing against longer-term recovery expectations.Meanwhile, Ethereum faces fresh uncertainty, BitMine’s compensation controversy raises eyebrows, and three market commentators offer competing perspectives on what 2…
+
+TradingView • 7h ago
 
 ---
 
@@ -237,7 +241,7 @@ The Block • 13h ago
 
 Artificial intelligence is revealing the digital currency’s greatest strength to be its greatest weakness, too.
 
-⬆️ 10 • 💬 2 • 13h ago • [The Washington Post](https://www.washingtonpost.com/opinions/2026/12/25/ai-bitcoin-digital-currency-is-dead-long-may-it-live/)
+⬆️ 10 • 💬 2 • 20h ago • [The Washington Post](https://www.washingtonpost.com/opinions/2026/12/25/ai-bitcoin-digital-currency-is-dead-long-may-it-live/)
 
 ---
 
@@ -257,6 +261,14 @@ Contribute to anthropics/crypto-notes development by creating an account on GitH
 
 ---
 
+**[I don't believe in Security updates. $180 USD in Bitcoin if you prove me wrong](https://news.ycombinator.com/item?id=51061244)**
+
+A folder of static files as a bootable x86-64 HTTPS server of a few KB. Serves https://15kb.org/ - FileSherlock/k15
+
+⬆️ 2 • 💬 1 • 50m ago • [GitHub](https://github.com/FileSherlock/k15/tree/bounty)
+
+---
+
 **[Zero-knowledge proofs that an XOR seed split recovers your Bitcoin key](https://news.ycombinator.com/item?id=50985924)**
 
 Open-source research lab for XOR secret sharing, verifiable Bitcoin key backups and BIP-39 entropy splitting. Self-contained, offline-first and reproducible. - hatgit/HatXOR
@@ -269,7 +281,7 @@ Open-source research lab for XOR secret sharing, verifiable Bitcoin key backups 
 
 Contribute to Croasdell/btc-php-quantum-proof development by creating an account on GitHub.
 
-⬆️ 1 • 💬 0 • 1d ago • [GitHub](https://github.com/Croasdell/btc-php-quantum-proof)
+⬆️ 1 • 💬 0 • 2d ago • [GitHub](https://github.com/Croasdell/btc-php-quantum-proof)
 
 ---
 
@@ -281,7 +293,7 @@ Contribute to Croasdell/btc-php-quantum-proof development by creating an account
 
 **[Show HN: 16 years of Hacker News predictions (2010–2027) on a 3D timeline](https://news.ycombinator.com/item?id=51007466)**
 
-⬆️ 4 • 💬 1 • 3d ago • [momentlanes.app](https://momentlanes.app/?example=hn-predictions-history)
+⬆️ 4 • 💬 1 • 4d ago • [momentlanes.app](https://momentlanes.app/?example=hn-predictions-history)
 
 ---
 
@@ -303,13 +315,53 @@ Bitcoin fell 31.5%, the most of 12 coins, and all 11 altcoins came back faster. 
 
 ## YouTube Videos: "bitcoin"
 
+**[BITCOIN JUST CRASHED.... BUT EVERYONE IS MISSING SOMETHING HUGE!!](https://www.youtube.com/watch?v=wwVVTASbUsE)**
+
+TRADE ON BYDFI, YUBIT, ETC! THE LINKTREE HAS ALL THE LINKS YOU NEED! https://linktr.ee/Myfinancialfriend If you want to ...
+
+📺 My Financial Friend
+
+👁️ 1K • 👍 160 • 💬 10 • ⏱️ 14:56 • 1h ago
+
+---
+
 **[If You Watch One Bitcoin Video Before 2027, Watch This.](https://www.youtube.com/watch?v=bUUjQiyxbS4)**
 
 2026 was one of the worst years in Bitcoin history. The price got cut in half, we called the bottom about a dozen times, and nearly ...
 
 📺 Simply Bitcoin
 
-👁️ 24K • 👍 862 • 💬 119 • ⏱️ 59:58 • 14h ago
+👁️ 29K • 👍 993 • 💬 138 • ⏱️ 59:58 • 21h ago
+
+---
+
+**[BITCOIN: This Is HUGE... And NOBODY Is Paying Attention!](https://www.youtube.com/watch?v=vDOJXo0T8m4)**
+
+Opening Statement & Video Context 0:00-3:59 The Cyclical Deadline Is Almost Upon Us 3:59-8:15 The First Bottom Confirmation ...
+
+📺 Wolves of Crypto
+
+👁️ 2K • 👍 198 • 💬 24 • ⏱️ 16:12 • 3h ago
+
+---
+
+**[🚀 Bitcoin Just Broke A Record On This Line](https://www.youtube.com/watch?v=bmOLssLyBis)**
+
+Automatic Copy Trading: https://the-bitcoin-strategy.com/r/blJgZ3ZZ On December 5, 2026, Bitcoin was 37 % below its 200-week ...
+
+📺 Bitcoin Strategy
+
+👁️ 428 • 👍 34 • 💬 3 • ⏱️ 6:55 • 2h ago
+
+---
+
+**[Bitcoin Is Trapping Everyone](https://www.youtube.com/watch?v=eHloFkQXKK8)**
+
+Bitcoin Is Trapping Everyone FREE Crypto Updates & Trade Setups on Telegram: https://t.me/mistercryptolimited ⭐ Trade ...
+
+📺 Mister Crypto
+
+👁️ 4K • 👍 119 • 💬 18 • ⏱️ 8:45 • 8h ago
 
 ---
 
@@ -319,7 +371,7 @@ Into The Cryptoverse Premium SALE (Use Code HOLIDAY at checkout) — Quantitativ
 
 📺 Benjamin Cowen
 
-👁️ 111K • 👍 4K • 💬 139 • ⏱️ 13:24 • 14h ago
+👁️ 136K • 👍 5K • 💬 150 • ⏱️ 13:24 • 21h ago
 
 ---
 
@@ -329,27 +381,27 @@ Bitcoin just fell from $126000 to under $41000, about two-thirds of its value go
 
 📺 Simply Bitcoin
 
-👁️ 34K • 👍 893 • 💬 97 • ⏱️ 12:23 • 1d ago
+👁️ 35K • 👍 915 • 💬 97 • ⏱️ 12:23 • 1d ago
 
 ---
 
-**[BITCOIN UPDATE: BLACKROCK STARTED BUYING HERE!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=A2inSFhmzHY)**
+**[You Won&#39;t Believe WHO Spent $500M on A SECRET ATTACK on Bitcoin...](https://www.youtube.com/watch?v=QssbFL_H9qM)**
 
-BITCOIN UPDATE: BLACKROCK STARTED BUYING HERE!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+Bitcoin's quantum security debate took another turn after Anthropic published Claude's research notes reviewing a proposed ...
 
-📺 Crypto World
+📺 Simply Bitcoin
 
-👁️ 12K • 👍 311 • 💬 61 • ⏱️ 21:51 • 12h ago
+👁️ 43K • 👍 2K • 💬 101 • ⏱️ 14:29 • 2d ago
 
 ---
 
-**[Bitcoin: $93,000 Target For 2027 &amp; Why January 2 Changes Everything](https://www.youtube.com/watch?v=cVIsD8nVddw)**
+**[Tom Lee &amp; Matt Hougan Makes a BOLD Prediction About the Next Market Rally](https://www.youtube.com/watch?v=chcKJfHDe-c)**
 
-Join the Crypto Kids Club: https://t.me/CryptoKidsClubBot WEEX: https://cryptokid.io/WEEX-Bonus Create Your Account!
+My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
 
-📺 Crypto Kid
+📺 Crypto Nutshell
 
-👁️ 5K • 👍 213 • 💬 6 • ⏱️ 13:19 • 11h ago
+👁️ 4K • 👍 76 • 💬 1 • ⏱️ 22:30 • 10h ago
 
 ---
 
@@ -359,47 +411,7 @@ Bitcoin was supposed to be outside the financial system's control. One trading f
 
 📺 Andrei Jikh
 
-👁️ 40K • 👍 851 • 💬 22 • ⏱️ 1:05 • 13h ago
-
----
-
-**[Bitcoin: &#39;Twas The Night Before Christmas](https://www.youtube.com/watch?v=nV7tjtX9bRE)**
-
-Into The Cryptoverse Premium SALE (Use Code HOLIDAY at checkout) — Quantitative market analysis, proprietary risk metrics, ...
-
-📺 Benjamin Cowen
-
-👁️ 173K • 👍 6K • 💬 205 • ⏱️ 16:46 • 1d ago
-
----
-
-**[THE BITCOIN CHRISTMAS TRAP REPEATS...](https://www.youtube.com/watch?v=xn1dprYrYLk)**
-
-WEEX: https://www.weex.com/events/promo/cryptorover-2?vipCode=00dt&qrType=activity VIP 4 + up to 45 USDT trial fund ...
-
-📺 Crypto Rover
-
-👁️ 22K • 👍 660 • 💬 35 • ⏱️ 11:36 • 23h ago
-
----
-
-**[Why Bitcoin Crashes Every 4 Years](https://www.youtube.com/watch?v=eE1xoZ1qQwU)**
-
-In 2025, a lot of people said Bitcoin's four-year cycle was dead. Then Bitcoin peaked 534 days after the halving and fell 68%, right ...
-
-📺 Joe Burnett
-
-👁️ 36K • 👍 781 • 💬 52 • ⏱️ 12:04 • 2d ago
-
----
-
-**[The Power Law Says Bitcoin Is Still Destined for $300k](https://www.youtube.com/watch?v=CEnNYec2qt4)**
-
-CHECK OUT TBL PULSE: https://thebitcoinlayer.com/ In this episode, Nik welcomes back Dr. Stephen Perrenod, astrophysicist ...
-
-📺 The Bitcoin Layer
-
-👁️ 12K • 👍 269 • 💬 35 • ⏱️ 44:05 • 2d ago
+👁️ 52K • 👍 1K • 💬 25 • ⏱️ 1:05 • 20h ago
 
 ---
 
