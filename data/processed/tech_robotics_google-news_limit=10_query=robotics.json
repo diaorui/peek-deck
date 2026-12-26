@@ -5,26 +5,6 @@
   "search_query": "robotics",
   "articles": [
     {
-      "headline": "Season's Greetings in Video Form From Your Robot Friends Around the Globe",
-      "source": "IEEE Spectrum",
-      "source_url": "https://spectrum.ieee.org",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JdkNyVGNDWVNNMVZOODZJTENlTER4WjNNWmMzRkczSDlDd2pkR1Eybk9PcnNGbTIxc3IzaWN2S1QxWVZvN3BQaS1DSC1jakl5UjZOS3g2MkduTUlQR2t0bnNXVmZ2U094bnNj?oc=5",
-      "pub_date": 1798218144.0,
-      "article_url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
-      "image": "https://spectrum.ieee.org/media-library/image.gif?id=68995996&width=1200&height=600&coordinates=0%2C177%2C0%2C177",
-      "description": "Your weekly selection of awesome robot holiday videos"
-    },
-    {
-      "headline": "Wheels Over Legs: How Humanoid Robots Are Finally Getting to Work",
-      "source": "IEEE Spectrum",
-      "source_url": "https://spectrum.ieee.org",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IUDVmZDBZbWRTWHE2ZjNGZ2diMkt0VUYwbFpROG80RV9oRWlKMFBNXzE1ajNnbURKVzNvb0JXa3F3ZzJacXhLWFNyT3ZTXzF2ckt2aHVHbS16Q2NH?oc=5",
-      "pub_date": 1798120943.0,
-      "article_url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
-      "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68933859&width=1200&height=600&coordinates=0%2C255%2C0%2C256",
-      "description": "2027 will see more wheeled humanoids in a bid to improve safety"
-    },
-    {
       "headline": "Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces",
       "source": "Fortune",
       "source_url": "https://fortune.com",
@@ -35,14 +15,34 @@
       "description": "\"In that [robot] form, the patients felt no shame in expressing their answers,\" John Healy says."
     },
     {
-      "headline": "Exclusive: Foundry Robotics Secures $40M from Palmer Luckey\u2019s Erebor",
-      "source": "Tectonic Defense",
-      "source_url": "https://www.tectonicdefense.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVFRyUXVzSjcySmJkbUctQ0ptbjduOTJWb2FWRnRxQk9lNEZLT1JIVXA0RnpPdk9QQ1pxTWIwdjlqRm5DaGYxVHExSGVlN0pZQktZSldhV1RYUzl3QjZZUjlGN21FSEhMVUlzQ0ZoenFWVkJEVHBtSmMtVU4xZWlxaTVhTzNneHdUSHZFVDVxN3FOWEtIVkFSckxGckdoTmc?oc=5",
-      "pub_date": 1798046173.0,
-      "article_url": "https://www.tectonicdefense.com/exclusive-foundry-robotics-secures-40m-from-palmer-luckeys-erebor/",
-      "image": "https://www.tectonicdefense.com/wp-content/uploads/2026/12/foundryroboticserebor.jpg",
-      "description": "Looks like Palmer Claus is getting an early start on his Christmas deliveries\u2014and the stockings hung up in the new-age robo-factories are getting mighty"
+      "headline": "I Touched the Future With Robotic Hands at the Humanoids Summit",
+      "source": "CNET",
+      "source_url": "https://www.cnet.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaEZneEc5azdYMThXbXd0XzY2ZWk2S2RhSzFQYThNTVJWeGpUUGZWSmlfaHBiYWQwME92TkUycUkzZEN1M3pVT3c3ZHRCem12QjJlangyTGdXQTRzQjlsemNhWmpmZllDUk80Zkowb20wYXlWbXNqeTd5Z0YtUXRSRXFqbl83LXFJLW55b2FSUGV3a2JRNkZ3?oc=5",
+      "pub_date": 1798291927.0,
+      "article_url": "https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/hero_hondaRobotics_humanoids_summit.jpg",
+      "description": "I controlled robot hands while wearing haptic gloves and was left wondering how these technologies will affect the future of labor."
+    },
+    {
+      "headline": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZXVqUHJXU3pGMUd1VmFIR1VxbWpfdGNjVXlsRUtpN0cxQ3JLS2p0R3lGam9xeENSNTFTM3ZmRGlVYk9ZR0Zwc0Vnc1ZDLUZGbWw4bzBOSmRyRGtIVzdPSlFqRGVNZTJFUFVDWUNhTGVBVzkzcHBuZk5GMklSTld0Z3dGR3o4Q1phUXJKU2VCZDBVNU5POEF0Nnk4TFJwVmFCVjBGaGRaY0ptWmlBQ0VxWg?oc=5",
+      "pub_date": 1798089840.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Season's Greetings in Video Form From Your Robot Friends Around the Globe",
+      "source": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JdkNyVGNDWVNNMVZOODZJTENlTER4WjNNWmMzRkczSDlDd2pkR1Eybk9PcnNGbTIxc3IzaWN2S1QxWVZvN3BQaS1DSC1jakl5UjZOS3g2MkduTUlQR2t0bnNXVmZ2U094bnNj?oc=5",
+      "pub_date": 1798218144.0,
+      "article_url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+      "image": "https://spectrum.ieee.org/media-library/image.gif?id=68995996&width=1200&height=600&coordinates=0%2C177%2C0%2C177",
+      "description": "Your weekly selection of awesome robot holiday videos"
     },
     {
       "headline": "Santa's new helpers: Robots, AI and autonomous trucks",
@@ -75,6 +75,16 @@
       "description": "Researchers have developed a weird-looking robotic muscle that could lead to more lifelike robots in the future."
     },
     {
+      "headline": "Foundry Robotics plans to double workforce after $40 million financing from Palmer Luckey's bank",
+      "source": "The Business Journals",
+      "source_url": "https://www.bizjournals.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb3QwOGhIYmo2cHpxNWhZTWtOcVZTeldGZUp3QkFuZGQyYTBDUXo2ZDVTR2JXMVVEN2F2akh0Wm5QNGNIUWgxWW5XTWc1RDc2aFB4NDhCMU9SeF9sVmlyTUt3ZlRfTmlZN3hHVTItaGVoRUw2bnlUZjdBb2R5MGxGdWt4WTl6R0xhN2h6TFptXzNBODFtQ1lfMnRhQVZvYnJjRnNpaERMOA?oc=5",
+      "pub_date": 1798061280.0,
+      "article_url": "https://www.bizjournals.com/sanfrancisco/news/2026/12/23/foundry-robotics-erebor-funding-emeryville.html",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "New Air Force org aims to unify service-wide drone, robotics work",
       "source": "DefenseScoop",
       "source_url": "https://defensescoop.com",
@@ -85,26 +95,16 @@
       "description": "The service cut the ribbon on the Autonomous Warfare Integration Cell in December 2026, an Air Force spokesperson said."
     },
     {
-      "headline": "US Army seeks to equip robotic ground vehicles with mobile air defense weapons",
-      "source": "Interesting Engineering",
-      "source_url": "https://interestingengineering.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTUg3Z0lZcWNPSEwzajU2blJ2c1JmZGNkUXFxSDZ1eVFyYms3UjZ1RHV1N0tXd0s1UksxcmpMWGFSeXJBVF82WGdNanBadUo2NlVUYms1clNKdXIyRFhkZVFTQ1JRZ0pyZ1VZYzlZV3M4alN0SUxTNWNUaEZxdmxHYVlLQVJIMzVsMEFudU1YR1k?oc=5",
-      "pub_date": 1798171860.0,
-      "article_url": "https://interestingengineering.com/military/us-army-mobile-air-defense-robotic-vehicles",
-      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/robotic-ground-vehicle.jpg",
-      "description": "The Army's M-SHORAD Increment 4 program could bring air defense weapons to Infantry Squad Vehicles and robotic combat platforms."
-    },
-    {
-      "headline": "These Two Startups\u2019 Robots May Seem Boring But They\u2019re Earning Strong Revenue",
-      "source": "The Information",
-      "source_url": "https://www.theinformation.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT2h1cVVFajA1R2ZHMDBBektwMUF4b1BuZjhuNlNUSExRYkxQdE9YeTIwQkx2VTlsdWVteE5ZMWdGSV9pXzJYVmFjUTR4M2FKdmFRWmVyMzRCNTBVS0JRUzgzVFFpYklhT2hfZUdXVU5ZZlVqamZ1Yk1wZ2RvbWg2QWV3R2ZxcTdnVk1DRXAtUkVITzlaQmpmQnZZRGRkTkV3TVNDN25EcmtqNFM2RkVzZFZoelg?oc=5",
-      "pub_date": 1798056060.0,
-      "article_url": "https://www.theinformation.com/newsletters/the-electric/two-startups-robots-may-seem-boring-earning-strong-revenue",
-      "image": "https://tii.imgix.net/production/articles/18426/f4af6050-a99b-4764-be40-cd5660a2bb50-QXJWVD.jpeg?fm=jpg&auto=compress&w=1200&frame=0",
-      "description": "For 11 years, Karl Iagnemma worked at a string of startups attempting to deliver driverless cars that could go anywhere. None of the efforts succeeded. Then, in 2024, he settled on a product that he says has been much more of a commercial sure thing\u2014driverless forklifts."
+      "headline": "Agility Robotics resumes rally on factory deployment hopes, Morgan Stanley nod (AGLT)",
+      "source": "Seeking Alpha",
+      "source_url": "https://seekingalpha.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYmhfQXpESHVFRWhsWDdaUVU4V3RYM3pybW81T2hvcVpJQnJVYXAtd21LaHhnZ0h0MjRiNjFyRno2ODVkQTRPeWE4eGlGN2FQbjF3NDhjZHJuVWZhWk52ZmdDVkQ1c3JYS19HeFZPYkhvcXd0SnlzM3VORUMwbnNKRHdCRk1PWEYyZE1iUUE4WGMyOVBEaHZOT0FuTWhaUWxNR0sxczFOaW1oQ25vYVczc1hGUzRmQQ?oc=5",
+      "pub_date": 1798128697.0,
+      "article_url": "https://seekingalpha.com/news/4686653-agility-robotics-resumes-rally-on-factory-deployment-hopes-morgan-stanley-nod",
+      "image": null,
+      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-26T15:04:41.733693+00:00"
+  "fetched_at": "2026-12-26T19:34:02.712962+00:00"
 }

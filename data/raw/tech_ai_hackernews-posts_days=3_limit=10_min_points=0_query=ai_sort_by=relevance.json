@@ -5,26 +5,12 @@
   "days": 3,
   "posts": [
     {
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "hn_url": "https://news.ycombinator.com/item?id=51027595",
-      "author": "jorispeeters",
-      "points": 1981,
-      "num_comments": 707,
-      "created_at": "2026-12-23T19:17:45Z",
-      "object_id": "51027595",
-      "image": "https://img.semafor.com/4657f89ce21a870b257e104ead9824d490bb88de-5602x3735.jpg?rect=0,398,5602,2941&w=1200&h=630&q=75&auto=format",
-      "description": "\u201cWe\u2019re in coalition-building mode,\u201d one advocate said.",
-      "favicon": "https://www.semafor.com/apple-touch-icon.png",
-      "site_name": "semafor.com"
-    },
-    {
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "hn_url": "https://news.ycombinator.com/item?id=51036170",
       "author": "theanonymousone",
-      "points": 1277,
-      "num_comments": 750,
+      "points": 1281,
+      "num_comments": 754,
       "created_at": "2026-12-24T11:33:09Z",
       "object_id": "51036170",
       "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
@@ -33,26 +19,12 @@
       "site_name": "Vector Wire"
     },
     {
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "hn_url": "https://news.ycombinator.com/item?id=51026332",
-      "author": "hubraumhugo",
-      "points": 493,
-      "num_comments": 247,
-      "created_at": "2026-12-23T17:46:50Z",
-      "object_id": "51026332",
-      "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
-      "description": "I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.",
-      "favicon": "https://www.adriankrebs.ch/favicon.svg?v=2",
-      "site_name": "adriankrebs.ch"
-    },
-    {
       "title": "A full 0-click AirDrop chain from a TLS bug",
       "url": "https://calif.io/research/airdrop",
       "hn_url": "https://news.ycombinator.com/item?id=51043148",
       "author": "tech234a",
-      "points": 447,
-      "num_comments": 133,
+      "points": 452,
+      "num_comments": 134,
       "created_at": "2026-12-24T21:42:31Z",
       "object_id": "51043148",
       "image": "https://calif.io/og/airdrop.jpg",
@@ -61,11 +33,25 @@
       "site_name": "Calif"
     },
     {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "hn_url": "https://news.ycombinator.com/item?id=51062875",
+      "author": "ksec",
+      "points": 394,
+      "num_comments": 152,
+      "created_at": "2026-12-26T16:19:19Z",
+      "object_id": "51062875",
+      "image": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
+      "description": "Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.",
+      "favicon": "https://epoch.ai/favicon.svg",
+      "site_name": "Epoch AI"
+    },
+    {
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
       "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "hn_url": "https://news.ycombinator.com/item?id=51028083",
       "author": "rtam07",
-      "points": 218,
+      "points": 219,
       "num_comments": 109,
       "created_at": "2026-12-23T19:56:25Z",
       "object_id": "51028083",
@@ -79,7 +65,7 @@
       "url": "https://news.ycombinator.com/item?id=51039208",
       "hn_url": "https://news.ycombinator.com/item?id=51039208",
       "author": "tabs_and_coffee",
-      "points": 135,
+      "points": 136,
       "num_comments": 130,
       "created_at": "2026-12-24T15:58:39Z",
       "object_id": "51039208",
@@ -121,7 +107,7 @@
       "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
       "hn_url": "https://news.ycombinator.com/item?id=51051727",
       "author": "saikatsg",
-      "points": 77,
+      "points": 78,
       "num_comments": 8,
       "created_at": "2026-12-25T17:35:19Z",
       "object_id": "51051727",
@@ -143,9 +129,23 @@
       "description": "A survivor's guide to coding when the robots are helping (badly)",
       "favicon": "https://substackcdn.com/image/fetch/$s_!AiUt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5cd7fac-a4a0-44f9-b882-fe20e876b0ed%2Fapple-touch-icon-57x57.png",
       "site_name": "blog.remote-mcp.com"
+    },
+    {
+      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+      "url": "https://gpumart.com/listings",
+      "hn_url": "https://news.ycombinator.com/item?id=51027798",
+      "author": "marcyb5st",
+      "points": 63,
+      "num_comments": 99,
+      "created_at": "2026-12-23T19:34:22Z",
+      "object_id": "51027798",
+      "image": "https://gpumart.com/link-preview.jpg",
+      "description": "Browse GPUs, CPUs, memory, hardware components and colocation listings on GPU Mart.",
+      "favicon": "https://gpumart.com/apple-touch-icon.png",
+      "site_name": "gpumart.com"
     }
   ],
-  "total_hits": 511,
+  "total_hits": 496,
   "has_metadata": true,
-  "fetched_at": "2026-12-26T15:04:27.191322+00:00"
+  "fetched_at": "2026-12-26T19:33:38.351130+00:00"
 }

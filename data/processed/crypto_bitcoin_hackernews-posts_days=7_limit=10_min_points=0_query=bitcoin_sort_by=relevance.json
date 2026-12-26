@@ -9,7 +9,7 @@
       "url": "https://www.washingtonpost.com/opinions/2026/12/25/ai-bitcoin-digital-currency-is-dead-long-may-it-live/",
       "hn_url": "https://news.ycombinator.com/item?id=51052450",
       "author": "bookofjoe",
-      "points": 10,
+      "points": 11,
       "num_comments": 2,
       "created_at": "2026-12-25T18:40:29Z",
       "object_id": "51052450",
@@ -33,6 +33,20 @@
       "site_name": "GitHub"
     },
     {
+      "title": "I don't believe in Security updates. $180 USD in Bitcoin if you prove me wrong",
+      "url": "https://github.com/FileSherlock/k15/tree/bounty",
+      "hn_url": "https://news.ycombinator.com/item?id=51061244",
+      "author": "File_Sherlock",
+      "points": 3,
+      "num_comments": 2,
+      "created_at": "2026-12-26T14:14:11Z",
+      "object_id": "51061244",
+      "image": "https://opengraph.githubassets.com/52b5ed17e3f8ac79f8d5403bc464a878742040dbfec0cd7e55555fe4cf98e3db/FileSherlock/k15",
+      "description": "A folder of static files as a bootable x86-64 HTTPS server of a few KB. Serves https://15kb.org/ - FileSherlock/k15",
+      "favicon": "https://github.githubassets.com/favicons/favicon.png",
+      "site_name": "GitHub"
+    },
+    {
       "title": "Notes on a design for a Bitcoin cryptography upgrade",
       "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade",
       "hn_url": "https://news.ycombinator.com/item?id=51032204",
@@ -43,20 +57,6 @@
       "object_id": "51032204",
       "image": "https://opengraph.githubassets.com/b287b3f146653696bfc5018f7fc2577c072eea5acb7f70b9fb5916574e6e1928/anthropics/crypto-notes",
       "description": "Contribute to anthropics/crypto-notes development by creating an account on GitHub.",
-      "favicon": "https://github.githubassets.com/favicons/favicon.png",
-      "site_name": "GitHub"
-    },
-    {
-      "title": "I don't believe in Security updates. $180 USD in Bitcoin if you prove me wrong",
-      "url": "https://github.com/FileSherlock/k15/tree/bounty",
-      "hn_url": "https://news.ycombinator.com/item?id=51061244",
-      "author": "File_Sherlock",
-      "points": 2,
-      "num_comments": 1,
-      "created_at": "2026-12-26T14:14:11Z",
-      "object_id": "51061244",
-      "image": "https://opengraph.githubassets.com/52b5ed17e3f8ac79f8d5403bc464a878742040dbfec0cd7e55555fe4cf98e3db/FileSherlock/k15",
-      "description": "A folder of static files as a bootable x86-64 HTTPS server of a few KB. Serves https://15kb.org/ - FileSherlock/k15",
       "favicon": "https://github.githubassets.com/favicons/favicon.png",
       "site_name": "GitHub"
     },
@@ -115,37 +115,9 @@
       "description": null,
       "favicon": "https://momentlanes.app/icons/apple-touch-icon.png",
       "site_name": "momentlanes.app"
-    },
-    {
-      "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "hn_url": "https://news.ycombinator.com/item?id=50968353",
-      "author": "f6v",
-      "points": 1893,
-      "num_comments": 564,
-      "created_at": "2026-12-19T18:29:30Z",
-      "object_id": "50968353",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": null
-    },
-    {
-      "title": "Altcoins in the December 2026 crash: 12 coins, real prices, leverage",
-      "url": "https://signalcheckerhq.org/research/altcoins-crash-december-2026/",
-      "hn_url": "https://news.ycombinator.com/item?id=51039139",
-      "author": "signalcheckerhq",
-      "points": 2,
-      "num_comments": 0,
-      "created_at": "2026-12-24T15:55:13Z",
-      "object_id": "51039139",
-      "image": "https://signalcheckerhq.org/assets/img/og/research-alt-dec-2026.webp",
-      "description": "Bitcoin fell 31.5%, the most of 12 coins, and all 11 altcoins came back faster. On real Coinbase prices, 50% of 10x longs opened Dec 1\u201311 were liquidated within a week.",
-      "favicon": "https://signalcheckerhq.org/assets/img/app-180.png",
-      "site_name": "signalcheckerhq.org"
     }
   ],
-  "total_hits": 10,
+  "total_hits": 8,
   "has_metadata": true,
-  "fetched_at": "2026-12-26T15:04:25.320709+00:00"
+  "fetched_at": "2026-12-26T19:33:37.208377+00:00"
 }
