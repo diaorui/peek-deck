@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-26T15:05:02.547374+00:00'
+updated: '2026-12-26T19:34:05.058361+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- social
-- news
 - videos
+- news
+- social
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 26, 2026 15:04 UTC):** Top headline: "Season's Greetings in Video Form From Your Robot Friends Around the Globe" (IEEE Spectrum).
+**Summary (as of Dec 26, 2026 19:34 UTC):** Top headline: "Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces" (Fortune).
 
-**Last Updated:** December 26, 2026 at 15:05 UTC  
+**Last Updated:** December 26, 2026 at 19:34 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -112,22 +112,6 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
-**[Season's Greetings in Video Form From Your Robot Friends Around the Globe](https://spectrum.ieee.org/video-friday-christmas-robot-2026)**
-
-Your weekly selection of awesome robot holiday videos
-
-IEEE Spectrum • 22h ago
-
----
-
-**[Wheels Over Legs: How Humanoid Robots Are Finally Getting to Work](https://spectrum.ieee.org/wheeled-humanoid-robot)**
-
-2027 will see more wheeled humanoids in a bid to improve safety
-
-IEEE Spectrum • 2d ago
-
----
-
 **[Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces](https://fortune.com/2026/12/25/elderly-prefer-robots-healthcare-intel-robotics-chief-if-faces/)**
 
 "In that [robot] form, the patients felt no shame in expressing their answers," John Healy says.
@@ -136,11 +120,25 @@ Fortune • 1d ago
 
 ---
 
-**[Exclusive: Foundry Robotics Secures $40M from Palmer Luckey’s Erebor](https://www.tectonicdefense.com/exclusive-foundry-robotics-secures-40m-from-palmer-luckeys-erebor/)**
+**[I Touched the Future With Robotic Hands at the Humanoids Summit](https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/)**
 
-Looks like Palmer Claus is getting an early start on his Christmas deliveries—and the stockings hung up in the new-age robo-factories are getting mighty
+I controlled robot hands while wearing haptic gloves and was left wondering how these technologies will affect the future of labor.
 
-Tectonic Defense • 2d ago
+CNET • 6h ago
+
+---
+
+**[Renesas to Develop Humanoid Chips With Robotics Startup Atom](https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom)**
+
+Bloomberg.com • 2d ago
+
+---
+
+**[Season's Greetings in Video Form From Your Robot Friends Around the Globe](https://spectrum.ieee.org/video-friday-christmas-robot-2026)**
+
+Your weekly selection of awesome robot holiday videos
+
+IEEE Spectrum • 1d ago
 
 ---
 
@@ -166,6 +164,12 @@ Live Science • 2d ago
 
 ---
 
+**[Foundry Robotics plans to double workforce after $40 million financing from Palmer Luckey's bank](https://www.bizjournals.com/sanfrancisco/news/2026/12/23/foundry-robotics-erebor-funding-emeryville.html)**
+
+The Business Journals • 2d ago
+
+---
+
 **[New Air Force org aims to unify service-wide drone, robotics work](https://defensescoop.com/2026/12/23/new-air-force-org-aims-to-unify-service-wide-drone-robotics-work/)**
 
 The service cut the ribbon on the Autonomous Warfare Integration Cell in December 2026, an Air Force spokesperson said.
@@ -174,19 +178,9 @@ DefenseScoop • 2d ago
 
 ---
 
-**[US Army seeks to equip robotic ground vehicles with mobile air defense weapons](https://interestingengineering.com/military/us-army-mobile-air-defense-robotic-vehicles)**
+**[Agility Robotics resumes rally on factory deployment hopes, Morgan Stanley nod (AGLT)](https://seekingalpha.com/news/4686653-agility-robotics-resumes-rally-on-factory-deployment-hopes-morgan-stanley-nod)**
 
-The Army's M-SHORAD Increment 4 program could bring air defense weapons to Infantry Squad Vehicles and robotic combat platforms.
-
-Interesting Engineering • 1d ago
-
----
-
-**[These Two Startups’ Robots May Seem Boring But They’re Earning Strong Revenue](https://www.theinformation.com/newsletters/the-electric/two-startups-robots-may-seem-boring-earning-strong-revenue)**
-
-For 11 years, Karl Iagnemma worked at a string of startups attempting to deliver driverless cars that could go anywhere. None of the efforts succeeded. Then, in 2024, he settled on a product that he says has been much more of a commercial sure thing—driverless forklifts.
-
-The Information • 2d ago
+Seeking Alpha • 2d ago
 
 ---
 
@@ -194,23 +188,13 @@ The Information • 2d ago
 
 ## YouTube Videos: "robotics"
 
-**[iShowSpeed vs World&#39;s Most Athletic Robots..](https://www.youtube.com/watch?v=HvfY1vjP0EQ)**
+**[How The Tesla Bot Will Take Over in 2027](https://www.youtube.com/watch?v=-WLDlulHV-4)**
 
-tts donations here/ https://streamlabs.com/ishowspeed FOLLOW ME http://link.me/ishowspeed MERCH - https://speed.store/ ...
+Stop paying for multiple AI tools, get them all in one place for ~$10/mo → https://chatllm.abacus.ai/tts Last video: ...
 
-📺 IShowSpeed
+📺 The Tesla Space
 
-👁️ 2.5M • 👍 26K • 💬 2K • ⏱️ 8:11 • 5d ago
-
----
-
-**[Elon Musk&#39;s New Optimus Robot UPGRADE Is Shocking Everyone!](https://www.youtube.com/watch?v=RBpQ_GfNCBU)**
-
-Tesla's Optimus Gen 3 humanoid robot is getting the biggest upgrade in its short history, and the focus is not on the face or the ...
-
-📺 States 2050
-
-👁️ 149K • 👍 2K • 💬 95 • ⏱️ 25:44 • 6d ago
+👁️ 269K • 👍 3K • 💬 291 • ⏱️ 11:24 • 2d ago
 
 ---
 
@@ -220,7 +204,17 @@ Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Ber
 
 📺 Dwarkesh Patel
 
-👁️ 426K • 👍 4K • 💬 501 • ⏱️ 1:10:46 • 3d ago
+👁️ 432K • 👍 4K • 💬 507 • ⏱️ 1:10:46 • 4d ago
+
+---
+
+**[iShowSpeed vs World&#39;s Most Athletic Robots..](https://www.youtube.com/watch?v=HvfY1vjP0EQ)**
+
+tts donations here/ https://streamlabs.com/ishowspeed FOLLOW ME http://link.me/ishowspeed MERCH - https://speed.store/ ...
+
+📺 IShowSpeed
+
+👁️ 2.5M • 👍 27K • 💬 2K • ⏱️ 8:11 • 5d ago
 
 ---
 
@@ -230,7 +224,17 @@ Get a free 15-day trial of Odoo's all-in-one business solution and see how it ca
 
 📺 Linus Tech Tips
 
-👁️ 554K • 👍 10K • 💬 656 • ⏱️ 9:31 • 2d ago
+👁️ 564K • 👍 10K • 💬 663 • ⏱️ 9:31 • 3d ago
+
+---
+
+**[Elon Musk&#39;s New Optimus Robot UPGRADE Is Shocking Everyone!](https://www.youtube.com/watch?v=RBpQ_GfNCBU)**
+
+Tesla's Optimus Gen 3 humanoid robot is getting the biggest upgrade in its short history, and the focus is not on the face or the ...
+
+📺 States 2050
+
+👁️ 152K • 👍 2K • 💬 96 • ⏱️ 25:44 • 6d ago
 
 ---
 
@@ -238,17 +242,7 @@ Get a free 15-day trial of Odoo's all-in-one business solution and see how it ca
 
 📺 Smarttoy Ruko
 
-👁️ 897K • 👍 5K • 💬 1 • ⏱️ 0:24 • 6d ago
-
----
-
-**[Step Right Up... For Our Most Realistic Robot Yet! | Wētā Workshop](https://www.youtube.com/watch?v=8u4KjvSGkoY)**
-
-Our Robotics department has been up to all sort of things this year, including developing our very own WētāBot: a robot we can ...
-
-📺 Wētā Workshop
-
-👁️ 254K • 👍 5K • 💬 415 • ⏱️ 5:06 • 4d ago
+👁️ 903K • 👍 5K • 💬 1 • ⏱️ 0:24 • 6d ago
 
 ---
 
@@ -258,25 +252,17 @@ Watch this Christmas robot malfunction during a family holiday gathering. See th
 
 📺 soseriuzradio
 
-👁️ 695K • 👍 4K • 💬 877 • ⏱️ 0:13 • 23h ago
+👁️ 768K • 👍 4K • 💬 917 • ⏱️ 0:13 • 1d ago
 
 ---
 
-**[China has built an army of robot soldiers, US military is preparing with AI | On The Brink](https://www.youtube.com/watch?v=qSDsf6AefNU)**
+**[Step Right Up... For Our Most Realistic Robot Yet! | Wētā Workshop](https://www.youtube.com/watch?v=8u4KjvSGkoY)**
 
-China's military is developing humanoid robots capable of performing battlefield tasks, raising questions about how artificial ...
+Our Robotics department has been up to all sort of things this year, including developing our very own WētāBot: a robot we can ...
 
-📺 NewsNation
+📺 Wētā Workshop
 
-👁️ 234K • 👍 2K • 💬 474 • ⏱️ 5:33 • 5d ago
-
----
-
-**[What’s That Sound? Meet the R1 Robot Dog🐾 #robot #robotics #robotdog #R1RobotDog #ruko #unboxing](https://www.youtube.com/watch?v=CS6Q7R93Jng)**
-
-📺 Smarttoy Ruko
-
-👁️ 724K • 👍 4K • 💬 4 • ⏱️ 0:29 • 6d ago
+👁️ 257K • 👍 5K • 💬 420 • ⏱️ 5:06 • 4d ago
 
 ---
 
@@ -286,7 +272,17 @@ Next-Gen Tesla Optimus 3.0 Hand Destroy All Humanoid Robots! Tesla Optimus Gen 3
 
 📺 TESLA CAR WORLD
 
-👁️ 50K • 👍 461 • 💬 45 • ⏱️ 12:36 • 3d ago
+👁️ 50K • 👍 463 • 💬 46 • ⏱️ 12:36 • 3d ago
+
+---
+
+**[China has built an army of robot soldiers, US military is preparing with AI | On The Brink](https://www.youtube.com/watch?v=qSDsf6AefNU)**
+
+China's military is developing humanoid robots capable of performing battlefield tasks, raising questions about how artificial ...
+
+📺 NewsNation
+
+👁️ 237K • 👍 2K • 💬 503 • ⏱️ 5:33 • 6d ago
 
 ---
 

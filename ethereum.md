@@ -3,24 +3,24 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-26T15:05:02.545162+00:00'
+updated: '2026-12-26T19:34:05.054938+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
-- social
-- news
 - videos
 - cryptocurrency
+- news
+- social
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Dec 26, 2026 15:04 UTC):** Ethereum price is $1,584.82. Price change: -0.2% (24h), +2.2% (7d), -5.2% (30d), -41.4% (90d), -46.6% (1y). Market cap is $192.73B (rank #2). All-time high is $4,946.05 (-68.1% from current price). Top headline: "EthBench: how well does AI understand Ethereum?" (ethereum.org).
+**Summary (as of Dec 26, 2026 19:33 UTC):** Ethereum price is $1,584.82. Price change: +0.4% (24h), +2.5% (7d), -4.9% (30d), -41.3% (90d), -46.4% (1y). Market cap is $193.23B (rank #2). All-time high is $4,946.05 (-68.1% from current price). Top headline: "EthBench: how well does AI understand Ethereum?" (ethereum.org).
 
-**Last Updated:** December 26, 2026 at 15:05 UTC  
+**Last Updated:** December 26, 2026 at 19:34 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -44,17 +44,17 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Chart
 
-**24h:** -0.2%  
-**7d:** +2.2%  
-**30d:** -5.2%  
-**90d:** -41.4%  
-**1y:** -46.6%  
+**24h:** +0.4%  
+**7d:** +2.5%  
+**30d:** -4.9%  
+**90d:** -41.3%  
+**1y:** -46.4%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $192.73B
+**Market Cap:** $193.23B
 Rank #2
 
 **Circulating Supply:** 122,338,018 ETH
@@ -64,7 +64,7 @@ No max supply
 -68.1%
 
 **All-Time Low:** $0.43
-+363751.4%
++364693.7%
 
 ---
 
@@ -162,11 +162,27 @@ ethereum.org • 3d ago
 
 ---
 
-**[Bitmine Is Done Buying Ethereum. That's Why I'm Not Buying Bitmine.](https://finance.yahoo.com/markets/crypto/articles/bitmine-done-buying-ethereum-thats-132802098.html)**
+**[We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas](https://finance.yahoo.com/markets/crypto/articles/asked-ai-1-000-bitcoin-120716553.html)**
+
+A hypothetical $1,000 XRP purchase would grow to $1,839 in ChatGPT’s central scenario by Christmas 2027. Ethereum finishes second at $1,590, ahead of Bitcoin at…
+
+Yahoo Finance • 1d ago
+
+---
+
+**[Bitmine Is Done Buying Ethereum. That's Why I'm Not Buying Bitmine.](https://www.fool.com/investing/2026/12/26/bitmine-is-done-buying-ethereum-that-s-why-i-m-not-buying-bitmine/)**
 
 With its 5% target reached, the largest Ethereum treasury company has stopped adding to its position. So what's the case for buying Bitmine now?
 
-Yahoo Finance • 1h ago
+The Motley Fool • 6h ago
+
+---
+
+**[Are Bitcoin & Ethereum Preparing For Another Crash?](https://www.tradingview.com/news/coinpedia:1cce842a5094b:0-are-bitcoin-ethereum-preparing-for-another-crash/)**
+
+Bitcoin’s next move could test investors’ patience, with bearish technical signals clashing against longer-term recovery expectations.Meanwhile, Ethereum faces fresh uncertainty, BitMine’s compensation controversy raises eyebrows, and three market commentators offer competing perspectives on what 2…
+
+TradingView • 12h ago
 
 ---
 
@@ -176,25 +192,27 @@ CoinDesk • 1d ago
 
 ---
 
-**[Following concerns over AI and quantum computing, Ethereum enters “war mode”: What does this mean for investors?](https://www.moomoo.com/news/post/1008599815/following-concerns-over-ai-and-quantum-computing-ethereum-enters-war)**
+**[Has Holding Ethereum Instead of Bitcoin Been Worth the Extra Risk?](https://247wallst.com/investing/cryptocurrency/2026/12/26/has-holding-ethereum-instead-of-bitcoin-been-worth-the-extra-risk/)**
 
-Moomoo • 1h ago
+Ethereum beat Bitcoin over both completed halving cycles but has lagged since 2021. Here's how their returns and drawdowns compare.
 
----
-
-**[Are Bitcoin & Ethereum Preparing For Another Crash?](https://www.tradingview.com/news/coinpedia:1cce842a5094b:0-are-bitcoin-ethereum-preparing-for-another-crash/)**
-
-Bitcoin’s next move could test investors’ patience, with bearish technical signals clashing against longer-term recovery expectations.Meanwhile, Ethereum faces fresh uncertainty, BitMine’s compensation controversy raises eyebrows, and three market commentators offer competing perspectives on what 2…
-
-TradingView • 7h ago
+24/7 Wall St. • 1h ago
 
 ---
 
-**[Ethereum Access List Explained: EIP-2930 and Gas Costs](https://financefeeds.com/ethereum-access-list-transaction-storage-access/)**
+**[Lido Faces $289 Million Ethereum Validator Migration After Launchnodes Security Breach](https://financefeeds.com/lido-faces-289-million-ethereum-validator-migration-after-launchnodes-security-breach/)**
 
-Learn what an Ethereum access list is, how it works, and why transactions use it to declare account access and manage gas costs.
+Lido is withdrawing 1,164 Launchnodes validators holding 185,305 ETH after a breach; stETH yield may dip 9 bps while Lido seeks compensation.
 
-FinanceFeeds • 2d ago
+FinanceFeeds • 4h ago
+
+---
+
+**[Ethereum staking exit queue is nearly 8x larger than its entry queue](https://cryptobriefing.com/ethereum-staking-exit-queue-8x-entry/)**
+
+Ethereum's staking exit queue is nearly 8x its entry queue, with exits taking over 22 days while new validators get in within three days.
+
+Crypto Briefing • 3h ago
 
 ---
 
@@ -206,23 +224,9 @@ Decrypt • 2d ago
 
 ---
 
-**[Ethereum (ETH) Price Prediction: ETH holds $1,559 as Binance futures stay neutral and ETF flows start to improve](https://blockchain.news/news/20261226-price-prediction-eth-eth-holds-1559-as-binance-futures)**
-
-Ethereum is trading at $1,559.21, with spot price action still capped below the 50-day average at $1,651.01 and the upper Bollinger Band at $1,614.05. On...
-
-Blockchain News • 8h ago
-
----
-
 **[Eric Trump Said 'You Can Thank Me Later' Hours After $186M Ethereum Payout to Trump-Linked Wallets, ProPu](https://www.benzinga.com/crypto/cryptocurrency/26/12/64408789/eric-trump-said-you-can-thank-me-later-hours-after-186m-ethereum-payout-to-trump-linked-wallets-propublica-finds)**
 
-Benzinga • 2d ago
-
----
-
-**[Ethereum Outperforms Bitcoin as U.S. Spot Fund Flows Diverge and Lending Apps Withstand Crash](https://www.tipranks.com/news/ethereum-outperforms-bitcoin-as-u-s-spot-fund-flows-diverge-and-lending-apps-withstand-crash)**
-
-TipRanks • 2d ago
+Benzinga • 3d ago
 
 ---
 
@@ -236,7 +240,7 @@ Below $250K? Join the CoinPicks community https://www.skool.com/coinpicksgenesis
 
 📺 Alexander Lorenzo
 
-👁️ 7K • 👍 210 • 💬 11 • ⏱️ 15:39 • 18h ago
+👁️ 8K • 👍 237 • 💬 11 • ⏱️ 15:39 • 23h ago
 
 ---
 
@@ -246,37 +250,7 @@ In December, Bitcoin has lost about 17% and Ethereum only 6%. So is this finally
 
 📺 More Crypto Online
 
-👁️ 6K • 👍 176 • 💬 8 • ⏱️ 10:30 • 15h ago
-
----
-
-**[Crypto Live Trading || 26 DEC ||  @MrStarSahil   #bitcoin #ethereum #cryptotrading #Priceaction](https://www.youtube.com/watch?v=ay9POKY3Mjw)**
-
-TRADE IN CRYPTO AND GOLD SAFELY (CRYPTO/ Gold Token) :- https://india.delta.exchange/?code=JFWJTR Google ...
-
-📺 Mr Star Sahil
-
-👁️ 4K • 👍 899 • 1h ago
-
----
-
-**[🔥 Who Will Control Ethereum? - ETH Crypto Analysis](https://www.youtube.com/watch?v=9z28DFnWT6k)**
-
-Try Premium for 7 days: https://the-bitcoin-strategy.com/r/dqF7jBsH Data: EIP-8560 (penalty pause for double votes, January 7, ...
-
-📺 Bitcoin Strategy
-
-👁️ 1K • 👍 20 • 💬 2 • ⏱️ 12:15 • 19h ago
-
----
-
-**[Matt Hougan :&quot;My NEW Prediction For Ethereum &amp; Bitcoin&quot; [2026]](https://www.youtube.com/watch?v=WMyqYdsepn0)**
-
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
-
-📺 Crypto Nutshell
-
-👁️ 13K • 👍 147 • 💬 30 • ⏱️ 22:45 • 1d ago
+👁️ 8K • 👍 188 • 💬 13 • ⏱️ 10:30 • 19h ago
 
 ---
 
@@ -286,7 +260,17 @@ Tom Lee spent months telling everyone Ethereum was massively undervalued at $300
 
 📺 No Bs Crypto
 
-👁️ 24K • 👍 368 • 💬 53 • ⏱️ 15:24 • 1d ago
+👁️ 25K • 👍 375 • 💬 54 • ⏱️ 15:24 • 2d ago
+
+---
+
+**[🔥 Who Will Control Ethereum? - ETH Crypto Analysis](https://www.youtube.com/watch?v=9z28DFnWT6k)**
+
+Try Premium for 7 days: https://the-bitcoin-strategy.com/r/dqF7jBsH Data: EIP-8560 (penalty pause for double votes, January 7, ...
+
+📺 Bitcoin Strategy
+
+👁️ 2K • 👍 23 • 💬 2 • ⏱️ 12:15 • 23h ago
 
 ---
 
@@ -296,7 +280,17 @@ Just imagine how insane the cryptocurrency market is going to be in the middle o
 
 📺 The Modern Investor
 
-👁️ 7K • 👍 462 • 💬 63 • ⏱️ 32:53 • 1d ago
+👁️ 7K • 👍 483 • 💬 65 • ⏱️ 32:53 • 1d ago
+
+---
+
+**[Matt Hougan :&quot;My NEW Prediction For Ethereum &amp; Bitcoin&quot; [2026]](https://www.youtube.com/watch?v=WMyqYdsepn0)**
+
+My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
+
+📺 Crypto Nutshell
+
+👁️ 14K • 👍 153 • 💬 30 • ⏱️ 22:45 • 2d ago
 
 ---
 
@@ -306,7 +300,7 @@ BITCOIN UPDATE: BLACKROCK STARTED BUYING HERE!!! - Bitcoin News Today, Ethereum 
 
 📺 Crypto World
 
-👁️ 16K • 👍 347 • 💬 63 • ⏱️ 21:51 • 18h ago
+👁️ 18K • 👍 373 • 💬 64 • ⏱️ 21:51 • 23h ago
 
 ---
 
@@ -316,17 +310,27 @@ Ethereum is up more than 20% from the December low, and money is flowing back in
 
 📺 More Crypto Online
 
-👁️ 9K • 👍 223 • 💬 11 • ⏱️ 14:25 • 2d ago
+👁️ 10K • 👍 223 • 💬 13 • ⏱️ 14:25 • 2d ago
 
 ---
 
-**[Live Trading Tonight | BTC, ETH, SOL Futures in Real Time](https://www.youtube.com/watch?v=4L00t2jybv4)**
+**[Bitcoin &amp; Ethereum Price Analysis Today | Market Trend &amp; Next Move | BTC &amp; ETH Price Prediction 2026](https://www.youtube.com/watch?v=udh_SyuDtEY)**
 
-Daily crypto updates on Telegram: https://t.me/ttscryptolive Open your Shark Exchange account (code YXJ726): ...
+Bitcoin & Ethereum Price Analysis Today | Market Trend & Next Move | BTC & ETH Price Prediction 2026 Premium on Telegram ...
 
-📺 The Trading School
+📺 Crypto Gyan
 
-👁️ 4K • 👍 439 • 38m ago
+👁️ 976 • 👍 60 • ⏱️ 6:55 • 5h ago
+
+---
+
+**[Bitcoin Is Trapping You Right Now! (Breaking News For ETH)](https://www.youtube.com/watch?v=ECT8le7FJmQ)**
+
+Join the Crypto Kids Club: https://t.me/CryptoKidsClubBot WEEX: https://cryptokid.io/WEEX-Bonus Create Your Account!
+
+📺 Crypto Kid
+
+👁️ 13K • 👍 298 • 💬 41 • ⏱️ 16:07 • 1d ago
 
 ---
 

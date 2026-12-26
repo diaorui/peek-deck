@@ -3,24 +3,24 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-26T15:05:02.541179+00:00'
+updated: '2026-12-26T19:34:05.048768+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- social
-- news
 - videos
 - cryptocurrency
+- news
+- social
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 26, 2026 15:04 UTC):** Bitcoin price is $48,979.55. Price change: -0.4% (24h), +6.2% (7d), -17.7% (30d), -41.0% (90d), -43.9% (1y). Market cap is $992.08B (rank #1). All-time high is $126,080.00 (-60.9% from current price). Crypto Fear & Greed Index is 15 (Extreme Fear). Top headline: "Opinion | The battle for bitcoin’s future is about to begin" (The Washington Post).
+**Summary (as of Dec 26, 2026 19:34 UTC):** Bitcoin price is $49,219.12. Price change: +0.2% (24h), +6.6% (7d), -17.4% (30d), -40.8% (90d), -43.7% (1y). Market cap is $995.12B (rank #1). All-time high is $126,080.00 (-60.8% from current price). Crypto Fear & Greed Index is 15 (Extreme Fear). Top headline: "Opinion | The battle for bitcoin’s future is about to begin" (The Washington Post).
 
-**Last Updated:** December 26, 2026 at 15:05 UTC  
+**Last Updated:** December 26, 2026 at 19:34 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,33 +40,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $48,979.55
+### $49,219.12
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** -0.4%  
-**7d:** +6.2%  
-**30d:** -17.7%  
-**90d:** -41.0%  
-**1y:** -43.9%  
+**24h:** +0.2%  
+**7d:** +6.6%  
+**30d:** -17.4%  
+**90d:** -40.8%  
+**1y:** -43.7%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $992.08B
+**Market Cap:** $995.12B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--60.9%
+-60.8%
 
 **All-Time Low:** $67.81
-+72598.7%
++72821.4%
 
 ---
 
@@ -169,13 +169,29 @@ The Washington Post • 1d ago
 
 Debate over lost coins, encryption takes on urgency
 
-Newser • 16h ago
+Newser • 21h ago
 
 ---
 
-**[Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life](https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life)**
+**[Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds](https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds)**
 
 CoinDesk • 2h ago
+
+---
+
+**[China plans another drastic Bitcoin move after 5 years](https://finance.yahoo.com/markets/crypto/articles/china-plans-another-drastic-bitcoin-181500637.html)**
+
+China proposes expanding the definition of crypto mining activities.
+
+Yahoo Finance • 1h ago
+
+---
+
+**[US spot bitcoin ETFs head for first year of net outflows after $7.45 billion exit](https://finance.yahoo.com/markets/crypto/articles/us-spot-bitcoin-etfs-head-162950203.html)**
+
+US spot bitcoin exchange-traded funds (ETFs) are set to end 2026 with their first calendar year of net outflows. Investors pulled a net $7.45 billion from the funds this year through Thursday, December 24, according to Farside Investors data.The funds took in $35.25 billion in 2024, their launch year, and ...
+
+Yahoo Finance • 3h ago
 
 ---
 
@@ -183,21 +199,21 @@ CoinDesk • 2h ago
 
 The prominent start-up and venture investor, who has long been bullish on Bitcoin, has begun to sour on the world's largest cryptocurrency.
 
-The Motley Fool • 21h ago
-
----
-
-**[We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas](https://finance.yahoo.com/markets/crypto/articles/asked-ai-1-000-bitcoin-120716553.html)**
-
-A hypothetical $1,000 XRP purchase would grow to $1,839 in ChatGPT’s central scenario by Christmas 2027. Ethereum finishes second at $1,590, ahead of Bitcoin at…
-
-Yahoo Finance • 1d ago
+The Motley Fool • 1d ago
 
 ---
 
 **[Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’](https://www.forbes.com/sites/digital-assets/2026/12/25/satoshi-nakamoto-mystery-suddenly-deepens-as-bitcoin-price-braces-for-massive-2027-shock/)**
 
-Forbes • 18h ago
+Forbes • 23h ago
+
+---
+
+**[Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand](https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html)**
+
+Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.
+
+CNBC • 3d ago
 
 ---
 
@@ -205,31 +221,13 @@ Forbes • 18h ago
 
 An old ASRock H510 Pro BTC+ Bitcoin mining motherboard gets a second life as a $1,600 local AI server with six Intel Arc B580 GPUs and 72GB of combined VRAM
 
-Wccftech • 5h ago
+Wccftech • 9h ago
 
 ---
 
-**[Crypto's 12 biggest stories of 2026: From bitcoin's bear market to Strategy's BTC sales, tokenized stocks and the $6.3 billion Binance hack](https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061)**
+**[Beyond Bitcoin: Why Wall Street Is Warming to Hyperliquid's HYPE in the Crypto Winter](https://www.benzinga.com/crypto/26/12/64441776/beyond-bitcoin-why-wall-street-is-warming-to-hyperliquids-hype-in-the-crypto-winter)**
 
-The SEC's crypto guidance, a fight over stablecoin rewards, Tether's first full audit, and a record exchange hack were among the year's biggest developments.
-
-The Block • 20h ago
-
----
-
-**[Bitcoin: The Fed Stole Christmas](https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas)**
-
-BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas.
-
-Bitcoin Magazine • 1d ago
-
----
-
-**[Are Bitcoin & Ethereum Preparing For Another Crash?](https://www.tradingview.com/news/coinpedia:1cce842a5094b:0-are-bitcoin-ethereum-preparing-for-another-crash/)**
-
-Bitcoin’s next move could test investors’ patience, with bearish technical signals clashing against longer-term recovery expectations.Meanwhile, Ethereum faces fresh uncertainty, BitMine’s compensation controversy raises eyebrows, and three market commentators offer competing perspectives on what 2…
-
-TradingView • 7h ago
+Benzinga • 3h ago
 
 ---
 
@@ -241,7 +239,7 @@ TradingView • 7h ago
 
 Artificial intelligence is revealing the digital currency’s greatest strength to be its greatest weakness, too.
 
-⬆️ 10 • 💬 2 • 20h ago • [The Washington Post](https://www.washingtonpost.com/opinions/2026/12/25/ai-bitcoin-digital-currency-is-dead-long-may-it-live/)
+⬆️ 11 • 💬 2 • 1d ago • [The Washington Post](https://www.washingtonpost.com/opinions/2026/12/25/ai-bitcoin-digital-currency-is-dead-long-may-it-live/)
 
 ---
 
@@ -249,7 +247,15 @@ Artificial intelligence is revealing the digital currency’s greatest strength 
 
 Contribute to anthropics/crypto-notes development by creating an account on GitHub.
 
-⬆️ 4 • 💬 0 • 1d ago • [GitHub](https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade)
+⬆️ 4 • 💬 0 • 2d ago • [GitHub](https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade)
+
+---
+
+**[I don't believe in Security updates. $180 USD in Bitcoin if you prove me wrong](https://news.ycombinator.com/item?id=51061244)**
+
+A folder of static files as a bootable x86-64 HTTPS server of a few KB. Serves https://15kb.org/ - FileSherlock/k15
+
+⬆️ 3 • 💬 2 • 5h ago • [GitHub](https://github.com/FileSherlock/k15/tree/bounty)
 
 ---
 
@@ -258,14 +264,6 @@ Contribute to anthropics/crypto-notes development by creating an account on GitH
 Contribute to anthropics/crypto-notes development by creating an account on GitHub.
 
 ⬆️ 3 • 💬 0 • 2d ago • [GitHub](https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade)
-
----
-
-**[I don't believe in Security updates. $180 USD in Bitcoin if you prove me wrong](https://news.ycombinator.com/item?id=51061244)**
-
-A folder of static files as a bootable x86-64 HTTPS server of a few KB. Serves https://15kb.org/ - FileSherlock/k15
-
-⬆️ 2 • 💬 1 • 50m ago • [GitHub](https://github.com/FileSherlock/k15/tree/bounty)
 
 ---
 
@@ -297,20 +295,6 @@ Contribute to Croasdell/btc-php-quantum-proof development by creating an account
 
 ---
 
-**[Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)**
-
-⬆️ 1893 • 💬 564 • 6d ago
-
----
-
-**[Altcoins in the December 2026 crash: 12 coins, real prices, leverage](https://news.ycombinator.com/item?id=51039139)**
-
-Bitcoin fell 31.5%, the most of 12 coins, and all 11 altcoins came back faster. On real Coinbase prices, 50% of 10x longs opened Dec 1–11 were liquidated within a week.
-
-⬆️ 2 • 💬 0 • 1d ago • [signalcheckerhq.org](https://signalcheckerhq.org/research/altcoins-crash-december-2026/)
-
----
-
 ---
 
 ## YouTube Videos: "bitcoin"
@@ -321,7 +305,7 @@ TRADE ON BYDFI, YUBIT, ETC! THE LINKTREE HAS ALL THE LINKS YOU NEED! https://lin
 
 📺 My Financial Friend
 
-👁️ 1K • 👍 160 • 💬 10 • ⏱️ 14:56 • 1h ago
+👁️ 11K • 👍 354 • 💬 34 • ⏱️ 14:56 • 6h ago
 
 ---
 
@@ -331,7 +315,7 @@ TRADE ON BYDFI, YUBIT, ETC! THE LINKTREE HAS ALL THE LINKS YOU NEED! https://lin
 
 📺 Simply Bitcoin
 
-👁️ 29K • 👍 993 • 💬 138 • ⏱️ 59:58 • 21h ago
+👁️ 32K • 👍 1K • 💬 152 • ⏱️ 59:58 • 1d ago
 
 ---
 
@@ -341,37 +325,17 @@ Opening Statement & Video Context 0:00-3:59 The Cyclical Deadline Is Almost Upon
 
 📺 Wolves of Crypto
 
-👁️ 2K • 👍 198 • 💬 24 • ⏱️ 16:12 • 3h ago
+👁️ 7K • 👍 328 • 💬 36 • ⏱️ 16:12 • 7h ago
 
 ---
 
-**[🚀 Bitcoin Just Broke A Record On This Line](https://www.youtube.com/watch?v=bmOLssLyBis)**
+**[Bitcoin Broke Me in 2026](https://www.youtube.com/watch?v=IahEtvXGejY)**
 
-Automatic Copy Trading: https://the-bitcoin-strategy.com/r/blJgZ3ZZ On December 5, 2026, Bitcoin was 37 % below its 200-week ...
+GET A BITBOX HERE! https://bitbox.swiss/cheersjoe Code: CHEERSJOE 2026 nearly made me give up on Bitcoin. From the ...
 
-📺 Bitcoin Strategy
+📺 Joe Nakamoto
 
-👁️ 428 • 👍 34 • 💬 3 • ⏱️ 6:55 • 2h ago
-
----
-
-**[Bitcoin Is Trapping Everyone](https://www.youtube.com/watch?v=eHloFkQXKK8)**
-
-Bitcoin Is Trapping Everyone FREE Crypto Updates & Trade Setups on Telegram: https://t.me/mistercryptolimited ⭐ Trade ...
-
-📺 Mister Crypto
-
-👁️ 4K • 👍 119 • 💬 18 • ⏱️ 8:45 • 8h ago
-
----
-
-**[Bitcoin: The Ghost of Christmas Past](https://www.youtube.com/watch?v=Y9GgouRfpk0)**
-
-Into The Cryptoverse Premium SALE (Use Code HOLIDAY at checkout) — Quantitative market analysis, proprietary risk metrics, ...
-
-📺 Benjamin Cowen
-
-👁️ 136K • 👍 5K • 💬 150 • ⏱️ 13:24 • 21h ago
+👁️ 1K • 👍 155 • 💬 28 • ⏱️ 12:59 • 1h ago
 
 ---
 
@@ -381,7 +345,7 @@ Bitcoin just fell from $126000 to under $41000, about two-thirds of its value go
 
 📺 Simply Bitcoin
 
-👁️ 35K • 👍 915 • 💬 97 • ⏱️ 12:23 • 1d ago
+👁️ 36K • 👍 929 • 💬 98 • ⏱️ 12:23 • 2d ago
 
 ---
 
@@ -391,27 +355,47 @@ Bitcoin's quantum security debate took another turn after Anthropic published Cl
 
 📺 Simply Bitcoin
 
-👁️ 43K • 👍 2K • 💬 101 • ⏱️ 14:29 • 2d ago
+👁️ 44K • 👍 2K • 💬 101 • ⏱️ 14:29 • 2d ago
 
 ---
 
-**[Tom Lee &amp; Matt Hougan Makes a BOLD Prediction About the Next Market Rally](https://www.youtube.com/watch?v=chcKJfHDe-c)**
+**[🚀 Bitcoin Just Broke A Record On This Line](https://www.youtube.com/watch?v=bmOLssLyBis)**
 
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
+Automatic Copy Trading: https://the-bitcoin-strategy.com/r/blJgZ3ZZ On December 5, 2026, Bitcoin was 37 % below its 200-week ...
 
-📺 Crypto Nutshell
+📺 Bitcoin Strategy
 
-👁️ 4K • 👍 76 • 💬 1 • ⏱️ 22:30 • 10h ago
+👁️ 2K • 👍 43 • 💬 4 • ⏱️ 6:55 • 7h ago
 
 ---
 
-**[Bitcoin&#39;s Price Has a Gatekeeper](https://www.youtube.com/watch?v=_rbYssaOZX0)**
+**[Bitcoin Is Trapping Everyone](https://www.youtube.com/watch?v=eHloFkQXKK8)**
 
-Bitcoin was supposed to be outside the financial system's control. One trading firm sits right in the middle of it. Jane Street made ...
+Bitcoin Is Trapping Everyone FREE Crypto Updates & Trade Setups on Telegram: https://t.me/mistercryptolimited ⭐ Trade ...
 
-📺 Andrei Jikh
+📺 Mister Crypto
 
-👁️ 52K • 👍 1K • 💬 25 • ⏱️ 1:05 • 20h ago
+👁️ 6K • 👍 133 • 💬 21 • ⏱️ 8:45 • 12h ago
+
+---
+
+**[Bitcoin: The Ghost of Christmas Past](https://www.youtube.com/watch?v=Y9GgouRfpk0)**
+
+Into The Cryptoverse Premium SALE (Use Code HOLIDAY at checkout) — Quantitative market analysis, proprietary risk metrics, ...
+
+📺 Benjamin Cowen
+
+👁️ 152K • 👍 5K • 💬 155 • ⏱️ 13:24 • 1d ago
+
+---
+
+**[Bank Run!! The Real Reason Crypto Is A Ticking Time Bomb](https://www.youtube.com/watch?v=LBqES_buHO8)**
+
+Unlock $14550 as a new user on Bitbase (sign-up & trading bonuses): ...
+
+📺 Altcoin Daily
+
+👁️ 65K • 👍 2K • 💬 92 • ⏱️ 9:28 • 2d ago
 
 ---
 
