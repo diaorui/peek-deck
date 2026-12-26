@@ -3,24 +3,24 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-26T19:34:05.054938+00:00'
+updated: '2026-12-26T23:25:22.982169+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
-- videos
-- cryptocurrency
 - news
 - social
+- cryptocurrency
+- videos
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Dec 26, 2026 19:33 UTC):** Ethereum price is $1,584.82. Price change: +0.4% (24h), +2.5% (7d), -4.9% (30d), -41.3% (90d), -46.4% (1y). Market cap is $193.23B (rank #2). All-time high is $4,946.05 (-68.1% from current price). Top headline: "EthBench: how well does AI understand Ethereum?" (ethereum.org).
+**Summary (as of Dec 26, 2026 23:25 UTC):** Ethereum price is $1,584.82. Price change: -0.8% (24h), +2.3% (7d), -5.2% (30d), -41.4% (90d), -46.6% (1y). Market cap is $192.70B (rank #2). All-time high is $4,946.05 (-68.2% from current price). Top headline: "We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas" (Yahoo Finance).
 
-**Last Updated:** December 26, 2026 at 19:34 UTC  
+**Last Updated:** December 26, 2026 at 23:25 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -44,27 +44,27 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Chart
 
-**24h:** +0.4%  
-**7d:** +2.5%  
-**30d:** -4.9%  
-**90d:** -41.3%  
-**1y:** -46.4%  
+**24h:** -0.8%  
+**7d:** +2.3%  
+**30d:** -5.2%  
+**90d:** -41.4%  
+**1y:** -46.6%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $193.23B
+**Market Cap:** $192.70B
 Rank #2
 
 **Circulating Supply:** 122,338,018 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--68.1%
+-68.2%
 
 **All-Time Low:** $0.43
-+364693.7%
++363672.8%
 
 ---
 
@@ -154,14 +154,6 @@ Why Ethereum should become post-quantum and post-AI in 2027, and what that means
 
 ## Google News: "ethereum"
 
-**[EthBench: how well does AI understand Ethereum?](https://blog.ethereum.org/2026/12/23/ethbench)**
-
-Today, we are sharing the first release of EthBench, a research benchmark designed to measure how well AI systems understand Ethereum. The initial suite...
-
-ethereum.org • 3d ago
-
----
-
 **[We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas](https://finance.yahoo.com/markets/crypto/articles/asked-ai-1-000-bitcoin-120716553.html)**
 
 A hypothetical $1,000 XRP purchase would grow to $1,839 in ChatGPT’s central scenario by Christmas 2027. Ethereum finishes second at $1,590, ahead of Bitcoin at…
@@ -174,15 +166,7 @@ Yahoo Finance • 1d ago
 
 With its 5% target reached, the largest Ethereum treasury company has stopped adding to its position. So what's the case for buying Bitmine now?
 
-The Motley Fool • 6h ago
-
----
-
-**[Are Bitcoin & Ethereum Preparing For Another Crash?](https://www.tradingview.com/news/coinpedia:1cce842a5094b:0-are-bitcoin-ethereum-preparing-for-another-crash/)**
-
-Bitcoin’s next move could test investors’ patience, with bearish technical signals clashing against longer-term recovery expectations.Meanwhile, Ethereum faces fresh uncertainty, BitMine’s compensation controversy raises eyebrows, and three market commentators offer competing perspectives on what 2…
-
-TradingView • 12h ago
+The Motley Fool • 10h ago
 
 ---
 
@@ -196,7 +180,23 @@ CoinDesk • 1d ago
 
 Ethereum beat Bitcoin over both completed halving cycles but has lagged since 2021. Here's how their returns and drawdowns compare.
 
-24/7 Wall St. • 1h ago
+24/7 Wall St. • 5h ago
+
+---
+
+**[Are Bitcoin & Ethereum Preparing For Another Crash?](https://www.tradingview.com/news/coinpedia:1cce842a5094b:0-are-bitcoin-ethereum-preparing-for-another-crash/)**
+
+Bitcoin’s next move could test investors’ patience, with bearish technical signals clashing against longer-term recovery expectations.Meanwhile, Ethereum faces fresh uncertainty, BitMine’s compensation controversy raises eyebrows, and three market commentators offer competing perspectives on what 2…
+
+TradingView • 15h ago
+
+---
+
+**[Ethereum Foundation tests whether AI can handle the network's future upgrades](https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647)**
+
+The Foundation released a research benchmark that allows developers to assess AI-generated code against unpublished network changes.
+
+The Block • 3d ago
 
 ---
 
@@ -204,7 +204,7 @@ Ethereum beat Bitcoin over both completed halving cycles but has lagged since 20
 
 Lido is withdrawing 1,164 Launchnodes validators holding 185,305 ETH after a breach; stETH yield may dip 9 bps while Lido seeks compensation.
 
-FinanceFeeds • 4h ago
+FinanceFeeds • 8h ago
 
 ---
 
@@ -212,15 +212,7 @@ FinanceFeeds • 4h ago
 
 Ethereum's staking exit queue is nearly 8x its entry queue, with exits taking over 22 days while new validators get in within three days.
 
-Crypto Briefing • 3h ago
-
----
-
-**[The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats](https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats)**
-
-Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.
-
-Decrypt • 2d ago
+Crypto Briefing • 7h ago
 
 ---
 
@@ -230,9 +222,27 @@ Benzinga • 3d ago
 
 ---
 
+**[The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats](https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats)**
+
+Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.
+
+Decrypt • 3d ago
+
+---
+
 ---
 
 ## YouTube Videos: "ethereum"
+
+**[Is Ethereum Dead? Why Everyone Is Wrong About ETH](https://www.youtube.com/watch?v=RJmJQ6umFqs)**
+
+Join the Inner Circle for exclusive content and updates https://cryptolark.co/THEINNERCIRCLE Ethereum is the most hated ...
+
+📺 Lark Davis
+
+👁️ 2K • 👍 112 • 💬 14 • ⏱️ 8:26 • 2h ago
+
+---
 
 **[These Ethereum Price Predictions Will Make People Rich](https://www.youtube.com/watch?v=1iTI_DzY4yo)**
 
@@ -240,7 +250,27 @@ Below $250K? Join the CoinPicks community https://www.skool.com/coinpicksgenesis
 
 📺 Alexander Lorenzo
 
-👁️ 8K • 👍 237 • 💬 11 • ⏱️ 15:39 • 23h ago
+👁️ 9K • 👍 249 • 💬 12 • ⏱️ 15:39 • 1d ago
+
+---
+
+**[BitMine Just Stopped Buying ETH. What Now?](https://www.youtube.com/watch?v=xln2qkFLnb4)**
+
+Coin Bureau Telegram https://t.me/+oDVuC3lXllwwMzBh Get The Hottest Crypto Deals ...
+
+📺 Coin Bureau
+
+👁️ 16K • 👍 286 • 💬 21 • ⏱️ 13:30 • 5h ago
+
+---
+
+**[BITCOIN LIQUIDATIONS PENDING: TIME IS RUNNING OUT!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=KudN_vW_jJA)**
+
+BITCOIN LIQUIDATIONS PENDING: TIME IS RUNNING OUT!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+
+📺 Crypto World
+
+👁️ 4K • 👍 156 • 💬 28 • ⏱️ 17:53 • 3h ago
 
 ---
 
@@ -250,7 +280,7 @@ In December, Bitcoin has lost about 17% and Ethereum only 6%. So is this finally
 
 📺 More Crypto Online
 
-👁️ 8K • 👍 188 • 💬 13 • ⏱️ 10:30 • 19h ago
+👁️ 8K • 👍 193 • 💬 13 • ⏱️ 10:30 • 23h ago
 
 ---
 
@@ -260,27 +290,7 @@ Tom Lee spent months telling everyone Ethereum was massively undervalued at $300
 
 📺 No Bs Crypto
 
-👁️ 25K • 👍 375 • 💬 54 • ⏱️ 15:24 • 2d ago
-
----
-
-**[🔥 Who Will Control Ethereum? - ETH Crypto Analysis](https://www.youtube.com/watch?v=9z28DFnWT6k)**
-
-Try Premium for 7 days: https://the-bitcoin-strategy.com/r/dqF7jBsH Data: EIP-8560 (penalty pause for double votes, January 7, ...
-
-📺 Bitcoin Strategy
-
-👁️ 2K • 👍 23 • 💬 2 • ⏱️ 12:15 • 23h ago
-
----
-
-**[XRP, Bitcoin And Ethereum Whales Are Doing Something Crazy Right Now And No One Expects It](https://www.youtube.com/watch?v=Dz-wmaX8Tj0)**
-
-Just imagine how insane the cryptocurrency market is going to be in the middle of 2027 when crypto prices look very different than ...
-
-📺 The Modern Investor
-
-👁️ 7K • 👍 483 • 💬 65 • ⏱️ 32:53 • 1d ago
+👁️ 26K • 👍 385 • 💬 54 • ⏱️ 15:24 • 2d ago
 
 ---
 
@@ -290,47 +300,37 @@ My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe 
 
 📺 Crypto Nutshell
 
-👁️ 14K • 👍 153 • 💬 30 • ⏱️ 22:45 • 2d ago
+👁️ 14K • 👍 157 • 💬 28 • ⏱️ 22:45 • 2d ago
 
 ---
 
-**[BITCOIN UPDATE: BLACKROCK STARTED BUYING HERE!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=A2inSFhmzHY)**
+**[Tom Lee Humiliated In Worst Interview in History](https://www.youtube.com/watch?v=sclniKDCItE)**
 
-BITCOIN UPDATE: BLACKROCK STARTED BUYING HERE!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+Tom Lee Humiliated In Worst Interview in History Will ETH & BMNR holders ever recover? Unlock 15% Deposit Bonus (plus ...
 
-📺 Crypto World
+📺 Altcoin Daily
 
-👁️ 18K • 👍 373 • 💬 64 • ⏱️ 21:51 • 23h ago
-
----
-
-**[Ethereum Is Bouncing. Here&#39;s the Zone I&#39;m Really Watching in January](https://www.youtube.com/watch?v=dyhyDDlsgfI)**
-
-Ethereum is up more than 20% from the December low, and money is flowing back into the ETFs. Here is why I still don't see a ...
-
-📺 More Crypto Online
-
-👁️ 10K • 👍 223 • 💬 13 • ⏱️ 14:25 • 2d ago
+👁️ 77K • 👍 2K • 💬 298 • ⏱️ 9:56 • 2d ago
 
 ---
 
-**[Bitcoin &amp; Ethereum Price Analysis Today | Market Trend &amp; Next Move | BTC &amp; ETH Price Prediction 2026](https://www.youtube.com/watch?v=udh_SyuDtEY)**
+**[🔥 Who Will Control Ethereum? - ETH Crypto Analysis](https://www.youtube.com/watch?v=9z28DFnWT6k)**
 
-Bitcoin & Ethereum Price Analysis Today | Market Trend & Next Move | BTC & ETH Price Prediction 2026 Premium on Telegram ...
+Try Premium for 7 days: https://the-bitcoin-strategy.com/r/dqF7jBsH Data: EIP-8560 (penalty pause for double votes, January 7, ...
 
-📺 Crypto Gyan
+📺 Bitcoin Strategy
 
-👁️ 976 • 👍 60 • ⏱️ 6:55 • 5h ago
+👁️ 2K • 👍 23 • 💬 2 • ⏱️ 12:15 • 1d ago
 
 ---
 
-**[Bitcoin Is Trapping You Right Now! (Breaking News For ETH)](https://www.youtube.com/watch?v=ECT8le7FJmQ)**
+**[XRP, Bitcoin And Ethereum Whales Are Doing Something Crazy Right Now And No One Expects It](https://www.youtube.com/watch?v=Dz-wmaX8Tj0)**
 
-Join the Crypto Kids Club: https://t.me/CryptoKidsClubBot WEEX: https://cryptokid.io/WEEX-Bonus Create Your Account!
+Just imagine how insane the cryptocurrency market is going to be in the middle of 2027 when crypto prices look very different than ...
 
-📺 Crypto Kid
+📺 The Modern Investor
 
-👁️ 13K • 👍 298 • 💬 41 • ⏱️ 16:07 • 1d ago
+👁️ 8K • 👍 493 • 💬 65 • ⏱️ 32:53 • 1d ago
 
 ---
 

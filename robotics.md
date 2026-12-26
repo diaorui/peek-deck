@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-26T19:34:05.058361+00:00'
+updated: '2026-12-26T23:25:22.984010+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- videos
 - news
 - social
+- videos
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 26, 2026 19:34 UTC):** Top headline: "Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces" (Fortune).
+**Summary (as of Dec 26, 2026 23:25 UTC):** Top headline: "Wheels Over Legs: How Humanoid Robots Are Finally Getting to Work" (IEEE Spectrum).
 
-**Last Updated:** December 26, 2026 at 19:34 UTC  
+**Last Updated:** December 26, 2026 at 23:25 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -112,11 +112,11 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
-**[Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces](https://fortune.com/2026/12/25/elderly-prefer-robots-healthcare-intel-robotics-chief-if-faces/)**
+**[Wheels Over Legs: How Humanoid Robots Are Finally Getting to Work](https://spectrum.ieee.org/wheeled-humanoid-robot)**
 
-"In that [robot] form, the patients felt no shame in expressing their answers," John Healy says.
+2027 will see more wheeled humanoids in a bid to improve safety
 
-Fortune • 1d ago
+IEEE Spectrum • 2d ago
 
 ---
 
@@ -124,27 +124,21 @@ Fortune • 1d ago
 
 I controlled robot hands while wearing haptic gloves and was left wondering how these technologies will affect the future of labor.
 
-CNET • 6h ago
+CNET • 9h ago
 
 ---
 
-**[Renesas to Develop Humanoid Chips With Robotics Startup Atom](https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom)**
+**[China’s robot takeover](https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1)**
 
-Bloomberg.com • 2d ago
-
----
-
-**[Season's Greetings in Video Form From Your Robot Friends Around the Globe](https://spectrum.ieee.org/video-friday-christmas-robot-2026)**
-
-Your weekly selection of awesome robot holiday videos
-
-IEEE Spectrum • 1d ago
+Financial Times • 2d ago
 
 ---
 
-**[Santa's new helpers: Robots, AI and autonomous trucks](https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks)**
+**[Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces](https://fortune.com/2026/12/25/elderly-prefer-robots-healthcare-intel-robotics-chief-if-faces/)**
 
-Axios • 2d ago
+"In that [robot] form, the patients felt no shame in expressing their answers," John Healy says.
+
+Fortune • 1d ago
 
 ---
 
@@ -164,9 +158,15 @@ Live Science • 2d ago
 
 ---
 
+**[Santa's new helpers: Robots, AI and autonomous trucks](https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks)**
+
+Axios • 2d ago
+
+---
+
 **[Foundry Robotics plans to double workforce after $40 million financing from Palmer Luckey's bank](https://www.bizjournals.com/sanfrancisco/news/2026/12/23/foundry-robotics-erebor-funding-emeryville.html)**
 
-The Business Journals • 2d ago
+The Business Journals • 3d ago
 
 ---
 
@@ -174,13 +174,15 @@ The Business Journals • 2d ago
 
 The service cut the ribbon on the Autonomous Warfare Integration Cell in December 2026, an Air Force spokesperson said.
 
-DefenseScoop • 2d ago
+DefenseScoop • 3d ago
 
 ---
 
-**[Agility Robotics resumes rally on factory deployment hopes, Morgan Stanley nod (AGLT)](https://seekingalpha.com/news/4686653-agility-robotics-resumes-rally-on-factory-deployment-hopes-morgan-stanley-nod)**
+**[Building the Next Generation of Drone Professionals Starts in High School](https://dronelife.com/2026/12/26/drone-workforce-development-high-school/)**
 
-Seeking Alpha • 2d ago
+A Louisiana high school’s new drone program helps students develop career-ready STEM skills, placing fourth out of 43 teams in its first competition.
+
+Dronelife • 1h ago
 
 ---
 
@@ -188,23 +190,13 @@ Seeking Alpha • 2d ago
 
 ## YouTube Videos: "robotics"
 
-**[How The Tesla Bot Will Take Over in 2027](https://www.youtube.com/watch?v=-WLDlulHV-4)**
+**[How robots evolved in 2026: From sport to helping in the home](https://www.youtube.com/watch?v=pHTfpGNdTQ0)**
 
-Stop paying for multiple AI tools, get them all in one place for ~$10/mo → https://chatllm.abacus.ai/tts Last video: ...
+Humanoid robots have made significant strides in 2026. From helping with household chores to sprinting 100 meters at their own ...
 
-📺 The Tesla Space
+📺 Associated Press
 
-👁️ 269K • 👍 3K • 💬 291 • ⏱️ 11:24 • 2d ago
-
----
-
-**[Are the big labs about to eat robotics? – Sergey Levine](https://www.youtube.com/watch?v=ZEheHVY89Iw)**
-
-Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Berkeley. He did some of the foundational work on ...
-
-📺 Dwarkesh Patel
-
-👁️ 432K • 👍 4K • 💬 507 • ⏱️ 1:10:46 • 4d ago
+👁️ 14K • 👍 54 • 💬 11 • ⏱️ 1:34 • 1d ago
 
 ---
 
@@ -214,7 +206,17 @@ tts donations here/ https://streamlabs.com/ishowspeed FOLLOW ME http://link.me/i
 
 📺 IShowSpeed
 
-👁️ 2.5M • 👍 27K • 💬 2K • ⏱️ 8:11 • 5d ago
+👁️ 2.5M • 👍 27K • 💬 2K • ⏱️ 8:11 • 6d ago
+
+---
+
+**[How The Tesla Bot Will Take Over in 2027](https://www.youtube.com/watch?v=-WLDlulHV-4)**
+
+Stop paying for multiple AI tools, get them all in one place for ~$10/mo → https://chatllm.abacus.ai/tts Last video: ...
+
+📺 The Tesla Space
+
+👁️ 276K • 👍 3K • 💬 299 • ⏱️ 11:24 • 3d ago
 
 ---
 
@@ -224,45 +226,35 @@ Get a free 15-day trial of Odoo's all-in-one business solution and see how it ca
 
 📺 Linus Tech Tips
 
-👁️ 564K • 👍 10K • 💬 663 • ⏱️ 9:31 • 3d ago
+👁️ 574K • 👍 10K • 💬 668 • ⏱️ 9:31 • 3d ago
 
 ---
 
-**[Elon Musk&#39;s New Optimus Robot UPGRADE Is Shocking Everyone!](https://www.youtube.com/watch?v=RBpQ_GfNCBU)**
+**[Robots are being taught to create copies of themselves—the future is here.](https://www.youtube.com/watch?v=8zNuqUmgH9M)**
 
-Tesla's Optimus Gen 3 humanoid robot is getting the biggest upgrade in its short history, and the focus is not on the face or the ...
+📺 Aaron Parnas
 
-📺 States 2050
-
-👁️ 152K • 👍 2K • 💬 96 • ⏱️ 25:44 • 6d ago
+👁️ 117K • 👍 8K • 💬 819 • ⏱️ 0:53 • 4d ago
 
 ---
 
-**[Two Mystery Boxes, One Robot Dog🐶 #robot #robotics #robotdog #ruko #unboxing #shorts](https://www.youtube.com/watch?v=3y-ArVMDZ_o)**
+**[Are the big labs about to eat robotics? – Sergey Levine](https://www.youtube.com/watch?v=ZEheHVY89Iw)**
 
-📺 Smarttoy Ruko
+Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Berkeley. He did some of the foundational work on ...
 
-👁️ 903K • 👍 5K • 💬 1 • ⏱️ 0:24 • 6d ago
+📺 Dwarkesh Patel
 
----
-
-**[THIS ROBOT TRIED TO TAKE OUT THEIR WHOLE FAMILY!!](https://www.youtube.com/watch?v=0dC8rJkP_2g)**
-
-Watch this Christmas robot malfunction during a family holiday gathering. See the unexpected moment this toy stops working.
-
-📺 soseriuzradio
-
-👁️ 768K • 👍 4K • 💬 917 • ⏱️ 0:13 • 1d ago
+👁️ 438K • 👍 4K • 💬 511 • ⏱️ 1:10:46 • 4d ago
 
 ---
 
-**[Step Right Up... For Our Most Realistic Robot Yet! | Wētā Workshop](https://www.youtube.com/watch?v=8u4KjvSGkoY)**
+**[This is the most advanced robot hand ever invented #Shorts](https://www.youtube.com/watch?v=Pxr9pfTA1EQ)**
 
-Our Robotics department has been up to all sort of things this year, including developing our very own WētāBot: a robot we can ...
+This is the most advanced robot hand ever invented. It's the tendon-based NEO hand from 1X. And it sounds wild to say…but this ...
 
-📺 Wētā Workshop
+📺 Kallaway
 
-👁️ 257K • 👍 5K • 💬 420 • ⏱️ 5:06 • 4d ago
+👁️ 722K • 👍 27K • 💬 1K • ⏱️ 1:25 • 3d ago
 
 ---
 
@@ -272,17 +264,27 @@ Next-Gen Tesla Optimus 3.0 Hand Destroy All Humanoid Robots! Tesla Optimus Gen 3
 
 📺 TESLA CAR WORLD
 
-👁️ 50K • 👍 463 • 💬 46 • ⏱️ 12:36 • 3d ago
+👁️ 51K • 👍 467 • 💬 46 • ⏱️ 12:36 • 3d ago
 
 ---
 
-**[China has built an army of robot soldiers, US military is preparing with AI | On The Brink](https://www.youtube.com/watch?v=qSDsf6AefNU)**
+**[How This Robotic Arm Reaches Impossible Places!😱](https://www.youtube.com/watch?v=99buCtJp7Ek)**
 
-China's military is developing humanoid robots capable of performing battlefield tasks, raising questions about how artificial ...
+This robotic arm can bend around obstacles and reach places ordinary machines cannot. Originally developed by OC Robotics for ...
 
-📺 NewsNation
+📺 DimenZ
 
-👁️ 237K • 👍 2K • 💬 503 • ⏱️ 5:33 • 6d ago
+👁️ 8K • 👍 313 • 💬 37 • ⏱️ 0:20 • 5h ago
+
+---
+
+**[Step Right Up... For Our Most Realistic Robot Yet! | Wētā Workshop](https://www.youtube.com/watch?v=8u4KjvSGkoY)**
+
+Our Robotics department has been up to all sort of things this year, including developing our very own WētāBot: a robot we can ...
+
+📺 Wētā Workshop
+
+👁️ 259K • 👍 5K • 💬 421 • ⏱️ 5:06 • 5d ago
 
 ---
 
