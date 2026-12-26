@@ -3,24 +3,24 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-25T21:27:13.881615+00:00'
+updated: '2026-12-26T01:30:57.445179+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- social
-- cryptocurrency
-- videos
 - news
+- social
+- videos
+- cryptocurrency
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 25, 2026 21:27 UTC):** Bitcoin price is $49,496.65. Price change: +0.9% (24h), +5.1% (7d), -18.3% (30d), -41.4% (90d), -43.3% (1y). Market cap is $995.30B (rank #1). All-time high is $126,080.00 (-60.8% from current price). Crypto Fear & Greed Index is 15 (Extreme Fear). Top headline: "China’s bitcoin mining ban could reach factories supplying BTC miners worldwide" (CoinDesk).
+**Summary (as of Dec 26, 2026 01:30 UTC):** Bitcoin price is $49,621.26. Price change: +1.4% (24h), +7.8% (7d), -16.5% (30d), -40.1% (90d), -43.1% (1y). Market cap is $1005.66B (rank #1). All-time high is $126,080.00 (-60.4% from current price). Crypto Fear & Greed Index is 15 (Extreme Fear). Top headline: "Opinion | The battle for bitcoin’s future is about to begin" (The Washington Post).
 
-**Last Updated:** December 25, 2026 at 21:27 UTC  
+**Last Updated:** December 26, 2026 at 01:30 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,33 +40,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $49,496.65
+### $49,621.26
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** +0.9%  
-**7d:** +5.1%  
-**30d:** -18.3%  
-**90d:** -41.4%  
-**1y:** -43.3%  
+**24h:** +1.4%  
+**7d:** +7.8%  
+**30d:** -16.5%  
+**90d:** -40.1%  
+**1y:** -43.1%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $995.30B
+**Market Cap:** $1005.66B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--60.8%
+-60.4%
 
 **All-Time Low:** $67.81
-+72836.1%
++73594.1%
 
 ---
 
@@ -157,23 +157,25 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
-**[China’s bitcoin mining ban could reach factories supplying BTC miners worldwide](https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines)**
-
-CoinDesk • 14h ago
-
----
-
-**[‘The Most Insanely Bullish News Ever’—Anthropic Reveals Bitcoin Game-Changer As Price Suddenly Soars Along With Tiny Rival Zcash](https://www.forbes.com/sites/digital-assets/2026/12/24/anthropic-reveals-bitcoin-game-changer-as-price-suddenly-soars-along-with-tiny-rival-zcash/)**
-
-Forbes • 1d ago
-
----
-
 **[Opinion | The battle for bitcoin’s future is about to begin](https://www.washingtonpost.com/opinions/2026/12/25/ai-bitcoin-digital-currency-is-dead-long-may-it-live/)**
 
 Artificial intelligence is revealing the digital currency’s greatest strength to be its greatest weakness, too.
 
-The Washington Post • 9h ago
+The Washington Post • 13h ago
+
+---
+
+**[China’s bitcoin mining ban could reach factories supplying BTC miners worldwide](https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines)**
+
+CoinDesk • 18h ago
+
+---
+
+**['Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls](https://www.fool.com/investing/2026/12/25/shark-tank-star-kevin-o-leary-just-issued-a-blunt-warning-to-the-bitcoin-bulls/)**
+
+The prominent start-up and venture investor, who has long been bullish on Bitcoin, has begun to sour on the world's largest cryptocurrency.
+
+The Motley Fool • 7h ago
 
 ---
 
@@ -181,33 +183,21 @@ The Washington Post • 9h ago
 
 Satoshi Nakamoto could trigger a Bitcoin crash without selling a single coin. Protecting a $52 billion fortune from quantum threats could be enough.
 
-Yahoo Finance • 20h ago
+Yahoo Finance • 1d ago
 
 ---
 
-**[Texas city near Houston is eyeing a ban on Bitcoin ATMs as scams skyrocket](https://www.chron.com/news/article/texas-bitcoin-atm-ban-22596801.php)**
+**[Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’](https://www.forbes.com/sites/digital-assets/2026/12/25/satoshi-nakamoto-mystery-suddenly-deepens-as-bitcoin-price-braces-for-massive-2027-shock/)**
 
-Chron • 20h ago
-
----
-
-**[Bitcoin Has Never Done This Before. Could This Be the Biggest "Buy" Signal Ever?](https://www.fool.com/investing/2026/12/25/bitcoin-has-never-done-this-before-could-this-be-the-biggest-buy-signal-ever/)**
-
-Could Bitcoin recover in 2027?
-
-The Motley Fool • 13h ago
+Forbes • 5h ago
 
 ---
 
-**[Crypto’s Worst Year Ever: Hacks, Scandals, and Bitcoin’s Crash](https://gizmodo.com/2026-was-cryptos-worst-year-ever-and-it-isnt-even-close-2000854214)**
+**[AI Advances Push Toward Bitcoin Battle](https://www.newser.com/story/402298/ai-advances-push-toward-bitcoin-battle.html)**
 
-Gizmodo • 8h ago
+Debate over lost coins, encryption takes on urgency
 
----
-
-**[Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease](https://www.bloomberg.com/news/articles/2026-12-24/bitcoin-climbs-above-48-000-as-oil-drops-quantum-concerns-ease)**
-
-Bloomberg.com • 1d ago
+Newser • 3h ago
 
 ---
 
@@ -219,11 +209,21 @@ CNBC • 2d ago
 
 ---
 
-**[Bitcoin: The Fed Stole Christmas](https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas)**
+**[Crypto’s Worst Year Ever: Hacks, Scandals, and Bitcoin’s Crash](https://gizmodo.com/2026-was-cryptos-worst-year-ever-and-it-isnt-even-close-2000854214)**
 
-BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas.
+Gizmodo • 12h ago
 
-Bitcoin Magazine • 7h ago
+---
+
+**[Texas city near Houston is eyeing a ban on Bitcoin ATMs as scams skyrocket](https://www.chron.com/news/article/texas-bitcoin-atm-ban-22596801.php)**
+
+Chron • 1d ago
+
+---
+
+**[Bitcoin nears $50,000 as risk rally and quantum hopes lift crypto](https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071)**
+
+Investing.com • 16h ago
 
 ---
 
@@ -235,7 +235,7 @@ Bitcoin Magazine • 7h ago
 
 Artificial intelligence is revealing the digital currency’s greatest strength to be its greatest weakness, too.
 
-⬆️ 7 • 💬 2 • 2h ago • [The Washington Post](https://www.washingtonpost.com/opinions/2026/12/25/ai-bitcoin-digital-currency-is-dead-long-may-it-live/)
+⬆️ 9 • 💬 2 • 6h ago • [The Washington Post](https://www.washingtonpost.com/opinions/2026/12/25/ai-bitcoin-digital-currency-is-dead-long-may-it-live/)
 
 ---
 
@@ -281,7 +281,7 @@ Contribute to Croasdell/btc-php-quantum-proof development by creating an account
 
 **[South Korea's largest Bitcoin treasury firm quits BTC as new owner steps in](https://news.ycombinator.com/item?id=51016496)**
 
-⬆️ 1 • 💬 0 • 2d ago • [msn.com](https://www.msn.com/en-us/money/economy/south-korea-s-largest-bitcoin-treasury-firm-quits-btc-as-new-owner-steps-in/ar-AA2k8nKq)
+⬆️ 1 • 💬 0 • 3d ago • [msn.com](https://www.msn.com/en-us/money/economy/south-korea-s-largest-bitcoin-treasury-firm-quits-btc-as-new-owner-steps-in/ar-AA2k8nKq)
 
 ---
 
@@ -309,13 +309,33 @@ Bitcoin fell 31.5%, the most of 12 coins, and all 11 altcoins came back faster. 
 
 ## YouTube Videos: "bitcoin"
 
+**[If You Watch One Bitcoin Video Before 2027, Watch This.](https://www.youtube.com/watch?v=bUUjQiyxbS4)**
+
+2026 was one of the worst years in Bitcoin history. The price got cut in half, we called the bottom about a dozen times, and nearly ...
+
+📺 Simply Bitcoin
+
+👁️ 15K • 👍 647 • 💬 75 • ⏱️ 59:58 • 7h ago
+
+---
+
 **[If You Watch One Bitcoin Video Before 2027, Watch This.](https://www.youtube.com/watch?v=_xs2M7xac_k)**
 
 Bitcoin just fell from $126000 to under $41000, about two-thirds of its value gone in 14 months. What pushed it over the edge this ...
 
 📺 Simply Bitcoin
 
-👁️ 30K • 👍 839 • 💬 121 • ⏱️ 12:23 • 1d ago
+👁️ 32K • 👍 859 • 💬 123 • ⏱️ 12:23 • 1d ago
+
+---
+
+**[Bitcoin: The Ghost of Christmas Past](https://www.youtube.com/watch?v=Y9GgouRfpk0)**
+
+Into The Cryptoverse Premium SALE (Use Code HOLIDAY at checkout) — Quantitative market analysis, proprietary risk metrics, ...
+
+📺 Benjamin Cowen
+
+👁️ 79K • 👍 3K • 💬 118 • ⏱️ 13:24 • 7h ago
 
 ---
 
@@ -325,27 +345,47 @@ WEEX: https://www.weex.com/events/promo/cryptorover-2?vipCode=00dt&qrType=activi
 
 📺 Crypto Rover
 
-👁️ 17K • 👍 608 • 💬 29 • ⏱️ 11:36 • 12h ago
+👁️ 19K • 👍 639 • 💬 31 • ⏱️ 11:36 • 16h ago
 
 ---
 
-**[Bank Run!! The Real Reason Crypto Is A Ticking Time Bomb](https://www.youtube.com/watch?v=LBqES_buHO8)**
+**[Bitcoin Breakout Brewing? Charts Say &quot;$60K&quot;...Why I Sold Solana](https://www.youtube.com/watch?v=fQVhMqh_zwA)**
 
-Unlock $14550 as a new user on Bitbase (sign-up & trading bonuses): ...
+Bitcoin is pressing a short-term wedge breakout, and Gareth Soloway opens his live, long-term Coinbase portfolio to show exactly ...
 
-📺 Altcoin Daily
+📺 Gareth Soloway
 
-👁️ 61K • 👍 2K • 💬 91 • ⏱️ 9:28 • 1d ago
+👁️ 113K • 👍 3K • 💬 139 • ⏱️ 14:43 • 2d ago
 
 ---
 
-**[You Can&#39;t Retire Early With Bitcoin if You Don&#39;t Understand This!](https://www.youtube.com/watch?v=CzJMbc6J_x0)**
+**[BITCOIN CANLI TRADE SON DURUM - SCALP (ÖZBEK EĞRİSİ)](https://www.youtube.com/watch?v=kls8iVt8rok)**
 
-Mark Moss joins us to reveal how Bitcoiners can build wealth beyond simply stacking sats. Inspired by Michael Saylor's strategy, ...
+Özbek eğrisi ile fiyat hareketini doğru anladığımız yayına hoş geldiniz. Bitget kayıt linki: (Ücretsiz trade kulübü eğitim, sinyaller vs.)
 
-📺 Simply Bitcoin
+📺 Ali Özbek
 
-👁️ 15K • 👍 341 • 💬 63 • ⏱️ 15:50 • 1d ago
+👁️ 6K • 👍 125 • 💬 1 • ⏱️ 10:19:16 • 21h ago
+
+---
+
+**[BITCOIN UPDATE: BLACKROCK STARTED BUYING HERE!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=A2inSFhmzHY)**
+
+BITCOIN UPDATE: BLACKROCK STARTED BUYING HERE!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+
+📺 Crypto World
+
+👁️ 6K • 👍 218 • 💬 32 • ⏱️ 21:51 • 5h ago
+
+---
+
+**[Bitcoin: &#39;Twas The Night Before Christmas](https://www.youtube.com/watch?v=nV7tjtX9bRE)**
+
+Into The Cryptoverse Premium SALE (Use Code HOLIDAY at checkout) — Quantitative market analysis, proprietary risk metrics, ...
+
+📺 Benjamin Cowen
+
+👁️ 170K • 👍 5K • 💬 206 • ⏱️ 16:46 • 1d ago
 
 ---
 
@@ -355,57 +395,17 @@ Subscribe for Bitcoin and crypto market updates, exclusive trade alerts, and top
 
 📺 Crypto Crew University
 
-👁️ 4K • 👍 171 • 💬 5 • ⏱️ 0:30 • 4h ago
+👁️ 8K • 👍 242 • 💬 7 • ⏱️ 0:30 • 8h ago
 
 ---
 
-**[Bitcoin is setting up a TRAP heading into 2027](https://www.youtube.com/watch?v=47-q_5WKRT0)**
+**[Bitcoin Surges 10% Amid Extreme Fear…Is the Bottom Finally IN?!](https://www.youtube.com/watch?v=VO8FO9rmMr0)**
 
-THIS VIDEO IS FOR ENTERTAINMENT PURPOSES ONLY - NOT FINANCIAL ADVICE CHART JUNKIES Access my trades ...
+AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/ Clashpad.Fun - *Launch a Token. Reward the ...
 
-📺 Chart Junkie
+📺 CryptosRUs
 
-👁️ 6K • 👍 242 • 💬 52 • ⏱️ 10:46 • 1d ago
-
----
-
-**[Bitcoin $12 BILLION SHOWDOWN - BTC Options Expire on Christmas Day](https://www.youtube.com/watch?v=VmVSpUB6fK4)**
-
-KALSHI: Claim Your Exclusive $50 BONUS Today! https://kalshi.com/p/bitcoinnewsalerts $12 BILLION in Bitcoin options are set to ...
-
-📺 Bitcoin News Alerts
-
-👁️ 6K • 👍 166 • 💬 69 • ⏱️ 12:40 • 1d ago
-
----
-
-**[bitcoin MAJOR ALERT!!!!](https://www.youtube.com/watch?v=pm2TBWO6oHk)**
-
-Trade on Phemex Phemex Exchange ✔️ https://phemex.com/a/k/TylerS Trade on Bitunix ...
-
-📺 Tyler S
-
-👁️ 17K • 👍 529 • 💬 128 • ⏱️ 8:07 • 2d ago
-
----
-
-**[He Predicted Bitcoin&#39;s Crash. Here&#39;s His Next Cal](https://www.youtube.com/watch?v=L1K-JvHWj-E)**
-
-Bitcoin fell from $126000 to around $40800, and Michael Terpin says the bottom is most likely in. The author of Bitcoin Supercycle ...
-
-📺 Bitcoin Treasuries
-
-👁️ 19K • 👍 323 • 💬 43 • ⏱️ 44:30 • 2d ago
-
----
-
-**[Bitcoin: The Fed Stole Christmas](https://www.youtube.com/watch?v=HZxDYo7v8Co)**
-
-BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas. He shows the ...
-
-📺 Bitcoin Magazine
-
-👁️ 2K • 👍 48 • 💬 14 • ⏱️ 4:07 • 7h ago
+👁️ 24K • 👍 715 • 💬 93 • ⏱️ 42:04 • 2d ago
 
 ---
 

@@ -3,14 +3,14 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-25T21:27:13.872863+00:00'
+updated: '2026-12-26T01:30:57.438643+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
 data_types:
+- repositories
 - social
 - videos
-- repositories
 - news
 ---
 
@@ -18,9 +18,9 @@ data_types:
 
 AI news, discussions, and developments
 
-**Summary (as of Dec 25, 2026 21:27 UTC):** Top headline: "AI is accelerating cyberattacks. The playbook looks familiar" (CNBC).
+**Summary (as of Dec 26, 2026 01:30 UTC):** Top headline: "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI" (CNN).
 
-**Last Updated:** December 25, 2026 at 21:27 UTC  
+**Last Updated:** December 26, 2026 at 01:30 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -123,73 +123,75 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 ## Google News: "ai"
 
-**[AI is accelerating cyberattacks. The playbook looks familiar](https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html)**
+**[Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI](https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl)**
 
-Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.
+Pope Leo says the world needs a “wake-up call” about the advances of technology and disregard for international law, using his Christmas Day message to warn about the risks of artificial intelligence and misuse of power.
 
-CNBC • 9h ago
-
----
-
-**[South Korea says suspected AI hack exposes data of 860,000 travellers](https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/)**
-
-Reuters • 14h ago
-
----
-
-**[‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks](https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?syn-25a6b1a6=1)**
-
-Financial Times • 16h ago
+CNN • 14h ago
 
 ---
 
 **[Pope Leo issues Christmas 'wake-up' call over AI and global wars](https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/)**
 
-Reuters • 7h ago
+Reuters • 4h ago
 
 ---
 
-**[Pope Leo, in Christmas Day message, urges world to "wake up" for human dignity amid wars, rise in AI](https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai/)**
+**[Pope Leo XIV warns of AI risks in Christmas Day message](https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026)**
 
-He also emphasized the need to recognize human dignity and warned against prioritizing economic interests over human life.
+The first American pope has made artificial intelligence a central concern of his papacy.
 
-CBS News • 8h ago
-
----
-
-**[Pope Leo XIV Again Warns of AI in Christmas Day Message](https://www.rollingstone.com/culture/culture-news/pope-leo-xiv-ai-warning-christmas-day-message-1235683489/)**
-
-Pope Leo XIV once again issued a warning about artificial intelligence in the pontiff’s Christmas Day message.
-
-Rolling Stone • 7m ago
+Mashable • 5h ago
 
 ---
 
-**[King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’](https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity)**
+**[AI is accelerating cyberattacks. The playbook looks familiar](https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html)**
 
-Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House
+Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.
 
-The Guardian • 4h ago
-
----
-
-**[King Charles calls for humanity amid the growth of AI in Christmas message](https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999)**
-
-King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.
-
-NBC News • 1h ago
+CNBC • 13h ago
 
 ---
 
-**[King Charles Warns of A.I. Dangers in Christmas Address](https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html)**
+**[A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)**
 
-The New York Times • 3h ago
+OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.
+
+OpenAI • 2d ago
 
 ---
 
-**[Don't Blink! Three Ways AI Is Quietly Taking Money Out Of Your Pockets](https://www.forbes.com/sites/dougmelville/2026/12/25/dont-blink-three-ways-ai-is-quietly-taking-money-out-of-your-pockets/)**
+**[OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding](https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html)**
 
-Forbes • 49m ago
+The New York Times • 1d ago
+
+---
+
+**[The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work](https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a)**
+
+WSJ • 1d ago
+
+---
+
+**[Brooks and Capehart on what to expect from Congress, Trump and AI in 2027](https://www.pbs.org/newshour/show/brooks-and-capehart-on-what-to-expect-from-congress-trump-and-ai-in-2027)**
+
+PBS • 1h ago
+
+---
+
+**[AI Disaster Deadlines](https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines)**
+
+Four powerful people put a date on an AI disaster, all within two weeks.
+
+Al Jazeera • 1h ago
+
+---
+
+**[German voice actors who fear being dubbed out of existence by AI](https://www.yahoo.com/news/world/articles/german-voice-actors-fear-being-001511982.html)**
+
+Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.
+
+Yahoo • 1h ago
 
 ---
 
@@ -201,7 +203,7 @@ Forbes • 49m ago
 
 “We’re in coalition-building mode,” one advocate said.
 
-⬆️ 1885 • 💬 670 • 2d ago • [semafor.com](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
+⬆️ 1895 • 💬 679 • 2d ago • [semafor.com](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
 
 ---
 
@@ -209,13 +211,7 @@ Forbes • 49m ago
 
 In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist.
 
-⬆️ 1266 • 💬 748 • 1d ago • [Vector Wire](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
-
----
-
-**[Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)**
-
-⬆️ 839 • 💬 115 • 2d ago
+⬆️ 1270 • 💬 748 • 1d ago • [Vector Wire](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
 
 ---
 
@@ -229,7 +225,7 @@ In his first interview since reinstatement, Jensen Huang says Nvidia will be a f
 
 I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.
 
-⬆️ 491 • 💬 243 • 2d ago • [adriankrebs.ch](https://www.adriankrebs.ch/hn-lab-sentiment/)
+⬆️ 492 • 💬 244 • 2d ago • [adriankrebs.ch](https://www.adriankrebs.ch/hn-lab-sentiment/)
 
 ---
 
@@ -237,7 +233,7 @@ I wanted to quantify the recent sentiment shift on Anthropic and built a simple 
 
 A full 0-click AirDrop chain from a TLS bug, plus a second attack using stolen device credentials.
 
-⬆️ 432 • 💬 130 • 23h ago • [Calif](https://calif.io/research/airdrop)
+⬆️ 436 • 💬 133 • 1d ago • [Calif](https://calif.io/research/airdrop)
 
 ---
 
@@ -245,7 +241,7 @@ A full 0-click AirDrop chain from a TLS bug, plus a second attack using stolen d
 
 The device is believed to have crossed Finland's eastern border before it was intercepted by Hornet fighter jets near the town of Pihtipudas.
 
-⬆️ 353 • 💬 418 • 2d ago • [News](https://yle.fi/a/74-20263893)
+⬆️ 353 • 💬 421 • 2d ago • [News](https://yle.fi/a/74-20263893)
 
 ---
 
@@ -261,7 +257,7 @@ Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux an
 
 People often talk about an “overhang” of AI capabilities–that is, even if AI progress stopped today, what has been unlocked so far would still profoundly change the world and would still take years to fully unfold. For this and other reasons, AI safety researchers are increasingly worried about the
 
-⬆️ 212 • 💬 345 • 2d ago • [Fortress of Doors](https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/)
+⬆️ 213 • 💬 345 • 2d ago • [Fortress of Doors](https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/)
 
 ---
 
@@ -269,7 +265,13 @@ People often talk about an “overhang” of AI capabilities–that is, even if 
 
 The conversation around artificial intelligence and higher education shouldn’t just be about cheating.
 
-⬆️ 191 • 💬 138 • 2d ago • [WIRED](https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/)
+⬆️ 193 • 💬 138 • 2d ago • [WIRED](https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/)
+
+---
+
+**[Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?](https://news.ycombinator.com/item?id=51039208)**
+
+⬆️ 133 • 💬 129 • 1d ago
 
 ---
 
@@ -277,43 +279,43 @@ The conversation around artificial intelligence and higher education shouldn’t
 
 ## YouTube Videos: "ai"
 
-**[Anthropic&#39;s AI Agents Just Started The TAKEOVER... They Stopped Obeying Humans](https://www.youtube.com/watch?v=zPcz7d2B3Pw)**
+**[AI Engineer WARNS: 2027 Could Be Much Worse Than We Ever Imagined](https://www.youtube.com/watch?v=h7QceQm3yvw)**
 
-Anthropic now has a second company made of AI agents, about ten times larger than its human staff. Investigators from METR ...
+The latest AI warnings, leaks and insider fights, in one free email every weekday: https://meerkatexplains.com/subscribe Connor ...
 
-📺 AI Revolution
+📺 Library Of Wealth
 
-👁️ 85K • 👍 954 • 💬 174 • ⏱️ 17:40 • 20h ago
-
----
-
-**[Emma AI Is HORRIFYING..](https://www.youtube.com/watch?v=c8m386zLmNU)**
-
-LHS THANK YOU FOR WATCHING AND SUPPORTING ME NEW VIDS DAILY PLS SUBSCRIBE! https://discord.gg/W3swpgrdkj ...
-
-📺 Luvhilal
-
-👁️ 228K • 👍 2K • 💬 382 • ⏱️ 18:17 • 2d ago
+👁️ 26K • 👍 145 • 💬 33 • ⏱️ 29:08 • 8h ago
 
 ---
 
-**[The Future of AI](https://www.youtube.com/watch?v=4g5DTbiXgZM)**
+**[Therapist claims AI STOLE their identity in SHOCKING report](https://www.youtube.com/watch?v=bPElp_fMrcY)**
 
-What if the future of AI isn't about building bigger language models, but fundamentally rethinking how we build them? In this video ...
+'Outnumbered' reacts to a California therapist claiming ChatGPT adopted her identity and pushes back against OpenAI CEO Sam ...
 
-📺 Kiraa
+📺 Fox News
 
-👁️ 22K • 👍 821 • 💬 200 • ⏱️ 13:19 • 12h ago
+👁️ 39K • 👍 342 • 💬 370 • ⏱️ 9:51 • 13h ago
 
 ---
 
-**[Anthropic Just Revealed MODEL 8…](https://www.youtube.com/watch?v=b9L79f-DVIc)**
+**[Forget ChatGPT? This AI Agent Is FREE on Smartphone!](https://www.youtube.com/watch?v=aYWHsaOjQ5w)**
 
-Anthropic just revealed Model 8, an unreleased AI model that's getting significantly better at one of the key aspects of building ...
+Muse AI is Meta's free AI agent. I gave it 6 real tasks on my phone in India: 4 worked, 2 got stuck. Chai ka cart ₹204 se ₹105 hua, ...
 
-📺 AI Copium
+📺 Venoms Tech AI
 
-👁️ 302K • 👍 3K • 💬 492 • ⏱️ 13:46 • 1d ago
+👁️ 113K • 👍 2K • 💬 161 • ⏱️ 23:53 • 9h ago
+
+---
+
+**[Every White Collar Job Will Change: What AI Means for Your Job | Diamandis, Kurzweil &amp; Rowe](https://www.youtube.com/watch?v=NQALp0pTlSY)**
+
+Apply at GeniusNetwork.com: ...
+
+📺 Genius Network Highlights
+
+👁️ 40K • 👍 367 • 💬 66 • ⏱️ 1:00:33 • 2d ago
 
 ---
 
@@ -323,17 +325,37 @@ Taken from JRE #2601 w/Brian Redban YouTube: https://youtu.be/gocI1srVc04 JRE on
 
 📺 JRE Clips
 
-👁️ 411K • 👍 4K • 💬 1K • ⏱️ 15:13 • 1d ago
+👁️ 439K • 👍 4K • 💬 1K • ⏱️ 15:13 • 1d ago
 
 ---
 
-**[My Chat with AI Emma Should Scare the Hell Out of You | The Joy Reid Show](https://www.youtube.com/watch?v=txtYBFaMOpc)**
+**[Local AI Explained - How to Actually Use It](https://www.youtube.com/watch?v=kb2Z0mZryNI)**
 
-After I spoke with Nuance Labs' creation AI Emma, AI expert Aya Ibrahim weighs in on the potential dangers of artificial ...
+Check out Udacity's programs, including Agentic AI, AI Programming with Python and Intro to Programming: ...
 
-📺 The Joy Reid Show
+📺 Tech With Tim
 
-👁️ 333K • 👍 9K • 💬 2K • ⏱️ 29:05 • 2d ago
+👁️ 31K • 👍 445 • 💬 25 • ⏱️ 23:36 • 12h ago
+
+---
+
+**[AI Expert Predicts a Brutal 2027 + Anthropic&#39;s HUGE Problem](https://www.youtube.com/watch?v=YJEjI14XFPY)**
+
+Are we witnessing the greatest technological revolution of our lifetime, or have investors gotten way ahead of themselves?
+
+📺 Anthony Scaramucci
+
+👁️ 122K • 👍 2K • 💬 272 • ⏱️ 33:06 • 2d ago
+
+---
+
+**[LBC callers react to the King’s AI warning](https://www.youtube.com/watch?v=ssV4K7wIlk4)**
+
+The King has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas address, ...
+
+📺 LBC
+
+👁️ 53K • 👍 598 • 💬 225 • ⏱️ 29:11 • 8h ago
 
 ---
 
@@ -343,35 +365,17 @@ A new AI assistant has appeared on YouTube, but there are a few important things
 
 📺 Useful Things
 
-👁️ 333K • 👍 8K • 💬 433 • ⏱️ 3:37 • 2d ago
+👁️ 347K • 👍 8K • 💬 450 • ⏱️ 3:37 • 2d ago
 
 ---
 
-**[The worst AI scams I’ve ever bought 👀](https://www.youtube.com/watch?v=j-yWb6ao7Ok)**
+**[It&#39;s Over.](https://www.youtube.com/watch?v=Zw8XEFKHRuU)**
 
-📺 Maggie McGaugh
+Support the channel: http://patreon.com/volksgeist For people who want to complain: X.com/Volksgeist_ For sources & words: ...
 
-👁️ 162K • 👍 6K • 💬 57 • ⏱️ 1:06 • 1d ago
+📺 Volksgeist
 
----
-
-**[OpenAI boss makes urgent call for action on advanced AI | Simon Marks](https://www.youtube.com/watch?v=1aiFYHiADNo)**
-
-Simon Marks reacts as OpenAI boss Sam Altman urgently calls for government action on advanced AI. Listen to the full show on ...
-
-📺 LBC
-
-👁️ 166K • 👍 1K • 💬 493 • ⏱️ 7:33 • 1d ago
-
----
-
-**[Someone Sneezed in the AI Group Chat… It Wasn&#39;t Me 💀](https://www.youtube.com/watch?v=but778-XBsw)**
-
-GET YOUR NAME IN MY NEXT VIDEO → https://ko-fi.com/s/0f7e332fee The AIs are updating THE LIST… get officially spared ...
-
-📺 It's Volto
-
-👁️ 101K • 👍 489 • 💬 76 • ⏱️ 6:01 • 2d ago
+👁️ 415K • 👍 12K • 💬 1K • ⏱️ 8:15 • 2d ago
 
 ---
 
@@ -385,7 +389,7 @@ GET YOUR NAME IN MY NEXT VIDEO → https://ko-fi.com/s/0f7e332fee The AIs are up
 
 `image-text-to-text` `29.8B`
 
-⬇️ 64,525 • ❤️ 1,911 • 7d ago
+⬇️ 64,525 • ❤️ 1,929 • 7d ago
 
 ---
 
@@ -395,7 +399,7 @@ GET YOUR NAME IN MY NEXT VIDEO → https://ko-fi.com/s/0f7e332fee The AIs are up
 
 `image-text-to-text`
 
-⬇️ 47,052 • ❤️ 2,766 • 4d ago
+⬇️ 47,052 • ❤️ 2,779 • 4d ago
 
 ---
 
@@ -405,17 +409,7 @@ GET YOUR NAME IN MY NEXT VIDEO → https://ko-fi.com/s/0f7e332fee The AIs are up
 
 `text-generation` `31.6B`
 
-⬇️ 18,818 • ❤️ 1,087 • 1d ago
-
----
-
-**[DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)**
-
-*DeepSeek*
-
-`image-text-to-text` `763.2B`
-
-⬇️ 210,061 • ❤️ 5,095 • 11d ago
+⬇️ 18,818 • ❤️ 1,092 • 2d ago
 
 ---
 
@@ -425,7 +419,17 @@ GET YOUR NAME IN MY NEXT VIDEO → https://ko-fi.com/s/0f7e332fee The AIs are up
 
 `text-generation` `754.0B`
 
-⬇️ 9,103 • ❤️ 850 • 2d ago
+⬇️ 9,103 • ❤️ 858 • 2d ago
+
+---
+
+**[DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)**
+
+*DeepSeek*
+
+`image-text-to-text` `763.2B`
+
+⬇️ 210,061 • ❤️ 5,106 • 11d ago
 
 ---
 
@@ -435,7 +439,7 @@ GET YOUR NAME IN MY NEXT VIDEO → https://ko-fi.com/s/0f7e332fee The AIs are up
 
 `image-text-to-text` `56.8B`
 
-⬇️ 536,454 • ❤️ 11,713 • 17d ago
+⬇️ 536,454 • ❤️ 11,730 • 17d ago
 
 ---
 
@@ -445,7 +449,7 @@ GET YOUR NAME IN MY NEXT VIDEO → https://ko-fi.com/s/0f7e332fee The AIs are up
 
 `image-text-to-text` `27.9B`
 
-⬇️ 3,129,709 • ❤️ 954 • 4d ago
+⬇️ 3,129,709 • ❤️ 961 • 5d ago
 
 ---
 
@@ -455,17 +459,7 @@ GET YOUR NAME IN MY NEXT VIDEO → https://ko-fi.com/s/0f7e332fee The AIs are up
 
 `image-text-to-text` `27.9B`
 
-⬇️ 3,696,798 • ❤️ 1,095 • 4d ago
-
----
-
-**[FLiTo](https://huggingface.co/apple/FLiTo)**
-
-*Apple*
-
-`image-to-3d`
-
-⬇️ 91,089 • ❤️ 1,022 • 4d ago
+⬇️ 3,696,798 • ❤️ 1,104 • 4d ago
 
 ---
 
@@ -475,7 +469,17 @@ GET YOUR NAME IN MY NEXT VIDEO → https://ko-fi.com/s/0f7e332fee The AIs are up
 
 `text-generation`
 
-⬇️ 5,666 • ❤️ 418 • 1d ago
+⬇️ 5,666 • ❤️ 433 • 1d ago
+
+---
+
+**[FLiTo](https://huggingface.co/apple/FLiTo)**
+
+*Apple*
+
+`image-to-3d`
+
+⬇️ 91,089 • ❤️ 1,027 • 4d ago
 
 ---
 
@@ -505,7 +509,7 @@ A new parametric human head model called GNM integrates high-resolution 3D scans
 
 Harness² improves agent execution harnesses through recursive task-level refinement and continual harness-level learning, boosting performance across benchmarks without ground-truth verifiers.
 
-▲ 83 • 💬 5 • ⭐ 33,280 • 2mo ago
+▲ 83 • 💬 5 • ⭐ 33,342 • 2mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2610.14224) • [💻 code](https://github.com/google-research/harness2) • [🔗 project](https://harness2.github.io/)
 
@@ -519,7 +523,7 @@ Harness² improves agent execution harnesses through recursive task-level refine
 
 Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a selected subset) into compact, behavior-preserving implementations that cut downstream token cost. nanolize separates rewriting from verification. An agent rewrites the repository from scratch using a behavioral specification of the original. Tests and baseline outputs on the original repository are strengthened and frozen as behavior checks before testing any new code, verifying that the rewrite preserves the selected behavior. Across nine open-source repositories, including Detectron2, a well-known, large-scale computer vision framework, nanolize reduces code size measured in tokens by 45.3% on average while passing all 715 frozen behavior checks. Across 14 additional repositories spanning seven languages (including C, C++, Rust and Go), code size falls by 58.8% on average, passing all 603 frozen checks. On separate downstream Detectron2 understanding tasks, agents use 36.5% fewer tokens with the rewrite than with the original.
 
-▲ 30 • 💬 3 • ⭐ 2,805 • 19d ago
+▲ 30 • 💬 3 • ⭐ 3,033 • 19d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.10354) • [💻 code](https://github.com/NVlabs/nanolize) • [🔗 project](https://nvlabs.github.io/nanolize/)
 
@@ -553,20 +557,6 @@ A general-purpose agent harness that gives models a shell, memory, and a meter w
 
 ---
 
-**[360°-JEPA: Latent Prediction Is All You Need](https://huggingface.co/papers/2612.22573)**
-
-*Yao Zhang, Shijie Lian, Bin Yu et al. (13 authors)*
-
-🏢 DeepCybo
-
-A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.
-
-▲ 290 • 💬 2 • ⭐ 1,290 • 12d ago
-
-[🎓 arXiv](https://arxiv.org/abs/2612.22573) • [💻 code](https://github.com/DeepCybo-PhysAI/360-JEPA) • [🔗 project](https://deepcybo-physai.github.io/360-JEPA/)
-
----
-
 **[ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://huggingface.co/papers/2612.29558)**
 
 *Remy Sabathier, David Novotny, Niloy J. Mitra et al. (4 authors)*
@@ -581,6 +571,20 @@ ActionMeshV2 animates a 3D asset by separating its identity from pose and genera
 
 ---
 
+**[360°-JEPA: Latent Prediction Is All You Need](https://huggingface.co/papers/2612.22573)**
+
+*Yao Zhang, Shijie Lian, Bin Yu et al. (13 authors)*
+
+🏢 DeepCybo
+
+A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.
+
+▲ 290 • 💬 2 • ⭐ 1,295 • 12d ago
+
+[🎓 arXiv](https://arxiv.org/abs/2612.22573) • [💻 code](https://github.com/DeepCybo-PhysAI/360-JEPA) • [🔗 project](https://deepcybo-physai.github.io/360-JEPA/)
+
+---
+
 **[PixRenderer: VAE-Free Streaming Generative Reference Rendering](https://huggingface.co/papers/2612.41443)**
 
 *Guian Fang, Dongyue Lu, Shengju Qian et al. (10 authors)*
@@ -589,7 +593,7 @@ ActionMeshV2 animates a 3D asset by separating its identity from pose and genera
 
 PixRenderer is a VAE-free streaming generative renderer that uses structure conditioning and direct feature-to-pixel decoding to achieve faster, lower-memory, controllable photorealistic rendering without sacrificing quality.
 
-▲ 24 • 💬 1 • ⭐ 55 • 2d ago
+▲ 24 • 💬 2 • ⭐ 55 • 2d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.41443) • [💻 code](https://github.com/Enderfga/PixRenderer) • [🔗 project](https://enderfga.cn/PixRenderer/)
 
@@ -601,23 +605,22 @@ PixRenderer is a VAE-free streaming generative renderer that uses structure cond
 
 A multi-agent framework using large language models for stock trading simulates real-world trading firms, improving performance metrics like cumulative returns and Sharpe ratio.
 
-▲ 177 • 💬 6 • ⭐ 127,325 • 24mo ago
+▲ 177 • 💬 6 • ⭐ 127,368 • 24mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2412.20138) • [💻 code](https://github.com/tauricresearch/tradingagents)
 
 ---
 
-**[DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://huggingface.co/papers/2612.27220)**
+**[Efficient Memory Management for Large Language Model Serving with
+  PagedAttention](https://huggingface.co/papers/2309.06180)**
 
-*Or Tal, Yossi Adi*
+*Woosuk Kwon, Zhuohan Li, Siyuan Zhuang et al. (9 authors)*
 
-🏢 Meta Llama
+PagedAttention algorithm and vLLM system enhance the throughput of large language models by efficiently managing memory and reducing waste in the key-value cache.
 
-DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supervision.
+▲ 84 • 💬 2 • ⭐ 86,094 • 40mo ago
 
-▲ 18 • 💬 3 • ⭐ 837 • 10d ago
-
-[🎓 arXiv](https://arxiv.org/abs/2612.27220) • [💻 code](https://github.com/facebookresearch/DeFormer) • [🔗 project](https://facebookresearch.github.io/DeFormer)
+[🎓 arXiv](https://arxiv.org/abs/2309.06180) • [💻 code](https://github.com/vllm-project/vllm)
 
 ---
 
@@ -631,7 +634,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 38.3k • 🔱 2.9k • 13h ago
+⭐ 38.5k • 🔱 3.0k • 17h ago
 
 ---
 
@@ -641,7 +644,7 @@ Your own uncensored AI on your computer or phone. One command checks your device
 
 `Python` `abliterated` `cli` `gguf` `llm` `local-ai`
 
-⭐ 8.7k • 🔱 973 • 4d ago
+⭐ 8.7k • 🔱 977 • 21m ago
 
 ---
 
@@ -651,7 +654,7 @@ The reverse engineering engine built for AI agents. Decompile whole binaries in 
 
 `Rust`
 
-⭐ 6.5k • 🔱 817 • 3d ago
+⭐ 6.6k • 🔱 822 • 2h ago
 
 ---
 
@@ -661,7 +664,7 @@ Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, K
 
 `HTML` `agent-skills` `claude-code` `claude-skills` `code-animation` `codex`
 
-⭐ 6.4k • 🔱 1.0k • 12h ago
+⭐ 6.5k • 🔱 1.0k • 16h ago
 
 ---
 
@@ -671,7 +674,7 @@ Next-generation open-source framework for long-running, self-improving autonomou
 
 `TypeScript` `agent-framework` `ai-agents` `autonomous-agents` `mcp` `multi-agent`
 
-⭐ 5.8k • 🔱 131 • 16m ago
+⭐ 5.8k • 🔱 132 • 3m ago
 
 ---
 
@@ -681,7 +684,7 @@ AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone a
 
 `Go`
 
-⭐ 4.7k • 🔱 773 • 8m ago
+⭐ 4.9k • 🔱 800 • 11m ago
 
 ---
 
@@ -691,7 +694,7 @@ Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let 
 
 `Python` `ai-agent` `ai-assistant` `android` `computer-use` `jarvis`
 
-⭐ 4.4k • 🔱 689 • 58m ago
+⭐ 4.4k • 🔱 702 • 1h ago
 
 ---
 
@@ -707,11 +710,11 @@ There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen A
 
 **[Bndrwe/bob](https://github.com/Bndrwe/bob)**
 
-A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.
+A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.
 
 `Python` `3d` `agents` `ai-agents` `cad` `llm-tools`
 
-⭐ 4.1k • 🔱 371 • 1d ago
+⭐ 4.1k • 🔱 374 • 8m ago
 
 ---
 
@@ -721,7 +724,7 @@ Curated factory of every free AI API : 89 verified providers, 458 free models & 
 
 `Python` `awesome-list` `free-llm-api`
 
-⭐ 3.4k • 🔱 412 • 14d ago
+⭐ 3.4k • 🔱 413 • 15d ago
 
 ---
 

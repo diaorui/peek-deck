@@ -3,7 +3,7 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-25T21:27:13.891160+00:00'
+updated: '2026-12-26T01:30:57.452049+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
@@ -17,9 +17,9 @@ data_types:
 
 Robotics research and industry news
 
-**Summary (as of Dec 25, 2026 21:27 UTC):** Top headline: "Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces" (Fortune).
+**Summary (as of Dec 26, 2026 01:30 UTC):** Top headline: "Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces" (Fortune).
 
-**Last Updated:** December 25, 2026 at 21:27 UTC  
+**Last Updated:** December 26, 2026 at 01:30 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -116,7 +116,7 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 "In that [robot] form, the patients felt no shame in expressing their answers," John Healy says.
 
-Fortune • 12h ago
+Fortune • 17h ago
 
 ---
 
@@ -124,21 +124,19 @@ Fortune • 12h ago
 
 2027 will see more wheeled humanoids in a bid to improve safety
 
-IEEE Spectrum • 2d ago
+IEEE Spectrum • 1d ago
 
 ---
 
-**[Europe bets on factory know-how in AI robot race against US, China](https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/)**
+**[Renesas to Develop Humanoid Chips With Robotics Startup Atom](https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom)**
 
-Reuters • 2d ago
+Bloomberg.com • 1d ago
 
 ---
 
-**[Season's Greetings in Video Form From Your Robot Friends Around the Globe](https://spectrum.ieee.org/video-friday-christmas-robot-2026)**
+**[China’s robot takeover](https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1)**
 
-Your weekly selection of awesome robot holiday videos
-
-IEEE Spectrum • 4h ago
+Financial Times • 2d ago
 
 ---
 
@@ -146,13 +144,13 @@ IEEE Spectrum • 4h ago
 
 Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Investors Are Buying in this Santa Claus Rally. Agility Robotics soared by 22.83 on Thursday to finish at $17.86 apiece as investors resumed buying positions amid a Santa Claus rally further supported by its addition to Morgan Stanley’s Top 100 Humanoid robots list. According to […]
 
-Yahoo Finance • 9h ago
+Yahoo Finance • 13h ago
 
 ---
 
 **[Foundry Robotics plans to double workforce after $40 million financing from Palmer Luckey's bank](https://www.bizjournals.com/sanfrancisco/news/2026/12/23/foundry-robotics-erebor-funding-emeryville.html)**
 
-The Business Journals • 1d ago
+The Business Journals • 2d ago
 
 ---
 
@@ -160,7 +158,7 @@ The Business Journals • 1d ago
 
 Today we're introducing The Loop, the largest research facility of its kind dedicated to studying real-world reinforcement learning at fleet scale.
 
-Figure • 3d ago
+Figure • 4d ago
 
 ---
 
@@ -170,19 +168,17 @@ Axios • 1d ago
 
 ---
 
-**[IDF’s new pixelated beret signals a shift toward robotic warfare](https://www.ynetnews.com/article/ryjvmyo11ql)**
+**[New Air Force org aims to unify service-wide drone, robotics work](https://defensescoop.com/2026/12/23/new-air-force-org-aims-to-unify-service-wide-drone-robotics-work/)**
 
-The IDF has chosen a light turquoise, video game-inspired beret for its emerging robotics branch, which will bring together artificial intelligence, unmanned aircraft and vessels, and robotic systems operating across land, air and sea
+The service cut the ribbon on the Autonomous Warfare Integration Cell in December 2026, an Air Force spokesperson said.
 
-Ynetnews • 1d ago
+DefenseScoop • 2d ago
 
 ---
 
-**[New 'living' robotic muscle could lead to more lifelike androids in the future](https://www.livescience.com/technology/robotics/new-living-robotic-muscle-could-lead-to-more-lifelike-androids-in-the-future)**
+**[The Ultimate CES 2027 Guide: Hottest AI Panels, Parties And Robots](https://www.forbes.com/sites/martineparis/2026/12/25/the-ultimate-ces-2027-guide-hottest-ai-panels-parties-and-robots/)**
 
-Researchers have developed a weird-looking robotic muscle that could lead to more lifelike robots in the future.
-
-Live Science • 1d ago
+Forbes • 2h ago
 
 ---
 
@@ -200,13 +196,13 @@ tts donations here/ https://streamlabs.com/ishowspeed FOLLOW ME http://link.me/i
 
 ---
 
-**[Elon Musk&#39;s New Optimus Robot UPGRADE Is Shocking Everyone!](https://www.youtube.com/watch?v=rWg2vri8eak)**
+**[Elon Musk&#39;s New Optimus Robot UPGRADE Is Shocking Everyone!](https://www.youtube.com/watch?v=RBpQ_GfNCBU)**
 
-Elon Musk claims Tesla's new Optimus Gen 3 robot will be the most advanced humanoid on Earth, with nothing else even close.
+Tesla's Optimus Gen 3 humanoid robot is getting the biggest upgrade in its short history, and the focus is not on the face or the ...
 
-📺 Tyrone
+📺 States 2050
 
-👁️ 20K • 👍 227 • 💬 4 • ⏱️ 29:03 • 2d ago
+👁️ 141K • 👍 2K • 💬 89 • ⏱️ 25:44 • 6d ago
 
 ---
 
@@ -216,35 +212,17 @@ For business inquiries: info.prorobots@gmail.com ✓ Instagram: @pro_robotsChina
 
 📺 PRO ROBOTS
 
-👁️ 85K • 👍 561 • 💬 97 • ⏱️ 18:54 • 6d ago
+👁️ 88K • 👍 577 • 💬 101 • ⏱️ 18:54 • 6d ago
 
 ---
 
-**[Each Robot Gets Crazier](https://www.youtube.com/watch?v=Teld-6wky0I)**
+**[China has built an army of robot soldiers, US military is preparing with AI | On The Brink](https://www.youtube.com/watch?v=qSDsf6AefNU)**
 
-Get a free 15-day trial of Odoo's all-in-one business solution and see how it can make your life easier! Check it out at ...
+China's military is developing humanoid robots capable of performing battlefield tasks, raising questions about how artificial ...
 
-📺 Linus Tech Tips
+📺 NewsNation
 
-👁️ 513K • 👍 9K • 💬 625 • ⏱️ 9:31 • 2d ago
-
----
-
-**[Two Mystery Boxes, One Robot Dog🐶 #robot #robotics #robotdog #ruko #unboxing #shorts](https://www.youtube.com/watch?v=3y-ArVMDZ_o)**
-
-📺 Smarttoy Ruko
-
-👁️ 872K • 👍 4K • 💬 1 • ⏱️ 0:24 • 5d ago
-
----
-
-**[Elon Musk&#39;s New Optimus Robot UPGRADE Is Shocking Everyone!](https://www.youtube.com/watch?v=RBpQ_GfNCBU)**
-
-Tesla's Optimus Gen 3 humanoid robot is getting the biggest upgrade in its short history, and the focus is not on the face or the ...
-
-📺 States 2050
-
-👁️ 139K • 👍 2K • 💬 87 • ⏱️ 25:44 • 6d ago
+👁️ 224K • 👍 2K • 💬 446 • ⏱️ 5:33 • 5d ago
 
 ---
 
@@ -254,17 +232,17 @@ Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Ber
 
 📺 Dwarkesh Patel
 
-👁️ 405K • 👍 4K • 💬 489 • ⏱️ 1:10:46 • 3d ago
+👁️ 410K • 👍 4K • 💬 495 • ⏱️ 1:10:46 • 3d ago
 
 ---
 
-**[China’s $25K humanoid robot has legs. What does walking cost? 🤖](https://www.youtube.com/watch?v=7hRRZtuyE4M)**
+**[Each Robot Gets Crazier](https://www.youtube.com/watch?v=Teld-6wky0I)**
 
-Inside the Machine #14 Watch the blink and the sideways glance. UBTECH's full-body UWORLD U1 Pro has legs, but it can't ...
+Get a free 15-day trial of Odoo's all-in-one business solution and see how it can make your life easier! Check it out at ...
 
-📺 Tropic AI
+📺 Linus Tech Tips
 
-👁️ 18K • 👍 170 • 💬 7 • ⏱️ 0:16 • 6d ago
+👁️ 526K • 👍 10K • 💬 636 • ⏱️ 9:31 • 2d ago
 
 ---
 
@@ -274,17 +252,35 @@ Our Robotics department has been up to all sort of things this year, including d
 
 📺 Wētā Workshop
 
-👁️ 244K • 👍 5K • 💬 406 • ⏱️ 5:06 • 4d ago
+👁️ 247K • 👍 5K • 💬 408 • ⏱️ 5:06 • 4d ago
 
 ---
 
-**[My Robot Rejected Me… But Not Her 💔🤖 #diyelectronics #nikolatech #diy](https://www.youtube.com/watch?v=rmycGl8JA-M)**
+**[Robots are being taught to create copies of themselves—the future is here.](https://www.youtube.com/watch?v=8zNuqUmgH9M)**
 
-I built a little robot with a TFT face and IR sensors… and it clearly has favourites Bring one hand near it and you get an angry ...
+📺 Aaron Parnas
 
-📺 Nikola Tech
+👁️ 117K • 👍 8K • 💬 819 • ⏱️ 0:53 • 3d ago
 
-👁️ 135K • 👍 394 • 💬 2 • ⏱️ 0:08 • 4d ago
+---
+
+**[Next-Gen Tesla Optimus 3.0 Hand Destroy All Humanoid Robots!](https://www.youtube.com/watch?v=tAIZbKiSQkM)**
+
+Next-Gen Tesla Optimus 3.0 Hand Destroy All Humanoid Robots! Tesla Optimus Gen 3 could redefine the future of humanoid ...
+
+📺 TESLA CAR WORLD
+
+👁️ 48K • 👍 451 • 💬 44 • ⏱️ 12:36 • 2d ago
+
+---
+
+**[5 Nights Surviving AI Robots!](https://www.youtube.com/watch?v=tBgX6tfenjU)**
+
+UNSPEAKABLE TOYS @ WALMART → https://www.walmart.com/brand/unspeakable/unspeakable/20002961 Next time you're at ...
+
+📺 Unspeakable
+
+👁️ 1.9M • 👍 14K • 💬 2K • ⏱️ 1:08:28 • 6d ago
 
 ---
 
