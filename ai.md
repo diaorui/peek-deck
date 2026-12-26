@@ -3,24 +3,24 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-26T08:15:04.849801+00:00'
+updated: '2026-12-26T15:05:02.535288+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
 data_types:
+- social
 - repositories
 - news
 - videos
-- social
 ---
 
 # Artificial Intelligence Dashboard
 
 AI news, discussions, and developments
 
-**Summary (as of Dec 26, 2026 08:14 UTC):** Top headline: "Trump plans to sign sweeping AI chip export bill as China threatens countermeasures" (Fox Business).
+**Summary (as of Dec 26, 2026 15:05 UTC):** Top headline: "If you fear AI will kill arts degrees, you’ll hate what’s happening in China" (CNN).
 
-**Last Updated:** December 26, 2026 at 08:15 UTC  
+**Last Updated:** December 26, 2026 at 15:05 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -123,73 +123,73 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 ## Google News: "ai"
 
-**[Trump plans to sign sweeping AI chip export bill as China threatens countermeasures](https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation)**
+**[If you fear AI will kill arts degrees, you’ll hate what’s happening in China](https://www.cnn.com/2026/12/26/china/ai-killing-arts-degrees-china-intl-hnk)**
 
-President Donald Trump will sign a bill tightening U.S. AI chip export controls as Beijing vows "resolute countermeasures" and weighs rare earth curbs.
+As artificial intelligence forces its way into every area of human life, many teachers and students of the humanities in America shudder to imagine a future when universities give up on things like art, literature or politics.
 
-Fox Business • 23h ago
-
----
-
-**[U.S. Chip Crackdown Could Buy Time in the A.I. Race With China](https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html)**
-
-The New York Times • 11h ago
+CNN • 9h ago
 
 ---
 
-**[Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation](https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/)**
+**[Silicon Valley’s ‘Willy Wonka’ Helps Rescue Tech Founders From AI Despair](https://www.wsj.com/tech/ai/silicon-valley-burnout-996-mike-wang-559de0af)**
 
-Reuters • 1d ago
-
----
-
-**[Pope Leo’s ‘Wake-up call’ needed on AI during Christmas message](https://www.cnn.com/2026/12/25/world/video/pope-leos-wake-up-call-needed-on-ai-during-christmas-message)**
-
-During his Christmas Day message, Pope Leo says the world needs a “wake-up call” about the advances of technology and disregard for international law.
-
-CNN • 17h ago
+WSJ • 13h ago
 
 ---
 
-**[Pope Leo issues Christmas 'wake-up' call over AI and global wars](https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/)**
+**[Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions](https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html)**
 
-Reuters • 10h ago
-
----
-
-**[Pope Leo XIV warns of AI risks in Christmas Day message](https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026)**
-
-The first American pope has made artificial intelligence a central concern of his papacy.
-
-Mashable • 12h ago
+The New York Times • 23h ago
 
 ---
 
-**[OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding](https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html)**
+**[Iran threatens to turn US’s AI infrastructure ‘into ashes’ if more attacks are launched](https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/)**
 
-The New York Times • 1d ago
-
----
-
-**[The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work](https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a)**
-
-WSJ • 1d ago
+The Hill • 41m ago
 
 ---
 
-**[A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)**
+**[A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027](https://www.fool.com/investing/2026/12/26/a-bursting-bubble-not-ai-threatens-to-crush-donald-trump-economy-and-bull-market-in-2027/)**
 
-OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.
+Wall Street’s $1.5 trillion powder keg looks ready to blow.
 
-OpenAI • 2d ago
+The Motley Fool • 5h ago
 
 ---
 
-**[From AI crash to El Niño: five threats to the global economy in 2027](https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027)**
+**[Simple steps that can help block cyberattacks](https://www.wyff4.com/article/ai-driven-cyberattacks-rise-across-us-1797872350/74761573)**
 
-The world showed more resilience than expected in 2026, but a range of forces could upset its stability
+With federal agencies among the latest AI-linked cyberattack targets, one expert says smaller organizations could be next.
 
-The Guardian • 15m ago
+WYFF • 56m ago
+
+---
+
+**[The Most Valuable Skill In The AI Era Is The Ability To Concentrate](https://www.forbes.com/sites/benjaminlaker/2026/12/26/the-most-valuable-skill-in-the-ai-era-is-the-ability-to-concentrate/)**
+
+Forbes • 1h ago
+
+---
+
+**[An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027](https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html)**
+
+Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand
+
+CNBC • 9h ago
+
+---
+
+**[A.I. and Trad Wives Made Their Mark on a Momentous Year for Books](https://www.nytimes.com/2026/12/26/books/books-publishing-trends-2026.html)**
+
+The New York Times • 5h ago
+
+---
+
+**[She sold her likeness to an AI firm — then watched her bot go viral](https://www.washingtonpost.com/nation/2026/12/26/she-sold-her-likeness-an-ai-firm-then-watched-her-bot-go-viral/)**
+
+California dancer and actress Courtney Goffney on what it’s like to be the face of “Emma,” a viral AI avatar by Nuance Labs.
+
+The Washington Post • 4h ago
 
 ---
 
@@ -201,7 +201,7 @@ The Guardian • 15m ago
 
 “We’re in coalition-building mode,” one advocate said.
 
-⬆️ 1920 • 💬 694 • 2d ago • [semafor.com](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
+⬆️ 1981 • 💬 707 • 2d ago • [semafor.com](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
 
 ---
 
@@ -209,13 +209,7 @@ The Guardian • 15m ago
 
 In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist.
 
-⬆️ 1273 • 💬 749 • 1d ago • [Vector Wire](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
-
----
-
-**[Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354)**
-
-⬆️ 537 • 💬 442 • 2d ago
+⬆️ 1277 • 💬 750 • 2d ago • [Vector Wire](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
 
 ---
 
@@ -223,7 +217,7 @@ In his first interview since reinstatement, Jensen Huang says Nvidia will be a f
 
 I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.
 
-⬆️ 493 • 💬 245 • 2d ago • [adriankrebs.ch](https://www.adriankrebs.ch/hn-lab-sentiment/)
+⬆️ 493 • 💬 247 • 2d ago • [adriankrebs.ch](https://www.adriankrebs.ch/hn-lab-sentiment/)
 
 ---
 
@@ -231,15 +225,7 @@ I wanted to quantify the recent sentiment shift on Anthropic and built a simple 
 
 A full 0-click AirDrop chain from a TLS bug, plus a second attack using stolen device credentials.
 
-⬆️ 442 • 💬 133 • 1d ago • [Calif](https://calif.io/research/airdrop)
-
----
-
-**[Air Force shoots down probable drone suspected of violating Finnish airspace](https://news.ycombinator.com/item?id=51023153)**
-
-The device is believed to have crossed Finland's eastern border before it was intercepted by Hornet fighter jets near the town of Pihtipudas.
-
-⬆️ 353 • 💬 422 • 2d ago • [News](https://yle.fi/a/74-20263893)
+⬆️ 447 • 💬 133 • 1d ago • [Calif](https://calif.io/research/airdrop)
 
 ---
 
@@ -251,25 +237,41 @@ Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux an
 
 ---
 
-**[The great AI freakout is coming](https://news.ycombinator.com/item?id=51022760)**
-
-People often talk about an “overhang” of AI capabilities–that is, even if AI progress stopped today, what has been unlocked so far would still profoundly change the world and would still take years to fully unfold. For this and other reasons, AI safety researchers are increasingly worried about the
-
-⬆️ 214 • 💬 346 • 2d ago • [Fortress of Doors](https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/)
-
----
-
-**[A Former Student Tricked Me for a NYT Story About AI. He Missed the Point](https://news.ycombinator.com/item?id=51022204)**
-
-The conversation around artificial intelligence and higher education shouldn’t just be about cheating.
-
-⬆️ 194 • 💬 142 • 2d ago • [WIRED](https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/)
-
----
-
 **[Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?](https://news.ycombinator.com/item?id=51039208)**
 
-⬆️ 134 • 💬 130 • 1d ago
+⬆️ 135 • 💬 130 • 1d ago
+
+---
+
+**[Anthropic's "shadow company" of AI agents](https://news.ycombinator.com/item?id=51028795)**
+
+No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and enforce self-made rules on humans. Even Anthropic struggles to keep tabs on its own "shadow company."
+
+⬆️ 102 • 💬 93 • 2d ago • [The Decoder](https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/)
+
+---
+
+**[Meta Has Created a Circular Dead Internet of AI Advertising Hell](https://news.ycombinator.com/item?id=51040212)**
+
+Social media companies are not just incentivizing AI slop, it is now actively helping advertisers make it.
+
+⬆️ 78 • 💬 22 • 1d ago • [404 Media](https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/)
+
+---
+
+**[How Google builds a data center supply chain AI platform with ADK and MCP](https://news.ycombinator.com/item?id=51051727)**
+
+How Google built a governed data center supply chain AI platform using ADK, Gemini, Spanner, BigQuery, and Remote MCP for operators and IDE builders.
+
+⬆️ 77 • 💬 8 • 21h ago • [developers.googleblog.com](https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/)
+
+---
+
+**[The Grug Brained AI-Developer: An LLM Appendix (2025)](https://news.ycombinator.com/item?id=51050198)**
+
+A survivor's guide to coding when the robots are helping (badly)
+
+⬆️ 74 • 💬 14 • 1d ago • [blog.remote-mcp.com](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)
 
 ---
 
@@ -277,13 +279,13 @@ The conversation around artificial intelligence and higher education shouldn’t
 
 ## YouTube Videos: "ai"
 
-**[What Could AI Change in 2027? A Month-by-Month Look](https://www.youtube.com/watch?v=FvqVJAD1sN4)**
+**[Anthropic&#39;s New MODEL 9 Is Terrifying... It&#39;s Bigger Than AGI](https://www.youtube.com/watch?v=cX55MkOifB4)**
 
-Get the AI Survival Kit → https://casahilion.com/AIsurvivalGuide Join my Skool Community ...
+Anthropic plans to start training its next major model in January, and the leaks already call it Model 9. A viral Christmas Eve thread ...
 
-📺 Sal Explains
+📺 AI Revolution
 
-👁️ 27K • 👍 165 • 💬 17 • ⏱️ 24:45 • 12h ago
+👁️ 215K • 👍 2K • 💬 414 • ⏱️ 18:48 • 16h ago
 
 ---
 
@@ -293,87 +295,85 @@ The latest AI warnings, leaks and insider fights, in one free email every weekda
 
 📺 Library Of Wealth
 
-👁️ 31K • 👍 184 • 💬 41 • ⏱️ 29:08 • 15h ago
+👁️ 35K • 👍 208 • 💬 55 • ⏱️ 29:08 • 22h ago
 
 ---
 
-**[Unfortunately, Anthropic is Losing Control of its AI Agents](https://www.youtube.com/watch?v=2oKuX4ff6qw)**
+**[If Asmongold Is Right About AI, Every Average Job Is Already Over](https://www.youtube.com/watch?v=mV7BWL7izPs)**
 
-Inside Anthropic, AI agents are assigning tasks, making decisions and checking each other's work. So how much control do ...
+LIVESTREAMS Exclusively on kick.com/legionofmenyt & https://rumble.com/c/LegionOfMen Private Community ...
 
-📺 StudyTech AI
+📺 Legion Clips
 
-👁️ 31K • 👍 227 • 💬 37 • ⏱️ 26:08 • 1d ago
-
----
-
-**[Uncensored AI Explained: The Full Beginner Course (Master In 21 Minutes)](https://www.youtube.com/watch?v=lcY3iNlMCDY)**
-
-Uncensored AI is something you need to learn. This is the full free course. Get all my skills Free: https://www.skool.com/freegroup ...
-
-📺 Albert Olgaard
-
-👁️ 38K • 👍 567 • 💬 42 • ⏱️ 21:49 • 1d ago
+👁️ 53K • 👍 758 • 💬 880 • ⏱️ 7:03 • 20h ago
 
 ---
 
-**[Nora AI&#39;s Brutally Honest Opinions on Christmas &amp; Culture](https://www.youtube.com/watch?v=y-ElLbKbYfQ)**
+**[Brinda Copied Nora AI… Then They Tried to Finish the Same Sentence](https://www.youtube.com/watch?v=ejqX01yTUNA)**
 
-"The people who make the biggest deal of Christmas are often the ones running from something." I told Nora AI to be blunt about ...
+Brinda Dixit, the actress behind Nora AI, gives Nora her own line right back. At 0:32, close your eyes and see if you can pick Nora ...
 
-📺 Holly Tries AI
+📺 Music Recording Network Stream
 
-👁️ 39K • 👍 560 • 💬 151 • ⏱️ 6:11 • 21h ago
-
----
-
-**[I Blind Tested The World&#39;s BEST AI Models](https://www.youtube.com/watch?v=sJKr_hRTdeg)**
-
-Master Claude Code: https://chaseai.io/plus FREE community: https://chaseai.io/community Get 1:1 help: https://chaseai.io 4 ...
-
-📺 Chase AI
-
-👁️ 84K • 👍 1K • 💬 120 • ⏱️ 38:47 • 2d ago
+👁️ 6K • 👍 38 • 💬 4 • ⏱️ 21:08 • 22h ago
 
 ---
 
-**[How to Design AI Agents for Production (8 Patterns Explained)](https://www.youtube.com/watch?v=bGZ5mg6X9cU)**
+**[Nate Soares: 2027 Could Make Or Break Humanity](https://www.youtube.com/watch?v=Ch1CIwyr0ok)**
 
-Join our free 4-week AI System Design Bootcamp to become AI job-ready in 2027: https://education.levelup-labs.ai/bootcamp I've ...
+Krystal is joined by Nate Soares to discuss what is to come in 2027 as AI advances rapidly. Nate Soares: ...
 
-📺 Aish Reganti
+📺 Breaking Points
 
-👁️ 28K • 👍 432 • 💬 30 • ⏱️ 22:16 • 1d ago
-
----
-
-**[You Need to Learn How to Use Local AI Right Now](https://www.youtube.com/watch?v=r_ba8GgVlms)**
-
-Try Bionic from LM Studio on an Intel® Core™ Ultra Series 3 laptop: https://intel.ly/4B4k8qe Thanks to Intel for partnering with me ...
-
-📺 Albert Olgaard
-
-👁️ 45K • 👍 386 • 💬 45 • ⏱️ 6:43 • 2d ago
+👁️ 201K • 👍 3K • 💬 876 • ⏱️ 1:11:42 • 2d ago
 
 ---
 
-**[I&#39;m Begging You: Fall Behind on AI](https://www.youtube.com/watch?v=d0b2sxvGz88)**
+**[AI Expert Predicts a Brutal 2027 + Anthropic&#39;s HUGE Problem](https://www.youtube.com/watch?v=YJEjI14XFPY)**
 
-Join my free newsletter → https://sandeepswadia.beehiiv.com Take us on your morning run or commute, follow us on Spotify: ...
+Are we witnessing the greatest technological revolution of our lifetime, or have investors gotten way ahead of themselves?
 
-📺 Sandeep Swadia
+📺 Anthony Scaramucci
 
-👁️ 287K • 👍 4K • 💬 143 • ⏱️ 16:28 • 1d ago
+👁️ 145K • 👍 2K • 💬 313 • ⏱️ 33:06 • 2d ago
 
 ---
 
-**[Anthropic’s internal AI agents can go rogue without being caught: Study](https://www.youtube.com/watch?v=ms4fUcJdW78)**
+**[How the f*ck did AI make THIS??](https://www.youtube.com/watch?v=kxZjr8Zn9Ek)**
 
-Anthropic's internal agents can go rogue undetected, allowing them to compromise safety controls and future model development ...
+Asmongold's Twitch: https://www.twitch.tv/zackrawrr ▻ Asmongold's X: https://x.com/asmongold ▻ Asmongold's Kick: ...
 
-📺 CNN
+📺 Asmongold TV  
 
-👁️ 363K • 👍 1K • 💬 706 • ⏱️ 10:19 • 2d ago
+👁️ 1.5M • 👍 55K • 💬 3K • ⏱️ 14:10 • 2d ago
+
+---
+
+**[2027 Will Be Brutal. You Need To Be Ready!](https://www.youtube.com/watch?v=Lu9BDYBUQrk)**
+
+Join AI Masterclass: https://academy.dhruvrathee.com/aimasterclass?utm_content=ai2027 The fastest and the most affordable ...
+
+📺 Dhruv Rathee
+
+👁️ 11.0M • 👍 173K • 💬 10K • ⏱️ 24:12 • 21h ago
+
+---
+
+**[What Washington Doesn&#39;t Understand About China&#39;s AI Strategy](https://www.youtube.com/watch?v=AgaenfOWoqw)**
+
+While Washington debates Nvidia's H200 chip exports, Beijing is pursuing a much bigger ambition: industrializing AI and ...
+
+📺 Lei's Real Talk
+
+👁️ 29K • 👍 1K • 💬 152 • ⏱️ 51:03 • 1d ago
+
+---
+
+**[Jon Stewart just wants AI to shut the f**k up #DailyShow #JonStewart #AI](https://www.youtube.com/watch?v=OCDDgAyPlJs)**
+
+📺 The Daily Show
+
+👁️ 173K • 👍 7K • 💬 126 • ⏱️ 0:33 • 1d ago
 
 ---
 
@@ -387,7 +387,7 @@ Anthropic's internal agents can go rogue undetected, allowing them to compromise
 
 `image-text-to-text` `29.8B`
 
-⬇️ 64,525 • ❤️ 1,951 • 7d ago
+⬇️ 74,938 • ❤️ 1,976 • 7d ago
 
 ---
 
@@ -397,7 +397,7 @@ Anthropic's internal agents can go rogue undetected, allowing them to compromise
 
 `image-text-to-text`
 
-⬇️ 47,052 • ❤️ 2,790 • 4d ago
+⬇️ 49,818 • ❤️ 2,799 • 5d ago
 
 ---
 
@@ -407,7 +407,7 @@ Anthropic's internal agents can go rogue undetected, allowing them to compromise
 
 `text-generation` `754.0B`
 
-⬇️ 9,103 • ❤️ 880 • 2d ago
+⬇️ 11,852 • ❤️ 901 • 2d ago
 
 ---
 
@@ -417,17 +417,7 @@ Anthropic's internal agents can go rogue undetected, allowing them to compromise
 
 `image-text-to-text` `763.2B`
 
-⬇️ 210,061 • ❤️ 5,123 • 11d ago
-
----
-
-**[Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)**
-
-*NVIDIA*
-
-`text-generation` `31.6B`
-
-⬇️ 18,818 • ❤️ 1,101 • 2d ago
+⬇️ 222,338 • ❤️ 5,151 • 12d ago
 
 ---
 
@@ -437,7 +427,17 @@ Anthropic's internal agents can go rogue undetected, allowing them to compromise
 
 `image-text-to-text` `56.8B`
 
-⬇️ 536,454 • ❤️ 11,749 • 18d ago
+⬇️ 552,260 • ❤️ 11,771 • 18d ago
+
+---
+
+**[Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)**
+
+*NVIDIA*
+
+`text-generation` `31.6B`
+
+⬇️ 20,602 • ❤️ 1,109 • 2d ago
 
 ---
 
@@ -447,7 +447,7 @@ Anthropic's internal agents can go rogue undetected, allowing them to compromise
 
 `image-text-to-text` `27.9B`
 
-⬇️ 3,129,709 • ❤️ 972 • 5d ago
+⬇️ 3,483,991 • ❤️ 983 • 5d ago
 
 ---
 
@@ -457,7 +457,7 @@ Anthropic's internal agents can go rogue undetected, allowing them to compromise
 
 `image-text-to-text` `27.9B`
 
-⬇️ 3,696,798 • ❤️ 1,118 • 4d ago
+⬇️ 4,087,239 • ❤️ 1,132 • 4d ago
 
 ---
 
@@ -467,17 +467,17 @@ Anthropic's internal agents can go rogue undetected, allowing them to compromise
 
 `text-generation`
 
-⬇️ 5,666 • ❤️ 454 • 1d ago
+⬇️ 8,989 • ❤️ 483 • 2h ago
 
 ---
 
-**[FLiTo](https://huggingface.co/apple/FLiTo)**
+**[LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5)**
 
-*Apple*
+*LTX.io*
 
-`image-to-3d`
+`image-to-video`
 
-⬇️ 91,089 • ❤️ 1,032 • 4d ago
+⬇️ 3,760,844 • ❤️ 17,344 • 1mo ago
 
 ---
 
@@ -493,7 +493,7 @@ Anthropic's internal agents can go rogue undetected, allowing them to compromise
 
 A new parametric human head model called GNM integrates high-resolution 3D scans with detailed ocular and intra-oral anatomy to improve geometric fidelity and generative conditioning.
 
-▲ 13 • 💬 1 • ⭐ 9,868 • 5mo ago
+▲ 14 • 💬 1 • ⭐ 9,868 • 5mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2607.23687) • [💻 code](https://github.com/google/GNM)
 
@@ -507,7 +507,7 @@ A new parametric human head model called GNM integrates high-resolution 3D scans
 
 Harness² improves agent execution harnesses through recursive task-level refinement and continual harness-level learning, boosting performance across benchmarks without ground-truth verifiers.
 
-▲ 83 • 💬 5 • ⭐ 33,342 • 2mo ago
+▲ 83 • 💬 5 • ⭐ 33,429 • 2mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2610.14224) • [💻 code](https://github.com/google-research/harness2) • [🔗 project](https://harness2.github.io/)
 
@@ -521,7 +521,7 @@ Harness² improves agent execution harnesses through recursive task-level refine
 
 Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a selected subset) into compact, behavior-preserving implementations that cut downstream token cost. nanolize separates rewriting from verification. An agent rewrites the repository from scratch using a behavioral specification of the original. Tests and baseline outputs on the original repository are strengthened and frozen as behavior checks before testing any new code, verifying that the rewrite preserves the selected behavior. Across nine open-source repositories, including Detectron2, a well-known, large-scale computer vision framework, nanolize reduces code size measured in tokens by 45.3% on average while passing all 715 frozen behavior checks. Across 14 additional repositories spanning seven languages (including C, C++, Rust and Go), code size falls by 58.8% on average, passing all 603 frozen checks. On separate downstream Detectron2 understanding tasks, agents use 36.5% fewer tokens with the rewrite than with the original.
 
-▲ 30 • 💬 3 • ⭐ 3,033 • 19d ago
+▲ 30 • 💬 3 • ⭐ 3,280 • 19d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.10354) • [💻 code](https://github.com/NVlabs/nanolize) • [🔗 project](https://nvlabs.github.io/nanolize/)
 
@@ -549,23 +549,9 @@ Computer-use agents (CUAs) are moving toward real-time human-AI desktop collabor
 
 A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.
 
-▲ 120 • 💬 10 • ⭐ 14,671 • 25d ago
+▲ 120 • 💬 10 • ⭐ 14,762 • 25d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.02442) • [💻 code](https://github.com/microsoft/FreeHand) • [🔗 project](https://microsoft.github.io/FreeHand/)
-
----
-
-**[360°-JEPA: Latent Prediction Is All You Need](https://huggingface.co/papers/2612.22573)**
-
-*Yao Zhang, Shijie Lian, Bin Yu et al. (13 authors)*
-
-🏢 DeepCybo
-
-A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.
-
-▲ 290 • 💬 2 • ⭐ 1,295 • 12d ago
-
-[🎓 arXiv](https://arxiv.org/abs/2612.22573) • [💻 code](https://github.com/DeepCybo-PhysAI/360-JEPA) • [🔗 project](https://deepcybo-physai.github.io/360-JEPA/)
 
 ---
 
@@ -575,7 +561,7 @@ A simple latent-prediction objective adapts frozen pretrained visual encoders to
 
 A multi-agent framework using large language models for stock trading simulates real-world trading firms, improving performance metrics like cumulative returns and Sharpe ratio.
 
-▲ 177 • 💬 6 • ⭐ 127,368 • 24mo ago
+▲ 177 • 💬 6 • ⭐ 127,417 • 24mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2412.20138) • [💻 code](https://github.com/tauricresearch/tradingagents)
 
@@ -603,7 +589,7 @@ ActionMeshV2 animates a 3D asset by separating its identity from pose and genera
 
 PixRenderer is a VAE-free streaming generative renderer that uses structure conditioning and direct feature-to-pixel decoding to achieve faster, lower-memory, controllable photorealistic rendering without sacrificing quality.
 
-▲ 24 • 💬 2 • ⭐ 73 • 2d ago
+▲ 29 • 💬 2 • ⭐ 73 • 2d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.41443) • [💻 code](https://github.com/Enderfga/PixRenderer) • [🔗 project](https://enderfga.cn/PixRenderer/)
 
@@ -622,6 +608,20 @@ PagedAttention algorithm and vLLM system enhance the throughput of large languag
 
 ---
 
+**[360°-JEPA: Latent Prediction Is All You Need](https://huggingface.co/papers/2612.22573)**
+
+*Yao Zhang, Shijie Lian, Bin Yu et al. (13 authors)*
+
+🏢 DeepCybo
+
+A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.
+
+▲ 290 • 💬 2 • ⭐ 1,295 • 12d ago
+
+[🎓 arXiv](https://arxiv.org/abs/2612.22573) • [💻 code](https://github.com/DeepCybo-PhysAI/360-JEPA) • [🔗 project](https://deepcybo-physai.github.io/360-JEPA/)
+
+---
+
 ---
 
 ## GitHub Repositories: "ai"
@@ -632,7 +632,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 38.8k • 🔱 3.0k • 1d ago
+⭐ 39.2k • 🔱 3.0k • 1d ago
 
 ---
 
@@ -642,7 +642,7 @@ Your own uncensored AI on your computer or phone. One command checks your device
 
 `Python` `abliterated` `cli` `gguf` `llm` `local-ai`
 
-⭐ 8.7k • 🔱 981 • 7h ago
+⭐ 8.8k • 🔱 982 • 13h ago
 
 ---
 
@@ -652,7 +652,7 @@ The reverse engineering engine built for AI agents. Decompile whole binaries in 
 
 `Rust`
 
-⭐ 6.6k • 🔱 826 • 9h ago
+⭐ 6.7k • 🔱 833 • 5h ago
 
 ---
 
@@ -662,7 +662,7 @@ Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, K
 
 `HTML` `agent-skills` `claude-code` `claude-skills` `code-animation` `codex`
 
-⭐ 6.5k • 🔱 1.0k • 4h ago
+⭐ 6.6k • 🔱 1.1k • 1h ago
 
 ---
 
@@ -672,7 +672,7 @@ Next-generation open-source framework for long-running, self-improving autonomou
 
 `TypeScript` `agent-framework` `ai-agents` `autonomous-agents` `mcp` `multi-agent`
 
-⭐ 6.0k • 🔱 133 • 6m ago
+⭐ 6.2k • 🔱 133 • 16m ago
 
 ---
 
@@ -682,7 +682,7 @@ AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone a
 
 `Go`
 
-⭐ 5.5k • 🔱 890 • 4m ago
+⭐ 5.9k • 🔱 939 • 3m ago
 
 ---
 
@@ -692,7 +692,7 @@ Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let 
 
 `Python` `ai-agent` `ai-assistant` `android` `computer-use` `jarvis`
 
-⭐ 4.6k • 🔱 724 • 42m ago
+⭐ 4.7k • 🔱 746 • 47m ago
 
 ---
 
@@ -712,7 +712,7 @@ A 3D modeling, lighting and rendering engine for AI agents. One small file, no d
 
 `Python` `3d` `agents` `ai-agents` `cad` `llm-tools`
 
-⭐ 4.2k • 🔱 379 • 6h ago
+⭐ 4.2k • 🔱 382 • 13h ago
 
 ---
 

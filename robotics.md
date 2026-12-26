@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-26T08:15:04.863449+00:00'
+updated: '2026-12-26T15:05:02.547374+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
+- social
 - news
 - videos
-- social
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 26, 2026 08:15 UTC):** Top headline: "Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces" (Fortune).
+**Summary (as of Dec 26, 2026 15:04 UTC):** Top headline: "Season's Greetings in Video Form From Your Robot Friends Around the Globe" (IEEE Spectrum).
 
-**Last Updated:** December 26, 2026 at 08:15 UTC  
+**Last Updated:** December 26, 2026 at 15:05 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -112,11 +112,11 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
-**[Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces](https://fortune.com/2026/12/25/elderly-prefer-robots-healthcare-intel-robotics-chief-if-faces/)**
+**[Season's Greetings in Video Form From Your Robot Friends Around the Globe](https://spectrum.ieee.org/video-friday-christmas-robot-2026)**
 
-"In that [robot] form, the patients felt no shame in expressing their answers," John Healy says.
+Your weekly selection of awesome robot holiday videos
 
-Fortune • 23h ago
+IEEE Spectrum • 22h ago
 
 ---
 
@@ -124,25 +124,29 @@ Fortune • 23h ago
 
 2027 will see more wheeled humanoids in a bid to improve safety
 
-IEEE Spectrum • 1d ago
+IEEE Spectrum • 2d ago
 
 ---
 
-**[Renesas and robotics startup Atom agree to develop humanoid robot chips](https://www.reuters.com/technology/renesas-robotics-startup-atom-agree-develop-humanoid-robot-chips-2026-12-24/)**
+**[Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces](https://fortune.com/2026/12/25/elderly-prefer-robots-healthcare-intel-robotics-chief-if-faces/)**
 
-Reuters • 2d ago
+"In that [robot] form, the patients felt no shame in expressing their answers," John Healy says.
+
+Fortune • 1d ago
 
 ---
 
-**[China’s robot takeover](https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1)**
+**[Exclusive: Foundry Robotics Secures $40M from Palmer Luckey’s Erebor](https://www.tectonicdefense.com/exclusive-foundry-robotics-secures-40m-from-palmer-luckeys-erebor/)**
 
-Financial Times • 2d ago
+Looks like Palmer Claus is getting an early start on his Christmas deliveries—and the stockings hung up in the new-age robo-factories are getting mighty
+
+Tectonic Defense • 2d ago
 
 ---
 
 **[Santa's new helpers: Robots, AI and autonomous trucks](https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks)**
 
-Axios • 1d ago
+Axios • 2d ago
 
 ---
 
@@ -150,13 +154,7 @@ Axios • 1d ago
 
 Robotics is poised for steady growth in 2027. Consider AVAV, CDNS, TER and ADSK for potential market dominance across sectors.
 
-Yahoo Finance • 1d ago
-
----
-
-**[Foundry Robotics plans to double workforce after $40 million financing from Palmer Luckey's bank](https://www.bizjournals.com/sanfrancisco/news/2026/12/23/foundry-robotics-erebor-funding-emeryville.html)**
-
-The Business Journals • 2d ago
+Yahoo Finance • 2d ago
 
 ---
 
@@ -164,7 +162,7 @@ The Business Journals • 2d ago
 
 Researchers have developed a weird-looking robotic muscle that could lead to more lifelike robots in the future.
 
-Live Science • 1d ago
+Live Science • 2d ago
 
 ---
 
@@ -184,6 +182,14 @@ Interesting Engineering • 1d ago
 
 ---
 
+**[These Two Startups’ Robots May Seem Boring But They’re Earning Strong Revenue](https://www.theinformation.com/newsletters/the-electric/two-startups-robots-may-seem-boring-earning-strong-revenue)**
+
+For 11 years, Karl Iagnemma worked at a string of startups attempting to deliver driverless cars that could go anywhere. None of the efforts succeeded. Then, in 2024, he settled on a product that he says has been much more of a commercial sure thing—driverless forklifts.
+
+The Information • 2d ago
+
+---
+
 ---
 
 ## YouTube Videos: "robotics"
@@ -194,7 +200,7 @@ tts donations here/ https://streamlabs.com/ishowspeed FOLLOW ME http://link.me/i
 
 📺 IShowSpeed
 
-👁️ 2.4M • 👍 26K • 💬 2K • ⏱️ 8:11 • 5d ago
+👁️ 2.5M • 👍 26K • 💬 2K • ⏱️ 8:11 • 5d ago
 
 ---
 
@@ -204,45 +210,7 @@ Tesla's Optimus Gen 3 humanoid robot is getting the biggest upgrade in its short
 
 📺 States 2050
 
-👁️ 145K • 👍 2K • 💬 90 • ⏱️ 25:44 • 6d ago
-
----
-
-**[China Unveils a New Humanoid Robot Soldier at Airshow China 2026](https://www.youtube.com/watch?v=y6YW2kElKjQ)**
-
-For business inquiries: info.prorobots@gmail.com ✓ Instagram: @pro_robotsChina has just revealed what the future of warfare ...
-
-📺 PRO ROBOTS
-
-👁️ 93K • 👍 605 • 💬 114 • ⏱️ 18:54 • 6d ago
-
----
-
-**[Each Robot Gets Crazier](https://www.youtube.com/watch?v=Teld-6wky0I)**
-
-Get a free 15-day trial of Odoo's all-in-one business solution and see how it can make your life easier! Check it out at ...
-
-📺 Linus Tech Tips
-
-👁️ 540K • 👍 10K • 💬 649 • ⏱️ 9:31 • 2d ago
-
----
-
-**[Robots are being taught to create copies of themselves—the future is here.](https://www.youtube.com/watch?v=8zNuqUmgH9M)**
-
-📺 Aaron Parnas
-
-👁️ 117K • 👍 8K • 💬 820 • ⏱️ 0:53 • 3d ago
-
----
-
-**[Step Right Up... For Our Most Realistic Robot Yet! | Wētā Workshop](https://www.youtube.com/watch?v=8u4KjvSGkoY)**
-
-Our Robotics department has been up to all sort of things this year, including developing our very own WētāBot: a robot we can ...
-
-📺 Wētā Workshop
-
-👁️ 251K • 👍 5K • 💬 409 • ⏱️ 5:06 • 4d ago
+👁️ 149K • 👍 2K • 💬 95 • ⏱️ 25:44 • 6d ago
 
 ---
 
@@ -252,7 +220,45 @@ Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Ber
 
 📺 Dwarkesh Patel
 
-👁️ 419K • 👍 4K • 💬 499 • ⏱️ 1:10:46 • 3d ago
+👁️ 426K • 👍 4K • 💬 501 • ⏱️ 1:10:46 • 3d ago
+
+---
+
+**[Each Robot Gets Crazier](https://www.youtube.com/watch?v=Teld-6wky0I)**
+
+Get a free 15-day trial of Odoo's all-in-one business solution and see how it can make your life easier! Check it out at ...
+
+📺 Linus Tech Tips
+
+👁️ 554K • 👍 10K • 💬 656 • ⏱️ 9:31 • 2d ago
+
+---
+
+**[Two Mystery Boxes, One Robot Dog🐶 #robot #robotics #robotdog #ruko #unboxing #shorts](https://www.youtube.com/watch?v=3y-ArVMDZ_o)**
+
+📺 Smarttoy Ruko
+
+👁️ 897K • 👍 5K • 💬 1 • ⏱️ 0:24 • 6d ago
+
+---
+
+**[Step Right Up... For Our Most Realistic Robot Yet! | Wētā Workshop](https://www.youtube.com/watch?v=8u4KjvSGkoY)**
+
+Our Robotics department has been up to all sort of things this year, including developing our very own WētāBot: a robot we can ...
+
+📺 Wētā Workshop
+
+👁️ 254K • 👍 5K • 💬 415 • ⏱️ 5:06 • 4d ago
+
+---
+
+**[THIS ROBOT TRIED TO TAKE OUT THEIR WHOLE FAMILY!!](https://www.youtube.com/watch?v=0dC8rJkP_2g)**
+
+Watch this Christmas robot malfunction during a family holiday gathering. See the unexpected moment this toy stops working.
+
+📺 soseriuzradio
+
+👁️ 695K • 👍 4K • 💬 877 • ⏱️ 0:13 • 23h ago
 
 ---
 
@@ -262,7 +268,15 @@ China's military is developing humanoid robots capable of performing battlefield
 
 📺 NewsNation
 
-👁️ 230K • 👍 2K • 💬 465 • ⏱️ 5:33 • 5d ago
+👁️ 234K • 👍 2K • 💬 474 • ⏱️ 5:33 • 5d ago
+
+---
+
+**[What’s That Sound? Meet the R1 Robot Dog🐾 #robot #robotics #robotdog #R1RobotDog #ruko #unboxing](https://www.youtube.com/watch?v=CS6Q7R93Jng)**
+
+📺 Smarttoy Ruko
+
+👁️ 724K • 👍 4K • 💬 4 • ⏱️ 0:29 • 6d ago
 
 ---
 
@@ -272,17 +286,7 @@ Next-Gen Tesla Optimus 3.0 Hand Destroy All Humanoid Robots! Tesla Optimus Gen 3
 
 📺 TESLA CAR WORLD
 
-👁️ 49K • 👍 456 • 💬 44 • ⏱️ 12:36 • 2d ago
-
----
-
-**[This is the most advanced robot hand ever invented #Shorts](https://www.youtube.com/watch?v=Pxr9pfTA1EQ)**
-
-This is the most advanced robot hand ever invented. It's the tendon-based NEO hand from 1X. And it sounds wild to say…but this ...
-
-📺 Kallaway
-
-👁️ 652K • 👍 25K • 💬 1K • ⏱️ 1:25 • 3d ago
+👁️ 50K • 👍 461 • 💬 45 • ⏱️ 12:36 • 3d ago
 
 ---
 
