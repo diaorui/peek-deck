@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-26T01:30:57.452049+00:00'
+updated: '2026-12-26T08:15:04.863449+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- social
-- videos
 - news
+- videos
+- social
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 26, 2026 01:30 UTC):** Top headline: "Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces" (Fortune).
+**Summary (as of Dec 26, 2026 08:15 UTC):** Top headline: "Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces" (Fortune).
 
-**Last Updated:** December 26, 2026 at 01:30 UTC  
+**Last Updated:** December 26, 2026 at 08:15 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -116,7 +116,7 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 "In that [robot] form, the patients felt no shame in expressing their answers," John Healy says.
 
-Fortune • 17h ago
+Fortune • 23h ago
 
 ---
 
@@ -128,9 +128,9 @@ IEEE Spectrum • 1d ago
 
 ---
 
-**[Renesas to Develop Humanoid Chips With Robotics Startup Atom](https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom)**
+**[Renesas and robotics startup Atom agree to develop humanoid robot chips](https://www.reuters.com/technology/renesas-robotics-startup-atom-agree-develop-humanoid-robot-chips-2026-12-24/)**
 
-Bloomberg.com • 1d ago
+Reuters • 2d ago
 
 ---
 
@@ -140,11 +140,17 @@ Financial Times • 2d ago
 
 ---
 
-**[Santa Delivers Big Gains for Agility Robotics (AGLT) Investors](https://finance.yahoo.com/markets/stocks/articles/santa-delivers-big-gains-agility-115202489.html)**
+**[Santa's new helpers: Robots, AI and autonomous trucks](https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks)**
 
-Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Investors Are Buying in this Santa Claus Rally. Agility Robotics soared by 22.83 on Thursday to finish at $17.86 apiece as investors resumed buying positions amid a Santa Claus rally further supported by its addition to Morgan Stanley’s Top 100 Humanoid robots list. According to […]
+Axios • 1d ago
 
-Yahoo Finance • 13h ago
+---
+
+**[Top Robotics Stocks to Add to Your Portfolio for 2027](https://finance.yahoo.com/markets/stocks/articles/top-robotics-stocks-add-portfolio-131400074.html)**
+
+Robotics is poised for steady growth in 2027. Consider AVAV, CDNS, TER and ADSK for potential market dominance across sectors.
+
+Yahoo Finance • 1d ago
 
 ---
 
@@ -154,17 +160,11 @@ The Business Journals • 2d ago
 
 ---
 
-**[Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale](https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale)**
+**[New 'living' robotic muscle could lead to more lifelike androids in the future](https://www.livescience.com/technology/robotics/new-living-robotic-muscle-could-lead-to-more-lifelike-androids-in-the-future)**
 
-Today we're introducing The Loop, the largest research facility of its kind dedicated to studying real-world reinforcement learning at fleet scale.
+Researchers have developed a weird-looking robotic muscle that could lead to more lifelike robots in the future.
 
-Figure • 4d ago
-
----
-
-**[Santa's new helpers: Robots, AI and autonomous trucks](https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks)**
-
-Axios • 1d ago
+Live Science • 1d ago
 
 ---
 
@@ -176,9 +176,11 @@ DefenseScoop • 2d ago
 
 ---
 
-**[The Ultimate CES 2027 Guide: Hottest AI Panels, Parties And Robots](https://www.forbes.com/sites/martineparis/2026/12/25/the-ultimate-ces-2027-guide-hottest-ai-panels-parties-and-robots/)**
+**[US Army seeks to equip robotic ground vehicles with mobile air defense weapons](https://interestingengineering.com/military/us-army-mobile-air-defense-robotic-vehicles)**
 
-Forbes • 2h ago
+The Army's M-SHORAD Increment 4 program could bring air defense weapons to Infantry Squad Vehicles and robotic combat platforms.
+
+Interesting Engineering • 1d ago
 
 ---
 
@@ -202,7 +204,7 @@ Tesla's Optimus Gen 3 humanoid robot is getting the biggest upgrade in its short
 
 📺 States 2050
 
-👁️ 141K • 👍 2K • 💬 89 • ⏱️ 25:44 • 6d ago
+👁️ 145K • 👍 2K • 💬 90 • ⏱️ 25:44 • 6d ago
 
 ---
 
@@ -212,27 +214,7 @@ For business inquiries: info.prorobots@gmail.com ✓ Instagram: @pro_robotsChina
 
 📺 PRO ROBOTS
 
-👁️ 88K • 👍 577 • 💬 101 • ⏱️ 18:54 • 6d ago
-
----
-
-**[China has built an army of robot soldiers, US military is preparing with AI | On The Brink](https://www.youtube.com/watch?v=qSDsf6AefNU)**
-
-China's military is developing humanoid robots capable of performing battlefield tasks, raising questions about how artificial ...
-
-📺 NewsNation
-
-👁️ 224K • 👍 2K • 💬 446 • ⏱️ 5:33 • 5d ago
-
----
-
-**[Are the big labs about to eat robotics? – Sergey Levine](https://www.youtube.com/watch?v=ZEheHVY89Iw)**
-
-Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Berkeley. He did some of the foundational work on ...
-
-📺 Dwarkesh Patel
-
-👁️ 410K • 👍 4K • 💬 495 • ⏱️ 1:10:46 • 3d ago
+👁️ 93K • 👍 605 • 💬 114 • ⏱️ 18:54 • 6d ago
 
 ---
 
@@ -242,7 +224,15 @@ Get a free 15-day trial of Odoo's all-in-one business solution and see how it ca
 
 📺 Linus Tech Tips
 
-👁️ 526K • 👍 10K • 💬 636 • ⏱️ 9:31 • 2d ago
+👁️ 540K • 👍 10K • 💬 649 • ⏱️ 9:31 • 2d ago
+
+---
+
+**[Robots are being taught to create copies of themselves—the future is here.](https://www.youtube.com/watch?v=8zNuqUmgH9M)**
+
+📺 Aaron Parnas
+
+👁️ 117K • 👍 8K • 💬 820 • ⏱️ 0:53 • 3d ago
 
 ---
 
@@ -252,15 +242,27 @@ Our Robotics department has been up to all sort of things this year, including d
 
 📺 Wētā Workshop
 
-👁️ 247K • 👍 5K • 💬 408 • ⏱️ 5:06 • 4d ago
+👁️ 251K • 👍 5K • 💬 409 • ⏱️ 5:06 • 4d ago
 
 ---
 
-**[Robots are being taught to create copies of themselves—the future is here.](https://www.youtube.com/watch?v=8zNuqUmgH9M)**
+**[Are the big labs about to eat robotics? – Sergey Levine](https://www.youtube.com/watch?v=ZEheHVY89Iw)**
 
-📺 Aaron Parnas
+Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Berkeley. He did some of the foundational work on ...
 
-👁️ 117K • 👍 8K • 💬 819 • ⏱️ 0:53 • 3d ago
+📺 Dwarkesh Patel
+
+👁️ 419K • 👍 4K • 💬 499 • ⏱️ 1:10:46 • 3d ago
+
+---
+
+**[China has built an army of robot soldiers, US military is preparing with AI | On The Brink](https://www.youtube.com/watch?v=qSDsf6AefNU)**
+
+China's military is developing humanoid robots capable of performing battlefield tasks, raising questions about how artificial ...
+
+📺 NewsNation
+
+👁️ 230K • 👍 2K • 💬 465 • ⏱️ 5:33 • 5d ago
 
 ---
 
@@ -270,17 +272,17 @@ Next-Gen Tesla Optimus 3.0 Hand Destroy All Humanoid Robots! Tesla Optimus Gen 3
 
 📺 TESLA CAR WORLD
 
-👁️ 48K • 👍 451 • 💬 44 • ⏱️ 12:36 • 2d ago
+👁️ 49K • 👍 456 • 💬 44 • ⏱️ 12:36 • 2d ago
 
 ---
 
-**[5 Nights Surviving AI Robots!](https://www.youtube.com/watch?v=tBgX6tfenjU)**
+**[This is the most advanced robot hand ever invented #Shorts](https://www.youtube.com/watch?v=Pxr9pfTA1EQ)**
 
-UNSPEAKABLE TOYS @ WALMART → https://www.walmart.com/brand/unspeakable/unspeakable/20002961 Next time you're at ...
+This is the most advanced robot hand ever invented. It's the tendon-based NEO hand from 1X. And it sounds wild to say…but this ...
 
-📺 Unspeakable
+📺 Kallaway
 
-👁️ 1.9M • 👍 14K • 💬 2K • ⏱️ 1:08:28 • 6d ago
+👁️ 652K • 👍 25K • 💬 1K • ⏱️ 1:25 • 3d ago
 
 ---
 

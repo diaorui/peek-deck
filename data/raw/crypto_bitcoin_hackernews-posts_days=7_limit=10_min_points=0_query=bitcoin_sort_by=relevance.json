@@ -9,7 +9,7 @@
       "url": "https://www.washingtonpost.com/opinions/2026/12/25/ai-bitcoin-digital-currency-is-dead-long-may-it-live/",
       "hn_url": "https://news.ycombinator.com/item?id=51052450",
       "author": "bookofjoe",
-      "points": 9,
+      "points": 10,
       "num_comments": 2,
       "created_at": "2026-12-25T18:40:29Z",
       "object_id": "51052450",
@@ -57,20 +57,6 @@
       "object_id": "50985924",
       "image": "https://opengraph.githubassets.com/6c72f8899eac89e894f1638997a632532e05a197f077a45784e3a13b91a30e3a/hatgit/HatXOR",
       "description": "Open-source research lab for XOR secret sharing, verifiable Bitcoin key backups and BIP-39 entropy splitting. Self-contained, offline-first and reproducible. - hatgit/HatXOR",
-      "favicon": "https://github.githubassets.com/favicons/favicon.png",
-      "site_name": "GitHub"
-    },
-    {
-      "title": "Testing Anthropic's AnTT prover on a real Bitcoin BIP-363 bug (2M 56s on Mac)",
-      "url": "https://github.com/quantumkets385/btc-pq-antt",
-      "hn_url": "https://news.ycombinator.com/item?id=50962040",
-      "author": "quantum_ket",
-      "points": 2,
-      "num_comments": 0,
-      "created_at": "2026-12-19T06:03:49Z",
-      "object_id": "50962040",
-      "image": "https://opengraph.githubassets.com/47986f33202f54ce2c8eb9dbcf5768039949e0602f4ec2f816cde37c74f9e4b1/quantumkets385/btc-pq-antt",
-      "description": "Executable AnTT formal models of Bitcoin BIP-363 SHRINCS multi-key state binding and macOS Apple Silicon build script - quantumkets385/btc-pq-antt",
       "favicon": "https://github.githubassets.com/favicons/favicon.png",
       "site_name": "GitHub"
     },
@@ -145,7 +131,7 @@
       "site_name": "signalcheckerhq.org"
     }
   ],
-  "total_hits": 10,
+  "total_hits": 9,
   "has_metadata": true,
-  "fetched_at": "2026-12-26T01:30:38.099982+00:00"
+  "fetched_at": "2026-12-26T08:14:40.868386+00:00"
 }
