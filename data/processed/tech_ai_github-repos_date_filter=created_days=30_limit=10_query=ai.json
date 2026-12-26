@@ -8,9 +8,9 @@
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/sculta",
       "preview_image": "https://opengraph.githubassets.com/98f3fa1c569455f899030bf727d7202d928cfe08eafa08377605c664903a09d6/wrong-nebula/sculta",
-      "stars": 38473,
-      "stars_display": "38.5k",
-      "forks": 2963,
+      "stars": 38805,
+      "stars_display": "38.8k",
+      "forks": 3000,
       "forks_display": "3.0k",
       "language": "Rust",
       "topics": [
@@ -30,10 +30,10 @@
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "preview_image": "https://opengraph.githubassets.com/08b7fe315e23a963fe158ce3589477052b4099fa598795de591850eb452051ac/51bodila/all-uncensored-ai",
-      "stars": 8690,
+      "stars": 8722,
       "stars_display": "8.7k",
-      "forks": 977,
-      "forks_display": "977",
+      "forks": 981,
+      "forks_display": "981",
       "language": "Python",
       "topics": [
         "abliterated",
@@ -52,10 +52,10 @@
       "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "url": "https://github.com/sai2fast/zword",
       "preview_image": "https://repository-images.githubusercontent.com/1486665636/975339f9-79a4-4542-9bd7-7bb284deba36",
-      "stars": 6568,
+      "stars": 6617,
       "stars_display": "6.6k",
-      "forks": 822,
-      "forks_display": "822",
+      "forks": 826,
+      "forks_display": "826",
       "language": "Rust",
       "topics": [],
       "updated_at": "2026-12-25T22:49:03Z"
@@ -68,9 +68,9 @@
       "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code \u2014 $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
       "url": "https://github.com/doorlessai/explainer-video",
       "preview_image": "https://opengraph.githubassets.com/01c22ae54a1e75900f6aca8ec2d40fdb01ec278a71d9e06cd3e749e9232d585e/doorlessai/explainer-video",
-      "stars": 6465,
+      "stars": 6545,
       "stars_display": "6.5k",
-      "forks": 1022,
+      "forks": 1035,
       "forks_display": "1.0k",
       "language": "HTML",
       "topics": [
@@ -80,7 +80,7 @@
         "code-animation",
         "codex"
       ],
-      "updated_at": "2026-12-25T09:02:10Z"
+      "updated_at": "2026-12-26T03:53:42Z"
     },
     {
       "full_name": "future-agi/omega",
@@ -90,10 +90,10 @@
       "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
       "url": "https://github.com/future-agi/omega",
       "preview_image": "https://opengraph.githubassets.com/4ba4aefd23541724680d817f334c6a060f95b4123cb458c2316e4dda6765ee1d/future-agi/omega",
-      "stars": 5785,
-      "stars_display": "5.8k",
-      "forks": 132,
-      "forks_display": "132",
+      "stars": 6020,
+      "stars_display": "6.0k",
+      "forks": 133,
+      "forks_display": "133",
       "language": "TypeScript",
       "topics": [
         "agent-framework",
@@ -102,7 +102,7 @@
         "mcp",
         "multi-agent"
       ],
-      "updated_at": "2026-12-26T01:27:57Z"
+      "updated_at": "2026-12-26T08:08:55Z"
     },
     {
       "full_name": "yetone/alma",
@@ -112,13 +112,13 @@
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "url": "https://github.com/yetone/alma",
       "preview_image": "https://opengraph.githubassets.com/2cbf1b821e4e0020fcab3f17ae54c1fe9b7e963e8f5897c652936a24a0c7bcfc/yetone/alma",
-      "stars": 4923,
-      "stars_display": "4.9k",
-      "forks": 800,
-      "forks_display": "800",
+      "stars": 5516,
+      "stars_display": "5.5k",
+      "forks": 890,
+      "forks_display": "890",
       "language": "Go",
       "topics": [],
-      "updated_at": "2026-12-26T01:19:13Z"
+      "updated_at": "2026-12-26T08:10:30Z"
     },
     {
       "full_name": "codeWithNitish01/OpenUltron",
@@ -128,10 +128,10 @@
       "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
       "url": "https://github.com/codeWithNitish01/OpenUltron",
       "preview_image": "https://opengraph.githubassets.com/1b98efb52c4cc03250bc9e9046706ee43503c9534ca3c2d4919b444e764b69a2/codeWithNitish01/OpenUltron",
-      "stars": 4436,
-      "stars_display": "4.4k",
-      "forks": 702,
-      "forks_display": "702",
+      "stars": 4557,
+      "stars_display": "4.6k",
+      "forks": 724,
+      "forks_display": "724",
       "language": "Python",
       "topics": [
         "ai-agent",
@@ -140,7 +140,7 @@
         "computer-use",
         "jarvis"
       ],
-      "updated_at": "2026-12-26T00:14:56Z"
+      "updated_at": "2026-12-26T07:32:09Z"
     },
     {
       "full_name": "mrnote-ai/MRNote",
@@ -150,8 +150,8 @@
       "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
       "url": "https://github.com/mrnote-ai/MRNote",
       "preview_image": "https://opengraph.githubassets.com/ed28d401eccdce646081856e98dfa2a7c22e1f1438c7a0f14c61d3f9b2b9aab5/mrnote-ai/MRNote",
-      "stars": 4349,
-      "stars_display": "4.3k",
+      "stars": 4362,
+      "stars_display": "4.4k",
       "forks": 273,
       "forks_display": "273",
       "language": "TypeScript",
@@ -172,10 +172,10 @@
       "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
       "url": "https://github.com/Bndrwe/bob",
       "preview_image": "https://opengraph.githubassets.com/fb2b597c8b936373e8312c5ff732cad7884b32817045b86741f609feb674f311/Bndrwe/bob",
-      "stars": 4092,
-      "stars_display": "4.1k",
-      "forks": 374,
-      "forks_display": "374",
+      "stars": 4174,
+      "stars_display": "4.2k",
+      "forks": 379,
+      "forks_display": "379",
       "language": "Python",
       "topics": [
         "3d",
@@ -194,7 +194,7 @@
       "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "preview_image": "https://opengraph.githubassets.com/a4d2ee678cf55be8eac47b5307efc2449ef88ad29a05597d201c64460ec334f7/RitOnchain/awesome-free-ai-apis",
-      "stars": 3410,
+      "stars": 3414,
       "stars_display": "3.4k",
       "forks": 413,
       "forks_display": "413",
@@ -210,6 +210,6 @@
   "search_query": "ai created:>2026-11-26",
   "days": 30,
   "limit": 10,
-  "total_count": 725426,
-  "fetched_at": "2026-12-26T01:30:31.368753+00:00"
+  "total_count": 731055,
+  "fetched_at": "2026-12-26T08:14:39.531162+00:00"
 }
