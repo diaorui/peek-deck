@@ -1,0 +1,116 @@
+{
+  "subreddit": "robotics",
+  "posts": [
+    {
+      "title": "Looking to connect with people interested in Robot Learning",
+      "author": "Democratix",
+      "url": "https://www.reddit.com/r/robotics/comments/1xwqvqt/looking_to_connect_with_people_interested_in/",
+      "published": 1794733286.0,
+      "thumbnail": null,
+      "external_url": null,
+      "site_name": null,
+      "favicon": null,
+      "description": "Hey everyone! I\u2019ve been exploring robot learning, world models, and physical AI lately, and I\u2019m looking to connect with people who share similar interests. I feel like there\u2019s a lot of interesting stuff to build in this space right now, and I\u2019d love to meet researchers, engineers, or anyone interested in exploring ideas and potentially building something together. If this sounds like you, feel free to comment or DM me. Would love to chat!"
+    },
+    {
+      "title": "Day 382 of building Asimov 1, an open-source humanoid robot. Testing the new walking gait outdoors",
+      "author": "eck72",
+      "url": "https://www.reddit.com/r/robotics/comments/1xwl3oi/day_382_of_building_asimov_1_an_opensource/",
+      "published": 1794712920.0,
+      "thumbnail": "https://external-preview.redd.it/eGN2aXM4YmcycDFpMcMjKjTyyChTyQm00DyH68K8zXuVVDsFORXPVX7ZW0Hw.png?width=640&crop=smart&auto=webp&s=4f125be179f5676ee4a92c7ad09f31622d66944f",
+      "external_url": null,
+      "site_name": null,
+      "favicon": null,
+      "description": "We're now testing Asimov 1 outdoors, starting with the new walking gait. We're writing a paper on it and plan to open-source it."
+    },
+    {
+      "title": "Low Cost Humanoid Hand Live Teleop - Amazing Hand",
+      "author": "martincerven",
+      "url": "https://www.reddit.com/r/robotics/comments/1xwwmv9/low_cost_humanoid_hand_live_teleop_amazing_hand/",
+      "published": 1794752354.0,
+      "thumbnail": "https://external-preview.redd.it/c2YyZmV4ZGdiczFpMeRTsB2cZmFItQCoc2IeBLW82YHyjVAN7HxXLqcL1x_7.png?width=640&crop=smart&auto=webp&s=f92c0bce455a891236096b19eda51c76c69a7d15",
+      "external_url": null,
+      "site_name": null,
+      "favicon": null,
+      "description": "I made teleop demo of the open source Enhanced Amazing Hand by Lerobot/Hugging Face/Pollen. I already made video on how to build one if you are interested: https://youtu.be/J6ybTv8J3jY The cost is around 200-300$ if you use more expensive servos and 100$ if you use cheaper ones. Next step is to integrate it with SO101 arms and do \"full body\" teleop. Here's this video on YT: https://youtu.be/z-As3tA0Qe4 Amazing Hand repo: https://github.com/pollen-robotics/AmazingHand"
+    },
+    {
+      "title": "My animal deterrent turret! Iron dome for your backyard",
+      "author": "KingKai_717",
+      "url": "https://www.reddit.com/r/robotics/comments/1xw7vze/my_animal_deterrent_turret_iron_dome_for_your/",
+      "published": 1794676917.0,
+      "thumbnail": null,
+      "external_url": null,
+      "site_name": null,
+      "favicon": null,
+      "description": "Next robot will be a rover with the turret on top of it. Since it\u2019s fixed the rover will let me learn gazebo or Isaac. Getting into the simulation next! The turret thought me so much!"
+    },
+    {
+      "title": "What parts do I use?",
+      "author": "sucker_for_fyolai",
+      "url": "https://www.reddit.com/r/robotics/comments/1xwqnlo/what_parts_do_i_use/",
+      "published": 1794732410.0,
+      "thumbnail": null,
+      "external_url": null,
+      "site_name": null,
+      "favicon": null,
+      "description": "Hello, I want to participate in th genius robotics olympiad. The allowed kits are REV, TETRIX, VEX-EXP, VEX-V5, VEX-Pro, goBilda, other comparable robotics kits, or student-developed robots using similar motor power and operating at 12 V or less. The issue is that I don't have access to any of those. The best motors and hubs I can use are mbot and Lego mindstorm, which are both pretty weak. Are there any cheap motors and a hub? They must be controlled remotely."
+    },
+    {
+      "title": "Im creating a robot thingy!",
+      "author": "Super-Topper-1902",
+      "url": "https://www.reddit.com/r/robotics/comments/1xwktwb/im_creating_a_robot_thingy/",
+      "published": 1794712060.0,
+      "thumbnail": "https://preview.redd.it/kim219080p1i1.jpeg?width=640&crop=smart&auto=webp&s=6ae1c503e4ac9638ebb7f4cd35d2f4ca95b53bba",
+      "external_url": null,
+      "site_name": null,
+      "favicon": null,
+      "description": "Its not completely ready,but uts gonna have a robotic arm,camera,rocker bogie chassis and an accelerometer and gyroscope sensor,all of which wirelessly controlled Im trying to make the wires look better cuz rn its just wire hell... Im tryna use single core wire so any advice?"
+    },
+    {
+      "title": "VICON VERO 2.2 MOTION CAPTURE CAMERA SYSTEM FOR SALE",
+      "author": "appleartsstudios",
+      "url": "https://www.reddit.com/r/robotics/comments/1xwsrgh/vicon_vero_22_motion_capture_camera_system_for/",
+      "published": 1794740448.0,
+      "thumbnail": null,
+      "external_url": null,
+      "site_name": null,
+      "favicon": null,
+      "description": null
+    },
+    {
+      "title": "Meet WAAAGH-E!!!",
+      "author": "Ok-Swordfish1282",
+      "url": "https://www.reddit.com/r/robotics/comments/1xvkqbd/meet_waaaghe/",
+      "published": 1794606337.0,
+      "thumbnail": "https://preview.redd.it/w7lm17op9g1i1.jpeg?width=640&crop=smart&auto=webp&s=928465a0ede2b66e1c514c7689d48eb4e417e56b",
+      "external_url": null,
+      "site_name": null,
+      "favicon": null,
+      "description": null
+    },
+    {
+      "title": "I built ROS 2 natively on Android. What do you think?",
+      "author": "wolf_at_hunt",
+      "url": "https://www.reddit.com/r/robotics/comments/1xw5ks2/i_built_ros_2_natively_on_android_what_do_you/",
+      "published": 1794671286.0,
+      "thumbnail": "https://external-preview.redd.it/qT0I07uXboMiEAXq7SnZNubV7uJL3s5e8SDRei8rHdc.png?width=640&crop=smart&auto=webp&s=2e96811f60521d5fb291a1956e422bc6e7476319",
+      "external_url": null,
+      "site_name": null,
+      "favicon": null,
+      "description": null
+    },
+    {
+      "title": "Apple built its humanoid brain on an off-the-shelf Unitree body - what am I missing about why the body still matters?",
+      "author": "cynic_and_wild",
+      "url": "https://www.reddit.com/r/robotics/comments/1xvwngp/apple_built_its_humanoid_brain_on_an_offtheshelf/",
+      "published": 1794642395.0,
+      "thumbnail": null,
+      "external_url": null,
+      "site_name": null,
+      "favicon": null,
+      "description": "Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom legs, hands or actuators, with a Mac mini M4 Pro strapped to its back running an open language model entirely offline. That seems backwards from how people usually talk about humanoid hardware, where the hard part is supposed to be the actuators and the dexterous hand, the stuff that takes years to engineer. Apple apparently skipped all of that and just bought the body. Same week, Unitree itself had a supplier deliver it a bolt-on \"brain backpack\" for extra compute, treating its own compute stack as a separate module you can plug onto the body after the fact. If the maker of the body thinks of the brain as removable, and an outside company can drop its own brain onto that body and get a 91 percent hit rate in unfamiliar rooms, the chassis starts to look like something you buy off a shelf rather than something you have to own end to end. Is there an engineering reason the body stays hard to copy even once this happens, or is the leg-and-hand work already commoditizing faster than the training-and-software side?"
+    }
+  ],
+  "fetched_at": "2026-11-15T14:39:03.961352+00:00"
+}

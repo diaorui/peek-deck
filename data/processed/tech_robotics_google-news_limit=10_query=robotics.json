@@ -1,0 +1,110 @@
+{
+  "title": "Google News",
+  "query": "robotics",
+  "site": null,
+  "search_query": "robotics",
+  "articles": [
+    {
+      "headline": "Robots Still Suck",
+      "source": "ChinaTalk | Jordan Schneider",
+      "source_url": "https://www.chinatalk.media",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZNTg1NU0tTXVxYUdNZGlyandLVWxMSzBEU04tbXQ0aFhlcXNZbkxPUHd4X0VZYk44eUxZY1ZUSkU4X1lZQkx4b1ZQZTFpMEExVlFOTXhyZHVZbWRrNFJUTm1KcmVoRG4wREVVWW9n?oc=5",
+      "pub_date": 1795191715.0,
+      "article_url": "https://www.chinatalk.media/p/we-went-to-austin-to-see-robots",
+      "image": "https://substackcdn.com/image/fetch/$s_!yu45!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2119902503613440000.jpg",
+      "description": "A CoRL Trip Report"
+    },
+    {
+      "headline": "EXCLUSIVE: ABB considers robotics listing if sale to SoftBank fails, sources say",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQmFTbW95TklxQWFndG5mcGRTNEd2U3d1cnJIUWU2VGpUZjVLRTlrb2V0T3FUeTdwQ3VYbXRVQmtlRXY0bUpHeEJLTE5BanpCUV9sS3p2VkVXenVvejVzczROSXJiVjVnVjBQb0dEYUFVbXBOcUc0Vks2aGZvTTBuakc2LVdyZTNSMktUalhHbFFNWXFmT1UzTy03c195M0VlUWwzV1RUUXF4RmhJSmozYjRnaUtCTm1LWWlYVFRyQnJXZw?oc=5",
+      "pub_date": 1795198380.0,
+      "article_url": "https://www.reuters.com/business/media-telecom/abb-considers-robotics-listing-if-sale-softbank-fails-sources-say-2026-11-20/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "$500M investment could bring AI robots to your workplace",
+      "source": "Fox News",
+      "source_url": "https://www.foxnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE11SVFDZS11d2ViV2t0XzhYNXVDMC1ZSk8xbFNQTWFjbXY1TmwtODhqVTM1Umw4amVHOE45Y3NaRXE0aFBzR2h5R0N5aHRiLTlqZHlrdEJFdW5PYTBaQjFfc3MxZEZ6ZDFRdEpaQVVoV040RDJhS3JGM01n0gF_QVVfeXFMT2QtRGRjQXd4MDZ1aTJKdHk5c09FeWZHNTlOVTFacHVJLU5wWmctWWxhU0JRRmtlZHFMeWtSVUdhaDB6dGFVc0tKbndYWGxUNmJ1T3hiNGdSYzlKeUIwWjhvcThMUWZ1aUVyd1dBNDdVVnFvSHMwa3lLbzVQN1lFNA?oc=5",
+      "pub_date": 1795261672.0,
+      "article_url": "https://www.foxnews.com/tech/500m-investment-bring-ai-robots-workplace",
+      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/2-_500M-AI-robot-could-change-the-way-we-work.jpg",
+      "description": "Genesis AI raised $500 million to expand its general-purpose robot Eno, which learns physical skills from workers wearing special electronic gloves."
+    },
+    {
+      "headline": "Effort to regulate \u2018killer robots\u2019 delayed to 2028",
+      "source": "POLITICO.eu",
+      "source_url": "https://www.politico.eu",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVF9OX2t3ZlJ2VzhyYkd5bUV2Nnl4UEdfX2xSZ0VTQUV4MWVFZ3RWdFJRT1pyN1FoSmFFWExSZWRPY0l4aGtlLXJOVWYwRVRUdER1SFp4MzBLTzBjQ3lJUTRMMGhBLXVkaFg3YXZOdlkwdTVjRjhGdHZ5dFdCem1hSmpKb293cXF6dUZFWlZXamk?oc=5",
+      "pub_date": 1795279380.0,
+      "article_url": "https://www.politico.eu/article/effort-regulate-killer-robots-delayed-until-2028-ai-un/",
+      "image": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/11/21/GettyImages-2304868307-scaled.jpg",
+      "description": "Russia blocked the talks, but other countries were also opposed."
+    },
+    {
+      "headline": "John Deere Orchard Robotics deal signals growing value of actionable farm data, says ag robotics OG",
+      "source": "AgFunderNews",
+      "source_url": "https://agfundernews.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbWl3U0JPVDRBVUtCbl9vUTRLaEdjX3RoU2VkS204Vm95RVBjR0tXenFpdDFsUlk2VmNCdTl6RF85cnBQaUt4Z2Q3ZUs0bDY5OEFUUE55UzBIYVpqT2paQ2F4UEJQNUE0V19HeldkTHg4V3ZFRkFHMVhyYnNxd2hwZGYwanQ3ZzlNV3VGZktDXzI4bGZRSW1ZWWg3aGltVzJ3NWlobGo5SVBpSFV4eWxRV0RGOGlBQ0FhcGt0dGVQaGg?oc=5",
+      "pub_date": 1795198554.0,
+      "article_url": "https://agfundernews.com/john-deere-orchard-robotics-deal-signals-growing-value-of-actionable-farm-data-says-ag-robotics-og",
+      "image": "https://agfundernews.com/wp-content/uploads/2026/08/Charlie-Wu-founder-CEO-Orchard-Robotics-Image-credit-Elaine-Watson.jpg",
+      "description": "\"Our goal is to bring our industry-leading tech and AI farming capabilities to every farmer out there,\" says Orchard Robotics CEO Charles Wu."
+    },
+    {
+      "headline": "US team builds 23-inch flexible robot that links up for bigger tasks",
+      "source": "Interesting Engineering",
+      "source_url": "https://interestingengineering.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYVRWMTRPTzYzQk9XV0oxNnRzdUVkV2NVdnR5U0NzLXJjYWZvWlkxYWJta2EyZERaUFRDQU1scnRkZmp4eUZUT0Q2YjRycHNCLTk4UDFWZTlDWlY1X3FyMGFLeHRrYzhud21OU1JqZ1RBUjVqNjJybnU0MjVpQ2xSekstSldmTVVMTWw1S0hVTHRMd192M0syRUEzUQ?oc=5",
+      "pub_date": 1795343940.0,
+      "article_url": "https://interestingengineering.com/ai-robotics/shape-shifting-robot-looks-like-real-transformer",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/TeCoBot.jpg",
+      "description": "CSU engineers have created flexible robots, called TeCoBots, that can combine to form entirely new forms, just like Big Hero Six Microbots."
+    },
+    {
+      "headline": "The manufacturing data gap holding back physical AI",
+      "source": "The Robot Report",
+      "source_url": "https://www.therobotreport.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMlNaM3pha2IzZVE3b1VReTNIaE52YjdRblM5N212V2FJY3JRUTkxazdzTGlBOTRvX25YWW55OGdrZHJTZFBVaXRKRFE3bVdPenNVczhiaHplejFMcFh4eWZBYWhaeFFMRjZCajI1b3RYVkhYaVdDVW1RRERsM2FkNTRVNGI3bjI5TXhz?oc=5",
+      "pub_date": 1795300247.0,
+      "article_url": "https://www.therobotreport.com/the-manufacturing-data-gap-holding-back-physical-ai/",
+      "image": "https://www.therobotreport.com/wp-content/uploads/2026/11/IMG_6760-e1795299517703.jpeg",
+      "description": "Manufacturers looking to deploy autonomous robots must close gaps in industrial data collection, interoperability, and quality feedback."
+    },
+    {
+      "headline": "Nations at UN talks on AI killer robots agree to more talks but no firm commitment to rein them in",
+      "source": "WFMJ",
+      "source_url": "https://www.wfmj.com",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNc3RPNnVoN2hSQUtMZlR2clJZZ0lvcWdTWFpJNjFGMUZRQ2RrZGtNRndnZnhKajNXN2UtTWRqeEJMV2poQnN4Zm5pZHJRb3BWUWpQYlduRk8zRjY5UUljdTJaNW5wSFlKY29nSU82V29ndVR3OVNodDJtWXVjUnNlZnZuRHd6NjdmRzlrN2ZvUlBpU3Nkc3EzcExDUVM5Uk9RVzFoYUdKMkNER1hNQUgwUEVHU1NSYW5HVGxtQW1uUWo3bWlqb1c5elFGX1R0TnJlOXRUQ3U2WGIxNXI1dFRVWmpiZXRnbEtHVDhpS1d4Q3JldXc?oc=5",
+      "pub_date": 1795257838.0,
+      "article_url": "https://www.wfmj.com/news/international/nations-at-un-talks-on-ai-killer-robots-agree-to-more-talks-but-no-firm/article_40390c3f-16dc-53ac-9e62-0da0ca1bc728.html",
+      "image": "https://bloximages.chicago2.vip.townnews.com/wfmj.com/content/tncms/assets/v3/editorial/2/9c/29cd7fe3-700a-5b8c-838e-46623033355d/6b01874c91fc2.image.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize",
+      "description": "GENEVA (AP) \u2014 Efforts to set firm rules on AI-powered killer robots and drones ran aground Saturday as U.N.-backed talks in Geneva produced a softened agreement to extend discussions for"
+    },
+    {
+      "headline": "Nations agree to extend talks on AI killer robots but no firm commitment to rein them in",
+      "source": "WFMZ.com",
+      "source_url": "https://www.wfmz.com",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNaTk4VXNGeTg2aVIzRFB0Z3p4bFRNVE53WERjaFZxRGl3TDJlTG1HNFRyb0ZiRXRKRE1Vb0JVd1VDT053VFpBeXhKbk1xc0FENDZabWR3YkQ0Yko3b3Z5OC1RRHAwdzVuRjVCNTFiMkVwRVhwTTI2SmdKbG0xVndNU1lzeURmZUF5VEdRUktTX1J0SFczN0RfMUNoT0ZQM0FCSGlLMWpXU2R3R1ItRTl0cFNwTk5rN255VFplNFhJODFiRlJnLWxGRm5aSVRIVzlxQzlublhRSGV4bGI0Qkl5dGwxMGNGUjRPaEtsYTlObnIxQmxjVWhuWGR6VDExTEJ2YkhtZA?oc=5",
+      "pub_date": 1795278837.0,
+      "article_url": "https://www.wfmz.com/news/nations-at-un-talks-on-ai-killer-robots-agree-to-more-talks-but-no-firm-commitment-to-rein-them-in/article_460beb97-bbdf-5ab5-ac48-89961ed308e9.html",
+      "image": "https://bloximages.newyork1.vip.townnews.com/wfmz.com/content/tncms/assets/v3/editorial/e/76/e764cb18-1a90-52e1-b546-ef0e1754304f/6afac4eec828d.image.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize",
+      "description": "GENEVA (AP) \u2014 Efforts to set firm rules on AI-powered killer robots and drones ran aground Saturday as U.N.-backed talks in Geneva produced a softened agreement to extend discussions for"
+    },
+    {
+      "headline": "Gemini 4 Argon for Robotics",
+      "source": "Google for Developers Blog",
+      "source_url": "https://developers.googleblog.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VZ2cwR0ROa3N6T1Z5ZXlHdTR3TkdTTE1VcVNFcF9sQnBoM2tTbHNoUFJ5MFRjNWo0djd4a3hIa2gyUzRYay10YWZzblJPSHJmSzhkWkZrYV9VcTN2QWFCUkMtZ0hCSzJkTjFSckk3RQ?oc=5",
+      "pub_date": 1791874800.0,
+      "article_url": "https://developers.googleblog.com/gemini-4-argon-for-robotics/",
+      "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/argon__robotics__hero.2e16d0ba.fill-1200x600.png",
+      "description": "Discover Gemini 4 Argon for robotics: leading the ERQA benchmark with physical reasoning, zero-shot control, Real2Sim, and agentic workflows."
+    }
+  ],
+  "has_metadata": true,
+  "fetched_at": "2026-11-22T10:47:43.493140+00:00"
+}

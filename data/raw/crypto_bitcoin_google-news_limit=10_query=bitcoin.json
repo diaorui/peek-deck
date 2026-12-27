@@ -1,0 +1,110 @@
+{
+  "title": "Google News",
+  "query": "bitcoin",
+  "site": null,
+  "search_query": "bitcoin",
+  "articles": [
+    {
+      "headline": "Bitcoin rises after falling to two-year low",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NUk9lTzRodUF5M1QyMkpkS3ViSDhVQ2hHZlV1ZUowRnBQeF9Za3l0WkRFb1BUNzVoS1NxcFFERDAydTVnLVpIMG9hcmRUV3hyb1F1RURKeGF3WV9iNlJScVlrYk95VmRJWWxjcE5GLUR4NUgtYWVj?oc=5",
+      "pub_date": 1795234200.0,
+      "article_url": "https://www.reuters.com/business/bitcoin-falls-357-56814-2026-11-21/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "The Great Cash Grab Is Crashing Gold, Silver And Bitcoin, Goldman Sachs Warns The Stock Selloff Isn't Over",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOakhFbTIzRVU5cXdMWC1oV2hVYk1qSlM5VUNCd2JPMkxsb3Y2Z3NSd2l2b1lLUXc4MGIwU21PNFY0RFh5cEY3SGtiZk5fVzk1b1Q2dHBfNFJCbkU1X3NKLXpDekRRZEJ2UVN1ekctXzJsX1hZdy1OUUJkcWR1ZkY4MkNEMjNYbFNab3JTYkRHcnM4dUc3Yl91QUloMFp5Ul90?oc=5",
+      "pub_date": 1795340992.0,
+      "article_url": "https://finance.yahoo.com/markets/commodities/articles/great-cash-grab-crashing-gold-094952865.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/fb59b06d8244d6cb57909ce698b530d1cfdabb4cc9fad3d7d8f1c634be297488/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F7d50697c1d44182fc3dd28a1431192d1.jpg",
+      "description": "The CME Group's FedWatch tool showed traders are pricing in an 88.6% chance of a Fed rate hike at its upcoming December meeting, making liquidity tighter."
+    },
+    {
+      "headline": "After the Midterm Elections, VanEck's Matthew Sigel Is Still Bullish on Bitcoin. Here's Why He's Right.",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd0JXSU5POEJKTFVQdTlnN2R0Z1FpdEd3NHo2TXlCUWI1TkgtM1ZRbGM0WkhnZ01QYUpRY3BrbUlBeGhTWENac3kwMmJWVmJJeF9vTlZoN3hyQ0lhdHBmTFhkMEI2Q2xxcWJoeHUwZGNJSERXa2tRMEJhV2hIbmpOOTBKM2Q1RW1EbXQxTmdRQ0R0WllleERXQ19WR2o0NEpOd0F4dUxSdGZlOGlKdlIzNGdJVjFibTlZWV93RFFhc0tETGVKM2FfQ1ZaSnY5M2pwVnp5cWdiQTdyc0VNS0E?oc=5",
+      "pub_date": 1795273202.0,
+      "article_url": "https://www.fool.com/investing/2026/11/21/after-the-midterm-elections-vanecks-matthew-sigel-is-still-bullish-on-bitcoin-heres-why-hes-rightwrong/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc1c1b171578713f3619bde9579b57b1944f4086e-2236x1341.jpg&w=1200&op=resize",
+      "description": "If history is any guide, Bitcoin could be ready to rebound in 2027."
+    },
+    {
+      "headline": "\u2018Dump It Now\u2019\u2014Panic Suddenly Sweeps Bitcoin As Crypto Braces For Massive $2 Trillion Weekend Price Crash",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdlBmNjFNYjY0WjVVQXFWb2p3OU1TRHZMSkhaU1gxdVc4eDVJcUpqc293UWU1YnZfRlNtYWwzOTZTa2tiQTg3Y3p1b3RnRzBmZ3ZpYlNBZG1vMzhqOC13UzVhZXROTUhlSnVmQnFPNUVCazAzSUI1TGhCWlhTZ245cnV3MFJ0Y3hNSEo3blVrdTVCRDQyeEtSbzRZd0k1SWNvaUpOS3Mxc1ZmM3ZoWFpMdG4yeXNpa1lnMGU3bzI5YzJZOE4zUGhMMXlZOTlBY3plcXh6Ni16dUZrb3B2RGc?oc=5",
+      "pub_date": 1795263000.0,
+      "article_url": "https://www.forbes.com/sites/digital-assets/2026/11/21/we-have-a-real-issue-sudden-bitcoin-plunge-leaves-crypto-braced-for-a-massive-price-crash/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Russia allows Bitcoin trading as sanctioned Moscow Exchange prepares December launch",
+      "source": "CryptoSlate",
+      "source_url": "https://cryptoslate.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1vVm9TUl92R1owRWJQRUFZSGdySEpnSmhueG1seTduN1c3eGVFa2ZNR0VIQVdldlkyUHRXQU5kNUItMmhQYklPbmRYOFIydU01RF93VlowQnlRZERPVTA5UWdlU0F6YlpwakhuTnIySmJmd1planVSeA?oc=5",
+      "pub_date": 1795290003.0,
+      "article_url": "https://cryptoslate.com/russia-bitcoin-trading-rules-moscow-exchange/",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/11/moex-bitcoin-trading-gate.webp",
+      "description": "Russia allows approved exchanges to trade Bitcoin from Nov. 22, with a 300,000-ruble retail cap and a December Moscow Exchange pilot."
+    },
+    {
+      "headline": "Binance Bitcoin funding turns negative, and one analyst sees a possible reversal",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQlNlc2Q2N2pwRXpZRnhOWXJxVGFsbHN4QnhhVUIwTFdQcFEwd3FVMnZSVE9JSWd6SERBNGpPeklmR09VMlVLbzhOVzZrNXMwUXpDRlhXSG9lNkRlZ2Z6RkRZUUNZSEpTX3pVNHJwS19FdVBCZ3BTUUVnb0dQWFduX2ptSkNuTVlJX3FRRW9WRG9jNFd0X1BYcUhRQ0JlR2ZETkJNemJQMldzX2FMcEZsMmlnenZYSlFNaUxhWXcwQkl2aGFSQkZWUEpLVVlMSnpjTkt0Tm5Ec05DY3Vq?oc=5",
+      "pub_date": 1795332780.0,
+      "article_url": "https://www.tradingview.com/news/cryptobriefing:3844a8027094b:0-binance-bitcoin-funding-turns-negative-and-one-analyst-sees-a-possible-reversal/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "Traders on Binance are now paying to bet against Bitcoin. That rarely happens, and the last time it did was in June 2026.CryptoQuant analyst Darkfost flagged the shift. He says negative Bitcoin funding on the world's largest crypto exchange may signal an early market reversal.On or around October 1\u2026"
+    },
+    {
+      "headline": "At 74, a Machinist Planned to Pay for His Nursing Home With $150,000 in Bitcoin. After the Crash It's Worth About $90,000, and the Loss Will Get Him Onto Medicaid About 5\u00bd Months Sooner",
+      "source": "24/7 Wall St.",
+      "source_url": "https://247wallst.com",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNYUk1SjBpczJSbE9mUHZLRVE5azgwaEcxMUdkcTdJTWptaGo1VnJUcC1xMHpRbGtuLTVwTmlsRlFXRGZwczVoMDJGalNhRElvM2VRZng4ckdHVzB3Yi1GRjlJLXo5bVhpUW5rRmpHREV5eW9hZ1FTaUM3cC1sNkpfSzNQWEFwRUJDdm5ocVlZWkNMUWRZQ2pfTllXRFdodWNrYkN0TUFqTE41cGQ3QzlyOEt5RDhDMlhRNzZLTFB0M0RybDBsX1B0cXhOQ2ZVNzJTSTdiSVNmdWc1Q293a3Nna25uclMzVzNfQ19mTklXMVM0NEMwcWRPbC1oMWtsT01SeHBUMTlPSlU0UGFtY2RORFAtXzJ1TExrQkVVMy0xLXZIeU0tNjB3VElwX0g2aV9rQWtJOURqREJnb3pzZG5KWnUtZkc3X2RBeW5PM3BQa2pEbHc?oc=5",
+      "pub_date": 1795300020.0,
+      "article_url": "https://247wallst.com/personal-finance/2026/11/21/at-74-a-machinist-planned-to-pay-for-his-nursing-home-with-150000-in-bitcoin-after-the-crash-its-worth-about-90000-and-the-loss-will-get-him-onto-medicaid-about-5%C2%BD-months-sooner/",
+      "image": "https://247wallst.com/wp-content/uploads/2024/06/shutterstock-2006404265-huge-licensed-scaled.jpg",
+      "description": "A market crash can erase a retiree's nest egg, yet Medicaid's strict look-back rules treat that loss very differently from a gift. One wrong move by his family could turn a bad break into a penalty period with no coverage."
+    },
+    {
+      "headline": "3 Altcoins Defy the Market Crash as Bitcoin Hits a Two-Year Low",
+      "source": "BeInCrypto",
+      "source_url": "https://beincrypto.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51clVpVVhYeWtKcmFqZzRkZUxqMXZVeTJ0d2d5cXBqSUNWRnVMblpmelpDMG9UWFk2WDNnNGRVVlA0Zm1rU0wzWUJFUWY4czJGZWgxdVltT3ZkRFdxSGRSUFVleHlvbzNqb2w2Y1BPOWQ?oc=5",
+      "pub_date": 1795268278.0,
+      "article_url": "https://beincrypto.com/top-3-altcoins-defy-crypto-market-crash/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Anthony Scaramucci Recommends 1%-2% Bitcoin Allocation for Investors",
+      "source": "Benzinga",
+      "source_url": "https://www.benzinga.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZEc0NHFyRUw5Nm1YTlVJMzc4WlZGSTRpODBpcWo1RmFubkpEeXRiQ0NlTjhTZWJ0ajJXZkg4MHdTd1JIVU9odVMxWFAxbS1jcGs2TUxXbm0wdTVuWnQxVXBycldsQkhMVWFqRzFacEtSV1FRLUJ4aVRIZHRXSklETUQzYm0yMzJIc3dKRG9FbDlNZTlPWkFhckxCaFdxSHhl?oc=5",
+      "pub_date": 1795316137.0,
+      "article_url": "https://www.benzinga.com/crypto/26/11/63516530/scaramucci-recommends-1-2-percent-bitcoin-allocation",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Robert Kiyosaki Urges Buyers to Wait Out the Crash as Bitcoin Plummets",
+      "source": "Bitcoin News",
+      "source_url": "https://news.bitcoin.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNExlRGMwUlZEbWNmbFJkZlZPZmtBSGJWM0FwNVlRSGI0czRDYmNqa09jTEpkeU9PQldPbEFxOXhkdE1iMDZEcUh6dndkaGloaGJLLXFjRC1QbXZ3MmplZkl5UG1Wa0I3SXd1U0RpRFRxSDlhZVdDcllUR2I4SGJDYWlqdHgzT3RGWnpscUNOOGV4Rzl4eXB3TU1jN2NGbVdnc3BjSWxZc0g?oc=5",
+      "pub_date": 1795307400.0,
+      "article_url": "https://news.bitcoin.com/featured/robert-kiyosaki-urges-buyers-to-wait-out-the-crash-as-bitcoin-plummets/",
+      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/robert-kiyosaki-1-1.jpg",
+      "description": "Robert Kiyosaki urged bitcoin buyers to wait until the crash ends as falling prices renewed his interest in buying more. He recalled buying bitcoin at"
+    }
+  ],
+  "has_metadata": true,
+  "fetched_at": "2026-11-22T10:47:42.453144+00:00"
+}
