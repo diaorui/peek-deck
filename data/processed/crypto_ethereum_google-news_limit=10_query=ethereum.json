@@ -5,14 +5,14 @@
   "search_query": "ethereum",
   "articles": [
     {
-      "headline": "We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas",
+      "headline": "Ethereum Users Lost Money to a \u201cHi\u201d They Say They Never Sent",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa2pqOVlkSFJ2cjMxaG84VDFITGhUcTFXaHUxeUlKYUZEbmFMZG5WaXJJV1g2ZUVScFQ1WVRtVWR3YkZRazlKckRKQ01IMmVTQmhBcm9UOW1kRVc1Q2RoeWJfSEdDbDdJaldGbk82SU5pamd2WTFSc2RXZWtJTmkwd3lrX0pITmRBRjByT3owR18?oc=5",
-      "pub_date": 1798200436.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/asked-ai-1-000-bitcoin-120716553.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/0a8cfb0d8b9259b85431de2e5c5142ad0d079c6264c8d918cfb904fd785c6607/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fccn_928%2Fa7424906ee9c5562fde5dd6fc39bbb00.png",
-      "description": "A hypothetical $1,000 XRP purchase would grow to $1,839 in ChatGPT\u2019s central scenario by Christmas 2027. Ethereum finishes second at $1,590, ahead of Bitcoin at\u2026"
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdFZZc2FoZzBMOWpjM3JZYkRBcGxGcUlKR1c3TWZLXzhUb3ItVmVDOVFzWWpoWmNud1lYLTk4NFc0N1UyX3otNUZ0LW1FdTctNzlqc0s1UXI1VHFNSEFEWVh1TWVDS3FBeUF0MjBzU3FOMnpGWWlYcGlqblZ4Y1R0NzJ5ZVdHWDVBUTM1WURqQWdfZ3REeTk2Sw?oc=5",
+      "pub_date": 1798403400.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/ethereum-users-lost-money-hi-203000939.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/2e7c0ef1c6b114c0d302810cac70e30deeb38505c644ad50e009d9c92c830ba7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2F06b6397e16c79861ef894a91a977c807.jpg",
+      "description": "DeBank hack fears spread after a chat bug hit 1,511 wallets. Users were refunded, but the cause is still unexplained."
     },
     {
       "headline": "Bitcoin Made $482 on $10,000 in a Week. Ethereum Made Just $99",
@@ -25,6 +25,16 @@
       "description": "Key takeawaysThe Ethereum price rose nearly 1% in the week to December 26. That gave someone who put $10,000 into ETH a gain of $99 before costs. The same money in bitcoin would have earned $482. Ether buyers ended the week ahead in dollars and 3.6% poorer in bitcoin terms.On Christmas Day, ether r\u2026"
     },
     {
+      "headline": "Ethereum Price at Risk as Annual Chain Fees Plunge 66% After Fusaka Upgrade",
+      "source": "Benzinga",
+      "source_url": "https://www.benzinga.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbjU1TFhUNG5kcjdHc1lkVVM3NWJQMHlJV3FQZTFCV0lET1RVZkVOUHZsNlUxaUJGNmloVnJqOW9YbmRQTzJqSmVHNDF4R1ZVN2t2bkpva1QtblotT3ZXMHpnRDZKMXlETldMOEF4Z2l1UFNqRXkwNmxXVkFacmhCV0hXNFVWaGR2TEFKN0Z0cldySThfc1JaTXlxT09sUEZoMWo2WUFpMVRTb2I1N3drY1ptUGhpY0xWQnBpbmdB?oc=5",
+      "pub_date": 1798403405.0,
+      "article_url": "https://www.benzinga.com/crypto/26/12/64442879/ethereum-price-at-risk-as-annual-chain-fees-plunge-66-after-fusaka-upgrade",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "Bitmine Is Done Buying Ethereum. That's Why I'm Not Buying Bitmine.",
       "source": "The Motley Fool",
       "source_url": "https://www.fool.com",
@@ -33,26 +43,6 @@
       "article_url": "https://www.fool.com/investing/2026/12/26/bitmine-is-done-buying-ethereum-that-s-why-i-m-not-buying-bitmine/",
       "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F818599a79429fe3f4e5a6e7d9e463a112e336d7b-1290x860.jpg&w=1200&op=resize",
       "description": "With its 5% target reached, the largest Ethereum treasury company has stopped adding to its position. So what's the case for buying Bitmine now?"
-    },
-    {
-      "headline": "Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC?",
-      "source": "The Globe and Mail",
-      "source_url": "https://www.theglobeandmail.com",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPRXJ3OHJNaHRQZlJqUlRZX0lXcFMyek1qQk5WYWltZFdMMEFWNTZVQkszSGVUVExzR0lHb0w3Mm80bWhqakJFa1VxT2dtZW1ZWFZqdWZSbEo5cUNRbkg5bmFnRnZ1WWN6aHlpTWhKX2NPc1hEVm1HSVZac181eVdGaXJzMDA4MEF5cHE3c01QTWp0VUI2RWg5UjZyQXZ6ZVdVZWowa1JhMXVGNE1aaEwtMjZWOGs3UjNTOXdTNDVudmxEVHZ6NU1MMEwyMDdpX2s3MEtqYWJLejh1azVYd2N2VjhSdXBVbVZQVTlLYXZmd2EteWtKSFg5RWFrTkJtOEp5TktCdXd6dnhUQQ?oc=5",
-      "pub_date": 1798381292.0,
-      "article_url": "https://www.theglobeandmail.com/investing/markets/stocks/COIN/pressreleases/9446735/bitcoin-is-down-nearly-19-in-a-month-why-are-ethereum-and-dogecoin-holding-up-better-than-btc/",
-      "image": "https://www.theglobeandmail.com/pf/resources/assets/meta/twitter-summary-240x240.png?d=1015",
-      "description": "Detailed price information for Coinbase Global Cl A (COIN-Q) from The Globe and Mail including charting and trades."
-    },
-    {
-      "headline": "Bitcoin price eyes $50K, Ethereum approaches $1,600 as Pieverse rallies: Market watch",
-      "source": "Crypto News",
-      "source_url": "https://crypto.news",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9adGFla09OTXVQbjh4WENaOWg1V3RqbURUN2FkYThhMUduRHItS2RMMk5OVEpaLXdFSUd6bXR5V3lCMVhEdTR0YmVRSF9OazV4Q21UZUdqai1nQjFsNFJTMkstVV8wSjJic0Y2YXFyd2xRVDRrMGw5dw?oc=5",
-      "pub_date": 1798368831.0,
-      "article_url": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch/",
-      "image": "https://media.crypto.news/2025/11/crypto-news-Understand-this-hidden-force-behind-every-market-move-option04.webp",
-      "description": "Bitcoin price approaches $50,000 as Pieverse rallies nearly 10%, Ethereum nears $1,600, and the global cryptocurrency market cap reaches $1.8 trillion."
     },
     {
       "headline": "Russia\u2019s largest bank opens bitcoin and ether trading to all clients",
@@ -65,24 +55,44 @@
       "description": null
     },
     {
-      "headline": "Tom Lee's BitMine Hits Its 5% Ethereum Target: Who Will Buy ETH In 2027?",
-      "source": "Benzinga",
-      "source_url": "https://www.benzinga.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZDNzM3FPc0lYZGlsRU9abFNDVUJSSDZ1MlZnbm1PR0w1dzd0S2FRR0VsSTNyRHZGMU1EbXV3VGNGZ0JodTNXbHZPUGEtUGRaaEc4ejNWY2NBMGxSaldPdjI0b2NxM1AzVjZjNEhtcjNuZlo4NHBMeDlJemVsZXVFZkdoRTljcnFIcVVqX3k3VTlkbTVIR2VQWkZEaUpaSTBTblgtMUNqRTBiT0NUMF9JX2JTUHJSM1o4UHFjUW0zZGNhYndrUEhhR0lR?oc=5",
-      "pub_date": 1798297205.0,
-      "article_url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64441716/tom-lees-bitmine-hits-its-5-ethereum-target-who-will-buy-eth-in-2027",
+      "headline": "Binance to End Deposits and Withdrawals via Scroll",
+      "source": "The Defiant",
+      "source_url": "https://thedefiant.io",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOEZhRm9JWmZqSWotaUFLbGVJU1A1LURrM2czTHlSeEVjd3NLQXhOdkRXVHBXd21rMk5sR1dpUWdvS1NLRVQzS19uZS1EVHJtNUpOS1J6M0ZrX2dZdzlxZW9zekI5aGQyVmNRSTBfbE00UGFXemY0b2xGTzlCMkhXV3loMnFaZDUzWENKOEx2amVRZUE?oc=5",
+      "pub_date": 1798404969.0,
+      "article_url": "https://thedefiant.io/news/blockchains/binance-to-end-deposits-and-withdrawals-via-scroll",
       "image": null,
       "description": null
     },
     {
-      "headline": "Ethereum (ETH) Price Prediction: Price steadies at $1,584.95 as ETH leans on $1,577 pivot and spot ETF inflows return",
-      "source": "Blockchain News",
-      "source_url": "https://blockchain.news",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeHZkNFpoanVyS01hSTVhVUJ0R1hybzBpb2E4R2wyRlZCazA5UzlZRUkwYnhWcVJFY2xtMUlLWm9ja2ZIQ0VSY2x2c2pMUWs1dm9ZZ1hnY3EzcVJyOHg0WXVoTk9MbVFVUm5NV1czLV9kd3ZtaEVtcElvVlNVbFBybkg5dkVWZmxXbl9CUjlsWDVRRHE4MVoybDJqbzA?oc=5",
-      "pub_date": 1798354920.0,
-      "article_url": "https://blockchain.news/news/20261227-price-prediction-price-eth-steadies-at-158495-as-eth-leans",
-      "image": "https://image.blockchain.news:443/image/4888C8C06C69C937D41409E0DD3C644CD29D2913F0422E39B0814B96B333883D.jpg",
-      "description": "Ethereum is trading at $1,584.95, up 1.62% on the day, while Binance derivatives show neutral funding, rising open interest and a mild buy-side tilt in..."
+      "headline": "Ethereum Open Interest on Binance Hits $7.18B in Just Two Contracts | Bitcoinist.com",
+      "source": "Bitcoinist.com",
+      "source_url": "https://bitcoinist.com",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pb1R4Znh5c2VMckhkeDl1VFpLODVKRUkzTkJXTmZrTFhIQVN2bXRTT0pIWG44TVowVUhXLWM4SmgtVGNpWjNFRWtfUW85bmRZdWpxV0NLVW53RWpyNTI4dlA2RnF1SF96NlR0dkJ2aDBNZ9IBd0FVX3lxTE04YUdCWmNUN1BFeXBmQi1SMGpMczRuT0ZQZElhWGFOVVlzQmpNajR3dVRhOFZHQjdCcHhTOW9HQ25mRm1vYUpaVUR4Y3NCZmpabmY2YTRuRmdyYThLRnNOaDBCQW9HeUhKRzhVRDJUQVdpMk5Vcnhn?oc=5",
+      "pub_date": 1798402330.0,
+      "article_url": "https://bitcoinist.com/ethereum-open-interest-binance-usdt-usdc/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa2pqOVlkSFJ2cjMxaG84VDFITGhUcTFXaHUxeUlKYUZEbmFMZG5WaXJJV1g2ZUVScFQ1WVRtVWR3YkZRazlKckRKQ01IMmVTQmhBcm9UOW1kRVc1Q2RoeWJfSEdDbDdJaldGbk82SU5pamd2WTFSc2RXZWtJTmkwd3lrX0pITmRBRjByT3owR18?oc=5",
+      "pub_date": 1798200436.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/asked-ai-1-000-bitcoin-120716553.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/0a8cfb0d8b9259b85431de2e5c5142ad0d079c6264c8d918cfb904fd785c6607/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fccn_928%2Fa7424906ee9c5562fde5dd6fc39bbb00.png",
+      "description": "A hypothetical $1,000 XRP purchase would grow to $1,839 in ChatGPT\u2019s central scenario by Christmas 2027. Ethereum finishes second at $1,590, ahead of Bitcoin at\u2026"
+    },
+    {
+      "headline": "Almost $300 Million in BTC in 24 Hours: Mysterious Bitcoin Whale Goes All-In on Ethereum (ETH)",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVnp2NG55VzU2R0lMb1BuN0UtY3oxOTJFcjNQMmdKZElsamdHaU54ejVNVjJKaDcyZ2JTdENWSy1WX3pHMDR3WlJGWU5JaTlEWlFzUlRfVFBQNm5KcDFvNTJkWllNbFp1cDFpWF9CbmhHSWVrbGpTcmc3R1VkRmhjWWh4Rm1HazVZUjdTb0pTTnBQSU9hY3BGWlVvWW5nWlp1ZGx1U0h2bk9PM3dSeTdVbzNJdmlTc05lS09wZ0wwa1FDc05oR0tlaFo1TGtKMjZnYlhhSlkzQ0QwZ3RZaHp0bGVn?oc=5",
+      "pub_date": 1798367400.0,
+      "article_url": "https://www.tradingview.com/news/u_today:bbd360b77094b:0-almost-300-million-in-btc-in-24-hours-mysterious-bitcoin-whale-goes-all-in-on-ethereum-eth/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "A mysterious whale, who currently remains unidentified, has made a massive transaction, moving almost $300 million in funds from Bitcoin to Ethereum. It could be a bet on the recovery of Ethereum, or it could be an attempt to safeguard their profits by moving away from Bitcoin.According to the most\u2026"
     },
     {
       "headline": "Are Bitcoin & Ethereum Preparing For Another Crash?",
@@ -93,18 +103,8 @@
       "article_url": "https://www.tradingview.com/news/coinpedia:1cce842a5094b:0-are-bitcoin-ethereum-preparing-for-another-crash/",
       "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
       "description": "Bitcoin\u2019s next move could test investors\u2019 patience, with bearish technical signals clashing against longer-term recovery expectations.Meanwhile, Ethereum faces fresh uncertainty, BitMine\u2019s compensation controversy raises eyebrows, and three market commentators offer competing perspectives on what 2\u2026"
-    },
-    {
-      "headline": "If You Gifted Your Family $100 In Bitcoin, Dogecoin And Ethereum Last Christmas, Here's How Much They Would Have This Christmas",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNRFYyM1FoZGVfOXRDLTFFUkM4QWtZMEwtT2UtWHVOT0FQX2RNc0xWY1pXY3hrT3lXUjJMS0VodmJQMjFORG9PcXp0X3VWdm5JZVBzeGVWRDhKTTBMaU5fOXRDbWlpZ0NUTl9ROE1oang0SFZuZ1pKMFpWMlNZcWs2cXREOEFVQzNiaWlTLVAtVS1Hdzd2UjkzM1VrNjdRMVkxTmZkSEhyaTkteVpjalZ3dkJ1Vk1nOW1HQ2ptMFFvVWVTWjRaNkdlU25pSXIzdlJUcElfeEtXZ3VZejJ6S0JvUWNoMFUwNHNMWXlxeGhZN2U1YlJyNm9QdXQ0OXlwLVhaRjRSV0o2OTg4TWxmbk1jRA?oc=5",
-      "pub_date": 1798207205.0,
-      "article_url": "https://www.tradingview.com/news/benzinga:b8e453d1f094b:0-if-you-gifted-your-family-100-in-bitcoin-dogecoin-and-ethereum-last-christmas-here-s-how-much-they-would-have-this-christmas/",
-      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "description": "A cryptocurrency gift to a family member can include major cryptos like Bitcoin CRYPTO:BTCUSD, Dogecoin CRYPTO:DOGEUSD and Ethereum CRYPTO:ETHUSD.Here\u2019s a look at how much cryptocurrency given for Christmas in 2025 would be worth on Dec. 23, ahead of Christmas, rather than projecting its value on C\u2026"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-27T16:49:18.501650+00:00"
+  "fetched_at": "2026-12-27T21:16:05.841006+00:00"
 }

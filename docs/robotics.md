@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-27T16:49:39.445709+00:00'
+updated: '2026-12-27T21:16:08.061427+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- social
-- news
 - videos
+- news
+- social
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 27, 2026 16:49 UTC):** Top headline: "Forget humanoids for routine factory work, says Japanese robotics boss" (Financial Times).
+**Summary (as of Dec 27, 2026 21:15 UTC):** Top headline: "Forget humanoids for routine factory work, says Japanese robotics boss" (Financial Times).
 
-**Last Updated:** December 27, 2026 at 16:49 UTC  
+**Last Updated:** December 27, 2026 at 21:16 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -114,15 +114,7 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 **[Forget humanoids for routine factory work, says Japanese robotics boss](https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1)**
 
-Financial Times • 14h ago
-
----
-
-**[Season's Greetings in Video Form From Your Robot Friends Around the Globe](https://spectrum.ieee.org/video-friday-christmas-robot-2026)**
-
-Your weekly selection of awesome robot holiday videos
-
-IEEE Spectrum • 2h ago
+Financial Times • 19h ago
 
 ---
 
@@ -134,17 +126,33 @@ CNET • 1d ago
 
 ---
 
+**[Company video shows humanoid robots assembling other humanoids on a pilot production line](https://tech.yahoo.com/science/articles/company-video-shows-humanoid-robots-081000523.html)**
+
+At one factory, the robots' assignments include "chip insertion, installation of handles, use of electric screwdrivers, and installation of small batteries."
+
+Yahoo Tech • 13h ago
+
+---
+
 **[Humanoid robots: How close is the takeover?](https://news.sky.com/video/humanoid-robots-how-close-is-the-takeover-13625064)**
 
 Sky News • 10d ago
 
 ---
 
-**[Humanoid's factory robots are about to start 16-hour days in Germany](https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html)**
+**[Season's Greetings in Video Form From Your Robot Friends Around the Globe](https://spectrum.ieee.org/video-friday-christmas-robot-2026)**
 
-Conventional industrial robots are fast and accurate, but adapting them to new tasks requires expensive programming. AI could reduce that cost, according to Susanne Bieller, general secretary...
+Your weekly selection of awesome robot holiday videos
 
-TechSpot • 1d ago
+IEEE Spectrum • 2d ago
+
+---
+
+**[My eerie afternoon meeting China’s AI sex robots](https://www.afr.com/world/asia/my-eerie-afternoon-meeting-china-s-ai-sex-robots-20261228-p61eav)**
+
+For $6500, Chinese engineers can sell you a remarkably convincing approximation of a woman. The social consequences are rather less well understood.
+
+AFR • 3h ago
 
 ---
 
@@ -156,25 +164,9 @@ Fortune • 2d ago
 
 ---
 
-**[Israeli program targets robotics, AI, and mobility pilots in India](https://www.jpost.com/business-and-innovation/article-919493)**
+**[Inside a Baltimore County robotics team’s quest for a world championship](https://news.google.com/rss/articles/CBMif0FVX3lxTE9uREF6cWlQd0JwNjN2bVVubjVNdEdzNHE0dnhMSUdpODVZeXFpS0otOU1BWkIzLTBHZlhKdTlpU2xnQURCamE4ZVREYkV4MEJoYkpOR0FWenZkdDNKaGhycERZNy1wbC1ONVg2azRBQXJXcVVSeEdhR0VYbmY5ZzQ?oc=5)**
 
-The six-month, government-funded initiative would help firms in robotics, advanced manufacturing, physical AI, smart mobility, build partnerships, and run pilot projects.
-
-The Jerusalem Post • 59m ago
-
----
-
-**[Santa Delivers Big Gains for Agility Robotics (AGLT) Investors](https://finance.yahoo.com/markets/stocks/articles/santa-delivers-big-gains-agility-115202489.html)**
-
-Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Investors Are Buying in this Santa Claus Rally. Agility Robotics soared by 22.83 on Thursday to finish at $17.86 apiece as investors resumed buying positions amid a Santa Claus rally further supported by its addition to Morgan Stanley’s Top 100 Humanoid robots list. According to […]
-
-Yahoo Finance • 2d ago
-
----
-
-**[Renesas and robotics startup Atom agree to develop humanoid robot chips](https://www.reuters.com/technology/renesas-robotics-startup-atom-agree-develop-humanoid-robot-chips-2026-12-24/)**
-
-Reuters • 3d ago
+Baltimore Sun • 10h ago
 
 ---
 
@@ -183,6 +175,12 @@ Reuters • 3d ago
 The Army's M-SHORAD Increment 4 program could bring air defense weapons to Infantry Squad Vehicles and robotic combat platforms.
 
 Interesting Engineering • 2d ago
+
+---
+
+**[Building the Next Generation of Drone Professionals Starts in High School](https://news.google.com/rss/articles/CBMifkFVX3lxTE1MMHBmQXVXYVUyTzNCOWhBQU1xak9RMGowUVJpM0twNWZ5UmFPUTYxbTFWaUZkbUdGNzUxVV9tMGM1MlBTa2lmcWZkNm5kYTd0QTRmNG1IeDdhdEwtS1prVmJRdDRnUUhjRFVpOVNOa2tIOEtyTzdwNHNaMk9MUQ?oc=5)**
+
+Dronelife • 23h ago
 
 ---
 
@@ -196,17 +194,7 @@ This is the most advanced robot hand ever invented. It's the tendon-based NEO ha
 
 📺 Kallaway
 
-👁️ 766K • 👍 29K • 💬 1K • ⏱️ 1:25 • 4d ago
-
----
-
-**[iShowSpeed vs World&#39;s Most Athletic Robots..](https://www.youtube.com/watch?v=HvfY1vjP0EQ)**
-
-tts donations here/ https://streamlabs.com/ishowspeed FOLLOW ME http://link.me/ishowspeed MERCH - https://speed.store/ ...
-
-📺 IShowSpeed
-
-👁️ 2.6M • 👍 27K • 💬 2K • ⏱️ 8:11 • 6d ago
+👁️ 778K • 👍 29K • 💬 1K • ⏱️ 1:25 • 4d ago
 
 ---
 
@@ -216,7 +204,7 @@ Get a free 15-day trial of Odoo's all-in-one business solution and see how it ca
 
 📺 Linus Tech Tips
 
-👁️ 600K • 👍 11K • 💬 677 • ⏱️ 9:31 • 3d ago
+👁️ 609K • 👍 11K • 💬 677 • ⏱️ 9:31 • 4d ago
 
 ---
 
@@ -224,17 +212,7 @@ Get a free 15-day trial of Odoo's all-in-one business solution and see how it ca
 
 📺 Aaron Parnas
 
-👁️ 117K • 👍 8K • 💬 817 • ⏱️ 0:53 • 5d ago
-
----
-
-**[This Robot Cleans Your House for $30 an Hour](https://www.youtube.com/watch?v=i82J-0DnYvw)**
-
-Chelsea is a humanoid robot cleaning houses at $30 per hour. Tau Robotics launched its San Francisco service in late July 2026, ...
-
-📺 The Manav Podcast
-
-👁️ 5K • 👍 152 • 💬 8 • ⏱️ 0:49 • 16h ago
+👁️ 118K • 👍 8K • 💬 820 • ⏱️ 0:53 • 5d ago
 
 ---
 
@@ -244,15 +222,7 @@ Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Ber
 
 📺 Dwarkesh Patel
 
-👁️ 461K • 👍 4K • 💬 522 • ⏱️ 1:10:46 • 4d ago
-
----
-
-**[R1 Robot Dog Makes an Unexpected Entrance! #robot #robotics #robotdog #R1RobotDog #ruko #shorts](https://www.youtube.com/watch?v=ti4U4sylI08)**
-
-📺 Smarttoy Ruko
-
-👁️ 897 • 👍 7 • ⏱️ 0:23 • 1h ago
+👁️ 468K • 👍 4K • 💬 525 • ⏱️ 1:10:46 • 5d ago
 
 ---
 
@@ -262,7 +232,17 @@ Stop paying for multiple AI tools, get them all in one place for ~$10/mo → htt
 
 📺 The Tesla Space
 
-👁️ 297K • 👍 3K • 💬 313 • ⏱️ 11:24 • 3d ago
+👁️ 306K • 👍 3K • 💬 317 • ⏱️ 11:24 • 4d ago
+
+---
+
+**[My Robot Rejected Me… But Not Her 💔🤖 #diyelectronics #nikolatech #diy](https://www.youtube.com/watch?v=rmycGl8JA-M)**
+
+I built a little robot with a TFT face and IR sensors… and it clearly has favourites Bring one hand near it and you get an angry ...
+
+📺 Nikola Tech
+
+👁️ 170K • 👍 489 • 💬 3 • ⏱️ 0:08 • 6d ago
 
 ---
 
@@ -272,15 +252,37 @@ Our Robotics department has been up to all sort of things this year, including d
 
 📺 Wētā Workshop
 
-👁️ 266K • 👍 5K • 💬 433 • ⏱️ 5:06 • 5d ago
+👁️ 268K • 👍 5K • 💬 438 • ⏱️ 5:06 • 6d ago
 
 ---
 
-**[Which Tail Belongs to This Robot Dinosaur? #robot #robotics #dinosaur #dino #toys #ruko #foryou](https://www.youtube.com/watch?v=BlOJyiA0JJk)**
+**[Boston Dynamics Just Upgraded Atlas Robot With Google&#39;s AI Brain (Now It Thinks)](https://www.youtube.com/watch?v=DwEVDYwIliI)**
 
-📺 Smarttoy Ruko
+Boston Dynamics gave Atlas a new AI brain built on Google's Gemini, and the robot can now read a work order, plan a ...
 
-👁️ 61K • 👍 309 • ⏱️ 0:24 • 17h ago
+📺 MACHINEKIND
+
+👁️ 45K • 👍 500 • 💬 71 • ⏱️ 14:59 • 4d ago
+
+---
+
+**[Home Robot Breaks Things on Its First Day at Home](https://www.youtube.com/watch?v=QzpjwDq3zEs)**
+
+A domestic robot's debut didn't go exactly as planned. During its first real-world test inside a home, the machine managed to ...
+
+📺 Cultura Colectiva Plus
+
+👁️ 360K • 👍 1K • 💬 240 • ⏱️ 0:23 • 4d ago
+
+---
+
+**[The robot that spins so a shelf won&#39;t](https://www.youtube.com/watch?v=-JMVe2V5g4g)**
+
+Why do warehouse robots spin in circles under a shelf? The robot spins. The shelf on top never does. #warehouserobot #robotics ...
+
+📺 Biz Teardown
+
+👁️ 504 • 👍 7 • ⏱️ 0:38 • 1h ago
 
 ---
 

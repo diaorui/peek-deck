@@ -5,6 +5,16 @@
   "search_query": "ai",
   "articles": [
     {
+      "headline": "AI debt insurance cost surges to record level",
+      "source": "Financial Times",
+      "source_url": "https://www.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTy1fQTAxdWVwc0Q4Um10XzhwT1doYk03X2ZnRW5jU2NjQTN3MDV3Yk13ZkNKMEhwQmVVbzZmbXpPRE1rZHJYTXlWZVhEYXBqcTRZVUdublNYLS1QY1k1Yzd3ckc2ZGhrZW1kRjNmbW5DOVpHNENtbmE3MFBzTXVBdnNlVlg?oc=5",
+      "pub_date": 1798390800.0,
+      "article_url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
       "source": "The Guardian",
       "source_url": "https://www.theguardian.com",
@@ -15,72 +25,22 @@
       "description": "We\u2019ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative"
     },
     {
-      "headline": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
-      "pub_date": 1798349744.0,
-      "article_url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
-      "image": null,
-      "description": null
+      "headline": "AISA Launches AI Fluency Assessment for Teams to Show How Well People Use AI",
+      "source": "Detroit Free Press",
+      "source_url": "https://www.freep.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZDdwa3h2c0ViaWwwRnVic3VSNDFlOXd1dTN4dE1oSzk3SkROWGQ4TDh4cHc2MlFFNXNBM2pvdmxkQVVDbEdNNnNMSVp5LTR4WEQzVGJwZXVYeDNYZEJCYjVNM2VrMXJfdWhnTDFlOG1CRnVnT1JaLXNHUGVCcmZ5eTZTWUJWTDJBQWdtZkpEZjRhYjE3eTdhVnI5WVRVc0w3N3Y2RDZHZ2c0cGhrbVRxZlhyajdvQnRxT193eGZFMVdscUho?oc=5",
+      "pub_date": 1798401183.0,
+      "article_url": "https://www.freep.com/press-release/story/286187/aisa-launches-ai-fluency-assessment-for-teams-to-show-how-well-people-use-ai/",
+      "image": "https://pix.xpr.media/p/eyJzIjoiZjUyNWRiMjgtYTkwOS00MTg2LTg1MDgtZjhkODRlMDYzNDU4IiwiYyI6ImEwNmQzYjMyLTA2ZDUtNDgxYS05ZTNiLWVkMmZmZjI0MTExZCIsInYiOjF9.W5qbBjZ0GV2XgvM1tV2MftHF8y0favX2VKdMRuyWYes.gif",
+      "description": "Each employee is scored in a 20 to 40 minute conversation with an AI interviewer. Results roll up by team, aim training"
     },
     {
-      "headline": "AI Hackers Breach Over 50 Chinese Payment Firms, Putting Cybersecurity Stocks in Focus",
-      "source": "TipRanks",
-      "source_url": "https://www.tipranks.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNajhXZkZuT21vQ0FHTHV6UWZmcWZmZUkyN3hIUnRKdTQ3am14M1hJTzNQZ24yQm9ZMlRqVTFUMXQ1blI0ZXJrcDNXSktzMjdkWEdyNXJINDczRjY2el9udWtmQVV2dUJwZ3J6RGI3akJjanJNOXRZRXp6c0FBUGRjVEtFUzFfUThCY0tfdV9nSnFTTUFNWjc0RnpHcUpLdGxFUmRHYTdtcHBuLWpKYnoxS3QtYmdHZw?oc=5",
-      "pub_date": 1798367336.0,
-      "article_url": "https://www.tipranks.com/news/ai-hackers-breach-over-50-chinese-payment-firms-putting-cybersecurity-stocks-in-focus",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "AI-powered hackers hit Chinese enterprise payment systems: report",
-      "source": "South China Morning Post",
-      "source_url": "https://www.scmp.com",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcWdyUFF3N05waksybkRXVmtrMlA1SlQ0YndIbkloNnJaNU5RSEJCaHh2Q0k1RC0xSWY0cFF1OTlxWW5mZlpnOVpncnhuUlBDakhjajBnT1psaGZDYlliZmRHTmpLTzdwMWZNd2xJWXhKX2VvdmZkampVMXJZdncybEZvamgyNkJjZEV4NjBjcmRsamxjcE1YQTFVNEZ5VVhaUlB5aVFBcERUOWFqOGs3dDBVQldMaUpZR0E1TUVUU2ZUM01wX0dfYWZhNG1id1NKZWI1StIB1AFBVV95cUxNSW9jelByZU4tU2xFR0NTalU2Q3ZiU3lTVzhwYk96ekpVWFlXWHBfRFVLY2RHTWxBWGFmVGVTRnNtMl9LLU00UTBhNFhDeTBXMUZ2WG1TRUxEZUZTSVdrTmZIN2VGa1oxTEF3TTVER2NqU1NlZ0FaWFR6dWhyRktOdEcxUUQ0RVoxV3FrU20zTFZfcy13U3d0TXdiRlZQZkNKV0Vtc1Z0VndkeUY0TXNzakdRR19XNzdTT2ZtVThvcGJBX01UUHRieUtWZU9MTUtWQ1Z6WA?oc=5",
-      "pub_date": 1798367995.0,
-      "article_url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Claim: AI May Peak In The Next Three Years",
+      "headline": "Why AI Can\u2019t Replace Fitness Coaches According To Garmin\u2019s New Buy-Out",
       "source": "Forbes",
       "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUTVfaE5Ickt1aXB4bWlhMW43M2ZyeEVoN0lWRnRicVhNYS1SRkt2REN0eHE4SmVjeXBwV01pX3JXWEhtTTZhYzVacC1ReUY2dkVqQUtxbHgxNmNvU3c1R1FqcElxRXpUWlpwS1R0U1I2YWZ2eS04WjR3LUNROE16QkVMU0RpMmJQOGxlcC1VX1lVYS1HWjdTeWN2b0s?oc=5",
-      "pub_date": 1798388828.0,
-      "article_url": "https://www.forbes.com/sites/joemckendrick/2026/12/27/claim-ai-may-peak-in-the-next-three-years/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds",
-      "source": "The Detroit News",
-      "source_url": "https://www.detroitnews.com",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORFhxSDUtX0kxMXAtVFRhektjWkFoTERZSmhVWkIzNlU4WE1sNnBjLUtQY0JGSXlHTkNlRVRCM21YT2dmSTExNVF1c1MtSlBrcklHOWhKUE5BbmlJYlhUM0psSFdWMkVSdkoyQ0tQR1U5aFVndWR4VjllRHBaeDlMVElPbHk2R3BTN243LVU0MnhWTTJBX1J4T0hqYk1USUs3TThwX2tDMGQ0WkZLcXN4UFFwcGphaXJKY25IRFJoVkV1SU5HcTNDeURXbHhmUzdsRF9OTg?oc=5",
-      "pub_date": 1798388523.0,
-      "article_url": "https://www.detroitnews.com/press-release/story/213981/german-startup-scanlane-launches-ai-concierge-that-hotels-can-set-up-in-30-seconds/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027.",
-      "source": "The Motley Fool",
-      "source_url": "https://www.fool.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUGphYWlldkhSVHdfTi1DcVZFd21ua0V6SnB2aWxZamZVMlVLWHlQU0xrQlNSQXg3VnZvbUJYNHRtZkMzQUI4aDN3Ymw3ajVoNDdsbXhGV1kxWmN6UTFDWmg5MWZkUm1PWmRnVV8xMjF6czdVTEs4MWU1TkdxcWFwNXNYMTA1LXU2WjJwZ0NwUDM1R3c0eFVHZzFBRjZDN0xlMlh0SjR3?oc=5",
-      "pub_date": 1798388281.0,
-      "article_url": "https://www.fool.com/investing/2026/12/27/beyond-nvidia-and-amazon-3-ai-stocks-i-d-love-to-buy-in-2027/",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fecc2bfc928fa975d8f53e28ff9e6eed6e9f23a4c-1672x941.png&w=1200&op=resize",
-      "description": "These three companies could be big winners from the AI boom, but I'm waiting for more attractive entry prices."
-    },
-    {
-      "headline": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVFF3OUdrZG5CV3VIdmMzWjZKVmtkNDB2NjBwb2ZrQl9Cc3M4Y1hMUC1HeVQwdkNKSXQwY0dqT2lWcXcwQmNZNHpPOVRlMFlublRqMkZxVHFYT3RIZWtJZ3UxeXZOLWVTSWFGUUU5SVdzQW9mMy1uNjVDeXRvLXZkME4yNGljd20yYlMwT1pNMzBEaVNST3c?oc=5",
-      "pub_date": 1798365706.0,
-      "article_url": "https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN3ViMDg1cHE1Rkc1eFhOZ2JKVDNENTIzQlBxcW9Fd253aHZQZHYtdWxzT21XU2x5Y3VxeWxZR0VDR3paWGU5amp0dnlpb0JIY0VFWXFkRFhEWHBheTk1WDFXRm1OX1Vxb1Fya1VwVExaeXlsX1NuVnBMemRaclJQU3A1cU5BY0lMTzgyQjVaTXRsVEhVekprTkg5SjBLNDg4aUdpbEZrQVJsVUpXR0c4OEx2MTBuS3ZCd1ZaTU0xN2JHdw?oc=5",
+      "pub_date": 1798401037.0,
+      "article_url": "https://www.forbes.com/sites/andrewwilliams/2026/12/27/why-ai-cant-replace-fitness-coaches-according-to-garmins-new-buy-out/",
       "image": null,
       "description": null
     },
@@ -95,16 +55,56 @@
       "description": "Nobel laureate Geoffrey Hinton, Sen. Bernie Sanders and consumer advocate Erin Brockovich appear on a special edition of \"This Week,\" AI: The Promise & the Peril."
     },
     {
+      "headline": "\u2018Godfather of AI\u2019 warns AI has little incentive to \u2018keep us around\u2019",
+      "source": "The Hill",
+      "source_url": "https://thehill.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzQXlKcTNuNTB2YlhEUnk3UVpxZEFpdGltdWNwTGI0dk9wTEJ1dFIxSjFnSkdmbkpaYWxBVkRKQ3h1aTkyS0NscmVxRmFMbVdmYjdhOC1vdU00U2RGblVQeU8zQ0pYM0p6MVlnTWV0LVJveXpBaFVoRllRY9IBgAFBVV95cUxNejZYX1V1SHVhMmp4NGRpaVg4MlE3YzJvSUNfcEdtRXdXLWgwTUxyNU05RFZzcHM2XzBwcHdIWnN4SWFIVmxDaHdLRFltYjdValZKSEdxVW1CNkV1b3BVNVpvVFp6a3JGUktMVTBPT2QzY3VyM0hhalJMb2JNR3ZmVQ?oc=5",
+      "pub_date": 1798388640.0,
+      "article_url": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "\u2018Godfather of AI\u2019 Geoffrey Hinton warns of AI risks, urges regulation as technology advances",
+      "source": "kare11.com",
+      "source_url": "https://www.kare11.com",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUEtwTUpJX3JnTlRSOXNQRDZrbF9sUjZhX1J5VkNtdnRmMU0zLXBOSm91aFQxTVpCSlR5cmZkT2djTFpjVEg4TFVyQ0xVRlJ3RWNQS1Y1UFBNVFVONDJBcGhqRGV3VzFRUlhpRDhwcjBhbkhZVlNWWU5DemdrRnlJcHp5U01PdzItdHZ2dkZDQkd2MGRuRnkzX3gtU1NySEpIWWhGMGxCTERVR055VFQyTkJMdE4zSFpUcW1xTWoydHBaVjVpT2ZSUGxLOUtrWEJYSmc?oc=5",
+      "pub_date": 1798401076.0,
+      "article_url": "https://www.kare11.com/article/news/nation-world/godfather-of-ai-geoffrey-hinton-warns-ai-risks/507-273948e9-7545-4115-b07f-48ede2d2ea8b",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVFF3OUdrZG5CV3VIdmMzWjZKVmtkNDB2NjBwb2ZrQl9Cc3M4Y1hMUC1HeVQwdkNKSXQwY0dqT2lWcXcwQmNZNHpPOVRlMFlublRqMkZxVHFYT3RIZWtJZ3UxeXZOLWVTSWFGUUU5SVdzQW9mMy1uNjVDeXRvLXZkME4yNGljd20yYlMwT1pNMzBEaVNST3c?oc=5",
+      "pub_date": 1798365706.0,
+      "article_url": "https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Jensen Huang: Nvidia Is Going to Be a \u201cFrontier AI Model Company.\u201d Its Reported Biggest Customer, SpaceX, Becomes a Rival",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM215ZW1VTGRGY0JFWEZQSGpwUGRXRFdoZWhQWVlfYk9vMFEyTVRtNlJERllIZ1BvRmZRTk9JQXZMbGV1cE9lX1RqVFd5R3dvSVUyOFN0MmNtVklpd1pnWldWYTdKVHo0dWFVNVNqYVJsUHY5Rk9jUGExUXVDdFZZTG12bGhXRDdDQWt1WTVRSjBMeHdtdXNfZmJvd1paVkE?oc=5",
+      "pub_date": 1798386686.0,
+      "article_url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-nvidia-going-frontier-155126937.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/236ea90f1e0d9605a717047fd74b6a57f9329d14cc97e0c4fc79a6ecffa00437/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F8b331f835b28c7205f5dd4d146b03fb4",
+      "description": "Key TakeawaysNvidia CEO Jensen Huang says Nvidia will be \u201ca frontier AI model company,\u201d putting it on the same turf as OpenAI, Anthropic, Alphabet\u2019s Google and SpaceX\u2019s xAI. SpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027, about a third of Nvidia\u2019s expected sales next fiscal year."
+    },
+    {
       "headline": "AI is done waiting for your prompts, heralding a new era",
       "source": "Axios",
       "source_url": "https://www.axios.com",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tM2F3d0dzZjlSQ0ttWmFhbXVIRUZSUWQtZzRQQk1XT1dTSWJEWjdlaERlUW5wV2M4RUxLZ0hUZGlYdlowZGdHWnZxMy1KWTBfTUVfbnMyZ1NDZXBSY2dZRTRlS09zczg1LUpsLQ?oc=5",
-      "pub_date": 1798379738.0,
+      "pub_date": 1798378212.0,
       "article_url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
       "image": null,
       "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-27T16:49:37.629567+00:00"
+  "fetched_at": "2026-12-27T21:16:02.211931+00:00"
 }

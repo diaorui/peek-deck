@@ -15,16 +15,6 @@
       "description": null
     },
     {
-      "headline": "Season's Greetings in Video Form From Your Robot Friends Around the Globe",
-      "source": "IEEE Spectrum",
-      "source_url": "https://spectrum.ieee.org",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JdkNyVGNDWVNNMVZOODZJTENlTER4WjNNWmMzRkczSDlDd2pkR1Eybk9PcnNGbTIxc3IzaWN2S1QxWVZvN3BQaS1DSC1jakl5UjZOS3g2MkduTUlQR2t0bnNXVmZ2U094bnNj?oc=5",
-      "pub_date": 1798380221.0,
-      "article_url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
-      "image": "https://spectrum.ieee.org/media-library/image.gif?id=68995996&width=1200&height=600&coordinates=0%2C177%2C0%2C177",
-      "description": "Your weekly selection of awesome robot holiday videos"
-    },
-    {
       "headline": "I Touched the Future With Robotic Hands at the Humanoids Summit",
       "source": "CNET",
       "source_url": "https://www.cnet.com",
@@ -33,6 +23,16 @@
       "article_url": "https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/hero_hondaRobotics_humanoids_summit.jpg",
       "description": "I controlled robot hands while wearing haptic gloves and was left wondering how these technologies will affect the future of labor."
+    },
+    {
+      "headline": "Company video shows humanoid robots assembling other humanoids on a pilot production line",
+      "source": "Yahoo Tech",
+      "source_url": "https://tech.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb1VVaU5aNHdKc2FQX1RVcU01NUVDa3F4X3VTeTM2MkZnMFVCZFAzb2JoSEJJVU9wNjhWZlI4aDBTbDB6SW5QWW95emNZbTVVcFFHelVHa1I5UmttdTNOcFFzV2I5SmpmY01WeDFBeDR6UDkyMy1ta3ZJa2VwLXJ1Y2VTT1JmRHB5a2M2R2JQODVQU19y?oc=5",
+      "pub_date": 1798359000.0,
+      "article_url": "https://tech.yahoo.com/science/articles/company-video-shows-humanoid-robots-081000523.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/8cee5eadc4f579f5b81aad3b43aaf25772f265175cc6ec43aa9716fe16e30695/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cool_down_737%2Ffd0c8f77832cdafc53d61c635dbc1e6a.jpg",
+      "description": "At one factory, the robots' assignments include \"chip insertion, installation of handles, use of electric screwdrivers, and installation of small batteries.\""
     },
     {
       "headline": "Humanoid robots: How close is the takeover?",
@@ -45,14 +45,24 @@
       "description": null
     },
     {
-      "headline": "Humanoid's factory robots are about to start 16-hour days in Germany",
-      "source": "TechSpot",
-      "source_url": "https://www.techspot.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbGNmQkMtdEpNY3Y1MWNucWQ0eVd0V0VKLXlXaTJwWDJtYWo3MndmYm5kVVpLa193NWtzWmQ0LVBrLU1vdjRhTmcxOHh2alNtRUhaRzlqUDFQNmxSYU1yTzhzQzU2QzJ3MEhJSE1Ia2FwUUpSbUlYd0JPRm44UWtWY3EzNmdFTjFjY3U4d2lGZEJKX043?oc=5",
-      "pub_date": 1798218660.0,
-      "article_url": "https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html",
-      "image": "https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-24-image-7.jpg",
-      "description": "Conventional industrial robots are fast and accurate, but adapting them to new tasks requires expensive programming. AI could reduce that cost, according to Susanne Bieller, general secretary..."
+      "headline": "Season's Greetings in Video Form From Your Robot Friends Around the Globe",
+      "source": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JdkNyVGNDWVNNMVZOODZJTENlTER4WjNNWmMzRkczSDlDd2pkR1Eybk9PcnNGbTIxc3IzaWN2S1QxWVZvN3BQaS1DSC1jakl5UjZOS3g2MkduTUlQR2t0bnNXVmZ2U094bnNj?oc=5",
+      "pub_date": 1798218002.0,
+      "article_url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+      "image": "https://spectrum.ieee.org/media-library/image.gif?id=68995996&width=1200&height=600&coordinates=0%2C177%2C0%2C177",
+      "description": "Your weekly selection of awesome robot holiday videos"
+    },
+    {
+      "headline": "My eerie afternoon meeting China\u2019s AI sex robots",
+      "source": "AFR",
+      "source_url": "https://www.afr.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLVdtY1d3cWpDbDY4bHN4LVVqM2RZYlJDWGJjODc5SllhZU9HLXBGZDV6N0MzWHhYMDJLYUV2aHZlcFlfakNmYTNnVG91elF5dXpQLXFLQlo3MExfTTQtTzNQVU5Yc1JmWmN3elR6QUVTV1Fhd25DTzUyS0d5UkZvSDNJVGMxS3l4U2tqUmN3cm1NVlB1cVI1WUNUUQ?oc=5",
+      "pub_date": 1798394400.0,
+      "article_url": "https://www.afr.com/world/asia/my-eerie-afternoon-meeting-china-s-ai-sex-robots-20261228-p61eav",
+      "image": "https://static.ffx.io/images/$zoom_2.5214%2C$multiply_1%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/c_scale%2Cw_800%2Cq_88%2Cf_jpg/t_afr_no_label_no_age_social_wm/fe1eda300053c2aec7dede7a2ee989bd728b5a965e5c0c429dec2b98687b1376",
+      "description": "For $6500, Chinese engineers can sell you a remarkably convincing approximation of a woman. The social consequences are rather less well understood."
     },
     {
       "headline": "Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces",
@@ -65,32 +75,12 @@
       "description": "\"In that [robot] form, the patients felt no shame in expressing their answers,\" John Healy says."
     },
     {
-      "headline": "Israeli program targets robotics, AI, and mobility pilots in India",
-      "source": "The Jerusalem Post",
-      "source_url": "https://www.jpost.com",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxVVlwOWdHQ1Jvd3MyYXZhU1g5OTRwSEtWNWJqRi1qSU9CSDdCVzVNakV5c0UzUWNLRTByTnZjM0I2VlVEbDhBRmRaYmVLMHdaUDlXTzl6dTVYendua1gwSXVRMVJkUXU3dGMzOA?oc=5",
-      "pub_date": 1798386587.0,
-      "article_url": "https://www.jpost.com/business-and-innovation/article-919493",
-      "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752536",
-      "description": "The six-month, government-funded initiative would help firms in robotics, advanced manufacturing, physical AI, smart mobility, build partnerships, and run pilot projects."
-    },
-    {
-      "headline": "Santa Delivers Big Gains for Agility Robotics (AGLT) Investors",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONFNjb2FKODZWd0NfRHJ2Vjh0ZDBIalJiTlB4RTctRndsWTRuYXRXMkk1aEs5WjRZNHd4cUtSWEFJY0NkbUFCSmZ5NVFFUjZWdllZeVR3cnhfdW9wR1poaXB2MXEzdE1vTENpSGZydnZQaDdGdkw0TXJMdHZiWUJNNmRKSXhuakk2ZmpCWTF1eHJIZkxPa3psdXVZdFNUZw?oc=5",
-      "pub_date": 1798199522.0,
-      "article_url": "https://finance.yahoo.com/markets/stocks/articles/santa-delivers-big-gains-agility-115202489.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/501b3daad979720042efc4073ecdfa88f9bb73c7e29a9afa823b43c2d2b888de/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F2a33a08bbcbb7905f52b9b61aa84e6a5.jpg",
-      "description": "Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Investors Are Buying in this Santa Claus Rally. Agility Robotics soared by 22.83 on Thursday to finish at $17.86 apiece as investors resumed buying positions amid a Santa Claus rally further supported by its addition to Morgan Stanley\u2019s Top 100 Humanoid robots list. According to [\u2026]"
-    },
-    {
-      "headline": "Renesas and robotics startup Atom agree to develop humanoid robot chips",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR3ozQmRMS0x6ay0xLWt6RFA0aFl5THB1a0VydTVxNDFZM1MxLUU5RnZQRkh1VFVwaENlei11OENSQ1cxNWhDNzNocmpHRndrXy1tb09TWXlDYjhOMUJ5UVlkTjdkRXBsYXdBcDFWa1VpNzMza1dtQS1DT192VFVlMlljU0RsOG5aZ19uU1BkMmJaNDVCV2xpb1VLN0dwWWV0WWZZaVJwYUhFN25yQ2hOMA?oc=5",
-      "pub_date": 1798097280.0,
-      "article_url": "https://www.reuters.com/technology/renesas-robotics-startup-atom-agree-develop-humanoid-robot-chips-2026-12-24/",
+      "headline": "Inside a Baltimore County robotics team\u2019s quest for a world championship",
+      "source": "Baltimore Sun",
+      "source_url": "https://www.baltimoresun.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uREF6cWlQd0JwNjN2bVVubjVNdEdzNHE0dnhMSUdpODVZeXFpS0otOU1BWkIzLTBHZlhKdTlpU2xnQURCamE4ZVREYkV4MEJoYkpOR0FWenZkdDNKaGhycERZNy1wbC1ONVg2azRBQXJXcVVSeEdhR0VYbmY5ZzQ?oc=5",
+      "pub_date": 1798370107.0,
+      "article_url": null,
       "image": null,
       "description": null
     },
@@ -103,8 +93,18 @@
       "article_url": "https://interestingengineering.com/military/us-army-mobile-air-defense-robotic-vehicles",
       "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/robotic-ground-vehicle.jpg",
       "description": "The Army's M-SHORAD Increment 4 program could bring air defense weapons to Infantry Squad Vehicles and robotic combat platforms."
+    },
+    {
+      "headline": "Building the Next Generation of Drone Professionals Starts in High School",
+      "source": "Dronelife",
+      "source_url": "https://dronelife.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MMHBmQXVXYVUyTzNCOWhBQU1xak9RMGowUVJpM0twNWZ5UmFPUTYxbTFWaUZkbUdGNzUxVV9tMGM1MlBTa2lmcWZkNm5kYTd0QTRmNG1IeDdhdEwtS1prVmJRdDRnUUhjRFVpOVNOa2tIOEtyTzdwNHNaMk9MUQ?oc=5",
+      "pub_date": 1798321556.0,
+      "article_url": null,
+      "image": null,
+      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-27T16:49:21.696108+00:00"
+  "fetched_at": "2026-12-27T21:15:53.298833+00:00"
 }
