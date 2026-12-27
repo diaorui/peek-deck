@@ -3,24 +3,24 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-26T23:25:22.978828+00:00'
+updated: '2026-12-27T02:44:35.659722+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- news
 - social
-- cryptocurrency
 - videos
+- news
+- cryptocurrency
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 26, 2026 23:25 UTC):** Bitcoin price is $49,219.12. Price change: -1.2% (24h), +6.1% (7d), -17.7% (30d), -41.0% (90d), -43.9% (1y). Market cap is $991.19B (rank #1). All-time high is $126,080.00 (-60.9% from current price). Crypto Fear & Greed Index is 15 (Extreme Fear). Top headline: "Opinion | The battle for bitcoin’s future is about to begin" (The Washington Post).
+**Summary (as of Dec 27, 2026 02:44 UTC):** Bitcoin price is $49,219.12. Price change: +0.4% (24h), +9.3% (7d), -17.0% (30d), -41.1% (90d), -43.9% (1y). Market cap is $989.20B (rank #1). All-time high is $126,080.00 (-61.0% from current price). Crypto Fear & Greed Index is 15 (Extreme Fear). Top headline: "Opinion | The battle for bitcoin’s future is about to begin" (The Washington Post).
 
-**Last Updated:** December 26, 2026 at 23:25 UTC  
+**Last Updated:** December 27, 2026 at 02:44 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -46,27 +46,27 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Chart
 
-**24h:** -1.2%  
-**7d:** +6.1%  
-**30d:** -17.7%  
-**90d:** -41.0%  
+**24h:** +0.4%  
+**7d:** +9.3%  
+**30d:** -17.0%  
+**90d:** -41.1%  
 **1y:** -43.9%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $991.19B
+**Market Cap:** $989.20B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--60.9%
+-61.0%
 
 **All-Time Low:** $67.81
-+72533.8%
++72387.8%
 
 ---
 
@@ -173,25 +173,25 @@ Newser • 1d ago
 
 ---
 
-**[Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027](https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/)**
+**[China plans another drastic Bitcoin move after 5 years](https://finance.yahoo.com/markets/crypto/articles/china-plans-another-drastic-bitcoin-181500637.html)**
 
-Bitcoin's return above $50,000 and a surge in ETF inflows offer fresh signs of stability, although lingering investor caution could test the market's recovery heading into 2027.
+China proposes expanding the definition of crypto mining activities.
 
-The Motley Fool • 1h ago
+Yahoo Finance • 8h ago
 
 ---
 
-**[Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like?](https://finance.yahoo.com/markets/crypto/articles/bitcoin-lost-nearly-half-value-175352124.html)**
+**['Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls](https://www.fool.com/investing/2026/12/25/shark-tank-star-kevin-o-leary-just-issued-a-blunt-warning-to-the-bitcoin-bulls/)**
 
-Every past Bitcoin crash was followed by a rebound, but a bounce rarely repairs the damage. Three 2027 scenarios, from ETF flows to Fed rates, show how steep the climb back could be, and only one gets investors whole.
+The prominent start-up and venture investor, who has long been bullish on Bitcoin, has begun to sour on the world's largest cryptocurrency.
 
-Yahoo Finance • 1d ago
+The Motley Fool • 1d ago
 
 ---
 
 **[Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life](https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life)**
 
-CoinDesk • 10h ago
+CoinDesk • 14h ago
 
 ---
 
@@ -211,7 +211,7 @@ CNBC • 3d ago
 
 **[Beyond Bitcoin: Why Wall Street Is Warming to Hyperliquid's HYPE in the Crypto Winter](https://www.benzinga.com/crypto/26/12/64441776/beyond-bitcoin-why-wall-street-is-warming-to-hyperliquids-hype-in-the-crypto-winter)**
 
-Benzinga • 6h ago
+Benzinga • 10h ago
 
 ---
 
@@ -219,13 +219,13 @@ Benzinga • 6h ago
 
 An old ASRock H510 Pro BTC+ Bitcoin mining motherboard gets a second life as a $1,600 local AI server with six Intel Arc B580 GPUs and 72GB of combined VRAM
 
-Wccftech • 13h ago
+Wccftech • 17h ago
 
 ---
 
 **[Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash](https://beincrypto.com/arthur-hayes-ai-bubble-bitcoin-crash-prediction/)**
 
-BeInCrypto • 4h ago
+BeInCrypto • 7h ago
 
 ---
 
@@ -253,7 +253,7 @@ Contribute to anthropics/crypto-notes development by creating an account on GitH
 
 A folder of static files as a bootable x86-64 HTTPS server of a few KB. Serves https://15kb.org/ - FileSherlock/k15
 
-⬆️ 3 • 💬 2 • 9h ago • [GitHub](https://github.com/FileSherlock/k15/tree/bounty)
+⬆️ 3 • 💬 2 • 12h ago • [GitHub](https://github.com/FileSherlock/k15/tree/bounty)
 
 ---
 
@@ -261,7 +261,7 @@ A folder of static files as a bootable x86-64 HTTPS server of a few KB. Serves h
 
 Contribute to anthropics/crypto-notes development by creating an account on GitHub.
 
-⬆️ 3 • 💬 0 • 2d ago • [GitHub](https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade)
+⬆️ 3 • 💬 0 • 3d ago • [GitHub](https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade)
 
 ---
 
@@ -283,7 +283,7 @@ Contribute to Croasdell/btc-php-quantum-proof development by creating an account
 
 **[South Korea's largest Bitcoin treasury firm quits BTC as new owner steps in](https://news.ycombinator.com/item?id=51016496)**
 
-⬆️ 1 • 💬 0 • 3d ago • [msn.com](https://www.msn.com/en-us/money/economy/south-korea-s-largest-bitcoin-treasury-firm-quits-btc-as-new-owner-steps-in/ar-AA2k8nKq)
+⬆️ 1 • 💬 0 • 4d ago • [msn.com](https://www.msn.com/en-us/money/economy/south-korea-s-largest-bitcoin-treasury-firm-quits-btc-as-new-owner-steps-in/ar-AA2k8nKq)
 
 ---
 
@@ -297,7 +297,7 @@ Contribute to Croasdell/btc-php-quantum-proof development by creating an account
 
 A breakdown product of a common dietary fat may be a hidden trigger behind chronic itching in psoriasis and eczema. Scientists discovered that the molecule activates a receptor on sensory nerves, setting off a chain reaction that produces itch. Disrupting this pathway significantly reduced itching in mice.
 
-⬆️ 5 • 💬 0 • 2h ago • [ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261214215235.htm)
+⬆️ 9 • 💬 0 • 6h ago • [ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261214215235.htm)
 
 ---
 
@@ -311,27 +311,7 @@ In 1997, more than a decade before anyone heard the word "Bitcoin," two men wrot
 
 📺 Simply Bitcoin
 
-👁️ 30K • 👍 1K • 💬 53 • ⏱️ 14:00 • 9h ago
-
----
-
-**[BITCOIN JUST CRASHED.... BUT EVERYONE IS MISSING SOMETHING HUGE!!](https://www.youtube.com/watch?v=wwVVTASbUsE)**
-
-TRADE ON BYDFI, YUBIT, ETC! THE LINKTREE HAS ALL THE LINKS YOU NEED! https://linktr.ee/Myfinancialfriend If you want to ...
-
-📺 My Financial Friend
-
-👁️ 15K • 👍 412 • 💬 40 • ⏱️ 14:56 • 10h ago
-
----
-
-**[BITCOIN LIQUIDATIONS PENDING: TIME IS RUNNING OUT!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=KudN_vW_jJA)**
-
-BITCOIN LIQUIDATIONS PENDING: TIME IS RUNNING OUT!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
-
-📺 Crypto World
-
-👁️ 4K • 👍 156 • 💬 28 • ⏱️ 17:53 • 3h ago
+👁️ 36K • 👍 1K • 💬 61 • ⏱️ 14:00 • 12h ago
 
 ---
 
@@ -341,7 +321,7 @@ BITCOIN LIQUIDATIONS PENDING: TIME IS RUNNING OUT!!! - Bitcoin News Today, Ether
 
 📺 Simply Bitcoin
 
-👁️ 34K • 👍 1K • 💬 156 • ⏱️ 59:58 • 1d ago
+👁️ 35K • 👍 1K • 💬 159 • ⏱️ 59:58 • 1d ago
 
 ---
 
@@ -351,47 +331,7 @@ My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe 
 
 📺 Crypto Nutshell
 
-👁️ 14K • 👍 266 • 💬 22 • ⏱️ 23:19 • 7h ago
-
----
-
-**[Bitcoin Broke Me in 2026](https://www.youtube.com/watch?v=IahEtvXGejY)**
-
-GET A BITBOX HERE! https://bitbox.swiss/cheersjoe Code: CHEERSJOE 2026 nearly made me give up on Bitcoin. From the ...
-
-📺 Joe Nakamoto
-
-👁️ 11K • 👍 361 • 💬 86 • ⏱️ 12:59 • 5h ago
-
----
-
-**[BITCOIN: This Is HUGE... And NOBODY Is Paying Attention!](https://www.youtube.com/watch?v=vDOJXo0T8m4)**
-
-Opening Statement & Video Context 0:00-3:59 The Cyclical Deadline Is Almost Upon Us 3:59-8:15 The First Bottom Confirmation ...
-
-📺 Wolves of Crypto
-
-👁️ 9K • 👍 372 • 💬 46 • ⏱️ 16:12 • 11h ago
-
----
-
-**[If You Watch One Bitcoin Video Before 2027, Watch This.](https://www.youtube.com/watch?v=_xs2M7xac_k)**
-
-Bitcoin just fell from $126000 to under $41000, about two-thirds of its value gone in 14 months. What pushed it over the edge this ...
-
-📺 Simply Bitcoin
-
-👁️ 37K • 👍 942 • 💬 98 • ⏱️ 12:23 • 2d ago
-
----
-
-**[Bloomberg’s Eric Balchunas: The Greatest Crypto Reset Has Begun](https://www.youtube.com/watch?v=EXma4Dr5aLM)**
-
-Crypto Veteran Eric Balchunas reveals 2027 crypto forecast & MORE!. Follow: https://x.com/EricBalchunas Eric's Book: ...
-
-📺 Altcoin Daily
-
-👁️ 59K • 👍 1K • 💬 83 • ⏱️ 43:03 • 1d ago
+👁️ 21K • 👍 321 • 💬 24 • ⏱️ 23:19 • 10h ago
 
 ---
 
@@ -401,7 +341,67 @@ Into The Cryptoverse Premium SALE (Use Code HOLIDAY at checkout) — Quantitativ
 
 📺 Benjamin Cowen
 
-👁️ 161K • 👍 5K • 💬 159 • ⏱️ 13:24 • 1d ago
+👁️ 167K • 👍 5K • 💬 162 • ⏱️ 13:24 • 1d ago
+
+---
+
+**[BITCOIN LIQUIDATIONS PENDING: TIME IS RUNNING OUT!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=KudN_vW_jJA)**
+
+BITCOIN LIQUIDATIONS PENDING: TIME IS RUNNING OUT!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+
+📺 Crypto World
+
+👁️ 8K • 👍 219 • 💬 55 • ⏱️ 17:53 • 7h ago
+
+---
+
+**[Bitcoin&#39;s Price Has a Gatekeeper](https://www.youtube.com/watch?v=_rbYssaOZX0)**
+
+Bitcoin was supposed to be outside the financial system's control. One trading firm sits right in the middle of it. Jane Street made ...
+
+📺 Andrei Jikh
+
+👁️ 69K • 👍 1K • 💬 31 • ⏱️ 1:05 • 1d ago
+
+---
+
+**[Bloomberg’s Eric Balchunas: The Greatest Crypto Reset Has Begun](https://www.youtube.com/watch?v=EXma4Dr5aLM)**
+
+Crypto Veteran Eric Balchunas reveals 2027 crypto forecast & MORE!. Follow: https://x.com/EricBalchunas Eric's Book: ...
+
+📺 Altcoin Daily
+
+👁️ 62K • 👍 1K • 💬 77 • ⏱️ 43:03 • 1d ago
+
+---
+
+**[Bitcoin Broke Me in 2026](https://www.youtube.com/watch?v=IahEtvXGejY)**
+
+GET A BITBOX HERE! https://bitbox.swiss/cheersjoe Code: CHEERSJOE 2026 nearly made me give up on Bitcoin. From the ...
+
+📺 Joe Nakamoto
+
+👁️ 18K • 👍 447 • 💬 98 • ⏱️ 12:59 • 9h ago
+
+---
+
+**[Is Bitcoin’s Rally to $50K a Bull Trap? | Mike McGlone](https://www.youtube.com/watch?v=NbG9YFAcBNE)**
+
+Bitcoin is back near $50000, but is this the beginning of a recovery or another bull trap? When Bloomberg Intelligence senior ...
+
+📺 Cointelegraph
+
+👁️ 27K • 👍 248 • 💬 49 • ⏱️ 24:17 • 1d ago
+
+---
+
+**[BTC LIVE TRADING: IT&#39;S A CHRISTMAS MIRACLE!](https://www.youtube.com/watch?v=cVo6hhAFgRo)**
+
+Monk Man Trades BTC on Christmas! Is it a Miracle or Moments before Disaster? Let's see Live! Trading BTC XAU XAG ETH SOL ...
+
+📺 Sin City Crypto
+
+👁️ 10K • 👍 220 • 💬 5 • ⏱️ 4:09:30 • 1d ago
 
 ---
 
