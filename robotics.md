@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-27T09:52:57.372656+00:00'
+updated: '2026-12-27T16:49:39.445709+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
 - social
-- videos
 - news
+- videos
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 27, 2026 09:52 UTC):** Top headline: "Forget humanoids for routine factory work, says Japanese robotics boss" (Financial Times).
+**Summary (as of Dec 27, 2026 16:49 UTC):** Top headline: "Forget humanoids for routine factory work, says Japanese robotics boss" (Financial Times).
 
-**Last Updated:** December 27, 2026 at 09:52 UTC  
+**Last Updated:** December 27, 2026 at 16:49 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -114,15 +114,7 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 **[Forget humanoids for routine factory work, says Japanese robotics boss](https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1)**
 
-Financial Times • 7h ago
-
----
-
-**[I Touched the Future With Robotic Hands at the Humanoids Summit](https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/)**
-
-I controlled robot hands while wearing haptic gloves and was left wondering how these technologies will affect the future of labor.
-
-CNET • 20h ago
+Financial Times • 14h ago
 
 ---
 
@@ -130,7 +122,21 @@ CNET • 20h ago
 
 Your weekly selection of awesome robot holiday videos
 
-IEEE Spectrum • 1d ago
+IEEE Spectrum • 2h ago
+
+---
+
+**[I Touched the Future With Robotic Hands at the Humanoids Summit](https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/)**
+
+I controlled robot hands while wearing haptic gloves and was left wondering how these technologies will affect the future of labor.
+
+CNET • 1d ago
+
+---
+
+**[Humanoid robots: How close is the takeover?](https://news.sky.com/video/humanoid-robots-how-close-is-the-takeover-13625064)**
+
+Sky News • 10d ago
 
 ---
 
@@ -142,36 +148,6 @@ TechSpot • 1d ago
 
 ---
 
-**[Video: 400 Figure humanoid robots learn to wash dishes together](https://www.notebookcheck.net/Video-400-Figure-humanoid-robots-learn-to-wash-dishes-together.1488532.0.html)**
-
-Figure AI has brought 400 humanoid robots together to teach them household tasks through shared experience. Every five minutes, the machines upload their successes and failures, allowing the company to update their common AI model and improve the entire fleet.
-
-Notebookcheck • 1d ago
-
----
-
-**[China’s humanoid robot makers pivot from entertainment to manufacturing](https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications)**
-
-South China Morning Post • 2d ago
-
----
-
-**[Does Eric Trump-backed startup plan to send humanoid robots to Gaza?](https://www.snopes.com/articles/474672/eric-trump-humanoid-robots-gaza/)**
-
-The company, Foundation Future Industries, has explicitly marketed itself for military purposes.
-
-Snopes.com • 2d ago
-
----
-
-**[Wheels Over Legs: How Humanoid Robots Are Finally Getting to Work](https://spectrum.ieee.org/wheeled-humanoid-robot)**
-
-2027 will see more wheeled humanoids in a bid to improve safety
-
-IEEE Spectrum • 2d ago
-
----
-
 **[Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces](https://fortune.com/2026/12/25/elderly-prefer-robots-healthcare-intel-robotics-chief-if-faces/)**
 
 "In that [robot] form, the patients felt no shame in expressing their answers," John Healy says.
@@ -180,11 +156,33 @@ Fortune • 2d ago
 
 ---
 
+**[Israeli program targets robotics, AI, and mobility pilots in India](https://www.jpost.com/business-and-innovation/article-919493)**
+
+The six-month, government-funded initiative would help firms in robotics, advanced manufacturing, physical AI, smart mobility, build partnerships, and run pilot projects.
+
+The Jerusalem Post • 59m ago
+
+---
+
 **[Santa Delivers Big Gains for Agility Robotics (AGLT) Investors](https://finance.yahoo.com/markets/stocks/articles/santa-delivers-big-gains-agility-115202489.html)**
 
 Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Investors Are Buying in this Santa Claus Rally. Agility Robotics soared by 22.83 on Thursday to finish at $17.86 apiece as investors resumed buying positions amid a Santa Claus rally further supported by its addition to Morgan Stanley’s Top 100 Humanoid robots list. According to […]
 
-Yahoo Finance • 1d ago
+Yahoo Finance • 2d ago
+
+---
+
+**[Renesas and robotics startup Atom agree to develop humanoid robot chips](https://www.reuters.com/technology/renesas-robotics-startup-atom-agree-develop-humanoid-robot-chips-2026-12-24/)**
+
+Reuters • 3d ago
+
+---
+
+**[US Army seeks to equip robotic ground vehicles with mobile air defense weapons](https://interestingengineering.com/military/us-army-mobile-air-defense-robotic-vehicles)**
+
+The Army's M-SHORAD Increment 4 program could bring air defense weapons to Infantry Squad Vehicles and robotic combat platforms.
+
+Interesting Engineering • 2d ago
 
 ---
 
@@ -192,13 +190,23 @@ Yahoo Finance • 1d ago
 
 ## YouTube Videos: "robotics"
 
+**[This is the most advanced robot hand ever invented #Shorts](https://www.youtube.com/watch?v=Pxr9pfTA1EQ)**
+
+This is the most advanced robot hand ever invented. It's the tendon-based NEO hand from 1X. And it sounds wild to say…but this ...
+
+📺 Kallaway
+
+👁️ 766K • 👍 29K • 💬 1K • ⏱️ 1:25 • 4d ago
+
+---
+
 **[iShowSpeed vs World&#39;s Most Athletic Robots..](https://www.youtube.com/watch?v=HvfY1vjP0EQ)**
 
 tts donations here/ https://streamlabs.com/ishowspeed FOLLOW ME http://link.me/ishowspeed MERCH - https://speed.store/ ...
 
 📺 IShowSpeed
 
-👁️ 2.5M • 👍 27K • 💬 2K • ⏱️ 8:11 • 6d ago
+👁️ 2.6M • 👍 27K • 💬 2K • ⏱️ 8:11 • 6d ago
 
 ---
 
@@ -208,7 +216,15 @@ Get a free 15-day trial of Odoo's all-in-one business solution and see how it ca
 
 📺 Linus Tech Tips
 
-👁️ 590K • 👍 10K • 💬 670 • ⏱️ 9:31 • 3d ago
+👁️ 600K • 👍 11K • 💬 677 • ⏱️ 9:31 • 3d ago
+
+---
+
+**[Robots are being taught to create copies of themselves—the future is here.](https://www.youtube.com/watch?v=8zNuqUmgH9M)**
+
+📺 Aaron Parnas
+
+👁️ 117K • 👍 8K • 💬 817 • ⏱️ 0:53 • 5d ago
 
 ---
 
@@ -218,7 +234,7 @@ Chelsea is a humanoid robot cleaning houses at $30 per hour. Tau Robotics launch
 
 📺 The Manav Podcast
 
-👁️ 2K • 👍 77 • 💬 3 • ⏱️ 0:49 • 9h ago
+👁️ 5K • 👍 152 • 💬 8 • ⏱️ 0:49 • 16h ago
 
 ---
 
@@ -228,17 +244,15 @@ Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Ber
 
 📺 Dwarkesh Patel
 
-👁️ 452K • 👍 4K • 💬 514 • ⏱️ 1:10:46 • 4d ago
+👁️ 461K • 👍 4K • 💬 522 • ⏱️ 1:10:46 • 4d ago
 
 ---
 
-**[This is the most advanced robot hand ever invented #Shorts](https://www.youtube.com/watch?v=Pxr9pfTA1EQ)**
+**[R1 Robot Dog Makes an Unexpected Entrance! #robot #robotics #robotdog #R1RobotDog #ruko #shorts](https://www.youtube.com/watch?v=ti4U4sylI08)**
 
-This is the most advanced robot hand ever invented. It's the tendon-based NEO hand from 1X. And it sounds wild to say…but this ...
+📺 Smarttoy Ruko
 
-📺 Kallaway
-
-👁️ 750K • 👍 28K • 💬 1K • ⏱️ 1:25 • 4d ago
+👁️ 897 • 👍 7 • ⏱️ 0:23 • 1h ago
 
 ---
 
@@ -248,17 +262,7 @@ Stop paying for multiple AI tools, get them all in one place for ~$10/mo → htt
 
 📺 The Tesla Space
 
-👁️ 289K • 👍 3K • 💬 303 • ⏱️ 11:24 • 3d ago
-
----
-
-**[My Robot Rejected Me… But Not Her 💔🤖 #diyelectronics #nikolatech #diy](https://www.youtube.com/watch?v=rmycGl8JA-M)**
-
-I built a little robot with a TFT face and IR sensors… and it clearly has favourites Bring one hand near it and you get an angry ...
-
-📺 Nikola Tech
-
-👁️ 161K • 👍 464 • 💬 2 • ⏱️ 0:08 • 6d ago
+👁️ 297K • 👍 3K • 💬 313 • ⏱️ 11:24 • 3d ago
 
 ---
 
@@ -268,25 +272,15 @@ Our Robotics department has been up to all sort of things this year, including d
 
 📺 Wētā Workshop
 
-👁️ 264K • 👍 5K • 💬 430 • ⏱️ 5:06 • 5d ago
+👁️ 266K • 👍 5K • 💬 433 • ⏱️ 5:06 • 5d ago
 
 ---
 
-**[How Germany Built Its Own Humanoid Robot](https://www.youtube.com/watch?v=9CBAes5Xqo0)**
+**[Which Tail Belongs to This Robot Dinosaur? #robot #robotics #dinosaur #dino #toys #ruko #foryou](https://www.youtube.com/watch?v=BlOJyiA0JJk)**
 
-German humanoid robot worked the first time its engineers switched it on. The hardest part was copying how human joints move.
+📺 Smarttoy Ruko
 
-📺 The Manav Podcast
-
-👁️ 2K • 👍 118 • ⏱️ 0:40 • 5h ago
-
----
-
-**[R1 Robot Dog Joins the Toy Lineup 🐾 #robot #robotics #robotdog #R1RobotDog #ruko #shorts](https://www.youtube.com/watch?v=U8171uZ70fw)**
-
-📺 Ruko Toy
-
-👁️ 31K • 👍 206 • 💬 1 • ⏱️ 0:18 • 1d ago
+👁️ 61K • 👍 309 • ⏱️ 0:24 • 17h ago
 
 ---
 

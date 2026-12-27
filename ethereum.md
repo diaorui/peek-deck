@@ -3,14 +3,14 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-27T09:52:57.369583+00:00'
+updated: '2026-12-27T16:49:39.443505+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
+- videos
 - social
 - cryptocurrency
-- videos
 - news
 ---
 
@@ -18,9 +18,9 @@ data_types:
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Dec 27, 2026 09:52 UTC):** Ethereum price is $1,589.44. Price change: +1.3% (24h), +7.2% (7d), -3.2% (30d), -40.5% (90d), -46.0% (1y). Market cap is $195.15B (rank #2). All-time high is $4,946.05 (-67.8% from current price). Top headline: "We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas" (Yahoo Finance).
+**Summary (as of Dec 27, 2026 16:49 UTC):** Ethereum price is $1,609.31. Price change: +1.1% (24h), +7.3% (7d), -3.1% (30d), -40.4% (90d), -46.0% (1y). Market cap is $195.12B (rank #2). All-time high is $4,946.05 (-67.8% from current price). Top headline: "We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas" (Yahoo Finance).
 
-**Last Updated:** December 27, 2026 at 09:52 UTC  
+**Last Updated:** December 27, 2026 at 16:49 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -38,23 +38,23 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Price
 
-### $1,589.44
+### $1,609.31
 
 ---
 
 ## Ethereum Chart
 
-**24h:** +1.3%  
-**7d:** +7.2%  
-**30d:** -3.2%  
-**90d:** -40.5%  
+**24h:** +1.1%  
+**7d:** +7.3%  
+**30d:** -3.1%  
+**90d:** -40.4%  
 **1y:** -46.0%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $195.15B
+**Market Cap:** $195.12B
 Rank #2
 
 **Circulating Supply:** 122,340,956 ETH
@@ -64,7 +64,7 @@ No max supply
 -67.8%
 
 **All-Time Low:** $0.43
-+368301.2%
++368225.0%
 
 ---
 
@@ -158,13 +158,15 @@ Why Ethereum should become post-quantum and post-AI in 2027, and what that means
 
 A hypothetical $1,000 XRP purchase would grow to $1,839 in ChatGPT’s central scenario by Christmas 2027. Ethereum finishes second at $1,590, ahead of Bitcoin at…
 
-Yahoo Finance • 1d ago
+Yahoo Finance • 2d ago
 
 ---
 
-**[SBI to Open Ethereum Transfers for Yen Stablecoin JPYSC](https://thedefiant.io/converge/tradfi-and-fintech/sbi-to-open-ethereum-transfers-for-yen-stablecoin-jpysc)**
+**[Bitcoin Made $482 on $10,000 in a Week. Ethereum Made Just $99](https://www.tradingview.com/news/newsbtc:452a2adf8094b:0-bitcoin-made-482-on-10-000-in-a-week-ethereum-made-just-99/)**
 
-The Defiant • 3h ago
+Key takeawaysThe Ethereum price rose nearly 1% in the week to December 26. That gave someone who put $10,000 into ETH a gain of $99 before costs. The same money in bitcoin would have earned $482. Ether buyers ended the week ahead in dollars and 3.6% poorer in bitcoin terms.On Christmas Day, ether r…
+
+TradingView • 1h ago
 
 ---
 
@@ -172,7 +174,43 @@ The Defiant • 3h ago
 
 With its 5% target reached, the largest Ethereum treasury company has stopped adding to its position. So what's the case for buying Bitmine now?
 
-The Motley Fool • 20h ago
+The Motley Fool • 1d ago
+
+---
+
+**[Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC?](https://www.theglobeandmail.com/investing/markets/stocks/COIN/pressreleases/9446735/bitcoin-is-down-nearly-19-in-a-month-why-are-ethereum-and-dogecoin-holding-up-better-than-btc/)**
+
+Detailed price information for Coinbase Global Cl A (COIN-Q) from The Globe and Mail including charting and trades.
+
+The Globe and Mail • 2h ago
+
+---
+
+**[Bitcoin price eyes $50K, Ethereum approaches $1,600 as Pieverse rallies: Market watch](https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch/)**
+
+Bitcoin price approaches $50,000 as Pieverse rallies nearly 10%, Ethereum nears $1,600, and the global cryptocurrency market cap reaches $1.8 trillion.
+
+Crypto News • 5h ago
+
+---
+
+**[Russia’s largest bank opens bitcoin and ether trading to all clients](https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients)**
+
+CoinDesk • 2d ago
+
+---
+
+**[Tom Lee's BitMine Hits Its 5% Ethereum Target: Who Will Buy ETH In 2027?](https://www.benzinga.com/crypto/cryptocurrency/26/12/64441716/tom-lees-bitmine-hits-its-5-ethereum-target-who-will-buy-eth-in-2027)**
+
+Benzinga • 1d ago
+
+---
+
+**[Ethereum (ETH) Price Prediction: Price steadies at $1,584.95 as ETH leans on $1,577 pivot and spot ETF inflows return](https://blockchain.news/news/20261227-price-prediction-price-eth-steadies-at-158495-as-eth-leans)**
+
+Ethereum is trading at $1,584.95, up 1.62% on the day, while Binance derivatives show neutral funding, rising open interest and a mild buy-side tilt in...
+
+Blockchain News • 9h ago
 
 ---
 
@@ -184,45 +222,11 @@ TradingView • 1d ago
 
 ---
 
-**[Russia’s largest bank opens bitcoin and ether trading to all clients](https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients)**
+**[If You Gifted Your Family $100 In Bitcoin, Dogecoin And Ethereum Last Christmas, Here's How Much They Would Have This Christmas](https://www.tradingview.com/news/benzinga:b8e453d1f094b:0-if-you-gifted-your-family-100-in-bitcoin-dogecoin-and-ethereum-last-christmas-here-s-how-much-they-would-have-this-christmas/)**
 
-CoinDesk • 1d ago
+A cryptocurrency gift to a family member can include major cryptos like Bitcoin CRYPTO:BTCUSD, Dogecoin CRYPTO:DOGEUSD and Ethereum CRYPTO:ETHUSD.Here’s a look at how much cryptocurrency given for Christmas in 2025 would be worth on Dec. 23, ahead of Christmas, rather than projecting its value on C…
 
----
-
-**[Tom Lee's BitMine Hits Its 5% Ethereum Target: Who Will Buy ETH In 2027?](https://www.benzinga.com/crypto/cryptocurrency/26/12/64441716/tom-lees-bitmine-hits-its-5-ethereum-target-who-will-buy-eth-in-2027)**
-
-Benzinga • 18h ago
-
----
-
-**[Ethereum (ETH) Price Prediction: Price steadies at $1,584.95 as ETH leans on $1,577 pivot and spot ETF inflows return](https://blockchain.news/news/20261227-price-prediction-price-eth-steadies-at-158495-as-eth-leans)**
-
-Ethereum is trading at $1,584.95, up 1.62% on the day, while Binance derivatives show neutral funding, rising open interest and a mild buy-side tilt in...
-
-Blockchain News • 2h ago
-
----
-
-**[Ethereum Staking Exit Queue Plunges 17% in Just 7 Days](https://bitcoinist.com/ethereum-staking-exit-queue-shrinks/)**
-
-Bitcoinist.com • 2h ago
-
----
-
-**[Ethereum faces its third-worst year, down about 47% in 2026](https://cryptobriefing.com/ethereum-third-worst-year-down-47-percent/)**
-
-Ethereum is down about 47% in 2026, its third-worst year since 2015, even as transactions and stablecoin volume hit record levels.
-
-Crypto Briefing • 12h ago
-
----
-
-**[EthBench: how well does AI understand Ethereum?](https://blog.ethereum.org/2026/12/23/ethbench)**
-
-Today, we are sharing the first release of EthBench, a research benchmark designed to measure how well AI systems understand Ethereum. The initial suite...
-
-ethereum.org • 3d ago
+TradingView • 2d ago
 
 ---
 
@@ -230,61 +234,73 @@ ethereum.org • 3d ago
 
 ## YouTube Videos: "ethereum"
 
-**[CNBC Goes After Tom Lee LIVE! I&#39;ve Never Seen Anything Like This!](https://www.youtube.com/watch?v=KIoaFr7w_vs)**
+**[Is Ethereum Dead? Why Everyone Is Wrong About ETH](https://www.youtube.com/watch?v=RJmJQ6umFqs)**
 
-Tom Lee faces one of his toughest interviews on CNBC as the BitMine (BMNR) chairman is grilled over his controversial $188 ...
+Join the Inner Circle for exclusive content and updates https://cryptolark.co/THEINNERCIRCLE Ethereum is the most hated ...
 
-📺 Big Time Trades
+📺 Lark Davis
 
-👁️ 7K • 👍 108 • 💬 64 • ⏱️ 14:11 • 2d ago
-
----
-
-**[Bitcoin &amp; Ethereum Price Analysis Today | Market Trend &amp; Next Move | BTC &amp; ETH Price Prediction 2026](https://www.youtube.com/watch?v=S4ysiSkj89I)**
-
-Bitcoin & Ethereum Price Analysis Today | Market Trend & Next Move | BTC & ETH Price Prediction 2026 Premium on Telegram ...
-
-📺 Profit First
-
-👁️ 1K • 👍 64 • ⏱️ 7:55 • 5h ago
+👁️ 16K • 👍 284 • 💬 42 • ⏱️ 8:26 • 19h ago
 
 ---
 
-**[Matt Hougan :&quot;My NEW Prediction For Ethereum &amp; Bitcoin&quot; [2026]](https://www.youtube.com/watch?v=WMyqYdsepn0)**
+**[BTC vs. ETH - Which Wins In 2027?](https://www.youtube.com/watch?v=8LD3Y7e0w-I)**
 
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
+Coin Bureau Telegram https://t.me/+oDVuC3lXllwwMzBh Get The Hottest Crypto Deals ...
 
-📺 Crypto Nutshell
+📺 Coin Bureau
 
-👁️ 15K • 👍 163 • 💬 28 • ⏱️ 22:45 • 2d ago
-
----
-
-**[Something Is VERY Wrong With Tom Lee&#39;s Ethereum Trade](https://www.youtube.com/watch?v=40j8KbwNogc)**
-
-Tom Lee spent months telling everyone Ethereum was massively undervalued at $3000, so seeing BitMine suddenly stop buying ...
-
-📺 No Bs Crypto
-
-👁️ 27K • 👍 392 • 💬 55 • ⏱️ 15:24 • 2d ago
+👁️ 13K • 👍 418 • 💬 44 • ⏱️ 17:22 • 4h ago
 
 ---
 
-**[Bloomberg’s Eric Balchunas: The Greatest Crypto Reset Has Begun](https://www.youtube.com/watch?v=EXma4Dr5aLM)**
+**[Ethereum Faces $1,620 Into the Weekly Close (ETH Price Prediction)](https://www.youtube.com/watch?v=5x8_6DgU4tM)**
 
-Crypto Veteran Eric Balchunas reveals 2027 crypto forecast & MORE!. Follow: https://x.com/EricBalchunas Eric's Book: ...
+Ethereum has closed above the TradeLean line near 1506 five days in a row, but on Friday sellers pushed it back below 1620 ...
 
-📺 Altcoin Daily
+📺 TradeLean
 
-👁️ 65K • 👍 1K • 💬 77 • ⏱️ 43:03 • 1d ago
+👁️ 524 • 👍 11 • ⏱️ 8:51 • 4h ago
 
 ---
 
-**[Live trade Bitcoin eth #trading](https://www.youtube.com/watch?v=gJSea1YdOFU)**
+**[These Ethereum Price Predictions Will Make People Rich](https://www.youtube.com/watch?v=1iTI_DzY4yo)**
 
-📺 Classic Trader 2.0
+Get my free crypto course (4 videos + 64-page PDF) https://coinpicks.app/free-course/alex/youtube Below $250K? Join the ...
 
-👁️ 4K • 👍 149 • 💬 9 • ⏱️ 0:52 • 5h ago
+📺 Alexander Lorenzo
+
+👁️ 10K • 👍 274 • 💬 15 • ⏱️ 15:39 • 1d ago
+
+---
+
+**[BULLISH ETHEREUM MOVE NEXT WEEK?🚨 (ETH Price Prediction)](https://www.youtube.com/watch?v=JfHRAi6Lj88)**
+
+ETHEREUM ETH PRICE PREDICTION 2026 Join my Premium Trading Group: https://whop.com/cilinix-crypto/cilinixpremium/ ...
+
+📺 Cilinix Crypto
+
+👁️ 227 • 👍 16 • ⏱️ 5:15 • 5h ago
+
+---
+
+**[BitMine Just Stopped Buying ETH. What Now?](https://www.youtube.com/watch?v=xln2qkFLnb4)**
+
+Coin Bureau Telegram https://t.me/+oDVuC3lXllwwMzBh Get The Hottest Crypto Deals ...
+
+📺 Coin Bureau
+
+👁️ 38K • 👍 461 • 💬 58 • ⏱️ 13:30 • 22h ago
+
+---
+
+**[BITCOIN LIQUIDATIONS PENDING: TIME IS RUNNING OUT!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=KudN_vW_jJA)**
+
+BITCOIN LIQUIDATIONS PENDING: TIME IS RUNNING OUT!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+
+📺 Crypto World
+
+👁️ 14K • 👍 272 • 💬 46 • ⏱️ 17:53 • 21h ago
 
 ---
 
@@ -294,17 +310,7 @@ Tom Lee Humiliated In Worst Interview in History Will ETH & BMNR holders ever re
 
 📺 Altcoin Daily
 
-👁️ 83K • 👍 2K • 💬 305 • ⏱️ 9:56 • 2d ago
-
----
-
-**[Is Ethereum Dead? Why Everyone Is Wrong About ETH](https://www.youtube.com/watch?v=RJmJQ6umFqs)**
-
-Join the Inner Circle for exclusive content and updates https://cryptolark.co/THEINNERCIRCLE Ethereum is the most hated ...
-
-📺 Lark Davis
-
-👁️ 13K • 👍 250 • 💬 31 • ⏱️ 8:26 • 12h ago
+👁️ 86K • 👍 2K • 💬 310 • ⏱️ 9:56 • 2d ago
 
 ---
 
@@ -314,17 +320,17 @@ In December, Bitcoin has lost about 17% and Ethereum only 6%. So is this finally
 
 📺 More Crypto Online
 
-👁️ 9K • 👍 197 • 💬 20 • ⏱️ 10:30 • 1d ago
+👁️ 9K • 👍 201 • 💬 23 • ⏱️ 10:30 • 1d ago
 
 ---
 
-**[ETH 4-year cycle CHANGED EVERYTHING for BMNR Valuation (HERE&#39;s WHAT I&#39;M DOING)](https://www.youtube.com/watch?v=G6ySIasPy8c)**
+**[Something Is VERY Wrong With Tom Lee&#39;s Ethereum Trade](https://www.youtube.com/watch?v=40j8KbwNogc)**
 
-I trimmed Bitmine to buy Nebius even though I think ETH may have bottomed in the $1200s. I work through what it takes for BMNR ...
+Tom Lee spent months telling everyone Ethereum was massively undervalued at $3000, so seeing BitMine suddenly stop buying ...
 
-📺 Elijah Cheng
+📺 No Bs Crypto
 
-👁️ 11K • 👍 123 • 💬 19 • ⏱️ 22:05 • 2d ago
+👁️ 27K • 👍 402 • 💬 55 • ⏱️ 15:24 • 2d ago
 
 ---
 
