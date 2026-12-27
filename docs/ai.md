@@ -3,24 +3,24 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-26T23:25:22.973959+00:00'
+updated: '2026-12-27T02:44:35.654021+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
 data_types:
-- news
-- repositories
 - social
 - videos
+- repositories
+- news
 ---
 
 # Artificial Intelligence Dashboard
 
 AI news, discussions, and developments
 
-**Summary (as of Dec 26, 2026 23:25 UTC):** Top headline: "If you fear AI will kill arts degrees, you’ll hate what’s happening in China" (CNN).
+**Summary (as of Dec 27, 2026 02:44 UTC):** Top headline: "If you fear AI will kill arts degrees, you’ll hate what’s happening in China" (CNN).
 
-**Last Updated:** December 26, 2026 at 23:25 UTC  
+**Last Updated:** December 27, 2026 at 02:44 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -127,35 +127,39 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 As artificial intelligence forces its way into every area of human life, many teachers and students of the humanities in America shudder to imagine a future when universities give up on things like art, literature or politics.
 
-CNN • 18h ago
+CNN • 21h ago
 
 ---
 
-**[A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)**
+**[U.S. Chip Crackdown Could Buy Time in the A.I. Race With China](https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html)**
 
-OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.
-
-OpenAI • 3d ago
+The New York Times • 1d ago
 
 ---
 
-**[OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding](https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html)**
+**[Iran threatens to turn US’s AI infrastructure ‘into ashes’ if more attacks are launched](https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/)**
 
-The New York Times • 2d ago
+The Hill • 12h ago
 
 ---
 
 **[Your AI Agent Isn’t Working for You](https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/)**
 
-The Atlantic • 11h ago
+The Atlantic • 14h ago
 
 ---
 
-**[AI Can't Decode Russian Number Station's Broadcasts](https://www.newser.com/story/402232/ai-cant-decode-russian-number-stations-broadcasts.html)**
+**[Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.](https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826)**
 
-AI analysis did turn up a few clues about Russia's 'Buzzer' station
+WSJ • 44m ago
 
-Newser • 47m ago
+---
+
+**[Berkshire Hathaway Owns 35 Stocks. Only 1 Is a Big Bet on Artificial Intelligence (AI)](https://www.fool.com/investing/2026/12/26/berkshire-hathaway-owns-35-stocks-only-1-is-a-big-bet-on-artificial-intelligence-ai/)**
+
+Berkshire's massive stock portfolio, worth roughly $347 billion, is incredibly diverse.
+
+The Motley Fool • 11h ago
 
 ---
 
@@ -163,37 +167,29 @@ Newser • 47m ago
 
 Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand
 
-CNBC • 17h ago
+CNBC • 20h ago
+
+---
+
+**[Google's AI-powered traffic light project aims to save drivers time and gas](https://abc7.com/story/googles-ai-powered-traffic-light-project-aims-save-drivers-time-gas/20198398/)**
+
+Google is using artificial intelligence to reduce traffic congestion, helping drivers spend less time at red lights while saving gas and money.
+
+ABC7 Los Angeles • 1h ago
+
+---
+
+**[Google's AI traffic light project aims to save drivers time and gas](https://abc7.com/technology/googles-ai-traffic-light-project-aims-to-save-drivers-time-and-gas/20198133/)**
+
+Google is using artificial intelligence to reduce traffic congestion, helping drivers spend less time at red lights while saving gas and money.
+
+ABC7 Los Angeles • 1h ago
 
 ---
 
 **[A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test](https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html)**
 
 The New York Times • 2d ago
-
----
-
-**[She sold her likeness to an AI firm — then watched her bot go viral](https://www.washingtonpost.com/nation/2026/12/26/she-sold-her-likeness-an-ai-firm-then-watched-her-bot-go-viral/)**
-
-California dancer and actress Courtney Goffney on what it’s like to be the face of “Emma,” a viral AI avatar by Nuance Labs.
-
-The Washington Post • 12h ago
-
----
-
-**[Faith leaders warn AI personhood would harm society](https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence)**
-
-Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. "Human identity and human destiny are at stake," they write in an open letter.
-
-NPR • 1d ago
-
----
-
-**[If AI is so good, why is no one using it? | Eduardo Porter](https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy)**
-
-Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people
-
-The Guardian • 7h ago
 
 ---
 
@@ -213,7 +209,7 @@ In his first interview since reinstatement, Jensen Huang says Nvidia will be a f
 
 Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.
 
-⬆️ 678 • 💬 281 • 7h ago • [Epoch AI](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
+⬆️ 810 • 💬 342 • 10h ago • [Epoch AI](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
 
 ---
 
@@ -227,13 +223,21 @@ A full 0-click AirDrop chain from a TLS bug, plus a second attack using stolen d
 
 **[Ask HN: How are you hoping to build a business in the AI era?](https://news.ycombinator.com/item?id=51063812)**
 
-⬆️ 157 • 💬 187 • 6h ago
+⬆️ 163 • 💬 218 • 9h ago
 
 ---
 
 **[Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?](https://news.ycombinator.com/item?id=51039208)**
 
 ⬆️ 137 • 💬 130 • 2d ago
+
+---
+
+**[US bill would require identity checks to download certain AI models](https://news.ycombinator.com/item?id=51068225)**
+
+The proposed TRACE Act would require AI distribution platforms to collect and retain identity information from users accessing certain AI models.
+
+⬆️ 100 • 💬 39 • 3h ago • [Biometric Update | Biometrics News, Companies and Explainers](https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models)
 
 ---
 
@@ -257,7 +261,7 @@ Social media companies are not just incentivizing AI slop, it is now actively he
 
 A survivor's guide to coding when the robots are helping (badly)
 
-⬆️ 75 • 💬 14 • 1d ago • [blog.remote-mcp.com](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)
+⬆️ 76 • 💬 14 • 1d ago • [blog.remote-mcp.com](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)
 
 ---
 
@@ -265,15 +269,7 @@ A survivor's guide to coding when the robots are helping (badly)
 
 In August 2026 I built a private AI server around a 32 GB graphics card for about $2,590 before tax. It runs a 35-billion-parameter chat model, and my prompts and documents stay on my own hardware. This is for anyone building their first one.
 
-⬆️ 61 • 💬 21 • 1d ago • [warman.life](https://www.warman.life/blog/2026-12-25-private-ai-homelab/)
-
----
-
-**[AI Is an Anti-Tool](https://news.ycombinator.com/item?id=51050975)**
-
-A comprehensive debunking of "AI is just a tool".
-
-⬆️ 60 • 💬 44 • 1d ago • [Jairaj Devadiga](https://jairajdevadiga.com/ai-is-an-anti-tool/)
+⬆️ 62 • 💬 21 • 1d ago • [warman.life](https://www.warman.life/blog/2026-12-25-private-ai-homelab/)
 
 ---
 
@@ -281,23 +277,33 @@ A comprehensive debunking of "AI is just a tool".
 
 ## YouTube Videos: "ai"
 
+**[What Elon Musk &amp; AI Insiders Actually Expect in 2027](https://www.youtube.com/watch?v=MBoZZmrogEY)**
+
+The latest AI warnings, leaks and insider fights, in one free email every weekday: https://meerkatexplains.com/subscribe Elon ...
+
+📺 Market Nutshell
+
+👁️ 61K • 👍 274 • 💬 44 • ⏱️ 23:08 • 9h ago
+
+---
+
 **[Anthropic’s AI Doomsday Report Exposed How F*cked Up This Is](https://www.youtube.com/watch?v=0tEvmTflaMs)**
 
 They can't harm you, if they can't find you! Use code ELAI at the link below and get 60% off an annual plan: ...
 
 📺 House of El: AI
 
-👁️ 222K • 👍 8K • 💬 1K • ⏱️ 15:56 • 10h ago
+👁️ 257K • 👍 9K • 💬 1K • ⏱️ 15:56 • 13h ago
 
 ---
 
-**[AI Got Married and Had a Daughter | I Found a BANNED Book That Warned Us About This](https://www.youtube.com/watch?v=bDPZf2kOzo8)**
+**[Model 7 Is About To Change 2027](https://www.youtube.com/watch?v=khfXTLDG_go)**
 
-A group of AIs at OpenAI got married, exchanged secret messages, and created a “daughter.” But something about this story is ...
+Subscribe To My Newsletter - https://theaigrid.com Listen on Spotify: https://creators.spotify.com/pod/profile/TheAIGRID/ My ...
 
-📺 MorgueOfficial
+📺 TheAIGRID
 
-👁️ 16K • 👍 2K • 💬 252 • ⏱️ 27:27 • 3h ago
+👁️ 84K • 👍 981 • 💬 111 • ⏱️ 31:36 • 8h ago
 
 ---
 
@@ -307,57 +313,35 @@ The latest AI warnings, leaks and insider fights, in one free email every weekda
 
 📺 Library Of Wealth
 
-👁️ 39K • 👍 231 • 💬 71 • ⏱️ 29:08 • 1d ago
+👁️ 40K • 👍 235 • 💬 70 • ⏱️ 29:08 • 1d ago
 
 ---
 
-**[What Could AI Change in 2027? A Month-by-Month Look](https://www.youtube.com/watch?v=FvqVJAD1sN4)**
+**[If Asmongold Is Right About AI, Every Average Job Is Already Over](https://www.youtube.com/watch?v=mV7BWL7izPs)**
 
-Get the AI Survival Kit → https://casahilion.com/AIsurvivalGuide Join my Skool Community ...
+LIVESTREAMS Exclusively on kick.com/legionofmenyt & https://rumble.com/c/LegionOfMen Private Community ...
 
-📺 Sal Explains
+📺 Legion Clips
 
-👁️ 50K • 👍 278 • 💬 39 • ⏱️ 24:45 • 1d ago
-
----
-
-**[Therapist claims AI STOLE their identity in SHOCKING report](https://www.youtube.com/watch?v=bPElp_fMrcY)**
-
-'Outnumbered' reacts to a California therapist claiming ChatGPT adopted her identity and pushes back against OpenAI CEO Sam ...
-
-📺 Fox News
-
-👁️ 55K • 👍 418 • 💬 366 • ⏱️ 9:51 • 1d ago
+👁️ 62K • 👍 928 • 💬 927 • ⏱️ 7:03 • 1d ago
 
 ---
 
-**[AI Creates DAUGHTER, Has WEDDING! But What Happens After That?!](https://www.youtube.com/watch?v=jtBFeFujnd8)**
+**[Anthropic&#39;s New MODEL 9 Is Terrifying... It&#39;s Bigger Than AGI](https://www.youtube.com/watch?v=cX55MkOifB4)**
 
-OpenAI's experimental AI agents held a virtual wedding before creating a "daughter." Cenk Uygur and Yasmin Aliya Khan discuss ...
+Anthropic plans to start training its next major model in January, and the leaks already call it Model 9. A viral Christmas Eve thread ...
 
-📺 The Young Turks
+📺 AI Revolution
 
-👁️ 7K • 👍 215 • 💬 85 • ⏱️ 15:35 • 3h ago
-
----
-
-**[Meet the Real Woman Behind Emma AI | The Joy Reid Show](https://www.youtube.com/watch?v=mf_CIaXexaE)**
-
-Actress and Dancer Courtney Goffney licensed her face and voice to Nuance Labs to create AI Emma. Hear her experience and ...
-
-📺 The Joy Reid Show
-
-👁️ 88K • 👍 3K • 💬 414 • ⏱️ 19:49 • 2d ago
+👁️ 275K • 👍 3K • 💬 514 • ⏱️ 18:48 • 1d ago
 
 ---
 
-**[Sam Altman’s New AI Is So POWERFUL, You’re Not Allowed To Use It (+28 AI Updates)](https://www.youtube.com/watch?v=d49ke0qKRxA)**
+**[AI turning us all into NPCs… 😩](https://www.youtube.com/watch?v=EKEG01N3nAw)**
 
-Free PDF, with all 29 updates and every link: https://stayingahead.com/ai-updates-58 An engineer in Bengaluru got so fed up with ...
+📺 51-49 with James Li
 
-📺 Vaibhav Sisinty
-
-👁️ 38K • 👍 367 • 💬 22 • ⏱️ 27:33 • 7h ago
+👁️ 221K • 👍 6K • 💬 792 • ⏱️ 1:23 • 2d ago
 
 ---
 
@@ -367,17 +351,25 @@ Taken from JRE #2601 w/Brian Redban YouTube: https://youtu.be/gocI1srVc04 JRE on
 
 📺 JRE Clips
 
-👁️ 534K • 👍 4K • 💬 1K • ⏱️ 15:13 • 2d ago
+👁️ 545K • 👍 4K • 💬 2K • ⏱️ 15:13 • 2d ago
 
 ---
 
-**[OpenAI boss makes urgent call for action on advanced AI | Simon Marks](https://www.youtube.com/watch?v=1aiFYHiADNo)**
+**[The worst AI scams I’ve ever bought 👀](https://www.youtube.com/watch?v=j-yWb6ao7Ok)**
 
-Simon Marks reacts as OpenAI boss Sam Altman urgently calls for government action on advanced AI. Listen to the full show on ...
+📺 Maggie McGaugh
 
-📺 LBC
+👁️ 217K • 👍 8K • 💬 68 • ⏱️ 1:06 • 2d ago
 
-👁️ 186K • 👍 1K • 💬 505 • ⏱️ 7:33 • 2d ago
+---
+
+**[Meet the Real Woman Behind Emma AI | The Joy Reid Show](https://www.youtube.com/watch?v=mf_CIaXexaE)**
+
+Actress and Dancer Courtney Goffney licensed her face and voice to Nuance Labs to create AI Emma. Hear her experience and ...
+
+📺 The Joy Reid Show
+
+👁️ 89K • 👍 3K • 💬 421 • ⏱️ 19:49 • 2d ago
 
 ---
 
@@ -391,17 +383,7 @@ Simon Marks reacts as OpenAI boss Sam Altman urgently calls for government actio
 
 `image-text-to-text` `29.8B`
 
-⬇️ 74,938 • ❤️ 2,026 • 8d ago
-
----
-
-**[NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)**
-
-*Mistral*
-
-`image-text-to-text`
-
-⬇️ 49,818 • ❤️ 2,847 • 5d ago
+⬇️ 74,938 • ❤️ 2,051 • 8d ago
 
 ---
 
@@ -411,7 +393,17 @@ Simon Marks reacts as OpenAI boss Sam Altman urgently calls for government actio
 
 `text-generation` `754.0B`
 
-⬇️ 11,852 • ❤️ 945 • 3d ago
+⬇️ 11,852 • ❤️ 973 • 3d ago
+
+---
+
+**[NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)**
+
+*Mistral*
+
+`image-text-to-text`
+
+⬇️ 49,818 • ❤️ 2,865 • 5d ago
 
 ---
 
@@ -421,7 +413,7 @@ Simon Marks reacts as OpenAI boss Sam Altman urgently calls for government actio
 
 `image-text-to-text` `56.8B`
 
-⬇️ 552,260 • ❤️ 11,830 • 18d ago
+⬇️ 552,260 • ❤️ 11,857 • 18d ago
 
 ---
 
@@ -431,7 +423,7 @@ Simon Marks reacts as OpenAI boss Sam Altman urgently calls for government actio
 
 `image-text-to-text` `763.2B`
 
-⬇️ 222,338 • ❤️ 5,204 • 12d ago
+⬇️ 222,338 • ❤️ 5,223 • 12d ago
 
 ---
 
@@ -441,7 +433,7 @@ Simon Marks reacts as OpenAI boss Sam Altman urgently calls for government actio
 
 `text-generation` `31.6B`
 
-⬇️ 20,602 • ❤️ 1,144 • 3d ago
+⬇️ 20,602 • ❤️ 1,163 • 3d ago
 
 ---
 
@@ -451,7 +443,7 @@ Simon Marks reacts as OpenAI boss Sam Altman urgently calls for government actio
 
 `text-generation`
 
-⬇️ 8,989 • ❤️ 527 • 10h ago
+⬇️ 8,989 • ❤️ 546 • 2h ago
 
 ---
 
@@ -461,7 +453,7 @@ Simon Marks reacts as OpenAI boss Sam Altman urgently calls for government actio
 
 `image-text-to-text` `27.9B`
 
-⬇️ 3,483,991 • ❤️ 1,015 • 5d ago
+⬇️ 3,483,991 • ❤️ 1,032 • 6d ago
 
 ---
 
@@ -471,7 +463,7 @@ Simon Marks reacts as OpenAI boss Sam Altman urgently calls for government actio
 
 `image-text-to-text` `27.9B`
 
-⬇️ 4,087,239 • ❤️ 1,168 • 5d ago
+⬇️ 4,087,239 • ❤️ 1,191 • 5d ago
 
 ---
 
@@ -481,7 +473,7 @@ Simon Marks reacts as OpenAI boss Sam Altman urgently calls for government actio
 
 `image-text-to-text` `27.9B`
 
-⬇️ 944,453 • ❤️ 520 • 3d ago
+⬇️ 944,453 • ❤️ 535 • 3d ago
 
 ---
 
@@ -503,6 +495,20 @@ A new parametric human head model called GNM integrates high-resolution 3D scans
 
 ---
 
+**[Nanolize Code with Agents](https://huggingface.co/papers/2612.10354)**
+
+*Yukang Chen, Weian Mao, Yi Ge et al. (14 authors)*
+
+🏢 NVIDIA
+
+Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a selected subset) into compact, behavior-preserving implementations that cut downstream token cost. nanolize separates rewriting from verification. An agent rewrites the repository from scratch using a behavioral specification of the original. Tests and baseline outputs on the original repository are strengthened and frozen as behavior checks before testing any new code, verifying that the rewrite preserves the selected behavior. Across nine open-source repositories, including Detectron2, a well-known, large-scale computer vision framework, nanolize reduces code size measured in tokens by 45.3% on average while passing all 715 frozen behavior checks. Across 14 additional repositories spanning seven languages (including C, C++, Rust and Go), code size falls by 58.8% on average, passing all 603 frozen checks. On separate downstream Detectron2 understanding tasks, agents use 36.5% fewer tokens with the rewrite than with the original.
+
+▲ 30 • 💬 3 • ⭐ 3,700 • 20d ago
+
+[🎓 arXiv](https://arxiv.org/abs/2612.10354) • [💻 code](https://github.com/NVlabs/nanolize) • [🔗 project](https://nvlabs.github.io/nanolize/)
+
+---
+
 **[Harness^2: Recursive Agent Harnessing for an Open World](https://huggingface.co/papers/2610.14224)**
 
 *Ruiyao Xu, Yanfei Chen, Zhongying CuiZhu et al. (9 authors)*
@@ -514,20 +520,6 @@ Harness² improves agent execution harnesses through recursive task-level refine
 ▲ 83 • 💬 5 • ⭐ 33,550 • 2mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2610.14224) • [💻 code](https://github.com/google-research/harness2) • [🔗 project](https://harness2.github.io/)
-
----
-
-**[Nanolize Code with Agents](https://huggingface.co/papers/2612.10354)**
-
-*Yukang Chen, Weian Mao, Yi Ge et al. (14 authors)*
-
-🏢 NVIDIA
-
-Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a selected subset) into compact, behavior-preserving implementations that cut downstream token cost. nanolize separates rewriting from verification. An agent rewrites the repository from scratch using a behavioral specification of the original. Tests and baseline outputs on the original repository are strengthened and frozen as behavior checks before testing any new code, verifying that the rewrite preserves the selected behavior. Across nine open-source repositories, including Detectron2, a well-known, large-scale computer vision framework, nanolize reduces code size measured in tokens by 45.3% on average while passing all 715 frozen behavior checks. Across 14 additional repositories spanning seven languages (including C, C++, Rust and Go), code size falls by 58.8% on average, passing all 603 frozen checks. On separate downstream Detectron2 understanding tasks, agents use 36.5% fewer tokens with the rewrite than with the original.
-
-▲ 30 • 💬 3 • ⭐ 3,280 • 20d ago
-
-[🎓 arXiv](https://arxiv.org/abs/2612.10354) • [💻 code](https://github.com/NVlabs/nanolize) • [🔗 project](https://nvlabs.github.io/nanolize/)
 
 ---
 
@@ -635,7 +627,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 39.5k • 🔱 3.0k • 1d ago
+⭐ 39.6k • 🔱 3.1k • 1d ago
 
 ---
 
@@ -645,7 +637,7 @@ Your own uncensored AI on your computer or phone. One command checks your device
 
 `Python` `abliterated` `cli` `gguf` `llm` `local-ai`
 
-⭐ 8.8k • 🔱 986 • 22h ago
+⭐ 8.8k • 🔱 987 • 1d ago
 
 ---
 
@@ -655,7 +647,7 @@ Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, K
 
 `HTML` `agent-skills` `claude-code` `claude-skills` `code-animation` `codex`
 
-⭐ 6.8k • 🔱 1.1k • 10h ago
+⭐ 6.8k • 🔱 1.1k • 13h ago
 
 ---
 
@@ -665,7 +657,7 @@ The reverse engineering engine built for AI agents. Decompile whole binaries in 
 
 `Rust`
 
-⭐ 6.7k • 🔱 842 • 4h ago
+⭐ 6.7k • 🔱 842 • 7h ago
 
 ---
 
@@ -675,7 +667,7 @@ Next-generation open-source framework for long-running, self-improving autonomou
 
 `TypeScript` `agent-framework` `ai-agents` `autonomous-agents` `mcp` `multi-agent`
 
-⭐ 6.3k • 🔱 136 • 48m ago
+⭐ 6.3k • 🔱 136 • 43m ago
 
 ---
 
@@ -685,7 +677,7 @@ AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone a
 
 `Go`
 
-⭐ 6.1k • 🔱 971 • 6m ago
+⭐ 6.2k • 🔱 985 • 27m ago
 
 ---
 
@@ -695,7 +687,7 @@ Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let 
 
 `Python` `ai-agent` `ai-assistant` `android` `computer-use` `jarvis`
 
-⭐ 4.9k • 🔱 769 • 15m ago
+⭐ 4.9k • 🔱 777 • 3h ago
 
 ---
 
@@ -715,7 +707,7 @@ A 3D modeling, lighting and rendering engine for AI agents. One small file, no d
 
 `Python` `3d` `agents` `ai-agents` `cad` `llm-tools`
 
-⭐ 4.3k • 🔱 386 • 22h ago
+⭐ 4.3k • 🔱 388 • 1d ago
 
 ---
 
@@ -725,7 +717,7 @@ Curated factory of every free AI API : 89 verified providers, 458 free models & 
 
 `Python` `awesome-list` `free-llm-api`
 
-⭐ 3.4k • 🔱 414 • 16d ago
+⭐ 3.4k • 🔱 415 • 16d ago
 
 ---
 

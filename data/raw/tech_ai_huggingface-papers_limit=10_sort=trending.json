@@ -20,6 +20,25 @@
       "project_page": null
     },
     {
+      "id": "2612.10354",
+      "title": "Nanolize Code with Agents",
+      "authors": "Yukang Chen, Weian Mao, Yi Ge et al. (14 authors)",
+      "organization_name": "nvidia",
+      "organization_fullname": "NVIDIA",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/65df9200dc3292a8983e5017/Vs5FPVCH-VZBipV3qKTuy.png",
+      "summary": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a selected subset) into compact, behavior-preserving implementations that cut downstream token cost. nanolize separates rewriting from verification. An agent rewrites the repository from scratch using a behavioral specification of the original. Tests and baseline outputs on the original repository are strengthened and frozen as behavior checks before testing any new code, verifying that the rewrite preserves the selected behavior. Across nine open-source repositories, including Detectron2, a well-known, large-scale computer vision framework, nanolize reduces code size measured in tokens by 45.3% on average while passing all 715 frozen behavior checks. Across 14 additional repositories spanning seven languages (including C, C++, Rust and Go), code size falls by 58.8% on average, passing all 603 frozen checks. On separate downstream Detectron2 understanding tasks, agents use 36.5% fewer tokens with the rewrite than with the original.",
+      "ai_summary": "",
+      "hf_url": "https://huggingface.co/papers/2612.10354",
+      "arxiv_url": "https://arxiv.org/abs/2612.10354",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10354.png",
+      "upvotes": 30,
+      "num_comments": 3,
+      "published_at": "2026-12-06T19:00:00.000Z",
+      "github_repo": "https://github.com/NVlabs/nanolize",
+      "github_stars": 3700,
+      "project_page": "https://nvlabs.github.io/nanolize/"
+    },
+    {
       "id": "2610.14224",
       "title": "Harness^2: Recursive Agent Harnessing for an Open World",
       "authors": "Ruiyao Xu, Yanfei Chen, Zhongying CuiZhu et al. (9 authors)",
@@ -37,25 +56,6 @@
       "github_repo": "https://github.com/google-research/harness2",
       "github_stars": 33550,
       "project_page": "https://harness2.github.io/"
-    },
-    {
-      "id": "2612.10354",
-      "title": "Nanolize Code with Agents",
-      "authors": "Yukang Chen, Weian Mao, Yi Ge et al. (14 authors)",
-      "organization_name": "nvidia",
-      "organization_fullname": "NVIDIA",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/65df9200dc3292a8983e5017/Vs5FPVCH-VZBipV3qKTuy.png",
-      "summary": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a selected subset) into compact, behavior-preserving implementations that cut downstream token cost. nanolize separates rewriting from verification. An agent rewrites the repository from scratch using a behavioral specification of the original. Tests and baseline outputs on the original repository are strengthened and frozen as behavior checks before testing any new code, verifying that the rewrite preserves the selected behavior. Across nine open-source repositories, including Detectron2, a well-known, large-scale computer vision framework, nanolize reduces code size measured in tokens by 45.3% on average while passing all 715 frozen behavior checks. Across 14 additional repositories spanning seven languages (including C, C++, Rust and Go), code size falls by 58.8% on average, passing all 603 frozen checks. On separate downstream Detectron2 understanding tasks, agents use 36.5% fewer tokens with the rewrite than with the original.",
-      "ai_summary": "",
-      "hf_url": "https://huggingface.co/papers/2612.10354",
-      "arxiv_url": "https://arxiv.org/abs/2612.10354",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10354.png",
-      "upvotes": 30,
-      "num_comments": 3,
-      "published_at": "2026-12-06T19:00:00.000Z",
-      "github_repo": "https://github.com/NVlabs/nanolize",
-      "github_stars": 3280,
-      "project_page": "https://nvlabs.github.io/nanolize/"
     },
     {
       "id": "2612.35593",
@@ -193,5 +193,5 @@
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-26T23:24:58.437569+00:00"
+  "fetched_at": "2026-12-27T02:44:10.194169+00:00"
 }

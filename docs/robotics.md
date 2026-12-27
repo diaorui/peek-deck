@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-26T23:25:22.984010+00:00'
+updated: '2026-12-27T02:44:35.665865+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- news
 - social
 - videos
+- news
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 26, 2026 23:25 UTC):** Top headline: "Wheels Over Legs: How Humanoid Robots Are Finally Getting to Work" (IEEE Spectrum).
+**Summary (as of Dec 27, 2026 02:44 UTC):** Top headline: "I Touched the Future With Robotic Hands at the Humanoids Summit" (CNET).
 
-**Last Updated:** December 26, 2026 at 23:25 UTC  
+**Last Updated:** December 27, 2026 at 02:44 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -112,6 +112,14 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
+**[I Touched the Future With Robotic Hands at the Humanoids Summit](https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/)**
+
+I controlled robot hands while wearing haptic gloves and was left wondering how these technologies will affect the future of labor.
+
+CNET • 13h ago
+
+---
+
 **[Wheels Over Legs: How Humanoid Robots Are Finally Getting to Work](https://spectrum.ieee.org/wheeled-humanoid-robot)**
 
 2027 will see more wheeled humanoids in a bid to improve safety
@@ -120,17 +128,9 @@ IEEE Spectrum • 2d ago
 
 ---
 
-**[I Touched the Future With Robotic Hands at the Humanoids Summit](https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/)**
+**[Forget humanoids for routine factory work, says Japanese robotics boss](https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1)**
 
-I controlled robot hands while wearing haptic gloves and was left wondering how these technologies will affect the future of labor.
-
-CNET • 9h ago
-
----
-
-**[China’s robot takeover](https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1)**
-
-Financial Times • 2d ago
+Financial Times • 44m ago
 
 ---
 
@@ -142,19 +142,11 @@ Fortune • 1d ago
 
 ---
 
-**[Top Robotics Stocks to Add to Your Portfolio for 2027](https://finance.yahoo.com/markets/stocks/articles/top-robotics-stocks-add-portfolio-131400074.html)**
+**[Santa Delivers Big Gains for Agility Robotics (AGLT) Investors](https://finance.yahoo.com/markets/stocks/articles/santa-delivers-big-gains-agility-115202489.html)**
 
-Robotics is poised for steady growth in 2027. Consider AVAV, CDNS, TER and ADSK for potential market dominance across sectors.
+Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Investors Are Buying in this Santa Claus Rally. Agility Robotics soared by 22.83 on Thursday to finish at $17.86 apiece as investors resumed buying positions amid a Santa Claus rally further supported by its addition to Morgan Stanley’s Top 100 Humanoid robots list. According to […]
 
-Yahoo Finance • 2d ago
-
----
-
-**[New 'living' robotic muscle could lead to more lifelike androids in the future](https://www.livescience.com/technology/robotics/new-living-robotic-muscle-could-lead-to-more-lifelike-androids-in-the-future)**
-
-Researchers have developed a weird-looking robotic muscle that could lead to more lifelike robots in the future.
-
-Live Science • 2d ago
+Yahoo Finance • 1d ago
 
 ---
 
@@ -182,7 +174,15 @@ DefenseScoop • 3d ago
 
 A Louisiana high school’s new drone program helps students develop career-ready STEM skills, placing fourth out of 43 teams in its first competition.
 
-Dronelife • 1h ago
+Dronelife • 4h ago
+
+---
+
+**[These Two Startups’ Robots May Seem Boring But They’re Earning Strong Revenue](https://www.theinformation.com/newsletters/the-electric/two-startups-robots-may-seem-boring-earning-strong-revenue)**
+
+For 11 years, Karl Iagnemma worked at a string of startups attempting to deliver driverless cars that could go anywhere. None of the efforts succeeded. Then, in 2024, he settled on a product that he says has been much more of a commercial sure thing—driverless forklifts.
+
+The Information • 3d ago
 
 ---
 
@@ -196,17 +196,7 @@ Humanoid robots have made significant strides in 2026. From helping with househo
 
 📺 Associated Press
 
-👁️ 14K • 👍 54 • 💬 11 • ⏱️ 1:34 • 1d ago
-
----
-
-**[iShowSpeed vs World&#39;s Most Athletic Robots..](https://www.youtube.com/watch?v=HvfY1vjP0EQ)**
-
-tts donations here/ https://streamlabs.com/ishowspeed FOLLOW ME http://link.me/ishowspeed MERCH - https://speed.store/ ...
-
-📺 IShowSpeed
-
-👁️ 2.5M • 👍 27K • 💬 2K • ⏱️ 8:11 • 6d ago
+👁️ 14K • 👍 56 • 💬 11 • ⏱️ 1:34 • 1d ago
 
 ---
 
@@ -216,7 +206,7 @@ Stop paying for multiple AI tools, get them all in one place for ~$10/mo → htt
 
 📺 The Tesla Space
 
-👁️ 276K • 👍 3K • 💬 299 • ⏱️ 11:24 • 3d ago
+👁️ 281K • 👍 3K • 💬 300 • ⏱️ 11:24 • 3d ago
 
 ---
 
@@ -226,15 +216,17 @@ Get a free 15-day trial of Odoo's all-in-one business solution and see how it ca
 
 📺 Linus Tech Tips
 
-👁️ 574K • 👍 10K • 💬 668 • ⏱️ 9:31 • 3d ago
+👁️ 580K • 👍 10K • 💬 668 • ⏱️ 9:31 • 3d ago
 
 ---
 
-**[Robots are being taught to create copies of themselves—the future is here.](https://www.youtube.com/watch?v=8zNuqUmgH9M)**
+**[THIS ROBOT TRIED TO TAKE OUT THEIR WHOLE FAMILY!!](https://www.youtube.com/watch?v=0dC8rJkP_2g)**
 
-📺 Aaron Parnas
+Watch this Christmas robot malfunction during a family holiday gathering. See the unexpected moment this toy stops working.
 
-👁️ 117K • 👍 8K • 💬 819 • ⏱️ 0:53 • 4d ago
+📺 soseriuzradio
+
+👁️ 807K • 👍 5K • 💬 939 • ⏱️ 0:13 • 1d ago
 
 ---
 
@@ -244,17 +236,15 @@ Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Ber
 
 📺 Dwarkesh Patel
 
-👁️ 438K • 👍 4K • 💬 511 • ⏱️ 1:10:46 • 4d ago
+👁️ 443K • 👍 4K • 💬 511 • ⏱️ 1:10:46 • 4d ago
 
 ---
 
-**[This is the most advanced robot hand ever invented #Shorts](https://www.youtube.com/watch?v=Pxr9pfTA1EQ)**
+**[Which Tail Belongs to This Robot Dinosaur? #robot #robotics #dinosaur #dino #toys #ruko #foryou](https://www.youtube.com/watch?v=BlOJyiA0JJk)**
 
-This is the most advanced robot hand ever invented. It's the tendon-based NEO hand from 1X. And it sounds wild to say…but this ...
+📺 Smarttoy Ruko
 
-📺 Kallaway
-
-👁️ 722K • 👍 27K • 💬 1K • ⏱️ 1:25 • 3d ago
+👁️ 18K • 👍 185 • ⏱️ 0:24 • 3h ago
 
 ---
 
@@ -268,23 +258,31 @@ Next-Gen Tesla Optimus 3.0 Hand Destroy All Humanoid Robots! Tesla Optimus Gen 3
 
 ---
 
-**[How This Robotic Arm Reaches Impossible Places!😱](https://www.youtube.com/watch?v=99buCtJp7Ek)**
+**[This is the most advanced robot hand ever invented #Shorts](https://www.youtube.com/watch?v=Pxr9pfTA1EQ)**
 
-This robotic arm can bend around obstacles and reach places ordinary machines cannot. Originally developed by OC Robotics for ...
+This is the most advanced robot hand ever invented. It's the tendon-based NEO hand from 1X. And it sounds wild to say…but this ...
 
-📺 DimenZ
+📺 Kallaway
 
-👁️ 8K • 👍 313 • 💬 37 • ⏱️ 0:20 • 5h ago
+👁️ 732K • 👍 28K • 💬 1K • ⏱️ 1:25 • 3d ago
 
 ---
 
-**[Step Right Up... For Our Most Realistic Robot Yet! | Wētā Workshop](https://www.youtube.com/watch?v=8u4KjvSGkoY)**
+**[My Robot Rejected Me… But Not Her 💔🤖 #diyelectronics #nikolatech #diy](https://www.youtube.com/watch?v=rmycGl8JA-M)**
 
-Our Robotics department has been up to all sort of things this year, including developing our very own WētāBot: a robot we can ...
+I built a little robot with a TFT face and IR sensors… and it clearly has favourites Bring one hand near it and you get an angry ...
 
-📺 Wētā Workshop
+📺 Nikola Tech
 
-👁️ 259K • 👍 5K • 💬 421 • ⏱️ 5:06 • 5d ago
+👁️ 156K • 👍 443 • 💬 2 • ⏱️ 0:08 • 5d ago
+
+---
+
+**[R1 Robot Dog Joins the Toy Lineup 🐾 #robot #robotics #robotdog #R1RobotDog #ruko #shorts](https://www.youtube.com/watch?v=U8171uZ70fw)**
+
+📺 Ruko Toy
+
+👁️ 27K • 👍 182 • 💬 1 • ⏱️ 0:18 • 17h ago
 
 ---
 

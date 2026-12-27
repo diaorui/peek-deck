@@ -23,8 +23,8 @@
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "hn_url": "https://news.ycombinator.com/item?id=51062875",
       "author": "ksec",
-      "points": 678,
-      "num_comments": 281,
+      "points": 810,
+      "num_comments": 342,
       "created_at": "2026-12-26T16:19:19Z",
       "object_id": "51062875",
       "image": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
@@ -51,8 +51,8 @@
       "url": "https://news.ycombinator.com/item?id=51063812",
       "hn_url": "https://news.ycombinator.com/item?id=51063812",
       "author": "shakermaker83",
-      "points": 157,
-      "num_comments": 187,
+      "points": 163,
+      "num_comments": 218,
       "created_at": "2026-12-26T17:23:59Z",
       "object_id": "51063812",
       "image": null,
@@ -73,6 +73,20 @@
       "description": null,
       "favicon": null,
       "site_name": null
+    },
+    {
+      "title": "US bill would require identity checks to download certain AI models",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "hn_url": "https://news.ycombinator.com/item?id=51068225",
+      "author": "rasengan0",
+      "points": 100,
+      "num_comments": 39,
+      "created_at": "2026-12-26T23:38:35Z",
+      "object_id": "51068225",
+      "image": "https://d1sr9z1pdl3mb7.cloudfront.net/wp-content/uploads/2026/12/17151933/github-sign-in-idv.jpg",
+      "description": "The proposed TRACE Act would require AI distribution platforms to collect and retain identity information from users accessing certain AI models.",
+      "favicon": "https://www.biometricupdate.com/favicon/apple-icon-57x57.png",
+      "site_name": "Biometric Update | Biometrics News, Companies and Explainers"
     },
     {
       "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
@@ -107,7 +121,7 @@
       "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
       "hn_url": "https://news.ycombinator.com/item?id=51050198",
       "author": "st_goliath",
-      "points": 75,
+      "points": 76,
       "num_comments": 14,
       "created_at": "2026-12-25T14:59:14Z",
       "object_id": "51050198",
@@ -121,7 +135,7 @@
       "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
       "hn_url": "https://news.ycombinator.com/item?id=51053076",
       "author": "shaunatfe",
-      "points": 61,
+      "points": 62,
       "num_comments": 21,
       "created_at": "2026-12-25T19:46:29Z",
       "object_id": "51053076",
@@ -129,23 +143,9 @@
       "description": "In August 2026 I built a private AI server around a 32 GB graphics card for about $2,590 before tax. It runs a 35-billion-parameter chat model, and my prompts and documents stay on my own hardware. This is for anyone building their first one.",
       "favicon": "https://www.warman.life/favicon.ico?favicon.0x3dzn~oxb6tn.ico",
       "site_name": "warman.life"
-    },
-    {
-      "title": "AI Is an Anti-Tool",
-      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
-      "hn_url": "https://news.ycombinator.com/item?id=51050975",
-      "author": "HotGarbage",
-      "points": 60,
-      "num_comments": 44,
-      "created_at": "2026-12-25T16:21:01Z",
-      "object_id": "51050975",
-      "image": "https://images.unsplash.com/reserve/oIpwxeeSPy1cnwYpqJ1w_Dufer%20Collateral%20test.jpg?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fHRvb2x8ZW58MHx8fHwxNzk4MjAwNjgwfDA&ixlib=rb-4.1.0&q=80&w=2000",
-      "description": "A comprehensive debunking of \"AI is just a tool\".",
-      "favicon": "https://jairajdevadiga.com/content/images/size/w256h256/format/jpeg/2026/12/Photo-3.jpg",
-      "site_name": "Jairaj Devadiga"
     }
   ],
-  "total_hits": 469,
+  "total_hits": 458,
   "has_metadata": true,
-  "fetched_at": "2026-12-26T23:25:01.802742+00:00"
+  "fetched_at": "2026-12-27T02:44:11.656161+00:00"
 }
