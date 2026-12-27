@@ -3,7 +3,7 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-27T02:44:35.665865+00:00'
+updated: '2026-12-27T09:52:57.372656+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
@@ -17,9 +17,9 @@ data_types:
 
 Robotics research and industry news
 
-**Summary (as of Dec 27, 2026 02:44 UTC):** Top headline: "I Touched the Future With Robotic Hands at the Humanoids Summit" (CNET).
+**Summary (as of Dec 27, 2026 09:52 UTC):** Top headline: "Forget humanoids for routine factory work, says Japanese robotics boss" (Financial Times).
 
-**Last Updated:** December 27, 2026 at 02:44 UTC  
+**Last Updated:** December 27, 2026 at 09:52 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -112,11 +112,55 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
+**[Forget humanoids for routine factory work, says Japanese robotics boss](https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1)**
+
+Financial Times • 7h ago
+
+---
+
 **[I Touched the Future With Robotic Hands at the Humanoids Summit](https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/)**
 
 I controlled robot hands while wearing haptic gloves and was left wondering how these technologies will affect the future of labor.
 
-CNET • 13h ago
+CNET • 20h ago
+
+---
+
+**[Season's Greetings in Video Form From Your Robot Friends Around the Globe](https://spectrum.ieee.org/video-friday-christmas-robot-2026)**
+
+Your weekly selection of awesome robot holiday videos
+
+IEEE Spectrum • 1d ago
+
+---
+
+**[Humanoid's factory robots are about to start 16-hour days in Germany](https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html)**
+
+Conventional industrial robots are fast and accurate, but adapting them to new tasks requires expensive programming. AI could reduce that cost, according to Susanne Bieller, general secretary...
+
+TechSpot • 1d ago
+
+---
+
+**[Video: 400 Figure humanoid robots learn to wash dishes together](https://www.notebookcheck.net/Video-400-Figure-humanoid-robots-learn-to-wash-dishes-together.1488532.0.html)**
+
+Figure AI has brought 400 humanoid robots together to teach them household tasks through shared experience. Every five minutes, the machines upload their successes and failures, allowing the company to update their common AI model and improve the entire fleet.
+
+Notebookcheck • 1d ago
+
+---
+
+**[China’s humanoid robot makers pivot from entertainment to manufacturing](https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications)**
+
+South China Morning Post • 2d ago
+
+---
+
+**[Does Eric Trump-backed startup plan to send humanoid robots to Gaza?](https://www.snopes.com/articles/474672/eric-trump-humanoid-robots-gaza/)**
+
+The company, Foundation Future Industries, has explicitly marketed itself for military purposes.
+
+Snopes.com • 2d ago
 
 ---
 
@@ -128,17 +172,11 @@ IEEE Spectrum • 2d ago
 
 ---
 
-**[Forget humanoids for routine factory work, says Japanese robotics boss](https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1)**
-
-Financial Times • 44m ago
-
----
-
 **[Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces](https://fortune.com/2026/12/25/elderly-prefer-robots-healthcare-intel-robotics-chief-if-faces/)**
 
 "In that [robot] form, the patients felt no shame in expressing their answers," John Healy says.
 
-Fortune • 1d ago
+Fortune • 2d ago
 
 ---
 
@@ -150,63 +188,17 @@ Yahoo Finance • 1d ago
 
 ---
 
-**[Santa's new helpers: Robots, AI and autonomous trucks](https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks)**
-
-Axios • 2d ago
-
----
-
-**[Foundry Robotics plans to double workforce after $40 million financing from Palmer Luckey's bank](https://www.bizjournals.com/sanfrancisco/news/2026/12/23/foundry-robotics-erebor-funding-emeryville.html)**
-
-The Business Journals • 3d ago
-
----
-
-**[New Air Force org aims to unify service-wide drone, robotics work](https://defensescoop.com/2026/12/23/new-air-force-org-aims-to-unify-service-wide-drone-robotics-work/)**
-
-The service cut the ribbon on the Autonomous Warfare Integration Cell in December 2026, an Air Force spokesperson said.
-
-DefenseScoop • 3d ago
-
----
-
-**[Building the Next Generation of Drone Professionals Starts in High School](https://dronelife.com/2026/12/26/drone-workforce-development-high-school/)**
-
-A Louisiana high school’s new drone program helps students develop career-ready STEM skills, placing fourth out of 43 teams in its first competition.
-
-Dronelife • 4h ago
-
----
-
-**[These Two Startups’ Robots May Seem Boring But They’re Earning Strong Revenue](https://www.theinformation.com/newsletters/the-electric/two-startups-robots-may-seem-boring-earning-strong-revenue)**
-
-For 11 years, Karl Iagnemma worked at a string of startups attempting to deliver driverless cars that could go anywhere. None of the efforts succeeded. Then, in 2024, he settled on a product that he says has been much more of a commercial sure thing—driverless forklifts.
-
-The Information • 3d ago
-
----
-
 ---
 
 ## YouTube Videos: "robotics"
 
-**[How robots evolved in 2026: From sport to helping in the home](https://www.youtube.com/watch?v=pHTfpGNdTQ0)**
+**[iShowSpeed vs World&#39;s Most Athletic Robots..](https://www.youtube.com/watch?v=HvfY1vjP0EQ)**
 
-Humanoid robots have made significant strides in 2026. From helping with household chores to sprinting 100 meters at their own ...
+tts donations here/ https://streamlabs.com/ishowspeed FOLLOW ME http://link.me/ishowspeed MERCH - https://speed.store/ ...
 
-📺 Associated Press
+📺 IShowSpeed
 
-👁️ 14K • 👍 56 • 💬 11 • ⏱️ 1:34 • 1d ago
-
----
-
-**[How The Tesla Bot Will Take Over in 2027](https://www.youtube.com/watch?v=-WLDlulHV-4)**
-
-Stop paying for multiple AI tools, get them all in one place for ~$10/mo → https://chatllm.abacus.ai/tts Last video: ...
-
-📺 The Tesla Space
-
-👁️ 281K • 👍 3K • 💬 300 • ⏱️ 11:24 • 3d ago
+👁️ 2.5M • 👍 27K • 💬 2K • ⏱️ 8:11 • 6d ago
 
 ---
 
@@ -216,17 +208,17 @@ Get a free 15-day trial of Odoo's all-in-one business solution and see how it ca
 
 📺 Linus Tech Tips
 
-👁️ 580K • 👍 10K • 💬 668 • ⏱️ 9:31 • 3d ago
+👁️ 590K • 👍 10K • 💬 670 • ⏱️ 9:31 • 3d ago
 
 ---
 
-**[THIS ROBOT TRIED TO TAKE OUT THEIR WHOLE FAMILY!!](https://www.youtube.com/watch?v=0dC8rJkP_2g)**
+**[This Robot Cleans Your House for $30 an Hour](https://www.youtube.com/watch?v=i82J-0DnYvw)**
 
-Watch this Christmas robot malfunction during a family holiday gathering. See the unexpected moment this toy stops working.
+Chelsea is a humanoid robot cleaning houses at $30 per hour. Tau Robotics launched its San Francisco service in late July 2026, ...
 
-📺 soseriuzradio
+📺 The Manav Podcast
 
-👁️ 807K • 👍 5K • 💬 939 • ⏱️ 0:13 • 1d ago
+👁️ 2K • 👍 77 • 💬 3 • ⏱️ 0:49 • 9h ago
 
 ---
 
@@ -236,25 +228,7 @@ Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Ber
 
 📺 Dwarkesh Patel
 
-👁️ 443K • 👍 4K • 💬 511 • ⏱️ 1:10:46 • 4d ago
-
----
-
-**[Which Tail Belongs to This Robot Dinosaur? #robot #robotics #dinosaur #dino #toys #ruko #foryou](https://www.youtube.com/watch?v=BlOJyiA0JJk)**
-
-📺 Smarttoy Ruko
-
-👁️ 18K • 👍 185 • ⏱️ 0:24 • 3h ago
-
----
-
-**[Next-Gen Tesla Optimus 3.0 Hand Destroy All Humanoid Robots!](https://www.youtube.com/watch?v=tAIZbKiSQkM)**
-
-Next-Gen Tesla Optimus 3.0 Hand Destroy All Humanoid Robots! Tesla Optimus Gen 3 could redefine the future of humanoid ...
-
-📺 TESLA CAR WORLD
-
-👁️ 51K • 👍 467 • 💬 46 • ⏱️ 12:36 • 3d ago
+👁️ 452K • 👍 4K • 💬 514 • ⏱️ 1:10:46 • 4d ago
 
 ---
 
@@ -264,7 +238,17 @@ This is the most advanced robot hand ever invented. It's the tendon-based NEO ha
 
 📺 Kallaway
 
-👁️ 732K • 👍 28K • 💬 1K • ⏱️ 1:25 • 3d ago
+👁️ 750K • 👍 28K • 💬 1K • ⏱️ 1:25 • 4d ago
+
+---
+
+**[How The Tesla Bot Will Take Over in 2027](https://www.youtube.com/watch?v=-WLDlulHV-4)**
+
+Stop paying for multiple AI tools, get them all in one place for ~$10/mo → https://chatllm.abacus.ai/tts Last video: ...
+
+📺 The Tesla Space
+
+👁️ 289K • 👍 3K • 💬 303 • ⏱️ 11:24 • 3d ago
 
 ---
 
@@ -274,7 +258,27 @@ I built a little robot with a TFT face and IR sensors… and it clearly has favo
 
 📺 Nikola Tech
 
-👁️ 156K • 👍 443 • 💬 2 • ⏱️ 0:08 • 5d ago
+👁️ 161K • 👍 464 • 💬 2 • ⏱️ 0:08 • 6d ago
+
+---
+
+**[Step Right Up... For Our Most Realistic Robot Yet! | Wētā Workshop](https://www.youtube.com/watch?v=8u4KjvSGkoY)**
+
+Our Robotics department has been up to all sort of things this year, including developing our very own WētāBot: a robot we can ...
+
+📺 Wētā Workshop
+
+👁️ 264K • 👍 5K • 💬 430 • ⏱️ 5:06 • 5d ago
+
+---
+
+**[How Germany Built Its Own Humanoid Robot](https://www.youtube.com/watch?v=9CBAes5Xqo0)**
+
+German humanoid robot worked the first time its engineers switched it on. The hardest part was copying how human joints move.
+
+📺 The Manav Podcast
+
+👁️ 2K • 👍 118 • ⏱️ 0:40 • 5h ago
 
 ---
 
@@ -282,7 +286,7 @@ I built a little robot with a TFT face and IR sensors… and it clearly has favo
 
 📺 Ruko Toy
 
-👁️ 27K • 👍 182 • 💬 1 • ⏱️ 0:18 • 17h ago
+👁️ 31K • 👍 206 • 💬 1 • ⏱️ 0:18 • 1d ago
 
 ---
 
