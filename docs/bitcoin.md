@@ -3,24 +3,24 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-27T02:44:35.659722+00:00'
+updated: '2026-12-27T09:52:57.363736+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
 - social
+- cryptocurrency
 - videos
 - news
-- cryptocurrency
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 27, 2026 02:44 UTC):** Bitcoin price is $49,219.12. Price change: +0.4% (24h), +9.3% (7d), -17.0% (30d), -41.1% (90d), -43.9% (1y). Market cap is $989.20B (rank #1). All-time high is $126,080.00 (-61.0% from current price). Crypto Fear & Greed Index is 15 (Extreme Fear). Top headline: "Opinion | The battle for bitcoin’s future is about to begin" (The Washington Post).
+**Summary (as of Dec 27, 2026 09:52 UTC):** Bitcoin price is $49,491.15. Price change: +0.7% (24h), +10.4% (7d), -16.2% (30d), -40.6% (90d), -43.3% (1y). Market cap is $1000.90B (rank #1). All-time high is $126,080.00 (-60.6% from current price). Crypto Fear & Greed Index is 16 (Extreme Fear). Top headline: "Opinion | The battle for bitcoin’s future is about to begin" (The Washington Post).
 
-**Last Updated:** December 27, 2026 at 02:44 UTC  
+**Last Updated:** December 27, 2026 at 09:52 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,39 +40,39 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $49,219.12
+### $49,491.15
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** +0.4%  
-**7d:** +9.3%  
-**30d:** -17.0%  
-**90d:** -41.1%  
-**1y:** -43.9%  
+**24h:** +0.7%  
+**7d:** +10.4%  
+**30d:** -16.2%  
+**90d:** -40.6%  
+**1y:** -43.3%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $989.20B
+**Market Cap:** $1000.90B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--61.0%
+-60.6%
 
 **All-Time Low:** $67.81
-+72387.8%
++73246.1%
 
 ---
 
 ## Fear & Greed Index
 
-### 15
+### 16
 **EXTREME FEAR**
 
 ---
@@ -173,25 +173,17 @@ Newser • 1d ago
 
 ---
 
-**[China plans another drastic Bitcoin move after 5 years](https://finance.yahoo.com/markets/crypto/articles/china-plans-another-drastic-bitcoin-181500637.html)**
+**[Privacy Coins Had Their Moment In 2026 As Bitcoin Sank — But Did The Whole Sector Win?](https://finance.yahoo.com/markets/crypto/articles/privacy-coins-had-moment-2026-090650799.html)**
 
-China proposes expanding the definition of crypto mining activities.
+NEAR Protocol registered $5.1 billion in decentralized exchange volume over the past 30 days, beating Arbitrum’s $4.8 billion.
 
-Yahoo Finance • 8h ago
-
----
-
-**['Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls](https://www.fool.com/investing/2026/12/25/shark-tank-star-kevin-o-leary-just-issued-a-blunt-warning-to-the-bitcoin-bulls/)**
-
-The prominent start-up and venture investor, who has long been bullish on Bitcoin, has begun to sour on the world's largest cryptocurrency.
-
-The Motley Fool • 1d ago
+Yahoo Finance • 46m ago
 
 ---
 
-**[Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life](https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life)**
+**[BTC price news: Bitcoin zooms above $50,000 in Christmas rally](https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce)**
 
-CoinDesk • 14h ago
+CoinDesk • 1d ago
 
 ---
 
@@ -201,31 +193,39 @@ Forbes • 1d ago
 
 ---
 
-**[Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand](https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html)**
+**[Old ASRock Bitcoin Mining Motherboard Gets A Second Life, Becomes A 72GB VRAM Local AI Inference Server To Process 600K Emails, All For Just $1,600](https://wccftech.com/asrock-bitcoin-mining-motherboard-72gb-vram-local-ai-server-1600/)**
 
-Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.
+An old ASRock H510 Pro BTC+ Bitcoin mining motherboard gets a second life as a $1,600 local AI server with six Intel Arc B580 GPUs and 72GB of combined VRAM
 
-CNBC • 3d ago
+Wccftech • 1d ago
+
+---
+
+**[Bitcoin Is Down for 2026. Is It a Buy for 2027?](https://www.fool.com/investing/2026/12/25/bitcoin-is-down-for-2026-is-it-a-buy-for-2027/)**
+
+Bitcoin's steep decline doesn't necessarily make it cheap.
+
+The Motley Fool • 1d ago
 
 ---
 
 **[Beyond Bitcoin: Why Wall Street Is Warming to Hyperliquid's HYPE in the Crypto Winter](https://www.benzinga.com/crypto/26/12/64441776/beyond-bitcoin-why-wall-street-is-warming-to-hyperliquids-hype-in-the-crypto-winter)**
 
-Benzinga • 10h ago
+Benzinga • 17h ago
 
 ---
 
-**[Old ASRock Bitcoin Mining Motherboard Gets A Second Life, Becomes A 72GB VRAM Local AI Inference Server To Process 600K Emails, All For Just $1,600](https://wccftech.com/asrock-bitcoin-mining-motherboard-72gb-vram-local-ai-server-1600/)**
+**[Mid Sized Bitcoin Whales Are Down Just 2%. BTC Misses a $50K Close by $93](https://www.tradingview.com/news/newsbtc:294a399a9094b:0-mid-sized-bitcoin-whales-are-down-just-2-btc-misses-a-50k-close-by-93/)**
 
-An old ASRock H510 Pro BTC+ Bitcoin mining motherboard gets a second life as a $1,600 local AI server with six Intel Arc B580 GPUs and 72GB of combined VRAM
+Key takeawaysMid-sized Bitcoin whales are just 2% away from breaking even. The latest Bitcoin whale profitability data shows that holders of 1,000 to 10,000 BTC have nearly recovered their losses, while whales holding more than 10,000 BTC are already back in profit.Bitcoin missed a $50,000 daily cl…
 
-Wccftech • 17h ago
+TradingView • 18h ago
 
 ---
 
-**[Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash](https://beincrypto.com/arthur-hayes-ai-bubble-bitcoin-crash-prediction/)**
+**[Bitcoin Heads for Its First Back-to-Back Losing Years](https://thedefiant.io/news/markets/bitcoin-heads-for-its-first-back-to-back-losing-years)**
 
-BeInCrypto • 7h ago
+The Defiant • 3h ago
 
 ---
 
@@ -253,7 +253,7 @@ Contribute to anthropics/crypto-notes development by creating an account on GitH
 
 A folder of static files as a bootable x86-64 HTTPS server of a few KB. Serves https://15kb.org/ - FileSherlock/k15
 
-⬆️ 3 • 💬 2 • 12h ago • [GitHub](https://github.com/FileSherlock/k15/tree/bounty)
+⬆️ 3 • 💬 2 • 19h ago • [GitHub](https://github.com/FileSherlock/k15/tree/bounty)
 
 ---
 
@@ -269,7 +269,7 @@ Contribute to anthropics/crypto-notes development by creating an account on GitH
 
 Open-source research lab for XOR secret sharing, verifiable Bitcoin key backups and BIP-39 entropy splitting. Self-contained, offline-first and reproducible. - hatgit/HatXOR
 
-⬆️ 2 • 💬 0 • 5d ago • [GitHub](https://github.com/hatgit/hatxor)
+⬆️ 2 • 💬 0 • 6d ago • [GitHub](https://github.com/hatgit/hatxor)
 
 ---
 
@@ -277,7 +277,7 @@ Open-source research lab for XOR secret sharing, verifiable Bitcoin key backups 
 
 Contribute to Croasdell/btc-php-quantum-proof development by creating an account on GitHub.
 
-⬆️ 1 • 💬 0 • 2d ago • [GitHub](https://github.com/Croasdell/btc-php-quantum-proof)
+⬆️ 1 • 💬 0 • 3d ago • [GitHub](https://github.com/Croasdell/btc-php-quantum-proof)
 
 ---
 
@@ -297,7 +297,7 @@ Contribute to Croasdell/btc-php-quantum-proof development by creating an account
 
 A breakdown product of a common dietary fat may be a hidden trigger behind chronic itching in psoriasis and eczema. Scientists discovered that the molecule activates a receptor on sensory nerves, setting off a chain reaction that produces itch. Disrupting this pathway significantly reduced itching in mice.
 
-⬆️ 9 • 💬 0 • 6h ago • [ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261214215235.htm)
+⬆️ 9 • 💬 0 • 13h ago • [ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261214215235.htm)
 
 ---
 
@@ -305,13 +305,23 @@ A breakdown product of a common dietary fat may be a hidden trigger behind chron
 
 ## YouTube Videos: "bitcoin"
 
+**[Bitcoin Holders... THIS IS HUGE NEWS!!](https://www.youtube.com/watch?v=2qQco09tb58)**
+
+Bitcoin Holders... THIS IS HUGE NEWS!! Watch Before January 1st! Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as ...
+
+📺 Altcoin Daily
+
+👁️ 37K • 👍 1K • 💬 87 • ⏱️ 12:55 • 9h ago
+
+---
+
 **[⁠This 1997 Book Predicted Exactly What Bitcoin Will Do NEXT](https://www.youtube.com/watch?v=roCg21KpYjI)**
 
 In 1997, more than a decade before anyone heard the word "Bitcoin," two men wrote a book that described it: money built on ...
 
 📺 Simply Bitcoin
 
-👁️ 36K • 👍 1K • 💬 61 • ⏱️ 14:00 • 12h ago
+👁️ 43K • 👍 1K • 💬 68 • ⏱️ 14:00 • 19h ago
 
 ---
 
@@ -321,17 +331,7 @@ In 1997, more than a decade before anyone heard the word "Bitcoin," two men wrot
 
 📺 Simply Bitcoin
 
-👁️ 35K • 👍 1K • 💬 159 • ⏱️ 59:58 • 1d ago
-
----
-
-**[Matt Hougan :&quot;&quot;People Don’t Know How Massive 2027 Will Be for Crypto&quot;](https://www.youtube.com/watch?v=VJNMVTazM2w)**
-
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
-
-📺 Crypto Nutshell
-
-👁️ 21K • 👍 321 • 💬 24 • ⏱️ 23:19 • 10h ago
+👁️ 37K • 👍 1K • 💬 149 • ⏱️ 59:58 • 1d ago
 
 ---
 
@@ -341,17 +341,7 @@ Into The Cryptoverse Premium SALE (Use Code HOLIDAY at checkout) — Quantitativ
 
 📺 Benjamin Cowen
 
-👁️ 167K • 👍 5K • 💬 162 • ⏱️ 13:24 • 1d ago
-
----
-
-**[BITCOIN LIQUIDATIONS PENDING: TIME IS RUNNING OUT!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=KudN_vW_jJA)**
-
-BITCOIN LIQUIDATIONS PENDING: TIME IS RUNNING OUT!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
-
-📺 Crypto World
-
-👁️ 8K • 👍 219 • 💬 55 • ⏱️ 17:53 • 7h ago
+👁️ 175K • 👍 6K • 💬 162 • ⏱️ 13:24 • 1d ago
 
 ---
 
@@ -361,27 +351,17 @@ Bitcoin was supposed to be outside the financial system's control. One trading f
 
 📺 Andrei Jikh
 
-👁️ 69K • 👍 1K • 💬 31 • ⏱️ 1:05 • 1d ago
+👁️ 74K • 👍 1K • 💬 35 • ⏱️ 1:05 • 1d ago
 
 ---
 
-**[Bloomberg’s Eric Balchunas: The Greatest Crypto Reset Has Begun](https://www.youtube.com/watch?v=EXma4Dr5aLM)**
+**[Matt Hougan :&quot;&quot;People Don’t Know How Massive 2027 Will Be for Crypto&quot;](https://www.youtube.com/watch?v=VJNMVTazM2w)**
 
-Crypto Veteran Eric Balchunas reveals 2027 crypto forecast & MORE!. Follow: https://x.com/EricBalchunas Eric's Book: ...
+My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
 
-📺 Altcoin Daily
+📺 Crypto Nutshell
 
-👁️ 62K • 👍 1K • 💬 77 • ⏱️ 43:03 • 1d ago
-
----
-
-**[Bitcoin Broke Me in 2026](https://www.youtube.com/watch?v=IahEtvXGejY)**
-
-GET A BITBOX HERE! https://bitbox.swiss/cheersjoe Code: CHEERSJOE 2026 nearly made me give up on Bitcoin. From the ...
-
-📺 Joe Nakamoto
-
-👁️ 18K • 👍 447 • 💬 98 • ⏱️ 12:59 • 9h ago
+👁️ 29K • 👍 399 • 💬 27 • ⏱️ 23:19 • 17h ago
 
 ---
 
@@ -391,17 +371,37 @@ Bitcoin is back near $50000, but is this the beginning of a recovery or another 
 
 📺 Cointelegraph
 
-👁️ 27K • 👍 248 • 💬 49 • ⏱️ 24:17 • 1d ago
+👁️ 29K • 👍 254 • 💬 51 • ⏱️ 24:17 • 1d ago
 
 ---
 
-**[BTC LIVE TRADING: IT&#39;S A CHRISTMAS MIRACLE!](https://www.youtube.com/watch?v=cVo6hhAFgRo)**
+**[BITCOIN JUST CRASHED.... BUT EVERYONE IS MISSING SOMETHING HUGE!!](https://www.youtube.com/watch?v=wwVVTASbUsE)**
 
-Monk Man Trades BTC on Christmas! Is it a Miracle or Moments before Disaster? Let's see Live! Trading BTC XAU XAG ETH SOL ...
+TRADE ON BYDFI, YUBIT, ETC! THE LINKTREE HAS ALL THE LINKS YOU NEED! https://linktr.ee/Myfinancialfriend If you want to ...
 
-📺 Sin City Crypto
+📺 My Financial Friend
 
-👁️ 10K • 👍 220 • 💬 5 • ⏱️ 4:09:30 • 1d ago
+👁️ 18K • 👍 459 • 💬 44 • ⏱️ 14:56 • 20h ago
+
+---
+
+**[Bloomberg’s Eric Balchunas: The Greatest Crypto Reset Has Begun](https://www.youtube.com/watch?v=EXma4Dr5aLM)**
+
+Crypto Veteran Eric Balchunas reveals 2027 crypto forecast & MORE!. Follow: https://x.com/EricBalchunas Eric's Book: ...
+
+📺 Altcoin Daily
+
+👁️ 65K • 👍 1K • 💬 77 • ⏱️ 43:03 • 1d ago
+
+---
+
+**[🔴 LIVE | Bitcoin &amp; Gold | Reversal Trading Setup | 9:00AM -11:00 AM | 27 DECEMBER 2026](https://www.youtube.com/watch?v=irrdz5c60rg)**
+
+LIVE | Bitcoin & Gold | Reversal Trading Setup| 9:00 AM -11:00 AM | 27 DECEMBER 2026 #BitcoinTrading #GoldTrading ...
+
+📺 The Reversal Trader
+
+👁️ 13K • 👍 325 • ⏱️ 2:44:17 • 2h ago
 
 ---
 

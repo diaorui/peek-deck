@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-27T09:52:46.633384+00:00",
+  "data": {
+    "url": "https://spectrum.ieee.org/analog-ai-chips",
+    "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+    "description": "Engineers repurpose the low-power tech for large language models",
+    "image": "https://spectrum.ieee.org/media-library/abstract-colored-waves-and-translucent-rectangles-on-a-dark-textured-background.png?id=68935925&width=1200&height=600&coordinates=0%2C446%2C0%2C446",
+    "favicon": "https://assets.rebelmouse.io/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy8yNjU5NjY0OS9vcmlnaW4ucG5nIiwiZXhwaXJlc19hdCI6MTg0ODgxODUwNn0.1LlzHtxZSVXyzapxWjeSrRIRu5qo3CeB8FaWpd2tl_o/img.png?width=192&height=192",
+    "site_name": "IEEE Spectrum",
+    "author": null,
+    "keywords": "gpus, data-centers, edge-ai, large-language-models, analog-ai"
+  }
+}

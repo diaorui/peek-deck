@@ -5,6 +5,16 @@
   "search_query": "robotics",
   "articles": [
     {
+      "headline": "Forget humanoids for routine factory work, says Japanese robotics boss",
+      "source": "Financial Times",
+      "source_url": "https://www.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOG5EaEYyQjVDYW5QNGVGQXByQnVfOXlMZUIwbkFDMV9LNk9NcnJOLUt3R3J4SXRDQ1FvTkFsWFVDbGNRanVDWjlVbXpGR2NxdXZZbTBlZU5pVFd0cFd6RWxLU3BzS25lMklvSGpKV1hDQjR2Q1FLQXRvN0p2ZU12ZnRXSHU?oc=5",
+      "pub_date": 1798336847.0,
+      "article_url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "I Touched the Future With Robotic Hands at the Humanoids Summit",
       "source": "CNET",
       "source_url": "https://www.cnet.com",
@@ -15,6 +25,56 @@
       "description": "I controlled robot hands while wearing haptic gloves and was left wondering how these technologies will affect the future of labor."
     },
     {
+      "headline": "Season's Greetings in Video Form From Your Robot Friends Around the Globe",
+      "source": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JdkNyVGNDWVNNMVZOODZJTENlTER4WjNNWmMzRkczSDlDd2pkR1Eybk9PcnNGbTIxc3IzaWN2S1QxWVZvN3BQaS1DSC1jakl5UjZOS3g2MkduTUlQR2t0bnNXVmZ2U094bnNj?oc=5",
+      "pub_date": 1798218144.0,
+      "article_url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+      "image": "https://spectrum.ieee.org/media-library/image.gif?id=68995996&width=1200&height=600&coordinates=0%2C177%2C0%2C177",
+      "description": "Your weekly selection of awesome robot holiday videos"
+    },
+    {
+      "headline": "Humanoid's factory robots are about to start 16-hour days in Germany",
+      "source": "TechSpot",
+      "source_url": "https://www.techspot.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbGNmQkMtdEpNY3Y1MWNucWQ0eVd0V0VKLXlXaTJwWDJtYWo3MndmYm5kVVpLa193NWtzWmQ0LVBrLU1vdjRhTmcxOHh2alNtRUhaRzlqUDFQNmxSYU1yTzhzQzU2QzJ3MEhJSE1Ia2FwUUpSbUlYd0JPRm44UWtWY3EzNmdFTjFjY3U4d2lGZEJKX043?oc=5",
+      "pub_date": 1798218660.0,
+      "article_url": "https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html",
+      "image": "https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-24-image-7.jpg",
+      "description": "Conventional industrial robots are fast and accurate, but adapting them to new tasks requires expensive programming. AI could reduce that cost, according to Susanne Bieller, general secretary..."
+    },
+    {
+      "headline": "Video: 400 Figure humanoid robots learn to wash dishes together",
+      "source": "Notebookcheck",
+      "source_url": "https://www.notebookcheck.net",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaHZsV0JSY28zMjVpeF9Ia1RWQTBtTWhMd0tKakNwa3FTcHJtNnFjRWZQV3ptNHQ1YkpxR0NaUlQ2V0J1VGdDaExnZ3VmTUR1eGYxRXdsNlRBXzF4N2ZUcVAyLTdPdGpvWmNzcHFrSWc5ejIyMlFtVUptT0xVM2JzUmRaWUdaR1dLMVhiYWh1UkFLN3JBNzR0aWFrTzJmTDBydzk3MEMyNDlXWTg?oc=5",
+      "pub_date": 1798220340.0,
+      "article_url": "https://www.notebookcheck.net/Video-400-Figure-humanoid-robots-learn-to-wash-dishes-together.1488532.0.html",
+      "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/figure-ai-the-loop_0167.jpg",
+      "description": "Figure AI has brought 400 humanoid robots together to teach them household tasks through shared experience. Every five minutes, the machines upload their successes and failures, allowing the company to update their common AI model and improve the entire fleet."
+    },
+    {
+      "headline": "China\u2019s humanoid robot makers pivot from entertainment to manufacturing",
+      "source": "South China Morning Post",
+      "source_url": "https://www.scmp.com",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNkF2WWV6Sm1JY0FkY3RtcXZPS3FsZ3dwX2xMd3FDb2didUdHZjdZWnFGb21wcFRsaElHV0JrRTBWbFRic1FQM25weVpCcUdzWWxRNGFGd21aZ1hPb2NGLVlfYXBvc0M0Rmo5dmFZclJEVW9mbnBsUTctZXVRNHdhQjZxYlhFZjc5OFFpdFlCXzVmZmNTaWdsb1doa3dDbTM2ZUxPM3gtZWxYdy1oOF9yQzh3WXhvaDF6NGdVeHFnYzdibEYtXzBidUcwcVM1ZlFLWHZxT9IB1AFBVV95cUxQTllCOW05V0dtVTdtSW5idkdLX3Jsd2wxLXd4U3dKQzdPbVFuOUtab0NOd256QUdTd29UMXRwaXBDV0pLSnRfdzM0a0VnT0JwTDZQVEJZRi1MYkZSQ29EdDhHUzBqaWItTmY5NVVLTzJqSkRWRXBYVzJxQzM2R2JNX0s5RGxIRnduNnlhTjQ3WnY0STJWSHdWZVpVQXFfWVB6VWdMLUREeVd1TTE4ZjcyUDRzb3ZLbW5PTnZYN3BKTmJDOXc4bkFyWERMMU01dml3Yy1NYQ?oc=5",
+      "pub_date": 1798117208.0,
+      "article_url": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Does Eric Trump-backed startup plan to send humanoid robots to Gaza?",
+      "source": "Snopes.com",
+      "source_url": "https://www.snopes.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01cTZ6bE85UmhWRUxXVzl6WGRxUzM4eDNTNi12N2xHSGM0V0hKVjVvSTk5c29QYlBQOGJWdTllZVR6UFlMUVRjSzRkOFhacWMzblY0Z19keEFmcjRpWXR5c09WeGNvWDVjU1hfOEZrQW9XaW5hcUxEQ0Yxcw?oc=5",
+      "pub_date": 1798110253.0,
+      "article_url": "https://www.snopes.com/articles/474672/eric-trump-humanoid-robots-gaza/",
+      "image": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2026/12/humanoids_in_gazaeric_trump-backed_company.png",
+      "description": "The company, Foundation Future Industries, has explicitly marketed itself for military purposes."
+    },
+    {
       "headline": "Wheels Over Legs: How Humanoid Robots Are Finally Getting to Work",
       "source": "IEEE Spectrum",
       "source_url": "https://spectrum.ieee.org",
@@ -23,16 +83,6 @@
       "article_url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
       "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68933859&width=1200&height=600&coordinates=0%2C255%2C0%2C256",
       "description": "2027 will see more wheeled humanoids in a bid to improve safety"
-    },
-    {
-      "headline": "Forget humanoids for routine factory work, says Japanese robotics boss",
-      "source": "Financial Times",
-      "source_url": "https://www.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOG5EaEYyQjVDYW5QNGVGQXByQnVfOXlMZUIwbkFDMV9LNk9NcnJOLUt3R3J4SXRDQ1FvTkFsWFVDbGNRanVDWjlVbXpGR2NxdXZZbTBlZU5pVFd0cFd6RWxLU3BzS25lMklvSGpKV1hDQjR2Q1FLQXRvN0p2ZU12ZnRXSHU?oc=5",
-      "pub_date": 1798336810.0,
-      "article_url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1",
-      "image": null,
-      "description": null
     },
     {
       "headline": "Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces",
@@ -53,58 +103,8 @@
       "article_url": "https://finance.yahoo.com/markets/stocks/articles/santa-delivers-big-gains-agility-115202489.html",
       "image": "https://s.yimg.com/lo/mysterio/api/501b3daad979720042efc4073ecdfa88f9bb73c7e29a9afa823b43c2d2b888de/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F2a33a08bbcbb7905f52b9b61aa84e6a5.jpg",
       "description": "Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Investors Are Buying in this Santa Claus Rally. Agility Robotics soared by 22.83 on Thursday to finish at $17.86 apiece as investors resumed buying positions amid a Santa Claus rally further supported by its addition to Morgan Stanley\u2019s Top 100 Humanoid robots list. According to [\u2026]"
-    },
-    {
-      "headline": "Santa's new helpers: Robots, AI and autonomous trucks",
-      "source": "Axios",
-      "source_url": "https://www.axios.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOVptdWRZc1R3bVgyV0VMeFlxTHB4MDJsMFFLOEo1aERKb043UThXYVd3VGhxcFlZMGppQ1phR3E1NkVxcDh5aWpGQ2xpc1pPeE5yMEJtWDhhNG1RTFNEYkJSbnVDVWhMZG1ycHhRU2wxOWJtWjdtdGMxbzlVOTdQTTRxMGI1UQ?oc=5",
-      "pub_date": 1798108319.0,
-      "article_url": "https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Foundry Robotics plans to double workforce after $40 million financing from Palmer Luckey's bank",
-      "source": "The Business Journals",
-      "source_url": "https://www.bizjournals.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb3QwOGhIYmo2cHpxNWhZTWtOcVZTeldGZUp3QkFuZGQyYTBDUXo2ZDVTR2JXMVVEN2F2akh0Wm5QNGNIUWgxWW5XTWc1RDc2aFB4NDhCMU9SeF9sVmlyTUt3ZlRfTmlZN3hHVTItaGVoRUw2bnlUZjdBb2R5MGxGdWt4WTl6R0xhN2h6TFptXzNBODFtQ1lfMnRhQVZvYnJjRnNpaERMOA?oc=5",
-      "pub_date": 1798061280.0,
-      "article_url": "https://www.bizjournals.com/sanfrancisco/news/2026/12/23/foundry-robotics-erebor-funding-emeryville.html",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "New Air Force org aims to unify service-wide drone, robotics work",
-      "source": "DefenseScoop",
-      "source_url": "https://defensescoop.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU2ZzT0I0a25ycFk0Qi1MT3ZDUS0xekZ4WWdZSDF1Mlp2WlZyY1pZUXEwR1JlN2FsQW9Eb3RGY0dTVUQ4M3g1OVF1X3BuUURNUGVPMXZkVXdic2ZUM2xNT1JfdTZXTk9jbnRWSmFmMExJMTBic3lMWGxBMmV6NDNVRU1UWHA2c1VRbDVhZzJYQlpBODB5MGwwWjNGTGJBaUpfVEI0?oc=5",
-      "pub_date": 1798063759.0,
-      "article_url": "https://defensescoop.com/2026/12/23/new-air-force-org-aims-to-unify-service-wide-drone-robotics-work/",
-      "image": "https://defensescoop.com/wp-content/uploads/sites/8/2026/12/500h_q95-8.jpg",
-      "description": "The service cut the ribbon on the Autonomous Warfare Integration Cell in December 2026, an Air Force spokesperson said."
-    },
-    {
-      "headline": "Building the Next Generation of Drone Professionals Starts in High School",
-      "source": "Dronelife",
-      "source_url": "https://dronelife.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MMHBmQXVXYVUyTzNCOWhBQU1xak9RMGowUVJpM0twNWZ5UmFPUTYxbTFWaUZkbUdGNzUxVV9tMGM1MlBTa2lmcWZkNm5kYTd0QTRmNG1IeDdhdEwtS1prVmJRdDRnUUhjRFVpOVNOa2tIOEtyTzdwNHNaMk9MUQ?oc=5",
-      "pub_date": 1798321556.0,
-      "article_url": "https://dronelife.com/2026/12/26/drone-workforce-development-high-school/",
-      "image": "https://dronelife.com/wp-content/uploads/2026/12/STEM.png",
-      "description": "A Louisiana high school\u2019s new drone program helps students develop career-ready STEM skills, placing fourth out of 43 teams in its first competition."
-    },
-    {
-      "headline": "These Two Startups\u2019 Robots May Seem Boring But They\u2019re Earning Strong Revenue",
-      "source": "The Information",
-      "source_url": "https://www.theinformation.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT2h1cVVFajA1R2ZHMDBBektwMUF4b1BuZjhuNlNUSExRYkxQdE9YeTIwQkx2VTlsdWVteE5ZMWdGSV9pXzJYVmFjUTR4M2FKdmFRWmVyMzRCNTBVS0JRUzgzVFFpYklhT2hfZUdXVU5ZZlVqamZ1Yk1wZ2RvbWg2QWV3R2ZxcTdnVk1DRXAtUkVITzlaQmpmQnZZRGRkTkV3TVNDN25EcmtqNFM2RkVzZFZoelg?oc=5",
-      "pub_date": 1798056060.0,
-      "article_url": "https://www.theinformation.com/newsletters/the-electric/two-startups-robots-may-seem-boring-earning-strong-revenue",
-      "image": "https://tii.imgix.net/production/articles/18426/f4af6050-a99b-4764-be40-cd5660a2bb50-QXJWVD.jpeg?fm=jpg&auto=compress&w=1200&frame=0",
-      "description": "For 11 years, Karl Iagnemma worked at a string of startups attempting to deliver driverless cars that could go anywhere. None of the efforts succeeded. Then, in 2024, he settled on a product that he says has been much more of a commercial sure thing\u2014driverless forklifts."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-27T02:44:33.879582+00:00"
+  "fetched_at": "2026-12-27T09:52:50.504387+00:00"
 }

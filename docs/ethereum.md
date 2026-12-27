@@ -3,24 +3,24 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-27T02:44:35.663663+00:00'
+updated: '2026-12-27T09:52:57.369583+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
 - social
+- cryptocurrency
 - videos
 - news
-- cryptocurrency
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Dec 27, 2026 02:44 UTC):** Ethereum price is $1,584.82. Price change: +1.0% (24h), +6.1% (7d), -4.2% (30d), -41.1% (90d), -46.6% (1y). Market cap is $192.78B (rank #2). All-time high is $4,946.05 (-68.1% from current price). Top headline: "We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas" (Yahoo Finance).
+**Summary (as of Dec 27, 2026 09:52 UTC):** Ethereum price is $1,589.44. Price change: +1.3% (24h), +7.2% (7d), -3.2% (30d), -40.5% (90d), -46.0% (1y). Market cap is $195.15B (rank #2). All-time high is $4,946.05 (-67.8% from current price). Top headline: "We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas" (Yahoo Finance).
 
-**Last Updated:** December 27, 2026 at 02:44 UTC  
+**Last Updated:** December 27, 2026 at 09:52 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -38,33 +38,33 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Price
 
-### $1,584.82
+### $1,589.44
 
 ---
 
 ## Ethereum Chart
 
-**24h:** +1.0%  
-**7d:** +6.1%  
-**30d:** -4.2%  
-**90d:** -41.1%  
-**1y:** -46.6%  
+**24h:** +1.3%  
+**7d:** +7.2%  
+**30d:** -3.2%  
+**90d:** -40.5%  
+**1y:** -46.0%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $192.78B
+**Market Cap:** $195.15B
 Rank #2
 
 **Circulating Supply:** 122,340,956 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--68.1%
+-67.8%
 
 **All-Time Low:** $0.43
-+363832.2%
++368301.2%
 
 ---
 
@@ -162,11 +162,17 @@ Yahoo Finance • 1d ago
 
 ---
 
+**[SBI to Open Ethereum Transfers for Yen Stablecoin JPYSC](https://thedefiant.io/converge/tradfi-and-fintech/sbi-to-open-ethereum-transfers-for-yen-stablecoin-jpysc)**
+
+The Defiant • 3h ago
+
+---
+
 **[Bitmine Is Done Buying Ethereum. That's Why I'm Not Buying Bitmine.](https://www.fool.com/investing/2026/12/26/bitmine-is-done-buying-ethereum-that-s-why-i-m-not-buying-bitmine/)**
 
 With its 5% target reached, the largest Ethereum treasury company has stopped adding to its position. So what's the case for buying Bitmine now?
 
-The Motley Fool • 13h ago
+The Motley Fool • 20h ago
 
 ---
 
@@ -174,59 +180,49 @@ The Motley Fool • 13h ago
 
 Bitcoin’s next move could test investors’ patience, with bearish technical signals clashing against longer-term recovery expectations.Meanwhile, Ethereum faces fresh uncertainty, BitMine’s compensation controversy raises eyebrows, and three market commentators offer competing perspectives on what 2…
 
-TradingView • 19h ago
-
----
-
-**[Ethereum Foundation tests whether AI can handle the network's future upgrades](https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647)**
-
-The Foundation released a research benchmark that allows developers to assess AI-generated code against unpublished network changes.
-
-The Block • 3d ago
-
----
-
-**[Ethereum staking exit queue is nearly 8x larger than its entry queue](https://cryptobriefing.com/ethereum-staking-exit-queue-8x-entry/)**
-
-Ethereum's staking exit queue is nearly 8x its entry queue, with exits taking over 22 days while new validators get in within three days.
-
-Crypto Briefing • 10h ago
-
----
-
-**[The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats](https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats)**
-
-Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.
-
-Decrypt • 3d ago
-
----
-
-**[Eric Trump Said 'You Can Thank Me Later' Hours After $186M Ethereum Payout to Trump-Linked Wallets, ProPu](https://www.benzinga.com/crypto/cryptocurrency/26/12/64408789/eric-trump-said-you-can-thank-me-later-hours-after-186m-ethereum-payout-to-trump-linked-wallets-propublica-finds)**
-
-Benzinga • 3d ago
-
----
-
-**[Ethereum Outperforms Bitcoin as U.S. Spot Fund Flows Diverge and Lending Apps Withstand Crash](https://www.tipranks.com/news/ethereum-outperforms-bitcoin-as-u-s-spot-fund-flows-diverge-and-lending-apps-withstand-crash)**
-
-TipRanks • 3d ago
-
----
-
-**[If You Gifted Your Family $100 In Bitcoin, Dogecoin And Ethereum Last Christmas, Here's How Much They Would Have This Christmas](https://www.tradingview.com/news/benzinga:b8e453d1f094b:0-if-you-gifted-your-family-100-in-bitcoin-dogecoin-and-ethereum-last-christmas-here-s-how-much-they-would-have-this-christmas/)**
-
-A cryptocurrency gift to a family member can include major cryptos like Bitcoin CRYPTO:BTCUSD, Dogecoin CRYPTO:DOGEUSD and Ethereum CRYPTO:ETHUSD.Here’s a look at how much cryptocurrency given for Christmas in 2025 would be worth on Dec. 23, ahead of Christmas, rather than projecting its value on C…
-
 TradingView • 1d ago
 
 ---
 
-**[Bitmine forms post-quantum alliance to secure Ethereum validators](https://finance.yahoo.com/markets/crypto/articles/bitmine-forms-post-quantum-alliance-165717597.html)**
+**[Russia’s largest bank opens bitcoin and ether trading to all clients](https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients)**
 
-Bitmine has formed a post-quantum alliance with eight custody and infrastructure firms to prepare Ethereum validators for quantum threats.
+CoinDesk • 1d ago
 
-Yahoo Finance • 3d ago
+---
+
+**[Tom Lee's BitMine Hits Its 5% Ethereum Target: Who Will Buy ETH In 2027?](https://www.benzinga.com/crypto/cryptocurrency/26/12/64441716/tom-lees-bitmine-hits-its-5-ethereum-target-who-will-buy-eth-in-2027)**
+
+Benzinga • 18h ago
+
+---
+
+**[Ethereum (ETH) Price Prediction: Price steadies at $1,584.95 as ETH leans on $1,577 pivot and spot ETF inflows return](https://blockchain.news/news/20261227-price-prediction-price-eth-steadies-at-158495-as-eth-leans)**
+
+Ethereum is trading at $1,584.95, up 1.62% on the day, while Binance derivatives show neutral funding, rising open interest and a mild buy-side tilt in...
+
+Blockchain News • 2h ago
+
+---
+
+**[Ethereum Staking Exit Queue Plunges 17% in Just 7 Days](https://bitcoinist.com/ethereum-staking-exit-queue-shrinks/)**
+
+Bitcoinist.com • 2h ago
+
+---
+
+**[Ethereum faces its third-worst year, down about 47% in 2026](https://cryptobriefing.com/ethereum-third-worst-year-down-47-percent/)**
+
+Ethereum is down about 47% in 2026, its third-worst year since 2015, even as transactions and stablecoin volume hit record levels.
+
+Crypto Briefing • 12h ago
+
+---
+
+**[EthBench: how well does AI understand Ethereum?](https://blog.ethereum.org/2026/12/23/ethbench)**
+
+Today, we are sharing the first release of EthBench, a research benchmark designed to measure how well AI systems understand Ethereum. The initial suite...
+
+ethereum.org • 3d ago
 
 ---
 
@@ -234,23 +230,23 @@ Yahoo Finance • 3d ago
 
 ## YouTube Videos: "ethereum"
 
-**[Bloomberg’s Eric Balchunas: The Greatest Crypto Reset Has Begun](https://www.youtube.com/watch?v=EXma4Dr5aLM)**
+**[CNBC Goes After Tom Lee LIVE! I&#39;ve Never Seen Anything Like This!](https://www.youtube.com/watch?v=KIoaFr7w_vs)**
 
-Crypto Veteran Eric Balchunas reveals 2027 crypto forecast & MORE!. Follow: https://x.com/EricBalchunas Eric's Book: ...
+Tom Lee faces one of his toughest interviews on CNBC as the BitMine (BMNR) chairman is grilled over his controversial $188 ...
 
-📺 Altcoin Daily
+📺 Big Time Trades
 
-👁️ 62K • 👍 1K • 💬 77 • ⏱️ 43:03 • 1d ago
+👁️ 7K • 👍 108 • 💬 64 • ⏱️ 14:11 • 2d ago
 
 ---
 
-**[BITCOIN LIQUIDATIONS PENDING: TIME IS RUNNING OUT!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=KudN_vW_jJA)**
+**[Bitcoin &amp; Ethereum Price Analysis Today | Market Trend &amp; Next Move | BTC &amp; ETH Price Prediction 2026](https://www.youtube.com/watch?v=S4ysiSkj89I)**
 
-BITCOIN LIQUIDATIONS PENDING: TIME IS RUNNING OUT!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+Bitcoin & Ethereum Price Analysis Today | Market Trend & Next Move | BTC & ETH Price Prediction 2026 Premium on Telegram ...
 
-📺 Crypto World
+📺 Profit First
 
-👁️ 8K • 👍 219 • 💬 55 • ⏱️ 17:53 • 7h ago
+👁️ 1K • 👍 64 • ⏱️ 7:55 • 5h ago
 
 ---
 
@@ -260,7 +256,7 @@ My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe 
 
 📺 Crypto Nutshell
 
-👁️ 15K • 👍 161 • 💬 28 • ⏱️ 22:45 • 2d ago
+👁️ 15K • 👍 163 • 💬 28 • ⏱️ 22:45 • 2d ago
 
 ---
 
@@ -270,17 +266,35 @@ Tom Lee spent months telling everyone Ethereum was massively undervalued at $300
 
 📺 No Bs Crypto
 
-👁️ 26K • 👍 389 • 💬 55 • ⏱️ 15:24 • 2d ago
+👁️ 27K • 👍 392 • 💬 55 • ⏱️ 15:24 • 2d ago
 
 ---
 
-**[Ethereum Is Bouncing. Here&#39;s the Zone I&#39;m Really Watching in January](https://www.youtube.com/watch?v=dyhyDDlsgfI)**
+**[Bloomberg’s Eric Balchunas: The Greatest Crypto Reset Has Begun](https://www.youtube.com/watch?v=EXma4Dr5aLM)**
 
-Ethereum is up more than 20% from the December low, and money is flowing back into the ETFs. Here is why I still don't see a ...
+Crypto Veteran Eric Balchunas reveals 2027 crypto forecast & MORE!. Follow: https://x.com/EricBalchunas Eric's Book: ...
 
-📺 More Crypto Online
+📺 Altcoin Daily
 
-👁️ 10K • 👍 223 • 💬 13 • ⏱️ 14:25 • 2d ago
+👁️ 65K • 👍 1K • 💬 77 • ⏱️ 43:03 • 1d ago
+
+---
+
+**[Live trade Bitcoin eth #trading](https://www.youtube.com/watch?v=gJSea1YdOFU)**
+
+📺 Classic Trader 2.0
+
+👁️ 4K • 👍 149 • 💬 9 • ⏱️ 0:52 • 5h ago
+
+---
+
+**[Tom Lee Humiliated In Worst Interview in History](https://www.youtube.com/watch?v=sclniKDCItE)**
+
+Tom Lee Humiliated In Worst Interview in History Will ETH & BMNR holders ever recover? Unlock 15% Deposit Bonus (plus ...
+
+📺 Altcoin Daily
+
+👁️ 83K • 👍 2K • 💬 305 • ⏱️ 9:56 • 2d ago
 
 ---
 
@@ -290,47 +304,27 @@ Join the Inner Circle for exclusive content and updates https://cryptolark.co/TH
 
 📺 Lark Davis
 
-👁️ 7K • 👍 184 • 💬 24 • ⏱️ 8:26 • 5h ago
+👁️ 13K • 👍 250 • 💬 31 • ⏱️ 8:26 • 12h ago
 
 ---
 
-**[These Ethereum Price Predictions Will Make People Rich](https://www.youtube.com/watch?v=1iTI_DzY4yo)**
+**[Ethereum Is Beating Bitcoin. Here&#39;s Why It Can Still Drop to $1,000](https://www.youtube.com/watch?v=nU811qmptvM)**
 
-Get my free crypto course (4 videos + 64-page PDF) https://coinpicks.app/free-course/alex/youtube Below $250K? Join the ...
+In December, Bitcoin has lost about 17% and Ethereum only 6%. So is this finally Ethereum's time? I checked it: since 2015, ...
 
-📺 Alexander Lorenzo
+📺 More Crypto Online
 
-👁️ 9K • 👍 253 • 💬 13 • ⏱️ 15:39 • 1d ago
-
----
-
-**[🔥 LIVE Forex &amp; Crypto Trading | BTC, ETH, Gold | Real-Time Market Analysis | 25 Dec🔴 EP 273.](https://www.youtube.com/watch?v=9CfuXiLOh28)**
-
-LIVE Forex & Crypto Trading | BTC, ETH, Gold | Real-Time Market Analysis | 25 Dec   EP 273. Welcome to today's Live Trading ...
-
-📺 THE DIGITAL BULL 
-
-👁️ 53K • 👍 270 • ⏱️ 1:11:44 • 1d ago
+👁️ 9K • 👍 197 • 💬 20 • ⏱️ 10:30 • 1d ago
 
 ---
 
-**[CAN ETHEREUM TURN BULLISH NOW? (ETH Price Prediction)](https://www.youtube.com/watch?v=oxuKPFeNAOo)**
+**[ETH 4-year cycle CHANGED EVERYTHING for BMNR Valuation (HERE&#39;s WHAT I&#39;M DOING)](https://www.youtube.com/watch?v=G6ySIasPy8c)**
 
-ETHEREUM ETH PRICE PREDICTION 2026 Join my Premium Trading Group: https://whop.com/cilinix-crypto/cilinixpremium/ ...
+I trimmed Bitmine to buy Nebius even though I think ETH may have bottomed in the $1200s. I work through what it takes for BMNR ...
 
-📺 Cilinix Crypto
+📺 Elijah Cheng
 
-👁️ 1K • 👍 18 • ⏱️ 5:01 • 1d ago
-
----
-
-**[What if you bought Ethereum in 2015? 🦜 #shorts](https://www.youtube.com/watch?v=PSMymGrhcXc)**
-
-2000 coins, one password and a parrot who won't talk. Made-up story, not financial advice. Voice by ElevenLabs #shorts ...
-
-📺 Damians_Clips
-
-👁️ 907 • 👍 9 • ⏱️ 0:36 • 3h ago
+👁️ 11K • 👍 123 • 💬 19 • ⏱️ 22:05 • 2d ago
 
 ---
 
