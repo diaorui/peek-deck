@@ -35,7 +35,7 @@
       "num_comments": 3,
       "published_at": "2026-12-06T19:00:00.000Z",
       "github_repo": "https://github.com/NVlabs/nanolize",
-      "github_stars": 3700,
+      "github_stars": 3958,
       "project_page": "https://nvlabs.github.io/nanolize/"
     },
     {
@@ -54,7 +54,7 @@
       "num_comments": 5,
       "published_at": "2026-10-08T20:00:00.000Z",
       "github_repo": "https://github.com/google-research/harness2",
-      "github_stars": 33550,
+      "github_stars": 33683,
       "project_page": "https://harness2.github.io/"
     },
     {
@@ -88,7 +88,7 @@
       "hf_url": "https://huggingface.co/papers/2612.35593",
       "arxiv_url": "https://arxiv.org/abs/2612.35593",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.35593.png",
-      "upvotes": 91,
+      "upvotes": 92,
       "num_comments": 6,
       "published_at": "2026-12-20T19:00:00.000Z",
       "github_repo": "https://github.com/MiG-NJU/MiniSkydive",
@@ -107,11 +107,11 @@
       "hf_url": "https://huggingface.co/papers/2612.02442",
       "arxiv_url": "https://arxiv.org/abs/2612.02442",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02442.png",
-      "upvotes": 120,
+      "upvotes": 122,
       "num_comments": 10,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/microsoft/FreeHand",
-      "github_stars": 14813,
+      "github_stars": 14858,
       "project_page": "https://microsoft.github.io/FreeHand/"
     },
     {
@@ -130,7 +130,7 @@
       "num_comments": 6,
       "published_at": "2024-12-28T07:54:06.000Z",
       "github_repo": "https://github.com/tauricresearch/tradingagents",
-      "github_stars": 127491,
+      "github_stars": 127541,
       "project_page": null
     },
     {
@@ -145,12 +145,31 @@
       "hf_url": "https://huggingface.co/papers/2612.41443",
       "arxiv_url": "https://arxiv.org/abs/2612.41443",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41443.png",
-      "upvotes": 33,
+      "upvotes": 35,
       "num_comments": 2,
       "published_at": "2026-12-23T19:00:00.000Z",
       "github_repo": "https://github.com/Enderfga/PixRenderer",
       "github_stars": 170,
       "project_page": "https://enderfga.cn/PixRenderer/"
+    },
+    {
+      "id": "2612.27220",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "authors": "Or Tal, Yossi Adi",
+      "organization_name": "meta-llama",
+      "organization_fullname": "Meta Llama",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/646cf8084eefb026fb8fd8bc/oCTqufkdTkjyGodsx1vo1.png",
+      "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of separating a given mixture to 12 instrument group tracks (stems). Expanding the task from 4 to 12 demands greater sensitivity to instrument-specific cues due to finer distinctions in the target distribution, e.g., sparsity, spectral (or timbral) entanglement, etc. DeFormer addresses these challenges by combining an architecture that extends cross-source interaction during separation with a training recipe adapted to sparse and skewed supervision. On our held-out set, DeFormer reaches 6.59 dB mean cSDR over 12 targets, 1.06 dB ahead of the closest of four baselines we retrain at the same target count. DeFormer also demonstrates a notable gap in subjective performance on both general audio quality and adjacent source bleeding, measured in a conducted human study involving domain-expert annotators with professional music production backgrounds.",
+      "ai_summary": "DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supervision.",
+      "hf_url": "https://huggingface.co/papers/2612.27220",
+      "arxiv_url": "https://arxiv.org/abs/2612.27220",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27220.png",
+      "upvotes": 18,
+      "num_comments": 3,
+      "published_at": "2026-12-15T19:00:00.000Z",
+      "github_repo": "https://github.com/facebookresearch/DeFormer",
+      "github_stars": 991,
+      "project_page": "https://facebookresearch.github.io/DeFormer"
     },
     {
       "id": "2309.06180",
@@ -170,28 +189,9 @@
       "github_repo": "https://github.com/vllm-project/vllm",
       "github_stars": 86094,
       "project_page": null
-    },
-    {
-      "id": "2612.27220",
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "authors": "Or Tal, Yossi Adi",
-      "organization_name": "meta-llama",
-      "organization_fullname": "Meta Llama",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/646cf8084eefb026fb8fd8bc/oCTqufkdTkjyGodsx1vo1.png",
-      "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of separating a given mixture to 12 instrument group tracks (stems). Expanding the task from 4 to 12 demands greater sensitivity to instrument-specific cues due to finer distinctions in the target distribution, e.g., sparsity, spectral (or timbral) entanglement, etc. DeFormer addresses these challenges by combining an architecture that extends cross-source interaction during separation with a training recipe adapted to sparse and skewed supervision. On our held-out set, DeFormer reaches 6.59 dB mean cSDR over 12 targets, 1.06 dB ahead of the closest of four baselines we retrain at the same target count. DeFormer also demonstrates a notable gap in subjective performance on both general audio quality and adjacent source bleeding, measured in a conducted human study involving domain-expert annotators with professional music production backgrounds.",
-      "ai_summary": "DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supervision.",
-      "hf_url": "https://huggingface.co/papers/2612.27220",
-      "arxiv_url": "https://arxiv.org/abs/2612.27220",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27220.png",
-      "upvotes": 18,
-      "num_comments": 3,
-      "published_at": "2026-12-15T19:00:00.000Z",
-      "github_repo": "https://github.com/facebookresearch/DeFormer",
-      "github_stars": 902,
-      "project_page": "https://facebookresearch.github.io/DeFormer"
     }
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-27T09:52:33.748841+00:00"
+  "fetched_at": "2026-12-27T16:48:56.940419+00:00"
 }

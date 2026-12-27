@@ -5,6 +5,16 @@
   "search_query": "bitcoin",
   "articles": [
     {
+      "headline": "Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 \u2018Shock\u2019",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMFQyT1hLNG05UEU4dU1SdDlSYkluNnd5TFNFaW92akF0WDRoeWhkVW5GbTNDZE1vUjQxeE5wY0VxWFEyRWJoS05Lc2ktamllNDM0ZnNiRy03cWotZE1Fbm1faEE2NF9ETFNDeWNEeHN6ejZXZVVLSmpsLS1XY05qanVhdFhZYkdtNEVYUDJxeGJHWGhnMHNLMzB5ZXpkRnoxMG45Um10YTREYlJKOHhNdmZIcjRNejZEMFpYUWNLUUFjYzVFeFluTUpmdVQ4RzB1YUljUGJRN2RxUjVJ?oc=5",
+      "pub_date": 1798374900.0,
+      "article_url": "https://www.forbes.com/sites/digital-assets/2026/12/27/satoshi-nakamoto-mystery-suddenly-deepens-as-bitcoin-price-braces-for-massive-2027-shock/",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "Opinion | The battle for bitcoin\u2019s future is about to begin",
       "source": "The Washington Post",
       "source_url": "https://www.washingtonpost.com",
@@ -15,24 +25,14 @@
       "description": "Artificial intelligence is revealing the digital currency\u2019s greatest strength to be its greatest weakness, too."
     },
     {
-      "headline": "AI Advances Push Toward Bitcoin Battle",
-      "source": "Newser",
-      "source_url": "https://www.newser.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUkZzSVNPLXpNaDJQWHJRZTgzUGNsU0RiUXVObm5vREZ0QVBET25FQTVmUHhsNTBYbFlnNU12TC1lMVVpWHNOd0ZkQTlVdlVCTURJWlRxLURESGUtc1I4aTFaQVdxNmNDREtubTlSNTRUeG9LSEZEdHBJNUpMcjNNT1hTaVdldw?oc=5",
-      "pub_date": 1798237020.0,
-      "article_url": "https://www.newser.com/story/402298/ai-advances-push-toward-bitcoin-battle.html",
-      "image": "https://cdn.newser.com/image/1732683-12-20261225164703.jpeg",
-      "description": "Debate over lost coins, encryption takes on urgency"
-    },
-    {
-      "headline": "Privacy Coins Had Their Moment In 2026 As Bitcoin Sank \u2014 But Did The Whole Sector Win?",
+      "headline": "China plans another drastic Bitcoin move after 5 years",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVJUU095ek9zT1NKMTZ2S2c3NlhIVWwycHhkY0tPRTFEM3I4X1BsQTFseUtLWkF6a01vaTlkOFNCZzRHbjNjaDdveE5rd0Q3Rk4xX1c1aVUyX0h5SXowOU9Ec2FQSkJRREhCRXJ4SUVmcWE3emF3UHV4dnpMMFc1ZnpuMFlIVHEtdHJzYWx6SzlQQlJ3cVJveGV3?oc=5",
-      "pub_date": 1798362410.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/privacy-coins-had-moment-2026-090650799.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/695219bcaf91a0502d9d5f4fa3c874b2c197ce9e4fd9e548420b4a69e7f67cc4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F68398114e782a27a6730916b43b71257.jpg",
-      "description": "NEAR Protocol registered $5.1 billion in decentralized exchange volume over the past 30 days, beating Arbitrum\u2019s $4.8 billion."
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZl9MX0o3c1JTSGM0bXdVVnA0ZVExX21tdVMtUjkyM0VhU3pPZEY4U1VrbjZ0dHpXVFpkQURhLVh3cVlvcENFNWVTZ2FhQUt3NU0tcnUzc19oSzBaYWhIWGVFNDJNd2pKQUxxTzJHel9TZGNMbHRrWDJFbEtSX2xyNW9LX2k0Tl9majVJN0x0MDZtNGhnX0UxRTg4cWJfYjhBa2c?oc=5",
+      "pub_date": 1798308900.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/china-plans-another-drastic-bitcoin-181500637.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/e1637a0354954bf38e7f27cb8f840b10b0411708938362ed33ae42b74b3d71e2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2Fa6b5870f0d861dafdc97abdd9c0d150f.jpg_up.jpg",
+      "description": "China proposes expanding the definition of crypto mining activities."
     },
     {
       "headline": "BTC price news: Bitcoin zooms above $50,000 in Christmas rally",
@@ -45,66 +45,66 @@
       "description": null
     },
     {
-      "headline": "Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 \u2018Shock\u2019",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUk9hVjFocW9UbkNLTU1yVFBMVk5LQmdlNV81QWlfQTF1ZVBFejJxZkhkRzVjUUNDUGJWQjJXUVZUNlVmQi1ZZVhCLWN3RG1WbUEzMUNuenlvOWY5WEFkTGxud2d3eThKaDdRekxPem5yLTk1TUZacjZLdDR4WVRUNEdhYVdNTnFuMHdibThBMEFrMEJVMERVck9hRWhXM0IzT19ONnJ4eFhIUXluc0tFV0NhQzc3SXpZYXVSaHVHYTA5b2h6VXdIV1JzVnZnTmtOQ3E1Yi1tZTNEY2FV?oc=5",
-      "pub_date": 1798229263.0,
-      "article_url": "https://www.forbes.com/sites/digital-assets/2026/12/25/satoshi-nakamoto-mystery-suddenly-deepens-as-bitcoin-price-braces-for-massive-2027-shock/",
+      "headline": "Bitcoin ticks up near $50,000, but sentiment remains subdued",
+      "source": "Investing.com",
+      "source_url": "https://www.investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVklVUWhVYk5vbUpJTUtReXZKdVVDRDBGSDV3dDh2SF8wNUt5YlBJNjNVcG5GYVhxbU5CbkZ6M1ZiWGRJVFoxbFN2NFQ2UG40UmpIaDNybzVlbkZRckVjbW0zRmhybk1sZ25ZOWtKNml5dmNaLWdPcDJ1WUw1cHQtSWsxSzNYNnJnVzl2b3NTZXRoNnlfTzNCVkdMMjRldlk1bjIzOTJOam9vY0FUQVJuMTRjc1VObFRCZUZESHRIVV9SZw?oc=5",
+      "pub_date": 1798346539.0,
+      "article_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
       "image": null,
       "description": null
     },
     {
-      "headline": "Old ASRock Bitcoin Mining Motherboard Gets A Second Life, Becomes A 72GB VRAM Local AI Inference Server To Process 600K Emails, All For Just $1,600",
-      "source": "Wccftech",
-      "source_url": "https://wccftech.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY1RvQ0ZrTFRvU2NnR1NaWmUxUEQ1c0FtUXVXbG1BSHEyMFNxVEhjOVBhSWtrZlBYUC1pVnBrV2ZFcVkwZko2QlJxUW1rQ0w3eTlLakpZZGY2c3Npby1HVHFKS2IwWnh1anM0NzN1S3dlYlFPZ2JWMXFrUDF1eExybmZHM3hKQUdaQ2ZORll4RdIBlAFBVV95cUxPV3d1UFZ1RkhhS2VIdmYyOVh3VHBTZjR1M3g2ZG1OaXBNZ3JUUDRvc1c0ZDBoV3d4NlhaUXBXaFNwSEhsR0tnNDRHVnY1WEtoTUZreEpGcFVKdEEwcTZlVlhYVXM3UzJDbVlLNGxSbXFydVZEWTlOOUFrUlJEb0hHTWhLS1ExaVNjMnlwZFFnT09sR0V6?oc=5",
-      "pub_date": 1798278036.0,
-      "article_url": "https://wccftech.com/asrock-bitcoin-mining-motherboard-72gb-vram-local-ai-server-1600/",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Old-ASRock-mining-motherboard-repurposed-1.jpg",
-      "description": "An old ASRock H510 Pro BTC+ Bitcoin mining motherboard gets a second life as a $1,600 local AI server with six Intel Arc B580 GPUs and 72GB of combined VRAM"
-    },
-    {
-      "headline": "Bitcoin Is Down for 2026. Is It a Buy for 2027?",
-      "source": "The Motley Fool",
-      "source_url": "https://www.fool.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN29VOVJWQ05tVEh4Y0xPVklhX0FQeFF3TTVEQWgyMGdJUElNZ3FQaXJxS2s2NGloWlR2WVBqWFFDVGVNRGZiUERmVzJ0SHU4VWZHUTc4dVUxUTBDcEhJWlFjTGE3SHJpdkFVazNybWNGNmo1LWJMWFNNWXVlVVNUUHczVE1MTk50SVZ6a0IwVjZEZw?oc=5",
-      "pub_date": 1798204082.0,
-      "article_url": "https://www.fool.com/investing/2026/12/25/bitcoin-is-down-for-2026-is-it-a-buy-for-2027/",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ff6e7979098738c5422a31f6d280cf575d19a7fcc-8000x4500.jpg&w=1200&op=resize",
-      "description": "Bitcoin's steep decline doesn't necessarily make it cheap."
-    },
-    {
-      "headline": "Beyond Bitcoin: Why Wall Street Is Warming to Hyperliquid's HYPE in the Crypto Winter",
-      "source": "Benzinga",
-      "source_url": "https://www.benzinga.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeVctVTQtWG9MeWNfM1FlR2hOVF91NkpWa213dmtZR3lXYkxXVlA4QldkUGRHWHRUeWoySHJIYUxCbFdncVdrSndrYW9tTWdrR2dCdUQzdF9CQ3NDdmMzZUdXYjRVdkgwSUhkWGtfbXZHdTdmdEEwRGZJYW9zcDlKMDA1V0hneUk1ajU0ODlKMEFiSTRNd1pfSzlaTnNmS0FxQzZpRGR5eXFoc2dEalFMeGNKSkdIamNvazhncGNzX2N1NTkyRGc1UjVn?oc=5",
-      "pub_date": 1798302712.0,
-      "article_url": "https://www.benzinga.com/crypto/26/12/64441776/beyond-bitcoin-why-wall-street-is-warming-to-hyperliquids-hype-in-the-crypto-winter",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Mid Sized Bitcoin Whales Are Down Just 2%. BTC Misses a $50K Close by $93",
+      "headline": "Bitcoin Mining Difficulty Falls 5.94%. Who Can Afford to Switch Back On?",
       "source": "TradingView",
       "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNa3JYRG5oQkdzZ0F0WnZGVkNpN2hSYzNTQnR2OW1BSEE2eWYzNG42ZURucklxNmFYeWM2T0gza2lncWNCblg4ZFlSTzNSdnVLNnJFdjZzOXk1UmVuRFhGcG5LbFR0M1AyYUUxS2FfNDdUUVVBeFJFOW9IWEFyUGdpeUZPU01NVEZobGwybmtMRlRTZ2hRZGRicEozbVBIV3BCcFAybjdjT1YzMHBxNndJcUUxREdNSHFXWEVaX0o0b3RodFFPZnc?oc=5",
-      "pub_date": 1798299412.0,
-      "article_url": "https://www.tradingview.com/news/newsbtc:294a399a9094b:0-mid-sized-bitcoin-whales-are-down-just-2-btc-misses-a-50k-close-by-93/",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRVZxT3ZmUmlxOFU3Rnd2ejR3YUJQbng4RXRGVTZwTDZ0UzE2a1ZneWJGWno0eXkxV0xZSnd3QlJubjlmR1U2WVJCY0NFeVctaDIzM3VtNUI0ZFc1OGlHcHpRYjJ6NVdCZlhWblBFeHppMm9tUi1tUjJLenBidFdta2VXOW84dFVkNlVUdXh1Q080Rjl3c0tqWC1XMGhtbUtibXVyNnNUam52LU9tNmJOOFhSQW5KZlM4U1A0bEhQTVBuYmloU1E?oc=5",
+      "pub_date": 1798354680.0,
+      "article_url": "https://www.tradingview.com/news/newsbtc:fd078d33f094b:0-bitcoin-mining-difficulty-falls-5-94-who-can-afford-to-switch-back-on/",
       "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "description": "Key takeawaysMid-sized Bitcoin whales are just 2% away from breaking even. The latest Bitcoin whale profitability data shows that holders of 1,000 to 10,000 BTC have nearly recovered their losses, while whales holding more than 10,000 BTC are already back in profit.Bitcoin missed a $50,000 daily cl\u2026"
+      "description": "Key takeawaysBitcoin mining difficulty fell 5.94% on Sunday, handing miners their second straight cut. For a company deciding whether to restart an idle rack of machines, the decision can turn on three tenths of a cent per kilowatt-hour.The Bitcoin difficulty adjustment took effect at block 981,792\u2026"
     },
     {
       "headline": "Bitcoin Heads for Its First Back-to-Back Losing Years",
       "source": "The Defiant",
       "source_url": "https://thedefiant.io",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYTNDN1AyTnJQN09ibTR0bGtvTXoxZHA1OWk2cDNZTTJCeWpHR3c3UlllRkhuSUxLRnc4b05GNWQ4cjVQc01Ea3VMV3RfWDNRTEpHNFp5eTF5anlxbnZLVHU4S1V1dlYtNFZxck9DTGhuTjNud2ZLQjB6Unl5OW9KTmtjT1RXUzZCY083X0JsQW8zZw?oc=5",
-      "pub_date": 1798351323.0,
+      "pub_date": 1798351269.0,
       "article_url": "https://thedefiant.io/news/markets/bitcoin-heads-for-its-first-back-to-back-losing-years",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZW1IZzRhUjBQYThMOEtyOGhKTEd2Zkk2QWw2R3ViNG9xZE9ISHJXNU9ZeXlEckFwMzc4aHNjNE1lSGtZaVhIY0hWWFN1MW8yTlJaNkRMYlBJOGFIOVlnY29qaEk1NlRLaGNXdjliQWw0SGZGMXFQR0owRDhZZURtV1JJNDNjRlAzZFlfb2ZpSlN5aFhLX1ZjQ2ZkOWRKcU1XYjBkNGVrTi1MX1QyWTJObVdYMA?oc=5",
+      "pub_date": 1798132203.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-24/bitcoin-climbs-above-48-000-as-oil-drops-quantum-concerns-ease",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Bitcoin\u2019s $10 Million Dream Meets a Nearly 50% Drop, Crypto Rally Loses Momentum and More: This Week in Crypto",
+      "source": "Benzinga",
+      "source_url": "https://www.benzinga.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUnRCeVBKUUptRE5YNmNIaVAxUm1ScndvaWdNbWxlYWNEaVpieUZNMnM3RC0tZmlfY21wS0Q3VHZ3ZWZBMnUtVEdTNGN6RlVLQ012dGliNFVaZEt3d2d2c2dLZ1NDN3FLVlZuSGQyWkFQNGw5ZkhUQlBmeWxMQWlnZEJ5cTFYV0p3b0t5Z0l0MDNUaW9ScXVDV0dlUkY?oc=5",
+      "pub_date": 1798379411.0,
+      "article_url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64442562/bitcoin-dogecoin-ethereum-crypto-2",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Bitcoin price eyes $50K, Ethereum approaches $1,600 as Pieverse rallies: Market watch",
+      "source": "Crypto News",
+      "source_url": "https://crypto.news",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9adGFla09OTXVQbjh4WENaOWg1V3RqbURUN2FkYThhMUduRHItS2RMMk5OVEpaLXdFSUd6bXR5V3lCMVhEdTR0YmVRSF9OazV4Q21UZUdqai1nQjFsNFJTMkstVV8wSjJic0Y2YXFyd2xRVDRrMGw5dw?oc=5",
+      "pub_date": 1798368831.0,
+      "article_url": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch/",
+      "image": "https://media.crypto.news/2025/11/crypto-news-Understand-this-hidden-force-behind-every-market-move-option04.webp",
+      "description": "Bitcoin price approaches $50,000 as Pieverse rallies nearly 10%, Ethereum nears $1,600, and the global cryptocurrency market cap reaches $1.8 trillion."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-27T09:52:48.523570+00:00"
+  "fetched_at": "2026-12-27T16:49:24.235506+00:00"
 }

@@ -3,14 +3,14 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-27T09:52:57.363736+00:00'
+updated: '2026-12-27T16:49:39.439587+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
+- videos
 - social
 - cryptocurrency
-- videos
 - news
 ---
 
@@ -18,9 +18,9 @@ data_types:
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 27, 2026 09:52 UTC):** Bitcoin price is $49,491.15. Price change: +0.7% (24h), +10.4% (7d), -16.2% (30d), -40.6% (90d), -43.3% (1y). Market cap is $1000.90B (rank #1). All-time high is $126,080.00 (-60.6% from current price). Crypto Fear & Greed Index is 16 (Extreme Fear). Top headline: "Opinion | The battle for bitcoin’s future is about to begin" (The Washington Post).
+**Summary (as of Dec 27, 2026 16:49 UTC):** Bitcoin price is $49,491.15. Price change: +1.0% (24h), +10.8% (7d), -15.9% (30d), -40.4% (90d), -43.1% (1y). Market cap is $1003.91B (rank #1). All-time high is $126,080.00 (-60.4% from current price). Crypto Fear & Greed Index is 16 (Extreme Fear). Top headline: "Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’" (Forbes).
 
-**Last Updated:** December 27, 2026 at 09:52 UTC  
+**Last Updated:** December 27, 2026 at 16:49 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -46,27 +46,27 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Chart
 
-**24h:** +0.7%  
-**7d:** +10.4%  
-**30d:** -16.2%  
-**90d:** -40.6%  
-**1y:** -43.3%  
+**24h:** +1.0%  
+**7d:** +10.8%  
+**30d:** -15.9%  
+**90d:** -40.4%  
+**1y:** -43.1%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $1000.90B
+**Market Cap:** $1003.91B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--60.6%
+-60.4%
 
 **All-Time Low:** $67.81
-+73246.1%
++73465.8%
 
 ---
 
@@ -157,75 +157,71 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
+**[Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’](https://www.forbes.com/sites/digital-assets/2026/12/27/satoshi-nakamoto-mystery-suddenly-deepens-as-bitcoin-price-braces-for-massive-2027-shock/)**
+
+Forbes • 4h ago
+
+---
+
 **[Opinion | The battle for bitcoin’s future is about to begin](https://www.washingtonpost.com/opinions/2026/12/25/ai-bitcoin-digital-currency-is-dead-long-may-it-live/)**
 
 Artificial intelligence is revealing the digital currency’s greatest strength to be its greatest weakness, too.
 
-The Washington Post • 1d ago
+The Washington Post • 2d ago
 
 ---
 
-**[AI Advances Push Toward Bitcoin Battle](https://www.newser.com/story/402298/ai-advances-push-toward-bitcoin-battle.html)**
+**[China plans another drastic Bitcoin move after 5 years](https://finance.yahoo.com/markets/crypto/articles/china-plans-another-drastic-bitcoin-181500637.html)**
 
-Debate over lost coins, encryption takes on urgency
+China proposes expanding the definition of crypto mining activities.
 
-Newser • 1d ago
-
----
-
-**[Privacy Coins Had Their Moment In 2026 As Bitcoin Sank — But Did The Whole Sector Win?](https://finance.yahoo.com/markets/crypto/articles/privacy-coins-had-moment-2026-090650799.html)**
-
-NEAR Protocol registered $5.1 billion in decentralized exchange volume over the past 30 days, beating Arbitrum’s $4.8 billion.
-
-Yahoo Finance • 46m ago
+Yahoo Finance • 22h ago
 
 ---
 
 **[BTC price news: Bitcoin zooms above $50,000 in Christmas rally](https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce)**
 
-CoinDesk • 1d ago
+CoinDesk • 2d ago
 
 ---
 
-**[Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’](https://www.forbes.com/sites/digital-assets/2026/12/25/satoshi-nakamoto-mystery-suddenly-deepens-as-bitcoin-price-braces-for-massive-2027-shock/)**
+**[Bitcoin ticks up near $50,000, but sentiment remains subdued](https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179)**
 
-Forbes • 1d ago
-
----
-
-**[Old ASRock Bitcoin Mining Motherboard Gets A Second Life, Becomes A 72GB VRAM Local AI Inference Server To Process 600K Emails, All For Just $1,600](https://wccftech.com/asrock-bitcoin-mining-motherboard-72gb-vram-local-ai-server-1600/)**
-
-An old ASRock H510 Pro BTC+ Bitcoin mining motherboard gets a second life as a $1,600 local AI server with six Intel Arc B580 GPUs and 72GB of combined VRAM
-
-Wccftech • 1d ago
+Investing.com • 12h ago
 
 ---
 
-**[Bitcoin Is Down for 2026. Is It a Buy for 2027?](https://www.fool.com/investing/2026/12/25/bitcoin-is-down-for-2026-is-it-a-buy-for-2027/)**
+**[Bitcoin Mining Difficulty Falls 5.94%. Who Can Afford to Switch Back On?](https://www.tradingview.com/news/newsbtc:fd078d33f094b:0-bitcoin-mining-difficulty-falls-5-94-who-can-afford-to-switch-back-on/)**
 
-Bitcoin's steep decline doesn't necessarily make it cheap.
+Key takeawaysBitcoin mining difficulty fell 5.94% on Sunday, handing miners their second straight cut. For a company deciding whether to restart an idle rack of machines, the decision can turn on three tenths of a cent per kilowatt-hour.The Bitcoin difficulty adjustment took effect at block 981,792…
 
-The Motley Fool • 1d ago
-
----
-
-**[Beyond Bitcoin: Why Wall Street Is Warming to Hyperliquid's HYPE in the Crypto Winter](https://www.benzinga.com/crypto/26/12/64441776/beyond-bitcoin-why-wall-street-is-warming-to-hyperliquids-hype-in-the-crypto-winter)**
-
-Benzinga • 17h ago
-
----
-
-**[Mid Sized Bitcoin Whales Are Down Just 2%. BTC Misses a $50K Close by $93](https://www.tradingview.com/news/newsbtc:294a399a9094b:0-mid-sized-bitcoin-whales-are-down-just-2-btc-misses-a-50k-close-by-93/)**
-
-Key takeawaysMid-sized Bitcoin whales are just 2% away from breaking even. The latest Bitcoin whale profitability data shows that holders of 1,000 to 10,000 BTC have nearly recovered their losses, while whales holding more than 10,000 BTC are already back in profit.Bitcoin missed a $50,000 daily cl…
-
-TradingView • 18h ago
+TradingView • 9h ago
 
 ---
 
 **[Bitcoin Heads for Its First Back-to-Back Losing Years](https://thedefiant.io/news/markets/bitcoin-heads-for-its-first-back-to-back-losing-years)**
 
-The Defiant • 3h ago
+The Defiant • 10h ago
+
+---
+
+**[Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease](https://www.bloomberg.com/news/articles/2026-12-24/bitcoin-climbs-above-48-000-as-oil-drops-quantum-concerns-ease)**
+
+Bloomberg.com • 2d ago
+
+---
+
+**[Bitcoin’s $10 Million Dream Meets a Nearly 50% Drop, Crypto Rally Loses Momentum and More: This Week in Crypto](https://www.benzinga.com/crypto/cryptocurrency/26/12/64442562/bitcoin-dogecoin-ethereum-crypto-2)**
+
+Benzinga • 2h ago
+
+---
+
+**[Bitcoin price eyes $50K, Ethereum approaches $1,600 as Pieverse rallies: Market watch](https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch/)**
+
+Bitcoin price approaches $50,000 as Pieverse rallies nearly 10%, Ethereum nears $1,600, and the global cryptocurrency market cap reaches $1.8 trillion.
+
+Crypto News • 5h ago
 
 ---
 
@@ -245,7 +241,7 @@ Artificial intelligence is revealing the digital currency’s greatest strength 
 
 Contribute to anthropics/crypto-notes development by creating an account on GitHub.
 
-⬆️ 4 • 💬 0 • 2d ago • [GitHub](https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade)
+⬆️ 4 • 💬 0 • 3d ago • [GitHub](https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade)
 
 ---
 
@@ -253,7 +249,7 @@ Contribute to anthropics/crypto-notes development by creating an account on GitH
 
 A folder of static files as a bootable x86-64 HTTPS server of a few KB. Serves https://15kb.org/ - FileSherlock/k15
 
-⬆️ 3 • 💬 2 • 19h ago • [GitHub](https://github.com/FileSherlock/k15/tree/bounty)
+⬆️ 3 • 💬 2 • 1d ago • [GitHub](https://github.com/FileSherlock/k15/tree/bounty)
 
 ---
 
@@ -289,7 +285,7 @@ Contribute to Croasdell/btc-php-quantum-proof development by creating an account
 
 **[Show HN: 16 years of Hacker News predictions (2010–2027) on a 3D timeline](https://news.ycombinator.com/item?id=51007466)**
 
-⬆️ 4 • 💬 1 • 4d ago • [momentlanes.app](https://momentlanes.app/?example=hn-predictions-history)
+⬆️ 4 • 💬 1 • 5d ago • [momentlanes.app](https://momentlanes.app/?example=hn-predictions-history)
 
 ---
 
@@ -297,7 +293,7 @@ Contribute to Croasdell/btc-php-quantum-proof development by creating an account
 
 A breakdown product of a common dietary fat may be a hidden trigger behind chronic itching in psoriasis and eczema. Scientists discovered that the molecule activates a receptor on sensory nerves, setting off a chain reaction that produces itch. Disrupting this pathway significantly reduced itching in mice.
 
-⬆️ 9 • 💬 0 • 13h ago • [ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261214215235.htm)
+⬆️ 9 • 💬 0 • 20h ago • [ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261214215235.htm)
 
 ---
 
@@ -311,7 +307,17 @@ Bitcoin Holders... THIS IS HUGE NEWS!! Watch Before January 1st! Unlock 15% Depo
 
 📺 Altcoin Daily
 
-👁️ 37K • 👍 1K • 💬 87 • ⏱️ 12:55 • 9h ago
+👁️ 51K • 👍 1K • 💬 109 • ⏱️ 12:55 • 16h ago
+
+---
+
+**[Bitcoin: Rare, EXTREMELY Bullish Signal Just Flashed!](https://www.youtube.com/watch?v=UzSHBN38-rk)**
+
+Join the Crypto Kids Club: https://t.me/CryptoKidsClubBot WEEX: https://cryptokid.io/WEEX-Bonus Create Your Account!
+
+📺 Crypto Kid
+
+👁️ 5K • 👍 259 • 💬 11 • ⏱️ 5:18 • 7h ago
 
 ---
 
@@ -321,7 +327,17 @@ In 1997, more than a decade before anyone heard the word "Bitcoin," two men wrot
 
 📺 Simply Bitcoin
 
-👁️ 43K • 👍 1K • 💬 68 • ⏱️ 14:00 • 19h ago
+👁️ 47K • 👍 1K • 💬 80 • ⏱️ 14:00 • 1d ago
+
+---
+
+**[Raoul Pal &amp; Lyn Alden : &quot;BTC Is About To Make A MASSIVE Move In 2027&quot; | New Crypto Prediction](https://www.youtube.com/watch?v=ha0SoYV8Qzk)**
+
+My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
+
+📺 Crypto Nutshell
+
+👁️ 6K • 👍 97 • 💬 7 • ⏱️ 25:32 • 11h ago
 
 ---
 
@@ -331,47 +347,7 @@ In 1997, more than a decade before anyone heard the word "Bitcoin," two men wrot
 
 📺 Simply Bitcoin
 
-👁️ 37K • 👍 1K • 💬 149 • ⏱️ 59:58 • 1d ago
-
----
-
-**[Bitcoin: The Ghost of Christmas Past](https://www.youtube.com/watch?v=Y9GgouRfpk0)**
-
-Into The Cryptoverse Premium SALE (Use Code HOLIDAY at checkout) — Quantitative market analysis, proprietary risk metrics, ...
-
-📺 Benjamin Cowen
-
-👁️ 175K • 👍 6K • 💬 162 • ⏱️ 13:24 • 1d ago
-
----
-
-**[Bitcoin&#39;s Price Has a Gatekeeper](https://www.youtube.com/watch?v=_rbYssaOZX0)**
-
-Bitcoin was supposed to be outside the financial system's control. One trading firm sits right in the middle of it. Jane Street made ...
-
-📺 Andrei Jikh
-
-👁️ 74K • 👍 1K • 💬 35 • ⏱️ 1:05 • 1d ago
-
----
-
-**[Matt Hougan :&quot;&quot;People Don’t Know How Massive 2027 Will Be for Crypto&quot;](https://www.youtube.com/watch?v=VJNMVTazM2w)**
-
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
-
-📺 Crypto Nutshell
-
-👁️ 29K • 👍 399 • 💬 27 • ⏱️ 23:19 • 17h ago
-
----
-
-**[Is Bitcoin’s Rally to $50K a Bull Trap? | Mike McGlone](https://www.youtube.com/watch?v=NbG9YFAcBNE)**
-
-Bitcoin is back near $50000, but is this the beginning of a recovery or another bull trap? When Bloomberg Intelligence senior ...
-
-📺 Cointelegraph
-
-👁️ 29K • 👍 254 • 💬 51 • ⏱️ 24:17 • 1d ago
+👁️ 39K • 👍 1K • 💬 158 • ⏱️ 59:58 • 1d ago
 
 ---
 
@@ -381,27 +357,47 @@ TRADE ON BYDFI, YUBIT, ETC! THE LINKTREE HAS ALL THE LINKS YOU NEED! https://lin
 
 📺 My Financial Friend
 
-👁️ 18K • 👍 459 • 💬 44 • ⏱️ 14:56 • 20h ago
+👁️ 19K • 👍 473 • 💬 46 • ⏱️ 14:56 • 1d ago
 
 ---
 
-**[Bloomberg’s Eric Balchunas: The Greatest Crypto Reset Has Begun](https://www.youtube.com/watch?v=EXma4Dr5aLM)**
+**[If Cuba Gets Hit, Watch Bitcoin First](https://www.youtube.com/watch?v=VDEAaR1r9y4)**
 
-Crypto Veteran Eric Balchunas reveals 2027 crypto forecast & MORE!. Follow: https://x.com/EricBalchunas Eric's Book: ...
+PriceSync presents the last 12 hours in the markets • At least 22 U.S. tanker planes flew to Florida in a day, by AFP's count.
 
-📺 Altcoin Daily
+📺 PriceSync
 
-👁️ 65K • 👍 1K • 💬 77 • ⏱️ 43:03 • 1d ago
+👁️ 689 • 👍 6 • 💬 1 • ⏱️ 3:00 • 4h ago
 
 ---
 
-**[🔴 LIVE | Bitcoin &amp; Gold | Reversal Trading Setup | 9:00AM -11:00 AM | 27 DECEMBER 2026](https://www.youtube.com/watch?v=irrdz5c60rg)**
+**[🔴 ALERTA: ¡Se acaba de producir un MISTERIOSO MOVIMIENTO en Bitcoin antes del Lunes!](https://www.youtube.com/watch?v=N04CKWRmCgc)**
 
-LIVE | Bitcoin & Gold | Reversal Trading Setup| 9:00 AM -11:00 AM | 27 DECEMBER 2026 #BitcoinTrading #GoldTrading ...
+Una misteriosa ballena ha cambiado casi 6.000 BITCOINS por ETHEREUM. ¿Qué está anticipando? Analizamos si estamos ante ...
 
-📺 The Reversal Trader
+📺 Fran Ruiz
 
-👁️ 13K • 👍 325 • ⏱️ 2:44:17 • 2h ago
+👁️ 4K • 👍 426 • 💬 10 • ⏱️ 12:26 • 2h ago
+
+---
+
+**[🚨 COINBASE EXPLOITED?! $80 MILLION CHRISTMAS CRYPTO DISASTER! XRP NEWS!](https://www.youtube.com/watch?v=5jjIHQM-F_o)**
+
+COINBASE EXPLOITED?! $80 MILLION CHRISTMAS CRYPTO DISASTER! XRP NEWS! Coinbase just confirmed corporate funds ...
+
+📺 CryptoWendyO
+
+👁️ 12K • 👍 480 • 💬 45 • ⏱️ 18:51 • 1d ago
+
+---
+
+**[Bitcoin Is About To Fool Everyone Again](https://www.youtube.com/watch?v=SSkRDTbQ26Y)**
+
+Bitcoin Is About To Fool Everyone Again FREE Crypto Updates & Trade Setups on Telegram: https://t.me/mistercryptolimited ...
+
+📺 Mister Crypto
+
+👁️ 5K • 👍 126 • 💬 17 • ⏱️ 12:50 • 8h ago
 
 ---
 

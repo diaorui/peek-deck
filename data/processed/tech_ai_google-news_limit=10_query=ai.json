@@ -5,44 +5,14 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "If you fear AI will kill arts degrees, you\u2019ll hate what\u2019s happening in China",
-      "source": "CNN",
-      "source_url": "https://www.cnn.com",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZV9RUXUzWXVLUGV3eEZ2WDJWbVktamF3VGRMaGVBWEhpUk11S09DTXlJNDVCeGhOQjMzblE4bW1nVUt5aUowVEVHZExwakxRbHdLRlhpUlB6SUhZUHZOd1VvS3BZaGxJOGFjbWhPQTdYdEV3VkhJV056MkhsZjNoeg?oc=5",
-      "pub_date": 1798261544.0,
-      "article_url": "https://www.cnn.com/2026/12/26/china/ai-killing-arts-degrees-china-intl-hnk",
-      "image": "https://media.cnn.com/api/v1/images/stellar/prod/ai-china-degrees-hp.jpg?c=16x9&q=w_800,c_fill",
-      "description": "As artificial intelligence forces its way into every area of human life, many teachers and students of the humanities in America shudder to imagine a future when universities give up on things like art, literature or politics."
-    },
-    {
-      "headline": "Your AI Agent Isn\u2019t Working for You",
-      "source": "The Atlantic",
-      "source_url": "https://www.theatlantic.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQclJiR2FCZzFGVzBMZ0lJTW5BV0xJeEdBS2tZcmRqZTA4VTNZeXRTTFN1TjhEZ2lqaHQ4eU9RRTlNa0lzSGh2V0huRFNaSjVfNERod2lfWl9TdUIydG41X2ZtV3VJZ0JRVlFGamU3X0hEV0c5b0VoZTJMRUxQeXlFTWlobkRvLWpEeTd6SXpya0RxVnY1ZnFDaA?oc=5",
-      "pub_date": 1798286400.0,
-      "article_url": "https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "The Next Frontier in AI Is Intimacy",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSEJudU9idTlkdVg3ZlVPU0hadXI5dFhVNi05bzFQOUhNb2czLUlsM2RaSWhfek5yd2w2RlBRN1ZmenFxN0ZkaVZWVDFtN0dUaHFUdGtOckpRcTlncHRib1JlSGtvLVA2UHpaQ1BtMjNHRWtHRjBvX1R1Q2JOOGdUY1MxRXo4bm9PV3NFQlNWMlZ6R3N4dndEYnNEMzBFYVRzUTJ6UHAydVJRUQ?oc=5",
-      "pub_date": 1798362001.0,
-      "article_url": "https://www.bloomberg.com/news/newsletters/2026-12-27/how-ai-companions-are-reshaping-love-aging-and-grief",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "How doctors\u2019 AI note-takers can generate surprise bills for patients",
-      "source": "The Washington Post",
-      "source_url": "https://www.washingtonpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYU5Pd01feWRFMWY2WmIzblBiemQ1RWFFaUlIUWVyU1lnZTZMcTdXbm1zQkcxek1RRUd6b25scmVwWWYxdzdWQ1RlNWZzalp6enRnWE12V2c0UG1VN0pqQnZiQVA4bDRiS0RnWGpLNGYwcDdIaTRTOHBRNV8wLWRVeWJUQ0NjTkJJazFlMDAzV0N2U05Uc20tQUJwM3VTSHUyNWxQdnJXaWQtZUdZSkUtRmlvQQ?oc=5",
-      "pub_date": 1798279383.0,
-      "article_url": "https://www.washingtonpost.com/health/2026/12/26/how-doctors-ai-note-takers-can-generate-surprise-bills-patients/",
-      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/GFT6XFXKUMW2SQWU5PZG73FBKY.jpg&w=1440",
-      "description": "One patient owed over $700 after her appointment bill included a test she never took."
+      "headline": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPME02cnhsNU5SVlZ1bVg3M19DeW1oazgtSXd2aWlfUkZCaWtWQ01xM2d4VjJFa0dYQXBDM3NBQzNaUkNRTkJvMHREaHNOUlZlV25jTVNrMkJGU01ZTmJaVDBJQzQ4aGNOb0JLYWFfQWZxTFZNaU1Mb3FUUTZ1aE53RHJmU3pDRVFOaUZTdHcySHFyUE9oNHItVjUtOTE2aVlxQ2RDd1J5ZVI?oc=5",
+      "pub_date": 1798380120.0,
+      "article_url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+      "image": "https://i.guim.co.uk/img/media/8c2cad3fdda13e7f7e998f58c8f4c8bea56dd5f6/0_238_2400_1919/master/2400.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d6ce60f0e7bdbe8911b4a2d359c3dcf8",
+      "description": "We\u2019ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative"
     },
     {
       "headline": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
@@ -55,56 +25,86 @@
       "description": null
     },
     {
-      "headline": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXdueHdFZjEtZC1OS2psYmVrNktTOGZpbWtnNV9HSkoyR004VXJfTFpyVGw0Tk55a1JEcGNhNXhpWnZ4Nzlfakt5UEtnQzR3dlJINjAtRjR5eE5CT18wRnQzQ2V6MklKd0txM1pLd2RQVG5CZVQxSkVpTGRYRkJOc2pR?oc=5",
-      "pub_date": 1798138486.0,
-      "article_url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+      "headline": "AI Hackers Breach Over 50 Chinese Payment Firms, Putting Cybersecurity Stocks in Focus",
+      "source": "TipRanks",
+      "source_url": "https://www.tipranks.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNajhXZkZuT21vQ0FHTHV6UWZmcWZmZUkyN3hIUnRKdTQ3am14M1hJTzNQZ24yQm9ZMlRqVTFUMXQ1blI0ZXJrcDNXSktzMjdkWEdyNXJINDczRjY2el9udWtmQVV2dUJwZ3J6RGI3akJjanJNOXRZRXp6c0FBUGRjVEtFUzFfUThCY0tfdV9nSnFTTUFNWjc0RnpHcUpLdGxFUmRHYTdtcHBuLWpKYnoxS3QtYmdHZw?oc=5",
+      "pub_date": 1798367336.0,
+      "article_url": "https://www.tipranks.com/news/ai-hackers-breach-over-50-chinese-payment-firms-putting-cybersecurity-stocks-in-focus",
       "image": null,
       "description": null
     },
     {
-      "headline": "Simple steps that can help block cyberattacks",
-      "source": "WCVB",
-      "source_url": "https://www.wcvb.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRlNxVWVGb19rZEgtZ1FER0RpcEpZMEJjRkhOQlNBM1FQNkhZcWEtM3hOLURTS1VHMDhZZnJJYUg4R1JFWS1FX1RpQlI1ZlR1aWtFamZYUEF1TjlRbnlmTU9ibnZFQTYzb2lOVXN6TEhHTWVTNmprQllEVWNDRUJORnFWd3hqc1FmSVR0OWpMTQ?oc=5",
-      "pub_date": 1798294140.0,
-      "article_url": "https://www.wcvb.com/article/ai-driven-cyberattacks-rise-across-us-1797872350/74761573",
-      "image": "https://kubrick.htvapps.com/htv-prod/images/e0fcc79f-a37f-46ab-810c-3f8f5b6f8b8c.png?crop=0.998xw%3A1.00xh%3B0.00160xw%2C0&resize=1200%3A*",
-      "description": "With federal agencies among the latest AI-linked cyberattack targets, one expert says smaller organizations could be next."
+      "headline": "AI-powered hackers hit Chinese enterprise payment systems: report",
+      "source": "South China Morning Post",
+      "source_url": "https://www.scmp.com",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcWdyUFF3N05waksybkRXVmtrMlA1SlQ0YndIbkloNnJaNU5RSEJCaHh2Q0k1RC0xSWY0cFF1OTlxWW5mZlpnOVpncnhuUlBDakhjajBnT1psaGZDYlliZmRHTmpLTzdwMWZNd2xJWXhKX2VvdmZkampVMXJZdncybEZvamgyNkJjZEV4NjBjcmRsamxjcE1YQTFVNEZ5VVhaUlB5aVFBcERUOWFqOGs3dDBVQldMaUpZR0E1TUVUU2ZUM01wX0dfYWZhNG1id1NKZWI1StIB1AFBVV95cUxNSW9jelByZU4tU2xFR0NTalU2Q3ZiU3lTVzhwYk96ekpVWFlXWHBfRFVLY2RHTWxBWGFmVGVTRnNtMl9LLU00UTBhNFhDeTBXMUZ2WG1TRUxEZUZTSVdrTmZIN2VGa1oxTEF3TTVER2NqU1NlZ0FaWFR6dWhyRktOdEcxUUQ0RVoxV3FrU20zTFZfcy13U3d0TXdiRlZQZkNKV0Vtc1Z0VndkeUY0TXNzakdRR19XNzdTT2ZtVThvcGJBX01UUHRieUtWZU9MTUtWQ1Z6WA?oc=5",
+      "pub_date": 1798367995.0,
+      "article_url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXNiYXJfNU13bms4cFZxMzd4RGFDd0tMNmdJZm16dlBwVUl0OTVyaGNMbUY1Y0tiZGdlNGhFLUpwcU10UjRjazdWOVJ1X1ZnVzRJS1ZyWnF4OFZEbnYtZWdzdlIxeEtFUHlTVWpjcTdvamdfTzNQMTZxQS1rRklQTzU1VnF5RDRHX0xTSHpzaUVFM1JxdWt1WmpBRWR5Qk9GTEhzdTUxRXBXd3M?oc=5",
-      "pub_date": 1798309512.0,
-      "article_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
-      "description": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+      "headline": "Claim: AI May Peak In The Next Three Years",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUTVfaE5Ickt1aXB4bWlhMW43M2ZyeEVoN0lWRnRicVhNYS1SRkt2REN0eHE4SmVjeXBwV01pX3JXWEhtTTZhYzVacC1ReUY2dkVqQUtxbHgxNmNvU3c1R1FqcElxRXpUWlpwS1R0U1I2YWZ2eS04WjR3LUNROE16QkVMU0RpMmJQOGxlcC1VX1lVYS1HWjdTeWN2b0s?oc=5",
+      "pub_date": 1798388828.0,
+      "article_url": "https://www.forbes.com/sites/joemckendrick/2026/12/27/claim-ai-may-peak-in-the-next-three-years/",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "Google's AI-powered traffic light project aims to save drivers time and gas",
-      "source": "ABC7 Los Angeles",
-      "source_url": "https://abc7.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLUttTmJCYTJmMjZ6VWo5em0yWWg0eF9lYXVNaVNDMVBYaW5yZ0pvVVE0ZnZxMjhNaG1DMFJrVHNPT0EyWWxFZE5WVFpKeURYVXZqT0VNYVdXWTBEczVrQy1waHRPT3d4ZXhRN0djbUdBUElQREVqV2RkR1d1NExFX01haWZVTHNjTjZhUHB6M096cUZnX2xrYzM4QkdXczZzblE?oc=5",
-      "pub_date": 1798334553.0,
-      "article_url": "https://abc7.com/story/googles-ai-powered-traffic-light-project-aims-save-drivers-time-gas/20198398/",
-      "image": "https://cdn.abcotvs.com/dip/images/20198419_122626-kabc-ai-traffic-lights-tn-img.jpg?w=1600",
-      "description": "Google is using artificial intelligence to reduce traffic congestion, helping drivers spend less time at red lights while saving gas and money."
+      "headline": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds",
+      "source": "The Detroit News",
+      "source_url": "https://www.detroitnews.com",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORFhxSDUtX0kxMXAtVFRhektjWkFoTERZSmhVWkIzNlU4WE1sNnBjLUtQY0JGSXlHTkNlRVRCM21YT2dmSTExNVF1c1MtSlBrcklHOWhKUE5BbmlJYlhUM0psSFdWMkVSdkoyQ0tQR1U5aFVndWR4VjllRHBaeDlMVElPbHk2R3BTN243LVU0MnhWTTJBX1J4T0hqYk1USUs3TThwX2tDMGQ0WkZLcXN4UFFwcGphaXJKY25IRFJoVkV1SU5HcTNDeURXbHhmUzdsRF9OTg?oc=5",
+      "pub_date": 1798388523.0,
+      "article_url": "https://www.detroitnews.com/press-release/story/213981/german-startup-scanlane-launches-ai-concierge-that-hotels-can-set-up-in-30-seconds/",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
-      "source": "IEEE Spectrum",
-      "source_url": "https://spectrum.ieee.org",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GMG1MUF83ZzljV3JZNFA0TFY5UlUyQUw5cUk0YzF4bms1YlNwNlZIenZKNWFFSVQyOVhyWndNZlk2b1lPSDFKWld3X3JZQWF1YWw4?oc=5",
-      "pub_date": 1798185600.0,
-      "article_url": "https://spectrum.ieee.org/analog-ai-chips",
-      "image": "https://spectrum.ieee.org/media-library/abstract-colored-waves-and-translucent-rectangles-on-a-dark-textured-background.png?id=68935925&width=1200&height=600&coordinates=0%2C446%2C0%2C446",
-      "description": "Engineers repurpose the low-power tech for large language models"
+      "headline": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027.",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUGphYWlldkhSVHdfTi1DcVZFd21ua0V6SnB2aWxZamZVMlVLWHlQU0xrQlNSQXg3VnZvbUJYNHRtZkMzQUI4aDN3Ymw3ajVoNDdsbXhGV1kxWmN6UTFDWmg5MWZkUm1PWmRnVV8xMjF6czdVTEs4MWU1TkdxcWFwNXNYMTA1LXU2WjJwZ0NwUDM1R3c0eFVHZzFBRjZDN0xlMlh0SjR3?oc=5",
+      "pub_date": 1798388281.0,
+      "article_url": "https://www.fool.com/investing/2026/12/27/beyond-nvidia-and-amazon-3-ai-stocks-i-d-love-to-buy-in-2027/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fecc2bfc928fa975d8f53e28ff9e6eed6e9f23a4c-1672x941.png&w=1200&op=resize",
+      "description": "These three companies could be big winners from the AI boom, but I'm waiting for more attractive entry prices."
+    },
+    {
+      "headline": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVFF3OUdrZG5CV3VIdmMzWjZKVmtkNDB2NjBwb2ZrQl9Cc3M4Y1hMUC1HeVQwdkNKSXQwY0dqT2lWcXcwQmNZNHpPOVRlMFlublRqMkZxVHFYT3RIZWtJZ3UxeXZOLWVTSWFGUUU5SVdzQW9mMy1uNjVDeXRvLXZkME4yNGljd20yYlMwT1pNMzBEaVNST3c?oc=5",
+      "pub_date": 1798365706.0,
+      "article_url": "https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "\u2018Godfather of AI\u2019 warns world risks a \u2018very bleak future\u2019 if AI isn\u2019t adequately controlled - ABC News",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "source_url": "https://abcnews.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmM1SFZrYXlhNHBwRG8yQkpFZU1vUkp2X3AzVUY4bkRkekJLV29FbkVlazQ2a1VCQVlZQlRxOHcyd3lKd3VFZ2w3OFNFUVVmRFZEN2FLcDU5ZUpwaV9IU0tHWnBKWjE1VUxEdHpXcWl6UFdrUzdFMlZsVGZTT1UtX29RdjBBaEtnTzJSa0lHUHRVOTd0LWNuQWFn0gGfAUFVX3lxTE5QREVtWTJqSHlmYjBpQi1VZ0VhU2FPZTRocTFIbVp4Q3FYcFBoWkROeEFPUzJzai1jV3B0ZXRHMmNGTzJGd0NfUGJ2UHZsc2FqbjZtV21WazJQeEcxWnNaR3BRY0Q0aHhVd19mQVFjaWRicUxqYUQ2X3RMaGZvSVk3NXhJcTIyNXZaeVFVYndYd1VVYkNZQllseWk5NXFodw?oc=5",
+      "pub_date": 1798366178.0,
+      "article_url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+      "image": "https://i.abcnewsfe.com/a/cefbd987-9d2c-4dd9-b84d-6c7006c37182/geoffrey-hinton-gty-jt-261219_1797708114783_hpMain_16x9.jpg?w=1600",
+      "description": "Nobel laureate Geoffrey Hinton, Sen. Bernie Sanders and consumer advocate Erin Brockovich appear on a special edition of \"This Week,\" AI: The Promise & the Peril."
+    },
+    {
+      "headline": "AI is done waiting for your prompts, heralding a new era",
+      "source": "Axios",
+      "source_url": "https://www.axios.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tM2F3d0dzZjlSQ0ttWmFhbXVIRUZSUWQtZzRQQk1XT1dTSWJEWjdlaERlUW5wV2M4RUxLZ0hUZGlYdlowZGdHWnZxMy1KWTBfTUVfbnMyZ1NDZXBSY2dZRTRlS09zczg1LUpsLQ?oc=5",
+      "pub_date": 1798379738.0,
+      "article_url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
+      "image": null,
+      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-27T09:52:46.633580+00:00"
+  "fetched_at": "2026-12-27T16:49:37.629567+00:00"
 }
