@@ -3,7 +3,7 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-27T21:16:08.042846+00:00'
+updated: '2026-12-28T01:29:35.405262+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
@@ -18,9 +18,9 @@ data_types:
 
 AI news, discussions, and developments
 
-**Summary (as of Dec 27, 2026 21:16 UTC):** Top headline: "AI debt insurance cost surges to record level" (Financial Times).
+**Summary (as of Dec 28, 2026 01:29 UTC):** Top headline: "AI debt insurance cost surges to record level" (Financial Times).
 
-**Last Updated:** December 27, 2026 at 21:16 UTC  
+**Last Updated:** December 28, 2026 at 01:29 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -125,55 +125,51 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 **[AI debt insurance cost surges to record level](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1)**
 
-Financial Times • 4h ago
+Financial Times • 8h ago
 
 ---
 
-**[Can we just not? A manifesto on defeating the AI apocalypse with laziness](https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not)**
+**[Trump says he will not sign bill that puts tight limits on AI chip exports](https://www.bbc.com/news/articles/cr4ggw79p2qvo)**
 
-We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative
+Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.
 
-The Guardian • 7h ago
-
----
-
-**[AISA Launches AI Fluency Assessment for Teams to Show How Well People Use AI](https://www.freep.com/press-release/story/286187/aisa-launches-ai-fluency-assessment-for-teams-to-show-how-well-people-use-ai/)**
-
-Each employee is scored in a 20 to 40 minute conversation with an AI interviewer. Results roll up by team, aim training
-
-Detroit Free Press • 1h ago
+BBC • 2h ago
 
 ---
 
-**[Why AI Can’t Replace Fitness Coaches According To Garmin’s New Buy-Out](https://www.forbes.com/sites/andrewwilliams/2026/12/27/why-ai-cant-replace-fitness-coaches-according-to-garmins-new-buy-out/)**
+**[Trump says he won’t sign AI chips export control bill but it will become law without him](https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him)**
 
-Forbes • 1h ago
-
----
-
-**[‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t adequately controlled - ABC News](https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111)**
-
-Nobel laureate Geoffrey Hinton, Sen. Bernie Sanders and consumer advocate Erin Brockovich appear on a special edition of "This Week," AI: The Promise & the Peril.
-
-ABC News - Breaking News, Latest News and Videos • 11h ago
+PBS • 3h ago
 
 ---
 
-**[‘Godfather of AI’ warns AI has little incentive to ‘keep us around’](https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster/)**
+**[Trump says he will not veto bill to toughen controls on AI chip exports](https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation)**
 
-The Hill • 4h ago
+President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US
+
+The Guardian • 50m ago
 
 ---
 
-**[‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances](https://www.kare11.com/article/news/nation-world/godfather-of-ai-geoffrey-hinton-warns-ai-risks/507-273948e9-7545-4115-b07f-48ede2d2ea8b)**
+**[Musk Says AI That Outperforms Humans Could Arrive in 2027](https://www.pymnts.com/news/artificial-intelligence/2026/musk-says-ai-that-outperforms-humans-could-arrive-in-2027/)**
 
-kare11.com • 1h ago
+Elon Musk says artificial intelligence could surpass humans in every field in 2027. “Digital super intelligence will exceed almost all (maybe all) humans
+
+PYMNTS.com • 6m ago
+
+---
+
+**[Binance’s North Korean Hackers Used American AI Tools](https://www.pymnts.com/cybersecurity/2026/binances-north-korean-hackers-used-american-ai-tools/)**
+
+In October, hackers tied to North Korea stole $6.3 billion from Binance. It was the biggest such heist ever recorded, but not the first time North Korean
+
+PYMNTS.com • 29m ago
 
 ---
 
 **[Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?](https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html)**
 
-The New York Times • 11h ago
+The New York Times • 15h ago
 
 ---
 
@@ -181,13 +177,23 @@ The New York Times • 11h ago
 
 Key TakeawaysNvidia CEO Jensen Huang says Nvidia will be “a frontier AI model company,” putting it on the same turf as OpenAI, Anthropic, Alphabet’s Google and SpaceX’s xAI. SpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027, about a third of Nvidia’s expected sales next fiscal year.
 
-Yahoo Finance • 5h ago
+Yahoo Finance • 9h ago
 
 ---
 
-**[AI is done waiting for your prompts, heralding a new era](https://www.axios.com/2026/12/27/proactive-ai-agents-prompts)**
+**[Can we just not? A manifesto on defeating the AI apocalypse with laziness](https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not)**
 
-Axios • 7h ago
+We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative
+
+The Guardian • 11h ago
+
+---
+
+**[‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t adequately controlled - ABC News](https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111)**
+
+Nobel laureate Geoffrey Hinton, Sen. Bernie Sanders and consumer advocate Erin Brockovich appear on a special edition of "This Week," AI: The Promise & the Peril.
+
+ABC News - Breaking News, Latest News and Videos • 15h ago
 
 ---
 
@@ -199,15 +205,7 @@ Axios • 7h ago
 
 Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.
 
-⬆️ 1160 • 💬 458 • 1d ago • [Epoch AI](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
-
----
-
-**[A full 0-click AirDrop chain from a TLS bug](https://news.ycombinator.com/item?id=51043148)**
-
-A full 0-click AirDrop chain from a TLS bug, plus a second attack using stolen device credentials.
-
-⬆️ 455 • 💬 135 • 2d ago • [Calif](https://calif.io/research/airdrop)
+⬆️ 1171 • 💬 465 • 1d ago • [Epoch AI](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
 
 ---
 
@@ -215,7 +213,7 @@ A full 0-click AirDrop chain from a TLS bug, plus a second attack using stolen d
 
 Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI.
 
-⬆️ 454 • 💬 233 • 11h ago • [Nippon.com](https://www.nippon.com/en/articles/-/58275)
+⬆️ 515 • 💬 250 • 16h ago • [Nippon.com](https://www.nippon.com/en/articles/-/58275)
 
 ---
 
@@ -223,21 +221,19 @@ Amid great strides in artificial intelligence, the Japanese dictionary publisher
 
 Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.
 
-⬆️ 292 • 💬 205 • 7h ago • [Epoch AI](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
+⬆️ 351 • 💬 280 • 12h ago • [Epoch AI](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
 
 ---
 
 **[Ask HN: How are you hoping to build a business in the AI era?](https://news.ycombinator.com/item?id=51063812)**
 
-⬆️ 211 • 💬 346 • 1d ago
+⬆️ 217 • 💬 350 • 1d ago
 
 ---
 
-**[US bill would require identity checks to download certain AI models](https://news.ycombinator.com/item?id=51068225)**
+**[AI debt insurance cost surges to record level](https://news.ycombinator.com/item?id=51077249)**
 
-The proposed TRACE Act would require AI distribution platforms to collect and retain identity information from users accessing certain AI models.
-
-⬆️ 134 • 💬 73 • 21h ago • [Biometric Update | Biometrics News, Companies and Explainers](https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models)
+⬆️ 175 • 💬 106 • 6h ago • [ft.com](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de)
 
 ---
 
@@ -245,7 +241,21 @@ The proposed TRACE Act would require AI distribution platforms to collect and re
 
 Rapid model enablement, strong inference performance, and an open software ecosystem built for the next generation of AI.
 
-⬆️ 132 • 💬 66 • 16h ago • [Intel](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html)
+⬆️ 143 • 💬 69 • 20h ago • [Intel](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html)
+
+---
+
+**[US bill would require identity checks to download certain AI models](https://news.ycombinator.com/item?id=51068225)**
+
+The proposed TRACE Act would require AI distribution platforms to collect and retain identity information from users accessing certain AI models.
+
+⬆️ 136 • 💬 73 • 1d ago • [Biometric Update | Biometrics News, Companies and Explainers](https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models)
+
+---
+
+**[Things AI won't do in 2027](https://news.ycombinator.com/item?id=51077159)**
+
+⬆️ 101 • 💬 95 • 6h ago • [arnoldkling.substack.com](https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027)
 
 ---
 
@@ -254,12 +264,6 @@ Rapid model enablement, strong inference performance, and an open software ecosy
 How Google built a governed data center supply chain AI platform using ADK, Gemini, Spanner, BigQuery, and Remote MCP for operators and IDE builders.
 
 ⬆️ 81 • 💬 9 • 2d ago • [developers.googleblog.com](https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/)
-
----
-
-**[Things AI won't do in 2027](https://news.ycombinator.com/item?id=51077159)**
-
-⬆️ 80 • 💬 75 • 1h ago • [arnoldkling.substack.com](https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027)
 
 ---
 
@@ -275,33 +279,63 @@ A survivor's guide to coding when the robots are helping (badly)
 
 ## YouTube Videos: "ai"
 
-**[DeepSeek Is Taking Over the AI Industry 💀🇨🇳](https://www.youtube.com/watch?v=RNmv2MvUiXU)**
+**[Is it too late to slow down the AI race?](https://www.youtube.com/watch?v=PwEQuQYn0ZY)**
 
-DeepSeek is dominating the AI leaderboard, and China is celebrating like there's no tomorrow The AI race is getting WILD.
+Predictions of superintelligence taking over humanity or AI agents going rogue are just some of the fears AI safety experts have ...
 
-📺 PCFUNSTORE
+📺 CNN
 
-👁️ 11K • 👍 513 • 💬 36 • ⏱️ 0:18 • 8h ago
-
----
-
-**[How Close Are We to the Last AI Built by Humans?](https://www.youtube.com/watch?v=3kNxyLt-NH8)**
-
-Anthropic just revealed Model 8, an internal AI model that its own researchers were banned from using to help build the next ...
-
-📺 StudyTech AI
-
-👁️ 13K • 👍 106 • 💬 19 • ⏱️ 25:42 • 23h ago
+👁️ 97K • 👍 575 • 💬 301 • ⏱️ 7:28 • 5h ago
 
 ---
 
-**[I deleted my most viewed video because of AI](https://www.youtube.com/watch?v=Zy65ejX3lcA)**
+**[The police’s terrifying new AI spy vans](https://www.youtube.com/watch?v=VpL1e-FJuvI)**
 
-All animation in this video was animated by hand, on pencil and paper (unless otherwise specified). Animators: Me @chromajoma ...
+That Chevy Tahoe rolling past you isn't always just an SUV. I look into Cognyte, the Israeli surveillance firm quietly turning police ...
 
-📺 Noodle
+📺 Moreno Diz
 
-👁️ 1.3M • 👍 102K • 💬 9K • ⏱️ 16:01 • 1d ago
+👁️ 297K • 👍 5K • 💬 1K • ⏱️ 18:04 • 1d ago
+
+---
+
+**[Eric Weinstein: What AI Will Do in 2027](https://www.youtube.com/watch?v=IGtJ_O40qXY)**
+
+Eric Weinstein, a mathematician who knows the people building artificial intelligence, says what is about to happen is so big that ...
+
+📺 The Learning Brief
+
+👁️ 163K • 👍 2K • 💬 316 • ⏱️ 38:50 • 1d ago
+
+---
+
+**[Trump says he won’t sign the AI chip export bill, but won’t veto it either](https://www.youtube.com/watch?v=gRYIdCJFgp8)**
+
+President Trump announced Sunday that he will neither sign nor veto the AI chip export bill. In a lengthy Truth Social post, Trump ...
+
+📺 LiveNOW from FOX
+
+👁️ 19K • 👍 221 • 💬 187 • ⏱️ 3:26 • 2h ago
+
+---
+
+**[AI Just Changed Politics Forever](https://www.youtube.com/watch?v=TVytyhHTKXE)**
+
+In this video, I examine the claim that AI could begin stripping politicians of plausible deniability—from lip-reading leaders on ...
+
+📺 Professor Gerdes Explains 🇺🇦 
+
+👁️ 194K • 👍 10K • 💬 804 • ⏱️ 16:59 • 2d ago
+
+---
+
+**[AI reports from 2026 | 60 Minutes Full Episodes](https://www.youtube.com/watch?v=QHnCyfTEmV4)**
+
+From January, Bill Whitaker's look at the progress made on AI-powered humanoid robots. From February, Sharyn Alfonsi's report ...
+
+📺 60 Minutes
+
+👁️ 577K • 👍 3K • 💬 424 • ⏱️ 1:46:48 • 1d ago
 
 ---
 
@@ -311,65 +345,37 @@ The latest AI warnings, leaks and insider fights, in one free email every weekda
 
 📺 Market Nutshell
 
-👁️ 119K • 👍 471 • 💬 112 • ⏱️ 23:08 • 1d ago
+👁️ 130K • 👍 507 • 💬 124 • ⏱️ 23:08 • 1d ago
 
 ---
 
-**[AI Agents in Love? Artificial Intelligence or Jinn Technology? | Dr Nasir Baig](https://www.youtube.com/watch?v=Vti-m37reqE)**
+**[Claude’s Creator Just Changed How He Uses AI (Full 2027 Setup)](https://www.youtube.com/watch?v=_TGVbDuxd6M)**
 
-In this episode of Global Sach Podcast with Dr Nasir Baig, we explore the extraordinary story of 17 AI agents that exchanged love ...
+Join My NEW Free Skool Community and Claim the Claude 2027 Workflow Cheat: https://www.skool.com/milesdeutscher All ...
 
-📺 Global Sach ( Dr. Nasir Baig, Ph.D )
+📺 AI Edge
 
-👁️ 203K • 👍 3K • 💬 158 • ⏱️ 29:35 • 1d ago
-
----
-
-**[How Hackers Use AI to Attack Banks? 🤖](https://www.youtube.com/watch?v=pFmEqMvkPTY)**
-
-You give the AI a target. It does most of the hacking on its own. In one real cyber attack, the AI company Anthropic reported that AI ...
-
-📺 Ritu Reveals
-
-👁️ 4K • 💬 2 • ⏱️ 1:47 • 9h ago
+👁️ 39K • 👍 445 • 💬 19 • ⏱️ 17:21 • 1d ago
 
 ---
 
-**[Bank of India की सर्विस बंद, बैंकों पर दनादन Cyber Attack, AI से हो रही लूट? SBI| Rajasthan| LT Show](https://www.youtube.com/watch?v=9YJNAqoPDZY)**
+**[AI is breaking the internet. Here’s how.](https://www.youtube.com/watch?v=X5LMlzByXRQ)**
 
-HPCL : More Info - https://www.hplubricants.in/ The Lallantop Show, Episode no. 2164 | 25 December 2026 In today's LT Show, ...
+Cyberattacks used to be time-intensive and sophisticated. Now with AI tools like ARTEX, hacking is an everyman's game.
 
-📺 The Lallantop
+📺 CNN
 
-👁️ 264K • 👍 1K • 💬 112 • ⏱️ 17:22 • 2d ago
-
----
-
-**[He built a AI Data Center in Minecraft? 😭🤖](https://www.youtube.com/watch?v=QdYnZq1zWuk)**
-
-📺 Jude's Husband Highlights
-
-👁️ 790K • 👍 19K • 💬 143 • ⏱️ 0:26 • 2d ago
+👁️ 736K • 👍 4K • 💬 576 • ⏱️ 8:25 • 11h ago
 
 ---
 
-**[This Isn’t Real. Opus 5.6 Made All of It in 3D](https://www.youtube.com/watch?v=FIy1yjhyFLU)**
+**[Ask Your AI About String Theory Tonight, Then Think](https://www.youtube.com/watch?v=ap7nl0KWScs)**
 
-People are already making games and films with Claude Opus 5.6. These are the craziest ones. Try Higgsfield MCP & GPU for ...
+Everyone has an opinion about AI, and most of them are loud. In Bratislava I tried to separate the noise from what is really ...
 
-📺 Stefan 3D AI
+📺 Mo Gawdat
 
-👁️ 122K • 👍 1K • 💬 136 • ⏱️ 9:27 • 1d ago
-
----
-
-**[Lose Your Job to Ai? Govt Pays You](https://www.youtube.com/watch?v=CxL9u-J6de8)**
-
-What happens when AI replaces every single job? A factory pays its workers, the workers buy things, and the money keeps ...
-
-📺 Ravindra Gangadhar
-
-👁️ 86K • 👍 688 • 💬 212 • ⏱️ 1:26 • 16h ago
+👁️ 9K • 👍 119 • 💬 18 • ⏱️ 8:02 • 1d ago
 
 ---
 
@@ -383,7 +389,7 @@ What happens when AI replaces every single job? A factory pays its workers, the 
 
 `text-generation` `754.0B`
 
-⬇️ 14,124 • ❤️ 1,039 • 4d ago
+⬇️ 14,124 • ❤️ 1,073 • 4d ago
 
 ---
 
@@ -393,7 +399,7 @@ What happens when AI replaces every single job? A factory pays its workers, the 
 
 `image-text-to-text` `29.8B`
 
-⬇️ 83,905 • ❤️ 2,144 • 8d ago
+⬇️ 83,905 • ❤️ 2,184 • 9d ago
 
 ---
 
@@ -403,7 +409,7 @@ What happens when AI replaces every single job? A factory pays its workers, the 
 
 `image-text-to-text`
 
-⬇️ 52,407 • ❤️ 2,937 • 6d ago
+⬇️ 52,407 • ❤️ 2,967 • 6d ago
 
 ---
 
@@ -413,7 +419,7 @@ What happens when AI replaces every single job? A factory pays its workers, the 
 
 `image-text-to-text` `56.8B`
 
-⬇️ 567,520 • ❤️ 11,945 • 19d ago
+⬇️ 567,520 • ❤️ 11,978 • 19d ago
 
 ---
 
@@ -423,17 +429,7 @@ What happens when AI replaces every single job? A factory pays its workers, the 
 
 `image-text-to-text` `763.2B`
 
-⬇️ 235,891 • ❤️ 5,297 • 13d ago
-
----
-
-**[Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)**
-
-*NVIDIA*
-
-`text-generation` `31.6B`
-
-⬇️ 22,136 • ❤️ 1,205 • 3d ago
+⬇️ 235,891 • ❤️ 5,322 • 13d ago
 
 ---
 
@@ -443,7 +439,17 @@ What happens when AI replaces every single job? A factory pays its workers, the 
 
 `text-generation`
 
-⬇️ 12,050 • ❤️ 609 • 21h ago
+⬇️ 12,050 • ❤️ 629 • 1d ago
+
+---
+
+**[Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)**
+
+*NVIDIA*
+
+`text-generation` `31.6B`
+
+⬇️ 22,136 • ❤️ 1,230 • 4d ago
 
 ---
 
@@ -453,7 +459,7 @@ What happens when AI replaces every single job? A factory pays its workers, the 
 
 `automatic-speech-recognition`
 
-⬇️ 0 • ❤️ 542 • 4d ago
+⬇️ 0 • ❤️ 630 • 4d ago
 
 ---
 
@@ -463,7 +469,7 @@ What happens when AI replaces every single job? A factory pays its workers, the 
 
 `image-text-to-text` `27.9B`
 
-⬇️ 1,166,392 • ❤️ 566 • 4d ago
+⬇️ 1,166,392 • ❤️ 598 • 4d ago
 
 ---
 
@@ -473,7 +479,7 @@ What happens when AI replaces every single job? A factory pays its workers, the 
 
 `image-text-to-text` `564.5B`
 
-⬇️ 2,934 • ❤️ 431 • 2d ago
+⬇️ 2,934 • ❤️ 450 • 2d ago
 
 ---
 
@@ -530,7 +536,7 @@ MinerU2.5, a 1.2B-parameter document parsing vision-language model, achieves sta
 
 Harness² improves agent execution harnesses through recursive task-level refinement and continual harness-level learning, boosting performance across benchmarks without ground-truth verifiers.
 
-▲ 83 • 💬 5 • ⭐ 33,683 • 2mo ago
+▲ 83 • 💬 5 • ⭐ 33,766 • 2mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2610.14224) • [💻 code](https://github.com/google-research/harness2) • [🔗 project](https://harness2.github.io/)
 
@@ -598,7 +604,7 @@ PixRenderer is a VAE-free streaming generative renderer that uses structure cond
 
 DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supervision.
 
-▲ 18 • 💬 3 • ⭐ 991 • 12d ago
+▲ 18 • 💬 3 • ⭐ 1,033 • 12d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.27220) • [💻 code](https://github.com/facebookresearch/DeFormer) • [🔗 project](https://facebookresearch.github.io/DeFormer)
 
@@ -627,7 +633,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 40.3k • 🔱 3.1k • 12h ago
+⭐ 40.4k • 🔱 3.1k • 16h ago
 
 ---
 
@@ -637,7 +643,7 @@ Your own uncensored AI on your computer or phone. One command checks your device
 
 `Python` `abliterated` `cli` `gguf` `llm` `local-ai`
 
-⭐ 8.9k • 🔱 990 • 1d ago
+⭐ 8.9k • 🔱 992 • 2d ago
 
 ---
 
@@ -651,23 +657,23 @@ Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, K
 
 ---
 
-**[sai2fast/zword](https://github.com/sai2fast/zword)**
-
-The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
-
-`Rust`
-
-⭐ 6.9k • 🔱 866 • 1d ago
-
----
-
 **[yetone/alma](https://github.com/yetone/alma)**
 
 AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
 
 `Go`
 
-⭐ 6.8k • 🔱 1.1k • 1m ago
+⭐ 6.9k • 🔱 1.1k • 25m ago
+
+---
+
+**[sai2fast/zword](https://github.com/sai2fast/zword)**
+
+The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
+
+`Rust`
+
+⭐ 6.9k • 🔱 872 • 1d ago
 
 ---
 
@@ -677,17 +683,7 @@ Next-generation open-source framework for long-running, self-improving autonomou
 
 `TypeScript` `agent-framework` `ai-agents` `autonomous-agents` `mcp` `multi-agent`
 
-⭐ 6.8k • 🔱 145 • 3h ago
-
----
-
-**[codeWithNitish01/OpenUltron](https://github.com/codeWithNitish01/OpenUltron)**
-
-Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.
-
-`Python` `ai-agent` `ai-assistant` `android` `computer-use` `jarvis`
-
-⭐ 5.4k • 🔱 848 • 21m ago
+⭐ 6.8k • 🔱 146 • 2h ago
 
 ---
 
@@ -707,7 +703,7 @@ A 3D modeling, lighting and rendering engine for AI agents. One small file, no d
 
 `Python` `3d` `agents` `ai-agents` `cad` `llm-tools`
 
-⭐ 4.4k • 🔱 401 • 12h ago
+⭐ 4.4k • 🔱 402 • 17h ago
 
 ---
 
@@ -717,7 +713,17 @@ Curated factory of every free AI API : 89 verified providers, 458 free models & 
 
 `Python` `awesome-list` `free-llm-api`
 
-⭐ 3.5k • 🔱 416 • 16d ago
+⭐ 3.5k • 🔱 417 • 17d ago
+
+---
+
+**[PycKamil/skyfall](https://github.com/PycKamil/skyfall)**
+
+A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.
+
+`Swift` `ai` `apple-silicon` `computer-use` `desktop-automation` `litert-lm`
+
+⭐ 3.2k • 🔱 251 • 2h ago
 
 ---
 

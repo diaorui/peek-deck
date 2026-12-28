@@ -73,7 +73,7 @@
       "num_comments": 5,
       "published_at": "2026-10-08T20:00:00.000Z",
       "github_repo": "https://github.com/google-research/harness2",
-      "github_stars": 33683,
+      "github_stars": 33766,
       "project_page": "https://harness2.github.io/"
     },
     {
@@ -168,7 +168,7 @@
       "num_comments": 3,
       "published_at": "2026-12-15T19:00:00.000Z",
       "github_repo": "https://github.com/facebookresearch/DeFormer",
-      "github_stars": 991,
+      "github_stars": 1033,
       "project_page": "https://facebookresearch.github.io/DeFormer"
     },
     {
@@ -193,5 +193,5 @@
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-27T21:15:30.728477+00:00"
+  "fetched_at": "2026-12-28T01:29:22.216288+00:00"
 }

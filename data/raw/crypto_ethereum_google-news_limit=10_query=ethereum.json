@@ -5,14 +5,34 @@
   "search_query": "ethereum",
   "articles": [
     {
-      "headline": "Ethereum Users Lost Money to a \u201cHi\u201d They Say They Never Sent",
+      "headline": "We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdFZZc2FoZzBMOWpjM3JZYkRBcGxGcUlKR1c3TWZLXzhUb3ItVmVDOVFzWWpoWmNud1lYLTk4NFc0N1UyX3otNUZ0LW1FdTctNzlqc0s1UXI1VHFNSEFEWVh1TWVDS3FBeUF0MjBzU3FOMnpGWWlYcGlqblZ4Y1R0NzJ5ZVdHWDVBUTM1WURqQWdfZ3REeTk2Sw?oc=5",
-      "pub_date": 1798403400.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/ethereum-users-lost-money-hi-203000939.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/2e7c0ef1c6b114c0d302810cac70e30deeb38505c644ad50e009d9c92c830ba7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2F06b6397e16c79861ef894a91a977c807.jpg",
-      "description": "DeBank hack fears spread after a chat bug hit 1,511 wallets. Users were refunded, but the cause is still unexplained."
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa2pqOVlkSFJ2cjMxaG84VDFITGhUcTFXaHUxeUlKYUZEbmFMZG5WaXJJV1g2ZUVScFQ1WVRtVWR3YkZRazlKckRKQ01IMmVTQmhBcm9UOW1kRVc1Q2RoeWJfSEdDbDdJaldGbk82SU5pamd2WTFSc2RXZWtJTmkwd3lrX0pITmRBRjByT3owR18?oc=5",
+      "pub_date": 1798200436.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/asked-ai-1-000-bitcoin-120716553.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/0a8cfb0d8b9259b85431de2e5c5142ad0d079c6264c8d918cfb904fd785c6607/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fccn_928%2Fa7424906ee9c5562fde5dd6fc39bbb00.png",
+      "description": "A hypothetical $1,000 XRP purchase would grow to $1,839 in ChatGPT\u2019s central scenario by Christmas 2027. Ethereum finishes second at $1,590, ahead of Bitcoin at\u2026"
+    },
+    {
+      "headline": "Cardano vs. Ethereum: Does Ethereum's Staking System Give ETH an Economic Advantage Over ADA?",
+      "source": "24/7 Wall St.",
+      "source_url": "https://247wallst.com",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUjRXYlRkazJvSVFqQlpsZ2EtVldxY2cwY2MxcTNMdmsxVFZSQ2htS0kxWWc5RHI3OG9tUG5zSmF6MG9IRm1NSVBTNy1XMmZyN0VDZHd5RFBNVXVYRW1BM2RVRHJkZnh3a2hlSGhTbWVfVGx1THhtaWwya3ZRNzlIMVJ3ZGMtOWZ3enQxYXUyRDdVNkhfR1dVb3UtamRlRUxPTHhfTmZMTXNxdkQxeVJRVDZ4VHhIdVZsVzRpT0ppLTR1cUhIa1REcTlYS0pxN2ZCcjF0d3BTaHlVU1Q3VW9BTFpR?oc=5",
+      "pub_date": 1798410540.0,
+      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/12/27/cardano-vs-ethereum-does-ethereums-staking-system-give-eth-an-economic-advantage-over-ada/",
+      "image": "https://247wallst.com/wp-content/uploads/2026/10/shutterstock_2162235953-scaled.jpg",
+      "description": "Ethereum's staking locks up capital and punishes failures, while Cardano's remains spendable. Here's what that means for ETH and ADA."
+    },
+    {
+      "headline": "SBI to Open Ethereum Transfers for Yen Stablecoin JPYSC",
+      "source": "The Defiant",
+      "source_url": "https://thedefiant.io",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaUNYUzMxSDliRzNJa0FYY1NPRDdsVkotU0h5akZ3QXZVYXlEWkhrTzF0WDJsMVB4ZW4ySWFlYmlxWVRNanZJYlMwQ0RURGV2SzFjMmVkQl9OaEo4SDNQRmVnR1RHVmdwRUMzRW9iVFN1VkVxQ1M5UkctV1JvYUI4Z3ZETGtRRkZGRFhiZWxlTEx6aDZEU2dQdF9hV2t3eVpISnBaczFrTlU?oc=5",
+      "pub_date": 1798375317.0,
+      "article_url": "https://thedefiant.io/converge/tradfi-and-fintech/sbi-to-open-ethereum-transfers-for-yen-stablecoin-jpysc",
+      "image": null,
+      "description": null
     },
     {
       "headline": "Bitcoin Made $482 on $10,000 in a Week. Ethereum Made Just $99",
@@ -25,16 +45,6 @@
       "description": "Key takeawaysThe Ethereum price rose nearly 1% in the week to December 26. That gave someone who put $10,000 into ETH a gain of $99 before costs. The same money in bitcoin would have earned $482. Ether buyers ended the week ahead in dollars and 3.6% poorer in bitcoin terms.On Christmas Day, ether r\u2026"
     },
     {
-      "headline": "Ethereum Price at Risk as Annual Chain Fees Plunge 66% After Fusaka Upgrade",
-      "source": "Benzinga",
-      "source_url": "https://www.benzinga.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbjU1TFhUNG5kcjdHc1lkVVM3NWJQMHlJV3FQZTFCV0lET1RVZkVOUHZsNlUxaUJGNmloVnJqOW9YbmRQTzJqSmVHNDF4R1ZVN2t2bkpva1QtblotT3ZXMHpnRDZKMXlETldMOEF4Z2l1UFNqRXkwNmxXVkFacmhCV0hXNFVWaGR2TEFKN0Z0cldySThfc1JaTXlxT09sUEZoMWo2WUFpMVRTb2I1N3drY1ptUGhpY0xWQnBpbmdB?oc=5",
-      "pub_date": 1798403405.0,
-      "article_url": "https://www.benzinga.com/crypto/26/12/64442879/ethereum-price-at-risk-as-annual-chain-fees-plunge-66-after-fusaka-upgrade",
-      "image": null,
-      "description": null
-    },
-    {
       "headline": "Bitmine Is Done Buying Ethereum. That's Why I'm Not Buying Bitmine.",
       "source": "The Motley Fool",
       "source_url": "https://www.fool.com",
@@ -45,54 +55,14 @@
       "description": "With its 5% target reached, the largest Ethereum treasury company has stopped adding to its position. So what's the case for buying Bitmine now?"
     },
     {
-      "headline": "Russia\u2019s largest bank opens bitcoin and ether trading to all clients",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa1RENE9rVktaX1IxZHV4ZVk1VnRoSnI0Y2s1aF9KRGd5RTE5OUNyOU9rVU54dlpNdENhb2hUNjREbEV4TkQ1eHNfQUQtbmxkbTRiLWl2NXlGY2o2Z3JzQjlqZ2Q5OUhoZ25pSWxtengyWk0zMFBfaDNYQm9TNFhidU5xdzB5bmxDS3hmb3J4OUFNVm01dGRBNnotVW5PcGNDaTNNTlRnUGZTR1oyUm1VV0Y0OXFYMFR4ZEs0Rkpwb0tPSVNk?oc=5",
-      "pub_date": 1798201800.0,
-      "article_url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+      "headline": "Tom Lee's BitMine Hits Its 5% Ethereum Target: Who Will Buy ETH In 2027?",
+      "source": "Benzinga",
+      "source_url": "https://www.benzinga.com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZDNzM3FPc0lYZGlsRU9abFNDVUJSSDZ1MlZnbm1PR0w1dzd0S2FRR0VsSTNyRHZGMU1EbXV3VGNGZ0JodTNXbHZPUGEtUGRaaEc4ejNWY2NBMGxSaldPdjI0b2NxM1AzVjZjNEhtcjNuZlo4NHBMeDlJemVsZXVFZkdoRTljcnFIcVVqX3k3VTlkbTVIR2VQWkZEaUpaSTBTblgtMUNqRTBiT0NUMF9JX2JTUHJSM1o4UHFjUW0zZGNhYndrUEhhR0lR?oc=5",
+      "pub_date": 1798297205.0,
+      "article_url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64441716/tom-lees-bitmine-hits-its-5-ethereum-target-who-will-buy-eth-in-2027",
       "image": null,
       "description": null
-    },
-    {
-      "headline": "Binance to End Deposits and Withdrawals via Scroll",
-      "source": "The Defiant",
-      "source_url": "https://thedefiant.io",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOEZhRm9JWmZqSWotaUFLbGVJU1A1LURrM2czTHlSeEVjd3NLQXhOdkRXVHBXd21rMk5sR1dpUWdvS1NLRVQzS19uZS1EVHJtNUpOS1J6M0ZrX2dZdzlxZW9zekI5aGQyVmNRSTBfbE00UGFXemY0b2xGTzlCMkhXV3loMnFaZDUzWENKOEx2amVRZUE?oc=5",
-      "pub_date": 1798404969.0,
-      "article_url": "https://thedefiant.io/news/blockchains/binance-to-end-deposits-and-withdrawals-via-scroll",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Ethereum Open Interest on Binance Hits $7.18B in Just Two Contracts | Bitcoinist.com",
-      "source": "Bitcoinist.com",
-      "source_url": "https://bitcoinist.com",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pb1R4Znh5c2VMckhkeDl1VFpLODVKRUkzTkJXTmZrTFhIQVN2bXRTT0pIWG44TVowVUhXLWM4SmgtVGNpWjNFRWtfUW85bmRZdWpxV0NLVW53RWpyNTI4dlA2RnF1SF96NlR0dkJ2aDBNZ9IBd0FVX3lxTE04YUdCWmNUN1BFeXBmQi1SMGpMczRuT0ZQZElhWGFOVVlzQmpNajR3dVRhOFZHQjdCcHhTOW9HQ25mRm1vYUpaVUR4Y3NCZmpabmY2YTRuRmdyYThLRnNOaDBCQW9HeUhKRzhVRDJUQVdpMk5Vcnhn?oc=5",
-      "pub_date": 1798402330.0,
-      "article_url": "https://bitcoinist.com/ethereum-open-interest-binance-usdt-usdc/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa2pqOVlkSFJ2cjMxaG84VDFITGhUcTFXaHUxeUlKYUZEbmFMZG5WaXJJV1g2ZUVScFQ1WVRtVWR3YkZRazlKckRKQ01IMmVTQmhBcm9UOW1kRVc1Q2RoeWJfSEdDbDdJaldGbk82SU5pamd2WTFSc2RXZWtJTmkwd3lrX0pITmRBRjByT3owR18?oc=5",
-      "pub_date": 1798200436.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/asked-ai-1-000-bitcoin-120716553.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/0a8cfb0d8b9259b85431de2e5c5142ad0d079c6264c8d918cfb904fd785c6607/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fccn_928%2Fa7424906ee9c5562fde5dd6fc39bbb00.png",
-      "description": "A hypothetical $1,000 XRP purchase would grow to $1,839 in ChatGPT\u2019s central scenario by Christmas 2027. Ethereum finishes second at $1,590, ahead of Bitcoin at\u2026"
-    },
-    {
-      "headline": "Almost $300 Million in BTC in 24 Hours: Mysterious Bitcoin Whale Goes All-In on Ethereum (ETH)",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVnp2NG55VzU2R0lMb1BuN0UtY3oxOTJFcjNQMmdKZElsamdHaU54ejVNVjJKaDcyZ2JTdENWSy1WX3pHMDR3WlJGWU5JaTlEWlFzUlRfVFBQNm5KcDFvNTJkWllNbFp1cDFpWF9CbmhHSWVrbGpTcmc3R1VkRmhjWWh4Rm1HazVZUjdTb0pTTnBQSU9hY3BGWlVvWW5nWlp1ZGx1U0h2bk9PM3dSeTdVbzNJdmlTc05lS09wZ0wwa1FDc05oR0tlaFo1TGtKMjZnYlhhSlkzQ0QwZ3RZaHp0bGVn?oc=5",
-      "pub_date": 1798367400.0,
-      "article_url": "https://www.tradingview.com/news/u_today:bbd360b77094b:0-almost-300-million-in-btc-in-24-hours-mysterious-bitcoin-whale-goes-all-in-on-ethereum-eth/",
-      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "description": "A mysterious whale, who currently remains unidentified, has made a massive transaction, moving almost $300 million in funds from Bitcoin to Ethereum. It could be a bet on the recovery of Ethereum, or it could be an attempt to safeguard their profits by moving away from Bitcoin.According to the most\u2026"
     },
     {
       "headline": "Are Bitcoin & Ethereum Preparing For Another Crash?",
@@ -103,8 +73,38 @@
       "article_url": "https://www.tradingview.com/news/coinpedia:1cce842a5094b:0-are-bitcoin-ethereum-preparing-for-another-crash/",
       "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
       "description": "Bitcoin\u2019s next move could test investors\u2019 patience, with bearish technical signals clashing against longer-term recovery expectations.Meanwhile, Ethereum faces fresh uncertainty, BitMine\u2019s compensation controversy raises eyebrows, and three market commentators offer competing perspectives on what 2\u2026"
+    },
+    {
+      "headline": "ETH news: Ethereum plans to suspend a key security penalty over quantum attack fears",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHhsb1hIZGtOTTBidWJ0c0xsSEhEWjRhRGptNDMzcmVSVlc0UVEzOGlkdTR1ZmhJMnI4anA4bGt2Qm1uMTJRMklYY2tpT21KTkNQMWQyWllrRFJ5MVhDbTA3X0Q0QU1EQXpnQ0NIaUFvVjVqSXdrWVF6aDg2VlRGbUlLRDY0dUNSMlRhakxzazV2YS03UGt0Y1JobkhZTWdRMzdSTG8xRmIxRlNjeExXXzRn?oc=5",
+      "pub_date": 1797857368.0,
+      "article_url": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "EthBench: how well does AI understand Ethereum?",
+      "source": "ethereum.org",
+      "source_url": "https://blog.ethereum.org",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uMko5ZUNXbUh3aHFuZmcwTlVQVnUyclpVMkJZb21aNk1hS1g2MEsxUGJLZHluTDFLczZ1Q3dINm9fVmlRVGotVEUwQ3lxRGxzVUlzV0VJZnA?oc=5",
+      "pub_date": 1798026665.0,
+      "article_url": "https://blog.ethereum.org/2026/12/23/ethbench",
+      "image": "https://storage.googleapis.com/ethereum-hackmd/upload_90f3967f6315d2003af111659a89045c.png",
+      "description": "Today, we are sharing the first release of EthBench, a research benchmark designed to measure how well AI systems understand Ethereum. The initial suite..."
+    },
+    {
+      "headline": "Russia\u2019s largest bank Sberbank launches Bitcoin, Ethereum trading",
+      "source": "Crypto News",
+      "source_url": "https://crypto.news",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LOFJ2TFJocHNxbG5hVk9Jc2dOUXE1T1VIa1hfemxkQUFKWVdET2dVd3VIRHRfQUxDR0d5N0gyd1c5eThpWTBSQml4X25lMjBrZU1ZRjg5RUVoOHY3eFEyQmU5YVVkRjFJaGQ0RllR?oc=5",
+      "pub_date": 1798102462.0,
+      "article_url": "https://crypto.news/sberbank-bitcoin-ethereum-trading-russia/",
+      "image": "https://media.crypto.news/2024/12/crypto-news-Russia-option04.webp",
+      "description": "Sberbank has opened Bitcoin and Ethereum trading to customers in Russia, with USDT support and transfers to external crypto wallets planned for early 2027."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-27T21:16:05.841006+00:00"
+  "fetched_at": "2026-12-28T01:29:31.435194+00:00"
 }

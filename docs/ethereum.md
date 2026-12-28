@@ -3,24 +3,24 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-27T21:16:08.057949+00:00'
+updated: '2026-12-28T01:29:35.414955+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
-- cryptocurrency
+- videos
 - news
 - social
-- videos
+- cryptocurrency
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Dec 27, 2026 21:16 UTC):** Ethereum price is $1,623.25. Price change: +1.1% (24h), +7.1% (7d), -3.3% (30d), -40.5% (90d), -46.1% (1y). Market cap is $194.46B (rank #2). All-time high is $4,946.05 (-67.9% from current price). Top headline: "Ethereum Users Lost Money to a “Hi” They Say They Never Sent" (Yahoo Finance).
+**Summary (as of Dec 28, 2026 01:29 UTC):** Ethereum price is $1,589.50. Price change: -0.4% (24h), +1.5% (7d), -5.2% (30d), -41.6% (90d), -46.6% (1y). Market cap is $191.97B (rank #2). All-time high is $4,946.05 (-68.3% from current price). Top headline: "We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas" (Yahoo Finance).
 
-**Last Updated:** December 27, 2026 at 21:16 UTC  
+**Last Updated:** December 28, 2026 at 01:29 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -38,33 +38,33 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Price
 
-### $1,623.25
+### $1,589.50
 
 ---
 
 ## Ethereum Chart
 
-**24h:** +1.1%  
-**7d:** +7.1%  
-**30d:** -3.3%  
-**90d:** -40.5%  
-**1y:** -46.1%  
+**24h:** -0.4%  
+**7d:** +1.5%  
+**30d:** -5.2%  
+**90d:** -41.6%  
+**1y:** -46.6%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $194.46B
+**Market Cap:** $191.97B
 Rank #2
 
 **Circulating Supply:** 122,340,956 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--67.9%
+-68.3%
 
 **All-Time Low:** $0.43
-+367003.3%
++362310.2%
 
 ---
 
@@ -154,11 +154,25 @@ Why Ethereum should become post-quantum and post-AI in 2027, and what that means
 
 ## Google News: "ethereum"
 
-**[Ethereum Users Lost Money to a “Hi” They Say They Never Sent](https://finance.yahoo.com/markets/crypto/articles/ethereum-users-lost-money-hi-203000939.html)**
+**[We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas](https://finance.yahoo.com/markets/crypto/articles/asked-ai-1-000-bitcoin-120716553.html)**
 
-DeBank hack fears spread after a chat bug hit 1,511 wallets. Users were refunded, but the cause is still unexplained.
+A hypothetical $1,000 XRP purchase would grow to $1,839 in ChatGPT’s central scenario by Christmas 2027. Ethereum finishes second at $1,590, ahead of Bitcoin at…
 
-Yahoo Finance • 46m ago
+Yahoo Finance • 2d ago
+
+---
+
+**[Cardano vs. Ethereum: Does Ethereum's Staking System Give ETH an Economic Advantage Over ADA?](https://247wallst.com/investing/cryptocurrency/2026/12/27/cardano-vs-ethereum-does-ethereums-staking-system-give-eth-an-economic-advantage-over-ada/)**
+
+Ethereum's staking locks up capital and punishes failures, while Cardano's remains spendable. Here's what that means for ETH and ADA.
+
+24/7 Wall St. • 3h ago
+
+---
+
+**[SBI to Open Ethereum Transfers for Yen Stablecoin JPYSC](https://thedefiant.io/converge/tradfi-and-fintech/sbi-to-open-ethereum-transfers-for-yen-stablecoin-jpysc)**
+
+The Defiant • 12h ago
 
 ---
 
@@ -166,13 +180,7 @@ Yahoo Finance • 46m ago
 
 Key takeawaysThe Ethereum price rose nearly 1% in the week to December 26. That gave someone who put $10,000 into ETH a gain of $99 before costs. The same money in bitcoin would have earned $482. Ether buyers ended the week ahead in dollars and 3.6% poorer in bitcoin terms.On Christmas Day, ether r…
 
-TradingView • 6h ago
-
----
-
-**[Ethereum Price at Risk as Annual Chain Fees Plunge 66% After Fusaka Upgrade](https://www.benzinga.com/crypto/26/12/64442879/ethereum-price-at-risk-as-annual-chain-fees-plunge-66-after-fusaka-upgrade)**
-
-Benzinga • 46m ago
+TradingView • 10h ago
 
 ---
 
@@ -184,37 +192,9 @@ The Motley Fool • 1d ago
 
 ---
 
-**[Russia’s largest bank opens bitcoin and ether trading to all clients](https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients)**
+**[Tom Lee's BitMine Hits Its 5% Ethereum Target: Who Will Buy ETH In 2027?](https://www.benzinga.com/crypto/cryptocurrency/26/12/64441716/tom-lees-bitmine-hits-its-5-ethereum-target-who-will-buy-eth-in-2027)**
 
-CoinDesk • 2d ago
-
----
-
-**[Binance to End Deposits and Withdrawals via Scroll](https://thedefiant.io/news/blockchains/binance-to-end-deposits-and-withdrawals-via-scroll)**
-
-The Defiant • 19m ago
-
----
-
-**[Ethereum Open Interest on Binance Hits $7.18B in Just Two Contracts | Bitcoinist.com](https://bitcoinist.com/ethereum-open-interest-binance-usdt-usdc/)**
-
-Bitcoinist.com • 1h ago
-
----
-
-**[We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas](https://finance.yahoo.com/markets/crypto/articles/asked-ai-1-000-bitcoin-120716553.html)**
-
-A hypothetical $1,000 XRP purchase would grow to $1,839 in ChatGPT’s central scenario by Christmas 2027. Ethereum finishes second at $1,590, ahead of Bitcoin at…
-
-Yahoo Finance • 2d ago
-
----
-
-**[Almost $300 Million in BTC in 24 Hours: Mysterious Bitcoin Whale Goes All-In on Ethereum (ETH)](https://www.tradingview.com/news/u_today:bbd360b77094b:0-almost-300-million-in-btc-in-24-hours-mysterious-bitcoin-whale-goes-all-in-on-ethereum-eth/)**
-
-A mysterious whale, who currently remains unidentified, has made a massive transaction, moving almost $300 million in funds from Bitcoin to Ethereum. It could be a bet on the recovery of Ethereum, or it could be an attempt to safeguard their profits by moving away from Bitcoin.According to the most…
-
-TradingView • 10h ago
+Benzinga • 1d ago
 
 ---
 
@@ -226,17 +206,39 @@ TradingView • 1d ago
 
 ---
 
+**[ETH news: Ethereum plans to suspend a key security penalty over quantum attack fears](https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns)**
+
+CoinDesk • 6d ago
+
+---
+
+**[EthBench: how well does AI understand Ethereum?](https://blog.ethereum.org/2026/12/23/ethbench)**
+
+Today, we are sharing the first release of EthBench, a research benchmark designed to measure how well AI systems understand Ethereum. The initial suite...
+
+ethereum.org • 4d ago
+
+---
+
+**[Russia’s largest bank Sberbank launches Bitcoin, Ethereum trading](https://crypto.news/sberbank-bitcoin-ethereum-trading-russia/)**
+
+Sberbank has opened Bitcoin and Ethereum trading to customers in Russia, with USDT support and transfers to external crypto wallets planned for early 2027.
+
+Crypto News • 3d ago
+
+---
+
 ---
 
 ## YouTube Videos: "ethereum"
 
-**[BTC vs. ETH - Which Wins In 2027?](https://www.youtube.com/watch?v=8LD3Y7e0w-I)**
+**[BMNR Stock News: BitMine Tom Lee’s $9.8B Ethereum Bet &amp; 2027 Price Target](https://www.youtube.com/watch?v=bIf0hi0BEeQ)**
 
-Coin Bureau Telegram https://t.me/+oDVuC3lXllwwMzBh Get The Hottest Crypto Deals ...
+BMNR stock is in the spotlight after BitMine Immersion Technologies officially ended its 76-week Ethereum buying streak, ...
 
-📺 Coin Bureau
+📺 Dr. Asif | Stock Picks
 
-👁️ 37K • 👍 626 • 💬 58 • ⏱️ 17:22 • 8h ago
+👁️ 4K • 👍 69 • 💬 14 • ⏱️ 22:00 • 12h ago
 
 ---
 
@@ -246,17 +248,7 @@ Join the Inner Circle for exclusive content and updates https://cryptolark.co/TH
 
 📺 Lark Davis
 
-👁️ 18K • 👍 312 • 💬 64 • ⏱️ 8:26 • 1d ago
-
----
-
-**[The World Is Losing Trust in Finance - Bitcoin and Ethereum Could Win Big](https://www.youtube.com/watch?v=fCKVmVzTdqM)**
-
-Our newest crypto analyst just started building his portfolio. With the market down, which tokens is he buying first? You can see his ...
-
-📺 Milk Road
-
-👁️ 2K • 👍 49 • 💬 4 • ⏱️ 13:11 • 7h ago
+👁️ 20K • 👍 317 • 💬 64 • ⏱️ 8:26 • 1d ago
 
 ---
 
@@ -266,7 +258,7 @@ Get my free crypto course (4 videos + 64-page PDF) https://coinpicks.app/free-co
 
 📺 Alexander Lorenzo
 
-👁️ 11K • 👍 279 • 💬 15 • ⏱️ 15:39 • 2d ago
+👁️ 11K • 👍 283 • 💬 15 • ⏱️ 15:39 • 2d ago
 
 ---
 
@@ -276,17 +268,27 @@ Coin Bureau Telegram https://t.me/+oDVuC3lXllwwMzBh Get The Hottest Crypto Deals
 
 📺 Coin Bureau
 
-👁️ 41K • 👍 474 • 💬 58 • ⏱️ 13:30 • 1d ago
+👁️ 42K • 👍 481 • 💬 58 • ⏱️ 13:30 • 1d ago
 
 ---
 
-**[BULLISH ETHEREUM MOVE NEXT WEEK?🚨 (ETH Price Prediction)](https://www.youtube.com/watch?v=JfHRAi6Lj88)**
+**[The World Is Losing Trust in Finance - Bitcoin and Ethereum Could Win Big](https://www.youtube.com/watch?v=fCKVmVzTdqM)**
 
-ETHEREUM ETH PRICE PREDICTION 2026 Join my Premium Trading Group: https://whop.com/cilinix-crypto/cilinixpremium/ ...
+Our newest crypto analyst just started building his portfolio. With the market down, which tokens is he buying first? You can see his ...
 
-📺 Cilinix Crypto
+📺 Milk Road
 
-👁️ 525 • 👍 19 • ⏱️ 5:15 • 9h ago
+👁️ 3K • 👍 56 • 💬 4 • ⏱️ 13:11 • 11h ago
+
+---
+
+**[BITCOIN BREAKOUT: WHEN WILL IT HAPPEN? (The Truth) - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=LEVdzdlOX4o)**
+
+BITCOIN BREAKOUT: WHEN WILL IT HAPPEN? (The Truth) - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+
+📺 Crypto World
+
+👁️ 3K • 👍 157 • 💬 16 • ⏱️ 18:02 • 4h ago
 
 ---
 
@@ -296,37 +298,37 @@ Ethereum has closed above the TradeLean line near 1506 five days in a row, but o
 
 📺 TradeLean
 
-👁️ 2K • 👍 15 • 💬 2 • ⏱️ 8:51 • 8h ago
+👁️ 2K • 👍 18 • 💬 2 • ⏱️ 8:51 • 12h ago
 
 ---
 
-**[XRP, Bitcoin And Ethereum Whales Are Doing Something Crazy Right Now And No One Expects It](https://www.youtube.com/watch?v=Dz-wmaX8Tj0)**
+**[BITCOIN UPDATE: BLACKROCK STARTED BUYING HERE!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=A2inSFhmzHY)**
 
-Just imagine how insane the cryptocurrency market is going to be in the middle of 2027 when crypto prices look very different than ...
+BITCOIN UPDATE: BLACKROCK STARTED BUYING HERE!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
 
-📺 The Modern Investor
+📺 Crypto World
 
-👁️ 8K • 👍 529 • 💬 66 • ⏱️ 32:53 • 2d ago
-
----
-
-**[Raoul Pal &amp; Lyn Alden : &quot;BTC Is About To Make A MASSIVE Move In 2027&quot; | New Crypto Prediction](https://www.youtube.com/watch?v=ha0SoYV8Qzk)**
-
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
-
-📺 Crypto Nutshell
-
-👁️ 8K • 👍 110 • 💬 7 • ⏱️ 25:32 • 15h ago
+👁️ 20K • 👍 384 • 💬 29 • ⏱️ 21:51 • 2d ago
 
 ---
 
-**[Ethereum Is Beating Bitcoin. Here&#39;s Why It Can Still Drop to $1,000](https://www.youtube.com/watch?v=nU811qmptvM)**
+**[Ethereum Price Prediction 2027: Why This Could Be ETH&#39;s Biggest Rally Yet](https://www.youtube.com/watch?v=cdDHmNLu1ik)**
 
-In December, Bitcoin has lost about 17% and Ethereum only 6%. So is this finally Ethereum's time? I checked it: since 2015, ...
+Can Ethereum double in the next 3 months? Is ETH preparing for a massive recovery, or is there more downside ahead?
 
-📺 More Crypto Online
+📺 CMRS Trading
 
-👁️ 9K • 👍 202 • 💬 25 • ⏱️ 10:30 • 1d ago
+👁️ 1K • 👍 108 • 💬 12 • ⏱️ 7:04 • 12h ago
+
+---
+
+**[CAN ETHEREUM TURN BULLISH NOW? (ETH Price Prediction)](https://www.youtube.com/watch?v=oxuKPFeNAOo)**
+
+ETHEREUM ETH PRICE PREDICTION 2026 Join my Premium Trading Group: https://whop.com/cilinix-crypto/cilinixpremium/ ...
+
+📺 Cilinix Crypto
+
+👁️ 1K • 👍 17 • ⏱️ 5:01 • 2d ago
 
 ---
 

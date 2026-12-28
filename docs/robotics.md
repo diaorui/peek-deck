@@ -3,7 +3,7 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-27T21:16:08.061427+00:00'
+updated: '2026-12-28T01:29:35.417206+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
@@ -17,9 +17,9 @@ data_types:
 
 Robotics research and industry news
 
-**Summary (as of Dec 27, 2026 21:15 UTC):** Top headline: "Forget humanoids for routine factory work, says Japanese robotics boss" (Financial Times).
+**Summary (as of Dec 28, 2026 01:29 UTC):** Top headline: "Forget humanoids for routine factory work, says Japanese robotics boss" (Financial Times).
 
-**Last Updated:** December 27, 2026 at 21:16 UTC  
+**Last Updated:** December 28, 2026 at 01:29 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -114,7 +114,7 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 **[Forget humanoids for routine factory work, says Japanese robotics boss](https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1)**
 
-Financial Times • 19h ago
+Financial Times • 18h ago
 
 ---
 
@@ -130,13 +130,7 @@ CNET • 1d ago
 
 At one factory, the robots' assignments include "chip insertion, installation of handles, use of electric screwdrivers, and installation of small batteries."
 
-Yahoo Tech • 13h ago
-
----
-
-**[Humanoid robots: How close is the takeover?](https://news.sky.com/video/humanoid-robots-how-close-is-the-takeover-13625064)**
-
-Sky News • 10d ago
+Yahoo Tech • 17h ago
 
 ---
 
@@ -152,7 +146,23 @@ IEEE Spectrum • 2d ago
 
 For $6500, Chinese engineers can sell you a remarkably convincing approximation of a woman. The social consequences are rather less well understood.
 
-AFR • 3h ago
+AFR • 7h ago
+
+---
+
+**[Man Becomes First to Use Nerve-Connected Robotic Arm, Inspired by ‘Star Wars’ Luke Skywalker](https://people.com/man-becomes-first-to-use-nerve-connected-robotic-arm-inspired-by-star-wars-luke-skywalker-12407393)**
+
+A Utah man has become the first to use a nerve-controlled bionic arm inspired by ‘Star Wars’ hero Luke Skywalker. Avi Davidson was 16 years old when he fell 35 feet from a telephone pole, leading to him needing his left arm to be amputated below the elbow.
+
+People.com • 13h ago
+
+---
+
+**[BYD to increase stake in Horizon Robotics, deepening smart driving and embodied AI ties](https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/)**
+
+BYD plans to spend about HK$390 million ($49.8 million) to subscribe for 113.4 million Class B ordinary shares of Horizon Robotics.
+
+CnEVPost • 14h ago
 
 ---
 
@@ -164,9 +174,11 @@ Fortune • 2d ago
 
 ---
 
-**[Inside a Baltimore County robotics team’s quest for a world championship](https://news.google.com/rss/articles/CBMif0FVX3lxTE9uREF6cWlQd0JwNjN2bVVubjVNdEdzNHE0dnhMSUdpODVZeXFpS0otOU1BWkIzLTBHZlhKdTlpU2xnQURCamE4ZVREYkV4MEJoYkpOR0FWenZkdDNKaGhycERZNy1wbC1ONVg2azRBQXJXcVVSeEdhR0VYbmY5ZzQ?oc=5)**
+**[Building the Next Generation of Drone Professionals Starts in High School](https://dronelife.com/2026/12/26/drone-workforce-development-high-school/)**
 
-Baltimore Sun • 10h ago
+A Louisiana high school’s new drone program helps students develop career-ready STEM skills, placing fourth out of 43 teams in its first competition.
+
+Dronelife • 1d ago
 
 ---
 
@@ -175,12 +187,6 @@ Baltimore Sun • 10h ago
 The Army's M-SHORAD Increment 4 program could bring air defense weapons to Infantry Squad Vehicles and robotic combat platforms.
 
 Interesting Engineering • 2d ago
-
----
-
-**[Building the Next Generation of Drone Professionals Starts in High School](https://news.google.com/rss/articles/CBMifkFVX3lxTE1MMHBmQXVXYVUyTzNCOWhBQU1xak9RMGowUVJpM0twNWZ5UmFPUTYxbTFWaUZkbUdGNzUxVV9tMGM1MlBTa2lmcWZkNm5kYTd0QTRmNG1IeDdhdEwtS1prVmJRdDRnUUhjRFVpOVNOa2tIOEtyTzdwNHNaMk9MUQ?oc=5)**
-
-Dronelife • 23h ago
 
 ---
 
@@ -194,7 +200,27 @@ This is the most advanced robot hand ever invented. It's the tendon-based NEO ha
 
 📺 Kallaway
 
-👁️ 778K • 👍 29K • 💬 1K • ⏱️ 1:25 • 4d ago
+👁️ 788K • 👍 29K • 💬 1K • ⏱️ 1:25 • 4d ago
+
+---
+
+**[The jobs humanoid robots could soon be doing in factories and warehouses](https://www.youtube.com/watch?v=et8BModEVFg)**
+
+Humanoid robots are improving fast, but machines that can rival humans in the real world are still some way off. Our science and ...
+
+📺 Sky News
+
+👁️ 54K • 👍 246 • 💬 73 • ⏱️ 5:11 • 17h ago
+
+---
+
+**[Tesla Optimus Gen 3 Could DESTROY NEO’s $499/Month Robot!](https://www.youtube.com/watch?v=BzS7vFCgVfo)**
+
+Tesla Optimus and Elon Musk are taking on a growing home robot market, where independence, privacy and household costs ...
+
+📺 Tesla Insider News
+
+👁️ 3K • 👍 25 • 💬 6 • ⏱️ 16:32 • 1d ago
 
 ---
 
@@ -204,15 +230,17 @@ Get a free 15-day trial of Odoo's all-in-one business solution and see how it ca
 
 📺 Linus Tech Tips
 
-👁️ 609K • 👍 11K • 💬 677 • ⏱️ 9:31 • 4d ago
+👁️ 617K • 👍 11K • 💬 684 • ⏱️ 9:31 • 4d ago
 
 ---
 
-**[Robots are being taught to create copies of themselves—the future is here.](https://www.youtube.com/watch?v=8zNuqUmgH9M)**
+**[How to Build a Robot Arm (Simplified) #shorts](https://www.youtube.com/watch?v=m6L-DQUG8vo)**
 
-📺 Aaron Parnas
+Put sticks on two motors, and you got a robot arm. Well, almost. Here are the main parts of a robotic arm in under a minute, added ...
 
-👁️ 118K • 👍 8K • 💬 820 • ⏱️ 0:53 • 5d ago
+📺 Quack Mechanics
+
+👁️ 260K • 👍 9K • 💬 81 • ⏱️ 0:57 • 4d ago
 
 ---
 
@@ -222,7 +250,7 @@ Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Ber
 
 📺 Dwarkesh Patel
 
-👁️ 468K • 👍 4K • 💬 525 • ⏱️ 1:10:46 • 5d ago
+👁️ 475K • 👍 4K • 💬 526 • ⏱️ 1:10:46 • 5d ago
 
 ---
 
@@ -232,37 +260,7 @@ Stop paying for multiple AI tools, get them all in one place for ~$10/mo → htt
 
 📺 The Tesla Space
 
-👁️ 306K • 👍 3K • 💬 317 • ⏱️ 11:24 • 4d ago
-
----
-
-**[My Robot Rejected Me… But Not Her 💔🤖 #diyelectronics #nikolatech #diy](https://www.youtube.com/watch?v=rmycGl8JA-M)**
-
-I built a little robot with a TFT face and IR sensors… and it clearly has favourites Bring one hand near it and you get an angry ...
-
-📺 Nikola Tech
-
-👁️ 170K • 👍 489 • 💬 3 • ⏱️ 0:08 • 6d ago
-
----
-
-**[Step Right Up... For Our Most Realistic Robot Yet! | Wētā Workshop](https://www.youtube.com/watch?v=8u4KjvSGkoY)**
-
-Our Robotics department has been up to all sort of things this year, including developing our very own WētāBot: a robot we can ...
-
-📺 Wētā Workshop
-
-👁️ 268K • 👍 5K • 💬 438 • ⏱️ 5:06 • 6d ago
-
----
-
-**[Boston Dynamics Just Upgraded Atlas Robot With Google&#39;s AI Brain (Now It Thinks)](https://www.youtube.com/watch?v=DwEVDYwIliI)**
-
-Boston Dynamics gave Atlas a new AI brain built on Google's Gemini, and the robot can now read a work order, plan a ...
-
-📺 MACHINEKIND
-
-👁️ 45K • 👍 500 • 💬 71 • ⏱️ 14:59 • 4d ago
+👁️ 312K • 👍 3K • 💬 328 • ⏱️ 11:24 • 4d ago
 
 ---
 
@@ -272,17 +270,27 @@ A domestic robot's debut didn't go exactly as planned. During its first real-wor
 
 📺 Cultura Colectiva Plus
 
-👁️ 360K • 👍 1K • 💬 240 • ⏱️ 0:23 • 4d ago
+👁️ 378K • 👍 1K • 💬 242 • ⏱️ 0:23 • 4d ago
 
 ---
 
-**[The robot that spins so a shelf won&#39;t](https://www.youtube.com/watch?v=-JMVe2V5g4g)**
+**[How to Build a Humanoid Robot (Simplified) #shorts](https://www.youtube.com/watch?v=h6eikKwdCRI)**
 
-Why do warehouse robots spin in circles under a shelf? The robot spins. The shelf on top never does. #warehouserobot #robotics ...
+Put two robot arms on a body, and you got a humanoid robot. Well, almost. Here are the main parts of a humanoid robot in about a ...
 
-📺 Biz Teardown
+📺 Quack Mechanics
 
-👁️ 504 • 👍 7 • ⏱️ 0:38 • 1h ago
+👁️ 5K • 👍 183 • 💬 6 • ⏱️ 1:08 • 12h ago
+
+---
+
+**[My Robot Rejected Me… But Not Her 💔🤖 #diyelectronics #nikolatech #diy](https://www.youtube.com/watch?v=rmycGl8JA-M)**
+
+I built a little robot with a TFT face and IR sensors… and it clearly has favourites Bring one hand near it and you get an angry ...
+
+📺 Nikola Tech
+
+👁️ 170K • 👍 490 • 💬 3 • ⏱️ 0:08 • 6d ago
 
 ---
 

@@ -15,64 +15,54 @@
       "description": null
     },
     {
-      "headline": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+      "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "source": "BBC",
+      "source_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUzdCd2ZGSlhhOUhpOFB2ZGNTWnlEWmwtalZUcEdVU0xlb0xoT2NFcVR1Uy1wUEZuUHBVX1lldDFvdUFtbl9LX01SRUtHWnItVXhmNEV3Qnhjd2s?oc=5",
+      "pub_date": 1798412266.0,
+      "article_url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+      "description": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature."
+    },
+    {
+      "headline": "Trump says he won\u2019t sign AI chips export control bill but it will become law without him",
+      "source": "PBS",
+      "source_url": "https://www.pbs.org",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFIxNjR0U0syT2w3UFlmVUxEenBnR0w5dnVIUWs1MU9GX2p5M0RTcUo4SF9LalFfR1ZiSDNwNDNwRFhDeEwwTnMxZXlwcVdYWGJ4SlBLTHZveG9NVW1ZVzFSMEk2dHk4a2doYzQtc0o1eWFvcFEzRVdtU1pycm9GN2JlaVAwUnlhMjFmNVEwZUtzQ2hOVWM0T3NfUFF1Ym5MUVFCaXVWVk5fMmNBYjFZbmZSVThtMlpxS0twMURkTHh3QQ?oc=5",
+      "pub_date": 1798409492.0,
+      "article_url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Trump says he will not veto bill to toughen controls on AI chip exports",
       "source": "The Guardian",
       "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPME02cnhsNU5SVlZ1bVg3M19DeW1oazgtSXd2aWlfUkZCaWtWQ01xM2d4VjJFa0dYQXBDM3NBQzNaUkNRTkJvMHREaHNOUlZlV25jTVNrMkJGU01ZTmJaVDBJQzQ4aGNOb0JLYWFfQWZxTFZNaU1Mb3FUUTZ1aE53RHJmU3pDRVFOaUZTdHcySHFyUE9oNHItVjUtOTE2aVlxQ2RDd1J5ZVI?oc=5",
-      "pub_date": 1798380120.0,
-      "article_url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
-      "image": "https://i.guim.co.uk/img/media/8c2cad3fdda13e7f7e998f58c8f4c8bea56dd5f6/0_238_2400_1919/master/2400.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d6ce60f0e7bdbe8911b4a2d359c3dcf8",
-      "description": "We\u2019ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative"
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSlFhMU9LZGY1dDlXakFYaENiT1JYVzk2SHd6Y3h1ekt1ejFkVHB5R1V1NkNRRGNwTDFXbUV6M0pxRFBwWWYxeWpvbVRfM2NOX3dPWEJlMTRUMExPS2U4LU9iaUpnVlZXcms4dURKNjJ4RUpiVG40NzRGR2FvWTRIVk5ERWlidEVUcW53dGN0dmhzVTQ?oc=5",
+      "pub_date": 1798418340.0,
+      "article_url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+      "image": "https://i.guim.co.uk/img/media/634b07731a7bd14b647795759c27b7457c96c66c/316_0_4547_3640/master/4547.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7e9dd7ed9b76fbf5d145acfccadc1b11",
+      "description": "President says he will allow \u2018misguided legislation\u2019 to advance but will not sign it because it is \u2018dangerous\u2019 for US"
     },
     {
-      "headline": "AISA Launches AI Fluency Assessment for Teams to Show How Well People Use AI",
-      "source": "Detroit Free Press",
-      "source_url": "https://www.freep.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZDdwa3h2c0ViaWwwRnVic3VSNDFlOXd1dTN4dE1oSzk3SkROWGQ4TDh4cHc2MlFFNXNBM2pvdmxkQVVDbEdNNnNMSVp5LTR4WEQzVGJwZXVYeDNYZEJCYjVNM2VrMXJfdWhnTDFlOG1CRnVnT1JaLXNHUGVCcmZ5eTZTWUJWTDJBQWdtZkpEZjRhYjE3eTdhVnI5WVRVc0w3N3Y2RDZHZ2c0cGhrbVRxZlhyajdvQnRxT193eGZFMVdscUho?oc=5",
-      "pub_date": 1798401183.0,
-      "article_url": "https://www.freep.com/press-release/story/286187/aisa-launches-ai-fluency-assessment-for-teams-to-show-how-well-people-use-ai/",
-      "image": "https://pix.xpr.media/p/eyJzIjoiZjUyNWRiMjgtYTkwOS00MTg2LTg1MDgtZjhkODRlMDYzNDU4IiwiYyI6ImEwNmQzYjMyLTA2ZDUtNDgxYS05ZTNiLWVkMmZmZjI0MTExZCIsInYiOjF9.W5qbBjZ0GV2XgvM1tV2MftHF8y0favX2VKdMRuyWYes.gif",
-      "description": "Each employee is scored in a 20 to 40 minute conversation with an AI interviewer. Results roll up by team, aim training"
+      "headline": "Musk Says AI That Outperforms Humans Could Arrive in 2027",
+      "source": "PYMNTS.com",
+      "source_url": "https://www.pymnts.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON1dkQ2VvcUtEeGJKaGVyR01LQWNXMVpGbVFrMUx6MFpuZF9RRlhLRDY0M1FtVVRhdElXY0xVTm92bThwVzU0ZmZZcE84YTFVckhhZ3lSR0FBQ1ZuLXJMVS12UXh3QmVfNWpuZkF3S1pUNV9Kd0dJVVh1ZDh6bVA3dF9zdk51ekhWWTd6TXRhNDVDQzluZWx1Z2NwMGoxLWJRSTlJc0gtOXl1UktVakh2ZzBtWkFBZw?oc=5",
+      "pub_date": 1798421006.0,
+      "article_url": "https://www.pymnts.com/news/artificial-intelligence/2026/musk-says-ai-that-outperforms-humans-could-arrive-in-2027/",
+      "image": "https://www.pymnts.com/wp-content/uploads/2025/02/Elon-Musk-DOGE-CFPB.jpg",
+      "description": "Elon Musk says artificial intelligence could surpass humans in every field in 2027. \u201cDigital super intelligence will exceed almost all (maybe all) humans"
     },
     {
-      "headline": "Why AI Can\u2019t Replace Fitness Coaches According To Garmin\u2019s New Buy-Out",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN3ViMDg1cHE1Rkc1eFhOZ2JKVDNENTIzQlBxcW9Fd253aHZQZHYtdWxzT21XU2x5Y3VxeWxZR0VDR3paWGU5amp0dnlpb0JIY0VFWXFkRFhEWHBheTk1WDFXRm1OX1Vxb1Fya1VwVExaeXlsX1NuVnBMemRaclJQU3A1cU5BY0lMTzgyQjVaTXRsVEhVekprTkg5SjBLNDg4aUdpbEZrQVJsVUpXR0c4OEx2MTBuS3ZCd1ZaTU0xN2JHdw?oc=5",
-      "pub_date": 1798401037.0,
-      "article_url": "https://www.forbes.com/sites/andrewwilliams/2026/12/27/why-ai-cant-replace-fitness-coaches-according-to-garmins-new-buy-out/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "\u2018Godfather of AI\u2019 warns world risks a \u2018very bleak future\u2019 if AI isn\u2019t adequately controlled - ABC News",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "source_url": "https://abcnews.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmM1SFZrYXlhNHBwRG8yQkpFZU1vUkp2X3AzVUY4bkRkekJLV29FbkVlazQ2a1VCQVlZQlRxOHcyd3lKd3VFZ2w3OFNFUVVmRFZEN2FLcDU5ZUpwaV9IU0tHWnBKWjE1VUxEdHpXcWl6UFdrUzdFMlZsVGZTT1UtX29RdjBBaEtnTzJSa0lHUHRVOTd0LWNuQWFn0gGfAUFVX3lxTE5QREVtWTJqSHlmYjBpQi1VZ0VhU2FPZTRocTFIbVp4Q3FYcFBoWkROeEFPUzJzai1jV3B0ZXRHMmNGTzJGd0NfUGJ2UHZsc2FqbjZtV21WazJQeEcxWnNaR3BRY0Q0aHhVd19mQVFjaWRicUxqYUQ2X3RMaGZvSVk3NXhJcTIyNXZaeVFVYndYd1VVYkNZQllseWk5NXFodw?oc=5",
-      "pub_date": 1798366178.0,
-      "article_url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
-      "image": "https://i.abcnewsfe.com/a/cefbd987-9d2c-4dd9-b84d-6c7006c37182/geoffrey-hinton-gty-jt-261219_1797708114783_hpMain_16x9.jpg?w=1600",
-      "description": "Nobel laureate Geoffrey Hinton, Sen. Bernie Sanders and consumer advocate Erin Brockovich appear on a special edition of \"This Week,\" AI: The Promise & the Peril."
-    },
-    {
-      "headline": "\u2018Godfather of AI\u2019 warns AI has little incentive to \u2018keep us around\u2019",
-      "source": "The Hill",
-      "source_url": "https://thehill.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzQXlKcTNuNTB2YlhEUnk3UVpxZEFpdGltdWNwTGI0dk9wTEJ1dFIxSjFnSkdmbkpaYWxBVkRKQ3h1aTkyS0NscmVxRmFMbVdmYjdhOC1vdU00U2RGblVQeU8zQ0pYM0p6MVlnTWV0LVJveXpBaFVoRllRY9IBgAFBVV95cUxNejZYX1V1SHVhMmp4NGRpaVg4MlE3YzJvSUNfcEdtRXdXLWgwTUxyNU05RFZzcHM2XzBwcHdIWnN4SWFIVmxDaHdLRFltYjdValZKSEdxVW1CNkV1b3BVNVpvVFp6a3JGUktMVTBPT2QzY3VyM0hhalJMb2JNR3ZmVQ?oc=5",
-      "pub_date": 1798388640.0,
-      "article_url": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "\u2018Godfather of AI\u2019 Geoffrey Hinton warns of AI risks, urges regulation as technology advances",
-      "source": "kare11.com",
-      "source_url": "https://www.kare11.com",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUEtwTUpJX3JnTlRSOXNQRDZrbF9sUjZhX1J5VkNtdnRmMU0zLXBOSm91aFQxTVpCSlR5cmZkT2djTFpjVEg4TFVyQ0xVRlJ3RWNQS1Y1UFBNVFVONDJBcGhqRGV3VzFRUlhpRDhwcjBhbkhZVlNWWU5DemdrRnlJcHp5U01PdzItdHZ2dkZDQkd2MGRuRnkzX3gtU1NySEpIWWhGMGxCTERVR055VFQyTkJMdE4zSFpUcW1xTWoydHBaVjVpT2ZSUGxLOUtrWEJYSmc?oc=5",
-      "pub_date": 1798401076.0,
-      "article_url": "https://www.kare11.com/article/news/nation-world/godfather-of-ai-geoffrey-hinton-warns-ai-risks/507-273948e9-7545-4115-b07f-48ede2d2ea8b",
-      "image": null,
-      "description": null
+      "headline": "Binance\u2019s North Korean Hackers Used American AI Tools",
+      "source": "PYMNTS.com",
+      "source_url": "https://www.pymnts.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNampfb0JjVXJTcFRtR2NVZ0NhckF3LWg5dnoyNm9OT2h4bFBIeTdrUHJGTjRfX296WF9ZUF9LdXBEM2tZTFhxWlJTdUFCcnFTOFl0S0h2TGRNWVhzcFZ0RHBxa1VDdFhRbWZzaEZBSWJMQ0pLbUpTWFU2M1JHODBYdldpZml4c1pJbFRrNUdIQXh0dlZXNlJ0bTBIOA?oc=5",
+      "pub_date": 1798419580.0,
+      "article_url": "https://www.pymnts.com/cybersecurity/2026/binances-north-korean-hackers-used-american-ai-tools/",
+      "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Binance-hackers-1.jpeg",
+      "description": "In October, hackers tied to North Korea stole $6.3 billion from Binance. It was the biggest such heist ever recorded, but not the first time North Korean"
     },
     {
       "headline": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
@@ -95,16 +85,26 @@
       "description": "Key TakeawaysNvidia CEO Jensen Huang says Nvidia will be \u201ca frontier AI model company,\u201d putting it on the same turf as OpenAI, Anthropic, Alphabet\u2019s Google and SpaceX\u2019s xAI. SpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027, about a third of Nvidia\u2019s expected sales next fiscal year."
     },
     {
-      "headline": "AI is done waiting for your prompts, heralding a new era",
-      "source": "Axios",
-      "source_url": "https://www.axios.com",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tM2F3d0dzZjlSQ0ttWmFhbXVIRUZSUWQtZzRQQk1XT1dTSWJEWjdlaERlUW5wV2M4RUxLZ0hUZGlYdlowZGdHWnZxMy1KWTBfTUVfbnMyZ1NDZXBSY2dZRTRlS09zczg1LUpsLQ?oc=5",
-      "pub_date": 1798378212.0,
-      "article_url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
-      "image": null,
-      "description": null
+      "headline": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPME02cnhsNU5SVlZ1bVg3M19DeW1oazgtSXd2aWlfUkZCaWtWQ01xM2d4VjJFa0dYQXBDM3NBQzNaUkNRTkJvMHREaHNOUlZlV25jTVNrMkJGU01ZTmJaVDBJQzQ4aGNOb0JLYWFfQWZxTFZNaU1Mb3FUUTZ1aE53RHJmU3pDRVFOaUZTdHcySHFyUE9oNHItVjUtOTE2aVlxQ2RDd1J5ZVI?oc=5",
+      "pub_date": 1798380120.0,
+      "article_url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+      "image": "https://i.guim.co.uk/img/media/8c2cad3fdda13e7f7e998f58c8f4c8bea56dd5f6/0_238_2400_1919/master/2400.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d6ce60f0e7bdbe8911b4a2d359c3dcf8",
+      "description": "We\u2019ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative"
+    },
+    {
+      "headline": "\u2018Godfather of AI\u2019 warns world risks a \u2018very bleak future\u2019 if AI isn\u2019t adequately controlled - ABC News",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "source_url": "https://abcnews.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmM1SFZrYXlhNHBwRG8yQkpFZU1vUkp2X3AzVUY4bkRkekJLV29FbkVlazQ2a1VCQVlZQlRxOHcyd3lKd3VFZ2w3OFNFUVVmRFZEN2FLcDU5ZUpwaV9IU0tHWnBKWjE1VUxEdHpXcWl6UFdrUzdFMlZsVGZTT1UtX29RdjBBaEtnTzJSa0lHUHRVOTd0LWNuQWFn0gGfAUFVX3lxTE5QREVtWTJqSHlmYjBpQi1VZ0VhU2FPZTRocTFIbVp4Q3FYcFBoWkROeEFPUzJzai1jV3B0ZXRHMmNGTzJGd0NfUGJ2UHZsc2FqbjZtV21WazJQeEcxWnNaR3BRY0Q0aHhVd19mQVFjaWRicUxqYUQ2X3RMaGZvSVk3NXhJcTIyNXZaeVFVYndYd1VVYkNZQllseWk5NXFodw?oc=5",
+      "pub_date": 1798366178.0,
+      "article_url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+      "image": "https://i.abcnewsfe.com/a/cefbd987-9d2c-4dd9-b84d-6c7006c37182/geoffrey-hinton-gty-jt-261219_1797708114783_hpMain_16x9.jpg?w=1600",
+      "description": "Nobel laureate Geoffrey Hinton, Sen. Bernie Sanders and consumer advocate Erin Brockovich appear on a special edition of \"This Week,\" AI: The Promise & the Peril."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-27T21:16:02.211931+00:00"
+  "fetched_at": "2026-12-28T01:29:28.254786+00:00"
 }

@@ -9,7 +9,7 @@
       "source": "Financial Times",
       "source_url": "https://www.ft.com",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOG5EaEYyQjVDYW5QNGVGQXByQnVfOXlMZUIwbkFDMV9LNk9NcnJOLUt3R3J4SXRDQ1FvTkFsWFVDbGNRanVDWjlVbXpGR2NxdXZZbTBlZU5pVFd0cFd6RWxLU3BzS25lMklvSGpKV1hDQjR2Q1FLQXRvN0p2ZU12ZnRXSHU?oc=5",
-      "pub_date": 1798336847.0,
+      "pub_date": 1798353078.0,
       "article_url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1",
       "image": null,
       "description": null
@@ -35,16 +35,6 @@
       "description": "At one factory, the robots' assignments include \"chip insertion, installation of handles, use of electric screwdrivers, and installation of small batteries.\""
     },
     {
-      "headline": "Humanoid robots: How close is the takeover?",
-      "source": "Sky News",
-      "source_url": "https://news.sky.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOWFBemxxRDBlcEUxVnhEX3Z4TXJQZEl5QXQ5cjRTZjktYnd0N3JPX08tZmFqcHhndjBacldLVXozR1lNQlZjb005V1U1bkZZMWRsdlRTaXdJc2dBaTZrNVdzWmw2c3N5VVBPLWowWFEtV0U3Skk3QVc0bk9XME9hR0pkNA?oc=5",
-      "pub_date": 1797494400.0,
-      "article_url": "https://news.sky.com/video/humanoid-robots-how-close-is-the-takeover-13625064",
-      "image": null,
-      "description": null
-    },
-    {
       "headline": "Season's Greetings in Video Form From Your Robot Friends Around the Globe",
       "source": "IEEE Spectrum",
       "source_url": "https://spectrum.ieee.org",
@@ -65,6 +55,26 @@
       "description": "For $6500, Chinese engineers can sell you a remarkably convincing approximation of a woman. The social consequences are rather less well understood."
     },
     {
+      "headline": "Man Becomes First to Use Nerve-Connected Robotic Arm, Inspired by \u2018Star Wars\u2019 Luke Skywalker",
+      "source": "People.com",
+      "source_url": "https://people.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcU0tekZUTXVjbVFkaERBNnFPRjIyZWMzeDk4dFJRbXVuaVdJbmE1RWh1TmhGTmliSVpwcmNscU9Scmt3SUJwaUQ2cDVYVVM5YzV1dTdWN2IyRU53Q0lVdDcxVzhoRTlNWG1zdzhJWFlTa0pvWTN0WE9kZFNXSFdOMFNKMlNkanRwa0ZhS3VXWm9VWm5jUzVxekRXcW44eF96enVnMmNnSUVsbUs3ekhSY1cyWWNLMERD?oc=5",
+      "pub_date": 1798371000.0,
+      "article_url": "https://people.com/man-becomes-first-to-use-nerve-connected-robotic-arm-inspired-by-star-wars-luke-skywalker-12407393",
+      "image": "https://people.com/thmb/4Y7MXRd55ky67DIJHh-vuCkJA_M=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(749x0:751x2)/avi-davidson-1-122226-c6f1f03f5d7c4a7db1f76fc8f11a7043.jpg",
+      "description": "A Utah man has become the first to use a nerve-controlled bionic arm inspired by \u2018Star Wars\u2019 hero Luke Skywalker. Avi Davidson was 16 years old when he fell 35 feet from a telephone pole, leading to him needing his left arm to be amputated below the elbow."
+    },
+    {
+      "headline": "BYD to increase stake in Horizon Robotics, deepening smart driving and embodied AI ties",
+      "source": "CnEVPost",
+      "source_url": "https://cnevpost.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMDhNb1pTYTladXlaaVdocHZVU3VHdm5laS1mMS1raEl6eFJVY1ZUNUtVVmQ5RzdCUlJSTDRpdnhhVzRWMDQtNFFKb3dOdDZJQWEwUmR0cTRhcWltUG00U3BMMi10TExCLW9SNzRlaFkzRExuYWpUN2oxM1dCQ2lTMGFSV1p3NER5aW5qOXB4cVdVMEF0RG1sMDN1VEw4dw?oc=5",
+      "pub_date": 1798370900.0,
+      "article_url": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/",
+      "image": "https://cnevpost.com/wp-content/uploads/2026/12/2026122711225559.jpg",
+      "description": "BYD plans to spend about HK$390 million ($49.8 million) to subscribe for 113.4 million Class B ordinary shares of Horizon Robotics."
+    },
+    {
       "headline": "Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces",
       "source": "Fortune",
       "source_url": "https://fortune.com",
@@ -75,14 +85,14 @@
       "description": "\"In that [robot] form, the patients felt no shame in expressing their answers,\" John Healy says."
     },
     {
-      "headline": "Inside a Baltimore County robotics team\u2019s quest for a world championship",
-      "source": "Baltimore Sun",
-      "source_url": "https://www.baltimoresun.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uREF6cWlQd0JwNjN2bVVubjVNdEdzNHE0dnhMSUdpODVZeXFpS0otOU1BWkIzLTBHZlhKdTlpU2xnQURCamE4ZVREYkV4MEJoYkpOR0FWenZkdDNKaGhycERZNy1wbC1ONVg2azRBQXJXcVVSeEdhR0VYbmY5ZzQ?oc=5",
-      "pub_date": 1798370107.0,
-      "article_url": null,
-      "image": null,
-      "description": null
+      "headline": "Building the Next Generation of Drone Professionals Starts in High School",
+      "source": "Dronelife",
+      "source_url": "https://dronelife.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MMHBmQXVXYVUyTzNCOWhBQU1xak9RMGowUVJpM0twNWZ5UmFPUTYxbTFWaUZkbUdGNzUxVV9tMGM1MlBTa2lmcWZkNm5kYTd0QTRmNG1IeDdhdEwtS1prVmJRdDRnUUhjRFVpOVNOa2tIOEtyTzdwNHNaMk9MUQ?oc=5",
+      "pub_date": 1798321556.0,
+      "article_url": "https://dronelife.com/2026/12/26/drone-workforce-development-high-school/",
+      "image": "https://dronelife.com/wp-content/uploads/2026/12/STEM.png",
+      "description": "A Louisiana high school\u2019s new drone program helps students develop career-ready STEM skills, placing fourth out of 43 teams in its first competition."
     },
     {
       "headline": "US Army seeks to equip robotic ground vehicles with mobile air defense weapons",
@@ -93,18 +103,8 @@
       "article_url": "https://interestingengineering.com/military/us-army-mobile-air-defense-robotic-vehicles",
       "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/robotic-ground-vehicle.jpg",
       "description": "The Army's M-SHORAD Increment 4 program could bring air defense weapons to Infantry Squad Vehicles and robotic combat platforms."
-    },
-    {
-      "headline": "Building the Next Generation of Drone Professionals Starts in High School",
-      "source": "Dronelife",
-      "source_url": "https://dronelife.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MMHBmQXVXYVUyTzNCOWhBQU1xak9RMGowUVJpM0twNWZ5UmFPUTYxbTFWaUZkbUdGNzUxVV9tMGM1MlBTa2lmcWZkNm5kYTd0QTRmNG1IeDdhdEwtS1prVmJRdDRnUUhjRFVpOVNOa2tIOEtyTzdwNHNaMk9MUQ?oc=5",
-      "pub_date": 1798321556.0,
-      "article_url": null,
-      "image": null,
-      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-27T21:15:53.298833+00:00"
+  "fetched_at": "2026-12-28T01:29:33.617816+00:00"
 }
