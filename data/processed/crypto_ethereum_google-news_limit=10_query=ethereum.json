@@ -5,84 +5,44 @@
   "search_query": "ethereum",
   "articles": [
     {
-      "headline": "We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa2pqOVlkSFJ2cjMxaG84VDFITGhUcTFXaHUxeUlKYUZEbmFMZG5WaXJJV1g2ZUVScFQ1WVRtVWR3YkZRazlKckRKQ01IMmVTQmhBcm9UOW1kRVc1Q2RoeWJfSEdDbDdJaldGbk82SU5pamd2WTFSc2RXZWtJTmkwd3lrX0pITmRBRjByT3owR18?oc=5",
-      "pub_date": 1798200436.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/asked-ai-1-000-bitcoin-120716553.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/0a8cfb0d8b9259b85431de2e5c5142ad0d079c6264c8d918cfb904fd785c6607/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fccn_928%2Fa7424906ee9c5562fde5dd6fc39bbb00.png",
-      "description": "A hypothetical $1,000 XRP purchase would grow to $1,839 in ChatGPT\u2019s central scenario by Christmas 2027. Ethereum finishes second at $1,590, ahead of Bitcoin at\u2026"
+      "headline": "Current price of Ethereum for December 28, 2026",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVN2xiN3RJdzhrNVRvaW1xTVJoUXhhbDA5d0lVSy16WDE1WWJlam43dDBfYWVCNU9td2hNNzltZzNWMU53M1BmQmdXcS1EQlZDYUZsY3Fib1N6U2ZwekVUM21aSzl1Ty1L?oc=5",
+      "pub_date": 1798461093.0,
+      "article_url": "https://fortune.com/article/price-of-ethereum-12-28-2026/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-28.jpg?resize=1200,600",
+      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
     },
     {
-      "headline": "Ethereum ETF Buyers Step In as ETH\u2019s Three-Month Slide Deepens",
-      "source": "TipRanks",
-      "source_url": "https://www.tipranks.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONzVfTVJ3MGJ2VEZsc0RLVGFLcnR4X0tTZy00UUNlOVNjY21vc2kwd29iQVYyYlRZSVBLajBGUlRybC1yZHAtVGRWZ1NDLXRlUjZveHJYYWZvN242SkQ3T3pDSllFYU5uNFpJMVhzMXNlZXp2dGJUQ1YxQUtZbE40ZWlSb1d5ZldJLWhlNGtXVloxX3hyTGJZQ1RxcEczNWRlbk9EWVNIZFZKLVNQ?oc=5",
-      "pub_date": 1798365827.0,
-      "article_url": "https://www.tipranks.com/news/cryptocurrencies/ethereum-etf-buyers-step-in-as-eths-three-month-slide-deepens",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Could Stablecoins Be Taking Demand Away From XRP, Stellar and Ethereum?",
-      "source": "24/7 Wall St.",
-      "source_url": "https://247wallst.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN2NITVgtV1lDbi01LUxqeGJ4RGxFemE2elItc3VrQmlFdVhJdzBkWjNLRGxpSjNBYTBRdEJJTE52NkdtbW5mamlxbkF5bUd0TmRSQ0RfdDZjNEZWeUVWY3lkVmxlVHVEajV5c2EwVWRCNk5ZbEtqakVodlJRMzdfRElhUDNMUzdMTUFNV2xpcHBvd3BnMGExTlhHdUxxN1UxVGthbVhaVndmTTBEb1R3VnpOTk83YVhYdzlVT0pjazQ3T3MwYXlJ?oc=5",
-      "pub_date": 1798424580.0,
-      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/12/27/could-stablecoins-be-taking-demand-away-from-xrp-stellar-and-ethereum/",
-      "image": "https://247wallst.com/wp-content/uploads/2026/03/shutterstock-1341637634-huge-licensed-scaled.jpg",
-      "description": "Compare stablecoin substitution and native-token demand on XRP Ledger, Stellar and Ethereum using actual network economics."
-    },
-    {
-      "headline": "Where are Bitcoin, Ethereum and XRP price headed?",
-      "source": "FXStreet",
-      "source_url": "https://www.fxstreet.com",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOc21ZZ0p2VDAzTGJTZEZ0dHg3ZmlCdlBKcDlhcHhFb0tla1FyN2wxaUxhcFNob0E0dk5oLUZQT2NfNFVWZjh3QjJNT0NkVkRZMUdBX05JcWFxd1RoU1VTbFoxUms0M2o0N3g3eG5FSEQ5aFZlM01hN05qYTJ1N2ZKaHc2bWpDclRfN0tFMDZQS1VkXzJEWC0wVkdsRkdiVmJlOEdtQkFuZjFmOFVtVGludDJFaU1iVjMyMno3Z0UtaUxZVGhIdFJ2R2c1dndPd3BERHdNekllSUxhd2hodmJSMC13UDB3WElwakNvWQ?oc=5",
-      "pub_date": 1798430056.0,
-      "article_url": "https://www.fxstreet.com/cryptocurrencies/news/top-3-price-prediction-bitcoin-ethereum-ripple-btc-eth-stall-below-50-000-and-1-600-as-xrp-slips-202612280354",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Bitcoin Made $482 on $10,000 in a Week. Ethereum Made Just $99",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZG8zMDA4c25rSjBvQTByQThpWnd1NmswS3d3eEdVZU1uYXNIaFFKczhlUzVWR2lKX0JIZ0ZjblhFVE9TYVozbTZkQ0xUcS0xVVJVSU1qSXhHb1VySFI1MDU4NFJaZ3pET0hIQkI5R1dZT0xhVXQ3bzZzWEg1UHZpLUloRXZJaEVIZ2hnZ2xJcXFPVWRqZlh4QUVtREhxa2o5SjduZlF6ckFpcTZCSVJhVnVOeFB6SkE?oc=5",
-      "pub_date": 1798383458.0,
-      "article_url": "https://www.tradingview.com/news/newsbtc:452a2adf8094b:0-bitcoin-made-482-on-10-000-in-a-week-ethereum-made-just-99/",
-      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "description": "Key takeawaysThe Ethereum price rose nearly 1% in the week to December 26. That gave someone who put $10,000 into ETH a gain of $99 before costs. The same money in bitcoin would have earned $482. Ether buyers ended the week ahead in dollars and 3.6% poorer in bitcoin terms.On Christmas Day, ether r\u2026"
-    },
-    {
-      "headline": "Tom Lee's BitMine Hits Its 5% Ethereum Target: Who Will Buy ETH In 2027?",
+      "headline": "Bitcoin, Ethereum, XRP, Dogecoin Inch Down as \u2018Extreme Fear\u2019 Lingers: Top Analyst Foresees Prolonged BTC",
       "source": "Benzinga",
       "source_url": "https://www.benzinga.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZDNzM3FPc0lYZGlsRU9abFNDVUJSSDZ1MlZnbm1PR0w1dzd0S2FRR0VsSTNyRHZGMU1EbXV3VGNGZ0JodTNXbHZPUGEtUGRaaEc4ejNWY2NBMGxSaldPdjI0b2NxM1AzVjZjNEhtcjNuZlo4NHBMeDlJemVsZXVFZkdoRTljcnFIcVVqX3k3VTlkbTVIR2VQWkZEaUpaSTBTblgtMUNqRTBiT0NUMF9JX2JTUHJSM1o4UHFjUW0zZGNhYndrUEhhR0lR?oc=5",
-      "pub_date": 1798297205.0,
-      "article_url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64441716/tom-lees-bitmine-hits-its-5-ethereum-target-who-will-buy-eth-in-2027",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM0VMenJIeEZVd1lzNkw2U2dRTTQwelc5TG5iTE13alRQRmZzdmNwc3dRWllUNUhRSm10M1hFTjl4ZnJhTWNXbFdYYWRFZDhIZ0JiQWduV1AxRmJYdVlLNVFjOVFrZUFDdkdmMWxrN2QtT0NncTNnRkJ1T243cktEbzE4aHoxdXV5Wlp6M3NxVDJDaTB5akJYS2ZVbzE1ZHZxX0hMeXFIMkhfcHl6?oc=5",
+      "pub_date": 1798424243.0,
+      "article_url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64443194/bitcoin-ethereum-xrp-dogecoin-crypto-market-14",
       "image": null,
       "description": null
     },
     {
-      "headline": "Kyobo Life verifies stablecoin insurance payout framework using Solana and Ethereum",
-      "source": "Crypto Briefing",
-      "source_url": "https://cryptobriefing.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeE82VEhMSWQzbFJ0cnJyWFB4Z0drSzAzVzZQTkU2WUxSM3gwZlUwdTB2ZE9scGJMRUxya3lfQ1JlQnpiUTZHWWYzYmRYTHRHejkwS0RIWkFXbHBuUVg0OE9FZWdUcGdBNEdCNXBma0lnYmhydEVOREwwZkFUU3FTXzh2czgxZnBoRExz?oc=5",
-      "pub_date": 1798436901.0,
-      "article_url": "https://cryptobriefing.com/kyobo-life-stablecoin-insurance-payouts-solana-ethereum/",
-      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/28004814/library-kyobo-life-verifies-stablecoin-insurance-payout-framewor.jpg",
-      "description": "Kyobo Life verified a safety and internal control framework for stablecoin insurance payouts, testing pension claims on Solana and Ethereum."
+      "headline": "Trading expert predicts Bitcoin, Ethereum, XRP prices for 2027",
+      "source": "Finbold",
+      "source_url": "https://finbold.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMjd4VTdKOHJGeXdkUEtESk9lUUE2VDV2U2Jnc203d3ZmcUlmUm52WG9sNWVGT0JJXzlIRGZ2SWZxWUZocGpPcU5JTUo0bzFWUEdHNkdNOHF5dndkcEg1NWVBZlpQWW8wb2FUSXptMXh2cmtNYUprLXZlYnV2Y1daRExrUzNTdjFL?oc=5",
+      "pub_date": 1798458862.0,
+      "article_url": "https://finbold.com/trading-expert-predicts-bitcoin-ethereum-xrp-prices-for-2027/",
+      "image": "https://finbold.com/cdn-cgi/image/format=auto,quality=90,width=1600,height=900,fit=cover/https://assets.finbold.com/uploads/2026/12/trading-expert-predicts-bitcoin-ethereum-xrp-prices-for-2027-2327e2.jpeg",
+      "description": "Bitcoin (BTC), Ethereum (ETH) and XRP could spend the opening months of 2027 consolidating before entering another bull market."
     },
     {
-      "headline": "Ethereum (ETH) Price Prediction: $1,549 ETH tests support after a low-volume pullback and aggressive taker selling",
-      "source": "Blockchain News",
-      "source_url": "https://blockchain.news",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT29LVFBxbVE0dTExSnp5TjFYRFI1TTV6U05GazdDeFhOQmdHUkRORzlmektYejRob1EtWlNTOXhkR2lMRk5JVHVFUWZzck51eDF4T0xQZWZ6X05pTllIbmE4clVDMW5vT1ZqRmh6MmZMSXNtbktCN2dCamY1OWVPNWdmcVBzM1o3Mi1lUE1zeGxLbXM?oc=5",
-      "pub_date": 1798441522.0,
-      "article_url": "https://blockchain.news/news/20261228-price-prediction-eth-1549-eth-tests-support-after-a",
-      "image": "https://image.blockchain.news:443/image/4888C8C06C69C937D41409E0DD3C644CD29D2913F0422E39B0814B96B333883D.jpg",
-      "description": "Ethereum is trading at $1,549.77, down 2.22% on the day, with price sitting just above immediate support at $1,521.57 and below the 7-day average..."
+      "headline": "ETH news: Lido pulls $400 million in ether (ETH) from Launchnodes after security scare",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdmRURkxib1JuaUNxRUZxMzQydFladFVoVjJoUEZ4b1QzT0FXdndWcGZVU1JJRW04bzViYl9OT2lXMFhOUW1vQTAzTnVWMTRGVTFaQ3Ztc2o1bHhoa251aUc3RVZkOTlhd0NqYWd4SEhlVW1URWVTbG45UkRDOFg2SDhwZmVhU3hDcDZfcnVsVlA2ckxXdGNHQWpqT1VsSHFsWHRob2pRR0JwV29XUjB4cjRTMG5CTzVfWlZiUDdHS0w?oc=5",
+      "pub_date": 1798453249.0,
+      "article_url": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
+      "image": null,
+      "description": null
     },
     {
       "headline": "Bitmine Is Done Buying Ethereum. That's Why I'm Not Buying Bitmine.",
@@ -95,16 +55,56 @@
       "description": "With its 5% target reached, the largest Ethereum treasury company has stopped adding to its position. So what's the case for buying Bitmine now?"
     },
     {
-      "headline": "ETH news: Ethereum plans to suspend a key security penalty over quantum attack fears",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHhsb1hIZGtOTTBidWJ0c0xsSEhEWjRhRGptNDMzcmVSVlc0UVEzOGlkdTR1ZmhJMnI4anA4bGt2Qm1uMTJRMklYY2tpT21KTkNQMWQyWllrRFJ5MVhDbTA3X0Q0QU1EQXpnQ0NIaUFvVjVqSXdrWVF6aDg2VlRGbUlLRDY0dUNSMlRhakxzazV2YS03UGt0Y1JobkhZTWdRMzdSTG8xRmIxRlNjeExXXzRn?oc=5",
-      "pub_date": 1797857368.0,
-      "article_url": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
-      "image": null,
-      "description": null
+      "headline": "TRON Is Up in 2026 While Ethereum Is Down 47%. What Has Helped TRON Avoid Ethereum's Steep 2026 Decline?",
+      "source": "24/7 Wall St.",
+      "source_url": "https://247wallst.com",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUnRFT09ZcjhkcFRrRHpTRDIyVTJxVENNQzRoTEJ3Mm5rb2p6ZW5ZSjY2ckEzSW5tZVZ2cjB2bkJpaUZYamdqUU5HbTZ4NDdpRE5RdjZGaVh0M0ZTeTRfOGdjUm04RFpXWVFVeDl4QXhaNHFSa05QMDR0UlZick1sckFIcGZTWUtjbUg0VXRHb01MMnlxYkNhN216WFNuNlpKcW5QX1RKajkzTktDOXdHTDhMSHJLYmpITHc1dll0c040dHZmRXBGeTBUVWFKY0VITDBvS2NzMmZweVgxZDVZbWU4VDU3dlVWelN3MGxsM2Y?oc=5",
+      "pub_date": 1798484280.0,
+      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/12/28/tron-is-up-in-2026-while-ethereum-is-down-47-what-has-helped-tron-avoid-ethereums-steep-2026-decline/",
+      "image": "https://247wallst.com/wp-content/uploads/2026/10/shutterstock-2369691967-huge-licensed-scaled.jpg",
+      "description": "Compare TRON and Ethereum's calendar-year returns, stablecoin economics, supply and potential drivers of their divergence."
+    },
+    {
+      "headline": "Ethereum founder calls for slowing down AI development | 'Balance of power hard to restore once lost' | Inshorts",
+      "source": "Inshorts",
+      "source_url": "https://inshorts.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWUlQZkY4ZlZsRHllRXJTaldfbF9TcndqT1U1UEdzU00xRXlmSXlCUnF1XzJSbnpkdTMweUVZUElLVVItNjB3SUlLYTBwY0hlQ1g5RmNzY0hSTnZSLWdJWmdvNmFmanlHMEpnYjg1NTduM0daeHc2cFk2M1prMzcwdjJDRnVjMEY5WVJKb2x5N2pNZldwa1F1RW9vbXZ2d9IBowFBVV95cUxPblFETGJaRFZoUERJci1SY09GQVZoS1BYS0pSbHAwZ1RkUDcwbkRKRi00T1hsbnNkOVZnenU5dmJJaUVqMDR0dUstNF81Q2l4Um9ESzFreHVzRjVMU0VzTE90LTJUVFRUdTRUQW1mWUw4LWJrM1VwR2dncTZYZDlISTFQS0ZMR2V0dFVjSVJUM0FWTGhpbEFQV09fNzI3TVkzZWZr?oc=5",
+      "pub_date": 1798370613.0,
+      "article_url": "https://inshorts.com/en/news/ethereum-founder-calls-for-slowing-down-ai-development-1798370613339",
+      "image": "https://media.inshorts.com/inshorts/images/v1/variants/jpg/l/2026/12_dec/27_sun/img_1798369614383_838.jpg",
+      "description": "Ethereum cofounder Vitalik Buterin has called for slowing down development of AI at frontier labs to reduce risks posed by superintelligence. Buterin also said it's important to develop defences while making them easily available to everyone by keeping them open source and not gatekeeping them. He further said the 'balance of power' of the world should be preserved."
+    },
+    {
+      "headline": "Bitcoin Made $482 on $10,000 in a Week. Ethereum Made Just $99",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZG8zMDA4c25rSjBvQTByQThpWnd1NmswS3d3eEdVZU1uYXNIaFFKczhlUzVWR2lKX0JIZ0ZjblhFVE9TYVozbTZkQ0xUcS0xVVJVSU1qSXhHb1VySFI1MDU4NFJaZ3pET0hIQkI5R1dZT0xhVXQ3bzZzWEg1UHZpLUloRXZJaEVIZ2hnZ2xJcXFPVWRqZlh4QUVtREhxa2o5SjduZlF6ckFpcTZCSVJhVnVOeFB6SkE?oc=5",
+      "pub_date": 1798383458.0,
+      "article_url": "https://www.tradingview.com/news/newsbtc:452a2adf8094b:0-bitcoin-made-482-on-10-000-in-a-week-ethereum-made-just-99/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "Key takeawaysThe Ethereum price rose nearly 1% in the week to December 26. That gave someone who put $10,000 into ETH a gain of $99 before costs. The same money in bitcoin would have earned $482. Ether buyers ended the week ahead in dollars and 3.6% poorer in bitcoin terms.On Christmas Day, ether r\u2026"
+    },
+    {
+      "headline": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown",
+      "source": "The Block",
+      "source_url": "https://www.theblock.co",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa2diT0NrQ1BxWnpkZ25QYlNUcVc2YllLNk0wRVo3T3FJeGgtY3F0SmFUVVV2d2V2ZFhBRWp1WWJLUm5fVjFFRk5pUjRjZGtsa2RRM2VnQ0ZnNms0QnUzT2kybzR5aW9IWXppM3l1dVJ0UHVfU3lxMEpoZnZlajA4bGtOWUoxT0xCcC1VdkkyWE1GSkI2cUxMUGhpN0hNTFVUdUNidTJZZlJxUWI1SWJYX0dOTTVRTUFhRjJlNlVWSXZpUEV2UncyVm80eFpJbkNNUHVwMUVn?oc=5",
+      "pub_date": 1798397959.0,
+      "article_url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-965243508-scaled.jpg",
+      "description": "Grayscale's Zcash fund saw $20.5 million in inflows during the holiday-shortened trading week, topping the modest net inflows for both bitcoin and ether ETFs."
+    },
+    {
+      "headline": "An empty Ethereum wallet could still give an old app access to your next Dai deposit",
+      "source": "CryptoSlate",
+      "source_url": "https://cryptoslate.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOEptRWNZWFg2dlFvYldoLUVuRzM4WnV4bnZESFJhTG92VFhwRkFZUnlRQ21TV1VXdTd1ZlhaNk5TVkpydldMSHZBa0RvX2N2UnNRaC1EVlNyS1VlX09RaEEtUXNKMnBBVk92cThrc2xQdEdwbWFSanUxY1hJanMzUUktRmFMMmhHOXJ2Smlab0hoQm5TcVloSDVOb29RYjNUVnNBbXhuT1hocWtjSlE?oc=5",
+      "pub_date": 1798472434.0,
+      "article_url": "https://cryptoslate.com/an-empty-ethereum-wallet-could-still-give-an-old-app-access-to-your-next-dai-deposit/",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-dai-app-permissions.webp",
+      "description": "Ethereum\u2019s proposed key change could preserve an app\u2019s Dai allowance. The contract checks spending permission separately from the wallet balance."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-28T08:45:47.447715+00:00"
+  "fetched_at": "2026-12-28T19:49:17.453558+00:00"
 }

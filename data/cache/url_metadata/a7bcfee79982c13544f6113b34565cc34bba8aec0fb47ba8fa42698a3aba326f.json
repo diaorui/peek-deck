@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-28T19:49:17.453326+00:00",
+  "data": {
+    "url": "https://cryptoslate.com/an-empty-ethereum-wallet-could-still-give-an-old-app-access-to-your-next-dai-deposit/",
+    "title": "An empty Ethereum wallet could still give an old app access to your next Dai deposit",
+    "description": "Ethereum\u2019s proposed key change could preserve an app\u2019s Dai allowance. The contract checks spending permission separately from the wallet balance.",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-dai-app-permissions.webp",
+    "favicon": "https://cryptoslate.com/apple-touch-icon.png?v=1796772991",
+    "site_name": "CryptoSlate",
+    "author": "Liam 'Akiba' Wright",
+    "keywords": null
+  }
+}

@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-28T08:45:53.923660+00:00'
+updated: '2026-12-28T19:49:24.288500+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
+- social
 - news
 - videos
-- social
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 28, 2026 08:45 UTC):** Top headline: "Forget humanoids for routine factory work, says Japanese robotics boss" (Financial Times).
+**Summary (as of Dec 28, 2026 19:49 UTC):** Top headline: "China Has Edge Over U.S. as It Races to Bring Robots to Battlefield" (WSJ).
 
-**Last Updated:** December 28, 2026 at 08:45 UTC  
+**Last Updated:** December 28, 2026 at 19:49 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -112,17 +112,15 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
-**[Forget humanoids for routine factory work, says Japanese robotics boss](https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1)**
+**[China Has Edge Over U.S. as It Races to Bring Robots to Battlefield](https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb)**
 
-Financial Times • 1d ago
+WSJ • 16h ago
 
 ---
 
-**[Season's Greetings in Video Form From Your Robot Friends Around the Globe](https://spectrum.ieee.org/video-friday-christmas-robot-2026)**
+**[Forget humanoids for routine factory work, says Japanese robotics boss](https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1)**
 
-Your weekly selection of awesome robot holiday videos
-
-IEEE Spectrum • 2d ago
+Financial Times • 1d ago
 
 ---
 
@@ -130,37 +128,37 @@ IEEE Spectrum • 2d ago
 
 I controlled robot hands while wearing haptic gloves and was left wondering how these technologies will affect the future of labor.
 
-CNET • 1d ago
+CNET • 2d ago
 
 ---
 
-**[China Has Edge Over U.S. as It Races to Bring Robots to Battlefield](https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb)**
+**[VinMotion Wins Award at IEEE-RAS Humanoids 2026 With World’s First Intercontinental Humanoid Robot Teleoperation Demonstration](https://www.usatoday.com/press-release/story/63436/vinmotion-wins-award-at-ieee-ras-humanoids-2026-with-worlds-first-intercontinental-humanoid-robot-teleoperation-demonstration-2/)**
 
-WSJ • 5h ago
+SANTA CLARA, US – Media OutReach Newswire – 28 December 2026 – VinMotion, a robotics technology company within the
 
----
-
-**[My eerie afternoon meeting China’s AI sex robots](https://www.afr.com/world/asia/my-eerie-afternoon-meeting-china-s-ai-sex-robots-20261228-p61eav)**
-
-For $6500, Chinese engineers can sell you a remarkably convincing approximation of a woman. The social consequences are rather less well understood.
-
-AFR • 14h ago
+USA Today • 3h ago
 
 ---
 
-**[Air hockey robot with four cable motors and infrared vision beats a pro 7-0 in final game](https://interestingengineering.com/ai-robotics/air-hockey-robot-unbeatable-against-professionals)**
+**[IDF inaugurates its 4th branch, focused on robotics and AI, eyes autonomous combat units](https://www.timesofisrael.com/idf-inaugurates-its-4th-branch-focused-on-robotics-and-ai-eyes-autonomous-combat-units/)**
 
-Xander Naumenko's cable-driven air hockey robot, trained in simulation and against humans, beat a reigning pro 7-0.
-
-Interesting Engineering • 12h ago
+The Times of Israel • 1h ago
 
 ---
 
-**[Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces](https://fortune.com/2026/12/25/elderly-prefer-robots-healthcare-intel-robotics-chief-if-faces/)**
+**[One million drones and 10,000 robots: Inside the IDF’s ambitious plan to move toward autonomous warfare](https://www.ynetnews.com/article/s1x4qmlz7e)**
 
-"In that [robot] form, the patients felt no shame in expressing their answers," John Healy says.
+Military establishes its first new branch since 1999, aiming to acquire one million drones and 10,000 robots within two years; the initiative seeks to reduce battlefield costs, protect soldiers and address the risks of autonomous warfare
 
-Fortune • 3d ago
+Ynetnews • 2h ago
+
+---
+
+**[Season's Greetings in Video Form From Your Robot Friends Around the Globe](https://spectrum.ieee.org/video-friday-christmas-robot-2026)**
+
+Your weekly selection of awesome robot holiday videos
+
+IEEE Spectrum • 3d ago
 
 ---
 
@@ -168,23 +166,23 @@ Fortune • 3d ago
 
 Robotic body parts usually need sensors, wires and, lately, chips in the brain to make their wearer feel anything. But it turns out our brains aren't very picky about what counts as part of the body. A new Cambridge study suggests people wearing a robotic extra thumb for the first time could…
 
-New Atlas • 4h ago
+New Atlas • 15h ago
 
 ---
 
-**[Video: 400 Figure humanoid robots learn to wash dishes together](https://www.notebookcheck.net/Video-400-Figure-humanoid-robots-learn-to-wash-dishes-together.1488532.0.html)**
+**[Shenzhen’s RYSEN Robotics will show a new dexterous robot hand at CES](https://thenextweb.com/news/rysen-robotics-dexterous-robotic-hand-ces-2027-apex-hand)**
 
-Figure AI has brought 400 humanoid robots together to teach them household tasks through shared experience. Every five minutes, the machines upload their successes and failures, allowing the company to update their common AI model and improve the entire fleet.
+Shenzhen startup RYSEN Robotics will unveil a new dexterous robot hand at CES 2027 and show its APEX HAND, which it says is already in mass production.
 
-Notebookcheck • 2d ago
+The Next Web • 1h ago
 
 ---
 
-**[Delivery bots spotted swarming streets as popular platform expands: ‘Why my acceptance rate is 1%’](https://nypost.com/2026/12/24/us-news/doordash-dot-delivery-robots-expand-across-phoenix-metro/)**
+**[My eerie afternoon meeting China’s AI sex robots](https://www.afr.com/world/asia/my-eerie-afternoon-meeting-china-s-ai-sex-robots-20261228-p61eav)**
 
-Footage online this holiday season shows the machines navigating streets in growing numbers.
+For $6500, Chinese engineers can sell you a remarkably convincing approximation of a woman. The social consequences are rather less well understood.
 
-New York Post • 3d ago
+AFR • 1d ago
 
 ---
 
@@ -192,91 +190,99 @@ New York Post • 3d ago
 
 ## YouTube Videos: "robotics"
 
-**[Human FIGHTS robot…](https://www.youtube.com/watch?v=62_mQw4miqg)**
+**[This is the most advanced robot hand ever invented #Shorts](https://www.youtube.com/watch?v=Pxr9pfTA1EQ)**
 
-📺 Nat Hearn
+This is the most advanced robot hand ever invented. It's the tendon-based NEO hand from 1X. And it sounds wild to say…but this ...
 
-👁️ 94K • 👍 3K • 💬 220 • ⏱️ 0:44 • 1d ago
+📺 Kallaway
 
----
-
-**[Millions of robots are coming for humans and nobody’s talking about it.](https://www.youtube.com/watch?v=E4DunhBgdcI)**
-
-📺 IDK Show
-
-👁️ 85K • 👍 1K • 💬 125 • ⏱️ 1:18 • 1d ago
+👁️ 814K • 👍 30K • 💬 1K • ⏱️ 1:25 • 5d ago
 
 ---
 
-**[8 things coming in 2027 that sound like science fiction](https://www.youtube.com/watch?v=SahgZdwtNS4)**
+**[Remember These CES Robots? Here&#39;s What They Can Do Now](https://www.youtube.com/watch?v=GFcMqjlrjMA)**
 
-A private cinema inside your sunglasses, flying taxis in Dubai that you book in the Uber app, and a humanoid so real they had to ...
+With CES approaching, get caught up on everything the robots we saw last year have been up to since. You can find the products ...
 
-📺 Ministry of Machines
+📺 CNET
 
-👁️ 419K • 👍 6K • 💬 233 • ⏱️ 1:57 • 3d ago
-
----
-
-**[Why cables beat gears when precision matters.#Robotics #Engineering #MechanicalEngineering #Tech](https://www.youtube.com/watch?v=XOAEJJ9aqF0)**
-
-A 0.1 mm gap doesn't sound like much—until you put it at the end of a robotic leg. Gear teeth need clearance (backlash) to avoid ...
-
-📺 Lithe Robotics
-
-👁️ 108K • 👍 550 • 💬 16 • ⏱️ 0:23 • 1d ago
+👁️ 37K • 👍 484 • 💬 46 • ⏱️ 2:31 • 1d ago
 
 ---
 
-**[PURE UNSTOPPABLE POWER #warbotsstage #arena #battle #robots #viral](https://www.youtube.com/watch?v=4-46ckwZwTc)**
+**[The jobs humanoid robots could soon be doing in factories and warehouses](https://www.youtube.com/watch?v=et8BModEVFg)**
 
-📺 War Bots Stage
+Humanoid robots are improving fast, but machines that can rival humans in the real world are still some way off. Our science and ...
 
-👁️ 245K • 👍 2K • 💬 6 • ⏱️ 0:31 • 2d ago
+📺 Sky News
 
----
-
-**[This cable should slip. Here&#39;s why it can&#39;t. #robotics #engineering #3danimation](https://www.youtube.com/watch?v=PwzZ8-wrzRg)**
-
-The red cable moves my robot's leg without any gears. It looks as if it is only wrapped around a small threaded shaft, and it still ...
-
-📺 Lithe Robotics
-
-👁️ 49K • 👍 427 • 💬 8 • ⏱️ 0:30 • 12h ago
+👁️ 70K • 👍 308 • 💬 85 • ⏱️ 5:11 • 1d ago
 
 ---
 
-**[R1 Robot Dog Makes an Unexpected Entrance! #robot #robotics #robotdog #R1RobotDog #ruko #shorts](https://www.youtube.com/watch?v=ti4U4sylI08)**
+**[THIS ROBOT TRIED TO TAKE OUT THEIR WHOLE FAMILY!!](https://www.youtube.com/watch?v=0dC8rJkP_2g)**
 
-📺 Smarttoy Ruko
+Watch this Christmas robot malfunction during a family holiday gathering. See the unexpected moment this toy stops working.
 
-👁️ 28K • 👍 193 • ⏱️ 0:23 • 17h ago
+📺 soseriuzradio
+
+👁️ 849K • 👍 5K • 💬 978 • ⏱️ 0:13 • 3d ago
 
 ---
 
-**[Found an R1 Robot Dog After the Chase 🐾 #robot #robotdog #robotics #R1RobotDog #ruko #shorts](https://www.youtube.com/watch?v=KtVcTnoN2JE)**
+**[Each Robot Gets Crazier](https://www.youtube.com/watch?v=Teld-6wky0I)**
+
+Get a free 15-day trial of Odoo's all-in-one business solution and see how it can make your life easier! Check it out at ...
+
+📺 Linus Tech Tips
+
+👁️ 638K • 👍 11K • 💬 697 • ⏱️ 9:31 • 5d ago
+
+---
+
+**[How to Build a Robot Arm (Simplified) #shorts](https://www.youtube.com/watch?v=m6L-DQUG8vo)**
+
+Put sticks on two motors, and you got a robot arm. Well, almost. Here are the main parts of a robotic arm in under a minute, added ...
+
+📺 Quack Mechanics
+
+👁️ 272K • 👍 10K • 💬 91 • ⏱️ 0:57 • 5d ago
+
+---
+
+**[Robots are being taught to create copies of themselves—the future is here.](https://www.youtube.com/watch?v=8zNuqUmgH9M)**
+
+📺 Aaron Parnas
+
+👁️ 118K • 👍 8K • 💬 817 • ⏱️ 0:53 • 6d ago
+
+---
+
+**[IF Your Robot Falls Down the Stairs, It&#39;s NOT Broken 🤖](https://www.youtube.com/watch?v=_uFinsTnVTA)**
+
+Your toothbrush is one tiny motor away from becoming a robot. But it won't know where it's going. Add a coin battery and a ...
+
+📺 Until It Works
+
+👁️ 42K • 👍 814 • 💬 13 • ⏱️ 2:17 • 4d ago
+
+---
+
+**[A Robot Dinosaur Escapes the Box 🦖 #robot #robotics #dinosaur #dino #unboxing #ruko #shorts](https://www.youtube.com/watch?v=MxmDTO-aFWk)**
 
 📺 Ruko Toy
 
-👁️ 343K • 👍 2K • 💬 3 • ⏱️ 0:22 • 6d ago
+👁️ 27K • 👍 210 • ⏱️ 0:29 • 5h ago
 
 ---
 
-**[I Made an Unbeatable Air Hockey Robot](https://www.youtube.com/watch?v=AIaGzigoxgw)**
+**[Home Robot Breaks Things on Its First Day at Home](https://www.youtube.com/watch?v=QzpjwDq3zEs)**
 
-I spent the last 8 months building an air hockey robot. It got kinda good. 0:00 Intro 0:36 Prototyping 03:18 Building the Robot 5:22 ...
+A domestic robot's debut didn't go exactly as planned. During its first real-world test inside a home, the machine managed to ...
 
-📺 Xander Naumenko
+📺 Cultura Colectiva Plus
 
-👁️ 358K • 👍 5K • 💬 276 • ⏱️ 17:05 • 5d ago
-
----
-
-**[Check out my latest video! #robot #robotics #technology #engineering #robots](https://www.youtube.com/watch?v=BMYerKEWelI)**
-
-📺 ChaldeanLabs
-
-👁️ 27K • 👍 243 • 💬 3 • ⏱️ 0:11 • 5d ago
+👁️ 428K • 👍 1K • 💬 251 • ⏱️ 0:23 • 5d ago
 
 ---
 

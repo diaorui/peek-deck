@@ -107,7 +107,7 @@
       "url": "https://news.ycombinator.com/item?id=51083576",
       "hn_url": "https://news.ycombinator.com/item?id=51083576",
       "author": "babytech",
-      "points": 1,
+      "points": 3,
       "num_comments": 0,
       "created_at": "2026-12-28T08:02:03Z",
       "object_id": "51083576",
@@ -117,21 +117,21 @@
       "site_name": null
     },
     {
-      "title": "A common dietary fat may be fueling chronic itching",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214215235.htm",
-      "hn_url": "https://news.ycombinator.com/item?id=51066237",
-      "author": "Jimmc414",
-      "points": 9,
-      "num_comments": 0,
-      "created_at": "2026-12-26T20:28:05Z",
-      "object_id": "51066237",
-      "image": "https://www.sciencedaily.com/images/1920/young-man-scratching-itchy-skin.webp",
-      "description": "A breakdown product of a common dietary fat may be a hidden trigger behind chronic itching in psoriasis and eczema. Scientists discovered that the molecule activates a receptor on sensory nerves, setting off a chain reaction that produces itch. Disrupting this pathway significantly reduced itching in mice.",
-      "favicon": "https://www.sciencedaily.com/favicon.ico",
-      "site_name": "ScienceDaily"
+      "title": "Blood, sweat, and beers: Mosquito biting preferences at a large music festival",
+      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+      "hn_url": "https://news.ycombinator.com/item?id=51092939",
+      "author": "bookofjoe",
+      "points": 2,
+      "num_comments": 1,
+      "created_at": "2026-12-28T19:36:56Z",
+      "object_id": "51092939",
+      "image": "https://journals.plos.org/plosntds/article/figure/image?id=10.1371/journal.pntd.0014875.g005&size=inline",
+      "description": "Author summary Why are some people covered in mosquito bites while others nearby escape almost untouched? It largely remains a mystery why some people attract more mosquito bites than others. In the Mosquito Magnet Trial, we studied mosquito attraction amongst festivalgoers in a slightly steamy pop-up laboratory at Lowlands Festival in The Netherlands. Participants filled in an anonymous questionnaire on hygiene, diet, and festival-related behaviour. Next, they held their arm against a see-through cage with mosquitoes. Mosquitoes could choose between a sugar feeder and the participant\u2019s arm. Small holes let the mosquitoes smell the arm, but not bite it. We compared how often mosquitoes landed near each arm with the questionnaire answers and with the bacteria found on participants\u2019 skin. Our study of 465 people, to our knowledge the largest of its kind, took place in a loosely controlled setting with a bias towards science-loving festivalgoers. We found that mosquitoes are drawn to those who avoid sunscreen, drink beer, and share their bed. They simply have a taste for the hedonists among us.",
+      "favicon": "https://journals.plos.org/resource/img/favicon.ico",
+      "site_name": "journals.plos.org"
     }
   ],
   "total_hits": 9,
   "has_metadata": true,
-  "fetched_at": "2026-12-28T08:45:21.006986+00:00"
+  "fetched_at": "2026-12-28T19:48:48.680046+00:00"
 }

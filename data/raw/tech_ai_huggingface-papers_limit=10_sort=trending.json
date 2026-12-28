@@ -16,7 +16,7 @@
       "num_comments": 1,
       "published_at": "2026-07-25T20:00:00.000Z",
       "github_repo": "https://github.com/google/GNM",
-      "github_stars": 10779,
+      "github_stars": 10982,
       "project_page": null
     },
     {
@@ -32,7 +32,7 @@
       "arxiv_url": "https://arxiv.org/abs/2509.22186",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2509.22186.png",
       "upvotes": 184,
-      "num_comments": 2,
+      "num_comments": 3,
       "published_at": "2025-09-26T06:45:48.000Z",
       "github_repo": "https://github.com/opendatalab/MinerU",
       "github_stars": 87620,
@@ -54,7 +54,7 @@
       "num_comments": 3,
       "published_at": "2026-12-06T19:00:00.000Z",
       "github_repo": "https://github.com/NVlabs/nanolize",
-      "github_stars": 4080,
+      "github_stars": 4297,
       "project_page": "https://nvlabs.github.io/nanolize/"
     },
     {
@@ -73,7 +73,7 @@
       "num_comments": 5,
       "published_at": "2026-10-08T20:00:00.000Z",
       "github_repo": "https://github.com/google-research/harness2",
-      "github_stars": 33766,
+      "github_stars": 33850,
       "project_page": "https://harness2.github.io/"
     },
     {
@@ -92,7 +92,7 @@
       "num_comments": 6,
       "published_at": "2026-12-20T19:00:00.000Z",
       "github_repo": "https://github.com/MiG-NJU/MiniSkydive",
-      "github_stars": 1506,
+      "github_stars": 1566,
       "project_page": "https://miniskydive.github.io/"
     },
     {
@@ -111,8 +111,27 @@
       "num_comments": 10,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/microsoft/FreeHand",
-      "github_stars": 14907,
+      "github_stars": 14979,
       "project_page": "https://microsoft.github.io/FreeHand/"
+    },
+    {
+      "id": "2612.41456",
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "authors": "Yiran Guan, Cheng Wang, Yuhan Liu et al. (8 authors)",
+      "organization_name": "H-EmbodVis",
+      "organization_fullname": "H-EmbodVis",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/67467b5979406f42a14517e9/XkebfHCVngT9o82kTAVAV.png",
+      "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive. Uspace thus requires no external geometry module, as the MLLM itself serves as the online 3D reconstructor. Since online geometry relies on correspondence across frames while standard ViTs process frames independently, we introduce StreamLink, which adds early temporal modeling to the vision encoder and links each frame to past frames before its tokens enter the LLM. We train Uspace on a mixture of geometric and spatial instruction data, and find that geometric supervision in turn improves spatial reasoning. Uspace-4B matches the streaming reconstruction model CUT3R in Co3Dv2 pose and surpasses it in KITTI video depth, while the same weights reach 74.2 on VSI-Bench, the best among the compared spatial MLLMs. It further attains an answer-timing accuracy of 96.1% on Stream3D-Bench and processes each streamed frame in about 33 ms on a single GPU. These results suggest that 3D reconstruction and spatial reasoning, long handled by separate models, can be served by one simple MLLM.",
+      "ai_summary": "Uspace is a native multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction by decoding per-frame depth and camera pose from hidden states while answering spatial questions and deciding when to respond, aided by a temporal vision encoder called StreamLink.",
+      "hf_url": "https://huggingface.co/papers/2612.41456",
+      "arxiv_url": "https://arxiv.org/abs/2612.41456",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41456.png",
+      "upvotes": 83,
+      "num_comments": 2,
+      "published_at": "2026-12-23T19:00:00.000Z",
+      "github_repo": "https://github.com/H-EmbodVis/Uspace",
+      "github_stars": 73,
+      "project_page": "https://h-embodvis.github.io/Uspace/"
     },
     {
       "id": "2412.20138",
@@ -130,7 +149,7 @@
       "num_comments": 6,
       "published_at": "2024-12-28T07:54:06.000Z",
       "github_repo": "https://github.com/tauricresearch/tradingagents",
-      "github_stars": 127593,
+      "github_stars": 127661,
       "project_page": null
     },
     {
@@ -168,30 +187,11 @@
       "num_comments": 3,
       "published_at": "2026-12-15T19:00:00.000Z",
       "github_repo": "https://github.com/facebookresearch/DeFormer",
-      "github_stars": 1033,
+      "github_stars": 1073,
       "project_page": "https://facebookresearch.github.io/DeFormer"
-    },
-    {
-      "id": "2309.06180",
-      "title": "Efficient Memory Management for Large Language Model Serving with\n  PagedAttention",
-      "authors": "Woosuk Kwon, Zhuohan Li, Siyuan Zhuang et al. (9 authors)",
-      "organization_name": null,
-      "organization_fullname": null,
-      "organization_avatar": null,
-      "summary": "High throughput serving of large language models (LLMs) requires batching\nsufficiently many requests at a time. However, existing systems struggle\nbecause the key-value cache (KV cache) memory for each request is huge and\ngrows and shrinks dynamically. When managed inefficiently, this memory can be\nsignificantly wasted by fragmentation and redundant duplication, limiting the\nbatch size. To address this problem, we propose PagedAttention, an attention\nalgorithm inspired by the classical virtual memory and paging techniques in\noperating systems. On top of it, we build vLLM, an LLM serving system that\nachieves (1) near-zero waste in KV cache memory and (2) flexible sharing of KV\ncache within and across requests to further reduce memory usage. Our\nevaluations show that vLLM improves the throughput of popular LLMs by\n2-4times with the same level of latency compared to the state-of-the-art\nsystems, such as FasterTransformer and Orca. The improvement is more pronounced\nwith longer sequences, larger models, and more complex decoding algorithms.\nvLLM's source code is publicly available at\nhttps://github.com/vllm-project/vllm",
-      "ai_summary": "PagedAttention algorithm and vLLM system enhance the throughput of large language models by efficiently managing memory and reducing waste in the key-value cache.",
-      "hf_url": "https://huggingface.co/papers/2309.06180",
-      "arxiv_url": "https://arxiv.org/abs/2309.06180",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2309.06180.png",
-      "upvotes": 84,
-      "num_comments": 2,
-      "published_at": "2023-09-12T08:50:04.000Z",
-      "github_repo": "https://github.com/vllm-project/vllm",
-      "github_stars": 86094,
-      "project_page": null
     }
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-28T08:45:28.623986+00:00"
+  "fetched_at": "2026-12-28T19:48:55.127126+00:00"
 }

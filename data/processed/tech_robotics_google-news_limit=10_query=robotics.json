@@ -5,6 +5,16 @@
   "search_query": "robotics",
   "articles": [
     {
+      "headline": "China Has Edge Over U.S. as It Races to Bring Robots to Battlefield",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaWc1R3FfZ2V4M05RVG1WNkU0NWd5UFQ4aWJ3ZFN0cEZsaTdLV3NmVDQwWEt5anVFVXlGSU82NERvdVM4TzBBVEdBcEl0aHJKbTNXMWNYQVFzWlhLTVRDOTYxdFNMTWpBMmEwRE9lcEY3cVpIRTlYMnNjZHByQzdPV3FudkxRRElfUGk0NWVxeldOT1psS2dtZmxOSndOaS1QMWt6UVJUeHBPX00?oc=5",
+      "pub_date": 1798426800.0,
+      "article_url": "https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "Forget humanoids for routine factory work, says Japanese robotics boss",
       "source": "Financial Times",
       "source_url": "https://www.ft.com",
@@ -13,16 +23,6 @@
       "article_url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1",
       "image": null,
       "description": null
-    },
-    {
-      "headline": "Season's Greetings in Video Form From Your Robot Friends Around the Globe",
-      "source": "IEEE Spectrum",
-      "source_url": "https://spectrum.ieee.org",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JdkNyVGNDWVNNMVZOODZJTENlTER4WjNNWmMzRkczSDlDd2pkR1Eybk9PcnNGbTIxc3IzaWN2S1QxWVZvN3BQaS1DSC1jakl5UjZOS3g2MkduTUlQR2t0bnNXVmZ2U094bnNj?oc=5",
-      "pub_date": 1798218002.0,
-      "article_url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
-      "image": "https://spectrum.ieee.org/media-library/image.gif?id=68995996&width=1200&height=600&coordinates=0%2C177%2C0%2C177",
-      "description": "Your weekly selection of awesome robot holiday videos"
     },
     {
       "headline": "I Touched the Future With Robotic Hands at the Humanoids Summit",
@@ -35,44 +35,44 @@
       "description": "I controlled robot hands while wearing haptic gloves and was left wondering how these technologies will affect the future of labor."
     },
     {
-      "headline": "China Has Edge Over U.S. as It Races to Bring Robots to Battlefield",
-      "source": "WSJ",
-      "source_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaWc1R3FfZ2V4M05RVG1WNkU0NWd5UFQ4aWJ3ZFN0cEZsaTdLV3NmVDQwWEt5anVFVXlGSU82NERvdVM4TzBBVEdBcEl0aHJKbTNXMWNYQVFzWlhLTVRDOTYxdFNMTWpBMmEwRE9lcEY3cVpIRTlYMnNjZHByQzdPV3FudkxRRElfUGk0NWVxeldOT1psS2dtZmxOSndOaS1QMWt6UVJUeHBPX00?oc=5",
-      "pub_date": 1798426800.0,
-      "article_url": "https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb",
+      "headline": "VinMotion Wins Award at IEEE-RAS Humanoids 2026 With World\u2019s First Intercontinental Humanoid Robot Teleoperation Demonstration",
+      "source": "USA Today",
+      "source_url": "https://www.usatoday.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdnU2SHpKUk9BLWx5Z1hyeDJxZ1ZxcXlqRHBBajVQRXRMbm9XQUhmNm9MZVRxOFpTcFkyYzl6VWw0ZFVDUVJkLVFmVC1xdDhtUnBJRE9MQXBwa3RKelVKYUVnOHREazdWYl9OTXI5YS0zUVlvdXVQdmVrVG1DMXZCRVpEa1Rmcmx5Ui1NSEd2c2pUbFdndkxuOUhKd1ExQ042MmdjM1g4dFRBRTBnemQyZTJCTUpfajBLRDlYbEUyejBvMDM3RE8zRXZpa05vUUd2UXNNVWJmemNwOW9WYk1XZ0Y1VTNYcEV2bEpJdkRqVlp1VG5ZMy1hbUg2eEhmUWtpSGhwXzFQMDRJdlE?oc=5",
+      "pub_date": 1798474442.0,
+      "article_url": "https://www.usatoday.com/press-release/story/63436/vinmotion-wins-award-at-ieee-ras-humanoids-2026-with-worlds-first-intercontinental-humanoid-robot-teleoperation-demonstration-2/",
+      "image": "https://pix.xpr.media/p/eyJzIjoiNDhhYmMyMmUtMGNkOS00ZWU0LWI4ZDQtYzJlYWY3ZWNjZjliIiwiYyI6ImMzNGY2NWRlLTdiZjUtNDVkYi1iYWMzLTljZmM4MDdhMTExZCIsInYiOjF9.fUwt1mNILnJ22Pmx1hp30f_Zodzwzd4VaPGsXeiGaFc.gif",
+      "description": "SANTA CLARA, US \u2013 Media OutReach Newswire \u2013 28 December 2026 \u2013 VinMotion, a robotics technology company within the"
+    },
+    {
+      "headline": "IDF inaugurates its 4th branch, focused on robotics and AI, eyes autonomous combat units",
+      "source": "The Times of Israel",
+      "source_url": "https://www.timesofisrael.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWngzT0ZSX2xzazFMMW9fMGxCU1N3TkduSFlmWndOUnJIMTN3bzA0Rm40aDFYY0FZeW9hS1VZd1hzS2xaemVCYjNFaWhZcXd5M0Z4cWQ1aGs1ZWpoeUk0M2J2bzB2bzV3azhnckxERkpIbWhaMEtqa1VJY2dOMm5YSjdoVlNhdkJYc0pqMVRNTHJfdXFBdnNrRjJsM2xGUUpmNlZwRGNmTUxxTkJhUmhLVHc2LUM3emxr0gG-AUFVX3lxTE02cGNzZV9HdTNNaldRZmJMdWRob1VraUFtbnNsVl9MRnNteW5uX2dCekxaNWJCaGQtWk5aNnlzUkhaaGM3SjBwSE9YQTN1ZC1fNjdXZTFQXzhEQ2Z6OGVyT1d3YlI2RktZTnB2bmU0N2o2c3cyM3JOUWwzUnlZZ0cwRWlCek5kQXVJcE9kRTJ4cEdpRVMwNjlfU0pBdDU2VXN1TGVWaWpsWmdYZkRYMHUxOU1FMXlTbzVRWHJSZHc?oc=5",
+      "pub_date": 1798483212.0,
+      "article_url": "https://www.timesofisrael.com/idf-inaugurates-its-4th-branch-focused-on-robotics-and-ai-eyes-autonomous-combat-units/",
       "image": null,
       "description": null
     },
     {
-      "headline": "My eerie afternoon meeting China\u2019s AI sex robots",
-      "source": "AFR",
-      "source_url": "https://www.afr.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLVdtY1d3cWpDbDY4bHN4LVVqM2RZYlJDWGJjODc5SllhZU9HLXBGZDV6N0MzWHhYMDJLYUV2aHZlcFlfakNmYTNnVG91elF5dXpQLXFLQlo3MExfTTQtTzNQVU5Yc1JmWmN3elR6QUVTV1Fhd25DTzUyS0d5UkZvSDNJVGMxS3l4U2tqUmN3cm1NVlB1cVI1WUNUUQ?oc=5",
-      "pub_date": 1798394400.0,
-      "article_url": "https://www.afr.com/world/asia/my-eerie-afternoon-meeting-china-s-ai-sex-robots-20261228-p61eav",
-      "image": "https://static.ffx.io/images/$zoom_2.5214%2C$multiply_1%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/c_scale%2Cw_800%2Cq_88%2Cf_jpg/t_afr_no_label_no_age_social_wm/fe1eda300053c2aec7dede7a2ee989bd728b5a965e5c0c429dec2b98687b1376",
-      "description": "For $6500, Chinese engineers can sell you a remarkably convincing approximation of a woman. The social consequences are rather less well understood."
+      "headline": "One million drones and 10,000 robots: Inside the IDF\u2019s ambitious plan to move toward autonomous warfare",
+      "source": "Ynetnews",
+      "source_url": "https://www.ynetnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDRG1BekF0cmtFMUkwa1hCUnZxcDlZQUoza3NWQl9kdFBSaXgwZ0dfMjgyQlZPbVdCMW0weUlfNWVrTUU3a2J2ZUNJSWNhenlNa0VJRWJB?oc=5",
+      "pub_date": 1798478432.0,
+      "article_url": "https://www.ynetnews.com/article/s1x4qmlz7e",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/28/H1F9aWgGQg/H1F9aWgGQg_0_55_1000_563_0_large.jpg",
+      "description": "Military establishes its first new branch since 1999, aiming to acquire one million drones and 10,000 robots within two years; the initiative seeks to reduce battlefield costs, protect soldiers and address the risks of autonomous warfare"
     },
     {
-      "headline": "Air hockey robot with four cable motors and infrared vision beats a pro 7-0 in final game",
-      "source": "Interesting Engineering",
-      "source_url": "https://interestingengineering.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR3ktbkY3RnNkTjZRd09fUG1Ud0Q1NFpmckdMZk9ONjcyMm45RUZHUkxXNWtFd1A0U1lUYlI3cjNURTE4VWVMTzVGZW1vcFkwQnhYc0ZrYlFqMVR5SW9tVXRkUXhSQXFBcnVwMC1Wc09fSWVQNmpwalY4Y0JWTDB1cno1cXdRaFY4ZVNJNEdkVFZHdmN1Qk1jVk5oVGk?oc=5",
-      "pub_date": 1798402260.0,
-      "article_url": "https://interestingengineering.com/ai-robotics/air-hockey-robot-unbeatable-against-professionals",
-      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/robot-air-hockey.jpg",
-      "description": "Xander Naumenko's cable-driven air hockey robot, trained in simulation and against humans, beat a reigning pro 7-0."
-    },
-    {
-      "headline": "Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces",
-      "source": "Fortune",
-      "source_url": "https://fortune.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc2JIVG95aUVHS3lYc1p3UmdpUzJ2VHhDUy1fRlVLUnNwRE9XQmZSSmMyaFl6SXhJUG9EenhRV01VWHpCc2ZTTmxsdDlHaVFTTmxnZmloanphdnVZWkFHenZIMW8wdDFhM0NTX2VycnlJbmNkOU52eVpvdXhVdnVUQWlGTE5zLWgxanN6a0xSWjdCd3BycUFqSDFR?oc=5",
-      "pub_date": 1798187340.0,
-      "article_url": "https://fortune.com/2026/12/25/elderly-prefer-robots-healthcare-intel-robotics-chief-if-faces/",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/John-Healy-2.jpg?resize=1200,600",
-      "description": "\"In that [robot] form, the patients felt no shame in expressing their answers,\" John Healy says."
+      "headline": "Season's Greetings in Video Form From Your Robot Friends Around the Globe",
+      "source": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JdkNyVGNDWVNNMVZOODZJTENlTER4WjNNWmMzRkczSDlDd2pkR1Eybk9PcnNGbTIxc3IzaWN2S1QxWVZvN3BQaS1DSC1jakl5UjZOS3g2MkduTUlQR2t0bnNXVmZ2U094bnNj?oc=5",
+      "pub_date": 1798218002.0,
+      "article_url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+      "image": "https://spectrum.ieee.org/media-library/image.gif?id=68995996&width=1200&height=600&coordinates=0%2C177%2C0%2C177",
+      "description": "Your weekly selection of awesome robot holiday videos"
     },
     {
       "headline": "Your brain is itching to go full cyborg, and 'third thumb' proves it",
@@ -85,26 +85,26 @@
       "description": "Robotic body parts usually need sensors, wires and, lately, chips in the brain to make their wearer feel anything. But it turns out our brains aren't very picky about what counts as part of the body. A new Cambridge study suggests people wearing a robotic extra thumb for the first time could\u2026"
     },
     {
-      "headline": "Video: 400 Figure humanoid robots learn to wash dishes together",
-      "source": "Notebookcheck",
-      "source_url": "https://www.notebookcheck.net",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaHZsV0JSY28zMjVpeF9Ia1RWQTBtTWhMd0tKakNwa3FTcHJtNnFjRWZQV3ptNHQ1YkpxR0NaUlQ2V0J1VGdDaExnZ3VmTUR1eGYxRXdsNlRBXzF4N2ZUcVAyLTdPdGpvWmNzcHFrSWc5ejIyMlFtVUptT0xVM2JzUmRaWUdaR1dLMVhiYWh1UkFLN3JBNzR0aWFrTzJmTDBydzk3MEMyNDlXWTg?oc=5",
-      "pub_date": 1798220340.0,
-      "article_url": "https://www.notebookcheck.net/Video-400-Figure-humanoid-robots-learn-to-wash-dishes-together.1488532.0.html",
-      "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/figure-ai-the-loop_0167.jpg",
-      "description": "Figure AI has brought 400 humanoid robots together to teach them household tasks through shared experience. Every five minutes, the machines upload their successes and failures, allowing the company to update their common AI model and improve the entire fleet."
+      "headline": "Shenzhen\u2019s RYSEN Robotics will show a new dexterous robot hand at CES",
+      "source": "The Next Web",
+      "source_url": "https://thenextweb.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWjctbkstdHd4V0dYRUIwbzJiVzE3cmVhVTJSNHNmR201dzVuWHAtcm5Wa3QtVnpmazEzNWw3X0N0czdPb3A1QkN6S1VONllJak43YlNZdnh5MVdRWGg3OWVVTDNvSGZ4NE5iamFwQVloVjAwVVdJbVd0aFhaTUlBTzFpWGdVZnRVRU5rMw?oc=5",
+      "pub_date": 1798481981.0,
+      "article_url": "https://thenextweb.com/news/rysen-robotics-dexterous-robotic-hand-ces-2027-apex-hand",
+      "image": "https://media.thenextweb.com/2026/12/robotic-hand-holding-water-bottles-test-rig.jpg",
+      "description": "Shenzhen startup RYSEN Robotics will unveil a new dexterous robot hand at CES 2027 and show its APEX HAND, which it says is already in mass production."
     },
     {
-      "headline": "Delivery bots spotted swarming streets as popular platform expands: \u2018Why my acceptance rate is 1%\u2019",
-      "source": "New York Post",
-      "source_url": "https://nypost.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVE1DTm8zVGV2OUdLRDd0WEtWeEJtU3dwLWpNVFl6Y05pc0Jnc0ZtVVFPdm5GbmFrbzE3b2stRDN3Wk5fSV9rS3BhN3R5ZmFpanZmbWxxM2dpMnZKUGN3OGxRcHkxWHg1T0c1MW5LeHpVbE5tSWQ2VDFTSWoxOWpqaWFlemV0MGlaQ1lKZ25QRmFPT0oydWhSWFU0cw?oc=5",
-      "pub_date": 1798159560.0,
-      "article_url": "https://nypost.com/2026/12/24/us-news/doordash-dot-delivery-robots-expand-across-phoenix-metro/",
-      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153033592.jpg?quality=75&strip=all&w=1200",
-      "description": "Footage online this holiday season shows the machines navigating streets in growing numbers."
+      "headline": "My eerie afternoon meeting China\u2019s AI sex robots",
+      "source": "AFR",
+      "source_url": "https://www.afr.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLVdtY1d3cWpDbDY4bHN4LVVqM2RZYlJDWGJjODc5SllhZU9HLXBGZDV6N0MzWHhYMDJLYUV2aHZlcFlfakNmYTNnVG91elF5dXpQLXFLQlo3MExfTTQtTzNQVU5Yc1JmWmN3elR6QUVTV1Fhd25DTzUyS0d5UkZvSDNJVGMxS3l4U2tqUmN3cm1NVlB1cVI1WUNUUQ?oc=5",
+      "pub_date": 1798394400.0,
+      "article_url": "https://www.afr.com/world/asia/my-eerie-afternoon-meeting-china-s-ai-sex-robots-20261228-p61eav",
+      "image": "https://static.ffx.io/images/$zoom_2.5214%2C$multiply_1%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/c_scale%2Cw_800%2Cq_88%2Cf_jpg/t_afr_no_label_no_age_social_wm/fe1eda300053c2aec7dede7a2ee989bd728b5a965e5c0c429dec2b98687b1376",
+      "description": "For $6500, Chinese engineers can sell you a remarkably convincing approximation of a woman. The social consequences are rather less well understood."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-28T08:45:47.115346+00:00"
+  "fetched_at": "2026-12-28T19:49:13.501311+00:00"
 }

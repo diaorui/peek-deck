@@ -5,14 +5,34 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "source": "BBC",
-      "source_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUzdCd2ZGSlhhOUhpOFB2ZGNTWnlEWmwtalZUcEdVU0xlb0xoT2NFcVR1Uy1wUEZuUHBVX1lldDFvdUFtbl9LX01SRUtHWnItVXhmNEV3Qnhjd2s?oc=5",
-      "pub_date": 1798441623.0,
-      "article_url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
-      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-      "description": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature."
+      "headline": "2026 was the year that AI changed security forever",
+      "source": "Ars Technica",
+      "source_url": "https://arstechnica.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLWZFUDgtRDk1clJyeElKdm93eUlSQWRtQ3FVNEZQcUtHbmJha0FqeTFTTUVwS2VnMWoxSW5lNnJtSWxWVTlRX192a0toLUVNV1pKNWNLeUtyOFJnUWlPOTMyWmZLSW0zcW5YTzlqd0pWWjhmYTNMWUVfYlM0WnJzNkZKX3BveXZoVXN6UWxXR3FqdW1GeHcw?oc=5",
+      "pub_date": 1798462838.0,
+      "article_url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
+      "description": "The good, the bad, and the hype of AI's role in today's security regimens."
+    },
+    {
+      "headline": "A.I. Images Have Destroyed the Social Institution of Photography",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2NneTZtUl9KR3UtUjZ5YW9RQjRVUGV3alFDTHI2RC00bVNvV25KV0JoaWgxbkNTWTJpUnVyYWxPZUtYZ2EzTzBMaGV5MzJzemNXc1BQX201enFaTnFGSmFtNDhSM1JObDN5alY3dXpudHpVdEJSaGZSWUJTdmFIUGowYWI5MjdW?oc=5",
+      "pub_date": 1798452152.0,
+      "article_url": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "AI\u2019s Impact on Jobs Is Becoming Clearer",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaHB5eHJScjRfOHlXalNUcHRuenozZ2tKOWpCS0R2VEtldmxoQ1Fnd3VGUlBaVEc5UjN0UUFyamZBTU9kLVBGVnZYcGc1cW8xYnh1bU1ZNWo0cHpObG1fbmJtU2pUY0tpVWEyeHhUT3JNeU5WMjRQOXBoVU5FQkNMaQ?oc=5",
+      "pub_date": 1798484700.0,
+      "article_url": "https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a",
+      "image": null,
+      "description": null
     },
     {
       "headline": "Trump Says He Will Not Sign A.I. Chip Bill",
@@ -25,86 +45,66 @@
       "description": null
     },
     {
-      "headline": "Trump calls the AI chip bill 'bad and dangerous' but lets it pass",
-      "source": "The Next Web",
-      "source_url": "https://thenextweb.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd0FlWDBFSktNTW9pSzZrOXVIblZLV2RCNXotZlJORjJnUTN5Mk1XTUJmWkZ4dEpXWGlwdGNkRWJ1dFh3b2wzR0JlODV2Njh1bEhuM2syX2ROQ3ZnZW5NU1Z0N0FDRDRzT2tyX212d1BORmRyR29aRjhJWUc3a0FIQWR6dw?oc=5",
-      "pub_date": 1798447050.0,
-      "article_url": "https://thenextweb.com/news/trump-refuses-sign-ai-chip-bill-become-law-taiwan",
-      "image": "https://media.thenextweb.com/2026/11/trump-xi-shenzhen-summit-backdrop-walking-officials.jpg",
-      "description": "Congress passed the AI chip bill without a single vote against. A message sent for Trump said it could lead to World War III, Axios reports."
-    },
-    {
-      "headline": "Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help?",
-      "source": "BBC",
-      "source_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02dnczQ081Zi1vOUJoVXdFZVRzTGRQWm9JNzRLc29lZG80amRBSlhhSkNKSDM5VmlmbnVKVGstaUE2M1drWm50NlViSmJlcVJZS0xlMm4wU21faE0?oc=5",
-      "pub_date": 1798417231.0,
-      "article_url": "https://www.bbc.com/news/articles/cj93rx4wy4dro",
-      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg",
-      "description": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?"
-    },
-    {
-      "headline": "India\u2019s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMnJGaWsxaDZHa3hRdnB0cDVCNE1KektKS1JKeWNGLVBPX1JSajd3MWlpOUxGZEhHdnNqdjktekN5aGcxZjROZVV5N1ZmRFVsMzlvSlJEc1ZZTFZLUDlkNThwNkpiVGZrVjMtMDdsWlBnVU9iV1pkVFdSSzAzUGdDTDVMN1BrS0tQYWdrQk5Cb2w5QzVBNXN5TGpOcDE4ZGxXcUV6cTR4dzliM24ySEpfbENHWXQ?oc=5",
-      "pub_date": 1798434420.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "3 Chip Stocks Tied To Non China AI Demand After New US Export Curbs",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbzQ1QWhoaDhKemRTNElmTUpHbkFfTFNzU0gyakhSTEZfNEJ5YnNGM2UyOUF6NWxwdUdUR3FWeEx2aFdKd2ZDb2JvVlNPaVI4d2FSN21GTmU2cnVFVEJOa3A0Sy1MY1JQMFIwaHhtNVZaVWJ6YVkxOWJqSTVXeXlCRFBORVZZbVU2RmswQkVBUQ?oc=5",
-      "pub_date": 1798419900.0,
-      "article_url": "https://finance.yahoo.com/technology/ai/articles/3-chip-stocks-tied-non-010526936.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/c82edf4e44f755b236a92ed8c3c8c9d6aacf2473271be79de0cb78de3521d5a4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fd8667990be0f7a973b8be81c8989089e.jpg",
-      "description": "Washington just locked in tougher long term controls on advanced chip exports to China, and the shockwaves reach far beyond Nvidia or ASML. Supply chains are being redrawn, capital is shifting and some stocks tied to non China AI and high end chip demand could quietly gain ground while others absorb the hit. This article walks through three such opportunities from our screener and why each one deserves a closer look right now. The three stocks below are just a small sample from this theme,..."
-    },
-    {
-      "headline": "Apple Beats Nvidia In AI\u2019s Biggest Year \u2014 Dan Niles Says AI Stocks Could Hit A \u2018Rough\u2019 Patch In Q1 2027 Before The Rebound",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM21hT193QllDR0ltUUQ3THFsN2RGZllyZ2R5UGUydi1wR04wSW1mZUpfS3VYYmhGMjhMX2NtbnRMb2JaUzctQS00Z3VjZ1NpWHFnNUhkemVLaVlwcFF2RUR2RGhrNzBwUkYyRkhzM3NiUnQyVnpTMUM1YVVMLWpJRXd1cmU3eU9vTFJxMVRFUmJ3ajJtX3lST0Fn?oc=5",
-      "pub_date": 1798445502.0,
-      "article_url": "https://finance.yahoo.com/markets/stocks/articles/apple-beats-nvidia-ai-biggest-081142439.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/1d345e333d60f6cb45ec52cd3da429d9feaf4836137108e7ec30305313f97ebb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F4ffb5f785cf1fb247352995d330ac66b.jpg",
-      "description": "Dan Niles expects AI stocks to struggle in early 2027 amid regulatory and funding pressures but hopes for a recovery after."
-    },
-    {
-      "headline": "Mark Cuban Told Me What AI Business He\u2019d Start With $1,000 In 2027",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN01LeURCVVFaSkFzcDM5RERwLVRMZFduaHM0VnZ2T0hmVzJRdF9USDVuQlZnUmQtWU43ZE10TFZBVjJKVXF3bFp1VWc5Y2dQX3RNeFB5MklOQnF5TDZOYlJtLVZyeFJCeE1fY1BUWjNlcEc4Y09GT2RLVVNBTEdRSU1ia2QzRGxud3hPUHlMWjJsTUlEeUtCNV9uVzJXSTlveC1pcFU1OGtWYXlGTDBXZ3NKNjVtN2c?oc=5",
-      "pub_date": 1798443985.0,
-      "article_url": "https://www.forbes.com/sites/rachelwells/2026/12/28/mark-cuban-told-me-what-ai-business-hed-start-with-1000-in-2027/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
+      "headline": "Trump will not sign China AI chip bill but will let it become law",
       "source": "Reuters",
       "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQzBQazRzZzhCT1UyUkFfcWFTZ1lRU3ZicEx5b04zbGZwS0JGUERsODVtWF9pbUVWUjVkbVBkZ3YtV0pLX3Ixa3BYZWdSSVZvVndqd0pWdEFGeDF4N2xSakJNVFRjTHR6ZUJrSlNtajl4cjZWSXFrQjJZaGRRMmUzdHVtajFFWW9pdWx2UE5WS1N5N2FEcWVyNkRMdVowX1hoOURKc2k3UnJ2dER0bFdHZGxJQ1dkaUdaOHFUbEdJTEFiWlk?oc=5",
-      "pub_date": 1798442830.0,
-      "article_url": "https://www.reuters.com/business/media-telecom/south-korea-mounts-all-out-efforts-fix-errors-homegrown-ai-service-2026-12-28/",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+      "pub_date": 1798476074.0,
+      "article_url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
       "image": null,
       "description": null
     },
     {
-      "headline": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVFF3OUdrZG5CV3VIdmMzWjZKVmtkNDB2NjBwb2ZrQl9Cc3M4Y1hMUC1HeVQwdkNKSXQwY0dqT2lWcXcwQmNZNHpPOVRlMFlublRqMkZxVHFYT3RIZWtJZ3UxeXZOLWVTSWFGUUU5SVdzQW9mMy1uNjVDeXRvLXZkME4yNGljd20yYlMwT1pNMzBEaVNST3c?oc=5",
-      "pub_date": 1798365706.0,
-      "article_url": "https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html",
+      "headline": "How China Can Hit Back at US Over New AI Chip Curbs",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTG9RWk10TldDcEhLU1hzeWVQbFdBNVhxMU9IT25zeEI5ZnB4TVNTbW1LZldWOER5NW9nMy1JT1pGSUdORlY1ZVdTWFNFQTdjR01NTGJCeXdaZnR6SVlYd0hpLXFNVDFKQ0JBYmY5WGM2V2cxYVFzUlB5ZmtQckhyMko3ZHpCLTczZk5UM3VIX2dFZE15QVJlTW40S1FJdG9VUjFLOA?oc=5",
+      "pub_date": 1798483445.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-28/how-china-can-hit-back-at-us-over-new-ai-chip-curbs",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Jim Masturzo discusses diversification and the AI trade",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTGhkZHlyUmc4NUdJV0FSNmZHRFltVEwxelZsbVFmV1ViNnZxS1AtNzkwd0xKdnE4aWZiYVFqeGdGei1RanBYOG9DOFRuanN0b3RYeVQ1bUh5dDROdE85NDAySy1ubDl3MzllREc4SjVJUGFlMmcyakdveTR0Vmx3ZzBPa291UFpBZUdlNlE0MkhZbHNNZktzNWRZSVo5X2M?oc=5",
+      "pub_date": 1798483930.0,
+      "article_url": "https://www.cnbc.com/video/2026/12/28/jim-masturzo-discusses-diversification-and-the-ai-trade.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108577867-17984837041798483701-50525390076-1080pnbcnews.jpg?v=1798483703&w=1920&h=1080",
+      "description": "Jim Masturzo, CIO of Syzygy Asset Management, joins 'The Exchange' to discuss his investing playbook for 2027."
+    },
+    {
+      "headline": "Is Michael Burry Right About the A.I. Boom?",
+      "source": "The New Yorker",
+      "source_url": "https://www.newyorker.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN2pJVkFKbmkzR2tWZk96enVhYVd1b1V1V1dJMzRQTndMOUJzTjBQcWhsVmNGUUNVSkVQMnc5RGRDWi1semdjOVMzaWExVnJ2UUJ1MXlvdmJydm9mWnBlT3BXbE4yR3FhYV85UWFrVFpxR3c2cDVrUjJtZWdja1I3VG5HNk9Na3dhWVFlV1Y0TQ?oc=5",
+      "pub_date": 1798455600.0,
+      "article_url": "https://www.newyorker.com/magazine/2027/01/04/is-michael-burry-right-about-the-ai-boom",
+      "image": "https://media.newyorker.com/photos/6b2ab70149aa947b80df17ec/16:9/w_1280,c_limit/r50886_RD.jpg",
+      "description": "Burry, who famously predicted the subprime-mortgage crisis, sees parallels with past boom-and-bust cycles."
+    },
+    {
+      "headline": "Banks\u2019 new No. 1 priority: Keeping hackers out, whatever it costs",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbzRBcXdKQUV5X0hOUG13dTlHVlhTQ0tob3ZUQWR5M0REazJTSU5WVnlRWURpZHJQaEItY3pvZEdSRlZkQmVoalZDM3VfOWo4eVZzQUJJQlMxQXhEelRNNk04eFFGNGNndFNsclBoaWpxUzRDODNxR1dXMU80Y1F3Q1F6eE9taWw5TncwUG5NRnZ0ZVVrTUV5WTdaay1JMWhkenR0cmc5QXBhVGNXbTlab0YwWTJQNkQ5Q2kyUDgtR3pHTktDTFhkQ0pQTHY?oc=5",
+      "pub_date": 1798477611.0,
+      "article_url": "https://www.reuters.com/legal/government/global-banks-focusing-tech-resources-on-cyber-defenses-ai-fuels-hacking-threats-2026-12-28/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+      "source": "NPR",
+      "source_url": "https://www.npr.org",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX005V1RxeVlYNlQyT25JNkNzWlkxYm1MS0VydG52M01xekl4dnRXaDc2Q1VxcUFsSWdzMFRXNVRIYnN3UmlnbXhyc084ZTBRMFBPczcxSzdUcWNXT0xCT3dPSFVLSVJ2OVpQWXBKTFdSUjB4NDY3QjBfd2M2QUQtNWgwbw?oc=5",
+      "pub_date": 1798439516.0,
+      "article_url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7080x3983+0+369/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6a%2Fee%2F326c196c4ad1b8f805d3e0e1574d%2Fap26362094993359.jpg",
+      "description": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of  servers containing Nvidia chips."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-28T08:45:51.080888+00:00"
+  "fetched_at": "2026-12-28T19:49:21.718744+00:00"
 }
