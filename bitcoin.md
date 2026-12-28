@@ -3,13 +3,13 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-28T01:29:35.410999+00:00'
+updated: '2026-12-28T08:45:53.917990+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- videos
 - news
+- videos
 - social
 - cryptocurrency
 ---
@@ -18,9 +18,9 @@ data_types:
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 28, 2026 01:29 UTC):** Bitcoin price is $49,000.00. Price change: -0.5% (24h), +2.0% (7d), -18.4% (30d), -41.4% (90d), -43.8% (1y). Market cap is $985.73B (rank #1). All-time high is $126,080.00 (-61.2% from current price). Crypto Fear & Greed Index is 13 (Extreme Fear). Top headline: "Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’" (Forbes).
+**Summary (as of Dec 28, 2026 08:45 UTC):** Bitcoin price is $48,075.75. Price change: -2.8% (24h), +0.6% (7d), -19.4% (30d), -42.1% (90d), -44.5% (1y). Market cap is $967.60B (rank #1). All-time high is $126,080.00 (-61.9% from current price). Crypto Fear & Greed Index is 13 (Extreme Fear). Top headline: "Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’" (Forbes).
 
-**Last Updated:** December 28, 2026 at 01:29 UTC  
+**Last Updated:** December 28, 2026 at 08:45 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,33 +40,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $49,000.00
+### $48,075.75
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** -0.5%  
-**7d:** +2.0%  
-**30d:** -18.4%  
-**90d:** -41.4%  
-**1y:** -43.8%  
+**24h:** -2.8%  
+**7d:** +0.6%  
+**30d:** -19.4%  
+**90d:** -42.1%  
+**1y:** -44.5%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $985.73B
+**Market Cap:** $967.60B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--61.2%
+-61.9%
 
 **All-Time Low:** $67.81
-+72134.2%
++70811.4%
 
 ---
 
@@ -159,75 +159,71 @@ What is going on with Bitcoin today?
 
 **[Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’](https://www.forbes.com/sites/digital-assets/2026/12/27/satoshi-nakamoto-mystery-suddenly-deepens-as-bitcoin-price-braces-for-massive-2027-shock/)**
 
-Forbes • 12h ago
+Forbes • 20h ago
 
 ---
 
-**[Opinion | The battle for bitcoin’s future is about to begin](https://www.washingtonpost.com/opinions/2026/12/25/ai-bitcoin-digital-currency-is-dead-long-may-it-live/)**
+**[Coinbase Exec Cracks Bitcoin Whitepaper PDFs, Finds No Name](https://news.bitcoin.com/crypto-news/coinbase-exec-cracks-bitcoin-whitepaper-pdfs-finds-no-name/)**
 
-Artificial intelligence is revealing the digital currency’s greatest strength to be its greatest weakness, too.
+Coinbase's Conor Grogan cracks 3 original Bitcoin whitepapers, finding no trace of Satoshi's name.
 
-The Washington Post • 2d ago
-
----
-
-**[$Bitcoin (BTC.CC)$ the more I trade, the more I lose. back to work tomorrow at McDonalds](https://www.moomoo.com/community/feed/bitcoin-btc-cc-the-more-i-trade-the-more-i-117861104549893)**
-
-@0dte gambler 8292 Views|6 Likes
-
-Moomoo • 1h ago
+Bitcoin News • 6h ago
 
 ---
 
-**[Bitcoin Was A Smoother Ride Than Chip Stocks For Nearly Half Of 2026 — But Chips Made The Money](https://finance.yahoo.com/markets/crypto/articles/bitcoin-smoother-ride-chip-stocks-120611279.html)**
+**[Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity](https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity)**
 
-Doubts over AI spending gave semiconductor stocks bigger price swings than Bitcoin in early December, according to Coinbase.
-
-Yahoo Finance • 13h ago
+CoinDesk • 10m ago
 
 ---
 
-**[Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life](https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life)**
+**[US Money Supply Is Growing, But Bitcoin Isn’t Biting Yet — Analysts See A Potential 2027–2029 Breakout](https://finance.yahoo.com/markets/crypto/articles/us-money-supply-growing-bitcoin-081833435.html)**
 
-CoinDesk • 1d ago
+Bitcoin was still down about 46% over the past year, despite the record money supply.
 
----
-
-**[Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown](https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874)**
-
-Grayscale's Zcash fund saw $20.5 million in inflows during the holiday-shortened trading week, topping the modest net inflows for both bitcoin and ether ETFs.
-
-The Block • 6h ago
+Yahoo Finance • 27m ago
 
 ---
 
-**[Bitcoin ticks up near $50,000, but sentiment remains subdued](https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179)**
+**[Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap)**
 
-Investing.com • 20h ago
-
----
-
-**[What Would Happen to Bitcoin if the U.S. Entered a Recession?](https://247wallst.com/investing/cryptocurrency/2026/12/27/what-would-happen-to-bitcoin-if-the-u-s-entered-a-recession/)**
-
-Bitcoin’s only U.S. recession brought a 44.6% drop, then a 568.6% rally as money got cheap. Here’s what a new downturn could mean for BTC.
-
-24/7 Wall St. • 1h ago
+Bloomberg.com • 55m ago
 
 ---
 
-**[Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000 as Crypto Markets Search for Direction Ahead of 2027](https://www.fool.com/coverage/stock-market-today/2026/12/27/crypto-market-today-dec-27-bitcoin-holds-near-usd50-000-as-crypto-markets-search-for-direction-ahead-of-2027/)**
+**[Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever](https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880)**
 
-Bitcoin's recent stability and improving ETF demand offer some encouragement, but lingering economic uncertainty and selling pressure could shape crypto markets heading into the new year.
+Sunday's drop was the 14th negative adjustment this year, more than in any other year, as miners deal with 2026's slump in bitcoin's price and record-low revenue.
 
-The Motley Fool • 3h ago
+The Block • 11h ago
 
 ---
 
-**[Bitcoin Made $482 on $10,000 in a Week. Ethereum Made Just $99](https://www.tradingview.com/news/newsbtc:452a2adf8094b:0-bitcoin-made-482-on-10-000-in-a-week-ethereum-made-just-99/)**
+**[New MVNO called Bitcoin Mobile is coming on December 31. It's unclear which Big 3 player is involved](https://www.phonearena.com/news/new-mvno-called-bitcoin-mobile-coming-on-december-31_id185811)**
 
-Key takeawaysThe Ethereum price rose nearly 1% in the week to December 26. That gave someone who put $10,000 into ETH a gain of $99 before costs. The same money in bitcoin would have earned $482. Ether buyers ended the week ahead in dollars and 3.6% poorer in bitcoin terms.On Christmas Day, ether r…
+PhoneArena • 4h ago
 
-TradingView • 10h ago
+---
+
+**[Where are Bitcoin, Ethereum and XRP price headed?](https://www.fxstreet.com/cryptocurrencies/news/top-3-price-prediction-bitcoin-ethereum-ripple-btc-eth-stall-below-50-000-and-1-600-as-xrp-slips-202612280354)**
+
+FXStreet • 4h ago
+
+---
+
+**[Bitcoin Well Explores Strategic Alternatives To Strengthen Its Financial Position](https://investingnews.com/bitcoin-well-explores-strategic-alternatives-to-strengthen-its-financial-position/)**
+
+(TheNewswire) Edmonton, Alberta December 24, 2026 Bitcoin Well Inc. ("Bitcoin Well" or the "Company") (TSXV: BTCW,OTC:BCNWF; OTCQB: BCNWF), the non-custodial bitcoin business on a mission to enable independence, today announces that it is exploring strategic alternatives to strengthen its financial ...
+
+Investing News Network • 6h ago
+
+---
+
+**[Bitcoin Nears Holders’ Average Buy Price As Whales Scoop Up 80,000 BTC — Is A Year-End Rally Coming?](https://www.tradingview.com/news/stocktwits:6361764b1094b:0-bitcoin-nears-holders-average-buy-price-as-whales-scoop-up-80-000-btc-is-a-year-end-rally-coming/)**
+
+Bitcoin (BTC) is nearing a pivotal point from which it could rally strongly into year-end, or roll over to fresh lows. Since dipping below $41,000 at the start of December, it has rallied close to the aggregate cost basis of all bitcoin held by investors. Meanwhile, 'whales' are adding to positions…
+
+TradingView • 5h ago
 
 ---
 
@@ -263,15 +259,7 @@ A folder of static files as a bootable x86-64 HTTPS server of a few KB. Serves h
 
 Contribute to anthropics/crypto-notes development by creating an account on GitHub.
 
-⬆️ 3 • 💬 0 • 3d ago • [GitHub](https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade)
-
----
-
-**[Zero-knowledge proofs that an XOR seed split recovers your Bitcoin key](https://news.ycombinator.com/item?id=50985924)**
-
-Open-source research lab for XOR secret sharing, verifiable Bitcoin key backups and BIP-39 entropy splitting. Self-contained, offline-first and reproducible. - hatgit/HatXOR
-
-⬆️ 2 • 💬 0 • 6d ago • [GitHub](https://github.com/hatgit/hatxor)
+⬆️ 3 • 💬 0 • 4d ago • [GitHub](https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade)
 
 ---
 
@@ -295,6 +283,12 @@ Contribute to Croasdell/btc-php-quantum-proof development by creating an account
 
 ---
 
+**[Google says it's adding guardrails to prevent Gemini from weakening cryptography](https://news.ycombinator.com/item?id=51083576)**
+
+⬆️ 1 • 💬 0 • 43m ago
+
+---
+
 **[A common dietary fat may be fueling chronic itching](https://news.ycombinator.com/item?id=51066237)**
 
 A breakdown product of a common dietary fat may be a hidden trigger behind chronic itching in psoriasis and eczema. Scientists discovered that the molecule activates a receptor on sensory nerves, setting off a chain reaction that produces itch. Disrupting this pathway significantly reduced itching in mice.
@@ -313,7 +307,7 @@ Unlock $14550 as a new user on Bitbase (sign-up & trading bonuses): ...
 
 📺 Altcoin Daily
 
-👁️ 16K • 👍 709 • 💬 32 • ⏱️ 10:33 • 3h ago
+👁️ 40K • 👍 1K • 💬 54 • ⏱️ 10:33 • 11h ago
 
 ---
 
@@ -323,7 +317,17 @@ Bitcoin has crashed more than 75% four separate times. Every time, the headlines
 
 📺 Simply Bitcoin
 
-👁️ 26K • 👍 762 • 💬 41 • ⏱️ 12:29 • 8h ago
+👁️ 31K • 👍 879 • 💬 86 • ⏱️ 12:29 • 15h ago
+
+---
+
+**[Bitcoin Just Did Something It Was NEVER Supposed To Do](https://www.youtube.com/watch?v=PNotO7MYgyw)**
+
+Bitcoin had a brutal 2026, but the problems weren't with Bitcoin itself. The Simply Bitcoin crew breaks down how macroeconomic ...
+
+📺 Simply Bitcoin
+
+👁️ 15K • 👍 532 • 💬 95 • ⏱️ 11:21 • 8h ago
 
 ---
 
@@ -333,17 +337,7 @@ Is the Bitcoin bottom in, or is a bear flag still setting up one more leg lower?
 
 📺 Gareth Soloway
 
-👁️ 45K • 👍 2K • 💬 96 • ⏱️ 14:26 • 5h ago
-
----
-
-**[Bitcoin Holders... THIS IS HUGE NEWS!!](https://www.youtube.com/watch?v=2qQco09tb58)**
-
-Bitcoin Holders... THIS IS HUGE NEWS!! Watch Before January 1st! Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as ...
-
-📺 Altcoin Daily
-
-👁️ 60K • 👍 2K • 💬 113 • ⏱️ 12:55 • 1d ago
+👁️ 74K • 👍 3K • 💬 117 • ⏱️ 14:26 • 12h ago
 
 ---
 
@@ -353,7 +347,37 @@ Into The Cryptoverse Premium HOLIDAY SALE https://intothecryptoverse.com (Use co
 
 📺 Benjamin Cowen
 
-👁️ 14K • 👍 2K • 💬 99 • ⏱️ 27:43 • 2h ago
+👁️ 103K • 👍 3K • 💬 199 • ⏱️ 27:43 • 9h ago
+
+---
+
+**[Bitcoin Holders... THIS IS HUGE NEWS!!](https://www.youtube.com/watch?v=2qQco09tb58)**
+
+Bitcoin Holders... THIS IS HUGE NEWS!! Watch Before January 1st! Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as ...
+
+📺 Altcoin Daily
+
+👁️ 62K • 👍 2K • 💬 131 • ⏱️ 12:55 • 1d ago
+
+---
+
+**[BITCOIN: NEW WEEK ANALYSIS!!! #BTC Price Prediction &amp; Crypto Crash News Today](https://www.youtube.com/watch?v=VU3wqNF06zk)**
+
+Leverage Trade without KYC: https://blofin.com/invite/RT1M Start my free trading course https://rt1m.com/free Get my free ...
+
+📺 Road To $1 Million USD
+
+👁️ 5K • 👍 175 • 💬 10 • ⏱️ 7:27 • 9h ago
+
+---
+
+**[Is the Bitcoin Crash Just Getting Started? A Macro Debate](https://www.youtube.com/watch?v=Hx0I3xpyJoM)**
+
+One host says Bitcoin goes to zero. The other says it doesn't. Both ask the same question: when the crash runs, where does the ...
+
+📺 TransAtlantic TakeAway
+
+👁️ 6K • 👍 124 • 💬 81 • ⏱️ 54:23 • 15h ago
 
 ---
 
@@ -363,47 +387,17 @@ In 1997, more than a decade before anyone heard the word "Bitcoin," two men wrot
 
 📺 Simply Bitcoin
 
-👁️ 51K • 👍 1K • 💬 84 • ⏱️ 14:00 • 1d ago
+👁️ 53K • 👍 2K • 💬 86 • ⏱️ 14:00 • 1d ago
 
 ---
 
-**[BITCOIN BREAKOUT: WHEN WILL IT HAPPEN? (The Truth) - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=LEVdzdlOX4o)**
+**[Raoul Pal &amp; Matt Hougan : &quot;The Next Bitcoin Bull Run Will Be NOTHING Like Before&quot; | BTC 2027](https://www.youtube.com/watch?v=JHvlBQxd2nE)**
 
-BITCOIN BREAKOUT: WHEN WILL IT HAPPEN? (The Truth) - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
 
-📺 Crypto World
+📺 Crypto Nutshell
 
-👁️ 3K • 👍 157 • 💬 16 • ⏱️ 18:02 • 4h ago
-
----
-
-**[BITCOIN: DO NOT GET FOOLED!!! #BTC Price Prediction &amp; Crypto Crash News Today](https://www.youtube.com/watch?v=gWY1mv79LyQ)**
-
-Leverage Trade without KYC: https://blofin.com/invite/RT1M Start my free trading course https://rt1m.com/free Get my free ...
-
-📺 Road To $1 Million USD
-
-👁️ 8K • 👍 260 • 💬 31 • ⏱️ 7:18 • 1d ago
-
----
-
-**[Bitcoin: The Ghost of Christmas Past](https://www.youtube.com/watch?v=Y9GgouRfpk0)**
-
-Into The Cryptoverse Premium SALE (Use Code HOLIDAY at checkout) — Quantitative market analysis, proprietary risk metrics, ...
-
-📺 Benjamin Cowen
-
-👁️ 195K • 👍 6K • 💬 169 • ⏱️ 13:24 • 2d ago
-
----
-
-**[Bitcoin: Rare, EXTREMELY Bullish Signal Just Flashed!](https://www.youtube.com/watch?v=UzSHBN38-rk)**
-
-Join the Crypto Kids Club: https://t.me/CryptoKidsClubBot WEEX: https://cryptokid.io/WEEX-Bonus Create Your Account!
-
-📺 Crypto Kid
-
-👁️ 9K • 👍 313 • 💬 21 • ⏱️ 5:18 • 16h ago
+👁️ 521 • 👍 26 • 💬 3 • ⏱️ 21:02 • 2h ago
 
 ---
 

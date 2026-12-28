@@ -3,13 +3,13 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-28T01:29:35.417206+00:00'
+updated: '2026-12-28T08:45:53.923660+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- videos
 - news
+- videos
 - social
 ---
 
@@ -17,9 +17,9 @@ data_types:
 
 Robotics research and industry news
 
-**Summary (as of Dec 28, 2026 01:29 UTC):** Top headline: "Forget humanoids for routine factory work, says Japanese robotics boss" (Financial Times).
+**Summary (as of Dec 28, 2026 08:45 UTC):** Top headline: "Forget humanoids for routine factory work, says Japanese robotics boss" (Financial Times).
 
-**Last Updated:** December 28, 2026 at 01:29 UTC  
+**Last Updated:** December 28, 2026 at 08:45 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -114,23 +114,7 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 **[Forget humanoids for routine factory work, says Japanese robotics boss](https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1)**
 
-Financial Times • 18h ago
-
----
-
-**[I Touched the Future With Robotic Hands at the Humanoids Summit](https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/)**
-
-I controlled robot hands while wearing haptic gloves and was left wondering how these technologies will affect the future of labor.
-
-CNET • 1d ago
-
----
-
-**[Company video shows humanoid robots assembling other humanoids on a pilot production line](https://tech.yahoo.com/science/articles/company-video-shows-humanoid-robots-081000523.html)**
-
-At one factory, the robots' assignments include "chip insertion, installation of handles, use of electric screwdrivers, and installation of small batteries."
-
-Yahoo Tech • 17h ago
+Financial Times • 1d ago
 
 ---
 
@@ -142,27 +126,33 @@ IEEE Spectrum • 2d ago
 
 ---
 
+**[I Touched the Future With Robotic Hands at the Humanoids Summit](https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/)**
+
+I controlled robot hands while wearing haptic gloves and was left wondering how these technologies will affect the future of labor.
+
+CNET • 1d ago
+
+---
+
+**[China Has Edge Over U.S. as It Races to Bring Robots to Battlefield](https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb)**
+
+WSJ • 5h ago
+
+---
+
 **[My eerie afternoon meeting China’s AI sex robots](https://www.afr.com/world/asia/my-eerie-afternoon-meeting-china-s-ai-sex-robots-20261228-p61eav)**
 
 For $6500, Chinese engineers can sell you a remarkably convincing approximation of a woman. The social consequences are rather less well understood.
 
-AFR • 7h ago
+AFR • 14h ago
 
 ---
 
-**[Man Becomes First to Use Nerve-Connected Robotic Arm, Inspired by ‘Star Wars’ Luke Skywalker](https://people.com/man-becomes-first-to-use-nerve-connected-robotic-arm-inspired-by-star-wars-luke-skywalker-12407393)**
+**[Air hockey robot with four cable motors and infrared vision beats a pro 7-0 in final game](https://interestingengineering.com/ai-robotics/air-hockey-robot-unbeatable-against-professionals)**
 
-A Utah man has become the first to use a nerve-controlled bionic arm inspired by ‘Star Wars’ hero Luke Skywalker. Avi Davidson was 16 years old when he fell 35 feet from a telephone pole, leading to him needing his left arm to be amputated below the elbow.
+Xander Naumenko's cable-driven air hockey robot, trained in simulation and against humans, beat a reigning pro 7-0.
 
-People.com • 13h ago
-
----
-
-**[BYD to increase stake in Horizon Robotics, deepening smart driving and embodied AI ties](https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/)**
-
-BYD plans to spend about HK$390 million ($49.8 million) to subscribe for 113.4 million Class B ordinary shares of Horizon Robotics.
-
-CnEVPost • 14h ago
+Interesting Engineering • 12h ago
 
 ---
 
@@ -170,23 +160,31 @@ CnEVPost • 14h ago
 
 "In that [robot] form, the patients felt no shame in expressing their answers," John Healy says.
 
-Fortune • 2d ago
+Fortune • 3d ago
 
 ---
 
-**[Building the Next Generation of Drone Professionals Starts in High School](https://dronelife.com/2026/12/26/drone-workforce-development-high-school/)**
+**[Your brain is itching to go full cyborg, and 'third thumb' proves it](https://newatlas.com/robotics/third-thumb-robotic-fmri-cambridge-prosthetics/)**
 
-A Louisiana high school’s new drone program helps students develop career-ready STEM skills, placing fourth out of 43 teams in its first competition.
+Robotic body parts usually need sensors, wires and, lately, chips in the brain to make their wearer feel anything. But it turns out our brains aren't very picky about what counts as part of the body. A new Cambridge study suggests people wearing a robotic extra thumb for the first time could…
 
-Dronelife • 1d ago
+New Atlas • 4h ago
 
 ---
 
-**[US Army seeks to equip robotic ground vehicles with mobile air defense weapons](https://interestingengineering.com/military/us-army-mobile-air-defense-robotic-vehicles)**
+**[Video: 400 Figure humanoid robots learn to wash dishes together](https://www.notebookcheck.net/Video-400-Figure-humanoid-robots-learn-to-wash-dishes-together.1488532.0.html)**
 
-The Army's M-SHORAD Increment 4 program could bring air defense weapons to Infantry Squad Vehicles and robotic combat platforms.
+Figure AI has brought 400 humanoid robots together to teach them household tasks through shared experience. Every five minutes, the machines upload their successes and failures, allowing the company to update their common AI model and improve the entire fleet.
 
-Interesting Engineering • 2d ago
+Notebookcheck • 2d ago
+
+---
+
+**[Delivery bots spotted swarming streets as popular platform expands: ‘Why my acceptance rate is 1%’](https://nypost.com/2026/12/24/us-news/doordash-dot-delivery-robots-expand-across-phoenix-metro/)**
+
+Footage online this holiday season shows the machines navigating streets in growing numbers.
+
+New York Post • 3d ago
 
 ---
 
@@ -194,103 +192,91 @@ Interesting Engineering • 2d ago
 
 ## YouTube Videos: "robotics"
 
-**[This is the most advanced robot hand ever invented #Shorts](https://www.youtube.com/watch?v=Pxr9pfTA1EQ)**
+**[Human FIGHTS robot…](https://www.youtube.com/watch?v=62_mQw4miqg)**
 
-This is the most advanced robot hand ever invented. It's the tendon-based NEO hand from 1X. And it sounds wild to say…but this ...
+📺 Nat Hearn
 
-📺 Kallaway
-
-👁️ 788K • 👍 29K • 💬 1K • ⏱️ 1:25 • 4d ago
+👁️ 94K • 👍 3K • 💬 220 • ⏱️ 0:44 • 1d ago
 
 ---
 
-**[The jobs humanoid robots could soon be doing in factories and warehouses](https://www.youtube.com/watch?v=et8BModEVFg)**
+**[Millions of robots are coming for humans and nobody’s talking about it.](https://www.youtube.com/watch?v=E4DunhBgdcI)**
 
-Humanoid robots are improving fast, but machines that can rival humans in the real world are still some way off. Our science and ...
+📺 IDK Show
 
-📺 Sky News
-
-👁️ 54K • 👍 246 • 💬 73 • ⏱️ 5:11 • 17h ago
+👁️ 85K • 👍 1K • 💬 125 • ⏱️ 1:18 • 1d ago
 
 ---
 
-**[Tesla Optimus Gen 3 Could DESTROY NEO’s $499/Month Robot!](https://www.youtube.com/watch?v=BzS7vFCgVfo)**
+**[8 things coming in 2027 that sound like science fiction](https://www.youtube.com/watch?v=SahgZdwtNS4)**
 
-Tesla Optimus and Elon Musk are taking on a growing home robot market, where independence, privacy and household costs ...
+A private cinema inside your sunglasses, flying taxis in Dubai that you book in the Uber app, and a humanoid so real they had to ...
 
-📺 Tesla Insider News
+📺 Ministry of Machines
 
-👁️ 3K • 👍 25 • 💬 6 • ⏱️ 16:32 • 1d ago
-
----
-
-**[Each Robot Gets Crazier](https://www.youtube.com/watch?v=Teld-6wky0I)**
-
-Get a free 15-day trial of Odoo's all-in-one business solution and see how it can make your life easier! Check it out at ...
-
-📺 Linus Tech Tips
-
-👁️ 617K • 👍 11K • 💬 684 • ⏱️ 9:31 • 4d ago
+👁️ 419K • 👍 6K • 💬 233 • ⏱️ 1:57 • 3d ago
 
 ---
 
-**[How to Build a Robot Arm (Simplified) #shorts](https://www.youtube.com/watch?v=m6L-DQUG8vo)**
+**[Why cables beat gears when precision matters.#Robotics #Engineering #MechanicalEngineering #Tech](https://www.youtube.com/watch?v=XOAEJJ9aqF0)**
 
-Put sticks on two motors, and you got a robot arm. Well, almost. Here are the main parts of a robotic arm in under a minute, added ...
+A 0.1 mm gap doesn't sound like much—until you put it at the end of a robotic leg. Gear teeth need clearance (backlash) to avoid ...
 
-📺 Quack Mechanics
+📺 Lithe Robotics
 
-👁️ 260K • 👍 9K • 💬 81 • ⏱️ 0:57 • 4d ago
-
----
-
-**[Are the big labs about to eat robotics? – Sergey Levine](https://www.youtube.com/watch?v=ZEheHVY89Iw)**
-
-Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Berkeley. He did some of the foundational work on ...
-
-📺 Dwarkesh Patel
-
-👁️ 475K • 👍 4K • 💬 526 • ⏱️ 1:10:46 • 5d ago
+👁️ 108K • 👍 550 • 💬 16 • ⏱️ 0:23 • 1d ago
 
 ---
 
-**[How The Tesla Bot Will Take Over in 2027](https://www.youtube.com/watch?v=-WLDlulHV-4)**
+**[PURE UNSTOPPABLE POWER #warbotsstage #arena #battle #robots #viral](https://www.youtube.com/watch?v=4-46ckwZwTc)**
 
-Stop paying for multiple AI tools, get them all in one place for ~$10/mo → https://chatllm.abacus.ai/tts Last video: ...
+📺 War Bots Stage
 
-📺 The Tesla Space
-
-👁️ 312K • 👍 3K • 💬 328 • ⏱️ 11:24 • 4d ago
+👁️ 245K • 👍 2K • 💬 6 • ⏱️ 0:31 • 2d ago
 
 ---
 
-**[Home Robot Breaks Things on Its First Day at Home](https://www.youtube.com/watch?v=QzpjwDq3zEs)**
+**[This cable should slip. Here&#39;s why it can&#39;t. #robotics #engineering #3danimation](https://www.youtube.com/watch?v=PwzZ8-wrzRg)**
 
-A domestic robot's debut didn't go exactly as planned. During its first real-world test inside a home, the machine managed to ...
+The red cable moves my robot's leg without any gears. It looks as if it is only wrapped around a small threaded shaft, and it still ...
 
-📺 Cultura Colectiva Plus
+📺 Lithe Robotics
 
-👁️ 378K • 👍 1K • 💬 242 • ⏱️ 0:23 • 4d ago
-
----
-
-**[How to Build a Humanoid Robot (Simplified) #shorts](https://www.youtube.com/watch?v=h6eikKwdCRI)**
-
-Put two robot arms on a body, and you got a humanoid robot. Well, almost. Here are the main parts of a humanoid robot in about a ...
-
-📺 Quack Mechanics
-
-👁️ 5K • 👍 183 • 💬 6 • ⏱️ 1:08 • 12h ago
+👁️ 49K • 👍 427 • 💬 8 • ⏱️ 0:30 • 12h ago
 
 ---
 
-**[My Robot Rejected Me… But Not Her 💔🤖 #diyelectronics #nikolatech #diy](https://www.youtube.com/watch?v=rmycGl8JA-M)**
+**[R1 Robot Dog Makes an Unexpected Entrance! #robot #robotics #robotdog #R1RobotDog #ruko #shorts](https://www.youtube.com/watch?v=ti4U4sylI08)**
 
-I built a little robot with a TFT face and IR sensors… and it clearly has favourites Bring one hand near it and you get an angry ...
+📺 Smarttoy Ruko
 
-📺 Nikola Tech
+👁️ 28K • 👍 193 • ⏱️ 0:23 • 17h ago
 
-👁️ 170K • 👍 490 • 💬 3 • ⏱️ 0:08 • 6d ago
+---
+
+**[Found an R1 Robot Dog After the Chase 🐾 #robot #robotdog #robotics #R1RobotDog #ruko #shorts](https://www.youtube.com/watch?v=KtVcTnoN2JE)**
+
+📺 Ruko Toy
+
+👁️ 343K • 👍 2K • 💬 3 • ⏱️ 0:22 • 6d ago
+
+---
+
+**[I Made an Unbeatable Air Hockey Robot](https://www.youtube.com/watch?v=AIaGzigoxgw)**
+
+I spent the last 8 months building an air hockey robot. It got kinda good. 0:00 Intro 0:36 Prototyping 03:18 Building the Robot 5:22 ...
+
+📺 Xander Naumenko
+
+👁️ 358K • 👍 5K • 💬 276 • ⏱️ 17:05 • 5d ago
+
+---
+
+**[Check out my latest video! #robot #robotics #technology #engineering #robots](https://www.youtube.com/watch?v=BMYerKEWelI)**
+
+📺 ChaldeanLabs
+
+👁️ 27K • 👍 243 • 💬 3 • ⏱️ 0:11 • 5d ago
 
 ---
 
