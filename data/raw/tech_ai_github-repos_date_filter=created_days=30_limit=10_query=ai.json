@@ -8,9 +8,9 @@
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/sculta",
       "preview_image": "https://opengraph.githubassets.com/98f3fa1c569455f899030bf727d7202d928cfe08eafa08377605c664903a09d6/wrong-nebula/sculta",
-      "stars": 40412,
-      "stars_display": "40.4k",
-      "forks": 3111,
+      "stars": 40787,
+      "stars_display": "40.8k",
+      "forks": 3122,
       "forks_display": "3.1k",
       "language": "Rust",
       "topics": [
@@ -20,7 +20,7 @@
         "cad",
         "gltf"
       ],
-      "updated_at": "2026-12-27T08:44:04Z"
+      "updated_at": "2026-12-28T04:42:27Z"
     },
     {
       "full_name": "51bodila/all-uncensored-ai",
@@ -30,10 +30,10 @@
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "preview_image": "https://opengraph.githubassets.com/08b7fe315e23a963fe158ce3589477052b4099fa598795de591850eb452051ac/51bodila/all-uncensored-ai",
-      "stars": 8877,
-      "stars_display": "8.9k",
-      "forks": 992,
-      "forks_display": "992",
+      "stars": 9005,
+      "stars_display": "9.0k",
+      "forks": 1003,
+      "forks_display": "1.0k",
       "language": "Python",
       "topics": [
         "abliterated",
@@ -42,29 +42,7 @@
         "llm",
         "local-ai"
       ],
-      "updated_at": "2026-12-26T01:09:52Z"
-    },
-    {
-      "full_name": "doorlessai/explainer-video",
-      "name": "explainer-video",
-      "owner": "doorlessai",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/368850227?v=4",
-      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code \u2014 $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-      "url": "https://github.com/doorlessai/explainer-video",
-      "preview_image": "https://opengraph.githubassets.com/01c22ae54a1e75900f6aca8ec2d40fdb01ec278a71d9e06cd3e749e9232d585e/doorlessai/explainer-video",
-      "stars": 7130,
-      "stars_display": "7.1k",
-      "forks": 1123,
-      "forks_display": "1.1k",
-      "language": "HTML",
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "claude-skills",
-        "code-animation",
-        "codex"
-      ],
-      "updated_at": "2026-12-26T13:19:01Z"
+      "updated_at": "2026-12-28T07:22:11Z"
     },
     {
       "full_name": "yetone/alma",
@@ -74,13 +52,35 @@
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "url": "https://github.com/yetone/alma",
       "preview_image": "https://opengraph.githubassets.com/2cbf1b821e4e0020fcab3f17ae54c1fe9b7e963e8f5897c652936a24a0c7bcfc/yetone/alma",
-      "stars": 6937,
-      "stars_display": "6.9k",
-      "forks": 1074,
+      "stars": 7378,
+      "stars_display": "7.4k",
+      "forks": 1136,
       "forks_display": "1.1k",
       "language": "Go",
       "topics": [],
-      "updated_at": "2026-12-28T01:04:04Z"
+      "updated_at": "2026-12-28T08:37:47Z"
+    },
+    {
+      "full_name": "doorlessai/explainer-video",
+      "name": "explainer-video",
+      "owner": "doorlessai",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/368850227?v=4",
+      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code \u2014 $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "preview_image": "https://opengraph.githubassets.com/01c22ae54a1e75900f6aca8ec2d40fdb01ec278a71d9e06cd3e749e9232d585e/doorlessai/explainer-video",
+      "stars": 7247,
+      "stars_display": "7.2k",
+      "forks": 1140,
+      "forks_display": "1.1k",
+      "language": "HTML",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "code-animation",
+        "codex"
+      ],
+      "updated_at": "2026-12-28T06:41:56Z"
     },
     {
       "full_name": "sai2fast/zword",
@@ -90,10 +90,10 @@
       "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "url": "https://github.com/sai2fast/zword",
       "preview_image": "https://repository-images.githubusercontent.com/1486665636/975339f9-79a4-4542-9bd7-7bb284deba36",
-      "stars": 6915,
-      "stars_display": "6.9k",
-      "forks": 872,
-      "forks_display": "872",
+      "stars": 6985,
+      "stars_display": "7.0k",
+      "forks": 885,
+      "forks_display": "885",
       "language": "Rust",
       "topics": [],
       "updated_at": "2026-12-26T19:05:48Z"
@@ -106,10 +106,10 @@
       "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
       "url": "https://github.com/future-agi/omega",
       "preview_image": "https://opengraph.githubassets.com/4ba4aefd23541724680d817f334c6a060f95b4123cb458c2316e4dda6765ee1d/future-agi/omega",
-      "stars": 6773,
-      "stars_display": "6.8k",
-      "forks": 146,
-      "forks_display": "146",
+      "stars": 6906,
+      "stars_display": "6.9k",
+      "forks": 150,
+      "forks_display": "150",
       "language": "TypeScript",
       "topics": [
         "agent-framework",
@@ -118,7 +118,7 @@
         "mcp",
         "multi-agent"
       ],
-      "updated_at": "2026-12-27T22:54:16Z"
+      "updated_at": "2026-12-28T07:41:10Z"
     },
     {
       "full_name": "mrnote-ai/MRNote",
@@ -128,10 +128,10 @@
       "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
       "url": "https://github.com/mrnote-ai/MRNote",
       "preview_image": "https://opengraph.githubassets.com/ed28d401eccdce646081856e98dfa2a7c22e1f1438c7a0f14c61d3f9b2b9aab5/mrnote-ai/MRNote",
-      "stars": 4610,
-      "stars_display": "4.6k",
-      "forks": 273,
-      "forks_display": "273",
+      "stars": 4658,
+      "stars_display": "4.7k",
+      "forks": 275,
+      "forks_display": "275",
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -150,10 +150,10 @@
       "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
       "url": "https://github.com/Bndrwe/bob",
       "preview_image": "https://opengraph.githubassets.com/fb2b597c8b936373e8312c5ff732cad7884b32817045b86741f609feb674f311/Bndrwe/bob",
-      "stars": 4401,
-      "stars_display": "4.4k",
-      "forks": 402,
-      "forks_display": "402",
+      "stars": 4465,
+      "stars_display": "4.5k",
+      "forks": 410,
+      "forks_display": "410",
       "language": "Python",
       "topics": [
         "3d",
@@ -162,7 +162,7 @@
         "cad",
         "llm-tools"
       ],
-      "updated_at": "2026-12-27T08:21:42Z"
+      "updated_at": "2026-12-28T07:53:12Z"
     },
     {
       "full_name": "RitOnchain/awesome-free-ai-apis",
@@ -172,10 +172,10 @@
       "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "preview_image": "https://opengraph.githubassets.com/a4d2ee678cf55be8eac47b5307efc2449ef88ad29a05597d201c64460ec334f7/RitOnchain/awesome-free-ai-apis",
-      "stars": 3459,
+      "stars": 3466,
       "stars_display": "3.5k",
-      "forks": 417,
-      "forks_display": "417",
+      "forks": 419,
+      "forks_display": "419",
       "language": "Python",
       "topics": [
         "awesome-list",
@@ -191,10 +191,10 @@
       "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
       "url": "https://github.com/PycKamil/skyfall",
       "preview_image": "https://repository-images.githubusercontent.com/1503764845/a712b901-aeb3-4b77-9ecb-9a604231f325",
-      "stars": 3161,
+      "stars": 3190,
       "stars_display": "3.2k",
-      "forks": 251,
-      "forks_display": "251",
+      "forks": 253,
+      "forks_display": "253",
       "language": "Swift",
       "topics": [
         "ai",
@@ -203,13 +203,13 @@
         "desktop-automation",
         "litert-lm"
       ],
-      "updated_at": "2026-12-27T23:24:29Z"
+      "updated_at": "2026-12-28T06:23:33Z"
     }
   ],
   "query": "ai",
   "search_query": "ai created:>2026-11-28",
   "days": 30,
   "limit": 10,
-  "total_count": 726437,
-  "fetched_at": "2026-12-28T01:29:11.825392+00:00"
+  "total_count": 733655,
+  "fetched_at": "2026-12-28T08:45:16.651531+00:00"
 }

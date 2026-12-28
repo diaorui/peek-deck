@@ -5,64 +5,94 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "AI debt insurance cost surges to record level",
-      "source": "Financial Times",
-      "source_url": "https://www.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTy1fQTAxdWVwc0Q4Um10XzhwT1doYk03X2ZnRW5jU2NjQTN3MDV3Yk13ZkNKMEhwQmVVbzZmbXpPRE1rZHJYTXlWZVhEYXBqcTRZVUdublNYLS1QY1k1Yzd3ckc2ZGhrZW1kRjNmbW5DOVpHNENtbmE3MFBzTXVBdnNlVlg?oc=5",
-      "pub_date": 1798390800.0,
-      "article_url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
-      "image": null,
-      "description": null
-    },
-    {
       "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "source": "BBC",
       "source_url": "https://www.bbc.com",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUzdCd2ZGSlhhOUhpOFB2ZGNTWnlEWmwtalZUcEdVU0xlb0xoT2NFcVR1Uy1wUEZuUHBVX1lldDFvdUFtbl9LX01SRUtHWnItVXhmNEV3Qnhjd2s?oc=5",
-      "pub_date": 1798412266.0,
+      "pub_date": 1798441623.0,
       "article_url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
       "image": "https://ichef.bbci.co.uk/news/1024/branded_news/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
       "description": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature."
     },
     {
-      "headline": "Trump says he won\u2019t sign AI chips export control bill but it will become law without him",
-      "source": "PBS",
-      "source_url": "https://www.pbs.org",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFIxNjR0U0syT2w3UFlmVUxEenBnR0w5dnVIUWs1MU9GX2p5M0RTcUo4SF9LalFfR1ZiSDNwNDNwRFhDeEwwTnMxZXlwcVdYWGJ4SlBLTHZveG9NVW1ZVzFSMEk2dHk4a2doYzQtc0o1eWFvcFEzRVdtU1pycm9GN2JlaVAwUnlhMjFmNVEwZUtzQ2hOVWM0T3NfUFF1Ym5MUVFCaXVWVk5fMmNBYjFZbmZSVThtMlpxS0twMURkTHh3QQ?oc=5",
-      "pub_date": 1798409492.0,
-      "article_url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+      "headline": "Trump Says He Will Not Sign A.I. Chip Bill",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORzBnZDVRRnQzV1A2U2Q5V0NkcW14NUZLX2ktY1pyekxXclpYMk16dkxDOFJGMzY2RWdNaXBYMjNFdU52WExWMmdOeXAzY3dUNUJpSWJVN0tMbWRrWHNLdmNRNy1tZlFwVjFTUmhXZ3pfRklwYUg0TkFrbXFDZ1Y0OXUyS29FSWZDUm5YR2V6OFVZaElnVlMtTA?oc=5",
+      "pub_date": 1798418986.0,
+      "article_url": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
       "image": null,
       "description": null
     },
     {
-      "headline": "Trump says he will not veto bill to toughen controls on AI chip exports",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSlFhMU9LZGY1dDlXakFYaENiT1JYVzk2SHd6Y3h1ekt1ejFkVHB5R1V1NkNRRGNwTDFXbUV6M0pxRFBwWWYxeWpvbVRfM2NOX3dPWEJlMTRUMExPS2U4LU9iaUpnVlZXcms4dURKNjJ4RUpiVG40NzRGR2FvWTRIVk5ERWlidEVUcW53dGN0dmhzVTQ?oc=5",
-      "pub_date": 1798418340.0,
-      "article_url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
-      "image": "https://i.guim.co.uk/img/media/634b07731a7bd14b647795759c27b7457c96c66c/316_0_4547_3640/master/4547.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7e9dd7ed9b76fbf5d145acfccadc1b11",
-      "description": "President says he will allow \u2018misguided legislation\u2019 to advance but will not sign it because it is \u2018dangerous\u2019 for US"
+      "headline": "Trump calls the AI chip bill 'bad and dangerous' but lets it pass",
+      "source": "The Next Web",
+      "source_url": "https://thenextweb.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd0FlWDBFSktNTW9pSzZrOXVIblZLV2RCNXotZlJORjJnUTN5Mk1XTUJmWkZ4dEpXWGlwdGNkRWJ1dFh3b2wzR0JlODV2Njh1bEhuM2syX2ROQ3ZnZW5NU1Z0N0FDRDRzT2tyX212d1BORmRyR29aRjhJWUc3a0FIQWR6dw?oc=5",
+      "pub_date": 1798447050.0,
+      "article_url": "https://thenextweb.com/news/trump-refuses-sign-ai-chip-bill-become-law-taiwan",
+      "image": "https://media.thenextweb.com/2026/11/trump-xi-shenzhen-summit-backdrop-walking-officials.jpg",
+      "description": "Congress passed the AI chip bill without a single vote against. A message sent for Trump said it could lead to World War III, Axios reports."
     },
     {
-      "headline": "Musk Says AI That Outperforms Humans Could Arrive in 2027",
-      "source": "PYMNTS.com",
-      "source_url": "https://www.pymnts.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON1dkQ2VvcUtEeGJKaGVyR01LQWNXMVpGbVFrMUx6MFpuZF9RRlhLRDY0M1FtVVRhdElXY0xVTm92bThwVzU0ZmZZcE84YTFVckhhZ3lSR0FBQ1ZuLXJMVS12UXh3QmVfNWpuZkF3S1pUNV9Kd0dJVVh1ZDh6bVA3dF9zdk51ekhWWTd6TXRhNDVDQzluZWx1Z2NwMGoxLWJRSTlJc0gtOXl1UktVakh2ZzBtWkFBZw?oc=5",
-      "pub_date": 1798421006.0,
-      "article_url": "https://www.pymnts.com/news/artificial-intelligence/2026/musk-says-ai-that-outperforms-humans-could-arrive-in-2027/",
-      "image": "https://www.pymnts.com/wp-content/uploads/2025/02/Elon-Musk-DOGE-CFPB.jpg",
-      "description": "Elon Musk says artificial intelligence could surpass humans in every field in 2027. \u201cDigital super intelligence will exceed almost all (maybe all) humans"
+      "headline": "Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help?",
+      "source": "BBC",
+      "source_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02dnczQ081Zi1vOUJoVXdFZVRzTGRQWm9JNzRLc29lZG80amRBSlhhSkNKSDM5VmlmbnVKVGstaUE2M1drWm50NlViSmJlcVJZS0xlMm4wU21faE0?oc=5",
+      "pub_date": 1798417231.0,
+      "article_url": "https://www.bbc.com/news/articles/cj93rx4wy4dro",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg",
+      "description": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?"
     },
     {
-      "headline": "Binance\u2019s North Korean Hackers Used American AI Tools",
-      "source": "PYMNTS.com",
-      "source_url": "https://www.pymnts.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNampfb0JjVXJTcFRtR2NVZ0NhckF3LWg5dnoyNm9OT2h4bFBIeTdrUHJGTjRfX296WF9ZUF9LdXBEM2tZTFhxWlJTdUFCcnFTOFl0S0h2TGRNWVhzcFZ0RHBxa1VDdFhRbWZzaEZBSWJMQ0pLbUpTWFU2M1JHODBYdldpZml4c1pJbFRrNUdIQXh0dlZXNlJ0bTBIOA?oc=5",
-      "pub_date": 1798419580.0,
-      "article_url": "https://www.pymnts.com/cybersecurity/2026/binances-north-korean-hackers-used-american-ai-tools/",
-      "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Binance-hackers-1.jpeg",
-      "description": "In October, hackers tied to North Korea stole $6.3 billion from Binance. It was the biggest such heist ever recorded, but not the first time North Korean"
+      "headline": "India\u2019s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
+      "source": "Bloomberg.com",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMnJGaWsxaDZHa3hRdnB0cDVCNE1KektKS1JKeWNGLVBPX1JSajd3MWlpOUxGZEhHdnNqdjktekN5aGcxZjROZVV5N1ZmRFVsMzlvSlJEc1ZZTFZLUDlkNThwNkpiVGZrVjMtMDdsWlBnVU9iV1pkVFdSSzAzUGdDTDVMN1BrS0tQYWdrQk5Cb2w5QzVBNXN5TGpOcDE4ZGxXcUV6cTR4dzliM24ySEpfbENHWXQ?oc=5",
+      "pub_date": 1798434420.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "3 Chip Stocks Tied To Non China AI Demand After New US Export Curbs",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbzQ1QWhoaDhKemRTNElmTUpHbkFfTFNzU0gyakhSTEZfNEJ5YnNGM2UyOUF6NWxwdUdUR3FWeEx2aFdKd2ZDb2JvVlNPaVI4d2FSN21GTmU2cnVFVEJOa3A0Sy1MY1JQMFIwaHhtNVZaVWJ6YVkxOWJqSTVXeXlCRFBORVZZbVU2RmswQkVBUQ?oc=5",
+      "pub_date": 1798419900.0,
+      "article_url": "https://finance.yahoo.com/technology/ai/articles/3-chip-stocks-tied-non-010526936.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/c82edf4e44f755b236a92ed8c3c8c9d6aacf2473271be79de0cb78de3521d5a4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fd8667990be0f7a973b8be81c8989089e.jpg",
+      "description": "Washington just locked in tougher long term controls on advanced chip exports to China, and the shockwaves reach far beyond Nvidia or ASML. Supply chains are being redrawn, capital is shifting and some stocks tied to non China AI and high end chip demand could quietly gain ground while others absorb the hit. This article walks through three such opportunities from our screener and why each one deserves a closer look right now. The three stocks below are just a small sample from this theme,..."
+    },
+    {
+      "headline": "Apple Beats Nvidia In AI\u2019s Biggest Year \u2014 Dan Niles Says AI Stocks Could Hit A \u2018Rough\u2019 Patch In Q1 2027 Before The Rebound",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM21hT193QllDR0ltUUQ3THFsN2RGZllyZ2R5UGUydi1wR04wSW1mZUpfS3VYYmhGMjhMX2NtbnRMb2JaUzctQS00Z3VjZ1NpWHFnNUhkemVLaVlwcFF2RUR2RGhrNzBwUkYyRkhzM3NiUnQyVnpTMUM1YVVMLWpJRXd1cmU3eU9vTFJxMVRFUmJ3ajJtX3lST0Fn?oc=5",
+      "pub_date": 1798445502.0,
+      "article_url": "https://finance.yahoo.com/markets/stocks/articles/apple-beats-nvidia-ai-biggest-081142439.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/1d345e333d60f6cb45ec52cd3da429d9feaf4836137108e7ec30305313f97ebb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F4ffb5f785cf1fb247352995d330ac66b.jpg",
+      "description": "Dan Niles expects AI stocks to struggle in early 2027 amid regulatory and funding pressures but hopes for a recovery after."
+    },
+    {
+      "headline": "Mark Cuban Told Me What AI Business He\u2019d Start With $1,000 In 2027",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN01LeURCVVFaSkFzcDM5RERwLVRMZFduaHM0VnZ2T0hmVzJRdF9USDVuQlZnUmQtWU43ZE10TFZBVjJKVXF3bFp1VWc5Y2dQX3RNeFB5MklOQnF5TDZOYlJtLVZyeFJCeE1fY1BUWjNlcEc4Y09GT2RLVVNBTEdRSU1ia2QzRGxud3hPUHlMWjJsTUlEeUtCNV9uVzJXSTlveC1pcFU1OGtWYXlGTDBXZ3NKNjVtN2c?oc=5",
+      "pub_date": 1798443985.0,
+      "article_url": "https://www.forbes.com/sites/rachelwells/2026/12/28/mark-cuban-told-me-what-ai-business-hed-start-with-1000-in-2027/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQzBQazRzZzhCT1UyUkFfcWFTZ1lRU3ZicEx5b04zbGZwS0JGUERsODVtWF9pbUVWUjVkbVBkZ3YtV0pLX3Ixa3BYZWdSSVZvVndqd0pWdEFGeDF4N2xSakJNVFRjTHR6ZUJrSlNtajl4cjZWSXFrQjJZaGRRMmUzdHVtajFFWW9pdWx2UE5WS1N5N2FEcWVyNkRMdVowX1hoOURKc2k3UnJ2dER0bFdHZGxJQ1dkaUdaOHFUbEdJTEFiWlk?oc=5",
+      "pub_date": 1798442830.0,
+      "article_url": "https://www.reuters.com/business/media-telecom/south-korea-mounts-all-out-efforts-fix-errors-homegrown-ai-service-2026-12-28/",
+      "image": null,
+      "description": null
     },
     {
       "headline": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
@@ -73,38 +103,8 @@
       "article_url": "https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html",
       "image": null,
       "description": null
-    },
-    {
-      "headline": "Jensen Huang: Nvidia Is Going to Be a \u201cFrontier AI Model Company.\u201d Its Reported Biggest Customer, SpaceX, Becomes a Rival",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM215ZW1VTGRGY0JFWEZQSGpwUGRXRFdoZWhQWVlfYk9vMFEyTVRtNlJERllIZ1BvRmZRTk9JQXZMbGV1cE9lX1RqVFd5R3dvSVUyOFN0MmNtVklpd1pnWldWYTdKVHo0dWFVNVNqYVJsUHY5Rk9jUGExUXVDdFZZTG12bGhXRDdDQWt1WTVRSjBMeHdtdXNfZmJvd1paVkE?oc=5",
-      "pub_date": 1798386686.0,
-      "article_url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-nvidia-going-frontier-155126937.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/236ea90f1e0d9605a717047fd74b6a57f9329d14cc97e0c4fc79a6ecffa00437/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F8b331f835b28c7205f5dd4d146b03fb4",
-      "description": "Key TakeawaysNvidia CEO Jensen Huang says Nvidia will be \u201ca frontier AI model company,\u201d putting it on the same turf as OpenAI, Anthropic, Alphabet\u2019s Google and SpaceX\u2019s xAI. SpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027, about a third of Nvidia\u2019s expected sales next fiscal year."
-    },
-    {
-      "headline": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPME02cnhsNU5SVlZ1bVg3M19DeW1oazgtSXd2aWlfUkZCaWtWQ01xM2d4VjJFa0dYQXBDM3NBQzNaUkNRTkJvMHREaHNOUlZlV25jTVNrMkJGU01ZTmJaVDBJQzQ4aGNOb0JLYWFfQWZxTFZNaU1Mb3FUUTZ1aE53RHJmU3pDRVFOaUZTdHcySHFyUE9oNHItVjUtOTE2aVlxQ2RDd1J5ZVI?oc=5",
-      "pub_date": 1798380120.0,
-      "article_url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
-      "image": "https://i.guim.co.uk/img/media/8c2cad3fdda13e7f7e998f58c8f4c8bea56dd5f6/0_238_2400_1919/master/2400.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d6ce60f0e7bdbe8911b4a2d359c3dcf8",
-      "description": "We\u2019ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative"
-    },
-    {
-      "headline": "\u2018Godfather of AI\u2019 warns world risks a \u2018very bleak future\u2019 if AI isn\u2019t adequately controlled - ABC News",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "source_url": "https://abcnews.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmM1SFZrYXlhNHBwRG8yQkpFZU1vUkp2X3AzVUY4bkRkekJLV29FbkVlazQ2a1VCQVlZQlRxOHcyd3lKd3VFZ2w3OFNFUVVmRFZEN2FLcDU5ZUpwaV9IU0tHWnBKWjE1VUxEdHpXcWl6UFdrUzdFMlZsVGZTT1UtX29RdjBBaEtnTzJSa0lHUHRVOTd0LWNuQWFn0gGfAUFVX3lxTE5QREVtWTJqSHlmYjBpQi1VZ0VhU2FPZTRocTFIbVp4Q3FYcFBoWkROeEFPUzJzai1jV3B0ZXRHMmNGTzJGd0NfUGJ2UHZsc2FqbjZtV21WazJQeEcxWnNaR3BRY0Q0aHhVd19mQVFjaWRicUxqYUQ2X3RMaGZvSVk3NXhJcTIyNXZaeVFVYndYd1VVYkNZQllseWk5NXFodw?oc=5",
-      "pub_date": 1798366178.0,
-      "article_url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
-      "image": "https://i.abcnewsfe.com/a/cefbd987-9d2c-4dd9-b84d-6c7006c37182/geoffrey-hinton-gty-jt-261219_1797708114783_hpMain_16x9.jpg?w=1600",
-      "description": "Nobel laureate Geoffrey Hinton, Sen. Bernie Sanders and consumer advocate Erin Brockovich appear on a special edition of \"This Week,\" AI: The Promise & the Peril."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-28T01:29:28.254786+00:00"
+  "fetched_at": "2026-12-28T08:45:51.080888+00:00"
 }
