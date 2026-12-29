@@ -5,34 +5,64 @@
   "search_query": "ethereum",
   "articles": [
     {
-      "headline": "If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth?",
-      "source": "24/7 Wall St.",
-      "source_url": "https://247wallst.com",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQS0JjV2c4VlgzNl84a1FDWTd6RXR5T28tWmpYV2JOT3hFeml5WWFDNF9jZENBUi01OXJoWks3MU40YzJ1NUFJclNneUZYQjhISmtfOVZNYXplZUhLOWlqWnk1NkNveG1VZXI0a0JBNUVIdUdmRldnMzJBNFh0ME5Yb1FUeG0zYVkyc0dobkNKcWFXbGpjMmxaLXBMdHc1dzMweUU0YUl1LXdMTnhuMnFuY2ZLclZwVTQwRi1ITmo0Y3ZFZW1BVkxSM25IWF9HZ19QN0tzQXJTVXQ?oc=5",
-      "pub_date": 1798493580.0,
-      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/12/28/if-the-crypto-market-doubles-in-value-what-could-xrp-bitcoin-and-ethereum-be-worth/",
-      "image": "https://247wallst.com/wp-content/uploads/2026/03/shutterstock-2122180178-huge-licensed-scaled.jpg",
-      "description": "A doubled crypto market could lift Bitcoin near $110,000 or push XRP past $2, depending on dominance. Here's what each coin could be worth."
+      "headline": "Consensus Layer upgrade for January 7, 2027: temporarily pausing automatic attester slashings",
+      "source": "ethereum.org",
+      "source_url": "https://blog.ethereum.org",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zcHo3TkpVQWR0VjJCdHBHZ0U2LXRDZ1BQQUpNOUJiVTh6Y1ZHY2wzRkRYRGNpZnZDZzVBblg0YUx0TFZmU3VSSmsxUkdWY2VFemtJMVNsc3VNQzI1ZUI2eWdaSFo?oc=5",
+      "pub_date": 1798549678.0,
+      "article_url": "https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727",
+      "image": "https://blog.ethereum.org/images/eth-org.jpeg",
+      "description": "If you run an Ethereum node or validator, update your consensus client before January 7, 2027 at 06:27:35 UTC. If you run validators, update both your beacon..."
     },
     {
-      "headline": "ETH news: Lido pulls $400 million in ether (ETH) from Launchnodes after security scare",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdmRURkxib1JuaUNxRUZxMzQydFladFVoVjJoUEZ4b1QzT0FXdndWcGZVU1JJRW04bzViYl9OT2lXMFhOUW1vQTAzTnVWMTRGVTFaQ3Ztc2o1bHhoa251aUc3RVZkOTlhd0NqYWd4SEhlVW1URWVTbG45UkRDOFg2SDhwZmVhU3hDcDZfcnVsVlA2ckxXdGNHQWpqT1VsSHFsWHRob2pRR0JwV29XUjB4cjRTMG5CTzVfWlZiUDdHS0w?oc=5",
-      "pub_date": 1798453249.0,
-      "article_url": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Bitmine Is Done Buying Ethereum. That's Why I'm Not Buying Bitmine.",
+      "headline": "Bitcoin to $190K, Ethereum to $8,200 and XRP to $15.61? Analyst Who Warned of Crash Maps Next Bull Run",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa3BDdWVQcGt0Wk03THRRbWNWWFhwV3kwaU9iNDVaOURqQS1oaDN4OGdPc1VyRGNSWXBLVmE1STBmZGhRcGxTQktBcVctdDhnNmwxX0lPZTN5V0hONnJ0TDMxaklnMXhXRjhJQVI3VjVsT28zQ05OS0xUUFlZOXI5Vms2WGoySXRnNjM0cnR4Vmw4WnBIUXdoNlhmWEdSellv?oc=5",
-      "pub_date": 1798291682.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitmine-done-buying-ethereum-thats-132802098.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/0f032a6e3a0e6efffa8c3face5c33dcc60f0adc72a799646a9fbe0be34aae275/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F3ffa5d0da19be421f562409d312b9413.jpg",
-      "description": "With its 5% target reached, the largest Ethereum treasury company has stopped adding to its position. So what's the case for buying Bitmine now?"
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY2UtOXVTV01HWjdaYjBreVdsWUp4blBfLUhVRWp4U1BDdzhDQ3hhTkRid0k4QVlkMURDUzVuQVRFZDc0SkN5aUpzOGZ5RldLak1Zd01pR0ZIWDNScXhHVHVmc2JpTGNJMkNwWWtDenFxa2xlU3Y3YTc0NDFiNWtNXzI2MWRxR2hLN0ZNcnlOdE1lWFNYallB?oc=5",
+      "pub_date": 1798552036.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-190k-ethereum-8-200-134716793.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/7a130f9171ead5ba6586fd3a0a87726be8549c4ab835c7ee9cc5e3c84fc98744/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fccn_928%2F114a30702d4a105f31bece8ebc773ddd",
+      "description": "Crypto analyst Ali Martinez has identified potential bull market targets of $190,000 for Bitcoin, $8,200 for Ethereum, and $15.61 for XRP. XRP would need to\u2026"
+    },
+    {
+      "headline": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVllXUTk0ZTJQajhHY19wSG5JT0piTWVhb0ptZy1XYjFXT0NVY2FqTE9tWFcyV2dLM19WdmRET1puQXA2UGVJVVV3MnFQNkxGVUZ0WTVSekljb3pKOWxHR3NYajVhWTZpY2dnUllPVmZRbE9zQUw5Mm1ZdWxzQ293LVdmcENuZXVReHFr?oc=5",
+      "pub_date": 1798562077.0,
+      "article_url": "https://finance.yahoo.com/news/bitmine-leans-buybacks-yield-ethereum-163437615.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/52ed222be8e7d840c0b91a6c01d99767a71bccaabb4f10eaeec4a682120eb0cc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdecrypt_157%2Fd02e29ccfa5cb5b78875eaaeaf83fb21.jpg",
+      "description": "Having hit its self-imposed 5% cap on Ethereum's supply, the Tom Lee-led treasury company ended a 76-week buying streak\u2014pivoting to share buybacks and staking yield."
+    },
+    {
+      "headline": "Bitcoin, Ethereum Hold Up, but XRP, Dogecoin Slide After Trump Strikes Cuba: Analyst Says BTC's Next Test at This Level Will Likely Be a 'Breakout'",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNdlpLR0tSTjg0R19fbEpqOGpPbVNXMW1fZ2U3aV9FMnIzUDBhbERpbGVpNjdpOHYwZl9wWXZwZnRYRnlZdU1wTkZzVmUzemhIbF93Z011TVN6a0hYMC1NcDIyMzRjRlpXY3d2dkJqMmt6dVh0S25nVFItbTVNcjdjVGQ2X2RzQmpPYmtubndCdFdFXzJPQWtaaktSdmlBd25udG02M1IxNVo1V3MwOXNmUzRSenJFQ1ozRUpDRTdoYzFGN1ZnR2Nhc3hHNmdTVDNiNUFyN2VLeHN0TXVSMFNRb1FSc3FrUXI3SEpzSDlFX042cTZVWVY0S0pqM2ZDVkMyUGtuRUZGRnJ5MEVObTRJRkRPWHhIdjluQTBnaWVlSHV2TlgwNGdZ?oc=5",
+      "pub_date": 1798511160.0,
+      "article_url": "https://www.tradingview.com/news/benzinga:637bac20e094b:0-bitcoin-ethereum-hold-up-but-xrp-dogecoin-slide-after-trump-strikes-cuba-analyst-says-btc-s-next-test-at-this-level-will-likely-be-a-breakout/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "Leading cryptocurrencies held firm on Monday despite market anxiety over U.S. strikes on Cuba.Crypto Market Remains SteadyBitcoin rose to $49,000 late evening, but failed to sustain the momentum. Meanwhile, Ethereum touched an intraday high of $1,579.39 later in the session, while both XRP and Doge\u2026"
+    },
+    {
+      "headline": "Ethereum to pause attester slashings from January 7 until post-quantum upgrade",
+      "source": "Yahoo Tech",
+      "source_url": "https://tech.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVEwcUIxaWhnY0NyZmlDdDFJZ1B2Y19HeGp3dFZjRklKNDJxc2owMUhkQnZueDgwSDlrakEyQkJob053cjkzRFVRY3BkX0JZM21pd2s5VlV0VHBkS2RIVDUtUTBuRmswREdqVlZ1Z3FUQlhiRng0TV9oSTA1d2xJYXBOMTFYWU42cVl2azJaZjh0aGgyOUlUdlgycms?oc=5",
+      "pub_date": 1798560429.0,
+      "article_url": "https://tech.yahoo.com/science/articles/ethereum-pause-attester-slashings-january-160709753.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/e7e5de35208666754ce2bc8b1958337b4e5d5a11eb466b50b6f3967f947914bc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcryptonews_us_711%2F0031719fff354e57bc7da1bd73b86acf.jpg_up.jpg",
+      "description": "Ethereum nodes will stop accepting attester slashings, the automatic penalty for validators that sign conflicting votes, from 06:27:35 UTC on Thursday, January 7, the Ethereum Foundation said on Tuesday.The Foundation\u2019s announcement on December 29 tells node and validator operators to update their consensus clients before that time, which is epoch ..."
+    },
+    {
+      "headline": "Current price of Ethereum for Dec. 29, 2026",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02bG00bEttdWcxZ2tPaTVmc1g5ZWw3Ymh2bGl0TktQSzBlTTlLeVRfdjFGQUI4UzhuTTFTN3lLaG5ZZ1FXVzF2cEVIWVlwLWp0QlhQaHMxT09oNDVNQUo4WnZpdXU3QXpr?oc=5",
+      "pub_date": 1798552800.0,
+      "article_url": "https://fortune.com/article/price-of-ethereum-12-29-2026/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-29.jpg?resize=1200,600",
+      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
     },
     {
       "headline": "Crypto Market Today, Dec. 28: Bitcoin and Ethereum Slide as U.S. Strikes on Cuba Heighten Geopolitical Tensions Further",
@@ -43,36 +73,6 @@
       "article_url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/crypto-market-today-dec-28-bitcoin-and-ethereum-slide-as-u-s-strikes-on-cuba-heighten-geopolitical-tensions-further/",
       "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F34c7783f356660b6ec1446fdd7533b8348f40fd3-7952x5304.jpg&w=1200&op=resize",
       "description": "Escalating geopolitical tensions and renewed U.S.-China trade uncertainty weighed on cryptocurrencies as investors retreated from riskier assets."
-    },
-    {
-      "headline": "Current price of Ethereum for December 28, 2026",
-      "source": "Fortune",
-      "source_url": "https://fortune.com",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVN2xiN3RJdzhrNVRvaW1xTVJoUXhhbDA5d0lVSy16WDE1WWJlam43dDBfYWVCNU9td2hNNzltZzNWMU53M1BmQmdXcS1EQlZDYUZsY3Fib1N6U2ZwekVUM21aSzl1Ty1L?oc=5",
-      "pub_date": 1798468293.0,
-      "article_url": "https://fortune.com/article/price-of-ethereum-12-28-2026/",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-28.jpg?resize=1200,600",
-      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
-    },
-    {
-      "headline": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple \u2013 BTC, ETH stall below $50,000 and $1,600 as XRP slips",
-      "source": "FXStreet",
-      "source_url": "https://www.fxstreet.com",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOc21ZZ0p2VDAzTGJTZEZ0dHg3ZmlCdlBKcDlhcHhFb0tla1FyN2wxaUxhcFNob0E0dk5oLUZQT2NfNFVWZjh3QjJNT0NkVkRZMUdBX05JcWFxd1RoU1VTbFoxUms0M2o0N3g3eG5FSEQ5aFZlM01hN05qYTJ1N2ZKaHc2bWpDclRfN0tFMDZQS1VkXzJEWC0wVkdsRkdiVmJlOEdtQkFuZjFmOFVtVGludDJFaU1iVjMyMno3Z0UtaUxZVGhIdFJ2R2c1dndPd3BERHdNekllSUxhd2hodmJSMC13UDB3WElwakNvWQ?oc=5",
-      "pub_date": 1798430056.0,
-      "article_url": "https://www.fxstreet.com/cryptocurrencies/news/top-3-price-prediction-bitcoin-ethereum-ripple-btc-eth-stall-below-50-000-and-1-600-as-xrp-slips-202612280354",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Bitcoin Made $482 on $10,000 in a Week. Ethereum Made Just $99",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZG8zMDA4c25rSjBvQTByQThpWnd1NmswS3d3eEdVZU1uYXNIaFFKczhlUzVWR2lKX0JIZ0ZjblhFVE9TYVozbTZkQ0xUcS0xVVJVSU1qSXhHb1VySFI1MDU4NFJaZ3pET0hIQkI5R1dZT0xhVXQ3bzZzWEg1UHZpLUloRXZJaEVIZ2hnZ2xJcXFPVWRqZlh4QUVtREhxa2o5SjduZlF6ckFpcTZCSVJhVnVOeFB6SkE?oc=5",
-      "pub_date": 1798383458.0,
-      "article_url": "https://www.tradingview.com/news/newsbtc:452a2adf8094b:0-bitcoin-made-482-on-10-000-in-a-week-ethereum-made-just-99/",
-      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "description": "Key takeawaysThe Ethereum price rose nearly 1% in the week to December 26. That gave someone who put $10,000 into ETH a gain of $99 before costs. The same money in bitcoin would have earned $482. Ether buyers ended the week ahead in dollars and 3.6% poorer in bitcoin terms.On Christmas Day, ether r\u2026"
     },
     {
       "headline": "An empty Ethereum wallet could still give an old app access to your next Dai deposit",
@@ -106,5 +106,5 @@
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-29T10:30:19.054331+00:00"
+  "fetched_at": "2026-12-29T18:15:51.136013+00:00"
 }

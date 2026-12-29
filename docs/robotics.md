@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-29T10:30:26.173561+00:00'
+updated: '2026-12-29T18:16:03.214558+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
 - social
-- videos
 - news
+- videos
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 29, 2026 10:30 UTC):** Top headline: "China Has Edge Over U.S. as It Races to Bring Robots to Battlefield" (WSJ).
+**Summary (as of Dec 29, 2026 18:15 UTC):** Top headline: "Israel Plans One Million Drones in Robotics Warfare Push" (Bloomberg.com).
 
-**Last Updated:** December 29, 2026 at 10:30 UTC  
+**Last Updated:** December 29, 2026 at 18:16 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -112,45 +112,45 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
+**[Israel Plans One Million Drones in Robotics Warfare Push](https://www.bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push)**
+
+Bloomberg.com • 6h ago
+
+---
+
+**[One million drones? The IDF may be thinking too small about robotic warfare - analysis](https://www.jpost.com/defense-and-tech/article-919697)**
+
+Israel’s ambitious new robotics plan is a significant step, but it may not go far enough. Just look at Ukraine
+
+The Jerusalem Post • 4h ago
+
+---
+
+**[IDF inaugurates its 4th branch, focused on robotics and AI, eyes autonomous combat units](https://www.timesofisrael.com/idf-inaugurates-its-4th-branch-focused-on-robotics-and-ai-eyes-autonomous-combat-units/)**
+
+The Times of Israel • 23h ago
+
+---
+
 **[China Has Edge Over U.S. as It Races to Bring Robots to Battlefield](https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb)**
 
 WSJ • 1d ago
 
 ---
 
-**[Forget humanoids for routine factory work, says Japanese robotics boss](https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1)**
+**[Nvidia’s biggest startup bets since 2023, from AI labs to robots](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/)**
 
-Financial Times • 2d ago
+Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.
 
----
-
-**[IDF inaugurates its 4th branch, focused on robotics and AI, eyes autonomous combat units](https://www.timesofisrael.com/idf-inaugurates-its-4th-branch-focused-on-robotics-and-ai-eyes-autonomous-combat-units/)**
-
-The Times of Israel • 15h ago
+TechCrunch • 2h ago
 
 ---
 
-**[IDF plans to deploy 10,000 ground robots and 1,000 autonomous naval vessels](https://www.calcalistech.com/ctechnews/article/hjjvjmlg7e)**
+**[South Korea’s humanoid robot safety guide lets factories drop fences](https://thenextweb.com/news/south-korea-humanoid-robot-safety-guide-no-fences)**
 
-A new robotics division will oversee an accelerated procurement drive designed to make autonomous systems an integral part of the military. The plan includes establishing a dedicated robotic unit within every IDF division and tripling the pace of technological development.
+The lives and safety of workers ‘must come first’, a labour ministry official says. The guide for humanoid robots is voluntary.
 
-CTech • 17h ago
-
----
-
-**[One million drones and 10,000 robots: Inside the IDF’s ambitious plan to move toward autonomous warfare](https://www.ynetnews.com/article/s1x4qmlz7e)**
-
-Military establishes its first new branch since 1999, aiming to acquire one million drones and 10,000 robots within two years; the initiative seeks to reduce battlefield costs, protect soldiers and address the risks of autonomous warfare
-
-Ynetnews • 17h ago
-
----
-
-**[Chinese robots challenge German mechanical engineering in Baden-Württemberg](https://www.lemonde.fr/en/economy/article/2026/12/29/in-baden-wurttemberg-chinese-robots-challenge-german-mechanical-engineering_6815107_19.html)**
-
-Bosch's former premises in Schwäbisch Gmünd are now home to Estun, a sign of a major shift. In 2026, for the first time, Germany is projected to import more industrial machinery from China than it exports.
-
-Le Monde.fr • 8h ago
+The Next Web • 22m ago
 
 ---
 
@@ -158,31 +158,31 @@ Le Monde.fr • 8h ago
 
 In 2027, VCs expect more robots to move into paying jobs and humanoid hype to cool. One investor predicts Waymo will go public while IPOs stay scarce.
 
-Business Insider • 30m ago
+Business Insider • 8h ago
 
 ---
 
-**[My eerie afternoon meeting China’s AI sex robots](https://www.afr.com/world/asia/my-eerie-afternoon-meeting-china-s-ai-sex-robots-20261228-p61eav)**
+**[Agility Robotics (AGLT) Just Fell Double Digits. Here’s What Happened](https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-just-fell-033732376.html)**
 
-For $6500, Chinese engineers can sell you a remarkably convincing approximation of a woman. The social consequences are rather less well understood.
+Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Investors Are Dumping Ahead of 2027. Agility Robotics declined by 11.2 percent on Monday to close at $15.86 apiece, as investors resorted to profit-taking after more than doubling its share price in just the past 18 trading days of the month. Since the start of […]
 
-AFR • 1d ago
-
----
-
-**[Aniai Raises $15M in Series A Round to Scale Robot Grills and Automation to U.S. Foodservice Kitchens in a Flat-top Footprint](https://www.prnewswire.com/news-releases/aniai-raises-15m-in-series-a-round-to-scale-robot-grills-and-automation-to-us-foodservice-kitchens-in-a-flat-top-footprint-302974906.html)**
-
-Foodservice robotics manufacturer enters mass production; stackable Alpha Grill brings automation to mid- and high-volume kitchens without a remodel. Aniai...
-
-PR Newswire • 19h ago
+Yahoo Finance • 14h ago
 
 ---
 
-**[I Touched the Future With Robotic Hands at the Humanoids Summit](https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/)**
+**[Chinese robots challenge German mechanical engineering in Baden-Württemberg](https://www.lemonde.fr/en/economy/article/2026/12/29/in-baden-wurttemberg-chinese-robots-challenge-german-mechanical-engineering_6815107_19.html)**
 
-I controlled robot hands while wearing haptic gloves and was left wondering how these technologies will affect the future of labor.
+Bosch's former premises in Schwäbisch Gmünd are now home to Estun, a sign of a major shift. In 2026, for the first time, Germany is projected to import more industrial machinery from China than it exports.
 
-CNET • 2d ago
+Le Monde.fr • 16h ago
+
+---
+
+**[Jamaican robotics team advances to world finals](http://jamaica-gleaner.com/article/news/20261229/jamaican-robotics-team-advances-world-finals)**
+
+A Jamaican robotics team from Halls of Learning, a STEM (science, technology, engineering and mathematics) education social enterprise in St Andrew, has qualified for its first world finals after winning one of three Championship Awards at the FIRST LEGO League (FLL) Massachusetts State Championship. The achievement marks a milestone for Halls of Learning, whose students have won numerous awards at the state championship since 2010 but had never advanced to the world finals.
+
+Jamaica Gleaner • 12h ago
 
 ---
 
@@ -196,35 +196,7 @@ This is the most advanced robot hand ever invented. It's the tendon-based NEO ha
 
 📺 Kallaway
 
-👁️ 831K • 👍 30K • 💬 1K • ⏱️ 1:25 • 6d ago
-
----
-
-**[These Chinese Robots Dance To BIGBANG Songs](https://www.youtube.com/watch?v=R1mGSOXkUNU)**
-
-Unitree's humanoid robots are performing K-pop dance now. Galaxy Corporation, G-Dragon's agency, plans a robot girl group for ...
-
-📺 The Manav Podcast
-
-👁️ 356 • 👍 17 • 💬 1 • ⏱️ 0:46 • 1h ago
-
----
-
-**[Remember These CES Robots? Here&#39;s What They Can Do Now](https://www.youtube.com/watch?v=GFcMqjlrjMA)**
-
-With CES approaching, get caught up on everything the robots we saw last year have been up to since. You can find the products ...
-
-📺 CNET
-
-👁️ 42K • 👍 529 • 💬 46 • ⏱️ 2:31 • 1d ago
-
----
-
-**[Robots are being taught to create copies of themselves—the future is here.](https://www.youtube.com/watch?v=8zNuqUmgH9M)**
-
-📺 Aaron Parnas
-
-👁️ 118K • 👍 8K • 💬 819 • ⏱️ 0:53 • 6d ago
+👁️ 841K • 👍 31K • 💬 1K • ⏱️ 1:25 • 6d ago
 
 ---
 
@@ -234,17 +206,17 @@ Put sticks on two motors, and you got a robot arm. Well, almost. Here are the ma
 
 📺 Quack Mechanics
 
-👁️ 277K • 👍 10K • 💬 92 • ⏱️ 0:57 • 5d ago
+👁️ 281K • 👍 10K • 💬 92 • ⏱️ 0:57 • 6d ago
 
 ---
 
-**[IF Your Robot Falls Down the Stairs, It&#39;s NOT Broken 🤖](https://www.youtube.com/watch?v=_uFinsTnVTA)**
+**[These Chinese Robots Dance To BIGBANG Songs](https://www.youtube.com/watch?v=R1mGSOXkUNU)**
 
-Your toothbrush is one tiny motor away from becoming a robot. But it won't know where it's going. Add a coin battery and a ...
+Unitree's humanoid robots are performing K-pop dance now. Galaxy Corporation, G-Dragon's agency, plans a robot girl group for ...
 
-📺 Until It Works
+📺 The Manav Podcast
 
-👁️ 42K • 👍 820 • 💬 13 • ⏱️ 2:17 • 4d ago
+👁️ 3K • 👍 120 • 💬 3 • ⏱️ 0:46 • 9h ago
 
 ---
 
@@ -254,7 +226,17 @@ Get a free 15-day trial of Odoo's all-in-one business solution and see how it ca
 
 📺 Linus Tech Tips
 
-👁️ 653K • 👍 11K • 💬 704 • ⏱️ 9:31 • 5d ago
+👁️ 660K • 👍 11K • 💬 705 • ⏱️ 9:31 • 6d ago
+
+---
+
+**[THIS ROBOT TRIED TO TAKE OUT THEIR WHOLE FAMILY!!](https://www.youtube.com/watch?v=0dC8rJkP_2g)**
+
+Watch this Christmas robot malfunction during a family holiday gathering. See the unexpected moment this toy stops working.
+
+📺 soseriuzradio
+
+👁️ 856K • 👍 5K • 💬 985 • ⏱️ 0:13 • 4d ago
 
 ---
 
@@ -264,25 +246,43 @@ A domestic robot's debut didn't go exactly as planned. During its first real-wor
 
 📺 Cultura Colectiva Plus
 
-👁️ 452K • 👍 1K • 💬 255 • ⏱️ 0:23 • 5d ago
+👁️ 457K • 👍 1K • 💬 256 • ⏱️ 0:23 • 6d ago
 
 ---
 
-**[🤖 Autonomous Cleaning Robots in Makkah](https://www.youtube.com/watch?v=tPZfX6TS5XI)**
+**[How robots evolved in 2026: From helping with household chores to their own Olympics](https://www.youtube.com/watch?v=pHTfpGNdTQ0)**
 
-Witness the intersection of modern technology and tradition at the Grand Mosque in Makkah. This serene footage captures ...
+Humanoid robots have made significant strides in 2026. From helping with household chores to sprinting 100 meters at their own ...
 
-📺 NOOR AI STORIES 
+📺 Associated Press
 
-👁️ 47K • 👍 2K • 💬 3 • ⏱️ 0:10 • 19h ago
+👁️ 17K • 👍 64 • 💬 14 • ⏱️ 1:34 • 4d ago
 
 ---
 
-**[A Robot Dinosaur Escapes the Box 🦖 #robot #robotics #dinosaur #dino #unboxing #ruko #shorts](https://www.youtube.com/watch?v=MxmDTO-aFWk)**
+**[The Green Robot Dinosaur Escaped Its Box 🦖 #robot #robotics #dinosaur #rc #ruko #unboxing #shorts](https://www.youtube.com/watch?v=EE-0FwNGzu4)**
 
-📺 Ruko Toy
+📺 Smarttoy Ruko
 
-👁️ 39K • 👍 261 • ⏱️ 0:29 • 20h ago
+👁️ 9K • 👍 92 • 💬 1 • ⏱️ 0:23 • 4h ago
+
+---
+
+**[How to Build a Self-Balancing Robot (Simplified) #shorts](https://www.youtube.com/watch?v=fqqhlDVheGo)**
+
+Take two wheels, add some motors and a battery, and congratulations… you've built a very expensive domino. But what if we ...
+
+📺 Interesting Science(IS)
+
+👁️ 24K • 👍 317 • 💬 6 • ⏱️ 0:57 • 4d ago
+
+---
+
+**[R1’s Robot Dinosaur Friend Steps In🦖 #robot #robotics #dinosaur #dino #toys #ruko #foryou](https://www.youtube.com/watch?v=Pc5Fp1l8hH0)**
+
+📺 Smarttoy Ruko
+
+👁️ 621K • 👍 3K • 💬 2 • ⏱️ 0:19 • 6d ago
 
 ---
 
