@@ -1,25 +1,6 @@
 {
   "papers": [
     {
-      "id": "2607.23687",
-      "title": "GNM Head: A Generative aNthropometric Model of the human head",
-      "authors": "Stylianos Ploumpis, Jan Bednarik, Gaspard Zoss et al. (29 authors)",
-      "organization_name": "google",
-      "organization_fullname": "Google",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/5dd96eb166059660ed1ee413/WtA3YYitedOr9n02eHfJe.png",
-      "summary": "Parametric models of the human head are essential tools traditionally used in computer vision and graphics for animation, rendering, and reconstruction. More recently, they serve as crucial conditioning signals within generative large vision models, allowing for tight spatial control of generated imagery. However, existing publicly available models are typically limited in anatomical scope, modeling only outer geometry while ignoring intra-oral and ocular structures, and frequently suffer from reduced geometric quality stemming from low-fidelity input datasets. In this report we introduce a new parametric model dubbed Generative aNthropometric Model (GNM), named as a homophone of the human genome. GNM encompasses the head, face, neck, eyeballs, teeth, and tongue, and it is built on an extensive database of high-resolution 3D scans combined with high-quality anatomy specific artist-made samples. This report details the data provenance, the model architecture including the specialized sub-models for the ocular and intra-oral structures, and shows its SotA performance on fitting target 3D face scans. To foster community innovation, the complete GNM framework is made publicly available.",
-      "ai_summary": "A new parametric human head model called GNM integrates high-resolution 3D scans with detailed ocular and intra-oral anatomy to improve geometric fidelity and generative conditioning.",
-      "hf_url": "https://huggingface.co/papers/2607.23687",
-      "arxiv_url": "https://arxiv.org/abs/2607.23687",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2607.23687.png",
-      "upvotes": 14,
-      "num_comments": 1,
-      "published_at": "2026-07-25T20:00:00.000Z",
-      "github_repo": "https://github.com/google/GNM",
-      "github_stars": 10982,
-      "project_page": null
-    },
-    {
       "id": "2509.22186",
       "title": "MinerU2.5: A Decoupled Vision-Language Model for Efficient\n  High-Resolution Document Parsing",
       "authors": "Junbo Niu, Zheng Liu, Zhuangcheng Gu et al. (61 authors)",
@@ -31,12 +12,31 @@
       "hf_url": "https://huggingface.co/papers/2509.22186",
       "arxiv_url": "https://arxiv.org/abs/2509.22186",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2509.22186.png",
-      "upvotes": 184,
+      "upvotes": 185,
       "num_comments": 3,
       "published_at": "2025-09-26T06:45:48.000Z",
       "github_repo": "https://github.com/opendatalab/MinerU",
-      "github_stars": 88198,
+      "github_stars": 88784,
       "project_page": "https://opendatalab.github.io/MinerU/"
+    },
+    {
+      "id": "2607.23687",
+      "title": "GNM Head: A Generative aNthropometric Model of the human head",
+      "authors": "Stylianos Ploumpis, Jan Bednarik, Gaspard Zoss et al. (29 authors)",
+      "organization_name": "google",
+      "organization_fullname": "Google",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/5dd96eb166059660ed1ee413/WtA3YYitedOr9n02eHfJe.png",
+      "summary": "Parametric models of the human head are essential tools traditionally used in computer vision and graphics for animation, rendering, and reconstruction. More recently, they serve as crucial conditioning signals within generative large vision models, allowing for tight spatial control of generated imagery. However, existing publicly available models are typically limited in anatomical scope, modeling only outer geometry while ignoring intra-oral and ocular structures, and frequently suffer from reduced geometric quality stemming from low-fidelity input datasets. In this report we introduce a new parametric model dubbed Generative aNthropometric Model (GNM), named as a homophone of the human genome. GNM encompasses the head, face, neck, eyeballs, teeth, and tongue, and it is built on an extensive database of high-resolution 3D scans combined with high-quality anatomy specific artist-made samples. This report details the data provenance, the model architecture including the specialized sub-models for the ocular and intra-oral structures, and shows its SotA performance on fitting target 3D face scans. To foster community innovation, the complete GNM framework is made publicly available.",
+      "ai_summary": "A new parametric human head model called GNM integrates high-resolution 3D scans with detailed ocular and intra-oral anatomy to improve geometric fidelity and generative conditioning.",
+      "hf_url": "https://huggingface.co/papers/2607.23687",
+      "arxiv_url": "https://arxiv.org/abs/2607.23687",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2607.23687.png",
+      "upvotes": 15,
+      "num_comments": 1,
+      "published_at": "2026-07-25T20:00:00.000Z",
+      "github_repo": "https://github.com/google/GNM",
+      "github_stars": 11204,
+      "project_page": null
     },
     {
       "id": "2612.10354",
@@ -50,11 +50,11 @@
       "hf_url": "https://huggingface.co/papers/2612.10354",
       "arxiv_url": "https://arxiv.org/abs/2612.10354",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10354.png",
-      "upvotes": 30,
+      "upvotes": 31,
       "num_comments": 3,
       "published_at": "2026-12-06T19:00:00.000Z",
       "github_repo": "https://github.com/NVlabs/nanolize",
-      "github_stars": 4297,
+      "github_stars": 4380,
       "project_page": "https://nvlabs.github.io/nanolize/"
     },
     {
@@ -69,7 +69,7 @@
       "hf_url": "https://huggingface.co/papers/2610.14224",
       "arxiv_url": "https://arxiv.org/abs/2610.14224",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2610.14224.png",
-      "upvotes": 83,
+      "upvotes": 84,
       "num_comments": 5,
       "published_at": "2026-10-08T20:00:00.000Z",
       "github_repo": "https://github.com/google-research/harness2",
@@ -88,11 +88,11 @@
       "hf_url": "https://huggingface.co/papers/2612.35593",
       "arxiv_url": "https://arxiv.org/abs/2612.35593",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.35593.png",
-      "upvotes": 92,
+      "upvotes": 93,
       "num_comments": 6,
       "published_at": "2026-12-20T19:00:00.000Z",
       "github_repo": "https://github.com/MiG-NJU/MiniSkydive",
-      "github_stars": 1607,
+      "github_stars": 1687,
       "project_page": "https://miniskydive.github.io/"
     },
     {
@@ -111,27 +111,8 @@
       "num_comments": 10,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/microsoft/FreeHand",
-      "github_stars": 14979,
+      "github_stars": 15022,
       "project_page": "https://microsoft.github.io/FreeHand/"
-    },
-    {
-      "id": "2612.41456",
-      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-      "authors": "Yiran Guan, Cheng Wang, Yuhan Liu et al. (8 authors)",
-      "organization_name": "H-EmbodVis",
-      "organization_fullname": "H-EmbodVis",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/67467b5979406f42a14517e9/XkebfHCVngT9o82kTAVAV.png",
-      "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive. Uspace thus requires no external geometry module, as the MLLM itself serves as the online 3D reconstructor. Since online geometry relies on correspondence across frames while standard ViTs process frames independently, we introduce StreamLink, which adds early temporal modeling to the vision encoder and links each frame to past frames before its tokens enter the LLM. We train Uspace on a mixture of geometric and spatial instruction data, and find that geometric supervision in turn improves spatial reasoning. Uspace-4B matches the streaming reconstruction model CUT3R in Co3Dv2 pose and surpasses it in KITTI video depth, while the same weights reach 74.2 on VSI-Bench, the best among the compared spatial MLLMs. It further attains an answer-timing accuracy of 96.1% on Stream3D-Bench and processes each streamed frame in about 33 ms on a single GPU. These results suggest that 3D reconstruction and spatial reasoning, long handled by separate models, can be served by one simple MLLM.",
-      "ai_summary": "Uspace is a native multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction by decoding per-frame depth and camera pose from hidden states while answering spatial questions and deciding when to respond, aided by a temporal vision encoder called StreamLink.",
-      "hf_url": "https://huggingface.co/papers/2612.41456",
-      "arxiv_url": "https://arxiv.org/abs/2612.41456",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41456.png",
-      "upvotes": 86,
-      "num_comments": 3,
-      "published_at": "2026-12-23T19:00:00.000Z",
-      "github_repo": "https://github.com/H-EmbodVis/Uspace",
-      "github_stars": 73,
-      "project_page": "https://h-embodvis.github.io/Uspace/"
     },
     {
       "id": "2412.20138",
@@ -149,8 +130,27 @@
       "num_comments": 6,
       "published_at": "2024-12-28T07:54:06.000Z",
       "github_repo": "https://github.com/tauricresearch/tradingagents",
-      "github_stars": 127661,
+      "github_stars": 127713,
       "project_page": null
+    },
+    {
+      "id": "2612.41456",
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "authors": "Yiran Guan, Cheng Wang, Yuhan Liu et al. (8 authors)",
+      "organization_name": "H-EmbodVis",
+      "organization_fullname": "H-EmbodVis",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/67467b5979406f42a14517e9/XkebfHCVngT9o82kTAVAV.png",
+      "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive. Uspace thus requires no external geometry module, as the MLLM itself serves as the online 3D reconstructor. Since online geometry relies on correspondence across frames while standard ViTs process frames independently, we introduce StreamLink, which adds early temporal modeling to the vision encoder and links each frame to past frames before its tokens enter the LLM. We train Uspace on a mixture of geometric and spatial instruction data, and find that geometric supervision in turn improves spatial reasoning. Uspace-4B matches the streaming reconstruction model CUT3R in Co3Dv2 pose and surpasses it in KITTI video depth, while the same weights reach 74.2 on VSI-Bench, the best among the compared spatial MLLMs. It further attains an answer-timing accuracy of 96.1% on Stream3D-Bench and processes each streamed frame in about 33 ms on a single GPU. These results suggest that 3D reconstruction and spatial reasoning, long handled by separate models, can be served by one simple MLLM.",
+      "ai_summary": "Uspace is a native multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction by decoding per-frame depth and camera pose from hidden states while answering spatial questions and deciding when to respond, aided by a temporal vision encoder called StreamLink.",
+      "hf_url": "https://huggingface.co/papers/2612.41456",
+      "arxiv_url": "https://arxiv.org/abs/2612.41456",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41456.png",
+      "upvotes": 92,
+      "num_comments": 3,
+      "published_at": "2026-12-23T19:00:00.000Z",
+      "github_repo": "https://github.com/H-EmbodVis/Uspace",
+      "github_stars": 93,
+      "project_page": "https://h-embodvis.github.io/Uspace/"
     },
     {
       "id": "2611.26603",
@@ -193,5 +193,5 @@
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-29T02:47:53.324617+00:00"
+  "fetched_at": "2026-12-29T10:30:08.845673+00:00"
 }

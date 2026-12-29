@@ -35,6 +35,16 @@
       "description": null
     },
     {
+      "headline": "IDF plans to deploy 10,000 ground robots and 1,000 autonomous naval vessels",
+      "source": "CTech",
+      "source_url": "https://www.calcalistech.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFUl9vTy1VaWJWOFRYZXJxUHBXYzV4azRaMVlyRVU4VTdjRDM1b1BhR05hcEMxYkhPMDF5VGJxcnAwN01fajNyQXdlX19LbjNwQThXTDM1WmZJYkFzdy1WczJHeGh4Z0w3?oc=5",
+      "pub_date": 1798478820.0,
+      "article_url": "https://www.calcalistech.com/ctechnews/article/hjjvjmlg7e",
+      "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/06/SJVWef7eQg/SJVWef7eQg_62_0_1517_854_0_large.jpg",
+      "description": "A new robotics division will oversee an accelerated procurement drive designed to make autonomous systems an integral part of the military. The plan includes establishing a dedicated robotic unit within every IDF division and tripling the pace of technological development."
+    },
+    {
       "headline": "One million drones and 10,000 robots: Inside the IDF\u2019s ambitious plan to move toward autonomous warfare",
       "source": "Ynetnews",
       "source_url": "https://www.ynetnews.com",
@@ -45,54 +55,24 @@
       "description": "Military establishes its first new branch since 1999, aiming to acquire one million drones and 10,000 robots within two years; the initiative seeks to reduce battlefield costs, protect soldiers and address the risks of autonomous warfare"
     },
     {
-      "headline": "IDF launches autonomous warfare directorate, eyes one million attack drones",
-      "source": "The Jerusalem Post",
-      "source_url": "https://www.jpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSd0J4T3lGS3pVQkFWcUdEeUFTNm1DVzNjalJ2X0MwRUc5MFNia1FFTDdfQmhKY0pHNHdUZjFpMFFhLWRxZVZFc0taOVNuOVRSOF9pX1N3ZnR6di1ZWGJZRXB0SQ?oc=5",
-      "pub_date": 1798475359.0,
-      "article_url": "https://www.jpost.com/defense-and-tech/article-919602",
-      "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752711",
-      "description": "The military plans to purchase a million drones, 10,000 autonomous ground units, and 1,000 naval drones by 2028."
+      "headline": "Chinese robots challenge German mechanical engineering in Baden-W\u00fcrttemberg",
+      "source": "Le Monde.fr",
+      "source_url": "https://www.lemonde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdm5Pd0xlZ2UyZ3YyS2VtdDdQQlJxUk5vNFpENlpYeHdkTjdSZ2pGeThLMGp1SnFBajZzRkoyRXhmN3ZQeUwyVWcxU293N3NMajVQekk2eDFCcVFNOEIwZU9veHZPdjVuYlVVZ1dfV01zYURSbmVMUGdrVzEwUmNYR01hdWFJZjAwaEFlLWl4Q0RuaExadGdQVFFDMnVJUl9keTVsNVJpT3FQdVpkekVBYy1TOGlpMkY0RzBtbldSQkhpbElIRzBZb1ZNeU9neEtUN2x6cjd6SExRUkF0?oc=5",
+      "pub_date": 1798509224.0,
+      "article_url": "https://www.lemonde.fr/en/economy/article/2026/12/29/in-baden-wurttemberg-chinese-robots-challenge-german-mechanical-engineering_6815107_19.html",
+      "image": "https://img.lemde.fr/2026/12/25/0/0/4000/2666/1440/960/60/0/ae914c7_upload-1-sjmlah8r4ct4-abaca-944243-002.jpg",
+      "description": "Bosch's former premises in Schw\u00e4bisch Gm\u00fcnd are now home to Estun, a sign of a major shift. In 2026, for the first time, Germany is projected to import more industrial machinery from China than it exports."
     },
     {
-      "headline": "Season's Greetings in Video Form From Your Robot Friends Around the Globe",
-      "source": "IEEE Spectrum",
-      "source_url": "https://spectrum.ieee.org",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JdkNyVGNDWVNNMVZOODZJTENlTER4WjNNWmMzRkczSDlDd2pkR1Eybk9PcnNGbTIxc3IzaWN2S1QxWVZvN3BQaS1DSC1jakl5UjZOS3g2MkduTUlQR2t0bnNXVmZ2U094bnNj?oc=5",
-      "pub_date": 1798218002.0,
-      "article_url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
-      "image": "https://spectrum.ieee.org/media-library/image.gif?id=68995996&width=1200&height=600&coordinates=0%2C177%2C0%2C177",
-      "description": "Your weekly selection of awesome robot holiday videos"
-    },
-    {
-      "headline": "In the humanoid robot arms race, China and the US hustle for a battlefield edge",
-      "source": "South China Morning Post",
-      "source_url": "https://www.scmp.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc3p0akZvNE5FOE1DQkZ5OGZZSGNKcF83aHVaMHZVTTVlVWc2SHZkR245Y2pBNnMzZEhvNHBzcTBJTzFsd2U4ck5OMWN3c0ZRejJHWVlJbjZxS1ZLSzFRMkM0N1NfUFFxOXU5cWhPUlhZUFhQZVRlNVdrTTRmM1FsYVl6MGdJU1UzdXVoYXhQMTBvQzNyWl9ZaVJtR3J4cEV0eDF1X3l6c0FkMTNyRlJKTGQ3bms2X0pqVGfSAboBQVVfeXFMUGJOUW9fcmhQd291TXNSdjd3QktlR1gwQ3k2bVNfZUMxV3RaVFgzT3QzdmFmQ0FEc2FhNTZ4eFRiaGJWY1pueVhnaHRkSkkzRDNEUGZEc0wyYVRYRnRvWVRQdV82MGNjWjFKQS1wOXpGbVVHUjdEWkFtSE1zaHc2ZXltWG1OUWJMTkFqR0o2RVM5U3d3OEwxUDhXNVB2MjRwZVM5ZWM5VnpJUFhiMWtTRllVZmVhM0pXd0ZR?oc=5",
-      "pub_date": 1798430407.0,
-      "article_url": "https://www.scmp.com/news/china/military/article/3379495/humanoid-robot-arms-race-china-and-us-hustle-battlefield-edge",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Your brain is itching to go full cyborg, and 'third thumb' proves it",
-      "source": "New Atlas",
-      "source_url": "https://newatlas.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbnUxSE9YQ3FuLS1lVDM5eGpCOXkxZHF4YnFPZFZLVFZhaF9hR0xKWHV0UXl3QTM0dTktWlBvWG9femhkcFFQU1FNU3drR1NfaVFhNzR1UFAwb3hhOTBRX1k0ZllMQ3RBWEhRdEFoZXhoelljcnRXeXV1UGk0NFgza1lkVQ?oc=5",
-      "pub_date": 1798431049.0,
-      "article_url": "https://newatlas.com/robotics/third-thumb-robotic-fmri-cambridge-prosthetics/",
-      "image": "https://assets.newatlas.com/dims4/default/12cd228/2147483647/strip/true/crop/9629x5055+0+677/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F61%2Ffa%2Fc2685d6a4ffea226dc225a65abae%2Fthird-thumb-2024-2.jpg&na.image_optimisation=0",
-      "description": "Robotic body parts usually need sensors, wires and, lately, chips in the brain to make their wearer feel anything. But it turns out our brains aren't very picky about what counts as part of the body. A new Cambridge study suggests people wearing a robotic extra thumb for the first time could\u2026"
-    },
-    {
-      "headline": "I Touched the Future With Robotic Hands at the Humanoids Summit",
-      "source": "CNET",
-      "source_url": "https://www.cnet.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaEZneEc5azdYMThXbXd0XzY2ZWk2S2RhSzFQYThNTVJWeGpUUGZWSmlfaHBiYWQwME92TkUycUkzZEN1M3pVT3c3ZHRCem12QjJlangyTGdXQTRzQjlsemNhWmpmZllDUk80Zkowb20wYXlWbXNqeTd5Z0YtUXRSRXFqbl83LXFJLW55b2FSUGV3a2JRNkZ3?oc=5",
-      "pub_date": 1798291927.0,
-      "article_url": "https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/hero_hondaRobotics_humanoids_summit.jpg",
-      "description": "I controlled robot hands while wearing haptic gloves and was left wondering how these technologies will affect the future of labor."
+      "headline": "Where the Robotics Boom Goes in 2027, According to 9 VCs",
+      "source": "Business Insider",
+      "source_url": "https://www.businessinsider.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSm16eE9ieE5ISV9PLXZXQjFxQ3hDaV8zWW5HYUFxcFIwV0VaeE9walh0Zm02QUxzTUVxcnplT0l1dlZOOGJhWnpJUFBSX29fREpKVzFuLUNPZ3JaLVQxSHFLSURsekZVaGJzbVQyN0V0SWk2M1dzWXhRQl9xU2dvMU1GWVNWcnRuUDZVOVNTUFlRNWRXMWlVakp1Zy1idVU?oc=5",
+      "pub_date": 1798538400.0,
+      "article_url": "https://www.businessinsider.com/7-robotics-and-physical-ai-trends-watch-2027-according-vcs-2026-12",
+      "image": "https://i.insider.com/6b25b13855deaf2aeb0a8ba1?width=1200&format=jpeg",
+      "description": "In 2027, VCs expect more robots to move into paying jobs and humanoid hype to cool. One investor predicts Waymo will go public while IPOs stay scarce."
     },
     {
       "headline": "My eerie afternoon meeting China\u2019s AI sex robots",
@@ -103,8 +83,28 @@
       "article_url": "https://www.afr.com/world/asia/my-eerie-afternoon-meeting-china-s-ai-sex-robots-20261228-p61eav",
       "image": "https://static.ffx.io/images/$zoom_2.5214%2C$multiply_1%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/c_scale%2Cw_800%2Cq_88%2Cf_jpg/t_afr_no_label_no_age_social_wm/fe1eda300053c2aec7dede7a2ee989bd728b5a965e5c0c429dec2b98687b1376",
       "description": "For $6500, Chinese engineers can sell you a remarkably convincing approximation of a woman. The social consequences are rather less well understood."
+    },
+    {
+      "headline": "Aniai Raises $15M in Series A Round to Scale Robot Grills and Automation to U.S. Foodservice Kitchens in a Flat-top Footprint",
+      "source": "PR Newswire",
+      "source_url": "https://www.prnewswire.com",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNOEhmeFFsREJCeUJEOVA3TFIyTTdxNWV3MFh1SzBYQmNIcUNFSVJESi1qV3RWbFlkd0tkd2hTbE5QSUdUblU1ZHVyemZtV3BEUDRWcG5ET3FOYnlIZkY2R3gwQmc4a1IzR3g4UTVWZVF2WVBJS3RtSUlrWTh4Ym92Q01kRVhQSjE0WUFOeHZlOU5GVGd6QjhYUUI1UVU4dkFNWlRqUzVLVHpDSktWdkEwZkp6b1dPTHhoT0ExbW5kMXRYZ2FuY3hDTXYzR0FfLVJKZy1MU3cyaW1sc0FuTW91X2Y4UXNnSDBaSnhZSTI2eVUybDBYb2J5c0FHcFBlQ2kzUVdFel9MeXNPQQ?oc=5",
+      "pub_date": 1798470300.0,
+      "article_url": "https://www.prnewswire.com/news-releases/aniai-raises-15m-in-series-a-round-to-scale-robot-grills-and-automation-to-us-foodservice-kitchens-in-a-flat-top-footprint-302974906.html",
+      "image": "https://i.ytimg.com/vi/zY6x6jCatmY/hqdefault.jpg",
+      "description": "Foodservice robotics manufacturer enters mass production; stackable Alpha Grill brings automation to mid- and high-volume kitchens without a remodel. Aniai..."
+    },
+    {
+      "headline": "I Touched the Future With Robotic Hands at the Humanoids Summit",
+      "source": "CNET",
+      "source_url": "https://www.cnet.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaEZneEc5azdYMThXbXd0XzY2ZWk2S2RhSzFQYThNTVJWeGpUUGZWSmlfaHBiYWQwME92TkUycUkzZEN1M3pVT3c3ZHRCem12QjJlangyTGdXQTRzQjlsemNhWmpmZllDUk80Zkowb20wYXlWbXNqeTd5Z0YtUXRSRXFqbl83LXFJLW55b2FSUGV3a2JRNkZ3?oc=5",
+      "pub_date": 1798291927.0,
+      "article_url": "https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/hero_hondaRobotics_humanoids_summit.jpg",
+      "description": "I controlled robot hands while wearing haptic gloves and was left wondering how these technologies will affect the future of labor."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-29T02:48:08.264645+00:00"
+  "fetched_at": "2026-12-29T10:30:24.095360+00:00"
 }

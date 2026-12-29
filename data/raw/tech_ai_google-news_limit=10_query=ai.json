@@ -5,96 +5,6 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "2026 was the year that AI changed security forever",
-      "source": "Ars Technica",
-      "source_url": "https://arstechnica.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLWZFUDgtRDk1clJyeElKdm93eUlSQWRtQ3FVNEZQcUtHbmJha0FqeTFTTUVwS2VnMWoxSW5lNnJtSWxWVTlRX192a0toLUVNV1pKNWNLeUtyOFJnUWlPOTMyWmZLSW0zcW5YTzlqd0pWWjhmYTNMWUVfYlM0WnJzNkZKX3BveXZoVXN6UWxXR3FqdW1GeHcw?oc=5",
-      "pub_date": 1798462838.0,
-      "article_url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
-      "description": "The good, the bad, and the hype of AI's role in today's security regimens."
-    },
-    {
-      "headline": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSUE1TEx0cWVTTE90MlFOdXdoTnVELUVCWXlrbXlUSUh3X1dHVk1WSWFqUEhIMWN4Zk4yenlyVThabEhlU2JjVFVwbmVjME40UDhhUGJ1cE5reGxiRGNSZE5aNGNMNi1fMS1pb0RvLXRtYXNnV3BxVkRfZHNIYXdHeUFfX1pTWFo4Tzg0WHA0aWhjNHk0eExYcnFfUmcwOFZvU0E?oc=5",
-      "pub_date": 1798497028.0,
-      "article_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "image": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801",
-      "description": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
-    },
-    {
-      "headline": "Banks\u2019 new No. 1 priority: Keeping hackers out, whatever it costs",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbzRBcXdKQUV5X0hOUG13dTlHVlhTQ0tob3ZUQWR5M0REazJTSU5WVnlRWURpZHJQaEItY3pvZEdSRlZkQmVoalZDM3VfOWo4eVZzQUJJQlMxQXhEelRNNk04eFFGNGNndFNsclBoaWpxUzRDODNxR1dXMU80Y1F3Q1F6eE9taWw5TncwUG5NRnZ0ZVVrTUV5WTdaay1JMWhkenR0cmc5QXBhVGNXbTlab0YwWTJQNkQ5Q2kyUDgtR3pHTktDTFhkQ0pQTHY?oc=5",
-      "pub_date": 1798477611.0,
-      "article_url": "https://www.reuters.com/legal/government/global-banks-focusing-tech-resources-on-cyber-defenses-ai-fuels-hacking-threats-2026-12-28/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "A.I. Images Have Destroyed the Social Institution of Photography",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2NneTZtUl9KR3UtUjZ5YW9RQjRVUGV3alFDTHI2RC00bVNvV25KV0JoaWgxbkNTWTJpUnVyYWxPZUtYZ2EzTzBMaGV5MzJzemNXc1BQX201enFaTnFGSmFtNDhSM1JObDN5alY3dXpudHpVdEJSaGZSWUJTdmFIUGowYWI5MjdW?oc=5",
-      "pub_date": 1798487898.0,
-      "article_url": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "AI Is So Good at Math That I Solved a Problem No One Could Crack for Decades",
-      "source": "WSJ",
-      "source_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSmJ4ME9hYVVENFcxdVBIQktkRi05WGt6Y1RiNU1vYkI1SFBFNVRsazU5VWc0VldoOVhwMGFzVVdvZUs2OThZWjRQemVmMUJDaU1SeDFDdWJSb3c3SUdZTWdmZy1sZ2o0U0ktUjU2OXg3a1M5dlU3MVdDeEV0RFRWSDBR?oc=5",
-      "pub_date": 1798509600.0,
-      "article_url": "https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Can a word-guessing game keep AI under control?",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUVFoQmlMS1BJRnZZeXZhdG9UQmYyc1BmdldyLVVsejFzYzhaNkJaRUM5Z2NwRnFqLU0xNDlicGQ0ZmhmUzliLUhpbHl1XzhrOHBzbldWX3VBUlNKYWFDa0JrUHhNQmc2dWZGNFl2MDBUSUdOZk9ZVThGelR4TnZWNmI5SjlObjA5UlZWUWxCa19PbFpRU0pIZHVUdjNtTV9rMHdOQWFsdVVNTmhhNjFmY0ptRm83bjFic2h2cnJPQkxtb2RONFE?oc=5",
-      "pub_date": 1798493220.0,
-      "article_url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
-      "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds."
-    },
-    {
-      "headline": "The AI race to where?",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmlyVDR2aG9UaFFsQUttcHNscy1fY3F5dHJJODRZUkY4UF8yVWp5VF9wZHdlWUJlWUtZajhoUkQ2NWZzRVZ0OUVBX1RvTTAwaEFTMk1GcXp2b1laemFlQ1VpTnY2ajEybjFEblV4Z0dYTGFOb1RQRTdrTlF5YnlRSER5RzFDT3Q1d1dXS2x5OUhZSVUxMzBXUQ?oc=5",
-      "pub_date": 1798459200.0,
-      "article_url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "description": "Winning at all costs has become an excuse for all sorts of irresponsible behavior, and it\u2019s not even clear what winning means."
-    },
-    {
-      "headline": "AI models boost early warning of grasshopper plagues",
-      "source": "Phys.org",
-      "source_url": "https://phys.org",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YS2FpanVkdGtEdXBMX3pLZ2tEU2ZsNlEzQzY5aHVIVXpiNmFkOFFmM3RraGg2a0ZCQTNNVjFwd09uMTNaZmVreW0tTENrWlk3NjB0ZnBNVlBsdU1PSG9NcHZJVGhObVNUUndyS0xOTk9oSkFjb05OQg?oc=5",
-      "pub_date": 1798510801.0,
-      "article_url": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Little known AI memory stock with Micron in its corner surges 17%",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVmFFNDhreHc3bVRKcjREZmhaX29GYUJzQlpFTlkzY3dMR283dDhMTTE5VlVVc1hsRk5pb0gxdnY2YXNoSVhjUVBrM19nQjBLRjZOLXp2cWI4N2d4YjhmYUpUWnhuUzNQTXo4c2NlT3J4TmxCY2xlM1RxdV93ZFYxc1dwV1lGZUgtcE9nSS02V0NYVkFybzNJ?oc=5",
-      "pub_date": 1798509780.0,
-      "article_url": "https://finance.yahoo.com/technology/ai/articles/little-known-ai-memory-stock-020300429.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/b138f768040399b2464eb9a60185832d6b545a1d9c4f07b8a45308b4d86cffc4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2Fff4d610bdc438904253217d5c421469a.jpg",
-      "description": "Netlist\u2019s $600 million licensing agreement with the memory chip giant is set to transform its earnings."
-    },
-    {
       "headline": "AI is making recruiters return to old talent-hunting ways",
       "source": "The Economist",
       "source_url": "https://www.economist.com",
@@ -103,8 +13,98 @@
       "article_url": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Bakers bemoan impossible cake designs inspired by AI",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQzM3TEFGRzcwdEM0QlBtWEctLTBUeDVPZm9MdjRaUVRaLU8yLWw5cDN0TVJPdHFOcnM5TkZKemdmWVk4ejdYb1AyYThKV3N6R2cwbG5CWmtpUG9udzFRQUN1cjBGWFdfYmFta3llM2RFRVJHNl9Hdi1Kd2FCSlI1dlI1Nnk0ZlRnTWRDYzZueG51TndJdl9oNS1MZk1mdw?oc=5",
+      "pub_date": 1798459200.0,
+      "article_url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
+      "image": "https://i.guim.co.uk/img/media/050c80c74225be2c858cb8714e4f708dfb605521/0_77_1080_864/master/1080.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f06cd6beaab62df6d8ec7bbb4a133de9",
+      "description": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients\u2019 expectations"
+    },
+    {
+      "headline": "Was 2026 the year we lost control of AI?",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYnF0YUFnaGN2VFNBeld4U3RqenhyejZjQ19PSUtJTWlNQXJZWUVTY1VFYUVfeWt6Y29Rd1dMMHVlclhLLTY3T2NLNXl3VFpldE9FakxURTh0RlJoUEdzNUMtakpHc3lwQWpRQ1ZYek1xZEpBWEdaaGEya0hjemdEaTIzT2g4UTQzN0ZsU3NxZ3V6bkJMYUJCanBhOA?oc=5",
+      "pub_date": 1798532880.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "European Stocks Close In on Record High as AI Sentiment Improves",
+      "source": "Bloomberg",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTRkaVZ6R1RYU2tQc0EwOEVkT2l0elE1dFpMU2lBUzF5WG9ySEtSRlNULUJPRk51bmtqTTF6dTNLRWl1UUVNTGxrSFhaQjc4cWgyWjV4U2ZHdUl4WEczUWlLUVRxQ1poa1VjRXMzNmdZSzZ2Y0hhbl9vcG9DYU9BY096Y1R3bVB5QnpaaWJtOFZiZzZDbzRKbm40c2dKV3J2UmxrM0pmWEtRTlNOWTNWbjFOalEzUQ?oc=5",
+      "pub_date": 1798533674.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-29/european-stocks-close-in-on-record-high-as-ai-sentiment-improves",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMnpCaFBObkxxTTVlQllLQ2JsclFOS0lWZlc4YUcwN1VlREVkWUNvb0pRNmlGc3d0TDViajJla1RwWE10NDhCYjZoRTk2bFlGZm5Ia1pTR2UyM2lvbl81VGw4MnhuUXdSNEgySURJWGE1YzR4TzA4ZTh6NEw2ME56S0pGeGMwbkNvRzgxZzBPbFoyR0lrRlE0b9IBngFBVV95cUxNSEd4ZkNZMnNTMGE5eFIxZDZkYnM2dnAtV1AxdnZHTnlaTXhGbS1SbTI0dmNnZkRQMXJUckdfVmFsOGQxbl8weDJmN3kxSk05YzloWjc5LTVWQjlfY3RPOXF5emE3WENob1ozUDgwVHJrcnBscVpGU1pmbG5BQkJrSEFqWVk1cmZXMHFRVVFFU2dLMks3b2NqNWc5VHd6UQ?oc=5",
+      "pub_date": 1798464390.0,
+      "article_url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/107173133-1672756548639-gettyimages-1245889002-AFP_336B2XQ.jpeg?v=1701362786&w=1920&h=1080",
+      "description": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026."
+    },
+    {
+      "headline": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQ2U2MXdjUzUzX25zTEZSWGJpU09ZRHM1dUwwOGJ2QTBpcXRFbWR3cENpTVhLenVzN25td3NFM0ozZWI5UFRxbmZJd0JxQlRWaWh5eDFmWWRnTHVpM1ZKelRkZHdERGN6czh2bFNHY0s0bVo2cGVWUkFiN1pDWWMzdzFJaHlHRUhxUXFLRTNQVnV4Ukw2dkVZY2NvamFLYUhPbjFyUGthdUFVT08tcWJQeXljVkNfU3l0Y0gtbC1ObU41ODVCTW4tZ2xQUV9pOU52WVFHYzhmODB2MERuM21wUElaaWNKY2ZOLVZFaDdyeG0?oc=5",
+      "pub_date": 1798536602.0,
+      "article_url": "https://www.fool.com/investing/2026/12/29/nvidia-s-moat-is-under-assault-but-no-matter-who-wins-ai-these-3-cash-cow-semiconductor-stocks-are-poised-to-benefit/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F2a6d1cab1ce003d5537854f068f56a5df19b286e-8416x5060.jpg&w=1200&op=resize",
+      "description": "These equipment stocks form an oligopoly and will benefit from whichever chipmaker wins the AI race."
+    },
+    {
+      "headline": "AI\u2019s Impact on Jobs Is Becoming Clearer",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaHB5eHJScjRfOHlXalNUcHRuenozZ2tKOWpCS0R2VEtldmxoQ1Fnd3VGUlBaVEc5UjN0UUFyamZBTU9kLVBGVnZYcGc1cW8xYnh1bU1ZNWo0cHpObG1fbmJtU2pUY0tpVWEyeHhUT3JNeU5WMjRQOXBoVU5FQkNMaQ?oc=5",
+      "pub_date": 1798484700.0,
+      "article_url": "https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwSGRiNXJfWmJvc1B5TU5tek9QRDJpaVRVVERJLXd1Q2NLZjlHMkNzRVRwQ0J0cnlnWTFtQjRZeHktM0xrSFpDRUZSeGdpNTNCeXdrUUgxak51WmdkS2FvODV2czIwUlFzX0MyUDlic0J6UDhm?oc=5",
+      "pub_date": 1798524001.0,
+      "article_url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556472-1795185975533-gettyimages-2305472104-US_STOCKS.jpeg?v=1795185995&w=1920&h=1080",
+      "description": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026."
+    },
+    {
+      "headline": "A.I. Images Have Destroyed the Social Institution of Photography",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2NneTZtUl9KR3UtUjZ5YW9RQjRVUGV3alFDTHI2RC00bVNvV25KV0JoaWgxbkNTWTJpUnVyYWxPZUtYZ2EzTzBMaGV5MzJzemNXc1BQX201enFaTnFGSmFtNDhSM1JObDN5alY3dXpudHpVdEJSaGZSWUJTdmFIUGowYWI5MjdW?oc=5",
+      "pub_date": 1798452152.0,
+      "article_url": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "AI looked for Planet Nine: Here\u2019s what it found : Short Wave",
+      "source": "NPR",
+      "source_url": "https://www.npr.org",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbUx6MDY1ZUFkZ3R2WWRldTljS0NaRWtDdFVaYlpQN2F5b2JrSGQxVEtsd2FiR0tpNUptUzZ3Ui05VndDLWs2ajZuVTMtMmlGM3E1dmdFSU93XzJBcnVGc2JHUFNBZW5ENFBNbEEyZGlzU29ueTlsckd5aGJfQU9GZXhJN2pFLWpR?oc=5",
+      "pub_date": 1798531200.0,
+      "article_url": "https://www.npr.org/2026/12/29/nx-s1-6088101/space-science-ai-planet-solar-system",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5774x3248+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb7%2F27%2F08cd8b404bbdbf38bf848bf6d30e%2F82c2c599-aeec-4848-9e8a-afa806e8d73d.jpg",
+      "description": "We bring you two new findings all the way from space. One includes space particles traveling through you RIGHT. NOW. And how they might be able to help scientists measure soil moisture on Earth. Also: the quest for the hypothetical ninth planet in our solar system. How scientists are using AI to search for it, and what else they\u2019re finding along the way.\u00a0If you liked this episode, check out why scientists are stoked about mysterious black hole stars.\u00a0Interested in more space science? Email us your question at shortwave@npr.org.Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show\u2019s perks include sponsor-free listening. Learn more at plus.npr.org."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-29T02:48:11.564578+00:00"
+  "fetched_at": "2026-12-29T10:30:21.033068+00:00"
 }
