@@ -5,6 +5,16 @@
   "search_query": "robotics",
   "articles": [
     {
+      "headline": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOFhqOGxCRDRfT05HU2d3UWczY1pGM1NuM1pObGhzeEpNNkViUGJKNnFrYnZQTzFHd0JKa29WUVRTTHhVd2tacWphZ1B3dnVIV0FsX3AwSlhMREhreG8tWjVROURDdUFtY29lUDVpQklPUlhkWVpsemN2TGxHZUthQnJsUmR3YkVodGE1Y0hPLXJtWTl4d2hxMUVTT0tGc1VXXzBpWUZiZGEyVXlW?oc=5",
+      "pub_date": 1798575300.0,
+      "article_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
+      "description": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company\u2019s humanoid robotics business to generate more profit than its automotive business within three to four years."
+    },
+    {
       "headline": "Israel Plans One Million Drones in Robotics Warfare Push",
       "source": "Bloomberg.com",
       "source_url": "https://www.bloomberg.com",
@@ -19,7 +29,7 @@
       "source": "The Jerusalem Post",
       "source_url": "https://www.jpost.com",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZaWJ6RW1uMWNPcks5WFRqZl96ZThhTjg4RlUtWk03R1hWRjF6eGU4R0o4N241WFBWSDQ5Ykx4ajRsVXp5QVhUU0YzZWJDMVBEQmxRbUIxSkplMFFpbS1HSTRCMA?oc=5",
-      "pub_date": 1798552894.0,
+      "pub_date": 1798569494.0,
       "article_url": "https://www.jpost.com/defense-and-tech/article-919697",
       "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/734621",
       "description": "Israel\u2019s ambitious new robotics plan is a significant step, but it may not go far enough. Just look at Ukraine"
@@ -45,34 +55,14 @@
       "description": null
     },
     {
-      "headline": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRkF0ME5YVzJ5Q3o1d0x5TE83aFZsZEZ6Q1FIcERDdW1wU05XbzVyUVVDUUF0ZnFHeTBISkJvRjZLM3lkVi1OTVpBNm9XQV9TaEg0TnY3bUtZYXRjbEJFM25WbThWM2VmLUpJTUU1TzhlUHlaemJVZkt1eG5GT05RdEU4czFSRktLYzRvWnRGZnExRXBr?oc=5",
-      "pub_date": 1798560300.0,
-      "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024",
-      "description": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
-    },
-    {
-      "headline": "South Korea\u2019s humanoid robot safety guide lets factories drop fences",
-      "source": "The Next Web",
-      "source_url": "https://thenextweb.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQai1sX3UtUElWMEVWZ0t2WTRCSlA3XzRVc0VqbDZiZzlLQkpsLXVLOW1Bbl94UGJfc1dvSXBnV0lxb0NHLWlqWGl1OHhQWFN2NVdCYUpPZjU4RUhwbHBhR29ELTBDbF9aeHVDZFhKcjdJclhoY0JoejQ0WnZ0eDJubjZPQQ?oc=5",
-      "pub_date": 1798566825.0,
-      "article_url": "https://thenextweb.com/news/south-korea-humanoid-robot-safety-guide-no-fences",
-      "image": "https://media.thenextweb.com/2026/10/humanoid-robot-packing-box-formic-factory-cell.jpg",
-      "description": "The lives and safety of workers \u2018must come first\u2019, a labour ministry official says. The guide for humanoid robots is voluntary."
-    },
-    {
-      "headline": "Where the Robotics Boom Goes in 2027, According to 9 VCs",
+      "headline": "1X says it's shipping robots to friends and family, and remote operators won't control them",
       "source": "Business Insider",
       "source_url": "https://www.businessinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSm16eE9ieE5ISV9PLXZXQjFxQ3hDaV8zWW5HYUFxcFIwV0VaeE9walh0Zm02QUxzTUVxcnplT0l1dlZOOGJhWnpJUFBSX29fREpKVzFuLUNPZ3JaLVQxSHFLSURsekZVaGJzbVQyN0V0SWk2M1dzWXhRQl9xU2dvMU1GWVNWcnRuUDZVOVNTUFlRNWRXMWlVakp1Zy1idVU?oc=5",
-      "pub_date": 1798538400.0,
-      "article_url": "https://www.businessinsider.com/7-robotics-and-physical-ai-trends-watch-2027-according-vcs-2026-12",
-      "image": "https://i.insider.com/6b25b13855deaf2aeb0a8ba1?width=1200&format=jpeg",
-      "description": "In 2027, VCs expect more robots to move into paying jobs and humanoid hype to cool. One investor predicts Waymo will go public while IPOs stay scarce."
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMEtVNUhZZEs2dHV3VlBmVFFhTDgwT2tEVk40bkRXRXk1ZmkyaWlBTldBdkwzLXk5MXprdmVsSGM5T0IzQzZJVnJaeHU1bnVKQjBnN2FGbDBhSzVkUldJWUh0bWhOcm1LY0kybGhsWWNXRjQtaGVNdzE1eC0wQi1XeF8zMTdlSkxKUDNBUW0xVUdTNjNON0MzOHBlS1M3anRKajZnMDNVVS1PNW8?oc=5",
+      "pub_date": 1798585680.0,
+      "article_url": "https://www.businessinsider.com/1x-shipping-household-neo-robot-to-friends-and-family-teleoperation-2026-12",
+      "image": "https://i.insider.com/6b342cb10d57e526fdfcf684?width=1200&format=jpeg",
+      "description": "The robotics startup says it has begun sending deliveries of its Neo robot, and ditched its plan to have human operators remotely control them."
     },
     {
       "headline": "Agility Robotics (AGLT) Just Fell Double Digits. Here\u2019s What Happened",
@@ -85,26 +75,36 @@
       "description": "Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Investors Are Dumping Ahead of 2027. Agility Robotics declined by 11.2 percent on Monday to close at $15.86 apiece, as investors resorted to profit-taking after more than doubling its share price in just the past 18 trading days of the month. Since the start of [\u2026]"
     },
     {
-      "headline": "Chinese robots challenge German mechanical engineering in Baden-W\u00fcrttemberg",
-      "source": "Le Monde.fr",
-      "source_url": "https://www.lemonde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdm5Pd0xlZ2UyZ3YyS2VtdDdQQlJxUk5vNFpENlpYeHdkTjdSZ2pGeThLMGp1SnFBajZzRkoyRXhmN3ZQeUwyVWcxU293N3NMajVQekk2eDFCcVFNOEIwZU9veHZPdjVuYlVVZ1dfV01zYURSbmVMUGdrVzEwUmNYR01hdWFJZjAwaEFlLWl4Q0RuaExadGdQVFFDMnVJUl9keTVsNVJpT3FQdVpkekVBYy1TOGlpMkY0RzBtbldSQkhpbElIRzBZb1ZNeU9neEtUN2x6cjd6SExRUkF0?oc=5",
-      "pub_date": 1798509224.0,
-      "article_url": "https://www.lemonde.fr/en/economy/article/2026/12/29/in-baden-wurttemberg-chinese-robots-challenge-german-mechanical-engineering_6815107_19.html",
-      "image": "https://img.lemde.fr/2026/12/25/0/0/4000/2666/1440/960/60/0/ae914c7_upload-1-sjmlah8r4ct4-abaca-944243-002.jpg",
-      "description": "Bosch's former premises in Schw\u00e4bisch Gm\u00fcnd are now home to Estun, a sign of a major shift. In 2026, for the first time, Germany is projected to import more industrial machinery from China than it exports."
+      "headline": "Legged humanoid robots must sit or lie down when stopped, new safety guide says",
+      "source": "The Korea Times",
+      "source_url": "https://www.koreatimes.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSlJnYVJ6Wl9wQm5ra3k1bXZBeDQ5OFh3UDVOdlZzZ0RETHVHa0cwbHVwV1VMQ0gzM0RlbUdZZUo0S0FUVHVxZ0VZNVpFTTR2SVFXYjdtNG9vQzA3dWNsbVVUMzlmZW1DeUZCSDRIUmdaY2FsVzJRU0twR25ZWkppZjByMTFpckJzdDJ4STc0M1U3ZF9lTl9yN0k2aXRpMktSelN4b0NqRkEzWjdkZFpjRDdxZ21Vc28td3B3VTZtakdCMzJ4RDFlMWRXQkJnZmVC0gHWAUFVX3lxTFBSekd0bW83b1hwWW1RV2p4bzhQazhsdWFaR1RFc0F6RDBfb29rX3NvQU9PeV9vc0VyS3I4R05TaXdIN1pMVXNBOWZnd2VEdmFib3k5X1VjRlladU5jejlWSld2MWw4eFQxLTFQU1lUR0FJNEw3OEFPU1pybDljSjhDQVp5ZDlfdzllVlZ0UXVtdkJhbzNFYmdCYTlIalZ6dXdlWWtsZ3NlM3J5dmNncEVPSWF2cFJ1Tnc4Qk4xNG5paF8wUVJRMWtTelB0V01uMFMxNERyVlE?oc=5",
+      "pub_date": 1798526883.0,
+      "article_url": "https://www.koreatimes.co.kr/southkorea/society/20261229/legged-humanoid-robots-must-sit-or-lie-down-when-stopped-new-safety-guide-says",
+      "image": "https://newsimg.koreatimes.co.kr/2026/12/29/6bab8a6e-0bae-49b5-a7c7-5d6cb741a1e3.jpg",
+      "description": "Korea issued a workplace safety guide for humanoid robots Tuesday, telling manufacturers to build machines that can avoid colliding with people and..."
     },
     {
-      "headline": "Jamaican robotics team advances to world finals",
-      "source": "Jamaica Gleaner",
-      "source_url": "http://jamaica-gleaner.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYjFSQVR2MFNkcTFYQ3VzLUN0WTZzTm5fY2xrOVlvZ0YySFJQSFpKVTJFVVFMRWd5TXQ1WE5SN0Rsb3l3bW9zSXctVTlTVDB5SkJhSGNpNUpwMV9uVG95WDZmZmdONzcwMmVBQXhiU0hjM0tOWmVHQVRhVl9MQ1VjMXY0UERYTkozM0hiZWZ1Z2hrSVRqR2M2Tg?oc=5",
-      "pub_date": 1798524632.0,
-      "article_url": "http://jamaica-gleaner.com/article/news/20261229/jamaican-robotics-team-advances-world-finals",
-      "image": "http://jamaica-gleaner.com/sites/default/files/styles/1_1_large/public/media/article_images/2026/12/29/3549684/8570691.jpg?h=b6cb5838&itok=eSDCPN8A",
-      "description": "A Jamaican robotics team from Halls of Learning, a STEM (science, technology, engineering and mathematics) education social enterprise in St Andrew, has qualified for its first world finals after winning one of three Championship Awards at the FIRST LEGO League (FLL) Massachusetts State Championship. The achievement marks a milestone for Halls of Learning, whose students have won numerous awards at the state championship since 2010 but had never advanced to the world finals."
+      "headline": "Robots can now pinpoint their location without GPS \u2013 just by looking around",
+      "source": "New Atlas",
+      "source_url": "https://newatlas.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92aDVXUXo5X1FNcGkyWHNZU25qWmpBUmpuajhaR1hNUlBTQXlQRWRPVW9IUWlmX2JMZU1nbnl1VlJrTi1MVXg2V2V2NTJWcVB2enBxaU5wNVFOUVp5YTRZZ1NLVmI5cGRZN1BtSkx5NVA1LWhJbmVTeE11TV9SZw?oc=5",
+      "pub_date": 1798517596.0,
+      "article_url": "https://newatlas.com/robotics/meridian-gps-free-navigation-system-robots/",
+      "image": "https://assets.newatlas.com/dims4/default/3562c0c/2147483647/strip/true/crop/3000x1575+0+213/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F56%2F30%2F349df9ca418ea57fb887abeb69f8%2Fmit-meridian-01-press.jpg&na.image_optimisation=0",
+      "description": "If dropped in the middle of an unfamiliar town with nothing but an aerial map, many people could figure out where they were within a few minutes. Scientists have now given robots this ability."
+    },
+    {
+      "headline": "Humanoid robots: Are machines ready to work alongside us?",
+      "source": "DW.com",
+      "source_url": "https://www.dw.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GSVRxbEplclRMdFJyb1RudkRPNi13Wm1hc083ZXhvYzZVMlA0SVVHUy1QNzl5djBKaDJhWTJjc1VFM1pmbUFock8zd1BPRzE4cUFndncxM2tBYmVEaHQzS0I5b25CbDBWSTZ1adIBbEFVX3lxTE1NMDgwTjNoTjNzVlhka0lLaEtDckJ6MTNvMlc5ekNzNzJ6aTVFOE5oT0xyaEVYRDlzZ1ZNYkJqRE1ZQkhzNEZrTS04eGk2LXNETVlWMEhFOElqTldGQnhXcVotUUZiWHNSRFlCYw?oc=5",
+      "pub_date": 1798531207.0,
+      "article_url": "https://www.dw.com/en/humanoid-robots-future-work/a-80288161",
+      "image": "https://static.dw.com/image/80307721_6.jpg",
+      "description": "From classrooms in Kenya to robotics labs in Ethiopia, humanoid robots are gaining ground in Africa. But as the technology advances, will Africa simply import these intelligent machines or develop and control its own?"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-29T18:15:55.689352+00:00"
+  "fetched_at": "2026-12-29T23:52:32.742323+00:00"
 }
