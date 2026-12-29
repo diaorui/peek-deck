@@ -3,24 +3,24 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-28T19:49:24.285023+00:00'
+updated: '2026-12-29T02:48:13.439350+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
 - social
-- cryptocurrency
 - news
 - videos
+- cryptocurrency
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Dec 28, 2026 19:49 UTC):** Ethereum price is $1,548.90. Price change: -2.7% (24h), +0.0% (7d), -6.6% (30d), -42.4% (90d), -47.4% (1y). Market cap is $189.17B (rank #2). All-time high is $4,946.05 (-68.7% from current price). Top headline: "Current price of Ethereum for December 28, 2026" (Fortune).
+**Summary (as of Dec 29, 2026 02:48 UTC):** Ethereum price is $1,584.52. Price change: +0.5% (24h), +3.1% (7d), -5.5% (30d), -41.9% (90d), -47.1% (1y). Market cap is $192.53B (rank #2). All-time high is $4,946.05 (-68.2% from current price). Top headline: "If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth?" (24/7 Wall St.).
 
-**Last Updated:** December 28, 2026 at 19:49 UTC  
+**Last Updated:** December 29, 2026 at 02:48 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -38,33 +38,33 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Price
 
-### $1,548.90
+### $1,584.52
 
 ---
 
 ## Ethereum Chart
 
-**24h:** -2.7%  
-**7d:** +0.0%  
-**30d:** -6.6%  
-**90d:** -42.4%  
-**1y:** -47.4%  
+**24h:** +0.5%  
+**7d:** +3.1%  
+**30d:** -5.5%  
+**90d:** -41.9%  
+**1y:** -47.1%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $189.17B
+**Market Cap:** $192.53B
 Rank #2
 
-**Circulating Supply:** 122,343,908 ETH
+**Circulating Supply:** 122,346,832 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--68.7%
+-68.2%
 
 **All-Time Low:** $0.43
-+357002.8%
++363344.9%
 
 ---
 
@@ -154,31 +154,17 @@ Why Ethereum should become post-quantum and post-AI in 2027, and what that means
 
 ## Google News: "ethereum"
 
-**[Current price of Ethereum for December 28, 2026](https://fortune.com/article/price-of-ethereum-12-28-2026/)**
+**[If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth?](https://247wallst.com/investing/cryptocurrency/2026/12/28/if-the-crypto-market-doubles-in-value-what-could-xrp-bitcoin-and-ethereum-be-worth/)**
 
-Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
+A doubled crypto market could lift Bitcoin near $110,000 or push XRP past $2, depending on dominance. Here's what each coin could be worth.
 
-Fortune • 7h ago
-
----
-
-**[Bitcoin, Ethereum, XRP, Dogecoin Inch Down as ‘Extreme Fear’ Lingers: Top Analyst Foresees Prolonged BTC](https://www.benzinga.com/crypto/cryptocurrency/26/12/64443194/bitcoin-ethereum-xrp-dogecoin-crypto-market-14)**
-
-Benzinga • 17h ago
-
----
-
-**[Trading expert predicts Bitcoin, Ethereum, XRP prices for 2027](https://finbold.com/trading-expert-predicts-bitcoin-ethereum-xrp-prices-for-2027/)**
-
-Bitcoin (BTC), Ethereum (ETH) and XRP could spend the opening months of 2027 consolidating before entering another bull market.
-
-Finbold • 7h ago
+24/7 Wall St. • 5h ago
 
 ---
 
 **[ETH news: Lido pulls $400 million in ether (ETH) from Launchnodes after security scare](https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns)**
 
-CoinDesk • 9h ago
+CoinDesk • 16h ago
 
 ---
 
@@ -190,11 +176,25 @@ Yahoo Finance • 2d ago
 
 ---
 
-**[TRON Is Up in 2026 While Ethereum Is Down 47%. What Has Helped TRON Avoid Ethereum's Steep 2026 Decline?](https://247wallst.com/investing/cryptocurrency/2026/12/28/tron-is-up-in-2026-while-ethereum-is-down-47-what-has-helped-tron-avoid-ethereums-steep-2026-decline/)**
+**[Crypto Market Today, Dec. 28: Bitcoin and Ethereum Slide as U.S. Strikes on Cuba Heighten Geopolitical Tensions Further](https://www.fool.com/coverage/stock-market-today/2026/12/28/crypto-market-today-dec-28-bitcoin-and-ethereum-slide-as-u-s-strikes-on-cuba-heighten-geopolitical-tensions-further/)**
 
-Compare TRON and Ethereum's calendar-year returns, stablecoin economics, supply and potential drivers of their divergence.
+Escalating geopolitical tensions and renewed U.S.-China trade uncertainty weighed on cryptocurrencies as investors retreated from riskier assets.
 
-24/7 Wall St. • 51m ago
+The Motley Fool • 4h ago
+
+---
+
+**[Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH stall below $50,000 and $1,600 as XRP slips](https://www.fxstreet.com/cryptocurrencies/news/top-3-price-prediction-bitcoin-ethereum-ripple-btc-eth-stall-below-50-000-and-1-600-as-xrp-slips-202612280354)**
+
+FXStreet • 22h ago
+
+---
+
+**[Current price of Ethereum for December 28, 2026](https://fortune.com/article/price-of-ethereum-12-28-2026/)**
+
+Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
+
+Fortune • 12h ago
 
 ---
 
@@ -214,6 +214,14 @@ TradingView • 1d ago
 
 ---
 
+**[An empty Ethereum wallet could still give an old app access to your next Dai deposit](https://cryptoslate.com/an-empty-ethereum-wallet-could-still-give-an-old-app-access-to-your-next-dai-deposit/)**
+
+Ethereum’s proposed key change could preserve an app’s Dai allowance. The contract checks spending permission separately from the wallet balance.
+
+CryptoSlate • 11h ago
+
+---
+
 **[Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown](https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874)**
 
 Grayscale's Zcash fund saw $20.5 million in inflows during the holiday-shortened trading week, topping the modest net inflows for both bitcoin and ether ETFs.
@@ -222,45 +230,17 @@ The Block • 1d ago
 
 ---
 
-**[An empty Ethereum wallet could still give an old app access to your next Dai deposit](https://cryptoslate.com/an-empty-ethereum-wallet-could-still-give-an-old-app-access-to-your-next-dai-deposit/)**
-
-Ethereum’s proposed key change could preserve an app’s Dai allowance. The contract checks spending permission separately from the wallet balance.
-
-CryptoSlate • 4h ago
-
----
-
 ---
 
 ## YouTube Videos: "ethereum"
 
-**[Ethereum Crashed 50%. I Still Can&#39;t Break This Strategy.](https://www.youtube.com/watch?v=ybVxPVJVpdA)**
+**[Michael Saylor: &quot;A TSUNAMI Is Coming For Bitcoin &amp; Ethereum” 2027 Crypto Prediction](https://www.youtube.com/watch?v=Q3TxpcVGlyA)**
 
-The code and every strategy I keep checking live are in my community: https://lab.wisequant.app (All code / infra and 50+ hours of ...
+My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
 
-📺 Algovibes
+📺 Crypto Nutshell
 
-👁️ 6K • 👍 269 • 💬 121 • ⏱️ 8:05 • 7h ago
-
----
-
-**[Ethereum&#39;s Biggest Buyer Just Quit. Who&#39;s Left to Buy?](https://www.youtube.com/watch?v=MyykluOK_wk)**
-
-BitMine bought Ethereum for 76 weeks in a row, and now it has stopped. Here is who wants to get out, who is still buying, and ...
-
-📺 More Crypto Online
-
-👁️ 6K • 👍 151 • 💬 10 • ⏱️ 13:57 • 12h ago
-
----
-
-**[BITCOIN WARNING: LIQUIDATION RISK CONFIRMED (New Target)!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=YvIjsv6DFKI)**
-
-BITCOIN WARNING: LIQUIDATION RISK CONFIRMED (New Target)!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
-
-📺 Crypto World
-
-👁️ 550 • 👍 56 • 💬 6 • ⏱️ 15:49 • 47m ago
+👁️ 4K • 👍 69 • 💬 5 • ⏱️ 21:50 • 9h ago
 
 ---
 
@@ -270,7 +250,7 @@ Coin Bureau Telegram https://t.me/+oDVuC3lXllwwMzBh Get The Hottest Crypto Deals
 
 📺 Coin Bureau
 
-👁️ 81K • 👍 1K • 💬 108 • ⏱️ 17:22 • 1d ago
+👁️ 89K • 👍 1K • 💬 117 • ⏱️ 17:22 • 1d ago
 
 ---
 
@@ -280,7 +260,17 @@ SPOTIFY PREMIUM RSS FEED | USE CODE: SPOTIFY24 https://bankless.cc/spotify-premi
 
 📺 Bankless
 
-👁️ 4K • 👍 80 • 💬 2 • ⏱️ 1:24:04 • 8h ago
+👁️ 5K • 👍 100 • 💬 3 • ⏱️ 1:24:04 • 15h ago
+
+---
+
+**[Ethereum&#39;s Biggest Buyer Just Quit. Who&#39;s Left to Buy?](https://www.youtube.com/watch?v=MyykluOK_wk)**
+
+BitMine bought Ethereum for 76 weeks in a row, and now it has stopped. Here is who wants to get out, who is still buying, and ...
+
+📺 More Crypto Online
+
+👁️ 7K • 👍 163 • 💬 13 • ⏱️ 13:57 • 19h ago
 
 ---
 
@@ -290,7 +280,7 @@ I shorted Ethereum at about 1600 instead of Bitcoin. Bitcoin had hit 50K, the to
 
 📺 VirtualBacon
 
-👁️ 12 • 💬 1 • ⏱️ 0:30 • 8m ago
+👁️ 684 • 👍 6 • 💬 2 • ⏱️ 0:30 • 7h ago
 
 ---
 
@@ -300,37 +290,47 @@ Crypto... at least according to a number of analysts is more than likely going t
 
 📺 The Modern Investor
 
-👁️ 7K • 👍 545 • 💬 70 • ⏱️ 30:23 • 9h ago
+👁️ 8K • 👍 598 • 💬 73 • ⏱️ 30:23 • 16h ago
 
 ---
 
-**[BitMine Just Stopped Buying ETH. What Now?](https://www.youtube.com/watch?v=xln2qkFLnb4)**
+**[BITCOIN WARNING: LIQUIDATION RISK CONFIRMED (New Target)!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=YvIjsv6DFKI)**
 
-Coin Bureau Telegram https://t.me/+oDVuC3lXllwwMzBh Get The Hottest Crypto Deals ...
+BITCOIN WARNING: LIQUIDATION RISK CONFIRMED (New Target)!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
 
-📺 Coin Bureau
+📺 Crypto World
 
-👁️ 46K • 👍 509 • 💬 49 • ⏱️ 13:30 • 2d ago
-
----
-
-**[John Gillen: Wall Street Needs Ethereum To Move $700 Trillion Onchain Next (Institutional Scale)](https://www.youtube.com/watch?v=QtPeQnWCAdY)**
-
-John Gillen explains why Wall Street cannot migrate $700 trillion of global assets onto anything without Ethereum's track record ...
-
-📺 The Rollup
-
-👁️ 11K • 👍 173 • 💬 14 • ⏱️ 8:59 • 1d ago
+👁️ 7K • 👍 212 • 💬 16 • ⏱️ 15:49 • 7h ago
 
 ---
 
-**[Is Ethereum Dead? Why Everyone Is Wrong About ETH](https://www.youtube.com/watch?v=RJmJQ6umFqs)**
+**[Ethereum Crashed 50%. I Still Can&#39;t Break This Strategy.](https://www.youtube.com/watch?v=ybVxPVJVpdA)**
 
-Join the Inner Circle for exclusive content and updates https://cryptolark.co/THEINNERCIRCLE Ethereum is the most hated ...
+The code and every strategy I keep checking live are in my community: https://lab.wisequant.app (All code / infra and 50+ hours of ...
 
-📺 Lark Davis
+📺 Algovibes
 
-👁️ 22K • 👍 341 • 💬 67 • ⏱️ 8:26 • 1d ago
+👁️ 10K • 👍 354 • 💬 134 • ⏱️ 8:05 • 14h ago
+
+---
+
+**[I Built a AI Crypto Trading Bot With ChatGPT 6.3 Astra | Ethereum Arbitrage](https://www.youtube.com/watch?v=zroeetcX_J0)**
+
+Evaluate every Crypto Arbitrage Bot cost, network fee, and smart contract risk before deploying on Ethereum in 9 minutes.
+
+📺 MarcusStein
+
+👁️ 22K • 👍 1K • 💬 26 • ⏱️ 5:46 • 13h ago
+
+---
+
+**[Tom Lee Explains Why Ethereum Could Become Money](https://www.youtube.com/watch?v=vvUi0V2JHOs)**
+
+Could Ethereum become more than just a cryptocurrency? Tom Lee explains why he sees ETH as working capital for the digital ...
+
+📺 Crypto Highlights
+
+👁️ 935 • 👍 1 • 💬 1 • ⏱️ 0:41 • 1d ago
 
 ---
 

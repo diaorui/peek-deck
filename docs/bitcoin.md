@@ -3,24 +3,24 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-28T19:49:24.278702+00:00'
+updated: '2026-12-29T02:48:13.435163+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
 - social
-- cryptocurrency
 - news
 - videos
+- cryptocurrency
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 28, 2026 19:49 UTC):** Bitcoin price is $48,689.18. Price change: -2.5% (24h), +1.0% (7d), -19.2% (30d), -42.0% (90d), -44.4% (1y). Market cap is $975.85B (rank #1). All-time high is $126,080.00 (-61.5% from current price). Crypto Fear & Greed Index is 13 (Extreme Fear). Top headline: "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley" (The Guardian).
+**Summary (as of Dec 29, 2026 02:48 UTC):** Bitcoin price is $48,769.89. Price change: +0.7% (24h), +3.9% (7d), -17.9% (30d), -42.4% (90d), -44.7% (1y). Market cap is $985.23B (rank #1). All-time high is $126,080.00 (-61.2% from current price). Crypto Fear & Greed Index is 12 (Extreme Fear). Top headline: "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley" (The Guardian).
 
-**Last Updated:** December 28, 2026 at 19:49 UTC  
+**Last Updated:** December 29, 2026 at 02:48 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,39 +40,39 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $48,689.18
+### $48,769.89
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** -2.5%  
-**7d:** +1.0%  
-**30d:** -19.2%  
-**90d:** -42.0%  
-**1y:** -44.4%  
+**24h:** +0.7%  
+**7d:** +3.9%  
+**30d:** -17.9%  
+**90d:** -42.4%  
+**1y:** -44.7%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $975.85B
+**Market Cap:** $985.23B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--61.5%
+-61.2%
 
 **All-Time Low:** $67.81
-+71421.9%
++72097.3%
 
 ---
 
 ## Fear & Greed Index
 
-### 13
+### 12
 **EXTREME FEAR**
 
 ---
@@ -161,63 +161,35 @@ What is going on with Bitcoin today?
 
 Conditions were ostensibly great for the cryptocurrency, and yet it lost almost half of its value in dollar terms
 
-The Guardian • 3h ago
+The Guardian • 10h ago
+
+---
+
+**[U.S. launches military strike on Cuba. Bitcoin and gold drop](https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop)**
+
+CoinDesk • 6h ago
+
+---
+
+**[Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000](https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below)**
+
+Bitcoin is struggling to reclaim $50,000 as U.S. airstrikes on Cuba and fresh restrictions on AI chip exports to China spook markets.
+
+Decrypt • 8h ago
 
 ---
 
 **[Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite](https://www.bloomberg.com/news/articles/2026-12-28/bitcoin-btc-50-000-china-chip-curbs-dent-appetite-cryptocurrency)**
 
-Bloomberg.com • 1h ago
+Bloomberg • 5h ago
 
 ---
 
-**[Bitcoin slips under $48,500 as Trump clears way for China chip curbs](https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs)**
+**[The Iran war tested crypto. Here's how Dubai and bitcoin fared](https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html)**
 
-CoinDesk • 9h ago
+The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.
 
----
-
-**[U.S. strikes Cuba, bitcoin and gold still slide](https://finance.yahoo.com/video/u-strikes-cuba-bitcoin-gold-170818271.html)**
-
-President Trump announced a "precision strike" on Cuba's military facilities, warning of a harsher response if Cuba retaliates, but even bitcoin and gold, traditional safe havens, kept trading lower. CoinDesk's Uyen Truong hosts "CoinDesk Daily."
-
-Yahoo Finance • 2h ago
-
----
-
-**[Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin](https://finance.yahoo.com/markets/crypto/articles/michael-saylor-strategy-raises-300-162215680.html)**
-
-The world's largest corporate Bitcoin holder raised $300 million selling common shares last week, spending most of the proceeds on preferred stock buybacks and keeping the rest in cash reserves.
-
-Yahoo Finance • 3h ago
-
----
-
-**[Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity](https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity)**
-
-CoinDesk • 11h ago
-
----
-
-**[Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash](https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash)**
-
-Wallets linked to defunct exchange Mt. Gox sent about 34,358 Bitcoin, worth roughly $1.66 billion, to new, unlabeled addresses late Sunday,
-
-Decrypt • 2h ago
-
----
-
-**[Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause](https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896)**
-
-The receiving wallets have since forwarded the bitcoin to other fresh addresses with no prior transaction history.
-
-The Block • 12h ago
-
----
-
-**[Coinbase’s Christmas hack rekindles Bitcoin’s security fears](https://www.msn.com/en-us/money/general/ar-AA2ktlfV)**
-
-MSN • 53m ago
+CNBC • 2h ago
 
 ---
 
@@ -225,7 +197,39 @@ MSN • 53m ago
 
 Mitchell Bend, Texas, took on a Bitcoin server farm and lost. Now it’s facing a full-fledged invasion.
 
-Mother Jones • 5h ago
+Mother Jones • 12h ago
+
+---
+
+**[If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth?](https://247wallst.com/investing/cryptocurrency/2026/12/28/if-the-crypto-market-doubles-in-value-what-could-xrp-bitcoin-and-ethereum-be-worth/)**
+
+A doubled crypto market could lift Bitcoin near $110,000 or push XRP past $2, depending on dominance. Here's what each coin could be worth.
+
+24/7 Wall St. • 5h ago
+
+---
+
+**[Peter Schiff Sees a Disaster Brewing at MicroStrategy After Latest Bitcoin Move](https://finance.yahoo.com/markets/crypto/articles/peter-schiff-sees-disaster-brewing-195153674.html)**
+
+Peter Schiff warns MicroStrategy's STRC buybacks could cost MSTR shareholders 37% of their Bitcoin per share.
+
+Yahoo Finance • 6h ago
+
+---
+
+**[Michael Saylor’s Strategy Pauses Bitcoin Buying](https://www.theinformation.com/briefings/michael-saylors-strategy-pauses-bitcoin-buying)**
+
+Michael Saylor’s Strategy, the biggest corporate holder of bitcoin, paused buying the tokens last week after eight consecutive weeks of purchases, according to a company  filing  on Monday. 
+
+ It sold $300 million of shares to fund repurchases of preferred shares and to add to its cash reserves last week, the filing shows. The company maintains cash reserves to pay dividends and interest on its
+
+The Information • 4h ago
+
+---
+
+**[Strategy Pauses Bitcoin Buying, Repurchases $243 Million of Preferred Shares](https://www.bloomberg.com/news/articles/2026-12-28/strategy-mstr-pauses-btc-buying-repurchases-243-million-of-preferred-shares)**
+
+Bloomberg • 5h ago
 
 ---
 
@@ -257,11 +261,19 @@ A folder of static files as a bootable x86-64 HTTPS server of a few KB. Serves h
 
 ---
 
+**[Bitcoin Isn't Broken. My Strategy Was](https://news.ycombinator.com/item?id=51093417)**
+
+The rumors of Bitcoin’s death have been greatly exaggerated… again. For something that’s died so many times, Bitcoin has done more for my net worth than any ...
+
+⬆️ 3 • 💬 0 • 6h ago • [dustinalper.com](https://www.dustinalper.com/blog/bitcoin-isnt-broken-my-strategy-was)
+
+---
+
 **[Notes on a design for a Bitcoin cryptography upgrade](https://news.ycombinator.com/item?id=51032204)**
 
 Contribute to anthropics/crypto-notes development by creating an account on GitHub.
 
-⬆️ 3 • 💬 0 • 4d ago • [GitHub](https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade)
+⬆️ 3 • 💬 0 • 5d ago • [GitHub](https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade)
 
 ---
 
@@ -275,7 +287,7 @@ Contribute to Croasdell/btc-php-quantum-proof development by creating an account
 
 **[South Korea's largest Bitcoin treasury firm quits BTC as new owner steps in](https://news.ycombinator.com/item?id=51016496)**
 
-⬆️ 1 • 💬 0 • 5d ago • [msn.com](https://www.msn.com/en-us/money/economy/south-korea-s-largest-bitcoin-treasury-firm-quits-btc-as-new-owner-steps-in/ar-AA2k8nKq)
+⬆️ 1 • 💬 0 • 6d ago • [msn.com](https://www.msn.com/en-us/money/economy/south-korea-s-largest-bitcoin-treasury-firm-quits-btc-as-new-owner-steps-in/ar-AA2k8nKq)
 
 ---
 
@@ -287,15 +299,15 @@ Contribute to Croasdell/btc-php-quantum-proof development by creating an account
 
 **[Google says it's adding guardrails to prevent Gemini from weakening cryptography](https://news.ycombinator.com/item?id=51083576)**
 
-⬆️ 3 • 💬 0 • 11h ago
+⬆️ 3 • 💬 0 • 18h ago
 
 ---
 
-**[Blood, sweat, and beers: Mosquito biting preferences at a large music festival](https://news.ycombinator.com/item?id=51092939)**
+**[Mosquito biting preferences at a large music festival](https://news.ycombinator.com/item?id=51092939)**
 
 Author summary Why are some people covered in mosquito bites while others nearby escape almost untouched? It largely remains a mystery why some people attract more mosquito bites than others. In the Mosquito Magnet Trial, we studied mosquito attraction amongst festivalgoers in a slightly steamy pop-up laboratory at Lowlands Festival in The Netherlands. Participants filled in an anonymous questionnaire on hygiene, diet, and festival-related behaviour. Next, they held their arm against a see-through cage with mosquitoes. Mosquitoes could choose between a sugar feeder and the participant’s arm. Small holes let the mosquitoes smell the arm, but not bite it. We compared how often mosquitoes landed near each arm with the questionnaire answers and with the bacteria found on participants’ skin. Our study of 465 people, to our knowledge the largest of its kind, took place in a loosely controlled setting with a bias towards science-loving festivalgoers. We found that mosquitoes are drawn to those who avoid sunscreen, drink beer, and share their bed. They simply have a taste for the hedonists among us.
 
-⬆️ 2 • 💬 1 • 12m ago • [journals.plos.org](https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875)
+⬆️ 126 • 💬 70 • 7h ago • [journals.plos.org](https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875)
 
 ---
 
@@ -309,7 +321,17 @@ Unlock $14550 as a new user on Bitbase (sign-up & trading bonuses): ...
 
 📺 Altcoin Daily
 
-👁️ 59K • 👍 2K • 💬 74 • ⏱️ 10:33 • 22h ago
+👁️ 65K • 👍 2K • 💬 67 • ⏱️ 10:33 • 1d ago
+
+---
+
+**[Ben Cowen: The January Window That Could Flip Bitcoin ⏳](https://www.youtube.com/watch?v=lO1sblnw1u4)**
+
+Bitcoin got cut in half in ten weeks, and the guy who called the bear market is buying again. Ben Cowen from Into The Cryptoverse ...
+
+📺 Kyle Chasse crypto
+
+👁️ 17K • 👍 395 • 💬 36 • ⏱️ 1:03:06 • 8h ago
 
 ---
 
@@ -319,7 +341,7 @@ Get the complete market edge with DataDash Pro — combining Nick's Dash Report 
 
 📺 DataDash
 
-👁️ 267 • 👍 22 • 💬 1 • ⏱️ 19:50 • 1h ago
+👁️ 4K • 👍 106 • 💬 25 • ⏱️ 19:50 • 8h ago
 
 ---
 
@@ -329,7 +351,17 @@ WEEKLY BLOFIN 0.02% fees   https://blofin.com/activity/draw/3855?referral_code=J
 
 📺 Jayson Casper
 
-👁️ 5K • 👍 212 • 💬 46 • ⏱️ 7:42 • 5h ago
+👁️ 7K • 👍 226 • 💬 50 • ⏱️ 7:42 • 12h ago
+
+---
+
+**[Bitcoin Pump Around The Corner! (My EXACT Target)](https://www.youtube.com/watch?v=aBPciNWxAXs)**
+
+Is Bitcoin showing signs of a bottom? Nick Valdez, Chief Crypto Strategist for Verified Investing, looks at oversold RSI readings on ...
+
+📺 Verified Investing
+
+👁️ 14K • 👍 520 • 💬 9 • ⏱️ 20:38 • 7h ago
 
 ---
 
@@ -339,47 +371,27 @@ Bitcoin had a brutal 2026, but the problems weren't with Bitcoin itself. The Sim
 
 📺 Simply Bitcoin
 
-👁️ 24K • 👍 699 • 💬 76 • ⏱️ 11:21 • 19h ago
+👁️ 25K • 👍 711 • 💬 80 • ⏱️ 11:21 • 1d ago
 
 ---
 
-**[Bitcoin And Crypto Have Just Marked A Huge Price Shift And I Wonder If Every Investor Noticed](https://www.youtube.com/watch?v=R5MpHB36Ark)**
+**[Bitcoin: Dubious Speculation](https://www.youtube.com/watch?v=z_O4cqnNHv0)**
 
-Well everyone, we're back here again. And you'll now be thrilled to know... this has happened literally every single cryptocurrency ...
+Into The Cryptoverse Premium SALE (Use code HOLIDAY at checkout) — Quantitative market analysis, proprietary risk metrics, ...
 
-📺 Money Rules - Investing Tips 
+📺 Benjamin Cowen
 
-👁️ 18K • 👍 1K • 💬 139 • ⏱️ 25:02 • 7h ago
-
----
-
-**[Every Time THIS Happened, Bitcoin EXPLODED Faster Than Anyone Thought Was Possible...](https://www.youtube.com/watch?v=p1DMq8lv83E)**
-
-Bitcoin has crashed more than 75% four separate times. Every time, the headlines said it was dead. Every time, it came back and ...
-
-📺 Simply Bitcoin
-
-👁️ 36K • 👍 955 • 💬 57 • ⏱️ 12:29 • 1d ago
+👁️ 78K • 👍 3K • 💬 127 • ⏱️ 23:54 • 5h ago
 
 ---
 
-**[Bitcoin Just Hit a Line It Has Never Touched in Its History](https://www.youtube.com/watch?v=OTjTB6TCE-k)**
+**[Bitcoin Needs a 75% Rally Just to Break Even #news #investing #Bitcoin](https://www.youtube.com/watch?v=8WTElY6B2Sw)**
 
-Join Learning Crypto: ...
+Bitcoin has never had two losing years in a row. That 16-year streak could end Thursday night. Even after hitting an all-time high ...
 
-📺 Crypto Tips
+📺 Natalie Brunell
 
-👁️ 1K • 👍 240 • 💬 13 • ⏱️ 8:33 • 1h ago
-
----
-
-**[Bitcoin to $80k, AI Crash &amp; 2027 Predictions [Cuba Attack Special!]](https://www.youtube.com/watch?v=U8gmjyTJas8)**
-
-Coin Bureau Telegram https://t.me/+VIoklpxjMsBhNWFh Get The Hottest Crypto Deals https://www.coinbureau.com/deals/ ...
-
-📺 The Bureau Podcast
-
-👁️ 7K • 👍 336 • 💬 15 • ⏱️ 56:04 • 5h ago
+👁️ 7K • 👍 173 • 💬 17 • ⏱️ 1:31 • 6h ago
 
 ---
 
@@ -389,17 +401,17 @@ Into The Cryptoverse Premium HOLIDAY SALE https://intothecryptoverse.com (Use co
 
 📺 Benjamin Cowen
 
-👁️ 188K • 👍 5K • 💬 291 • ⏱️ 27:43 • 20h ago
+👁️ 209K • 👍 6K • 💬 298 • ⏱️ 27:43 • 1d ago
 
 ---
 
-**[Arthur Hayes: What Happens Next To Bitcoin Will Shock The Entire World](https://www.youtube.com/watch?v=WvzxohjsKO0)**
+**[Bitcoin Just Hit a Line It Has Never Touched in Its History](https://www.youtube.com/watch?v=OTjTB6TCE-k)**
 
-This is the same Arthur Hayes interview from When Shift Happens. Here's a fifth version, this time focused on Bitcoin and the ...
+Join Learning Crypto: ...
 
-📺 Crypto Talks
+📺 Crypto Tips
 
-👁️ 13K • 👍 237 • 💬 10 • ⏱️ 24:26 • 2d ago
+👁️ 14K • 👍 657 • 💬 56 • ⏱️ 8:33 • 8h ago
 
 ---
 

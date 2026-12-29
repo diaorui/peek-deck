@@ -3,7 +3,7 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-28T19:49:24.288500+00:00'
+updated: '2026-12-29T02:48:13.441698+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
@@ -17,9 +17,9 @@ data_types:
 
 Robotics research and industry news
 
-**Summary (as of Dec 28, 2026 19:49 UTC):** Top headline: "China Has Edge Over U.S. as It Races to Bring Robots to Battlefield" (WSJ).
+**Summary (as of Dec 29, 2026 02:48 UTC):** Top headline: "China Has Edge Over U.S. as It Races to Bring Robots to Battlefield" (WSJ).
 
-**Last Updated:** December 28, 2026 at 19:49 UTC  
+**Last Updated:** December 29, 2026 at 02:48 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -114,7 +114,7 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 **[China Has Edge Over U.S. as It Races to Bring Robots to Battlefield](https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb)**
 
-WSJ • 16h ago
+WSJ • 23h ago
 
 ---
 
@@ -124,25 +124,9 @@ Financial Times • 1d ago
 
 ---
 
-**[I Touched the Future With Robotic Hands at the Humanoids Summit](https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/)**
-
-I controlled robot hands while wearing haptic gloves and was left wondering how these technologies will affect the future of labor.
-
-CNET • 2d ago
-
----
-
-**[VinMotion Wins Award at IEEE-RAS Humanoids 2026 With World’s First Intercontinental Humanoid Robot Teleoperation Demonstration](https://www.usatoday.com/press-release/story/63436/vinmotion-wins-award-at-ieee-ras-humanoids-2026-with-worlds-first-intercontinental-humanoid-robot-teleoperation-demonstration-2/)**
-
-SANTA CLARA, US – Media OutReach Newswire – 28 December 2026 – VinMotion, a robotics technology company within the
-
-USA Today • 3h ago
-
----
-
 **[IDF inaugurates its 4th branch, focused on robotics and AI, eyes autonomous combat units](https://www.timesofisrael.com/idf-inaugurates-its-4th-branch-focused-on-robotics-and-ai-eyes-autonomous-combat-units/)**
 
-The Times of Israel • 1h ago
+The Times of Israel • 8h ago
 
 ---
 
@@ -150,7 +134,15 @@ The Times of Israel • 1h ago
 
 Military establishes its first new branch since 1999, aiming to acquire one million drones and 10,000 robots within two years; the initiative seeks to reduce battlefield costs, protect soldiers and address the risks of autonomous warfare
 
-Ynetnews • 2h ago
+Ynetnews • 9h ago
+
+---
+
+**[IDF launches autonomous warfare directorate, eyes one million attack drones](https://www.jpost.com/defense-and-tech/article-919602)**
+
+The military plans to purchase a million drones, 10,000 autonomous ground units, and 1,000 naval drones by 2028.
+
+The Jerusalem Post • 10h ago
 
 ---
 
@@ -162,19 +154,25 @@ IEEE Spectrum • 3d ago
 
 ---
 
+**[In the humanoid robot arms race, China and the US hustle for a battlefield edge](https://www.scmp.com/news/china/military/article/3379495/humanoid-robot-arms-race-china-and-us-hustle-battlefield-edge)**
+
+South China Morning Post • 22h ago
+
+---
+
 **[Your brain is itching to go full cyborg, and 'third thumb' proves it](https://newatlas.com/robotics/third-thumb-robotic-fmri-cambridge-prosthetics/)**
 
 Robotic body parts usually need sensors, wires and, lately, chips in the brain to make their wearer feel anything. But it turns out our brains aren't very picky about what counts as part of the body. A new Cambridge study suggests people wearing a robotic extra thumb for the first time could…
 
-New Atlas • 15h ago
+New Atlas • 22h ago
 
 ---
 
-**[Shenzhen’s RYSEN Robotics will show a new dexterous robot hand at CES](https://thenextweb.com/news/rysen-robotics-dexterous-robotic-hand-ces-2027-apex-hand)**
+**[I Touched the Future With Robotic Hands at the Humanoids Summit](https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/)**
 
-Shenzhen startup RYSEN Robotics will unveil a new dexterous robot hand at CES 2027 and show its APEX HAND, which it says is already in mass production.
+I controlled robot hands while wearing haptic gloves and was left wondering how these technologies will affect the future of labor.
 
-The Next Web • 1h ago
+CNET • 2d ago
 
 ---
 
@@ -196,7 +194,7 @@ This is the most advanced robot hand ever invented. It's the tendon-based NEO ha
 
 📺 Kallaway
 
-👁️ 814K • 👍 30K • 💬 1K • ⏱️ 1:25 • 5d ago
+👁️ 824K • 👍 30K • 💬 1K • ⏱️ 1:25 • 5d ago
 
 ---
 
@@ -206,17 +204,7 @@ With CES approaching, get caught up on everything the robots we saw last year ha
 
 📺 CNET
 
-👁️ 37K • 👍 484 • 💬 46 • ⏱️ 2:31 • 1d ago
-
----
-
-**[The jobs humanoid robots could soon be doing in factories and warehouses](https://www.youtube.com/watch?v=et8BModEVFg)**
-
-Humanoid robots are improving fast, but machines that can rival humans in the real world are still some way off. Our science and ...
-
-📺 Sky News
-
-👁️ 70K • 👍 308 • 💬 85 • ⏱️ 5:11 • 1d ago
+👁️ 40K • 👍 515 • 💬 46 • ⏱️ 2:31 • 1d ago
 
 ---
 
@@ -226,17 +214,7 @@ Watch this Christmas robot malfunction during a family holiday gathering. See th
 
 📺 soseriuzradio
 
-👁️ 849K • 👍 5K • 💬 978 • ⏱️ 0:13 • 3d ago
-
----
-
-**[Each Robot Gets Crazier](https://www.youtube.com/watch?v=Teld-6wky0I)**
-
-Get a free 15-day trial of Odoo's all-in-one business solution and see how it can make your life easier! Check it out at ...
-
-📺 Linus Tech Tips
-
-👁️ 638K • 👍 11K • 💬 697 • ⏱️ 9:31 • 5d ago
+👁️ 852K • 👍 5K • 💬 982 • ⏱️ 0:13 • 3d ago
 
 ---
 
@@ -246,33 +224,35 @@ Put sticks on two motors, and you got a robot arm. Well, almost. Here are the ma
 
 📺 Quack Mechanics
 
-👁️ 272K • 👍 10K • 💬 91 • ⏱️ 0:57 • 5d ago
+👁️ 274K • 👍 10K • 💬 91 • ⏱️ 0:57 • 5d ago
 
 ---
 
-**[Robots are being taught to create copies of themselves—the future is here.](https://www.youtube.com/watch?v=8zNuqUmgH9M)**
+**[🤖 Autonomous Cleaning Robots in Makkah](https://www.youtube.com/watch?v=tPZfX6TS5XI)**
 
-📺 Aaron Parnas
+Witness the intersection of modern technology and tradition at the Grand Mosque in Makkah. This serene footage captures ...
 
-👁️ 118K • 👍 8K • 💬 817 • ⏱️ 0:53 • 6d ago
+📺 NOOR AI STORIES 
 
----
-
-**[IF Your Robot Falls Down the Stairs, It&#39;s NOT Broken 🤖](https://www.youtube.com/watch?v=_uFinsTnVTA)**
-
-Your toothbrush is one tiny motor away from becoming a robot. But it won't know where it's going. Add a coin battery and a ...
-
-📺 Until It Works
-
-👁️ 42K • 👍 814 • 💬 13 • ⏱️ 2:17 • 4d ago
+👁️ 17K • 👍 2K • 💬 1 • ⏱️ 0:10 • 12h ago
 
 ---
 
-**[A Robot Dinosaur Escapes the Box 🦖 #robot #robotics #dinosaur #dino #unboxing #ruko #shorts](https://www.youtube.com/watch?v=MxmDTO-aFWk)**
+**[Each Robot Gets Crazier](https://www.youtube.com/watch?v=Teld-6wky0I)**
+
+Get a free 15-day trial of Odoo's all-in-one business solution and see how it can make your life easier! Check it out at ...
+
+📺 Linus Tech Tips
+
+👁️ 648K • 👍 11K • 💬 701 • ⏱️ 9:31 • 5d ago
+
+---
+
+**[This Robot Deserves a Turn to Play🤖 #robot #robotics #smartrobot #ruko #funny #shorts](https://www.youtube.com/watch?v=28Kgga3Yc_Y)**
 
 📺 Ruko Toy
 
-👁️ 27K • 👍 210 • ⏱️ 0:29 • 5h ago
+👁️ 14K • 👍 208 • ⏱️ 0:22 • 5h ago
 
 ---
 
@@ -282,7 +262,27 @@ A domestic robot's debut didn't go exactly as planned. During its first real-wor
 
 📺 Cultura Colectiva Plus
 
-👁️ 428K • 👍 1K • 💬 251 • ⏱️ 0:23 • 5d ago
+👁️ 446K • 👍 1K • 💬 253 • ⏱️ 0:23 • 5d ago
+
+---
+
+**[XPENG IRON: The Humanoid Robot Everyone Thought Was Fake #shorts #IRONRobot](https://www.youtube.com/watch?v=WJQAY94fZ4o)**
+
+XPENG's IRON humanoid robot looked so human that people suspected someone was inside the suit. To prove them wrong, the ...
+
+📺 Sachin Bhardwaj
+
+👁️ 30K • 👍 285 • 💬 51 • ⏱️ 1:09 • 14h ago
+
+---
+
+**[How robots evolved in 2026: From helping with household chores to their own Olympics](https://www.youtube.com/watch?v=pHTfpGNdTQ0)**
+
+Humanoid robots have made significant strides in 2026. From helping with household chores to sprinting 100 meters at their own ...
+
+📺 Associated Press
+
+👁️ 17K • 👍 64 • 💬 14 • ⏱️ 1:34 • 3d ago
 
 ---
 

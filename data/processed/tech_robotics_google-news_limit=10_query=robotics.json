@@ -25,31 +25,11 @@
       "description": null
     },
     {
-      "headline": "I Touched the Future With Robotic Hands at the Humanoids Summit",
-      "source": "CNET",
-      "source_url": "https://www.cnet.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaEZneEc5azdYMThXbXd0XzY2ZWk2S2RhSzFQYThNTVJWeGpUUGZWSmlfaHBiYWQwME92TkUycUkzZEN1M3pVT3c3ZHRCem12QjJlangyTGdXQTRzQjlsemNhWmpmZllDUk80Zkowb20wYXlWbXNqeTd5Z0YtUXRSRXFqbl83LXFJLW55b2FSUGV3a2JRNkZ3?oc=5",
-      "pub_date": 1798291927.0,
-      "article_url": "https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/hero_hondaRobotics_humanoids_summit.jpg",
-      "description": "I controlled robot hands while wearing haptic gloves and was left wondering how these technologies will affect the future of labor."
-    },
-    {
-      "headline": "VinMotion Wins Award at IEEE-RAS Humanoids 2026 With World\u2019s First Intercontinental Humanoid Robot Teleoperation Demonstration",
-      "source": "USA Today",
-      "source_url": "https://www.usatoday.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdnU2SHpKUk9BLWx5Z1hyeDJxZ1ZxcXlqRHBBajVQRXRMbm9XQUhmNm9MZVRxOFpTcFkyYzl6VWw0ZFVDUVJkLVFmVC1xdDhtUnBJRE9MQXBwa3RKelVKYUVnOHREazdWYl9OTXI5YS0zUVlvdXVQdmVrVG1DMXZCRVpEa1Rmcmx5Ui1NSEd2c2pUbFdndkxuOUhKd1ExQ042MmdjM1g4dFRBRTBnemQyZTJCTUpfajBLRDlYbEUyejBvMDM3RE8zRXZpa05vUUd2UXNNVWJmemNwOW9WYk1XZ0Y1VTNYcEV2bEpJdkRqVlp1VG5ZMy1hbUg2eEhmUWtpSGhwXzFQMDRJdlE?oc=5",
-      "pub_date": 1798474442.0,
-      "article_url": "https://www.usatoday.com/press-release/story/63436/vinmotion-wins-award-at-ieee-ras-humanoids-2026-with-worlds-first-intercontinental-humanoid-robot-teleoperation-demonstration-2/",
-      "image": "https://pix.xpr.media/p/eyJzIjoiNDhhYmMyMmUtMGNkOS00ZWU0LWI4ZDQtYzJlYWY3ZWNjZjliIiwiYyI6ImMzNGY2NWRlLTdiZjUtNDVkYi1iYWMzLTljZmM4MDdhMTExZCIsInYiOjF9.fUwt1mNILnJ22Pmx1hp30f_Zodzwzd4VaPGsXeiGaFc.gif",
-      "description": "SANTA CLARA, US \u2013 Media OutReach Newswire \u2013 28 December 2026 \u2013 VinMotion, a robotics technology company within the"
-    },
-    {
       "headline": "IDF inaugurates its 4th branch, focused on robotics and AI, eyes autonomous combat units",
       "source": "The Times of Israel",
       "source_url": "https://www.timesofisrael.com",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWngzT0ZSX2xzazFMMW9fMGxCU1N3TkduSFlmWndOUnJIMTN3bzA0Rm40aDFYY0FZeW9hS1VZd1hzS2xaemVCYjNFaWhZcXd5M0Z4cWQ1aGs1ZWpoeUk0M2J2bzB2bzV3azhnckxERkpIbWhaMEtqa1VJY2dOMm5YSjdoVlNhdkJYc0pqMVRNTHJfdXFBdnNrRjJsM2xGUUpmNlZwRGNmTUxxTkJhUmhLVHc2LUM3emxr0gG-AUFVX3lxTE02cGNzZV9HdTNNaldRZmJMdWRob1VraUFtbnNsVl9MRnNteW5uX2dCekxaNWJCaGQtWk5aNnlzUkhaaGM3SjBwSE9YQTN1ZC1fNjdXZTFQXzhEQ2Z6OGVyT1d3YlI2RktZTnB2bmU0N2o2c3cyM3JOUWwzUnlZZ0cwRWlCek5kQXVJcE9kRTJ4cEdpRVMwNjlfU0pBdDU2VXN1TGVWaWpsWmdYZkRYMHUxOU1FMXlTbzVRWHJSZHc?oc=5",
-      "pub_date": 1798483212.0,
+      "pub_date": 1798482960.0,
       "article_url": "https://www.timesofisrael.com/idf-inaugurates-its-4th-branch-focused-on-robotics-and-ai-eyes-autonomous-combat-units/",
       "image": null,
       "description": null
@@ -65,6 +45,16 @@
       "description": "Military establishes its first new branch since 1999, aiming to acquire one million drones and 10,000 robots within two years; the initiative seeks to reduce battlefield costs, protect soldiers and address the risks of autonomous warfare"
     },
     {
+      "headline": "IDF launches autonomous warfare directorate, eyes one million attack drones",
+      "source": "The Jerusalem Post",
+      "source_url": "https://www.jpost.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSd0J4T3lGS3pVQkFWcUdEeUFTNm1DVzNjalJ2X0MwRUc5MFNia1FFTDdfQmhKY0pHNHdUZjFpMFFhLWRxZVZFc0taOVNuOVRSOF9pX1N3ZnR6di1ZWGJZRXB0SQ?oc=5",
+      "pub_date": 1798475359.0,
+      "article_url": "https://www.jpost.com/defense-and-tech/article-919602",
+      "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752711",
+      "description": "The military plans to purchase a million drones, 10,000 autonomous ground units, and 1,000 naval drones by 2028."
+    },
+    {
       "headline": "Season's Greetings in Video Form From Your Robot Friends Around the Globe",
       "source": "IEEE Spectrum",
       "source_url": "https://spectrum.ieee.org",
@@ -73,6 +63,16 @@
       "article_url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
       "image": "https://spectrum.ieee.org/media-library/image.gif?id=68995996&width=1200&height=600&coordinates=0%2C177%2C0%2C177",
       "description": "Your weekly selection of awesome robot holiday videos"
+    },
+    {
+      "headline": "In the humanoid robot arms race, China and the US hustle for a battlefield edge",
+      "source": "South China Morning Post",
+      "source_url": "https://www.scmp.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc3p0akZvNE5FOE1DQkZ5OGZZSGNKcF83aHVaMHZVTTVlVWc2SHZkR245Y2pBNnMzZEhvNHBzcTBJTzFsd2U4ck5OMWN3c0ZRejJHWVlJbjZxS1ZLSzFRMkM0N1NfUFFxOXU5cWhPUlhZUFhQZVRlNVdrTTRmM1FsYVl6MGdJU1UzdXVoYXhQMTBvQzNyWl9ZaVJtR3J4cEV0eDF1X3l6c0FkMTNyRlJKTGQ3bms2X0pqVGfSAboBQVVfeXFMUGJOUW9fcmhQd291TXNSdjd3QktlR1gwQ3k2bVNfZUMxV3RaVFgzT3QzdmFmQ0FEc2FhNTZ4eFRiaGJWY1pueVhnaHRkSkkzRDNEUGZEc0wyYVRYRnRvWVRQdV82MGNjWjFKQS1wOXpGbVVHUjdEWkFtSE1zaHc2ZXltWG1OUWJMTkFqR0o2RVM5U3d3OEwxUDhXNVB2MjRwZVM5ZWM5VnpJUFhiMWtTRllVZmVhM0pXd0ZR?oc=5",
+      "pub_date": 1798430407.0,
+      "article_url": "https://www.scmp.com/news/china/military/article/3379495/humanoid-robot-arms-race-china-and-us-hustle-battlefield-edge",
+      "image": null,
+      "description": null
     },
     {
       "headline": "Your brain is itching to go full cyborg, and 'third thumb' proves it",
@@ -85,14 +85,14 @@
       "description": "Robotic body parts usually need sensors, wires and, lately, chips in the brain to make their wearer feel anything. But it turns out our brains aren't very picky about what counts as part of the body. A new Cambridge study suggests people wearing a robotic extra thumb for the first time could\u2026"
     },
     {
-      "headline": "Shenzhen\u2019s RYSEN Robotics will show a new dexterous robot hand at CES",
-      "source": "The Next Web",
-      "source_url": "https://thenextweb.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWjctbkstdHd4V0dYRUIwbzJiVzE3cmVhVTJSNHNmR201dzVuWHAtcm5Wa3QtVnpmazEzNWw3X0N0czdPb3A1QkN6S1VONllJak43YlNZdnh5MVdRWGg3OWVVTDNvSGZ4NE5iamFwQVloVjAwVVdJbVd0aFhaTUlBTzFpWGdVZnRVRU5rMw?oc=5",
-      "pub_date": 1798481981.0,
-      "article_url": "https://thenextweb.com/news/rysen-robotics-dexterous-robotic-hand-ces-2027-apex-hand",
-      "image": "https://media.thenextweb.com/2026/12/robotic-hand-holding-water-bottles-test-rig.jpg",
-      "description": "Shenzhen startup RYSEN Robotics will unveil a new dexterous robot hand at CES 2027 and show its APEX HAND, which it says is already in mass production."
+      "headline": "I Touched the Future With Robotic Hands at the Humanoids Summit",
+      "source": "CNET",
+      "source_url": "https://www.cnet.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaEZneEc5azdYMThXbXd0XzY2ZWk2S2RhSzFQYThNTVJWeGpUUGZWSmlfaHBiYWQwME92TkUycUkzZEN1M3pVT3c3ZHRCem12QjJlangyTGdXQTRzQjlsemNhWmpmZllDUk80Zkowb20wYXlWbXNqeTd5Z0YtUXRSRXFqbl83LXFJLW55b2FSUGV3a2JRNkZ3?oc=5",
+      "pub_date": 1798291927.0,
+      "article_url": "https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/hero_hondaRobotics_humanoids_summit.jpg",
+      "description": "I controlled robot hands while wearing haptic gloves and was left wondering how these technologies will affect the future of labor."
     },
     {
       "headline": "My eerie afternoon meeting China\u2019s AI sex robots",
@@ -106,5 +106,5 @@
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-28T19:49:13.501311+00:00"
+  "fetched_at": "2026-12-29T02:48:08.264645+00:00"
 }

@@ -47,6 +47,20 @@
       "site_name": "GitHub"
     },
     {
+      "title": "Bitcoin Isn't Broken. My Strategy Was",
+      "url": "https://www.dustinalper.com/blog/bitcoin-isnt-broken-my-strategy-was",
+      "hn_url": "https://news.ycombinator.com/item?id=51093417",
+      "author": "dalps",
+      "points": 3,
+      "num_comments": 0,
+      "created_at": "2026-12-28T20:10:09Z",
+      "object_id": "51093417",
+      "image": null,
+      "description": "The rumors of Bitcoin\u2019s death have been greatly exaggerated\u2026 again. For something that\u2019s died so many times, Bitcoin has done more for my net worth than any ...",
+      "favicon": "https://www.dustinalper.com/assets/images/favicon.png",
+      "site_name": "dustinalper.com"
+    },
+    {
       "title": "Notes on a design for a Bitcoin cryptography upgrade",
       "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade",
       "hn_url": "https://news.ycombinator.com/item?id=51032204",
@@ -117,12 +131,12 @@
       "site_name": null
     },
     {
-      "title": "Blood, sweat, and beers: Mosquito biting preferences at a large music festival",
+      "title": "Mosquito biting preferences at a large music festival",
       "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
       "hn_url": "https://news.ycombinator.com/item?id=51092939",
       "author": "bookofjoe",
-      "points": 2,
-      "num_comments": 1,
+      "points": 126,
+      "num_comments": 70,
       "created_at": "2026-12-28T19:36:56Z",
       "object_id": "51092939",
       "image": "https://journals.plos.org/plosntds/article/figure/image?id=10.1371/journal.pntd.0014875.g005&size=inline",
@@ -131,7 +145,7 @@
       "site_name": "journals.plos.org"
     }
   ],
-  "total_hits": 9,
+  "total_hits": 10,
   "has_metadata": true,
-  "fetched_at": "2026-12-28T19:48:48.680046+00:00"
+  "fetched_at": "2026-12-29T02:47:45.913282+00:00"
 }
