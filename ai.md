@@ -3,24 +3,24 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-29T18:16:03.204055+00:00'
+updated: '2026-12-29T23:52:40.091372+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
 data_types:
-- social
 - news
-- repositories
 - videos
+- social
+- repositories
 ---
 
 # Artificial Intelligence Dashboard
 
 AI news, discussions, and developments
 
-**Summary (as of Dec 29, 2026 18:15 UTC):** Top headline: "Pallone Announces February 9 Hearing with AI CEOs |" (Democrats, Energy and Commerce Committee | (.gov)).
+**Summary (as of Dec 29, 2026 23:52 UTC):** Top headline: "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant" (The New York Times).
 
-**Last Updated:** December 29, 2026 at 18:16 UTC  
+**Last Updated:** December 29, 2026 at 23:52 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -123,25 +123,23 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 ## Google News: "ai"
 
-**[Pallone Announces February 9 Hearing with AI CEOs |](https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos)**
-
-Incoming Energy and Commerce Committee Chairman Frank Pallone, Jr. (D-NJ) today announced that the Committee will hold a hearing with the CEOs of leading frontier AI companies on February 9, 2027.
-
-Democrats, Energy and Commerce Committee | (.gov) • 2h ago
-
----
-
-**[Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety](https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html)**
+**[At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant](https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html)**
 
 The New York Times • 1h ago
 
 ---
 
-**[Leaders of top AI companies are set to testify before Congress in February as security fears grow](https://www.wral.com/news/ap/b4fd3-leaders-of-top-ai-companies-are-set-to-testify-before-congress-in-february-as-security-fears-grow/)**
+**[Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording)**
 
-Information about Leaders of top AI companies are set to testify before Congress in February as security fears grow
+Alexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of context.’
 
-WRAL • 19m ago
+The Verge • 1h ago
+
+---
+
+**[No, Meta, humans aren't 'retards' for AI to supplant](https://www.dallasnews.com/opinion/editorials/article/meta-ai-alexanxdr-wang-altman-22601921.php)**
+
+Dallas News • 46m ago
 
 ---
 
@@ -149,7 +147,7 @@ WRAL • 19m ago
 
 Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.
 
-CNBC • 2h ago
+CNBC • 7h ago
 
 ---
 
@@ -159,37 +157,41 @@ Reuters • 1h ago
 
 ---
 
-**[Google Says Attacker Stole Code From Two of Its A.I. Models](https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html)**
+**[Cyber-attackers steal code linked to Google’s Gemini AI models](https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas)**
 
-The New York Times • 45m ago
+Gemini 4 Hydrogen and 4 Carbon targeted in hack involving ‘employee credential’, Alphabet-owned company says
 
----
-
-**[Twitch Racing Game Plummets To Just 11-Percent Positive Rating On Steam After Embracing AI: 'I Won't Abandon Tools That Help Our Team'](https://kotaku.com/twitch-racing-game-plummets-to-just-11-percent-positive-rating-on-steam-after-embracing-ai-i-wont-abandon-tools-that-help-our-team-2001014500)**
-
-Kotaku • 25m ago
+The Guardian • 8h ago
 
 ---
 
-**[AWS discounts no longer cover new bookings of Nvidia’s latest AI chips](https://thenextweb.com/news/aws-discounts-new-ai-chip-bookings-capacity-blocks)**
+**[Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI](https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai)**
 
-The change could cost a customer $52,500 a week and sets a ‘wicked precedent’, cloud economist Corey Quinn writes in The Register.
+Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns
 
-The Next Web • 3m ago
-
----
-
-**[Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027](https://www.fool.com/investing/2026/12/29/prediction-this-artificial-intelligence-ai-memory-stock-will-beat-micron-in-2027/)**
-
-Wall Street expects this memory stock to outperform Micron in the New Year, a possibility given its dominance in AI memory.
-
-The Motley Fool • 19m ago
+The Guardian • 1h ago
 
 ---
 
-**[AI Is So Good at Math That I Solved a Problem No One Could Crack for Decades](https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313)**
+**[Wyoming governor declares state of emergency, deploys National Guard after string of cyberattacks - ABC News](https://abcnews.com/Politics/wyoming-governor-declares-state-emergency-deploys-national-guard/story?id=139237884)**
 
-WSJ • 16h ago
+Hackers aided by artificial intelligence tools conducted a series of cyberattacks this month on Wyoming's government websites.
+
+ABC News - Breaking News, Latest News and Videos • 4h ago
+
+---
+
+**[The year that AI broke mathematics](https://www.yahoo.com/news/science/articles/ai-broke-mathematics-100000676.html)**
+
+At mathematics’ equivalent of the Olympic Games in Philadelphia this summer, the field’s biggest celebrity issued a warning. Artificial intelligence, UCLA professor Terence Tao told peers in a packed ...
+
+Yahoo • 13h ago
+
+---
+
+**[Human Mentorship Brought Her to Math. What Will A.I. Mean for Her Future?](https://www.nytimes.com/2026/12/29/science/ai-mentorship-math-future.html)**
+
+The New York Times • 8h ago
 
 ---
 
@@ -199,15 +201,7 @@ WSJ • 16h ago
 
 **[US launches airstrikes on Cuba](https://news.ycombinator.com/item?id=51083354)**
 
-⬆️ 1134 • 💬 2291 • 1d ago • [apnews.com](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1)
-
----
-
-**[Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://news.ycombinator.com/item?id=51072023)**
-
-Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI.
-
-⬆️ 571 • 💬 279 • 2d ago • [Nippon.com](https://www.nippon.com/en/articles/-/58275)
+⬆️ 1144 • 💬 2346 • 1d ago • [apnews.com](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1)
 
 ---
 
@@ -215,7 +209,23 @@ Amid great strides in artificial intelligence, the Japanese dictionary publisher
 
 Sony has updated the PlayStation Privacy Policy to say it may use players' personal information to train AI and machine learning models. The rules took effect in late September, yet many users were only emailed nearly three months later, and there is no dedicated way to opt out.
 
-⬆️ 538 • 💬 299 • 6h ago • [Notebookcheck](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)
+⬆️ 684 • 💬 386 • 12h ago • [Notebookcheck](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)
+
+---
+
+**[Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://news.ycombinator.com/item?id=51072023)**
+
+Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI.
+
+⬆️ 576 • 💬 280 • 2d ago • [Nippon.com](https://www.nippon.com/en/articles/-/58275)
+
+---
+
+**[Every "rogue AI" incident was prompted to go rogue](https://news.ycombinator.com/item?id=51098769)**
+
+◆ Emerald Pages ◆ AI & Accountability Not One Case: How Every Single “Rogue AI” Incident Was Prompted to Go Rogue Emerald Book Publication December 25, 2026 8 min read There has never been a single documented case of an AI system acting against its instructions. Every headline-making incident traces back to a human-written prompt,
+
+⬆️ 455 • 💬 226 • 19h ago • [Emerald Book – Connecting You to the Black Economy](https://emeraldbook.org/news/dec-2526-2/)
 
 ---
 
@@ -227,25 +237,17 @@ Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (E
 
 ---
 
-**[Every "rogue AI" incident was prompted to go rogue](https://news.ycombinator.com/item?id=51098769)**
-
-◆ Emerald Pages ◆ AI & Accountability Not One Case: How Every Single “Rogue AI” Incident Was Prompted to Go Rogue Emerald Book Publication December 25, 2026 8 min read There has never been a single documented case of an AI system acting against its instructions. Every headline-making incident traces back to a human-written prompt,
-
-⬆️ 431 • 💬 213 • 14h ago • [Emerald Book – Connecting You to the Black Economy](https://emeraldbook.org/news/dec-2526-2/)
-
----
-
 **[SomebodyGPT – Humans Replace AI](https://news.ycombinator.com/item?id=51086663)**
 
 Slower, moodier and wrong more often. Ask it anything, or be the upgrade.
 
-⬆️ 394 • 💬 181 • 1d ago • [Somebody](https://somebodygpt.com/)
+⬆️ 398 • 💬 181 • 1d ago • [Somebody](https://somebodygpt.com/)
 
 ---
 
 **[AI debt insurance cost surges to record level](https://news.ycombinator.com/item?id=51077249)**
 
-⬆️ 237 • 💬 166 • 1d ago • [ft.com](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de)
+⬆️ 238 • 💬 166 • 2d ago • [ft.com](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de)
 
 ---
 
@@ -253,7 +255,7 @@ Slower, moodier and wrong more often. Ask it anything, or be the upgrade.
 
 Professor Bernhard Schölkopf FRS looks to the future of AI.
 
-⬆️ 186 • 💬 156 • 1d ago • [royalsociety.org](https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/)
+⬆️ 186 • 💬 159 • 1d ago • [royalsociety.org](https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/)
 
 ---
 
@@ -265,11 +267,9 @@ Paris-based artificial intelligence (AI) company Mistral AI notified customers o
 
 ---
 
-**[Biology won't fall to AI the way math did](https://news.ycombinator.com/item?id=51065739)**
+**[AI is making everything sound the same](https://news.ycombinator.com/item?id=51099528)**
 
-AI finished mathematics because a machine can check each step of a proof in seconds. Biology's verifier is a living thing, and it answers in months. Why the pace at which a field falls follows the speed limit of its verifier.
-
-⬆️ 154 • 💬 253 • 2d ago • [bartkolendowski.com](https://bartkolendowski.com/writing/biology-is-not-math.html)
+⬆️ 154 • 💬 81 • 18h ago • [thereader.mitpress.mit.edu](https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/)
 
 ---
 
@@ -277,53 +277,33 @@ AI finished mathematics because a machine can check each step of a proof in seco
 
 ## YouTube Videos: "ai"
 
-**[Nora AI Confirmed the Blackout. Look at the Last 3 Frames](https://www.youtube.com/watch?v=U7fG8erO4bM)**
+**[Altman adds prepper amenities to house; AI expert warns of ‘bleak future’](https://www.youtube.com/watch?v=N52YUbTi6JY)**
 
-Every viral Nora AI clip promises a date. Next week. Tomorrow. Forty hours ago. So I listened to them and put every date that is ...
+A surge in cyberattacks recently has disrupted government services and crippled the operations of major corporations across the ...
 
-📺 The Blind Test
+📺 CNN
 
-👁️ 68K • 👍 1K • 💬 171 • ⏱️ 9:07 • 1d ago
-
----
-
-**[Eric Weinstein: What AI Will Do in 2027](https://www.youtube.com/watch?v=IGtJ_O40qXY)**
-
-Eric Weinstein, a mathematician who knows the people building artificial intelligence, says what is about to happen is so big that ...
-
-📺 The Learning Brief
-
-👁️ 450K • 👍 4K • 💬 591 • ⏱️ 38:50 • 2d ago
+👁️ 135K • 👍 855 • 💬 378 • ⏱️ 11:15 • 5h ago
 
 ---
 
-**[Darth Vader Meets Nora AI: &quot;Wait, Your Son?&quot; (Alternate Timeline)](https://www.youtube.com/watch?v=K0T5Cbeharo)**
+**[AI&#39;s Science Crackdown Is Much Worse Than We Thought.](https://www.youtube.com/watch?v=Z1n2kas8cjY)**
 
-In the timeline you know, Darth Vader hunts a young pilot across the galaxy. In this one, he ends up on a video call with an AI and ...
+AI is helping people flag problems in published science, and the list keeps growing. It started with a 2016 cancer paper ...
 
-📺 Worldlines
+📺 In the Loop AI
 
-👁️ 82K • 👍 2K • 💬 390 • ⏱️ 13:20 • 22h ago
-
----
-
-**[AI DOOMSDAY: Nobel prize winner details what he&#39;s WORRIED ABOUT](https://www.youtube.com/watch?v=2sw2yBCiCWA)**
-
-Nobel prize winner Daron Acemoglu analyzes stark AI doomsday warnings, potential cybersecurity risks and why current AI ...
-
-📺 Fox Business
-
-👁️ 42K • 👍 260 • 💬 133 • ⏱️ 9:24 • 15h ago
+👁️ 86K • 👍 2K • 💬 705 • ⏱️ 12:10 • 11h ago
 
 ---
 
-**[Rip Things Just Got CRAZIER TODAY...❗😲 - AI Biocomputing, ChatGPT, Alex Jones, AI Emma, Joe Rogan](https://www.youtube.com/watch?v=cC9aULq3FfE)**
+**[I Asked Emma AI Which Country Humans Should Escape to When AI Turns Against Us!](https://www.youtube.com/watch?v=PNMuQksGHa8)**
 
-Become a Member - https://www.youtube.com/@SKizzleAXE/join World leaders call for AI regulation at G20. Every Parent Needs ...
+ai #retireabroad #americansabroad #expatlife #livingabroad WWW.ADVENTUREFREAKSSS.COM Find your Ideal Destination ...
 
-📺 SKizzle
+📺 Adventure Freaksss 
 
-👁️ 75K • 👍 2K • 💬 334 • ⏱️ 33:49 • 2d ago
+👁️ 15K • 👍 602 • 💬 65 • ⏱️ 11:46 • 8h ago
 
 ---
 
@@ -333,47 +313,65 @@ The latest AI warnings, leaks and insider fights, in one free email every weekda
 
 📺 Library Of Wealth
 
-👁️ 57K • 👍 380 • 💬 100 • ⏱️ 22:11 • 15h ago
+👁️ 72K • 👍 477 • 💬 115 • ⏱️ 22:11 • 21h ago
 
 ---
 
-**[AI Got Married and Had a Daughter | I Found a BANNED Book That Warned Us About This](https://www.youtube.com/watch?v=bDPZf2kOzo8)**
+**[Hackers steal code for two Gemini AI models in cyberattack on Google](https://www.youtube.com/watch?v=U251-N_GdOI)**
 
-A group of AIs at OpenAI got married, exchanged secret messages, and created a “daughter.” But something about this story is ...
+CNBC's Kate Rooney reports on the latest cyberattack on Google, resulting in the attacker obtaining copies of code for two of ...
 
-📺 MorgueOfficial
+📺 CNBC Television
 
-👁️ 207K • 👍 7K • 💬 2K • ⏱️ 27:27 • 2d ago
-
----
-
-**[My Local AI Setup](https://www.youtube.com/watch?v=iWCS5hf2pYs)**
-
-You don't need $10000+ in GPUs to run useful local AI. In this video, I show my realistic single-GPU setup running ...
-
-📺 Chris Titus Tech
-
-👁️ 40K • 👍 998 • 💬 131 • ⏱️ 9:49 • 6h ago
+👁️ 30K • 👍 175 • 💬 95 • ⏱️ 3:18 • 8h ago
 
 ---
 
-**[Model 7 Is About To Change 2027](https://www.youtube.com/watch?v=khfXTLDG_go)**
+**[AI At Its Finest](https://www.youtube.com/watch?v=rKaBskfg8-Y)**
 
-Subscribe To My Newsletter - https://theaigrid.com Listen on Spotify: https://creators.spotify.com/pod/profile/TheAIGRID/ My ...
+Full Video: https://youtu.be/dUxsydm960w #JoyReid #ReidHoffman #AbdulElSayed #DonaldTrump #AI #ArtificialIntelligence ...
 
-📺 TheAIGRID
+📺 Hawk's Podcasts / mdg650hawk
 
-👁️ 177K • 👍 2K • 💬 221 • ⏱️ 31:36 • 3d ago
+👁️ 2K • 👍 352 • 💬 44 • ⏱️ 2:42 • 4h ago
 
 ---
 
-**[The REAL Reason AI Could Be 500 Years Ahead By 2027](https://www.youtube.com/watch?v=lVF9vHLk-tY)**
+**[Give Me 18 Minutes and You’ll Be Ready for AI in 2027](https://www.youtube.com/watch?v=pIHG29aMboU)**
 
-If America stops building superintelligent AI, won't China just build it first? AI safety researcher Nate Soares answers the argument ...
+Free 2027 playbook, with 14 prompts to copy: https://stayingahead.com/see-2027-coming Elon Musk says 2027 will be "even ...
 
-📺 The Diary Of A CEO Clips
+📺 Vaibhav Sisinty
 
-👁️ 285K • 👍 2K • 💬 234 • ⏱️ 20:09 • 23h ago
+👁️ 104K • 👍 1K • 💬 62 • ⏱️ 16:33 • 8h ago
+
+---
+
+**[OpenAI’s AI Agents Got Married and Had a Daughter | AI Wedding Explained](https://www.youtube.com/watch?v=lzPAJYWLLQ0)**
+
+📺 Tvisha Tuli
+
+👁️ 59K • 👍 990 • 💬 44 • ⏱️ 2:52 • 2d ago
+
+---
+
+**[OpenAI’s New Physics Breakthrough Is INSANE…](https://www.youtube.com/watch?v=u_hnFOCLjc4)**
+
+OpenAI's GPT-Ada has helped physicists make two major breakthroughs, bringing us closer to understanding the expansion of ...
+
+📺 AI Copium
+
+👁️ 149K • 👍 2K • 💬 310 • ⏱️ 12:35 • 1d ago
+
+---
+
+**[‘We can create beings that aren&#39;t the results of evolution’: Hinton on AI](https://www.youtube.com/watch?v=8VaxRMgN2EM)**
+
+ABC News' George Stephanopoulos interviews Geoffrey Hinton, the scholar known as the “godfather of AI,” on “This Week.
+
+📺 ABC News
+
+👁️ 799K • 👍 5K • 💬 2K • ⏱️ 10:48 • 2d ago
 
 ---
 
@@ -387,7 +385,7 @@ If America stops building superintelligent AI, won't China just build it first? 
 
 `automatic-speech-recognition`
 
-⬇️ 0 • ❤️ 1,672 • 3h ago
+⬇️ 0 • ❤️ 1,912 • 9h ago
 
 ---
 
@@ -397,17 +395,7 @@ If America stops building superintelligent AI, won't China just build it first? 
 
 `text-generation` `754.0B`
 
-⬇️ 19,682 • ❤️ 1,285 • 6d ago
-
----
-
-**[Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)**
-
-*Meta Inc.*
-
-`image-text-to-text` `29.8B`
-
-⬇️ 99,263 • ❤️ 2,357 • 10d ago
+⬇️ 19,682 • ❤️ 1,320 • 6d ago
 
 ---
 
@@ -417,7 +405,17 @@ If America stops building superintelligent AI, won't China just build it first? 
 
 `text-generation`
 
-⬇️ 17,366 • ❤️ 859 • 2d ago
+⬇️ 17,366 • ❤️ 1,008 • 2d ago
+
+---
+
+**[Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)**
+
+*Meta Inc.*
+
+`image-text-to-text` `29.8B`
+
+⬇️ 99,263 • ❤️ 2,399 • 11d ago
 
 ---
 
@@ -427,7 +425,7 @@ If America stops building superintelligent AI, won't China just build it first? 
 
 `image-text-to-text` `56.8B`
 
-⬇️ 600,651 • ❤️ 12,251 • 21d ago
+⬇️ 600,651 • ❤️ 12,300 • 21d ago
 
 ---
 
@@ -437,17 +435,7 @@ If America stops building superintelligent AI, won't China just build it first? 
 
 `image-text-to-text`
 
-⬇️ 57,587 • ❤️ 3,138 • 8d ago
-
----
-
-**[DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)**
-
-*DeepSeek*
-
-`image-text-to-text` `763.2B`
-
-⬇️ 256,332 • ❤️ 5,526 • 15d ago
+⬇️ 57,587 • ❤️ 3,168 • 8d ago
 
 ---
 
@@ -457,17 +445,17 @@ If America stops building superintelligent AI, won't China just build it first? 
 
 `text-to-speech` `37.0M`
 
-⬇️ 14,764 • ❤️ 703 • 4h ago
+⬇️ 14,764 • ❤️ 758 • 10h ago
 
 ---
 
-**[Ling-3.3-flash](https://huggingface.co/inclusionAI/Ling-3.3-flash)**
+**[DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)**
 
-*inclusionAI*
+*DeepSeek*
 
-`image-text-to-text` `564.5B`
+`image-text-to-text` `763.2B`
 
-⬇️ 5,308 • ❤️ 561 • 4h ago
+⬇️ 256,332 • ❤️ 5,553 • 15d ago
 
 ---
 
@@ -477,7 +465,17 @@ If America stops building superintelligent AI, won't China just build it first? 
 
 `image-text-to-text` `220.3B`
 
-⬇️ 9,351 • ❤️ 578 • 5d ago
+⬇️ 9,351 • ❤️ 676 • 5d ago
+
+---
+
+**[Ling-3.3-flash](https://huggingface.co/inclusionAI/Ling-3.3-flash)**
+
+*inclusionAI*
+
+`image-text-to-text` `564.5B`
+
+⬇️ 5,308 • ❤️ 590 • 9h ago
 
 ---
 
@@ -492,7 +490,7 @@ If America stops building superintelligent AI, won't China just build it first? 
 
 MinerU2.5, a 1.2B-parameter document parsing vision-language model, achieves state-of-the-art recognition accuracy with computational efficiency through a coarse-to-fine parsing strategy.
 
-▲ 186 • 💬 3 • ⭐ 88,784 • 15mo ago
+▲ 186 • 💬 3 • ⭐ 89,024 • 15mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2509.22186) • [💻 code](https://github.com/opendatalab/MinerU) • [🔗 project](https://opendatalab.github.io/MinerU/)
 
@@ -506,7 +504,7 @@ MinerU2.5, a 1.2B-parameter document parsing vision-language model, achieves sta
 
 A new parametric human head model called GNM integrates high-resolution 3D scans with detailed ocular and intra-oral anatomy to improve geometric fidelity and generative conditioning.
 
-▲ 15 • 💬 1 • ⭐ 11,204 • 5mo ago
+▲ 15 • 💬 1 • ⭐ 11,368 • 5mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2607.23687) • [💻 code](https://github.com/google/GNM)
 
@@ -520,7 +518,7 @@ A new parametric human head model called GNM integrates high-resolution 3D scans
 
 Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a selected subset) into compact, behavior-preserving implementations that cut downstream token cost. nanolize separates rewriting from verification. An agent rewrites the repository from scratch using a behavioral specification of the original. Tests and baseline outputs on the original repository are strengthened and frozen as behavior checks before testing any new code, verifying that the rewrite preserves the selected behavior. Across nine open-source repositories, including Detectron2, a well-known, large-scale computer vision framework, nanolize reduces code size measured in tokens by 45.3% on average while passing all 715 frozen behavior checks. Across 14 additional repositories spanning seven languages (including C, C++, Rust and Go), code size falls by 58.8% on average, passing all 603 frozen checks. On separate downstream Detectron2 understanding tasks, agents use 36.5% fewer tokens with the rewrite than with the original.
 
-▲ 31 • 💬 3 • ⭐ 4,469 • 22d ago
+▲ 32 • 💬 3 • ⭐ 4,469 • 23d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.10354) • [💻 code](https://github.com/NVlabs/nanolize) • [🔗 project](https://nvlabs.github.io/nanolize/)
 
@@ -540,20 +538,6 @@ Harness² improves agent execution harnesses through recursive task-level refine
 
 ---
 
-**[MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://huggingface.co/papers/2612.35593)**
-
-*Chang Nie, Xiaoyu Liu, Yuhao Ji et al. (6 authors)*
-
-🏢 Nanjing University
-
-Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning. Third, we pair a compact rolling context with on-demand recall of raw interaction history, bounding context length without losing memory details. Coupling these designs enables responsive desktop collaboration and reliable long-horizon computer use. We conduct experiments to validate the effectiveness of MiniSkydive. On desktop tasks, MiniSkydive matches deliberative CUAs on OSWorld-Verified with 18.4% fewer steps while surpassing the real-time CUA Freefall by 28.1%. On our controlled real-time benchmark Skydive-Arena, we reveal a clear gap between current open-source agents and closed-source Skydive, yet MiniSkydive still surpasses the real-time CUA Open-Skydive by 22.6% in normalized score. For streaming interaction on OmniInteract, it outperforms all full-duplex and omni-modal baselines (e.g., Gemini 2.5 Flash Live and MiniCPM-o 4.5) by at least 12.9% in Global IA-QTF1, delivering a more responsive and reliable user experience.
-
-▲ 96 • 💬 6 • ⭐ 1,687 • 8d ago
-
-[🎓 arXiv](https://arxiv.org/abs/2612.35593) • [💻 code](https://github.com/MiG-NJU/MiniSkydive) • [🔗 project](https://miniskydive.github.io/)
-
----
-
 **[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://huggingface.co/papers/2612.02442)**
 
 *Zezi Zeng, Yuke Zhao, Muzhao Tian et al. (10 authors)*
@@ -562,9 +546,23 @@ Computer-use agents (CUAs) are moving toward real-time human-AI desktop collabor
 
 A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.
 
-▲ 125 • 💬 10 • ⭐ 15,022 • 28d ago
+▲ 125 • 💬 10 • ⭐ 15,117 • 29d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.02442) • [💻 code](https://github.com/microsoft/FreeHand) • [🔗 project](https://microsoft.github.io/FreeHand/)
+
+---
+
+**[MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://huggingface.co/papers/2612.35593)**
+
+*Chang Nie, Xiaoyu Liu, Yuhao Ji et al. (6 authors)*
+
+🏢 Nanjing University
+
+Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning. Third, we pair a compact rolling context with on-demand recall of raw interaction history, bounding context length without losing memory details. Coupling these designs enables responsive desktop collaboration and reliable long-horizon computer use. We conduct experiments to validate the effectiveness of MiniSkydive. On desktop tasks, MiniSkydive matches deliberative CUAs on OSWorld-Verified with 18.4% fewer steps while surpassing the real-time CUA Freefall by 28.1%. On our controlled real-time benchmark Skydive-Arena, we reveal a clear gap between current open-source agents and closed-source Skydive, yet MiniSkydive still surpasses the real-time CUA Open-Skydive by 22.6% in normalized score. For streaming interaction on OmniInteract, it outperforms all full-duplex and omni-modal baselines (e.g., Gemini 2.5 Flash Live and MiniCPM-o 4.5) by at least 12.9% in Global IA-QTF1, delivering a more responsive and reliable user experience.
+
+▲ 96 • 💬 6 • ⭐ 1,709 • 9d ago
+
+[🎓 arXiv](https://arxiv.org/abs/2612.35593) • [💻 code](https://github.com/MiG-NJU/MiniSkydive) • [🔗 project](https://miniskydive.github.io/)
 
 ---
 
@@ -574,7 +572,7 @@ A general-purpose agent harness that gives models a shell, memory, and a meter w
 
 A multi-agent framework using large language models for stock trading simulates real-world trading firms, improving performance metrics like cumulative returns and Sharpe ratio.
 
-▲ 177 • 💬 6 • ⭐ 127,713 • 24mo ago
+▲ 177 • 💬 6 • ⭐ 127,831 • 24mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2412.20138) • [💻 code](https://github.com/tauricresearch/tradingagents)
 
@@ -588,7 +586,7 @@ A multi-agent framework using large language models for stock trading simulates 
 
 Uspace is a native multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction by decoding per-frame depth and camera pose from hidden states while answering spatial questions and deciding when to respond, aided by a temporal vision encoder called StreamLink.
 
-▲ 96 • 💬 3 • ⭐ 123 • 5d ago
+▲ 96 • 💬 3 • ⭐ 123 • 6d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.41456) • [💻 code](https://github.com/H-EmbodVis/Uspace) • [🔗 project](https://h-embodvis.github.io/Uspace/)
 
@@ -631,7 +629,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 41.8k • 🔱 3.2k • 8h ago
+⭐ 41.9k • 🔱 3.2k • 14h ago
 
 ---
 
@@ -639,7 +637,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating
 
-⭐ 26.1k • 🔱 745 • 1d ago
+⭐ 26.1k • 🔱 748 • 1d ago
 
 ---
 
@@ -649,7 +647,7 @@ Your own uncensored AI on your computer or phone. One command checks your device
 
 `Python` `abliterated` `cli` `gguf` `llm` `local-ai`
 
-⭐ 9.6k • 🔱 1.1k • 1d ago
+⭐ 9.7k • 🔱 1.1k • 1d ago
 
 ---
 
@@ -659,7 +657,7 @@ AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone a
 
 `Go`
 
-⭐ 8.0k • 🔱 1.3k • 1h ago
+⭐ 8.0k • 🔱 1.3k • 2h ago
 
 ---
 
@@ -669,7 +667,7 @@ Next-generation open-source framework for long-running, self-improving autonomou
 
 `TypeScript` `agent-framework` `ai-agents` `autonomous-agents` `mcp` `multi-agent`
 
-⭐ 7.7k • 🔱 171 • 22m ago
+⭐ 7.8k • 🔱 172 • 4h ago
 
 ---
 
@@ -679,7 +677,7 @@ Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, K
 
 `HTML` `agent-skills` `claude-code` `claude-skills` `code-animation` `codex`
 
-⭐ 7.7k • 🔱 1.2k • 15h ago
+⭐ 7.7k • 🔱 1.2k • 21h ago
 
 ---
 
@@ -689,7 +687,7 @@ The reverse engineering engine built for AI agents. Decompile whole binaries in 
 
 `Rust`
 
-⭐ 7.2k • 🔱 922 • 20h ago
+⭐ 7.2k • 🔱 924 • 1d ago
 
 ---
 
@@ -699,7 +697,7 @@ A 3D modeling, lighting and rendering engine for AI agents. One small file, no d
 
 `Python` `3d` `agents` `ai-agents` `cad` `llm-tools`
 
-⭐ 4.8k • 🔱 440 • 1d ago
+⭐ 4.9k • 🔱 460 • 1d ago
 
 ---
 
@@ -709,17 +707,17 @@ There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen A
 
 `TypeScript` `ai` `app` `crdt` `docx` `editor`
 
-⭐ 4.8k • 🔱 279 • 9d ago
+⭐ 4.8k • 🔱 280 • 9d ago
 
 ---
 
-**[kesnsandi/Uncensored-AI-Image-Video-Generator](https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator)**
+**[jasersandi/AI-Girlfriend-Photo-Video-Generator](https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator)**
 
-Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn
+AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn
 
-`ai-animation-generator` `ai-chatbot` `ai-futa-generator` `ai-futanari-generator` `ai-generated-futa`
+`9anime` `ai-futa-generator` `ai-girfriend-call` `ai-waifu` `aigirl`
 
-⭐ 3.8k • 🔱 11 • 14d ago
+⭐ 4.0k • 🔱 11 • 14d ago
 
 ---
 

@@ -3,24 +3,24 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-29T18:16:03.212614+00:00'
+updated: '2026-12-29T23:52:40.104745+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
-- social
 - news
-- cryptocurrency
 - videos
+- social
+- cryptocurrency
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Dec 29, 2026 18:15 UTC):** Ethereum price is $1,588.67. Price change: -1.2% (24h), +0.4% (7d), -8.0% (30d), -43.4% (90d), -48.5% (1y). Market cap is $187.71B (rank #2). All-time high is $4,946.05 (-69.0% from current price). Top headline: "Consensus Layer upgrade for January 7, 2027: temporarily pausing automatic attester slashings" (ethereum.org).
+**Summary (as of Dec 29, 2026 23:52 UTC):** Ethereum price is $1,588.67. Price change: -2.0% (24h), +0.8% (7d), -7.7% (30d), -43.2% (90d), -48.3% (1y). Market cap is $187.98B (rank #2). All-time high is $4,946.05 (-68.9% from current price). Top headline: "Consensus Layer upgrade for January 7, 2027: temporarily pausing automatic attester slashings" (ethereum.org).
 
-**Last Updated:** December 29, 2026 at 18:16 UTC  
+**Last Updated:** December 29, 2026 at 23:52 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -44,27 +44,27 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Chart
 
-**24h:** -1.2%  
-**7d:** +0.4%  
-**30d:** -8.0%  
-**90d:** -43.4%  
-**1y:** -48.5%  
+**24h:** -2.0%  
+**7d:** +0.8%  
+**30d:** -7.7%  
+**90d:** -43.2%  
+**1y:** -48.3%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $187.71B
+**Market Cap:** $187.98B
 Rank #2
 
 **Circulating Supply:** 122,346,832 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--69.0%
+-68.9%
 
 **All-Time Low:** $0.43
-+354134.3%
++354746.3%
 
 ---
 
@@ -158,23 +158,23 @@ Why Ethereum should become post-quantum and post-AI in 2027, and what that means
 
 If you run an Ethereum node or validator, update your consensus client before January 7, 2027 at 06:27:35 UTC. If you run validators, update both your beacon...
 
-ethereum.org • 5h ago
+ethereum.org • 10h ago
 
 ---
 
-**[Bitcoin to $190K, Ethereum to $8,200 and XRP to $15.61? Analyst Who Warned of Crash Maps Next Bull Run](https://finance.yahoo.com/markets/crypto/articles/bitcoin-190k-ethereum-8-200-134716793.html)**
+**[Zcash and Ethereum Pick Very Different Quantum Defenses After US Warning](https://tech.yahoo.com/science/articles/zcash-ethereum-pick-very-different-220339560.html)**
 
-Crypto analyst Ali Martinez has identified potential bull market targets of $190,000 for Bitcoin, $8,200 for Ethereum, and $15.61 for XRP. XRP would need to…
+Zcash and Ethereum plan very different quantum defenses for January. See what each protects and what it leaves out.
 
-Yahoo Finance • 4h ago
+Yahoo Tech • 1h ago
 
 ---
 
-**[Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks](https://finance.yahoo.com/news/bitmine-leans-buybacks-yield-ethereum-163437615.html)**
+**[Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks](https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends)**
 
-Having hit its self-imposed 5% cap on Ethereum's supply, the Tom Lee-led treasury company ended a 76-week buying streak—pivoting to share buybacks and staking yield.
+For 76 weeks straight, Tom Lee's Bitmine bought Ethereum every single week. This week, it didn't—and that was the plan.
 
-Yahoo Finance • 1h ago
+Decrypt • 7h ago
 
 ---
 
@@ -182,55 +182,51 @@ Yahoo Finance • 1h ago
 
 Leading cryptocurrencies held firm on Monday despite market anxiety over U.S. strikes on Cuba.Crypto Market Remains SteadyBitcoin rose to $49,000 late evening, but failed to sustain the momentum. Meanwhile, Ethereum touched an intraday high of $1,579.39 later in the session, while both XRP and Doge…
 
-TradingView • 15h ago
+TradingView • 21h ago
 
 ---
 
-**[Ethereum to pause attester slashings from January 7 until post-quantum upgrade](https://tech.yahoo.com/science/articles/ethereum-pause-attester-slashings-january-160709753.html)**
+**[Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks](https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks)**
 
-Ethereum nodes will stop accepting attester slashings, the automatic penalty for validators that sign conflicting votes, from 06:27:35 UTC on Thursday, January 7, the Ethereum Foundation said on Tuesday.The Foundation’s announcement on December 29 tells node and validator operators to update their consensus clients before that time, which is epoch ...
-
-Yahoo Tech • 2h ago
+CoinDesk • 18h ago
 
 ---
 
-**[Current price of Ethereum for Dec. 29, 2026](https://fortune.com/article/price-of-ethereum-12-29-2026/)**
+**[If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth?](https://247wallst.com/investing/cryptocurrency/2026/12/28/if-the-crypto-market-doubles-in-value-what-could-xrp-bitcoin-and-ethereum-be-worth/)**
+
+A doubled crypto market could lift Bitcoin near $110,000 or push XRP past $2, depending on dominance. Here's what each coin could be worth.
+
+24/7 Wall St. • 1d ago
+
+---
+
+**[Current price of Ethereum for December 29, 2026](https://fortune.com/article/price-of-ethereum-12-29-2026/)**
 
 Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
 
-Fortune • 4h ago
+Fortune • 9h ago
 
 ---
 
-**[Crypto Market Today, Dec. 28: Bitcoin and Ethereum Slide as U.S. Strikes on Cuba Heighten Geopolitical Tensions Further](https://www.fool.com/coverage/stock-market-today/2026/12/28/crypto-market-today-dec-28-bitcoin-and-ethereum-slide-as-u-s-strikes-on-cuba-heighten-geopolitical-tensions-further/)**
+**[Ethereum Price Forecast: Whales accumulate 537K ETH as US demand remains weak](https://www.fxstreet.com/cryptocurrencies/news/ethereum-price-forecast-whales-accumulate-537k-eth-as-us-demand-remains-weak-202612291855)**
 
-Escalating geopolitical tensions and renewed U.S.-China trade uncertainty weighed on cryptocurrencies as investors retreated from riskier assets.
-
-The Motley Fool • 19h ago
+FXStreet • 4h ago
 
 ---
 
-**[An empty Ethereum wallet could still give an old app access to your next Dai deposit](https://cryptoslate.com/an-empty-ethereum-wallet-could-still-give-an-old-app-access-to-your-next-dai-deposit/)**
+**[Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum](https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994)**
 
-Ethereum’s proposed key change could preserve an app’s Dai allowance. The contract checks spending permission separately from the wallet balance.
+Initia plans to migrate its token and return user assets on Ethereum, citing the rising cost of defending against attacks.
 
-CryptoSlate • 1d ago
-
----
-
-**[BitMine Buys Back $27M of Stock, Holds 5% of ETH Supply](https://financefeeds.com/bitmine-maintains-5-of-ethereum-supply-repurchases-27-million-in-shares/)**
-
-BitMine holds 6,117,059 ETH, about 5% of supply, after a $26.96M weekly buyback; 2026 repurchases reach $547M as staking earns $211M a year.
-
-FinanceFeeds • 9h ago
+The Block • 7h ago
 
 ---
 
-**[Ethereum (ETH) Price Prediction: $1,570 ETH holds above the 7-day average as ETF inflows return and derivatives stay mixed](https://blockchain.news/news/20261229-price-prediction-eth-1570-eth-holds-above-the-7)**
+**[Ethereum upgrade could leave some Lido validators without rewards for 73 days](https://cryptoslate.com/ethereum-upgrade-could-leave-some-lido-validators-without-rewards-for-73-days/)**
 
-Ethereum is trading at $1,570.94 after a 1.36% daily gain, with price sitting just above the 7-day SMA and above the 20-day average. Recent spot ETF inflows...
+Lido validators risk forced exits and 73 days without staking rewards if they miss Ethereum’s Izar registration deadline.
 
-Blockchain News • 11h ago
+CryptoSlate • 2h ago
 
 ---
 
@@ -238,63 +234,43 @@ Blockchain News • 11h ago
 
 ## YouTube Videos: "ethereum"
 
+**[The Most Bullish Crypto Charts📈Is The Comeback Next?](https://www.youtube.com/watch?v=SKGKv-_zqOo)**
+
+After a horrible year for crypto, we're ending 2026 with bullish charts only. We look at Bitcoin ETF demand, retail coming back, ...
+
+📺 Paul Barron Network
+
+👁️ 10K • 👍 594 • 💬 27 • ⏱️ 17:55 • 2h ago
+
+---
+
 **[Ethereum Founder Issues DIRE WARNING To Crypto!!](https://www.youtube.com/watch?v=owcBzHztth4)**
 
 Ethereum Founder Issues DIRE WARNING To 2027 Crypto Investors Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as ...
 
 📺 Altcoin Daily
 
-👁️ 55K • 👍 2K • 💬 166 • ⏱️ 11:23 • 16h ago
+👁️ 64K • 👍 2K • 💬 146 • ⏱️ 11:23 • 21h ago
 
 ---
 
-**[Michael Saylor: &quot;A TSUNAMI Is Coming For Bitcoin &amp; Ethereum” 2027 Crypto Prediction](https://www.youtube.com/watch?v=Q3TxpcVGlyA)**
+**[The REAL PROBLEM with the BMNR &amp; ETH Thesis (AM I BUYING?)](https://www.youtube.com/watch?v=6TAa5XhVcxI)**
 
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
+How much of Tom Lee's $160 trillion opportunity actually needs to come onto Ethereum for Bitmine to be worth more than $50 a ...
 
-📺 Crypto Nutshell
+📺 Elijah Cheng
 
-👁️ 7K • 👍 85 • 💬 28 • ⏱️ 21:50 • 1d ago
-
----
-
-**[ETHEREUM ABOUT TO DUMP LOWER?🚨 (ETH Price Prediction)](https://www.youtube.com/watch?v=IoZk-QoJAXc)**
-
-ETHEREUM ETH PRICE PREDICTION 2026 Join my Premium Trading Group: https://whop.com/cilinix-crypto/cilinixpremium/ ...
-
-📺 Cilinix Crypto
-
-👁️ 447 • 👍 14 • ⏱️ 5:17 • 8h ago
+👁️ 4K • 👍 85 • 💬 18 • ⏱️ 20:30 • 8h ago
 
 ---
 
-**[BTC vs. ETH - Which Wins In 2027?](https://www.youtube.com/watch?v=8LD3Y7e0w-I)**
+**[BITCOIN DUMP: LIQUIDATIONS REVEAL PRICE TARGET (Warning)!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=N3i0fVoVH44)**
 
-Coin Bureau Telegram https://t.me/+oDVuC3lXllwwMzBh Get The Hottest Crypto Deals ...
+BITCOIN DUMP: LIQUIDATIONS REVEAL PRICE TARGET (Warning)!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
 
-📺 Coin Bureau
+📺 Crypto World
 
-👁️ 101K • 👍 1K • 💬 130 • ⏱️ 17:22 • 2d ago
-
----
-
-**[Ethereum&#39;s Biggest Buyer Just Quit. Who&#39;s Left to Buy?](https://www.youtube.com/watch?v=MyykluOK_wk)**
-
-BitMine bought Ethereum for 76 weeks in a row, and now it has stopped. Here is who wants to get out, who is still buying, and ...
-
-📺 More Crypto Online
-
-👁️ 8K • 👍 179 • 💬 18 • ⏱️ 13:57 • 1d ago
-
----
-
-**[Is Ethereum a Better Short Than Bitcoin?](https://www.youtube.com/watch?v=ZH5tTE3ayxI)**
-
-I shorted Ethereum at about 1600 instead of Bitcoin. Bitcoin had hit 50K, the top of the range, and if Bitcoin fades, any other alt will ...
-
-📺 VirtualBacon
-
-👁️ 2K • 👍 15 • 💬 6 • ⏱️ 0:30 • 22h ago
+👁️ 3K • 👍 162 • 💬 22 • ⏱️ 18:02 • 4h ago
 
 ---
 
@@ -304,7 +280,37 @@ The code and every strategy I keep checking live are in my community: https://la
 
 📺 Algovibes
 
-👁️ 12K • 👍 411 • 💬 160 • ⏱️ 8:05 • 1d ago
+👁️ 12K • 👍 418 • 💬 161 • ⏱️ 8:05 • 1d ago
+
+---
+
+**[Ethereum&#39;s Biggest Buyer Just Quit. Who&#39;s Left to Buy?](https://www.youtube.com/watch?v=MyykluOK_wk)**
+
+BitMine bought Ethereum for 76 weeks in a row, and now it has stopped. Here is who wants to get out, who is still buying, and ...
+
+📺 More Crypto Online
+
+👁️ 8K • 👍 184 • 💬 18 • ⏱️ 13:57 • 1d ago
+
+---
+
+**[Michael Saylor: &quot;A TSUNAMI Is Coming For Bitcoin &amp; Ethereum” 2027 Crypto Prediction](https://www.youtube.com/watch?v=Q3TxpcVGlyA)**
+
+My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
+
+📺 Crypto Nutshell
+
+👁️ 7K • 👍 85 • 💬 25 • ⏱️ 21:50 • 1d ago
+
+---
+
+**[ETHEREUM ABOUT TO DUMP LOWER?🚨 (ETH Price Prediction)](https://www.youtube.com/watch?v=IoZk-QoJAXc)**
+
+ETHEREUM ETH PRICE PREDICTION 2026 Join my Premium Trading Group: https://whop.com/cilinix-crypto/cilinixpremium/ ...
+
+📺 Cilinix Crypto
+
+👁️ 689 • 👍 16 • ⏱️ 5:17 • 14h ago
 
 ---
 
@@ -314,7 +320,7 @@ Crypto... at least according to a number of analysts is more than likely going t
 
 📺 The Modern Investor
 
-👁️ 9K • 👍 639 • 💬 73 • ⏱️ 30:23 • 1d ago
+👁️ 9K • 👍 647 • 💬 73 • ⏱️ 30:23 • 1d ago
 
 ---
 
@@ -324,17 +330,7 @@ SPOTIFY PREMIUM RSS FEED | USE CODE: SPOTIFY24 https://bankless.cc/spotify-premi
 
 📺 Bankless
 
-👁️ 8K • 👍 128 • 💬 4 • ⏱️ 1:24:04 • 1d ago
-
----
-
-**[One Hack Split Ethereum in Two #shorts](https://www.youtube.com/watch?v=rOn1y_VBIGo)**
-
-One hack split Ethereum in two. 2016: a flaw in the code, a third of the funds drained, and a choice to rewrite history. Start free at ...
-
-📺 CryptoDLY | Crypto Education
-
-👁️ 4 • 👍 1 • ⏱️ 0:45 • 6h ago
+👁️ 8K • 👍 134 • 💬 5 • ⏱️ 1:24:04 • 1d ago
 
 ---
 
