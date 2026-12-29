@@ -3,24 +3,24 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-29T02:48:13.439350+00:00'
+updated: '2026-12-29T10:30:26.171335+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
 - social
-- news
-- videos
 - cryptocurrency
+- videos
+- news
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Dec 29, 2026 02:48 UTC):** Ethereum price is $1,584.52. Price change: +0.5% (24h), +3.1% (7d), -5.5% (30d), -41.9% (90d), -47.1% (1y). Market cap is $192.53B (rank #2). All-time high is $4,946.05 (-68.2% from current price). Top headline: "If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth?" (24/7 Wall St.).
+**Summary (as of Dec 29, 2026 10:30 UTC):** Ethereum price is $1,588.67. Price change: +1.9% (24h), +2.1% (7d), -6.4% (30d), -42.4% (90d), -47.6% (1y). Market cap is $190.42B (rank #2). All-time high is $4,946.05 (-68.5% from current price). Top headline: "If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth?" (24/7 Wall St.).
 
-**Last Updated:** December 29, 2026 at 02:48 UTC  
+**Last Updated:** December 29, 2026 at 10:30 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -38,33 +38,33 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Price
 
-### $1,584.52
+### $1,588.67
 
 ---
 
 ## Ethereum Chart
 
-**24h:** +0.5%  
-**7d:** +3.1%  
-**30d:** -5.5%  
-**90d:** -41.9%  
-**1y:** -47.1%  
+**24h:** +1.9%  
+**7d:** +2.1%  
+**30d:** -6.4%  
+**90d:** -42.4%  
+**1y:** -47.6%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $192.53B
+**Market Cap:** $190.42B
 Rank #2
 
 **Circulating Supply:** 122,346,832 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--68.2%
+-68.5%
 
 **All-Time Low:** $0.43
-+363344.9%
++359365.5%
 
 ---
 
@@ -158,13 +158,13 @@ Why Ethereum should become post-quantum and post-AI in 2027, and what that means
 
 A doubled crypto market could lift Bitcoin near $110,000 or push XRP past $2, depending on dominance. Here's what each coin could be worth.
 
-24/7 Wall St. • 5h ago
+24/7 Wall St. • 12h ago
 
 ---
 
 **[ETH news: Lido pulls $400 million in ether (ETH) from Launchnodes after security scare](https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns)**
 
-CoinDesk • 16h ago
+CoinDesk • 1d ago
 
 ---
 
@@ -180,13 +180,7 @@ Yahoo Finance • 2d ago
 
 Escalating geopolitical tensions and renewed U.S.-China trade uncertainty weighed on cryptocurrencies as investors retreated from riskier assets.
 
-The Motley Fool • 4h ago
-
----
-
-**[Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH stall below $50,000 and $1,600 as XRP slips](https://www.fxstreet.com/cryptocurrencies/news/top-3-price-prediction-bitcoin-ethereum-ripple-btc-eth-stall-below-50-000-and-1-600-as-xrp-slips-202612280354)**
-
-FXStreet • 22h ago
+The Motley Fool • 12h ago
 
 ---
 
@@ -194,15 +188,13 @@ FXStreet • 22h ago
 
 Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
 
-Fortune • 12h ago
+Fortune • 19h ago
 
 ---
 
-**[Ethereum founder calls for slowing down AI development | 'Balance of power hard to restore once lost' | Inshorts](https://inshorts.com/en/news/ethereum-founder-calls-for-slowing-down-ai-development-1798370613339)**
+**[Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH stall below $50,000 and $1,600 as XRP slips](https://www.fxstreet.com/cryptocurrencies/news/top-3-price-prediction-bitcoin-ethereum-ripple-btc-eth-stall-below-50-000-and-1-600-as-xrp-slips-202612280354)**
 
-Ethereum cofounder Vitalik Buterin has called for slowing down development of AI at frontier labs to reduce risks posed by superintelligence. Buterin also said it's important to develop defences while making them easily available to everyone by keeping them open source and not gatekeeping them. He further said the 'balance of power' of the world should be preserved.
-
-Inshorts • 1d ago
+FXStreet • 1d ago
 
 ---
 
@@ -218,15 +210,23 @@ TradingView • 1d ago
 
 Ethereum’s proposed key change could preserve an app’s Dai allowance. The contract checks spending permission separately from the wallet balance.
 
-CryptoSlate • 11h ago
+CryptoSlate • 18h ago
 
 ---
 
-**[Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown](https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874)**
+**[BitMine Buys Back $27M of Stock, Holds 5% of ETH Supply](https://financefeeds.com/bitmine-maintains-5-of-ethereum-supply-repurchases-27-million-in-shares/)**
 
-Grayscale's Zcash fund saw $20.5 million in inflows during the holiday-shortened trading week, topping the modest net inflows for both bitcoin and ether ETFs.
+BitMine holds 6,117,059 ETH, about 5% of supply, after a $26.96M weekly buyback; 2026 repurchases reach $547M as staking earns $211M a year.
 
-The Block • 1d ago
+FinanceFeeds • 1h ago
+
+---
+
+**[Ethereum (ETH) Price Prediction: $1,570 ETH holds above the 7-day average as ETF inflows return and derivatives stay mixed](https://blockchain.news/news/20261229-price-prediction-eth-1570-eth-holds-above-the-7)**
+
+Ethereum is trading at $1,570.94 after a 1.36% daily gain, with price sitting just above the 7-day SMA and above the 20-day average. Recent spot ETF inflows...
+
+Blockchain News • 3h ago
 
 ---
 
@@ -234,13 +234,13 @@ The Block • 1d ago
 
 ## YouTube Videos: "ethereum"
 
-**[Michael Saylor: &quot;A TSUNAMI Is Coming For Bitcoin &amp; Ethereum” 2027 Crypto Prediction](https://www.youtube.com/watch?v=Q3TxpcVGlyA)**
+**[Ethereum Founder Issues DIRE WARNING To Crypto!!](https://www.youtube.com/watch?v=owcBzHztth4)**
 
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
+Ethereum Founder Issues DIRE WARNING To 2027 Crypto Investors Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as ...
 
-📺 Crypto Nutshell
+📺 Altcoin Daily
 
-👁️ 4K • 👍 69 • 💬 5 • ⏱️ 21:50 • 9h ago
+👁️ 35K • 👍 1K • 💬 101 • ⏱️ 11:23 • 8h ago
 
 ---
 
@@ -250,17 +250,7 @@ Coin Bureau Telegram https://t.me/+oDVuC3lXllwwMzBh Get The Hottest Crypto Deals
 
 📺 Coin Bureau
 
-👁️ 89K • 👍 1K • 💬 117 • ⏱️ 17:22 • 1d ago
-
----
-
-**[Can Ethereum Survive AI and Quantum Computers?](https://www.youtube.com/watch?v=5kErRoWt6G0)**
-
-SPOTIFY PREMIUM RSS FEED | USE CODE: SPOTIFY24 https://bankless.cc/spotify-premium --- Ethereum developers are trying ...
-
-📺 Bankless
-
-👁️ 5K • 👍 100 • 💬 3 • ⏱️ 1:24:04 • 15h ago
+👁️ 95K • 👍 1K • 💬 121 • ⏱️ 17:22 • 1d ago
 
 ---
 
@@ -270,7 +260,27 @@ BitMine bought Ethereum for 76 weeks in a row, and now it has stopped. Here is w
 
 📺 More Crypto Online
 
-👁️ 7K • 👍 163 • 💬 13 • ⏱️ 13:57 • 19h ago
+👁️ 8K • 👍 175 • 💬 14 • ⏱️ 13:57 • 1d ago
+
+---
+
+**[Ethereum&#39;s Biggest Buyer Just Quit. Who&#39;s Left to Buy?](https://www.youtube.com/watch?v=cCzS9LeQRWs)**
+
+BitMine bought Ethereum for 76 weeks in a row, and now it has stopped. Here is who wants to get out, who is still buying, and ...
+
+📺 More Crypto Online
+
+👁️ 150 • 👍 3 • ⏱️ 0:32 • 1h ago
+
+---
+
+**[Michael Saylor: &quot;A TSUNAMI Is Coming For Bitcoin &amp; Ethereum” 2027 Crypto Prediction](https://www.youtube.com/watch?v=Q3TxpcVGlyA)**
+
+My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
+
+📺 Crypto Nutshell
+
+👁️ 6K • 👍 79 • 💬 6 • ⏱️ 21:50 • 16h ago
 
 ---
 
@@ -280,17 +290,7 @@ I shorted Ethereum at about 1600 instead of Bitcoin. Bitcoin had hit 50K, the to
 
 📺 VirtualBacon
 
-👁️ 684 • 👍 6 • 💬 2 • ⏱️ 0:30 • 7h ago
-
----
-
-**[Early Retirement With Ripple XRP Ethereum And Bitcoin Whales Are Dominating The Crypto Market](https://www.youtube.com/watch?v=Kv5ck3HN7ZA)**
-
-Crypto... at least according to a number of analysts is more than likely going to have an extremely eventful 2027. It would appear ...
-
-📺 The Modern Investor
-
-👁️ 8K • 👍 598 • 💬 73 • ⏱️ 30:23 • 16h ago
+👁️ 1K • 👍 13 • 💬 2 • ⏱️ 0:30 • 14h ago
 
 ---
 
@@ -300,7 +300,17 @@ BITCOIN WARNING: LIQUIDATION RISK CONFIRMED (New Target)!! - Bitcoin News Today,
 
 📺 Crypto World
 
-👁️ 7K • 👍 212 • 💬 16 • ⏱️ 15:49 • 7h ago
+👁️ 10K • 👍 248 • 💬 22 • ⏱️ 15:49 • 15h ago
+
+---
+
+**[Early Retirement With Ripple XRP Ethereum And Bitcoin Whales Are Dominating The Crypto Market](https://www.youtube.com/watch?v=Kv5ck3HN7ZA)**
+
+Crypto... at least according to a number of analysts is more than likely going to have an extremely eventful 2027. It would appear ...
+
+📺 The Modern Investor
+
+👁️ 9K • 👍 627 • 💬 75 • ⏱️ 30:23 • 1d ago
 
 ---
 
@@ -310,27 +320,17 @@ The code and every strategy I keep checking live are in my community: https://la
 
 📺 Algovibes
 
-👁️ 10K • 👍 354 • 💬 134 • ⏱️ 8:05 • 14h ago
+👁️ 11K • 👍 392 • 💬 142 • ⏱️ 8:05 • 22h ago
 
 ---
 
-**[I Built a AI Crypto Trading Bot With ChatGPT 6.3 Astra | Ethereum Arbitrage](https://www.youtube.com/watch?v=zroeetcX_J0)**
+**[Can Ethereum Survive AI and Quantum Computers?](https://www.youtube.com/watch?v=5kErRoWt6G0)**
 
-Evaluate every Crypto Arbitrage Bot cost, network fee, and smart contract risk before deploying on Ethereum in 9 minutes.
+SPOTIFY PREMIUM RSS FEED | USE CODE: SPOTIFY24 https://bankless.cc/spotify-premium --- Ethereum developers are trying ...
 
-📺 MarcusStein
+📺 Bankless
 
-👁️ 22K • 👍 1K • 💬 26 • ⏱️ 5:46 • 13h ago
-
----
-
-**[Tom Lee Explains Why Ethereum Could Become Money](https://www.youtube.com/watch?v=vvUi0V2JHOs)**
-
-Could Ethereum become more than just a cryptocurrency? Tom Lee explains why he sees ETH as working capital for the digital ...
-
-📺 Crypto Highlights
-
-👁️ 935 • 👍 1 • 💬 1 • ⏱️ 0:41 • 1d ago
+👁️ 7K • 👍 117 • 💬 4 • ⏱️ 1:24:04 • 23h ago
 
 ---
 
