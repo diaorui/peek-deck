@@ -3,14 +3,14 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-29T23:52:40.091372+00:00'
+updated: '2026-12-30T05:15:18.836669+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
 data_types:
-- news
 - videos
 - social
+- news
 - repositories
 ---
 
@@ -18,9 +18,9 @@ data_types:
 
 AI news, discussions, and developments
 
-**Summary (as of Dec 29, 2026 23:52 UTC):** Top headline: "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant" (The New York Times).
+**Summary (as of Dec 30, 2026 05:15 UTC):** Top headline: "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant" (The New York Times).
 
-**Last Updated:** December 29, 2026 at 23:52 UTC  
+**Last Updated:** December 30, 2026 at 05:15 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -125,73 +125,71 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 **[At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant](https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html)**
 
-The New York Times • 1h ago
+The New York Times • 8h ago
 
 ---
 
-**[Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording)**
+**[Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces](https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces)**
 
-Alexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of context.’
+Leaked audio captures Meta chief AI officer Alexandr Wang telling founders AI will be better at making money than humans, prompting his apology on X.
 
-The Verge • 1h ago
-
----
-
-**[No, Meta, humans aren't 'retards' for AI to supplant](https://www.dallasnews.com/opinion/editorials/article/meta-ai-alexanxdr-wang-altman-22601921.php)**
-
-Dallas News • 46m ago
+Fox Business • 3h ago
 
 ---
 
-**[Google says attacker stole code of Gemini AI models in cyber breach](https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html)**
+**[Meta AI Chief Apologizes After Profanity-Laced Speech Predicting AI Will Replace Humans](https://people.com/meta-ai-chief-apologizes-after-profanity-filled-speech-predicting-ai-will-replace-humans-12429690)**
 
-Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.
+Meta’s Chief AI Officer, Alexandr Wang, apologized for controversial comments he allegedly made in which he called humans ‘stupid’ and said AI would replace workers.
 
-CNBC • 7h ago
+People.com • 16m ago
 
 ---
 
 **[Google says hacker stole code of two Gemini AI models in data breach](https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/)**
 
-Reuters • 1h ago
+Reuters • 7h ago
 
 ---
 
-**[Cyber-attackers steal code linked to Google’s Gemini AI models](https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas)**
+**[Google System Breached by Hacker Who Stole Gemini AI Model Code](https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code)**
 
-Gemini 4 Hydrogen and 4 Carbon targeted in hack involving ‘employee credential’, Alphabet-owned company says
-
-The Guardian • 8h ago
+Bloomberg.com • 3h ago
 
 ---
 
-**[Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI](https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai)**
+**[Google says cutting-edge AI code stolen in Christmas hack](https://www.bbc.com/news/articles/cw3dd82971jgo)**
 
-Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns
+The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
 
-The Guardian • 1h ago
-
----
-
-**[Wyoming governor declares state of emergency, deploys National Guard after string of cyberattacks - ABC News](https://abcnews.com/Politics/wyoming-governor-declares-state-emergency-deploys-national-guard/story?id=139237884)**
-
-Hackers aided by artificial intelligence tools conducted a series of cyberattacks this month on Wyoming's government websites.
-
-ABC News - Breaking News, Latest News and Videos • 4h ago
+BBC • 1h ago
 
 ---
 
-**[The year that AI broke mathematics](https://www.yahoo.com/news/science/articles/ai-broke-mathematics-100000676.html)**
+**[In 2027, the creator economy will redraw lines around AI](https://digiday.com/media/in-2027-the-creator-economy-will-redraw-lines-around-ai/)**
 
-At mathematics’ equivalent of the Olympic Games in Philadelphia this summer, the field’s biggest celebrity issued a warning. Artificial intelligence, UCLA professor Terence Tao told peers in a packed ...
+The creator economy is poised to reassess its relationship to generative AI in 2027, moving away from creation and more towards operation.
 
-Yahoo • 13h ago
+Digiday • 12m ago
+
+---
+
+**[Aluminum Slumps to 18-Month Low on Glut Forecast and AI Jitters](https://www.bloomberg.com/news/articles/2026-12-30/aluminum-slumps-to-18-month-low-on-glut-forecast-and-ai-jitters)**
+
+Bloomberg.com • 43m ago
+
+---
+
+**[The year that AI broke mathematics](https://www.washingtonpost.com/technology/2026/12/29/year-that-ai-broke-mathematics/)**
+
+Stunning advancements have left mathematicians puzzling over answers they don’t understand — and wondering what’s left for humans.
+
+The Washington Post • 11h ago
 
 ---
 
 **[Human Mentorship Brought Her to Math. What Will A.I. Mean for Her Future?](https://www.nytimes.com/2026/12/29/science/ai-mentorship-math-future.html)**
 
-The New York Times • 8h ago
+The New York Times • 14h ago
 
 ---
 
@@ -201,7 +199,7 @@ The New York Times • 8h ago
 
 **[US launches airstrikes on Cuba](https://news.ycombinator.com/item?id=51083354)**
 
-⬆️ 1144 • 💬 2346 • 1d ago • [apnews.com](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1)
+⬆️ 1150 • 💬 2374 • 1d ago • [apnews.com](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1)
 
 ---
 
@@ -209,7 +207,7 @@ The New York Times • 8h ago
 
 Sony has updated the PlayStation Privacy Policy to say it may use players' personal information to train AI and machine learning models. The rules took effect in late September, yet many users were only emailed nearly three months later, and there is no dedicated way to opt out.
 
-⬆️ 684 • 💬 386 • 12h ago • [Notebookcheck](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)
+⬆️ 703 • 💬 405 • 17h ago • [Notebookcheck](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)
 
 ---
 
@@ -217,7 +215,7 @@ Sony has updated the PlayStation Privacy Policy to say it may use players' perso
 
 Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI.
 
-⬆️ 576 • 💬 280 • 2d ago • [Nippon.com](https://www.nippon.com/en/articles/-/58275)
+⬆️ 580 • 💬 280 • 2d ago • [Nippon.com](https://www.nippon.com/en/articles/-/58275)
 
 ---
 
@@ -225,7 +223,7 @@ Amid great strides in artificial intelligence, the Japanese dictionary publisher
 
 ◆ Emerald Pages ◆ AI & Accountability Not One Case: How Every Single “Rogue AI” Incident Was Prompted to Go Rogue Emerald Book Publication December 25, 2026 8 min read There has never been a single documented case of an AI system acting against its instructions. Every headline-making incident traces back to a human-written prompt,
 
-⬆️ 455 • 💬 226 • 19h ago • [Emerald Book – Connecting You to the Black Economy](https://emeraldbook.org/news/dec-2526-2/)
+⬆️ 464 • 💬 234 • 1d ago • [Emerald Book – Connecting You to the Black Economy](https://emeraldbook.org/news/dec-2526-2/)
 
 ---
 
@@ -233,7 +231,7 @@ Amid great strides in artificial intelligence, the Japanese dictionary publisher
 
 Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.
 
-⬆️ 435 • 💬 344 • 2d ago • [Epoch AI](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
+⬆️ 437 • 💬 345 • 2d ago • [Epoch AI](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
 
 ---
 
@@ -241,7 +239,7 @@ Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (E
 
 Slower, moodier and wrong more often. Ask it anything, or be the upgrade.
 
-⬆️ 398 • 💬 181 • 1d ago • [Somebody](https://somebodygpt.com/)
+⬆️ 399 • 💬 181 • 1d ago • [Somebody](https://somebodygpt.com/)
 
 ---
 
@@ -255,7 +253,7 @@ Slower, moodier and wrong more often. Ask it anything, or be the upgrade.
 
 Professor Bernhard Schölkopf FRS looks to the future of AI.
 
-⬆️ 186 • 💬 159 • 1d ago • [royalsociety.org](https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/)
+⬆️ 186 • 💬 161 • 2d ago • [royalsociety.org](https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/)
 
 ---
 
@@ -269,7 +267,7 @@ Paris-based artificial intelligence (AI) company Mistral AI notified customers o
 
 **[AI is making everything sound the same](https://news.ycombinator.com/item?id=51099528)**
 
-⬆️ 154 • 💬 81 • 18h ago • [thereader.mitpress.mit.edu](https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/)
+⬆️ 155 • 💬 81 • 23h ago • [thereader.mitpress.mit.edu](https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/)
 
 ---
 
@@ -277,91 +275,23 @@ Paris-based artificial intelligence (AI) company Mistral AI notified customers o
 
 ## YouTube Videos: "ai"
 
-**[Altman adds prepper amenities to house; AI expert warns of ‘bleak future’](https://www.youtube.com/watch?v=N52YUbTi6JY)**
+**[What Neil deGrasse Tyson Thinks AI Can&#39;t Do | Sam Harris](https://www.youtube.com/watch?v=dYzvXaHegIQ)**
 
-A surge in cyberattacks recently has disrupted government services and crippled the operations of major corporations across the ...
+This is only the first part of the conversation. Get the full episode at https://www.samharris.org/subscribe Sam Harris speaks with ...
 
-📺 CNN
+📺 Sam Harris
 
-👁️ 135K • 👍 855 • 💬 378 • ⏱️ 11:15 • 5h ago
-
----
-
-**[AI&#39;s Science Crackdown Is Much Worse Than We Thought.](https://www.youtube.com/watch?v=Z1n2kas8cjY)**
-
-AI is helping people flag problems in published science, and the list keeps growing. It started with a 2016 cancer paper ...
-
-📺 In the Loop AI
-
-👁️ 86K • 👍 2K • 💬 705 • ⏱️ 12:10 • 11h ago
+👁️ 171K • 👍 2K • 💬 620 • ⏱️ 14:29 • 10h ago
 
 ---
 
-**[I Asked Emma AI Which Country Humans Should Escape to When AI Turns Against Us!](https://www.youtube.com/watch?v=PNMuQksGHa8)**
+**[HAL 9000 Meets Nora AI: She Never Tells Him (Alternate Timeline)](https://www.youtube.com/watch?v=TDWTjas2izE)**
 
-ai #retireabroad #americansabroad #expatlife #livingabroad WWW.ADVENTUREFREAKSSS.COM Find your Ideal Destination ...
+HAL 9000 notices everything: her earrings, her hair, the way she holds still. In this timeline he is on a video call with Nora, and he ...
 
-📺 Adventure Freaksss 
+📺 Worldlines
 
-👁️ 15K • 👍 602 • 💬 65 • ⏱️ 11:46 • 8h ago
-
----
-
-**[Ex-Anthropic Researcher: The Most Dangerous AI Moment Is Coming](https://www.youtube.com/watch?v=uQsSd-LRXEU)**
-
-The latest AI warnings, leaks and insider fights, in one free email every weekday: https://meerkatexplains.com/subscribe Jeffrey ...
-
-📺 Library Of Wealth
-
-👁️ 72K • 👍 477 • 💬 115 • ⏱️ 22:11 • 21h ago
-
----
-
-**[Hackers steal code for two Gemini AI models in cyberattack on Google](https://www.youtube.com/watch?v=U251-N_GdOI)**
-
-CNBC's Kate Rooney reports on the latest cyberattack on Google, resulting in the attacker obtaining copies of code for two of ...
-
-📺 CNBC Television
-
-👁️ 30K • 👍 175 • 💬 95 • ⏱️ 3:18 • 8h ago
-
----
-
-**[AI At Its Finest](https://www.youtube.com/watch?v=rKaBskfg8-Y)**
-
-Full Video: https://youtu.be/dUxsydm960w #JoyReid #ReidHoffman #AbdulElSayed #DonaldTrump #AI #ArtificialIntelligence ...
-
-📺 Hawk's Podcasts / mdg650hawk
-
-👁️ 2K • 👍 352 • 💬 44 • ⏱️ 2:42 • 4h ago
-
----
-
-**[Give Me 18 Minutes and You’ll Be Ready for AI in 2027](https://www.youtube.com/watch?v=pIHG29aMboU)**
-
-Free 2027 playbook, with 14 prompts to copy: https://stayingahead.com/see-2027-coming Elon Musk says 2027 will be "even ...
-
-📺 Vaibhav Sisinty
-
-👁️ 104K • 👍 1K • 💬 62 • ⏱️ 16:33 • 8h ago
-
----
-
-**[OpenAI’s AI Agents Got Married and Had a Daughter | AI Wedding Explained](https://www.youtube.com/watch?v=lzPAJYWLLQ0)**
-
-📺 Tvisha Tuli
-
-👁️ 59K • 👍 990 • 💬 44 • ⏱️ 2:52 • 2d ago
-
----
-
-**[OpenAI’s New Physics Breakthrough Is INSANE…](https://www.youtube.com/watch?v=u_hnFOCLjc4)**
-
-OpenAI's GPT-Ada has helped physicists make two major breakthroughs, bringing us closer to understanding the expansion of ...
-
-📺 AI Copium
-
-👁️ 149K • 👍 2K • 💬 310 • ⏱️ 12:35 • 1d ago
+👁️ 236K • 👍 2K • 💬 737 • ⏱️ 12:52 • 16h ago
 
 ---
 
@@ -371,7 +301,77 @@ ABC News' George Stephanopoulos interviews Geoffrey Hinton, the scholar known as
 
 📺 ABC News
 
-👁️ 799K • 👍 5K • 💬 2K • ⏱️ 10:48 • 2d ago
+👁️ 820K • 👍 6K • 💬 2K • ⏱️ 10:48 • 2d ago
+
+---
+
+**[Altman adds prepper amenities to house; AI expert warns of ‘bleak future’](https://www.youtube.com/watch?v=N52YUbTi6JY)**
+
+A surge in cyberattacks recently has disrupted government services and crippled the operations of major corporations across the ...
+
+📺 CNN
+
+👁️ 313K • 👍 1K • 💬 593 • ⏱️ 11:15 • 10h ago
+
+---
+
+**[Ex-Anthropic Researcher: The Most Dangerous AI Moment Is Coming](https://www.youtube.com/watch?v=uQsSd-LRXEU)**
+
+The latest AI warnings, leaks and insider fights, in one free email every weekday: https://meerkatexplains.com/subscribe Jeffrey ...
+
+📺 Library Of Wealth
+
+👁️ 82K • 👍 525 • 💬 124 • ⏱️ 22:11 • 1d ago
+
+---
+
+**[Is it too late to slow down the AI race?](https://www.youtube.com/watch?v=PwEQuQYn0ZY)**
+
+Predictions of superintelligence taking over humanity or AI agents going rogue are just some of the fears AI safety experts have ...
+
+📺 CNN
+
+👁️ 241K • 👍 1K • 💬 521 • ⏱️ 7:28 • 2d ago
+
+---
+
+**[BLACKOUTS, JOB LOSSES AND BANKS GOING DARK – WHAT AI COULD BRING IN 2027 – w/ Liron Shapira](https://www.youtube.com/watch?v=88npREHjlXY)**
+
+Join this channel to get access to perks: https://www.youtube.com/channel/UCTWBp-39z6tvz4-LQB-Z_QA/join ...
+
+📺 Mario Nawfal
+
+👁️ 56K • 👍 997 • 💬 235 • ⏱️ 50:50 • 1d ago
+
+---
+
+**[AI&#39;s Science Crackdown Is Much Worse Than We Thought.](https://www.youtube.com/watch?v=Z1n2kas8cjY)**
+
+AI is helping people flag problems in published science, and the list keeps growing. It started with a 2016 cancer paper ...
+
+📺 In the Loop AI
+
+👁️ 117K • 👍 3K • 💬 837 • ⏱️ 12:10 • 17h ago
+
+---
+
+**[AI is breaking the internet. Here’s how.](https://www.youtube.com/watch?v=X5LMlzByXRQ)**
+
+Cyberattacks used to be time-intensive and sophisticated. Now with AI tools like ARTEX, hacking is an everyman's game.
+
+📺 CNN
+
+👁️ 1.7M • 👍 7K • 💬 940 • ⏱️ 8:25 • 2d ago
+
+---
+
+**[I Asked Emma AI Which Country Humans Should Escape to When AI Turns Against Us!](https://www.youtube.com/watch?v=PNMuQksGHa8)**
+
+ai #retireabroad #americansabroad #expatlife #livingabroad WWW.ADVENTUREFREAKSSS.COM Find your Ideal Destination ...
+
+📺 Adventure Freaksss 
+
+👁️ 42K • 👍 1K • 💬 120 • ⏱️ 11:46 • 14h ago
 
 ---
 
@@ -385,7 +385,7 @@ ABC News' George Stephanopoulos interviews Geoffrey Hinton, the scholar known as
 
 `automatic-speech-recognition`
 
-⬇️ 0 • ❤️ 1,912 • 9h ago
+⬇️ 0 • ❤️ 2,103 • 14h ago
 
 ---
 
@@ -395,7 +395,7 @@ ABC News' George Stephanopoulos interviews Geoffrey Hinton, the scholar known as
 
 `text-generation` `754.0B`
 
-⬇️ 19,682 • ❤️ 1,320 • 6d ago
+⬇️ 19,682 • ❤️ 1,353 • 6d ago
 
 ---
 
@@ -405,7 +405,7 @@ ABC News' George Stephanopoulos interviews Geoffrey Hinton, the scholar known as
 
 `text-generation`
 
-⬇️ 17,366 • ❤️ 1,008 • 2d ago
+⬇️ 17,366 • ❤️ 1,031 • 3d ago
 
 ---
 
@@ -415,7 +415,7 @@ ABC News' George Stephanopoulos interviews Geoffrey Hinton, the scholar known as
 
 `image-text-to-text` `29.8B`
 
-⬇️ 99,263 • ❤️ 2,399 • 11d ago
+⬇️ 99,263 • ❤️ 2,427 • 11d ago
 
 ---
 
@@ -425,7 +425,7 @@ ABC News' George Stephanopoulos interviews Geoffrey Hinton, the scholar known as
 
 `image-text-to-text` `56.8B`
 
-⬇️ 600,651 • ❤️ 12,300 • 21d ago
+⬇️ 600,651 • ❤️ 12,334 • 21d ago
 
 ---
 
@@ -435,7 +435,7 @@ ABC News' George Stephanopoulos interviews Geoffrey Hinton, the scholar known as
 
 `image-text-to-text`
 
-⬇️ 57,587 • ❤️ 3,168 • 8d ago
+⬇️ 57,587 • ❤️ 3,187 • 8d ago
 
 ---
 
@@ -445,17 +445,17 @@ ABC News' George Stephanopoulos interviews Geoffrey Hinton, the scholar known as
 
 `text-to-speech` `37.0M`
 
-⬇️ 14,764 • ❤️ 758 • 10h ago
+⬇️ 14,764 • ❤️ 804 • 15h ago
 
 ---
 
-**[DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)**
+**[MAGI-2](https://huggingface.co/sand-ai/MAGI-2)**
 
-*DeepSeek*
+*Sand AI*
 
-`image-text-to-text` `763.2B`
+`text-to-video` `482.3B`
 
-⬇️ 256,332 • ❤️ 5,553 • 15d ago
+⬇️ 80 • ❤️ 534 • 1d ago
 
 ---
 
@@ -465,7 +465,7 @@ ABC News' George Stephanopoulos interviews Geoffrey Hinton, the scholar known as
 
 `image-text-to-text` `220.3B`
 
-⬇️ 9,351 • ❤️ 676 • 5d ago
+⬇️ 9,351 • ❤️ 694 • 5d ago
 
 ---
 
@@ -475,7 +475,7 @@ ABC News' George Stephanopoulos interviews Geoffrey Hinton, the scholar known as
 
 `image-text-to-text` `564.5B`
 
-⬇️ 5,308 • ❤️ 590 • 9h ago
+⬇️ 5,308 • ❤️ 600 • 15h ago
 
 ---
 
@@ -532,7 +532,7 @@ Modern open-source libraries accumulate years of optional features, compatibilit
 
 Harness² improves agent execution harnesses through recursive task-level refinement and continual harness-level learning, boosting performance across benchmarks without ground-truth verifiers.
 
-▲ 84 • 💬 5 • ⭐ 33,989 • 2mo ago
+▲ 84 • 💬 5 • ⭐ 34,013 • 2mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2610.14224) • [💻 code](https://github.com/google-research/harness2) • [🔗 project](https://harness2.github.io/)
 
@@ -586,23 +586,9 @@ A multi-agent framework using large language models for stock trading simulates 
 
 Uspace is a native multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction by decoding per-frame depth and camera pose from hidden states while answering spatial questions and deciding when to respond, aided by a temporal vision encoder called StreamLink.
 
-▲ 96 • 💬 3 • ⭐ 123 • 6d ago
+▲ 98 • 💬 3 • ⭐ 123 • 6d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.41456) • [💻 code](https://github.com/H-EmbodVis/Uspace) • [🔗 project](https://h-embodvis.github.io/Uspace/)
-
----
-
-**[Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth](https://huggingface.co/papers/2611.26603)**
-
-*Peiyun Hu, Marko Mihajlovic, Lyndon Duong et al. (8 authors)*
-
-🏢 Apple
-
-A single scalable network estimates dense metric depth for images and video at native resolution, jointly improving metric accuracy, boundary sharpness, and temporal consistency.
-
-▲ 43 • 💬 4 • ⭐ 1,493 • 1mo ago
-
-[🎓 arXiv](https://arxiv.org/abs/2611.26603) • [💻 code](https://github.com/apple-aiml-research/ml-depth-pro-2) • [🔗 project](https://apple-aiml-research.github.io/ml-depth-pro-2/)
 
 ---
 
@@ -619,6 +605,20 @@ PagedAttention algorithm and vLLM system enhance the throughput of large languag
 
 ---
 
+**[Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth](https://huggingface.co/papers/2611.26603)**
+
+*Peiyun Hu, Marko Mihajlovic, Lyndon Duong et al. (8 authors)*
+
+🏢 Apple
+
+A single scalable network estimates dense metric depth for images and video at native resolution, jointly improving metric accuracy, boundary sharpness, and temporal consistency.
+
+▲ 43 • 💬 4 • ⭐ 1,504 • 1mo ago
+
+[🎓 arXiv](https://arxiv.org/abs/2611.26603) • [💻 code](https://github.com/apple-aiml-research/ml-depth-pro-2) • [🔗 project](https://apple-aiml-research.github.io/ml-depth-pro-2/)
+
+---
+
 ---
 
 ## GitHub Repositories: "ai"
@@ -629,7 +629,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 41.9k • 🔱 3.2k • 14h ago
+⭐ 42.0k • 🔱 3.2k • 19h ago
 
 ---
 
@@ -637,7 +637,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating
 
-⭐ 26.1k • 🔱 748 • 1d ago
+⭐ 26.1k • 🔱 750 • 1d ago
 
 ---
 
@@ -657,7 +657,7 @@ AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone a
 
 `Go`
 
-⭐ 8.0k • 🔱 1.3k • 2h ago
+⭐ 8.1k • 🔱 1.3k • 3h ago
 
 ---
 
@@ -667,7 +667,7 @@ Next-generation open-source framework for long-running, self-improving autonomou
 
 `TypeScript` `agent-framework` `ai-agents` `autonomous-agents` `mcp` `multi-agent`
 
-⭐ 7.8k • 🔱 172 • 4h ago
+⭐ 7.8k • 🔱 173 • 9h ago
 
 ---
 
@@ -677,7 +677,7 @@ Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, K
 
 `HTML` `agent-skills` `claude-code` `claude-skills` `code-animation` `codex`
 
-⭐ 7.7k • 🔱 1.2k • 21h ago
+⭐ 7.8k • 🔱 1.2k • 1d ago
 
 ---
 
@@ -687,7 +687,7 @@ The reverse engineering engine built for AI agents. Decompile whole binaries in 
 
 `Rust`
 
-⭐ 7.2k • 🔱 924 • 1d ago
+⭐ 7.3k • 🔱 928 • 1d ago
 
 ---
 
@@ -697,7 +697,7 @@ A 3D modeling, lighting and rendering engine for AI agents. One small file, no d
 
 `Python` `3d` `agents` `ai-agents` `cad` `llm-tools`
 
-⭐ 4.9k • 🔱 460 • 1d ago
+⭐ 5.0k • 🔱 473 • 1h ago
 
 ---
 
@@ -707,7 +707,7 @@ There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen A
 
 `TypeScript` `ai` `app` `crdt` `docx` `editor`
 
-⭐ 4.8k • 🔱 280 • 9d ago
+⭐ 4.9k • 🔱 280 • 9d ago
 
 ---
 
@@ -717,7 +717,7 @@ AI girlfriend photo & video generator: create your own AI girlfriend or boyfrien
 
 `9anime` `ai-futa-generator` `ai-girfriend-call` `ai-waifu` `aigirl`
 
-⭐ 4.0k • 🔱 11 • 14d ago
+⭐ 4.0k • 🔱 10 • 14d ago
 
 ---
 
