@@ -103,20 +103,6 @@
       "site_name": "GitHub"
     },
     {
-      "title": "South Korea's largest Bitcoin treasury firm quits BTC as new owner steps in",
-      "url": "https://www.msn.com/en-us/money/economy/south-korea-s-largest-bitcoin-treasury-firm-quits-btc-as-new-owner-steps-in/ar-AA2k8nKq",
-      "hn_url": "https://news.ycombinator.com/item?id=51016496",
-      "author": "petethomas",
-      "points": 1,
-      "num_comments": 0,
-      "created_at": "2026-12-23T00:35:21Z",
-      "object_id": "51016496",
-      "image": null,
-      "description": null,
-      "favicon": "https://www.msn.com/favicon.ico",
-      "site_name": "msn.com"
-    },
-    {
       "title": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
       "url": "https://news.ycombinator.com/item?id=51083576",
       "hn_url": "https://news.ycombinator.com/item?id=51083576",
@@ -131,12 +117,26 @@
       "site_name": null
     },
     {
+      "title": "A new prediction markets",
+      "url": "https://news.ycombinator.com/item?id=51112188",
+      "hn_url": "https://news.ycombinator.com/item?id=51112188",
+      "author": "sovereignSRC",
+      "points": 1,
+      "num_comments": 1,
+      "created_at": "2026-12-29T23:56:54Z",
+      "object_id": "51112188",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": null
+    },
+    {
       "title": "Mosquito biting preferences at a large music festival",
       "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
       "hn_url": "https://news.ycombinator.com/item?id=51092939",
       "author": "bookofjoe",
-      "points": 241,
-      "num_comments": 153,
+      "points": 247,
+      "num_comments": 155,
       "created_at": "2026-12-28T19:36:56Z",
       "object_id": "51092939",
       "image": "https://journals.plos.org/plosntds/article/figure/image?id=10.1371/journal.pntd.0014875.g005&size=inline",
@@ -147,5 +147,5 @@
   ],
   "total_hits": 11,
   "has_metadata": true,
-  "fetched_at": "2026-12-29T23:52:10.041966+00:00"
+  "fetched_at": "2026-12-30T05:14:49.954133+00:00"
 }

@@ -73,7 +73,7 @@
       "num_comments": 5,
       "published_at": "2026-10-08T20:00:00.000Z",
       "github_repo": "https://github.com/google-research/harness2",
-      "github_stars": 33989,
+      "github_stars": 34013,
       "project_page": "https://harness2.github.io/"
     },
     {
@@ -145,31 +145,12 @@
       "hf_url": "https://huggingface.co/papers/2612.41456",
       "arxiv_url": "https://arxiv.org/abs/2612.41456",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41456.png",
-      "upvotes": 96,
+      "upvotes": 98,
       "num_comments": 3,
       "published_at": "2026-12-23T19:00:00.000Z",
       "github_repo": "https://github.com/H-EmbodVis/Uspace",
       "github_stars": 123,
       "project_page": "https://h-embodvis.github.io/Uspace/"
-    },
-    {
-      "id": "2611.26603",
-      "title": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
-      "authors": "Peiyun Hu, Marko Mihajlovic, Lyndon Duong et al. (8 authors)",
-      "organization_name": "apple",
-      "organization_fullname": "Apple",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1653390727490-5dd96eb166059660ed1ee413.jpeg",
-      "summary": "We present Depth Pro 2, an approach to estimating dense metric depth for images and video at full resolution. By analyzing prior methods for monocular depth estimation, we find that they commonly trade off temporal consistency and boundary sharpness: multi-frame methods favor consistency, single-frame methods favor sharpness. To overcome this trade-off, we train a single, scalable network that processes both images and video and predicts depth maps at native resolution. Depth Pro 2 produces depth maps that are metrically accurate, sharp, and temporally consistent all at once, outperforming prior work in all of these dimensions. We release a family of models that define a new Pareto frontier in terms of metric accuracy, sharpness, temporal consistency, and runtime. We release code and weights at https://apple-aiml-research.github.io/ml-depth-pro-2/",
-      "ai_summary": "A single scalable network estimates dense metric depth for images and video at native resolution, jointly improving metric accuracy, boundary sharpness, and temporal consistency.",
-      "hf_url": "https://huggingface.co/papers/2611.26603",
-      "arxiv_url": "https://arxiv.org/abs/2611.26603",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.26603.png",
-      "upvotes": 43,
-      "num_comments": 4,
-      "published_at": "2026-11-18T19:00:00.000Z",
-      "github_repo": "https://github.com/apple-aiml-research/ml-depth-pro-2",
-      "github_stars": 1493,
-      "project_page": "https://apple-aiml-research.github.io/ml-depth-pro-2/"
     },
     {
       "id": "2309.06180",
@@ -189,9 +170,28 @@
       "github_repo": "https://github.com/vllm-project/vllm",
       "github_stars": 86094,
       "project_page": null
+    },
+    {
+      "id": "2611.26603",
+      "title": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
+      "authors": "Peiyun Hu, Marko Mihajlovic, Lyndon Duong et al. (8 authors)",
+      "organization_name": "apple",
+      "organization_fullname": "Apple",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1653390727490-5dd96eb166059660ed1ee413.jpeg",
+      "summary": "We present Depth Pro 2, an approach to estimating dense metric depth for images and video at full resolution. By analyzing prior methods for monocular depth estimation, we find that they commonly trade off temporal consistency and boundary sharpness: multi-frame methods favor consistency, single-frame methods favor sharpness. To overcome this trade-off, we train a single, scalable network that processes both images and video and predicts depth maps at native resolution. Depth Pro 2 produces depth maps that are metrically accurate, sharp, and temporally consistent all at once, outperforming prior work in all of these dimensions. We release a family of models that define a new Pareto frontier in terms of metric accuracy, sharpness, temporal consistency, and runtime. We release code and weights at https://apple-aiml-research.github.io/ml-depth-pro-2/",
+      "ai_summary": "A single scalable network estimates dense metric depth for images and video at native resolution, jointly improving metric accuracy, boundary sharpness, and temporal consistency.",
+      "hf_url": "https://huggingface.co/papers/2611.26603",
+      "arxiv_url": "https://arxiv.org/abs/2611.26603",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.26603.png",
+      "upvotes": 43,
+      "num_comments": 4,
+      "published_at": "2026-11-18T19:00:00.000Z",
+      "github_repo": "https://github.com/apple-aiml-research/ml-depth-pro-2",
+      "github_stars": 1504,
+      "project_page": "https://apple-aiml-research.github.io/ml-depth-pro-2/"
     }
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-29T23:52:14.902490+00:00"
+  "fetched_at": "2026-12-30T05:15:00.256514+00:00"
 }

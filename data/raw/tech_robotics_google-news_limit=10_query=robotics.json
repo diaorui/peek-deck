@@ -30,19 +30,19 @@
       "source_url": "https://www.jpost.com",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZaWJ6RW1uMWNPcks5WFRqZl96ZThhTjg4RlUtWk03R1hWRjF6eGU4R0o4N241WFBWSDQ5Ykx4ajRsVXp5QVhUU0YzZWJDMVBEQmxRbUIxSkplMFFpbS1HSTRCMA?oc=5",
       "pub_date": 1798569494.0,
-      "article_url": "https://www.jpost.com/defense-and-tech/article-919697",
-      "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/734621",
-      "description": "Israel\u2019s ambitious new robotics plan is a significant step, but it may not go far enough. Just look at Ukraine"
-    },
-    {
-      "headline": "IDF inaugurates its 4th branch, focused on robotics and AI, eyes autonomous combat units",
-      "source": "The Times of Israel",
-      "source_url": "https://www.timesofisrael.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWngzT0ZSX2xzazFMMW9fMGxCU1N3TkduSFlmWndOUnJIMTN3bzA0Rm40aDFYY0FZeW9hS1VZd1hzS2xaemVCYjNFaWhZcXd5M0Z4cWQ1aGs1ZWpoeUk0M2J2bzB2bzV3azhnckxERkpIbWhaMEtqa1VJY2dOMm5YSjdoVlNhdkJYc0pqMVRNTHJfdXFBdnNrRjJsM2xGUUpmNlZwRGNmTUxxTkJhUmhLVHc2LUM3emxr0gG-AUFVX3lxTE02cGNzZV9HdTNNaldRZmJMdWRob1VraUFtbnNsVl9MRnNteW5uX2dCekxaNWJCaGQtWk5aNnlzUkhaaGM3SjBwSE9YQTN1ZC1fNjdXZTFQXzhEQ2Z6OGVyT1d3YlI2RktZTnB2bmU0N2o2c3cyM3JOUWwzUnlZZ0cwRWlCek5kQXVJcE9kRTJ4cEdpRVMwNjlfU0pBdDU2VXN1TGVWaWpsWmdYZkRYMHUxOU1FMXlTbzVRWHJSZHc?oc=5",
-      "pub_date": 1798482960.0,
-      "article_url": "https://www.timesofisrael.com/idf-inaugurates-its-4th-branch-focused-on-robotics-and-ai-eyes-autonomous-combat-units/",
+      "article_url": null,
       "image": null,
       "description": null
+    },
+    {
+      "headline": "IDF plans to deploy 10,000 ground robots and 1,000 autonomous naval vessels",
+      "source": "CTech",
+      "source_url": "https://www.calcalistech.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFUl9vTy1VaWJWOFRYZXJxUHBXYzV4azRaMVlyRVU4VTdjRDM1b1BhR05hcEMxYkhPMDF5VGJxcnAwN01fajNyQXdlX19LbjNwQThXTDM1WmZJYkFzdy1WczJHeGh4Z0w3?oc=5",
+      "pub_date": 1798478820.0,
+      "article_url": "https://www.calcalistech.com/ctechnews/article/hjjvjmlg7e",
+      "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/06/SJVWef7eQg/SJVWef7eQg_62_0_1517_854_0_large.jpg",
+      "description": "A new robotics division will oversee an accelerated procurement drive designed to make autonomous systems an integral part of the military. The plan includes establishing a dedicated robotic unit within every IDF division and tripling the pace of technological development."
     },
     {
       "headline": "China Has Edge Over U.S. as It Races to Bring Robots to Battlefield",
@@ -55,14 +55,14 @@
       "description": null
     },
     {
-      "headline": "1X says it's shipping robots to friends and family, and remote operators won't control them",
+      "headline": "OpenAI-backed robot company 1X is shipping its humanoids \u2014 only to friends and family",
       "source": "Business Insider",
       "source_url": "https://www.businessinsider.com",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMEtVNUhZZEs2dHV3VlBmVFFhTDgwT2tEVk40bkRXRXk1ZmkyaWlBTldBdkwzLXk5MXprdmVsSGM5T0IzQzZJVnJaeHU1bnVKQjBnN2FGbDBhSzVkUldJWUh0bWhOcm1LY0kybGhsWWNXRjQtaGVNdzE1eC0wQi1XeF8zMTdlSkxKUDNBUW0xVUdTNjNON0MzOHBlS1M3anRKajZnMDNVVS1PNW8?oc=5",
       "pub_date": 1798585680.0,
-      "article_url": "https://www.businessinsider.com/1x-shipping-household-neo-robot-to-friends-and-family-teleoperation-2026-12",
-      "image": "https://i.insider.com/6b342cb10d57e526fdfcf684?width=1200&format=jpeg",
-      "description": "The robotics startup says it has begun sending deliveries of its Neo robot, and ditched its plan to have human operators remotely control them."
+      "article_url": null,
+      "image": null,
+      "description": null
     },
     {
       "headline": "Agility Robotics (AGLT) Just Fell Double Digits. Here\u2019s What Happened",
@@ -75,16 +75,6 @@
       "description": "Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Investors Are Dumping Ahead of 2027. Agility Robotics declined by 11.2 percent on Monday to close at $15.86 apiece, as investors resorted to profit-taking after more than doubling its share price in just the past 18 trading days of the month. Since the start of [\u2026]"
     },
     {
-      "headline": "Legged humanoid robots must sit or lie down when stopped, new safety guide says",
-      "source": "The Korea Times",
-      "source_url": "https://www.koreatimes.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSlJnYVJ6Wl9wQm5ra3k1bXZBeDQ5OFh3UDVOdlZzZ0RETHVHa0cwbHVwV1VMQ0gzM0RlbUdZZUo0S0FUVHVxZ0VZNVpFTTR2SVFXYjdtNG9vQzA3dWNsbVVUMzlmZW1DeUZCSDRIUmdaY2FsVzJRU0twR25ZWkppZjByMTFpckJzdDJ4STc0M1U3ZF9lTl9yN0k2aXRpMktSelN4b0NqRkEzWjdkZFpjRDdxZ21Vc28td3B3VTZtakdCMzJ4RDFlMWRXQkJnZmVC0gHWAUFVX3lxTFBSekd0bW83b1hwWW1RV2p4bzhQazhsdWFaR1RFc0F6RDBfb29rX3NvQU9PeV9vc0VyS3I4R05TaXdIN1pMVXNBOWZnd2VEdmFib3k5X1VjRlladU5jejlWSld2MWw4eFQxLTFQU1lUR0FJNEw3OEFPU1pybDljSjhDQVp5ZDlfdzllVlZ0UXVtdkJhbzNFYmdCYTlIalZ6dXdlWWtsZ3NlM3J5dmNncEVPSWF2cFJ1Tnc4Qk4xNG5paF8wUVJRMWtTelB0V01uMFMxNERyVlE?oc=5",
-      "pub_date": 1798526883.0,
-      "article_url": "https://www.koreatimes.co.kr/southkorea/society/20261229/legged-humanoid-robots-must-sit-or-lie-down-when-stopped-new-safety-guide-says",
-      "image": "https://newsimg.koreatimes.co.kr/2026/12/29/6bab8a6e-0bae-49b5-a7c7-5d6cb741a1e3.jpg",
-      "description": "Korea issued a workplace safety guide for humanoid robots Tuesday, telling manufacturers to build machines that can avoid colliding with people and..."
-    },
-    {
       "headline": "Robots can now pinpoint their location without GPS \u2013 just by looking around",
       "source": "New Atlas",
       "source_url": "https://newatlas.com",
@@ -95,16 +85,26 @@
       "description": "If dropped in the middle of an unfamiliar town with nothing but an aerial map, many people could figure out where they were within a few minutes. Scientists have now given robots this ability."
     },
     {
+      "headline": "1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3hCbVAtS2U4YjB5WkZ2eFF1X2NTaHhDdW9PTmRCRWwwTkE5X0FLcVR5Z3ZWaWJwVWMzeUxvYmhxZkdyeWxCdHhkSFhzZ0VGN19lcm85bHdSN3F5aG1MY1JVU0VkRFpubldFai11Vkw0bGRGSlQ3RjB4bE9kZXJURmNLX0NrN21KbjVNUDdLeWstTU5YbWc5TWRFdXdWRWY3QkxnMlo0WldZLVJLYlJ5ZnJGbw?oc=5",
+      "pub_date": 1798588291.0,
+      "article_url": "https://www.forbes.com/sites/johnkoetsier/2026/12/29/1x-ships-first-neo-humanoid-robots-2-days-ahead-of-deadline/",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "Humanoid robots: Are machines ready to work alongside us?",
       "source": "DW.com",
       "source_url": "https://www.dw.com",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GSVRxbEplclRMdFJyb1RudkRPNi13Wm1hc083ZXhvYzZVMlA0SVVHUy1QNzl5djBKaDJhWTJjc1VFM1pmbUFock8zd1BPRzE4cUFndncxM2tBYmVEaHQzS0I5b25CbDBWSTZ1adIBbEFVX3lxTE1NMDgwTjNoTjNzVlhka0lLaEtDckJ6MTNvMlc5ekNzNzJ6aTVFOE5oT0xyaEVYRDlzZ1ZNYkJqRE1ZQkhzNEZrTS04eGk2LXNETVlWMEhFOElqTldGQnhXcVotUUZiWHNSRFlCYw?oc=5",
-      "pub_date": 1798531207.0,
+      "pub_date": 1798524023.0,
       "article_url": "https://www.dw.com/en/humanoid-robots-future-work/a-80288161",
       "image": "https://static.dw.com/image/80307721_6.jpg",
       "description": "From classrooms in Kenya to robotics labs in Ethiopia, humanoid robots are gaining ground in Africa. But as the technology advances, will Africa simply import these intelligent machines or develop and control its own?"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-29T23:52:32.742323+00:00"
+  "fetched_at": "2026-12-30T05:15:14.687229+00:00"
 }
