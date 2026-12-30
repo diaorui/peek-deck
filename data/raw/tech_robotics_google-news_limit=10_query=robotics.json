@@ -10,9 +10,9 @@
       "source_url": "https://techcrunch.com",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOFhqOGxCRDRfT05HU2d3UWczY1pGM1NuM1pObGhzeEpNNkViUGJKNnFrYnZQTzFHd0JKa29WUVRTTHhVd2tacWphZ1B3dnVIV0FsX3AwSlhMREhreG8tWjVROURDdUFtY29lUDVpQklPUlhkWVpsemN2TGxHZUthQnJsUmR3YkVodGE1Y0hPLXJtWTl4d2hxMUVTT0tGc1VXXzBpWUZiZGEyVXlW?oc=5",
       "pub_date": 1798575300.0,
-      "article_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
-      "description": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company\u2019s humanoid robotics business to generate more profit than its automotive business within three to four years."
+      "article_url": null,
+      "image": null,
+      "description": null
     },
     {
       "headline": "Israel Plans One Million Drones in Robotics Warfare Push",
@@ -21,16 +21,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjREWF8yWkF2ZGg2V3BWUjdFR2x6UXRHRlQzSHFJVHVYc2dRNGp5YWwzNzZuOThrMUNvaV9ONzJrTERXVHNsWEQxaXNTQ1ZzRTNtRkRaUU9zb1I4cnM3SHg2TkRGeGZvWU5Eb3l2SkpWN0pleTVDM0h3bUZTeE5PczgzLTNLZzg4ZmVGOTJxVFVocVFfdWwzeWl0SDB3UGpOdG1SR3llQVB6U0U?oc=5",
       "pub_date": 1798545493.0,
       "article_url": "https://www.bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "One million drones? The IDF may be thinking too small about robotic warfare - analysis",
-      "source": "The Jerusalem Post",
-      "source_url": "https://www.jpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZaWJ6RW1uMWNPcks5WFRqZl96ZThhTjg4RlUtWk03R1hWRjF6eGU4R0o4N241WFBWSDQ5Ykx4ajRsVXp5QVhUU0YzZWJDMVBEQmxRbUIxSkplMFFpbS1HSTRCMA?oc=5",
-      "pub_date": 1798569494.0,
-      "article_url": null,
       "image": null,
       "description": null
     },
@@ -45,44 +35,24 @@
       "description": "A new robotics division will oversee an accelerated procurement drive designed to make autonomous systems an integral part of the military. The plan includes establishing a dedicated robotic unit within every IDF division and tripling the pace of technological development."
     },
     {
-      "headline": "China Has Edge Over U.S. as It Races to Bring Robots to Battlefield",
-      "source": "WSJ",
-      "source_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaWc1R3FfZ2V4M05RVG1WNkU0NWd5UFQ4aWJ3ZFN0cEZsaTdLV3NmVDQwWEt5anVFVXlGSU82NERvdVM4TzBBVEdBcEl0aHJKbTNXMWNYQVFzWlhLTVRDOTYxdFNMTWpBMmEwRE9lcEY3cVpIRTlYMnNjZHByQzdPV3FudkxRRElfUGk0NWVxeldOT1psS2dtZmxOSndOaS1QMWt6UVJUeHBPX00?oc=5",
-      "pub_date": 1798426800.0,
-      "article_url": "https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb",
-      "image": null,
-      "description": null
+      "headline": "One million drones? The IDF may be thinking too small about robotic warfare - analysis",
+      "source": "The Jerusalem Post",
+      "source_url": "https://www.jpost.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZaWJ6RW1uMWNPcks5WFRqZl96ZThhTjg4RlUtWk03R1hWRjF6eGU4R0o4N241WFBWSDQ5Ykx4ajRsVXp5QVhUU0YzZWJDMVBEQmxRbUIxSkplMFFpbS1HSTRCMA?oc=5",
+      "pub_date": 1798569494.0,
+      "article_url": "https://www.jpost.com/defense-and-tech/article-919697",
+      "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/734621",
+      "description": "Israel\u2019s ambitious new robotics plan is a significant step, but it may not go far enough. Just look at Ukraine"
     },
     {
-      "headline": "OpenAI-backed robot company 1X is shipping its humanoids \u2014 only to friends and family",
-      "source": "Business Insider",
-      "source_url": "https://www.businessinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMEtVNUhZZEs2dHV3VlBmVFFhTDgwT2tEVk40bkRXRXk1ZmkyaWlBTldBdkwzLXk5MXprdmVsSGM5T0IzQzZJVnJaeHU1bnVKQjBnN2FGbDBhSzVkUldJWUh0bWhOcm1LY0kybGhsWWNXRjQtaGVNdzE1eC0wQi1XeF8zMTdlSkxKUDNBUW0xVUdTNjNON0MzOHBlS1M3anRKajZnMDNVVS1PNW8?oc=5",
-      "pub_date": 1798585680.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Agility Robotics (AGLT) Just Fell Double Digits. Here\u2019s What Happened",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbmltbFg0dHl5X1VhU0gzRjFtbEo5djY0WVlwM3ZxS2tOdEdqd3NhMHViTEtKZXF0Z0NNM1pSdHdUUTNfVjU2N3dfeE13N0FGTnFUcFE3LXlpX09RUDJGREQxbDRqZndOMWFTY09wLUVlRXliaHR1OGJ5TDZ6ODl2MzJEcVRDRHI5ZGZ4V1BSMV9OQXlIS25KRHQtTnA?oc=5",
-      "pub_date": 1798515420.0,
-      "article_url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-just-fell-033732376.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/501b3daad979720042efc4073ecdfa88f9bb73c7e29a9afa823b43c2d2b888de/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F2a33a08bbcbb7905f52b9b61aa84e6a5.jpg",
-      "description": "Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Investors Are Dumping Ahead of 2027. Agility Robotics declined by 11.2 percent on Monday to close at $15.86 apiece, as investors resorted to profit-taking after more than doubling its share price in just the past 18 trading days of the month. Since the start of [\u2026]"
-    },
-    {
-      "headline": "Robots can now pinpoint their location without GPS \u2013 just by looking around",
-      "source": "New Atlas",
-      "source_url": "https://newatlas.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92aDVXUXo5X1FNcGkyWHNZU25qWmpBUmpuajhaR1hNUlBTQXlQRWRPVW9IUWlmX2JMZU1nbnl1VlJrTi1MVXg2V2V2NTJWcVB2enBxaU5wNVFOUVp5YTRZZ1NLVmI5cGRZN1BtSkx5NVA1LWhJbmVTeE11TV9SZw?oc=5",
-      "pub_date": 1798517596.0,
-      "article_url": "https://newatlas.com/robotics/meridian-gps-free-navigation-system-robots/",
-      "image": "https://assets.newatlas.com/dims4/default/3562c0c/2147483647/strip/true/crop/3000x1575+0+213/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F56%2F30%2F349df9ca418ea57fb887abeb69f8%2Fmit-meridian-01-press.jpg&na.image_optimisation=0",
-      "description": "If dropped in the middle of an unfamiliar town with nothing but an aerial map, many people could figure out where they were within a few minutes. Scientists have now given robots this ability."
+      "headline": "Gigs, AI and the hellish job hunt in today\u2019s San Francisco",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaWJRdXdiT1V1R3YweDJoTF80S19QWTJFV1h1a1JLeTRBS3RUUDhEQ2RCMVFIVjRNTFdVRFczQk15eFJBWUw3YmtZWHlITUR2czZMYWV1U1l2dlFBTUM4NDZkVWFCb25EQWxXNERBeUllc0N5eTd5WEphQng0eXhRSDVR?oc=5",
+      "pub_date": 1798632120.0,
+      "article_url": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+      "image": "https://i.guim.co.uk/img/media/a9641aba2ed15e0290c9720355dbca3ca6d31361/455_0_4696_3757/master/4696.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6bde599b784410278a6486aed4de1498",
+      "description": "The AI boom has completely changed life in San Francisco, especially for job seekers"
     },
     {
       "headline": "1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline",
@@ -95,16 +65,46 @@
       "description": null
     },
     {
-      "headline": "Humanoid robots: Are machines ready to work alongside us?",
-      "source": "DW.com",
-      "source_url": "https://www.dw.com",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GSVRxbEplclRMdFJyb1RudkRPNi13Wm1hc083ZXhvYzZVMlA0SVVHUy1QNzl5djBKaDJhWTJjc1VFM1pmbUFock8zd1BPRzE4cUFndncxM2tBYmVEaHQzS0I5b25CbDBWSTZ1adIBbEFVX3lxTE1NMDgwTjNoTjNzVlhka0lLaEtDckJ6MTNvMlc5ekNzNzJ6aTVFOE5oT0xyaEVYRDlzZ1ZNYkJqRE1ZQkhzNEZrTS04eGk2LXNETVlWMEhFOElqTldGQnhXcVotUUZiWHNSRFlCYw?oc=5",
-      "pub_date": 1798524023.0,
-      "article_url": "https://www.dw.com/en/humanoid-robots-future-work/a-80288161",
-      "image": "https://static.dw.com/image/80307721_6.jpg",
-      "description": "From classrooms in Kenya to robotics labs in Ethiopia, humanoid robots are gaining ground in Africa. But as the technology advances, will Africa simply import these intelligent machines or develop and control its own?"
+      "headline": "China Has Edge Over U.S. as It Races to Bring Robots to Battlefield",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaWc1R3FfZ2V4M05RVG1WNkU0NWd5UFQ4aWJ3ZFN0cEZsaTdLV3NmVDQwWEt5anVFVXlGSU82NERvdVM4TzBBVEdBcEl0aHJKbTNXMWNYQVFzWlhLTVRDOTYxdFNMTWpBMmEwRE9lcEY3cVpIRTlYMnNjZHByQzdPV3FudkxRRElfUGk0NWVxeldOT1psS2dtZmxOSndOaS1QMWt6UVJUeHBPX00?oc=5",
+      "pub_date": 1798426800.0,
+      "article_url": "https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Agility Robotics (AGLT) Just Fell Double Digits. Here\u2019s What Happened",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbmltbFg0dHl5X1VhU0gzRjFtbEo5djY0WVlwM3ZxS2tOdEdqd3NhMHViTEtKZXF0Z0NNM1pSdHdUUTNfVjU2N3dfeE13N0FGTnFUcFE3LXlpX09RUDJGREQxbDRqZndOMWFTY09wLUVlRXliaHR1OGJ5TDZ6ODl2MzJEcVRDRHI5ZGZ4V1BSMV9OQXlIS25KRHQtTnA?oc=5",
+      "pub_date": 1798516237.0,
+      "article_url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-just-fell-033732376.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/501b3daad979720042efc4073ecdfa88f9bb73c7e29a9afa823b43c2d2b888de/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F2a33a08bbcbb7905f52b9b61aa84e6a5.jpg",
+      "description": "Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Investors Are Dumping Ahead of 2027. Agility Robotics declined by 11.2 percent on Monday to close at $15.86 apiece, as investors resorted to profit-taking after more than doubling its share price in just the past 18 trading days of the month. Since the start of [\u2026]"
+    },
+    {
+      "headline": "Where the Robotics Boom Goes in 2027, According to 9 VCs",
+      "source": "Business Insider",
+      "source_url": "https://www.businessinsider.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSm16eE9ieE5ISV9PLXZXQjFxQ3hDaV8zWW5HYUFxcFIwV0VaeE9walh0Zm02QUxzTUVxcnplT0l1dlZOOGJhWnpJUFBSX29fREpKVzFuLUNPZ3JaLVQxSHFLSURsekZVaGJzbVQyN0V0SWk2M1dzWXhRQl9xU2dvMU1GWVNWcnRuUDZVOVNTUFlRNWRXMWlVakp1Zy1idVU?oc=5",
+      "pub_date": 1798538400.0,
+      "article_url": "https://www.businessinsider.com/7-robotics-and-physical-ai-trends-watch-2027-according-vcs-2026-12",
+      "image": "https://i.insider.com/6b25b13855deaf2aeb0a8ba1?width=1200&format=jpeg",
+      "description": "In 2027, VCs expect more robots to move into paying jobs and humanoid hype to cool. One investor predicts Waymo will go public while IPOs stay scarce."
+    },
+    {
+      "headline": "Legged humanoid robots must sit or lie down when stopped, new safety guide says",
+      "source": "The Korea Times",
+      "source_url": "https://www.koreatimes.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSlJnYVJ6Wl9wQm5ra3k1bXZBeDQ5OFh3UDVOdlZzZ0RETHVHa0cwbHVwV1VMQ0gzM0RlbUdZZUo0S0FUVHVxZ0VZNVpFTTR2SVFXYjdtNG9vQzA3dWNsbVVUMzlmZW1DeUZCSDRIUmdaY2FsVzJRU0twR25ZWkppZjByMTFpckJzdDJ4STc0M1U3ZF9lTl9yN0k2aXRpMktSelN4b0NqRkEzWjdkZFpjRDdxZ21Vc28td3B3VTZtakdCMzJ4RDFlMWRXQkJnZmVC0gHWAUFVX3lxTFBSekd0bW83b1hwWW1RV2p4bzhQazhsdWFaR1RFc0F6RDBfb29rX3NvQU9PeV9vc0VyS3I4R05TaXdIN1pMVXNBOWZnd2VEdmFib3k5X1VjRlladU5jejlWSld2MWw4eFQxLTFQU1lUR0FJNEw3OEFPU1pybDljSjhDQVp5ZDlfdzllVlZ0UXVtdkJhbzNFYmdCYTlIalZ6dXdlWWtsZ3NlM3J5dmNncEVPSWF2cFJ1Tnc4Qk4xNG5paF8wUVJRMWtTelB0V01uMFMxNERyVlE?oc=5",
+      "pub_date": 1798526883.0,
+      "article_url": "https://www.koreatimes.co.kr/southkorea/society/20261229/legged-humanoid-robots-must-sit-or-lie-down-when-stopped-new-safety-guide-says",
+      "image": "https://newsimg.koreatimes.co.kr/2026/12/29/6bab8a6e-0bae-49b5-a7c7-5d6cb741a1e3.jpg",
+      "description": "Korea issued a workplace safety guide for humanoid robots Tuesday, telling manufacturers to build machines that can avoid colliding with people and..."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-30T05:15:14.687229+00:00"
+  "fetched_at": "2026-12-30T13:03:05.994586+00:00"
 }

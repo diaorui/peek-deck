@@ -19,6 +19,20 @@
       "site_name": "The Washington Post"
     },
     {
+      "title": "Is this the best time to buy Bitcoin?",
+      "url": "https://news.ycombinator.com/item?id=51114806",
+      "hn_url": "https://news.ycombinator.com/item?id=51114806",
+      "author": "crazyeye",
+      "points": 5,
+      "num_comments": 4,
+      "created_at": "2026-12-30T05:25:43Z",
+      "object_id": "51114806",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": null
+    },
+    {
       "title": "Anthropic: Notes on a design for a Bitcoin cryptography upgrade",
       "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade",
       "hn_url": "https://news.ycombinator.com/item?id=51038634",
@@ -89,6 +103,20 @@
       "site_name": "ritholtz.com"
     },
     {
+      "title": "China plans to ban Bitcoin mining hardware production, sales, and storage",
+      "url": "https://www.tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas",
+      "hn_url": "https://news.ycombinator.com/item?id=51117830",
+      "author": "Brajeshwar",
+      "points": 1,
+      "num_comments": 0,
+      "created_at": "2026-12-30T12:04:14Z",
+      "object_id": "51117830",
+      "image": "https://cdn.mos.cms.futurecdn.net/utQMXssZWExxsFnoYVBQL-1920-80.png",
+      "description": "Proposed restrictions in China could force world's largest suppliers to move manufacturing of Bitcoin miners overseas.",
+      "favicon": "https://vanilla.futurecdn.net/tomshardware/1856003/apple-touch-icon.png",
+      "site_name": "Tom's Hardware"
+    },
+    {
       "title": "Show HN: Experimental post-quantum Bitcoin-style blockchain in PHP 8.3 (ML-DSA)",
       "url": "https://github.com/Croasdell/btc-php-quantum-proof",
       "hn_url": "https://news.ycombinator.com/item?id=51035103",
@@ -115,37 +143,9 @@
       "description": null,
       "favicon": null,
       "site_name": null
-    },
-    {
-      "title": "A new prediction markets",
-      "url": "https://news.ycombinator.com/item?id=51112188",
-      "hn_url": "https://news.ycombinator.com/item?id=51112188",
-      "author": "sovereignSRC",
-      "points": 1,
-      "num_comments": 1,
-      "created_at": "2026-12-29T23:56:54Z",
-      "object_id": "51112188",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": null
-    },
-    {
-      "title": "Mosquito biting preferences at a large music festival",
-      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
-      "hn_url": "https://news.ycombinator.com/item?id=51092939",
-      "author": "bookofjoe",
-      "points": 247,
-      "num_comments": 155,
-      "created_at": "2026-12-28T19:36:56Z",
-      "object_id": "51092939",
-      "image": "https://journals.plos.org/plosntds/article/figure/image?id=10.1371/journal.pntd.0014875.g005&size=inline",
-      "description": "Author summary Why are some people covered in mosquito bites while others nearby escape almost untouched? It largely remains a mystery why some people attract more mosquito bites than others. In the Mosquito Magnet Trial, we studied mosquito attraction amongst festivalgoers in a slightly steamy pop-up laboratory at Lowlands Festival in The Netherlands. Participants filled in an anonymous questionnaire on hygiene, diet, and festival-related behaviour. Next, they held their arm against a see-through cage with mosquitoes. Mosquitoes could choose between a sugar feeder and the participant\u2019s arm. Small holes let the mosquitoes smell the arm, but not bite it. We compared how often mosquitoes landed near each arm with the questionnaire answers and with the bacteria found on participants\u2019 skin. Our study of 465 people, to our knowledge the largest of its kind, took place in a loosely controlled setting with a bias towards science-loving festivalgoers. We found that mosquitoes are drawn to those who avoid sunscreen, drink beer, and share their bed. They simply have a taste for the hedonists among us.",
-      "favicon": "https://journals.plos.org/resource/img/favicon.ico",
-      "site_name": "journals.plos.org"
     }
   ],
-  "total_hits": 11,
+  "total_hits": 13,
   "has_metadata": true,
-  "fetched_at": "2026-12-30T05:14:49.954133+00:00"
+  "fetched_at": "2026-12-30T13:02:50.147137+00:00"
 }

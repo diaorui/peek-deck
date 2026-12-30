@@ -16,7 +16,7 @@
       "num_comments": 3,
       "published_at": "2025-09-26T06:45:48.000Z",
       "github_repo": "https://github.com/opendatalab/MinerU",
-      "github_stars": 89024,
+      "github_stars": 89253,
       "project_page": "https://opendatalab.github.io/MinerU/"
     },
     {
@@ -35,7 +35,7 @@
       "num_comments": 1,
       "published_at": "2026-07-25T20:00:00.000Z",
       "github_repo": "https://github.com/google/GNM",
-      "github_stars": 11368,
+      "github_stars": 11517,
       "project_page": null
     },
     {
@@ -54,7 +54,7 @@
       "num_comments": 3,
       "published_at": "2026-12-06T19:00:00.000Z",
       "github_repo": "https://github.com/NVlabs/nanolize",
-      "github_stars": 4469,
+      "github_stars": 4505,
       "project_page": "https://nvlabs.github.io/nanolize/"
     },
     {
@@ -92,7 +92,7 @@
       "num_comments": 10,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/microsoft/FreeHand",
-      "github_stars": 15117,
+      "github_stars": 15258,
       "project_page": "https://microsoft.github.io/FreeHand/"
     },
     {
@@ -111,7 +111,7 @@
       "num_comments": 6,
       "published_at": "2026-12-20T19:00:00.000Z",
       "github_repo": "https://github.com/MiG-NJU/MiniSkydive",
-      "github_stars": 1709,
+      "github_stars": 1759,
       "project_page": "https://miniskydive.github.io/"
     },
     {
@@ -126,11 +126,49 @@
       "hf_url": "https://huggingface.co/papers/2412.20138",
       "arxiv_url": "https://arxiv.org/abs/2412.20138",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2412.20138.png",
-      "upvotes": 177,
+      "upvotes": 178,
       "num_comments": 6,
       "published_at": "2024-12-28T07:54:06.000Z",
       "github_repo": "https://github.com/tauricresearch/tradingagents",
-      "github_stars": 127831,
+      "github_stars": 127903,
+      "project_page": null
+    },
+    {
+      "id": "2612.44721",
+      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "authors": "Haoxing Chen, Kun Chen, Xueyi Chen et al. (38 authors)",
+      "organization_name": "inclusionAI",
+      "organization_fullname": "inclusionAI",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/662e1f9da266499277937d33/fyKuazRifqiaIO34xrhhm.jpeg",
+      "summary": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and information integration. To reduce latency, Thinker jointly optimizes autoregressive and block diffusion objectives in a shared backbone for self-speculative decoding, while Talker achieves ~10~ms first-frame latency with fine-grained control over prosody, emotion, dialects, and paralinguistics. LLaDA3.0-Live scores 94.3 on the Artificial Analysis Intelligence Index Conversational Dynamics benchmark (600~ms interruption and 990~ms resumption latencies) and 53 on Full-Duplex-Bench v3, while surpassing GPT-Realtime-2 in streaming speech synthesis quality.",
+      "ai_summary": "",
+      "hf_url": "https://huggingface.co/papers/2612.44721",
+      "arxiv_url": "https://arxiv.org/abs/2612.44721",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44721.png",
+      "upvotes": 77,
+      "num_comments": 1,
+      "published_at": "2026-12-27T19:00:00.000Z",
+      "github_repo": "https://github.com/inclusionAI/LLaDA3.0-Live",
+      "github_stars": 153,
+      "project_page": "https://www.inclusion-ai.org/LLaDA-Research/blog/llada3-live/"
+    },
+    {
+      "id": "2309.06180",
+      "title": "Efficient Memory Management for Large Language Model Serving with\n  PagedAttention",
+      "authors": "Woosuk Kwon, Zhuohan Li, Siyuan Zhuang et al. (9 authors)",
+      "organization_name": null,
+      "organization_fullname": null,
+      "organization_avatar": null,
+      "summary": "High throughput serving of large language models (LLMs) requires batching\nsufficiently many requests at a time. However, existing systems struggle\nbecause the key-value cache (KV cache) memory for each request is huge and\ngrows and shrinks dynamically. When managed inefficiently, this memory can be\nsignificantly wasted by fragmentation and redundant duplication, limiting the\nbatch size. To address this problem, we propose PagedAttention, an attention\nalgorithm inspired by the classical virtual memory and paging techniques in\noperating systems. On top of it, we build vLLM, an LLM serving system that\nachieves (1) near-zero waste in KV cache memory and (2) flexible sharing of KV\ncache within and across requests to further reduce memory usage. Our\nevaluations show that vLLM improves the throughput of popular LLMs by\n2-4times with the same level of latency compared to the state-of-the-art\nsystems, such as FasterTransformer and Orca. The improvement is more pronounced\nwith longer sequences, larger models, and more complex decoding algorithms.\nvLLM's source code is publicly available at\nhttps://github.com/vllm-project/vllm",
+      "ai_summary": "PagedAttention algorithm and vLLM system enhance the throughput of large language models by efficiently managing memory and reducing waste in the key-value cache.",
+      "hf_url": "https://huggingface.co/papers/2309.06180",
+      "arxiv_url": "https://arxiv.org/abs/2309.06180",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2309.06180.png",
+      "upvotes": 85,
+      "num_comments": 2,
+      "published_at": "2023-09-12T08:50:04.000Z",
+      "github_repo": "https://github.com/vllm-project/vllm",
+      "github_stars": 86094,
       "project_page": null
     },
     {
@@ -145,53 +183,15 @@
       "hf_url": "https://huggingface.co/papers/2612.41456",
       "arxiv_url": "https://arxiv.org/abs/2612.41456",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41456.png",
-      "upvotes": 98,
+      "upvotes": 100,
       "num_comments": 3,
       "published_at": "2026-12-23T19:00:00.000Z",
       "github_repo": "https://github.com/H-EmbodVis/Uspace",
-      "github_stars": 123,
+      "github_stars": 137,
       "project_page": "https://h-embodvis.github.io/Uspace/"
-    },
-    {
-      "id": "2309.06180",
-      "title": "Efficient Memory Management for Large Language Model Serving with\n  PagedAttention",
-      "authors": "Woosuk Kwon, Zhuohan Li, Siyuan Zhuang et al. (9 authors)",
-      "organization_name": null,
-      "organization_fullname": null,
-      "organization_avatar": null,
-      "summary": "High throughput serving of large language models (LLMs) requires batching\nsufficiently many requests at a time. However, existing systems struggle\nbecause the key-value cache (KV cache) memory for each request is huge and\ngrows and shrinks dynamically. When managed inefficiently, this memory can be\nsignificantly wasted by fragmentation and redundant duplication, limiting the\nbatch size. To address this problem, we propose PagedAttention, an attention\nalgorithm inspired by the classical virtual memory and paging techniques in\noperating systems. On top of it, we build vLLM, an LLM serving system that\nachieves (1) near-zero waste in KV cache memory and (2) flexible sharing of KV\ncache within and across requests to further reduce memory usage. Our\nevaluations show that vLLM improves the throughput of popular LLMs by\n2-4times with the same level of latency compared to the state-of-the-art\nsystems, such as FasterTransformer and Orca. The improvement is more pronounced\nwith longer sequences, larger models, and more complex decoding algorithms.\nvLLM's source code is publicly available at\nhttps://github.com/vllm-project/vllm",
-      "ai_summary": "PagedAttention algorithm and vLLM system enhance the throughput of large language models by efficiently managing memory and reducing waste in the key-value cache.",
-      "hf_url": "https://huggingface.co/papers/2309.06180",
-      "arxiv_url": "https://arxiv.org/abs/2309.06180",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2309.06180.png",
-      "upvotes": 84,
-      "num_comments": 2,
-      "published_at": "2023-09-12T08:50:04.000Z",
-      "github_repo": "https://github.com/vllm-project/vllm",
-      "github_stars": 86094,
-      "project_page": null
-    },
-    {
-      "id": "2611.26603",
-      "title": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
-      "authors": "Peiyun Hu, Marko Mihajlovic, Lyndon Duong et al. (8 authors)",
-      "organization_name": "apple",
-      "organization_fullname": "Apple",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1653390727490-5dd96eb166059660ed1ee413.jpeg",
-      "summary": "We present Depth Pro 2, an approach to estimating dense metric depth for images and video at full resolution. By analyzing prior methods for monocular depth estimation, we find that they commonly trade off temporal consistency and boundary sharpness: multi-frame methods favor consistency, single-frame methods favor sharpness. To overcome this trade-off, we train a single, scalable network that processes both images and video and predicts depth maps at native resolution. Depth Pro 2 produces depth maps that are metrically accurate, sharp, and temporally consistent all at once, outperforming prior work in all of these dimensions. We release a family of models that define a new Pareto frontier in terms of metric accuracy, sharpness, temporal consistency, and runtime. We release code and weights at https://apple-aiml-research.github.io/ml-depth-pro-2/",
-      "ai_summary": "A single scalable network estimates dense metric depth for images and video at native resolution, jointly improving metric accuracy, boundary sharpness, and temporal consistency.",
-      "hf_url": "https://huggingface.co/papers/2611.26603",
-      "arxiv_url": "https://arxiv.org/abs/2611.26603",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.26603.png",
-      "upvotes": 43,
-      "num_comments": 4,
-      "published_at": "2026-11-18T19:00:00.000Z",
-      "github_repo": "https://github.com/apple-aiml-research/ml-depth-pro-2",
-      "github_stars": 1504,
-      "project_page": "https://apple-aiml-research.github.io/ml-depth-pro-2/"
     }
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-30T05:15:00.256514+00:00"
+  "fetched_at": "2026-12-30T13:02:52.899104+00:00"
 }
