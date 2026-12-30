@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-30T05:15:18.846099+00:00'
+updated: '2026-12-30T13:03:15.003552+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- videos
-- social
 - news
+- social
+- videos
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 30, 2026 05:15 UTC):** Top headline: "XPeng CEO says humanoid robots could become more profitable than its cars" (TechCrunch).
+**Summary (as of Dec 30, 2026 13:03 UTC):** Top headline: "XPeng CEO says humanoid robots could become more profitable than its cars" (TechCrunch).
 
-**Last Updated:** December 30, 2026 at 05:15 UTC  
+**Last Updated:** December 30, 2026 at 13:03 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -112,23 +112,15 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
-**[XPeng CEO says humanoid robots could become more profitable than its cars](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)**
+**[XPeng CEO says humanoid robots could become more profitable than its cars](https://news.google.com/rss/articles/CBMirAFBVV95cUxQOFhqOGxCRDRfT05HU2d3UWczY1pGM1NuM1pObGhzeEpNNkViUGJKNnFrYnZQTzFHd0JKa29WUVRTTHhVd2tacWphZ1B3dnVIV0FsX3AwSlhMREhreG8tWjVROURDdUFtY29lUDVpQklPUlhkWVpsemN2TGxHZUthQnJsUmR3YkVodGE1Y0hPLXJtWTl4d2hxMUVTT0tGc1VXXzBpWUZiZGEyVXlW?oc=5)**
 
-XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.
-
-TechCrunch • 9h ago
+TechCrunch • 16h ago
 
 ---
 
 **[Israel Plans One Million Drones in Robotics Warfare Push](https://www.bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push)**
 
-Bloomberg.com • 17h ago
-
----
-
-**[One million drones? The IDF may be thinking too small about robotic warfare - analysis](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZaWJ6RW1uMWNPcks5WFRqZl96ZThhTjg4RlUtWk03R1hWRjF6eGU4R0o4N241WFBWSDQ5Ykx4ajRsVXp5QVhUU0YzZWJDMVBEQmxRbUIxSkplMFFpbS1HSTRCMA?oc=5)**
-
-The Jerusalem Post • 10h ago
+Bloomberg.com • 1d ago
 
 ---
 
@@ -140,15 +132,31 @@ CTech • 1d ago
 
 ---
 
-**[China Has Edge Over U.S. as It Races to Bring Robots to Battlefield](https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb)**
+**[One million drones? The IDF may be thinking too small about robotic warfare - analysis](https://www.jpost.com/defense-and-tech/article-919697)**
 
-WSJ • 2d ago
+Israel’s ambitious new robotics plan is a significant step, but it may not go far enough. Just look at Ukraine
+
+The Jerusalem Post • 18h ago
 
 ---
 
-**[OpenAI-backed robot company 1X is shipping its humanoids — only to friends and family](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMEtVNUhZZEs2dHV3VlBmVFFhTDgwT2tEVk40bkRXRXk1ZmkyaWlBTldBdkwzLXk5MXprdmVsSGM5T0IzQzZJVnJaeHU1bnVKQjBnN2FGbDBhSzVkUldJWUh0bWhOcm1LY0kybGhsWWNXRjQtaGVNdzE1eC0wQi1XeF8zMTdlSkxKUDNBUW0xVUdTNjNON0MzOHBlS1M3anRKajZnMDNVVS1PNW8?oc=5)**
+**[Gigs, AI and the hellish job hunt in today’s San Francisco](https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco)**
 
-Business Insider • 6h ago
+The AI boom has completely changed life in San Francisco, especially for job seekers
+
+The Guardian • 1h ago
+
+---
+
+**[1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline](https://www.forbes.com/sites/johnkoetsier/2026/12/29/1x-ships-first-neo-humanoid-robots-2-days-ahead-of-deadline/)**
+
+Forbes • 13h ago
+
+---
+
+**[China Has Edge Over U.S. as It Races to Bring Robots to Battlefield](https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb)**
+
+WSJ • 2d ago
 
 ---
 
@@ -160,25 +168,19 @@ Yahoo Finance • 1d ago
 
 ---
 
-**[Robots can now pinpoint their location without GPS – just by looking around](https://newatlas.com/robotics/meridian-gps-free-navigation-system-robots/)**
+**[Where the Robotics Boom Goes in 2027, According to 9 VCs](https://www.businessinsider.com/7-robotics-and-physical-ai-trends-watch-2027-according-vcs-2026-12)**
 
-If dropped in the middle of an unfamiliar town with nothing but an aerial map, many people could figure out where they were within a few minutes. Scientists have now given robots this ability.
+In 2027, VCs expect more robots to move into paying jobs and humanoid hype to cool. One investor predicts Waymo will go public while IPOs stay scarce.
 
-New Atlas • 1d ago
-
----
-
-**[1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline](https://www.forbes.com/sites/johnkoetsier/2026/12/29/1x-ships-first-neo-humanoid-robots-2-days-ahead-of-deadline/)**
-
-Forbes • 5h ago
+Business Insider • 1d ago
 
 ---
 
-**[Humanoid robots: Are machines ready to work alongside us?](https://www.dw.com/en/humanoid-robots-future-work/a-80288161)**
+**[Legged humanoid robots must sit or lie down when stopped, new safety guide says](https://www.koreatimes.co.kr/southkorea/society/20261229/legged-humanoid-robots-must-sit-or-lie-down-when-stopped-new-safety-guide-says)**
 
-From classrooms in Kenya to robotics labs in Ethiopia, humanoid robots are gaining ground in Africa. But as the technology advances, will Africa simply import these intelligent machines or develop and control its own?
+Korea issued a workplace safety guide for humanoid robots Tuesday, telling manufacturers to build machines that can avoid colliding with people and...
 
-DW.com • 23h ago
+The Korea Times • 1d ago
 
 ---
 
@@ -186,101 +188,99 @@ DW.com • 23h ago
 
 ## YouTube Videos: "robotics"
 
-**[How to Build a Robot That Hates Light (Simplified) #shorts](https://www.youtube.com/watch?v=NvZLPSdj85k)**
-
-What happens when you build a robot that absolutely hates light? Using an Arduino Nano, two light-dependent resistors and ...
-
-📺 Interesting Science(IS)
-
-👁️ 769 • 👍 17 • ⏱️ 0:50 • 4h ago
-
----
-
-**[This Humanoid Robot Can Do Martial Arts – AGIBOT NORA](https://www.youtube.com/watch?v=m8UJdzXeYWQ)**
-
-AGIBOT NORA performs an incredible martial arts routine, showcasing remarkably humanlike movements, high kicks and ...
-
-📺 DPCcars
-
-👁️ 6K • 👍 94 • 💬 20 • ⏱️ 1:55 • 15h ago
-
----
-
-**[AI Robots Are Getting TOO REAL! (Most Realistic Humanoids 2027) — She&#39;s Built to Feel Warm](https://www.youtube.com/watch?v=pYuThFbRC7A)**
-
-Forward Intelligence tracks the lifelike machines moving out of research labs and onto stages, shop floors and, next, into homes.
-
-📺 Forward Intelligence
-
-👁️ 15K • 👍 141 • 💬 20 • ⏱️ 16:05 • 1d ago
-
----
-
-**[How to Build a Robot Arm (Simplified) #shorts](https://www.youtube.com/watch?v=m6L-DQUG8vo)**
-
-Put sticks on two motors, and you got a robot arm. Well, almost. Here are the main parts of a robotic arm in under a minute, added ...
-
-📺 Quack Mechanics
-
-👁️ 285K • 👍 10K • 💬 92 • ⏱️ 0:57 • 6d ago
-
----
-
-**[The Green Robot Dinosaur Escaped Its Box 🦖 #robot #robotics #dinosaur #rc #ruko #unboxing #shorts](https://www.youtube.com/watch?v=EE-0FwNGzu4)**
-
-📺 Smarttoy Ruko
-
-👁️ 29K • 👍 219 • 💬 1 • ⏱️ 0:23 • 15h ago
-
----
-
-**[IF Your Robot Falls Down the Stairs, It&#39;s NOT Broken 🤖](https://www.youtube.com/watch?v=_uFinsTnVTA)**
-
-Your toothbrush is one tiny motor away from becoming a robot. But it won't know where it's going. Add a coin battery and a ...
-
-📺 Until It Works
-
-👁️ 43K • 👍 829 • 💬 14 • ⏱️ 2:17 • 5d ago
-
----
-
 **[The jobs humanoid robots could soon be doing in factories and warehouses](https://www.youtube.com/watch?v=et8BModEVFg)**
 
 Humanoid robots are improving fast, but machines that can rival humans in the real world are still some way off. Our science and ...
 
 📺 Sky News
 
-👁️ 86K • 👍 360 • 💬 100 • ⏱️ 5:11 • 2d ago
+👁️ 87K • 👍 367 • 💬 104 • ⏱️ 5:11 • 3d ago
 
 ---
 
-**[THIS ROBOT TRIED TO TAKE OUT THEIR WHOLE FAMILY!!](https://www.youtube.com/watch?v=0dC8rJkP_2g)**
+**[When Robot Avoids Hard Work!…#shorts](https://www.youtube.com/watch?v=CgpHy-44FZE)**
 
-Watch this Christmas robot malfunction during a family holiday gathering. See the unexpected moment this toy stops working.
+When Robot Avoids Hard Work! ❄️ | Russia's Humanoid Robot Goes Viral A surprising and amusing moment from Russia has ...
 
-📺 soseriuzradio
+📺 Arvind Kp09
 
-👁️ 859K • 👍 5K • 💬 989 • ⏱️ 0:13 • 4d ago
-
----
-
-**[Home Robot Breaks Things on Its First Day at Home](https://www.youtube.com/watch?v=QzpjwDq3zEs)**
-
-A domestic robot's debut didn't go exactly as planned. During its first real-world test inside a home, the machine managed to ...
-
-📺 Cultura Colectiva Plus
-
-👁️ 466K • 👍 1K • 💬 258 • ⏱️ 0:23 • 6d ago
+👁️ 190K • 👍 2K • 💬 42 • ⏱️ 0:44 • 2d ago
 
 ---
 
-**[Remember These CES Robots? Here&#39;s What They Can Do Now](https://www.youtube.com/watch?v=GFcMqjlrjMA)**
+**[Robots cannot understand what makes basketball fun #foryou #lovedeathandrobots #shortvideo](https://www.youtube.com/watch?v=0NMejoLnivA)**
 
-With CES approaching, get caught up on everything the robots we saw last year have been up to since. You can find the products ...
+📺 Driscoll Fowle
 
-📺 CNET
+👁️ 501K • 👍 17K • 💬 272 • ⏱️ 1:00 • 4d ago
 
-👁️ 45K • 👍 563 • 💬 48 • ⏱️ 2:31 • 2d ago
+---
+
+**[Why cables beat gears when precision matters.#Robotics #Engineering #MechanicalEngineering #Tech](https://www.youtube.com/watch?v=XOAEJJ9aqF0)**
+
+A 0.1 mm gap doesn't sound like much—until you put it at the end of a robotic leg. Gear teeth need clearance (backlash) to avoid ...
+
+📺 Lithe Robotics
+
+👁️ 246K • 👍 1K • 💬 40 • ⏱️ 0:23 • 3d ago
+
+---
+
+**[How This Robotic Arm Reaches Impossible Places!😱](https://www.youtube.com/watch?v=99buCtJp7Ek)**
+
+This robotic arm can bend around obstacles and reach places ordinary machines cannot. Originally developed by OC Robotics for ...
+
+📺 DimenZ
+
+👁️ 27K • 👍 515 • 💬 71 • ⏱️ 0:20 • 3d ago
+
+---
+
+**[Robot Idol NORA, 16-Hour Robot Shifts, 100,000 Humanoids!](https://www.youtube.com/watch?v=Hh59DxIQ9K8)**
+
+A robot pop star, a 16-hour factory shift test, and a 100000-humanoid year — three robot stories that broke in the last 48 hours.
+
+📺 TazTech
+
+👁️ 22K • 👍 42 • 💬 2 • ⏱️ 7:14 • 2d ago
+
+---
+
+**[This Robot Dog Got in the Way🐶 #robot #robotics #robotdog #ruko #shorts](https://www.youtube.com/watch?v=Y6EpF-t6dgQ)**
+
+📺 Ruko Toy
+
+👁️ 39K • 👍 264 • 💬 1 • ⏱️ 0:21 • 2d ago
+
+---
+
+**[Robot Dog Aise Chalta Hai 🤖How Robot Dogs Work](https://www.youtube.com/watch?v=qdEkcOa8a8c)**
+
+Chaar dande, ek dibba… aur ban gaya ROBOT DOG! Lekin ek pair uthate hi… DHADAAM! Is video mein dekho: ✓ Robot ...
+
+📺 INSIDE WORLD
+
+👁️ 6K • 💬 3 • ⏱️ 0:52 • 7h ago
+
+---
+
+**[This Robot Cut His Hair… and Gave Him a Mullet](https://www.youtube.com/watch?v=gNy1yxtV4Xw)**
+
+This robot cuts hair with real SCISSORS... and on its first dry run, it ripped his hair out. Original build: Stuff Made Here ...
+
+📺 AwesomeBuilds
+
+👁️ 40K • 👍 658 • 💬 6 • ⏱️ 0:46 • 2d ago
+
+---
+
+**[My robot doesn&#39;t know his own name #esp32 #robotics](https://www.youtube.com/watch?v=rr31JAfh2Gw)**
+
+Pebble's laptop does his listening, and it doesn't always hear "Pebble". So his code has a list of wrong names he still answers to: ...
+
+📺 Hollowbit labs
+
+👁️ 45K • 👍 788 • 💬 101 • ⏱️ 0:19 • 21h ago
 
 ---
 

@@ -3,24 +3,24 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-30T05:15:18.841230+00:00'
+updated: '2026-12-30T13:03:14.997507+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- videos
-- social
-- news
 - cryptocurrency
+- news
+- social
+- videos
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 30, 2026 05:15 UTC):** Bitcoin price is $48,611.69. Price change: -1.1% (24h), -1.6% (7d), -18.9% (30d), -42.7% (90d), -44.8% (1y). Market cap is $972.49B (rank #1). All-time high is $126,080.00 (-61.7% from current price). Crypto Fear & Greed Index is 10 (Extreme Fear). Top headline: "The Iran war tested crypto. Here's how Dubai and bitcoin fared" (CNBC).
+**Summary (as of Dec 30, 2026 13:03 UTC):** Bitcoin price is $48,375.56. Price change: +0.5% (24h), -1.2% (7d), -18.6% (30d), -42.5% (90d), -44.6% (1y). Market cap is $978.41B (rank #1). All-time high is $126,080.00 (-61.4% from current price). Crypto Fear & Greed Index is 10 (Extreme Fear). Top headline: "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000" (CNBC).
 
-**Last Updated:** December 30, 2026 at 05:15 UTC  
+**Last Updated:** December 30, 2026 at 13:03 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,33 +40,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $48,611.69
+### $48,375.56
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** -1.1%  
-**7d:** -1.6%  
-**30d:** -18.9%  
-**90d:** -42.7%  
-**1y:** -44.8%  
+**24h:** +0.5%  
+**7d:** -1.2%  
+**30d:** -18.6%  
+**90d:** -42.5%  
+**1y:** -44.6%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $972.49B
+**Market Cap:** $978.41B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--61.7%
+-61.4%
 
 **All-Time Low:** $67.81
-+71180.0%
++71587.1%
 
 ---
 
@@ -157,11 +157,11 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
-**[The Iran war tested crypto. Here's how Dubai and bitcoin fared](https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html)**
+**[The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000](https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html)**
 
-The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.
+Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.
 
-CNBC • 1d ago
+CNBC • 6h ago
 
 ---
 
@@ -173,35 +173,23 @@ The Guardian • 1d ago
 
 ---
 
-**[U.S. launches military strike on Cuba. Bitcoin and gold drop](https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop)**
+**[Kazakhstan Is Using Bitcoin Mining to Build Its National Crypto Reserve](https://finance.yahoo.com/markets/crypto/articles/kazakhstan-using-bitcoin-mining-build-120228303.html)**
 
-CoinDesk • 1d ago
+Five years after China drove Bitcoin miners out, Kazakhstan is offering them long-term electricity contracts in exchange for a share of their Bitcoin.
 
----
-
-**[Bitcoin slips under $48,500 as Trump clears way for China chip curbs](https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs)**
-
-CoinDesk • 2d ago
+Yahoo Finance • 1h ago
 
 ---
 
-**[BTC price: Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%](https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7)**
+**[Here's how bitcoin and XRP bear markets keep getting deeper](https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse)**
 
-CoinDesk • 25m ago
+CoinDesk • 7h ago
 
 ---
 
 **[Bitcoin heads for worst year since FTX collapse over encryption fears](https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7?syn-25a6b1a6=1)**
 
-Financial Times • 14m ago
-
----
-
-**[Bitcoin's 45% crash may be masking an even bigger threat to crypto](https://finance.yahoo.com/markets/crypto/article/bitcoins-45-crash-may-be-masking-an-even-bigger-threat-to-crypto-180353214.html)**
-
-The crypto trade that was supposed to bring institutional money pouring in is suddenly looking like a career-threatening investment.
-
-Yahoo Finance • 11h ago
+Financial Times • 8h ago
 
 ---
 
@@ -209,7 +197,13 @@ Yahoo Finance • 11h ago
 
 What to know about new North Carolina laws going into effect on Jan. 1, 2027.
 
-ABC11 News • 7h ago
+ABC11 News • 15h ago
+
+---
+
+**[How Bitcoin Lost Its Mojo](https://www.wsj.com/finance/currencies/how-bitcoin-lost-its-mojo-3d0c6bd5)**
+
+WSJ • 2h ago
 
 ---
 
@@ -217,15 +211,23 @@ ABC11 News • 7h ago
 
 Bitcoin runs on a P2P network instead of being controlled by the government, a bank, etc. It lets you send value directly to someone else without a middleman.
 
-Fortune • 15h ago
+Fortune • 22h ago
 
 ---
 
-**[One of the World's Top Bitcoin Mining Nations Is Now Mining for the State](https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve)**
+**[The World’s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great?](https://www.fool.com/investing/2026/12/29/the-world-s-biggest-bitcoin-etf-has-given-up-all-its-gains-is-it-time-to-buy-or-is-the-quantum-risk-too-great/)**
 
-Kazakhstan, one of the world's top Bitcoin mining hubs, has begun channeling some of the coins it mines directly into its crypto reserve.
+Just as Bitcoin ETFs have made it easier for investors to gain exposure to the cryptocurrency, they’ve also made it easier to sell.
 
-Decrypt • 9h ago
+The Motley Fool • 17h ago
+
+---
+
+**[Crypto Outlook 2027: Bitcoin poised for recovery, tokenized gold gains traction, but security trumps speculation](https://www.kitco.com/news/article/2026-12-29/crypto-outlook-2027-bitcoin-poised-recovery-tokenized-gold-gains-traction)**
+
+Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead…
+
+Kitco • 14h ago
 
 ---
 
@@ -238,6 +240,12 @@ Decrypt • 9h ago
 Artificial intelligence is revealing the digital currency’s greatest strength to be its greatest weakness, too.
 
 ⬆️ 11 • 💬 2 • 4d ago • [The Washington Post](https://www.washingtonpost.com/opinions/2026/12/25/ai-bitcoin-digital-currency-is-dead-long-may-it-live/)
+
+---
+
+**[Is this the best time to buy Bitcoin?](https://news.ycombinator.com/item?id=51114806)**
+
+⬆️ 5 • 💬 4 • 7h ago
 
 ---
 
@@ -275,7 +283,15 @@ Contribute to anthropics/crypto-notes development by creating an account on GitH
 
 **[Nobody Knows Anything: Forecasted 2026 Bitcoin Prices](https://news.ycombinator.com/item?id=51109582)**
 
-⬆️ 2 • 💬 1 • 8h ago • [ritholtz.com](https://ritholtz.com/2026/12/bitcoin-forecasts/)
+⬆️ 2 • 💬 1 • 16h ago • [ritholtz.com](https://ritholtz.com/2026/12/bitcoin-forecasts/)
+
+---
+
+**[China plans to ban Bitcoin mining hardware production, sales, and storage](https://news.ycombinator.com/item?id=51117830)**
+
+Proposed restrictions in China could force world's largest suppliers to move manufacturing of Bitcoin miners overseas.
+
+⬆️ 1 • 💬 0 • 59m ago • [Tom's Hardware](https://www.tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas)
 
 ---
 
@@ -283,27 +299,13 @@ Contribute to anthropics/crypto-notes development by creating an account on GitH
 
 Contribute to Croasdell/btc-php-quantum-proof development by creating an account on GitHub.
 
-⬆️ 1 • 💬 0 • 5d ago • [GitHub](https://github.com/Croasdell/btc-php-quantum-proof)
+⬆️ 1 • 💬 0 • 6d ago • [GitHub](https://github.com/Croasdell/btc-php-quantum-proof)
 
 ---
 
 **[Google says it's adding guardrails to prevent Gemini from weakening cryptography](https://news.ycombinator.com/item?id=51083576)**
 
-⬆️ 3 • 💬 0 • 1d ago
-
----
-
-**[A new prediction markets](https://news.ycombinator.com/item?id=51112188)**
-
-⬆️ 1 • 💬 1 • 5h ago
-
----
-
-**[Mosquito biting preferences at a large music festival](https://news.ycombinator.com/item?id=51092939)**
-
-Author summary Why are some people covered in mosquito bites while others nearby escape almost untouched? It largely remains a mystery why some people attract more mosquito bites than others. In the Mosquito Magnet Trial, we studied mosquito attraction amongst festivalgoers in a slightly steamy pop-up laboratory at Lowlands Festival in The Netherlands. Participants filled in an anonymous questionnaire on hygiene, diet, and festival-related behaviour. Next, they held their arm against a see-through cage with mosquitoes. Mosquitoes could choose between a sugar feeder and the participant’s arm. Small holes let the mosquitoes smell the arm, but not bite it. We compared how often mosquitoes landed near each arm with the questionnaire answers and with the bacteria found on participants’ skin. Our study of 465 people, to our knowledge the largest of its kind, took place in a loosely controlled setting with a bias towards science-loving festivalgoers. We found that mosquitoes are drawn to those who avoid sunscreen, drink beer, and share their bed. They simply have a taste for the hedonists among us.
-
-⬆️ 247 • 💬 155 • 1d ago • [journals.plos.org](https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875)
+⬆️ 3 • 💬 0 • 2d ago
 
 ---
 
@@ -311,33 +313,13 @@ Author summary Why are some people covered in mosquito bites while others nearby
 
 ## YouTube Videos: "bitcoin"
 
-**[Bitcoin 600% RALLY - BTC Just Flashed the Same Extreme Fear Signal](https://www.youtube.com/watch?v=l02NJiivzPo)**
+**[If You Watch One Bitcoin Video Before 2027, Just Watch This](https://www.youtube.com/watch?v=715xhUPDil0)**
 
-KALSHI: Claim Your Exclusive $50 BONUS Today! https://kalshi.com/p/bitcoinnewsalerts Bitcoin has recorded 47 consecutive ...
+Bitcoin is facing a brutal bear market, and the Bitcoin Boomers discuss what this downturn means for the mining industry and the ...
 
-📺 Bitcoin News Alerts
+📺 Simply Bitcoin
 
-👁️ 4K • 👍 154 • 💬 59 • ⏱️ 11:29 • 7h ago
-
----
-
-**[Bitcoin Social Interest Hits Historic Lows](https://www.youtube.com/watch?v=xf7Fei3Tql8)**
-
-Into The Cryptoverse Premium HOLIDAY SALE (Use Code HOLIDAY at checkout)—https://intothecryptoverse.com/ Research, ...
-
-📺 Benjamin Cowen
-
-👁️ 98K • 👍 3K • 💬 184 • ⏱️ 17:44 • 11h ago
-
----
-
-**[MAJOR Warning For Bitcoin Holders! (THIS IS BAD)](https://www.youtube.com/watch?v=xL8LWiezhA8)**
-
-Bitcoin mining difficulty is on track for its first annual drop ever. Nick Valdez, Chief Crypto Strategist for Verified Investing, explains ...
-
-📺 Verified Investing
-
-👁️ 19K • 👍 639 • 💬 48 • ⏱️ 21:55 • 10h ago
+👁️ 22K • 👍 700 • 💬 57 • ⏱️ 12:18 • 16h ago
 
 ---
 
@@ -347,7 +329,57 @@ Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as a new user on BTCC: ...
 
 📺 Altcoin Daily
 
-👁️ 17K • 👍 799 • 💬 61 • ⏱️ 10:12 • 4h ago
+👁️ 40K • 👍 1K • 💬 86 • ⏱️ 10:12 • 12h ago
+
+---
+
+**[Bitcoin&#39;s RAREST Buy Signal Just Flashed…](https://www.youtube.com/watch?v=s4AsLjInnVE)**
+
+WEEX: https://www.weex.com/events/promo/cryptorover-2?vipCode=00dt&qrType=activity VIP 4 + up to 45 USDT trial fund ...
+
+📺 Crypto Rover
+
+👁️ 8K • 👍 424 • 💬 11 • ⏱️ 9:48 • 6h ago
+
+---
+
+**[Cathie Wood :&quot;Is The WORST Finally Over For Bitcoin?&quot; | New BTC Price Prediction](https://www.youtube.com/watch?v=y2rFSXRrReo)**
+
+My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
+
+📺 Crypto Nutshell
+
+👁️ 6K • 👍 100 • 💬 5 • ⏱️ 26:03 • 7h ago
+
+---
+
+**[Is the Bitcoin Bear Market Over? What 2026 Tells Us About 2027](https://www.youtube.com/watch?v=C-Sz5DSpVrY)**
+
+Bitcoin lost about 45 percent in 2026. Could you have seen it coming? I go through the year with you, quarter by quarter, with my ...
+
+📺 More Crypto Online
+
+👁️ 8K • 👍 326 • 💬 19 • ⏱️ 23:54 • 8h ago
+
+---
+
+**[Bitcoin Social Interest Hits Historic Lows](https://www.youtube.com/watch?v=xf7Fei3Tql8)**
+
+Into The Cryptoverse Premium HOLIDAY SALE (Use Code HOLIDAY at checkout)—https://intothecryptoverse.com/ Research, ...
+
+📺 Benjamin Cowen
+
+👁️ 122K • 👍 4K • 💬 218 • ⏱️ 17:44 • 19h ago
+
+---
+
+**[Bitcoin Has Never Done This In History.. What Comes Next?](https://www.youtube.com/watch?v=ObD94aybfRM)**
+
+Unlock $14550 as a new user on Bitbase (sign-up & trading bonuses): ...
+
+📺 Altcoin Daily
+
+👁️ 75K • 👍 2K • 💬 73 • ⏱️ 10:33 • 2d ago
 
 ---
 
@@ -357,57 +389,27 @@ AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/
 
 📺 CryptosRUs
 
-👁️ 18K • 👍 573 • 💬 52 • ⏱️ 31:35 • 14h ago
+👁️ 19K • 👍 594 • 💬 41 • ⏱️ 31:35 • 21h ago
 
 ---
 
-**[Ben Cowen: The January Window That Could Flip Bitcoin ⏳](https://www.youtube.com/watch?v=lO1sblnw1u4)**
+**[BTC: Not Dubious Speculation, Just the BTC Facts - When Nobody Wants a Bitcoin, Then it will Bottom](https://www.youtube.com/watch?v=hR5l86CwFd4)**
 
-Bitcoin got cut in half in ten weeks, and the guy who called the bear market is buying again. Ben Cowen from Into The Cryptoverse ...
+Thank you for taking the time to watch. If you want to support these videos, you can do so by following this link. Tips and Donations ...
 
-📺 Kyle Chasse crypto
+📺 Doctor of Pump & Dump
 
-👁️ 44K • 👍 790 • 💬 95 • ⏱️ 1:03:06 • 1d ago
-
----
-
-**[17,000 Bitcoin Sold in 3 Weeks: Are We Reaching Capitulation?](https://www.youtube.com/watch?v=pBKqb1ZRS-w)**
-
-Public Bitcoin miners just recorded a historic sell-off. In the first 22 days of December, 10 major mining companies (including ...
-
-📺 Natalie Brunell
-
-👁️ 12K • 👍 217 • 💬 14 • ⏱️ 1:20 • 10h ago
+👁️ 10K • 👍 507 • ⏱️ 34:24 • 16h ago
 
 ---
 
-**[Bitcoin: Dubious Speculation](https://www.youtube.com/watch?v=z_O4cqnNHv0)**
+**[Bitcoin Just Did Something It Was NEVER Supposed To Do](https://www.youtube.com/watch?v=PNotO7MYgyw)**
 
-Into The Cryptoverse Premium SALE (Use code HOLIDAY at checkout) — Quantitative market analysis, proprietary risk metrics, ...
+Bitcoin had a brutal 2026, but the problems weren't with Bitcoin itself. The Simply Bitcoin crew breaks down how macroeconomic ...
 
-📺 Benjamin Cowen
+📺 Simply Bitcoin
 
-👁️ 191K • 👍 6K • 💬 189 • ⏱️ 23:54 • 1d ago
-
----
-
-**[Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin](https://www.youtube.com/watch?v=k5_hAUFc36s)**
-
-Hyperscale Data founder and co-executive chairman Todd Ault says the quantum scare is an effort to discredit Bitcoin, ...
-
-📺 Bitcoin Magazine
-
-👁️ 20K • 👍 332 • 💬 44 • ⏱️ 25:38 • 1d ago
-
----
-
-**[Bitcoin Needs a 75% Rally Just to Break Even #news #investing #Bitcoin](https://www.youtube.com/watch?v=8WTElY6B2Sw)**
-
-Bitcoin has never had two losing years in a row. That 16-year streak could end Thursday night. Even after hitting an all-time high ...
-
-📺 Natalie Brunell
-
-👁️ 24K • 👍 429 • 💬 44 • ⏱️ 1:31 • 1d ago
+👁️ 27K • 👍 733 • 💬 128 • ⏱️ 11:21 • 2d ago
 
 ---
 
