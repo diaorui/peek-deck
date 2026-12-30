@@ -10,9 +10,9 @@
       "source_url": "https://techcrunch.com",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOFhqOGxCRDRfT05HU2d3UWczY1pGM1NuM1pObGhzeEpNNkViUGJKNnFrYnZQTzFHd0JKa29WUVRTTHhVd2tacWphZ1B3dnVIV0FsX3AwSlhMREhreG8tWjVROURDdUFtY29lUDVpQklPUlhkWVpsemN2TGxHZUthQnJsUmR3YkVodGE1Y0hPLXJtWTl4d2hxMUVTT0tGc1VXXzBpWUZiZGEyVXlW?oc=5",
       "pub_date": 1798575300.0,
-      "article_url": null,
-      "image": null,
-      "description": null
+      "article_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
+      "description": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company\u2019s humanoid robotics business to generate more profit than its automotive business within three to four years."
     },
     {
       "headline": "Israel Plans One Million Drones in Robotics Warfare Push",
@@ -25,34 +25,24 @@
       "description": null
     },
     {
+      "headline": "IDF inaugurates its 4th branch, focused on robotics and AI, eyes autonomous combat units",
+      "source": "The Times of Israel",
+      "source_url": "https://www.timesofisrael.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWngzT0ZSX2xzazFMMW9fMGxCU1N3TkduSFlmWndOUnJIMTN3bzA0Rm40aDFYY0FZeW9hS1VZd1hzS2xaemVCYjNFaWhZcXd5M0Z4cWQ1aGs1ZWpoeUk0M2J2bzB2bzV3azhnckxERkpIbWhaMEtqa1VJY2dOMm5YSjdoVlNhdkJYc0pqMVRNTHJfdXFBdnNrRjJsM2xGUUpmNlZwRGNmTUxxTkJhUmhLVHc2LUM3emxr0gG-AUFVX3lxTE02cGNzZV9HdTNNaldRZmJMdWRob1VraUFtbnNsVl9MRnNteW5uX2dCekxaNWJCaGQtWk5aNnlzUkhaaGM3SjBwSE9YQTN1ZC1fNjdXZTFQXzhEQ2Z6OGVyT1d3YlI2RktZTnB2bmU0N2o2c3cyM3JOUWwzUnlZZ0cwRWlCek5kQXVJcE9kRTJ4cEdpRVMwNjlfU0pBdDU2VXN1TGVWaWpsWmdYZkRYMHUxOU1FMXlTbzVRWHJSZHc?oc=5",
+      "pub_date": 1798482960.0,
+      "article_url": "https://www.timesofisrael.com/idf-inaugurates-its-4th-branch-focused-on-robotics-and-ai-eyes-autonomous-combat-units/",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "IDF plans to deploy 10,000 ground robots and 1,000 autonomous naval vessels",
-      "source": "CTech",
+      "source": "CTech by Calcalist",
       "source_url": "https://www.calcalistech.com",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFUl9vTy1VaWJWOFRYZXJxUHBXYzV4azRaMVlyRVU4VTdjRDM1b1BhR05hcEMxYkhPMDF5VGJxcnAwN01fajNyQXdlX19LbjNwQThXTDM1WmZJYkFzdy1WczJHeGh4Z0w3?oc=5",
       "pub_date": 1798478820.0,
       "article_url": "https://www.calcalistech.com/ctechnews/article/hjjvjmlg7e",
       "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/06/SJVWef7eQg/SJVWef7eQg_62_0_1517_854_0_large.jpg",
       "description": "A new robotics division will oversee an accelerated procurement drive designed to make autonomous systems an integral part of the military. The plan includes establishing a dedicated robotic unit within every IDF division and tripling the pace of technological development."
-    },
-    {
-      "headline": "One million drones? The IDF may be thinking too small about robotic warfare - analysis",
-      "source": "The Jerusalem Post",
-      "source_url": "https://www.jpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZaWJ6RW1uMWNPcks5WFRqZl96ZThhTjg4RlUtWk03R1hWRjF6eGU4R0o4N241WFBWSDQ5Ykx4ajRsVXp5QVhUU0YzZWJDMVBEQmxRbUIxSkplMFFpbS1HSTRCMA?oc=5",
-      "pub_date": 1798569494.0,
-      "article_url": "https://www.jpost.com/defense-and-tech/article-919697",
-      "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/734621",
-      "description": "Israel\u2019s ambitious new robotics plan is a significant step, but it may not go far enough. Just look at Ukraine"
-    },
-    {
-      "headline": "Gigs, AI and the hellish job hunt in today\u2019s San Francisco",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaWJRdXdiT1V1R3YweDJoTF80S19QWTJFV1h1a1JLeTRBS3RUUDhEQ2RCMVFIVjRNTFdVRFczQk15eFJBWUw3YmtZWHlITUR2czZMYWV1U1l2dlFBTUM4NDZkVWFCb25EQWxXNERBeUllc0N5eTd5WEphQng0eXhRSDVR?oc=5",
-      "pub_date": 1798632120.0,
-      "article_url": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
-      "image": "https://i.guim.co.uk/img/media/a9641aba2ed15e0290c9720355dbca3ca6d31361/455_0_4696_3757/master/4696.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6bde599b784410278a6486aed4de1498",
-      "description": "The AI boom has completely changed life in San Francisco, especially for job seekers"
     },
     {
       "headline": "1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline",
@@ -65,24 +55,24 @@
       "description": null
     },
     {
-      "headline": "China Has Edge Over U.S. as It Races to Bring Robots to Battlefield",
-      "source": "WSJ",
-      "source_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaWc1R3FfZ2V4M05RVG1WNkU0NWd5UFQ4aWJ3ZFN0cEZsaTdLV3NmVDQwWEt5anVFVXlGSU82NERvdVM4TzBBVEdBcEl0aHJKbTNXMWNYQVFzWlhLTVRDOTYxdFNMTWpBMmEwRE9lcEY3cVpIRTlYMnNjZHByQzdPV3FudkxRRElfUGk0NWVxeldOT1psS2dtZmxOSndOaS1QMWt6UVJUeHBPX00?oc=5",
-      "pub_date": 1798426800.0,
-      "article_url": "https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Agility Robotics (AGLT) Just Fell Double Digits. Here\u2019s What Happened",
+      "headline": "Agility Robotics (AGLT) Loses Big Ahead of 2027. Here\u2019s Why",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbmltbFg0dHl5X1VhU0gzRjFtbEo5djY0WVlwM3ZxS2tOdEdqd3NhMHViTEtKZXF0Z0NNM1pSdHdUUTNfVjU2N3dfeE13N0FGTnFUcFE3LXlpX09RUDJGREQxbDRqZndOMWFTY09wLUVlRXliaHR1OGJ5TDZ6ODl2MzJEcVRDRHI5ZGZ4V1BSMV9OQXlIS25KRHQtTnA?oc=5",
-      "pub_date": 1798516237.0,
-      "article_url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-just-fell-033732376.html",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ0VNTU9mRnlvMHlSWnNHejZER0U5UndvaURvcGN0bEd5aTllWHFBUlBMVXJZSzZ2OGdoV2phdmZxdFVJUk42ZGxwdEM4cjB0SktVd2pFNllBNTBhSTZGN2Y3Z0VGRVNrelpSTUJfbHg2NUo0UldEMjRwTlE1UVJnekxQWXVCZTFQc3FzYWhPRVJFTFo2cHA3cGVaUnU?oc=5",
+      "pub_date": 1798597440.0,
+      "article_url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-loses-big-022436578.html",
       "image": "https://s.yimg.com/lo/mysterio/api/501b3daad979720042efc4073ecdfa88f9bb73c7e29a9afa823b43c2d2b888de/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F2a33a08bbcbb7905f52b9b61aa84e6a5.jpg",
-      "description": "Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Investors Are Dumping Ahead of 2027. Agility Robotics declined by 11.2 percent on Monday to close at $15.86 apiece, as investors resorted to profit-taking after more than doubling its share price in just the past 18 trading days of the month. Since the start of [\u2026]"
+      "description": "Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Getting Dumped as 2026 Comes to a Close. Agility Robotics dropped its share price by 7.25 percent on Tuesday to close at $14.71 apiece, as investors continued to cash in on gains after its share price more than doubled this month alone. Since the start [\u2026]"
+    },
+    {
+      "headline": "Gigs, AI and the hellish job hunt in today\u2019s San Francisco",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaWJRdXdiT1V1R3YweDJoTF80S19QWTJFV1h1a1JLeTRBS3RUUDhEQ2RCMVFIVjRNTFdVRFczQk15eFJBWUw3YmtZWHlITUR2czZMYWV1U1l2dlFBTUM4NDZkVWFCb25EQWxXNERBeUllc0N5eTd5WEphQng0eXhRSDVR?oc=5",
+      "pub_date": 1798635120.0,
+      "article_url": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+      "image": "https://i.guim.co.uk/img/media/a9641aba2ed15e0290c9720355dbca3ca6d31361/455_0_4696_3757/master/4696.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6bde599b784410278a6486aed4de1498",
+      "description": "The AI boom has completely changed life in San Francisco, especially for job seekers"
     },
     {
       "headline": "Where the Robotics Boom Goes in 2027, According to 9 VCs",
@@ -93,6 +83,16 @@
       "article_url": "https://www.businessinsider.com/7-robotics-and-physical-ai-trends-watch-2027-according-vcs-2026-12",
       "image": "https://i.insider.com/6b25b13855deaf2aeb0a8ba1?width=1200&format=jpeg",
       "description": "In 2027, VCs expect more robots to move into paying jobs and humanoid hype to cool. One investor predicts Waymo will go public while IPOs stay scarce."
+    },
+    {
+      "headline": "China Has Edge Over U.S. as It Races to Bring Robots to Battlefield",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaWc1R3FfZ2V4M05RVG1WNkU0NWd5UFQ4aWJ3ZFN0cEZsaTdLV3NmVDQwWEt5anVFVXlGSU82NERvdVM4TzBBVEdBcEl0aHJKbTNXMWNYQVFzWlhLTVRDOTYxdFNMTWpBMmEwRE9lcEY3cVpIRTlYMnNjZHByQzdPV3FudkxRRElfUGk0NWVxeldOT1psS2dtZmxOSndOaS1QMWt6UVJUeHBPX00?oc=5",
+      "pub_date": 1798426800.0,
+      "article_url": "https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb",
+      "image": null,
+      "description": null
     },
     {
       "headline": "Legged humanoid robots must sit or lie down when stopped, new safety guide says",
@@ -106,5 +106,5 @@
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-30T13:03:05.994586+00:00"
+  "fetched_at": "2026-12-30T20:22:56.771526+00:00"
 }

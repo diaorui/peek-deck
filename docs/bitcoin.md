@@ -3,14 +3,14 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-30T13:03:14.997507+00:00'
+updated: '2026-12-30T20:23:07.298619+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- cryptocurrency
-- news
 - social
+- news
+- cryptocurrency
 - videos
 ---
 
@@ -18,9 +18,9 @@ data_types:
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 30, 2026 13:03 UTC):** Bitcoin price is $48,375.56. Price change: +0.5% (24h), -1.2% (7d), -18.6% (30d), -42.5% (90d), -44.6% (1y). Market cap is $978.41B (rank #1). All-time high is $126,080.00 (-61.4% from current price). Crypto Fear & Greed Index is 10 (Extreme Fear). Top headline: "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000" (CNBC).
+**Summary (as of Dec 30, 2026 20:23 UTC):** Bitcoin price is $48,675.00. Price change: +0.6% (24h), -1.6% (7d), -18.9% (30d), -42.7% (90d), -44.8% (1y). Market cap is $973.87B (rank #1). All-time high is $126,080.00 (-61.6% from current price). Crypto Fear & Greed Index is 10 (Extreme Fear). Top headline: "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000" (CNBC).
 
-**Last Updated:** December 30, 2026 at 13:03 UTC  
+**Last Updated:** December 30, 2026 at 20:23 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,33 +40,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $48,375.56
+### $48,675.00
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** +0.5%  
-**7d:** -1.2%  
-**30d:** -18.6%  
-**90d:** -42.5%  
-**1y:** -44.6%  
+**24h:** +0.6%  
+**7d:** -1.6%  
+**30d:** -18.9%  
+**90d:** -42.7%  
+**1y:** -44.8%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $978.41B
+**Market Cap:** $973.87B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--61.4%
+-61.6%
 
 **All-Time Low:** $67.81
-+71587.1%
++71265.6%
 
 ---
 
@@ -161,35 +161,33 @@ What is going on with Bitcoin today?
 
 Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.
 
-CNBC • 6h ago
+CNBC • 14h ago
 
 ---
 
-**[Was 2026 the year that bitcoin ran out of hype? | Nils Pratley](https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype)**
+**[It’s ‘Over’—Coinbase CEO Suddenly Flips, Issues Serious Crypto Warning As Bitcoin Braces For 2027 Price Shock](https://www.forbes.com/sites/digital-assets/2026/12/30/its-over-coinbase-ceo-suddenly-flips-issues-serious-crypto-warning-as-bitcoin-braces-for-2027-price-shock/)**
 
-Conditions were ostensibly great for the cryptocurrency, and yet it lost almost half of its value in dollar terms
-
-The Guardian • 1d ago
+Forbes • 7h ago
 
 ---
 
-**[Kazakhstan Is Using Bitcoin Mining to Build Its National Crypto Reserve](https://finance.yahoo.com/markets/crypto/articles/kazakhstan-using-bitcoin-mining-build-120228303.html)**
+**[Bitcoin is headed for its first back-to-back losing years ever: ' The depths of despair'](https://finance.yahoo.com/markets/article/bitcoin-is-headed-for-its-first-back-to-back-losing-years-ever--the-depths-of-despair-182345963.html)**
 
-Five years after China drove Bitcoin miners out, Kazakhstan is offering them long-term electricity contracts in exchange for a share of their Bitcoin.
+Bitcoin is about to post back-to-back losing years for the first time.
 
 Yahoo Finance • 1h ago
 
 ---
 
-**[Here's how bitcoin and XRP bear markets keep getting deeper](https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse)**
+**[Bitcoin heads for worst year since FTX collapse over encryption fears](https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7?syn-25a6b1a6=1)**
 
-CoinDesk • 7h ago
+Financial Times • 15h ago
 
 ---
 
-**[Bitcoin heads for worst year since FTX collapse over encryption fears](https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7?syn-25a6b1a6=1)**
+**[One Great Chart: Bitcoin’s Annus Horribilis](https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026/card/one-great-chart-bitcoin-s-annus-horribilis-CKxCilSWLgRWe6iY0kcD)**
 
-Financial Times • 8h ago
+WSJ • 9h ago
 
 ---
 
@@ -197,37 +195,37 @@ Financial Times • 8h ago
 
 What to know about new North Carolina laws going into effect on Jan. 1, 2027.
 
-ABC11 News • 15h ago
+ABC11 News • 22h ago
 
 ---
 
-**[How Bitcoin Lost Its Mojo](https://www.wsj.com/finance/currencies/how-bitcoin-lost-its-mojo-3d0c6bd5)**
+**[If You'd Put $10,000 Into Bitcoin and the S&P 500 5 Years Ago, Only 1 Bet Would Have Grown](https://www.fool.com/investing/2026/12/30/if-you-d-put-usd10-000-into-bitcoin-and-the-s-and-p-500-five-years-ago-only-one-bet-would-have-grown/)**
 
-WSJ • 2h ago
+The past five years say more about portfolio roles than about which asset is better.
 
----
-
-**[Current price of Bitcoin for December 29, 2026](https://fortune.com/article/price-of-bitcoin-12-29-2026/)**
-
-Bitcoin runs on a P2P network instead of being controlled by the government, a bank, etc. It lets you send value directly to someone else without a middleman.
-
-Fortune • 22h ago
+The Motley Fool • 6h ago
 
 ---
 
-**[The World’s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great?](https://www.fool.com/investing/2026/12/29/the-world-s-biggest-bitcoin-etf-has-given-up-all-its-gains-is-it-time-to-buy-or-is-the-quantum-risk-too-great/)**
+**[Here's how bitcoin and XRP bear markets keep getting deeper](https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse)**
 
-Just as Bitcoin ETFs have made it easier for investors to gain exposure to the cryptocurrency, they’ve also made it easier to sell.
-
-The Motley Fool • 17h ago
+CoinDesk • 14h ago
 
 ---
 
-**[Crypto Outlook 2027: Bitcoin poised for recovery, tokenized gold gains traction, but security trumps speculation](https://www.kitco.com/news/article/2026-12-29/crypto-outlook-2027-bitcoin-poised-recovery-tokenized-gold-gains-traction)**
+**[Was 2026 the year that bitcoin ran out of hype? | Nils Pratley](https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype)**
 
-Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead…
+Conditions were ostensibly great for the cryptocurrency, and yet it lost almost half of its value in dollar terms
 
-Kitco • 14h ago
+The Guardian • 2d ago
+
+---
+
+**[Satoshi's estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says](https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033)**
+
+Grogan's research extends beyond the blocks covered by widely used public trackers, identifying hundreds of additional mining rewards attributed to Bitcoin's creator.
+
+The Block • 5h ago
 
 ---
 
@@ -239,13 +237,21 @@ Kitco • 14h ago
 
 Artificial intelligence is revealing the digital currency’s greatest strength to be its greatest weakness, too.
 
-⬆️ 11 • 💬 2 • 4d ago • [The Washington Post](https://www.washingtonpost.com/opinions/2026/12/25/ai-bitcoin-digital-currency-is-dead-long-may-it-live/)
+⬆️ 11 • 💬 2 • 5d ago • [The Washington Post](https://www.washingtonpost.com/opinions/2026/12/25/ai-bitcoin-digital-currency-is-dead-long-may-it-live/)
 
 ---
 
 **[Is this the best time to buy Bitcoin?](https://news.ycombinator.com/item?id=51114806)**
 
-⬆️ 5 • 💬 4 • 7h ago
+⬆️ 6 • 💬 5 • 14h ago
+
+---
+
+**[China plans to ban Bitcoin mining hardware production, sales, and storage](https://news.ycombinator.com/item?id=51117830)**
+
+Proposed restrictions in China could force world's largest suppliers to move manufacturing of Bitcoin miners overseas.
+
+⬆️ 6 • 💬 0 • 8h ago • [Tom's Hardware](https://www.tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas)
 
 ---
 
@@ -253,7 +259,7 @@ Artificial intelligence is revealing the digital currency’s greatest strength 
 
 Contribute to anthropics/crypto-notes development by creating an account on GitHub.
 
-⬆️ 4 • 💬 0 • 5d ago • [GitHub](https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade)
+⬆️ 4 • 💬 0 • 6d ago • [GitHub](https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade)
 
 ---
 
@@ -261,7 +267,7 @@ Contribute to anthropics/crypto-notes development by creating an account on GitH
 
 A folder of static files as a bootable x86-64 HTTPS server of a few KB. Serves https://15kb.org/ - FileSherlock/k15
 
-⬆️ 3 • 💬 2 • 3d ago • [GitHub](https://github.com/FileSherlock/k15/tree/bounty)
+⬆️ 3 • 💬 2 • 4d ago • [GitHub](https://github.com/FileSherlock/k15/tree/bounty)
 
 ---
 
@@ -269,7 +275,7 @@ A folder of static files as a bootable x86-64 HTTPS server of a few KB. Serves h
 
 The rumors of Bitcoin’s death have been greatly exaggerated… again. For something that’s died so many times, Bitcoin has done more for my net worth than any ...
 
-⬆️ 3 • 💬 0 • 1d ago • [dustinalper.com](https://www.dustinalper.com/blog/bitcoin-isnt-broken-my-strategy-was)
+⬆️ 3 • 💬 0 • 2d ago • [dustinalper.com](https://www.dustinalper.com/blog/bitcoin-isnt-broken-my-strategy-was)
 
 ---
 
@@ -283,15 +289,7 @@ Contribute to anthropics/crypto-notes development by creating an account on GitH
 
 **[Nobody Knows Anything: Forecasted 2026 Bitcoin Prices](https://news.ycombinator.com/item?id=51109582)**
 
-⬆️ 2 • 💬 1 • 16h ago • [ritholtz.com](https://ritholtz.com/2026/12/bitcoin-forecasts/)
-
----
-
-**[China plans to ban Bitcoin mining hardware production, sales, and storage](https://news.ycombinator.com/item?id=51117830)**
-
-Proposed restrictions in China could force world's largest suppliers to move manufacturing of Bitcoin miners overseas.
-
-⬆️ 1 • 💬 0 • 59m ago • [Tom's Hardware](https://www.tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas)
+⬆️ 2 • 💬 2 • 23h ago • [ritholtz.com](https://ritholtz.com/2026/12/bitcoin-forecasts/)
 
 ---
 
@@ -319,7 +317,7 @@ Bitcoin is facing a brutal bear market, and the Bitcoin Boomers discuss what thi
 
 📺 Simply Bitcoin
 
-👁️ 22K • 👍 700 • 💬 57 • ⏱️ 12:18 • 16h ago
+👁️ 29K • 👍 828 • 💬 69 • ⏱️ 12:18 • 23h ago
 
 ---
 
@@ -329,37 +327,37 @@ Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as a new user on BTCC: ...
 
 📺 Altcoin Daily
 
-👁️ 40K • 👍 1K • 💬 86 • ⏱️ 10:12 • 12h ago
+👁️ 58K • 👍 2K • 💬 109 • ⏱️ 10:12 • 19h ago
 
 ---
 
-**[Bitcoin&#39;s RAREST Buy Signal Just Flashed…](https://www.youtube.com/watch?v=s4AsLjInnVE)**
+**[Get Ready to Buy Bitcoin in 2027](https://www.youtube.com/watch?v=KatlS7QmOcU)**
 
-WEEX: https://www.weex.com/events/promo/cryptorover-2?vipCode=00dt&qrType=activity VIP 4 + up to 45 USDT trial fund ...
+AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/ Clashpad.Fun - *Launch a Token. Reward the ...
 
-📺 Crypto Rover
+📺 CryptosRUs
 
-👁️ 8K • 👍 424 • 💬 11 • ⏱️ 9:48 • 6h ago
-
----
-
-**[Cathie Wood :&quot;Is The WORST Finally Over For Bitcoin?&quot; | New BTC Price Prediction](https://www.youtube.com/watch?v=y2rFSXRrReo)**
-
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
-
-📺 Crypto Nutshell
-
-👁️ 6K • 👍 100 • 💬 5 • ⏱️ 26:03 • 7h ago
+👁️ 12K • 👍 485 • 💬 27 • ⏱️ 42:07 • 5h ago
 
 ---
 
-**[Is the Bitcoin Bear Market Over? What 2026 Tells Us About 2027](https://www.youtube.com/watch?v=C-Sz5DSpVrY)**
+**[BITCOIN UPDATE: EVERYONE IS WRONG ABOUT THIS MOVE!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=-SYULFjTJFc)**
 
-Bitcoin lost about 45 percent in 2026. Could you have seen it coming? I go through the year with you, quarter by quarter, with my ...
+BITCOIN UPDATE: EVERYONE IS WRONG ABOUT THIS MOVE!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
 
-📺 More Crypto Online
+📺 Crypto World
 
-👁️ 8K • 👍 326 • 💬 19 • ⏱️ 23:54 • 8h ago
+👁️ 639 • 👍 68 • 💬 22 • ⏱️ 19:46 • 1h ago
+
+---
+
+**[Is The Bitcoin Bottom In? Live Bitcoin Trading](https://www.youtube.com/watch?v=3-BzUwCsVHA)**
+
+Is the worst over? Sign up for Market Cipher & Level Up Your Trading!: https://marketciphertrading.com?ref=63041 Sign up for ...
+
+📺 Crypto Jebb
+
+👁️ 2K • 👍 94 • 💬 24 • ⏱️ 57:41 • 2h ago
 
 ---
 
@@ -369,7 +367,17 @@ Into The Cryptoverse Premium HOLIDAY SALE (Use Code HOLIDAY at checkout)—https
 
 📺 Benjamin Cowen
 
-👁️ 122K • 👍 4K • 💬 218 • ⏱️ 17:44 • 19h ago
+👁️ 138K • 👍 4K • 💬 234 • ⏱️ 17:44 • 1d ago
+
+---
+
+**[Bitcoin 600% RALLY - BTC Just Flashed the Same Extreme Fear Signal](https://www.youtube.com/watch?v=l02NJiivzPo)**
+
+KALSHI: Claim Your Exclusive $50 BONUS Today! https://kalshi.com/p/bitcoinnewsalerts Bitcoin has recorded 47 consecutive ...
+
+📺 Bitcoin News Alerts
+
+👁️ 7K • 👍 204 • 💬 51 • ⏱️ 11:29 • 22h ago
 
 ---
 
@@ -379,7 +387,7 @@ Unlock $14550 as a new user on Bitbase (sign-up & trading bonuses): ...
 
 📺 Altcoin Daily
 
-👁️ 75K • 👍 2K • 💬 73 • ⏱️ 10:33 • 2d ago
+👁️ 76K • 👍 2K • 💬 74 • ⏱️ 10:33 • 2d ago
 
 ---
 
@@ -389,27 +397,17 @@ AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/
 
 📺 CryptosRUs
 
-👁️ 19K • 👍 594 • 💬 41 • ⏱️ 31:35 • 21h ago
+👁️ 20K • 👍 613 • 💬 37 • ⏱️ 31:35 • 1d ago
 
 ---
 
-**[BTC: Not Dubious Speculation, Just the BTC Facts - When Nobody Wants a Bitcoin, Then it will Bottom](https://www.youtube.com/watch?v=hR5l86CwFd4)**
+**[When Should You Sell Bitcoin? My Profit Taking Model for 2027](https://www.youtube.com/watch?v=m4D3ix9ch4I)**
 
-Thank you for taking the time to watch. If you want to support these videos, you can do so by following this link. Tips and Donations ...
+MAIN YOUTUBE CHANNEL: https://www.youtube.com/investanswers JOIN THE FAMILY: ...
 
-📺 Doctor of Pump & Dump
+📺 InvestAnswers Clips
 
-👁️ 10K • 👍 507 • ⏱️ 34:24 • 16h ago
-
----
-
-**[Bitcoin Just Did Something It Was NEVER Supposed To Do](https://www.youtube.com/watch?v=PNotO7MYgyw)**
-
-Bitcoin had a brutal 2026, but the problems weren't with Bitcoin itself. The Simply Bitcoin crew breaks down how macroeconomic ...
-
-📺 Simply Bitcoin
-
-👁️ 27K • 👍 733 • 💬 128 • ⏱️ 11:21 • 2d ago
+👁️ 4K • 👍 141 • 💬 13 • ⏱️ 8:55 • 1d ago
 
 ---
 

@@ -5,6 +5,36 @@
   "search_query": "ai",
   "articles": [
     {
+      "headline": "How Elon Musk Copied Anthropic\u2019s A.I. and Got Caught",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
+      "pub_date": 1798655708.0,
+      "article_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
+      "pub_date": 1798660116.0,
+      "article_url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "SpaceX Reportedly Used Anthropic's AI Models To Train Grok",
+      "source": "Engadget",
+      "source_url": "https://www.engadget.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY0ZmMHVYSzcxRU5Xc0NxSmw0RkF5elBDXzQ0NUNEWTF0UlBPX0FibzFiZXZ2SlhyVmtucy1KMmd6ZXFnTnZpbnRJRXMyMHRUMFYwQkxyNjNxZnAtLTBRWmM4dFQ1THlUZFlSeUpRME55YmtKT3ZsVUNyZjBSeXFWbVdxZmQ1b3dvZEhqanFRMWJnQnJ0Wmc?oc=5",
+      "pub_date": 1798657015.0,
+      "article_url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+      "image": "https://www.engadget.com/img/gallery/spacex-reportedly-used-anthropics-ai-models-to-train-grok/l-intro-1798656793.jpg",
+      "description": "Anthropic has yet to publicly comment on the allegations."
+    },
+    {
       "headline": "At Private Retreat, Meta A.I. Chief Called Humans \u2018Retards\u2019 Whom A.I. Will Supplant",
       "source": "The New York Times",
       "source_url": "https://www.nytimes.com",
@@ -25,86 +55,56 @@
       "description": "The head of artificial intelligence at Meta apologized on Tuesday for remarks he made at a private event, in which he reportedly used a slur to disparage human intelligence in comparison to AI."
     },
     {
-      "headline": "Meta AI Chief Apologizes for \u2018Totally Dumb\u2019 Remarks to Founders",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXdnWlNFcHU0V0xyYThMSlhOWGNGRHB4ZVJ6REJ0MnNMRmJOMUU0Y0x0N3Vpd0E5bU1LNlhYWFJaQmpvTWswX3Fwa1BTdFBDbVRQSXFjNEV2WERIaFRlZmxzRUduX1UwTW54WlAzVE5BNUFLUW5XU1RGOFFQcVRVQWFBQ1k1WUdwYTF6S1ZacS1hNi1hVThvSHNES2ZHYnJpdWYxdlVfblBQVEhEM0ROcmZn?oc=5",
-      "pub_date": 1798604990.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-30/meta-ai-chief-apologizes-for-totally-dumb-remarks-to-founders",
-      "image": null,
-      "description": null
+      "headline": "Meta\u2019s AI chief apologizes for using slur to describe humans",
+      "source": "NBC News",
+      "source_url": "https://www.nbcnews.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQjFWZGF6SDA2ODFnYmk3WHdyR0N3Q2RuZ2NCaGhKU0FzTU9GN21DNlRjZENkSlY4THItMUx5NXpYX3lYdWRtZVZBSVkyVXNaWlZCa0EtYldFLW0tSVY3dlZrUVU3U250ekJUMXN5OVZWbmY5XzBMYVJjSzZPYmVRcnZ1RnBZMEdKbVU1NE9raC1hcnlHbkp4cWdna00tUXdjWGdfR0Y0QkFhS181RWsw?oc=5",
+      "pub_date": 1798661326.0,
+      "article_url": "https://www.nbcnews.com/video/shorts/meta-s-ai-chief-apologizes-for-using-slur-to-describe-humans-276101701944",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/Alexandr_Wang_Thumb_Vert-fjy7i0.jpg",
+      "description": "Meta\u2019s AI chief apologizes for using slur to describe humans"
     },
     {
-      "headline": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
-      "source": "AP News",
-      "source_url": "https://apnews.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5",
-      "pub_date": 1798627560.0,
-      "article_url": "https://apnews.com/article/google-ai-hack-cyber-a51f30e04f8287febea1b03cefcbf938",
-      "image": null,
-      "description": null
+      "headline": "How far away are we from AI robots?",
+      "source": "NBC News",
+      "source_url": "https://www.nbcnews.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORjdJRWR1QWc0a3pJMVBDWVdhNFpJMzBIb2FFLWJZMmpRTW9hNnBQRHhYbVBGMkN3WTdoRFB2ZmsyelhWTDVkMncyUHdhLUtoanFDQzl1LWktcHpKT09feFNROGpuaU1nRjI4RThpRTlaQl9JbmZ1ZTAyS3AwTHI1UDJWMGM2YXJCUU9NNA?oc=5",
+      "pub_date": 1798660735.0,
+      "article_url": "https://www.nbcnews.com/video/shorts/how-far-away-are-we-from-ai-robots-276099653717",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/perlo_2_tn_3-4vhhuw.jpg",
+      "description": "NBC News\u2019 Jared Perlo joins \u201cHere\u2019s the Scoop\u201d to discuss why he believes we are still \u201cfar away\u201d from functioning robots even after a year of rapid AI development."
     },
     {
-      "headline": "Google says hacker stole code of two Gemini AI models in data breach",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-      "pub_date": 1798582408.0,
-      "article_url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Google says cutting-edge AI code stolen in Christmas hack",
-      "source": "BBC",
-      "source_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03TXVwM3VPLVZpYkVoclRnNWxxMzlTVkIwdDEzRVNVZ2dqaGZfQXlsMzh6bEJHUWNuYU1BdEZ1UDFZZFMwMUcwN1c3TmR0QzhTQXhWa1JDNHdFX1E?oc=5",
-      "pub_date": 1798602225.0,
-      "article_url": "https://www.bbc.com/news/articles/cw3dd82971jgo",
-      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
-      "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
-    },
-    {
-      "headline": "Nvidia funded an explosion of AI companies \u2014 now it might leave them hanging",
-      "source": "The Verge",
-      "source_url": "https://www.theverge.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd2NtRlJRVEpYVGtTSU1BSVhlMFo0Yi11RDBySjMtSjlCSVFndEt0cjdMOUZYRHk1clBzbmNoRmVMbTB1NjNrM3AxWUxSRGFoQzNNbTBZVHJzY1RINnd5NC1IVnRFaFVEeXhLdVdTbEZISk52bmM4R1hnZW0tYU5qdlBPUGVhWmlEZUhvVms4NVlWQ0J5Q3d2NkdhSQ?oc=5",
-      "pub_date": 1798635600.0,
-      "article_url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "description": "Neoclouds looming on the horizon."
-    },
-    {
-      "headline": "AI will bring \u2018magical\u2019 medical advances in 2027 but humans run risk of losing control, says expert",
+      "headline": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
       "source": "The Guardian",
       "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTkJkTzVOWVBRTG85MjlKTlhMQXFpM0JhYldvYlJGQUJJUFVjUVNUX1dNdnUxYVM5UlhtTmx3Z19aUkhheENQVTVDTVc1dGd3VUlpS1I2Y3l0Y05WazFtSnY5ZUdzRmtmZXdXVjdpcW05U1V4aHFMYzlmWk55MVg1WHRCU2lMWnZtb2xvOVVOVV9aaWlJekhwSmg4djk5RFRGdG5rSWQ3djF0aDloUThSa2pJZlppaDFPMlVyTV8xVFM0QlB2S3hXalNSc0ZDZVlaa041aFBRNDlUV1RXRmN3OXNR?oc=5",
-      "pub_date": 1798631280.0,
-      "article_url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
-      "image": "https://i.guim.co.uk/img/media/198edb28fda5167aed828caa5de6290239ce19ef/437_0_4325_3460/master/4325.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=57d62abd3b29b91156bc23cfcff646d3",
-      "description": "Microsoft AI CEO Mustafa Suleyman predicts major \u2018loss of control\u2019 incident as advanced agents start operating from laptops"
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHclNXQ2d1anFyMHhHa21qbmlRQkxjOW52aEZ4TXp5eU9maGVnVEp4dHVvMENLM2ZxNUdyOFJucGRtQ1U4X0hhdVA4ZWRyRXg3Q0NOVmVrYTVJMUJISDhXZk44cHE1ZGxsYWxRUTR4S3A?oc=5",
+      "pub_date": 1798646520.0,
+      "article_url": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
+      "image": "https://i.guim.co.uk/img/media/d68d6f7e891bfc8c93e25ed762ab8d5b7c04c0a8/381_0_4563_3651/master/4563.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ec386292c652c1260b3d683eb560f44a",
+      "description": "Artificial intelligence may have supreme compute power, but the humans in its realm have behaved rather bizarrely"
     },
     {
-      "headline": "Confessions of an AI-Obsessed CEO",
-      "source": "The Atlantic",
-      "source_url": "https://www.theatlantic.com",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MRFRZTVNqNEtSVm1NeWN4dWstaVpMODFabXM3THEtcVdSdGFOMV9BdWNENDlCOEUyTnI1UUtZeUM3YnhPbkFDZUhyN0R2Z19CVmFPM2h3NG5Jb2dScjBWekVtX1I5Q0Zpbm1DemdGODh2Y09ab2V3?oc=5",
-      "pub_date": 1798632000.0,
-      "article_url": "https://www.theatlantic.com/ideas/2026/12/future-ai-work-ceo/689964/",
+      "headline": "Tomorrow, Today Releases Interview With Destro AI Founder Manthan Pawar on Human-Robot Teams in Warehouses",
+      "source": "The Detroit News",
+      "source_url": "https://www.detroitnews.com",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUDJ4cFpCbWZpcFBKcmF6ajdrN29kNndwZkE3eFFISnl3Qmk4alFjMVRLVTR1TnBZdENncXBlVkdjQk8xNEJTNVFhWUpEaFNhT21qN3kySHNpd3hqZVF4cHhwNVZFMnBjYW5wekItSjVaXzV2UHpqZ2dHSlJXS2ZxdHMzdjlMMzBWQV80d1NCa3FzNlZOaG5NWTd1RDZJeXdtcTVLbW42WnIyNTlzcU1rUTRNRU5TWkV1aU9mRDhQNGxOcWZZcDdKZngxSVlsaG5OSDZFNDY0cmx6SzN3d3FINm5zeFFTX2lSNEhIYi1kaUVjU0k?oc=5",
+      "pub_date": 1798659422.0,
+      "article_url": "https://www.detroitnews.com/press-release/story/214801/tomorrow-today-releases-interview-with-destro-ai-founder-manthan-pawar-on-human-robot-teams-in-warehouses/",
       "image": null,
       "description": null
     },
     {
-      "headline": "AI money, old-school luxury watches",
-      "source": "Axios",
-      "source_url": "https://www.axios.com",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pRmpUaS1WYVhpXzdWSlVaUjFXc25FM08tT2tUdHI1eW1PU0o3R0ZsUDFSSHNCVTJJeXJtS3lRSkQyQW14ajAtNW9yazJqT2w1alpCQ2RzTVBmZ1dWRlhTMXQyZVEwUQ?oc=5",
-      "pub_date": 1798626586.0,
-      "article_url": "https://www.axios.com/2026/12/30/ai-boom-luxury-watches",
+      "headline": "Five AI Label Risks Brands Using Micro-Influencers Face In 2027",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdDBwQlF6bG14Wk5DN2tES05iLU9wOHhscmtqQ2ZzN2NqZEJ5S1E4cDVCUXJUUzBNUVVHam1TcG9XYVMyUWppQkNwVmdaR2FMSGdzdVVZNERWZFFLeW5XSXo4dlJwY2plUGVOdnB0NkJJeGpGTld0WmJGS0hmbW1hZHJ2N3Y0ZldDNUdvdkVSSWdTSXdQU292UzdadWsxQzYxUVBhdXlDdFBqbUJMZ3JUZlY0N01HMHJlczF2Qmk1d0M?oc=5",
+      "pub_date": 1798661029.0,
+      "article_url": "https://www.forbes.com/sites/legalentertainment/2026/12/30/five-ai-label-risks-brands-using-micro-influencers-face-in-2027/",
       "image": null,
       "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-30T13:03:13.187265+00:00"
+  "fetched_at": "2026-12-30T20:23:04.065748+00:00"
 }
