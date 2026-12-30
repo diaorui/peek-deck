@@ -3,13 +3,13 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-30T13:03:15.003552+00:00'
+updated: '2026-12-30T20:23:07.305338+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- news
 - social
+- news
 - videos
 ---
 
@@ -17,9 +17,9 @@ data_types:
 
 Robotics research and industry news
 
-**Summary (as of Dec 30, 2026 13:03 UTC):** Top headline: "XPeng CEO says humanoid robots could become more profitable than its cars" (TechCrunch).
+**Summary (as of Dec 30, 2026 20:22 UTC):** Top headline: "XPeng CEO says humanoid robots could become more profitable than its cars" (TechCrunch).
 
-**Last Updated:** December 30, 2026 at 13:03 UTC  
+**Last Updated:** December 30, 2026 at 20:23 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -112,9 +112,11 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
-**[XPeng CEO says humanoid robots could become more profitable than its cars](https://news.google.com/rss/articles/CBMirAFBVV95cUxQOFhqOGxCRDRfT05HU2d3UWczY1pGM1NuM1pObGhzeEpNNkViUGJKNnFrYnZQTzFHd0JKa29WUVRTTHhVd2tacWphZ1B3dnVIV0FsX3AwSlhMREhreG8tWjVROURDdUFtY29lUDVpQklPUlhkWVpsemN2TGxHZUthQnJsUmR3YkVodGE1Y0hPLXJtWTl4d2hxMUVTT0tGc1VXXzBpWUZiZGEyVXlW?oc=5)**
+**[XPeng CEO says humanoid robots could become more profitable than its cars](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)**
 
-TechCrunch • 16h ago
+XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.
+
+TechCrunch • 1d ago
 
 ---
 
@@ -124,19 +126,31 @@ Bloomberg.com • 1d ago
 
 ---
 
+**[IDF inaugurates its 4th branch, focused on robotics and AI, eyes autonomous combat units](https://www.timesofisrael.com/idf-inaugurates-its-4th-branch-focused-on-robotics-and-ai-eyes-autonomous-combat-units/)**
+
+The Times of Israel • 2d ago
+
+---
+
 **[IDF plans to deploy 10,000 ground robots and 1,000 autonomous naval vessels](https://www.calcalistech.com/ctechnews/article/hjjvjmlg7e)**
 
 A new robotics division will oversee an accelerated procurement drive designed to make autonomous systems an integral part of the military. The plan includes establishing a dedicated robotic unit within every IDF division and tripling the pace of technological development.
 
-CTech • 1d ago
+CTech by Calcalist • 2d ago
 
 ---
 
-**[One million drones? The IDF may be thinking too small about robotic warfare - analysis](https://www.jpost.com/defense-and-tech/article-919697)**
+**[1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline](https://www.forbes.com/sites/johnkoetsier/2026/12/29/1x-ships-first-neo-humanoid-robots-2-days-ahead-of-deadline/)**
 
-Israel’s ambitious new robotics plan is a significant step, but it may not go far enough. Just look at Ukraine
+Forbes • 20h ago
 
-The Jerusalem Post • 18h ago
+---
+
+**[Agility Robotics (AGLT) Loses Big Ahead of 2027. Here’s Why](https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-loses-big-022436578.html)**
+
+Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Getting Dumped as 2026 Comes to a Close. Agility Robotics dropped its share price by 7.25 percent on Tuesday to close at $14.71 apiece, as investors continued to cash in on gains after its share price more than doubled this month alone. Since the start […]
+
+Yahoo Finance • 17h ago
 
 ---
 
@@ -144,27 +158,7 @@ The Jerusalem Post • 18h ago
 
 The AI boom has completely changed life in San Francisco, especially for job seekers
 
-The Guardian • 1h ago
-
----
-
-**[1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline](https://www.forbes.com/sites/johnkoetsier/2026/12/29/1x-ships-first-neo-humanoid-robots-2-days-ahead-of-deadline/)**
-
-Forbes • 13h ago
-
----
-
-**[China Has Edge Over U.S. as It Races to Bring Robots to Battlefield](https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb)**
-
-WSJ • 2d ago
-
----
-
-**[Agility Robotics (AGLT) Just Fell Double Digits. Here’s What Happened](https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-just-fell-033732376.html)**
-
-Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Investors Are Dumping Ahead of 2027. Agility Robotics declined by 11.2 percent on Monday to close at $15.86 apiece, as investors resorted to profit-taking after more than doubling its share price in just the past 18 trading days of the month. Since the start of […]
-
-Yahoo Finance • 1d ago
+The Guardian • 7h ago
 
 ---
 
@@ -173,6 +167,12 @@ Yahoo Finance • 1d ago
 In 2027, VCs expect more robots to move into paying jobs and humanoid hype to cool. One investor predicts Waymo will go public while IPOs stay scarce.
 
 Business Insider • 1d ago
+
+---
+
+**[China Has Edge Over U.S. as It Races to Bring Robots to Battlefield](https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb)**
+
+WSJ • 2d ago
 
 ---
 
@@ -188,13 +188,81 @@ The Korea Times • 1d ago
 
 ## YouTube Videos: "robotics"
 
+**[My robot doesn&#39;t know his own name #esp32 #robotics](https://www.youtube.com/watch?v=rr31JAfh2Gw)**
+
+Pebble's laptop does his listening, and it doesn't always hear "Pebble". So his code has a list of wrong names he still answers to: ...
+
+📺 Hollowbit labs
+
+👁️ 56K • 👍 892 • 💬 133 • ⏱️ 0:19 • 1d ago
+
+---
+
+**[How to Build a Self-Balancing Robot (Simplified) #shorts](https://www.youtube.com/watch?v=fqqhlDVheGo)**
+
+Take two wheels, add some motors and a battery, and congratulations… you've built a very expensive domino. But what if we ...
+
+📺 Interesting Science(IS)
+
+👁️ 25K • 👍 321 • 💬 6 • ⏱️ 0:57 • 6d ago
+
+---
+
+**[🎄Talking War Robots — Plans &amp; Ideas for 2027](https://www.youtube.com/watch?v=Yijw6R02in8)**
+
+Happy holidays, Commanders! In our final episode of the year, we are sharing an early sneak peek at what is in the works for ...
+
+📺 War Robots [WR]
+
+👁️ 19K • 👍 1K • 💬 390 • ⏱️ 8:50 • 6h ago
+
+---
+
+**[This $37K Robot is Built to Remember You &amp; Never Argue? 😳 #LiaodeE1](https://www.youtube.com/watch?v=gSNAnP9vCQI)**
+
+Most people think companion robots forget you the moment you stop talking—but Yiyi (Liaode E1) works differently. Built by ...
+
+📺 Nexus Dynamics
+
+👁️ 28K • 👍 390 • 💬 34 • ⏱️ 0:58 • 2d ago
+
+---
+
+**[A Robot Caught My Eye After the Toy Chase! #robot #robotics #smartrobot #ruko #shorts](https://www.youtube.com/watch?v=Xu9fxNsIOS8)**
+
+📺 Smarttoy Ruko
+
+👁️ 9K • 👍 92 • 💬 1 • ⏱️ 0:21 • 4h ago
+
+---
+
+**[&#39;Even Robots Have Limits&#39; Snow Clearing Robot Flees Job In Russia](https://www.youtube.com/watch?v=wmFTSdHOyjw)**
+
+Even robots seem to have their limits when it comes to the Russian winter, as a humanoid named Syoma appeared to abandon ...
+
+📺 Firstpost
+
+👁️ 386K • 👍 4K • 💬 162 • ⏱️ 0:39 • 6d ago
+
+---
+
+**[China’s Robot Fighting Championship 🤖🥊 #businessideas](https://www.youtube.com/watch?v=iIXona3tnQs)**
+
+China held the Ultimate Robot Knockout Legend, where humanoid robots stepped into the ring and fought in front of a packed ...
+
+📺 Rihards Urbens | Grab That Idea
+
+👁️ 1K • 👍 16 • ⏱️ 0:36 • 5h ago
+
+---
+
 **[The jobs humanoid robots could soon be doing in factories and warehouses](https://www.youtube.com/watch?v=et8BModEVFg)**
 
 Humanoid robots are improving fast, but machines that can rival humans in the real world are still some way off. Our science and ...
 
 📺 Sky News
 
-👁️ 87K • 👍 367 • 💬 104 • ⏱️ 5:11 • 3d ago
+👁️ 90K • 👍 372 • 💬 105 • ⏱️ 5:11 • 3d ago
 
 ---
 
@@ -204,83 +272,15 @@ When Robot Avoids Hard Work! ❄️ | Russia's Humanoid Robot Goes Viral A surpr
 
 📺 Arvind Kp09
 
-👁️ 190K • 👍 2K • 💬 42 • ⏱️ 0:44 • 2d ago
+👁️ 191K • 👍 2K • 💬 42 • ⏱️ 0:44 • 2d ago
 
 ---
 
-**[Robots cannot understand what makes basketball fun #foryou #lovedeathandrobots #shortvideo](https://www.youtube.com/watch?v=0NMejoLnivA)**
+**[Día 600 construyendo mi robot 🚨💀](https://www.youtube.com/watch?v=PH3fS9tv80E)**
 
-📺 Driscoll Fowle
+📺 BuX VLOGS
 
-👁️ 501K • 👍 17K • 💬 272 • ⏱️ 1:00 • 4d ago
-
----
-
-**[Why cables beat gears when precision matters.#Robotics #Engineering #MechanicalEngineering #Tech](https://www.youtube.com/watch?v=XOAEJJ9aqF0)**
-
-A 0.1 mm gap doesn't sound like much—until you put it at the end of a robotic leg. Gear teeth need clearance (backlash) to avoid ...
-
-📺 Lithe Robotics
-
-👁️ 246K • 👍 1K • 💬 40 • ⏱️ 0:23 • 3d ago
-
----
-
-**[How This Robotic Arm Reaches Impossible Places!😱](https://www.youtube.com/watch?v=99buCtJp7Ek)**
-
-This robotic arm can bend around obstacles and reach places ordinary machines cannot. Originally developed by OC Robotics for ...
-
-📺 DimenZ
-
-👁️ 27K • 👍 515 • 💬 71 • ⏱️ 0:20 • 3d ago
-
----
-
-**[Robot Idol NORA, 16-Hour Robot Shifts, 100,000 Humanoids!](https://www.youtube.com/watch?v=Hh59DxIQ9K8)**
-
-A robot pop star, a 16-hour factory shift test, and a 100000-humanoid year — three robot stories that broke in the last 48 hours.
-
-📺 TazTech
-
-👁️ 22K • 👍 42 • 💬 2 • ⏱️ 7:14 • 2d ago
-
----
-
-**[This Robot Dog Got in the Way🐶 #robot #robotics #robotdog #ruko #shorts](https://www.youtube.com/watch?v=Y6EpF-t6dgQ)**
-
-📺 Ruko Toy
-
-👁️ 39K • 👍 264 • 💬 1 • ⏱️ 0:21 • 2d ago
-
----
-
-**[Robot Dog Aise Chalta Hai 🤖How Robot Dogs Work](https://www.youtube.com/watch?v=qdEkcOa8a8c)**
-
-Chaar dande, ek dibba… aur ban gaya ROBOT DOG! Lekin ek pair uthate hi… DHADAAM! Is video mein dekho: ✓ Robot ...
-
-📺 INSIDE WORLD
-
-👁️ 6K • 💬 3 • ⏱️ 0:52 • 7h ago
-
----
-
-**[This Robot Cut His Hair… and Gave Him a Mullet](https://www.youtube.com/watch?v=gNy1yxtV4Xw)**
-
-This robot cuts hair with real SCISSORS... and on its first dry run, it ripped his hair out. Original build: Stuff Made Here ...
-
-📺 AwesomeBuilds
-
-👁️ 40K • 👍 658 • 💬 6 • ⏱️ 0:46 • 2d ago
-
----
-
-**[My robot doesn&#39;t know his own name #esp32 #robotics](https://www.youtube.com/watch?v=rr31JAfh2Gw)**
-
-Pebble's laptop does his listening, and it doesn't always hear "Pebble". So his code has a list of wrong names he still answers to: ...
-
-📺 Hollowbit labs
-
-👁️ 45K • 👍 788 • 💬 101 • ⏱️ 0:19 • 21h ago
+👁️ 591K • 👍 23K • 💬 546 • ⏱️ 1:06 • 19h ago
 
 ---
 
