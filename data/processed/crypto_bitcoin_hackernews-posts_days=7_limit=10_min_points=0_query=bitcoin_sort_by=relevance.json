@@ -47,6 +47,20 @@
       "site_name": "Tom's Hardware"
     },
     {
+      "title": "Satoshi Nakamoto May Have Mined Early Bitcoin with a PS3",
+      "url": "https://gizmodo.com/satoshi-nakamoto-may-have-mined-early-bitcoin-with-a-ps3-2000859093",
+      "hn_url": "https://news.ycombinator.com/item?id=51126886",
+      "author": "Aboutplants",
+      "points": 5,
+      "num_comments": 1,
+      "created_at": "2026-12-31T00:42:06Z",
+      "object_id": "51126886",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": "gizmodo.com"
+    },
+    {
       "title": "Anthropic: Notes on a design for a Bitcoin cryptography upgrade",
       "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade",
       "hn_url": "https://news.ycombinator.com/item?id=51038634",
@@ -75,20 +89,6 @@
       "site_name": "GitHub"
     },
     {
-      "title": "Satoshi Nakamoto May Have Mined Early Bitcoin with a PS3",
-      "url": "https://gizmodo.com/satoshi-nakamoto-may-have-mined-early-bitcoin-with-a-ps3-2000859093",
-      "hn_url": "https://news.ycombinator.com/item?id=51126886",
-      "author": "Aboutplants",
-      "points": 3,
-      "num_comments": 1,
-      "created_at": "2026-12-31T00:42:06Z",
-      "object_id": "51126886",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": "gizmodo.com"
-    },
-    {
       "title": "Bitcoin Isn't Broken. My Strategy Was",
       "url": "https://www.dustinalper.com/blog/bitcoin-isnt-broken-my-strategy-was",
       "hn_url": "https://news.ycombinator.com/item?id=51093417",
@@ -101,20 +101,6 @@
       "description": "The rumors of Bitcoin\u2019s death have been greatly exaggerated\u2026 again. For something that\u2019s died so many times, Bitcoin has done more for my net worth than any ...",
       "favicon": "https://www.dustinalper.com/assets/images/favicon.png",
       "site_name": "dustinalper.com"
-    },
-    {
-      "title": "Notes on a design for a Bitcoin cryptography upgrade",
-      "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade",
-      "hn_url": "https://news.ycombinator.com/item?id=51032204",
-      "author": "lexandstuff",
-      "points": 3,
-      "num_comments": 0,
-      "created_at": "2026-12-24T02:23:28Z",
-      "object_id": "51032204",
-      "image": "https://opengraph.githubassets.com/b287b3f146653696bfc5018f7fc2577c072eea5acb7f70b9fb5916574e6e1928/anthropics/crypto-notes",
-      "description": "Contribute to anthropics/crypto-notes development by creating an account on GitHub.",
-      "favicon": "https://github.githubassets.com/favicons/favicon.png",
-      "site_name": "GitHub"
     },
     {
       "title": "Nobody Knows Anything: Forecasted 2026 Bitcoin Prices",
@@ -131,6 +117,20 @@
       "site_name": "ritholtz.com"
     },
     {
+      "title": "Bitcoin Is Almost 18. It's Having a Midlife Crisis",
+      "url": "https://www.wsj.com/tech/bitcoin-is-almost-18-its-having-a-midlife-crisis-669f2558",
+      "hn_url": "https://news.ycombinator.com/item?id=51129490",
+      "author": "1vuio0pswjnm7",
+      "points": 1,
+      "num_comments": 0,
+      "created_at": "2026-12-31T06:51:08Z",
+      "object_id": "51129490",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": "wsj.com"
+    },
+    {
       "title": "Show HN: Experimental post-quantum Bitcoin-style blockchain in PHP 8.3 (ML-DSA)",
       "url": "https://github.com/Croasdell/btc-php-quantum-proof",
       "hn_url": "https://news.ycombinator.com/item?id=51035103",
@@ -145,7 +145,7 @@
       "site_name": "GitHub"
     }
   ],
-  "total_hits": 14,
+  "total_hits": 15,
   "has_metadata": true,
-  "fetched_at": "2026-12-31T01:14:12.094908+00:00"
+  "fetched_at": "2026-12-31T08:22:36.192129+00:00"
 }

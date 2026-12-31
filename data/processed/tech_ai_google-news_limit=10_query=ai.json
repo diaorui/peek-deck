@@ -9,7 +9,7 @@
       "source": "The New York Times",
       "source_url": "https://www.nytimes.com",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
-      "pub_date": 1798655708.0,
+      "pub_date": 1798644445.0,
       "article_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "image": null,
       "description": null
@@ -25,21 +25,21 @@
       "description": null
     },
     {
-      "headline": "Elon Musk\u2019s SpaceX Caught Using Rival AI Models to Train Grok, Report Says",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSjl5UWlQWExJTEhIOHJCM09CbnVydE9TYUY4dnhkSWNWcDB2WHA0OW1fZG1JUTgwSzdJQzdTakxueTRxM2g2bHRIOVlvZ1BubUpWSVFwOG5xWWQ0TUJCMWZISGlVUjRNVXJqS3pISVUxanlFdnJ5V2VKUFZHZldXNTQ0YmZtbG40MTQ4S0NpM280aFpXSWRpOV9VTDBRMTJsamNTRmI2VXQxTWd6VUdjLXFJX0ZaT0VqMGRVNk5IaEJMZEYwTm5xOVZyd1B2Zw?oc=5",
-      "pub_date": 1798654444.0,
-      "article_url": "https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/",
-      "image": null,
-      "description": null
+      "headline": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMks4NmpJbFZZMW5td0VfQVdXNmZONlNHeG1PZm9wV3U5Y05BaE9rcnA1Rm5qcE5YMkFVazZwblAzR2JqRHo1eUwtQy0xTWNVVUhfSjBMaXJfTFZZRVI1QmxwVDcwcVplX0xtWnV6MmhvT2pRUHJsOEgybkFfYkxLZlViNEE1eHo0enJlOEFJXzZZRzZTZHJoTjBHYnpjOGo2UXFmeFVfRXpsV29HbFc2Vm10elYzUktoQ2YwQWJFckhoLTFiaFhnYm1lVktoc0pSMGZxcGw5NW16aWxZdGppek1sVkZGNU5ITDlNNy02TGU3UjdBTXc?oc=5",
+      "pub_date": 1798656659.0,
+      "article_url": "https://finance.yahoo.com/technology/article/musk-reveals-long-term-tesla-deal-with-anthropic-after-report-spacex-secretly-used-its-ai-to-train-grok-185059921.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/da8088cc09a9ae30c1774537c6491de2c7d62cb7d85b4d2b711272a6e75528c8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F925f61b7-8833-4e23-a959-b42abce1947e",
+      "description": "SpaceX and Tesla engineers were told last month they could no longer use Anthropic's AI after the Claude maker discovered that SpaceX employees had been secretly using its models to train rival chatbot Grok, the New York Times reported Wednesday."
     },
     {
-      "headline": "Meta AI chief apologizes after using a slur to describe \u2018stupid\u2019 humans",
+      "headline": "Meta AI chief apologizes after using a slur to describe \u2018stupid\u2019 humans | CNN Business",
       "source": "CNN",
       "source_url": "https://www.cnn.com",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHQtME5sY1o2T1VtcjRxeXV4cTRyMzItTHlOa3lldFBwcjI5V1NUNWNqWW5FY2tZMGsxSnRtdE1kajlFdjVhdEpzSGdsaWpJcHBVRmhDWXR6dHlhMzVGNUZhWUdJaXdXOXJ5TGZvODJGOG9ub0xlSEJwQnV5M3lUYzg0djdQdw?oc=5",
-      "pub_date": 1798609356.0,
+      "pub_date": 1798609436.0,
       "article_url": "https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk",
       "image": "https://media.cnn.com/api/v1/images/stellar/prod/ap26361049027042.jpg?c=16x9&q=w_800,c_fill",
       "description": "The head of artificial intelligence at Meta apologized on Tuesday for remarks he made at a private event, in which he reportedly used a slur to disparage human intelligence in comparison to AI."
@@ -49,62 +49,62 @@
       "source": "The Guardian",
       "source_url": "https://www.theguardian.com",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeFNSNlpoWjU3U0ZOcU84QkVjMURuaXBpQldLY0NmMEVic1ZPMHZFdHJOOEdsUDI2VU5hS21ESDVzcjYxbUhaVmJsQmx3YlhId01HTUxial9ERllxd3Z2b25VVGdQMXA1TG9UeDRPZGdrSXlhT1RRQkRXVks3RGlDUHpCNkFtRlNFOE43Yw?oc=5",
-      "pub_date": 1798675380.0,
+      "pub_date": 1798660380.0,
       "article_url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
       "image": "https://i.guim.co.uk/img/media/6c87a0eb83c3faa99eb0131a84931d0e79984580/503_0_5028_4023/master/5028.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=56d6c8511b10661b9fcf6ef547799e40",
       "description": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out \u2018the entirety of human society\u2019"
     },
     {
-      "headline": "Meta\u2019s A.I. chief apologizes after alarming remarks",
-      "source": "NBC News",
-      "source_url": "https://www.nbcnews.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNDB5SC1QMWJSamtoT2pGcEF0N1hlYVZBR2ItdDYxU1JpWHN6bTNmU3ZURnZLc0Fibl9qOEJUUE1mM0hBTENPRjdQc2dnaDBJMy1welBoTklTX0wyVUlJWWxQQzdjRzdBbG5zbGE4d1dZRThfOFY1VENycmxhcjRTVXJnZWdQS3Y2NVJPdHgyZFRNTDA0MmdZbkJsTzBtYnF4eGFIUEIzZWFrdw?oc=5",
-      "pub_date": 1798675165.0,
-      "article_url": "https://www.nbcnews.com/nightly-news/video/meta-s-a-i-chief-apologizes-after-alarming-remarks-276116037938",
-      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/1798674615831_nn_bch_metaaichiefremarks_261230_S3_1920x1080-945v8k.jpg",
-      "description": "Alexandr Wang, a top Meta artificial intelligence executive is apologizing after using a slur to describe humans at a private retreat this summer according to the New York Times. Wang said that the comments were taken out of context and added that he takes the risks of A.I. seriously. NBC News\u2019 Brian Cheung has the story."
-    },
-    {
-      "headline": "Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNHR5dm5FU2gyNGYzYmotVEpFVHpmZnYwUjliQXhBTHJwQ2JkVDFSZkd4VnNBckQ4M04tcmlsRXpGZ09pZ01EU0NOb194S1NtaW5HSGpkNDNmbmpjSnduSXNtcDFaUHBmRTBLUk1NVjFZX1hialZHbXdpM0k2MFZmblRzQ2tOZjg2ZEhKbmpZX0xkYjA3NXpncVJFZ19VVmhtZWJXdDFoZnJ3RXlPTExYUF9CU2U?oc=5",
-      "pub_date": 1798675200.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "On the Brink: America prepares for AI disaster | Special Report with Brian Entin",
-      "source": "The Hill",
-      "source_url": "https://thehill.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYWFHUjZDVWFOY2liM3VBRmxRSTZkcmVWQjJBV01UamZ6Sy1MNGtVdHhwY1hKM2phQko4YUQwOC1WQ0tmelZ4RnJVYlZ5dHI1dWE3aFdsVmd2Tzk1YVg1d0lZSWZzWDQwVG9tQWxSZ0tncmx3cHJIc2dEelpsSDEtWF9mdmNSS3NSUlVVOU9MOEthX2NtclEwN3lWSUlQV0xGXy1uQVl1b3RKUEhLNkVTREVVQnNKbnFnYTJKMnR4c9IBxAFBVV95cUxQQnlPdDRVTDFZWlpDeHgxcmpOMHQ4UHhWdThwTndEclJfUWpyeW5vRVVZcUZBYWo1TXZ1SzdfczFnbHZuRzBLaXI5VzE3VVMtX05EN19YTS0tUERBOVFEV0w5eVRwQUx4enc5SFAySlo3bEVJSUFiZzJqeHl3SHBwdWh4bHUtSHFySGRJZEdVZjVRZXJYWTVGc3FNcmZqdlNNMHNlU1VXX0lvcjJiVnRBVWtsNWlKUTQ4ajdlcEtISUY0TVhf?oc=5",
-      "pub_date": 1798675200.0,
-      "article_url": "https://thehill.com/video-clips/on-the-brink-america-prepares-for-ai-disaster-special-report-with-brian-entin-up_8epnqxr0/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "NSA urges companies to shift to upgraded encryption for national security systems, warning of AI attacks",
-      "source": "CBS News",
-      "source_url": "https://www.cbsnews.com",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IaXZKeVk0ZlpaLVZ6R1Z1bUhJNE9Xc1ZyR0RvRmJOWVlKU3EtbFZlWnhBS3NVeEYwX1FabmI5MXJ0V1ptbF9BOUdtX080YkpXdkVMc3oyQkhnQ0l3ak5UN0xkd19qRnl6aHNGOHZVOE9Ydw?oc=5",
-      "pub_date": 1798675200.0,
-      "article_url": "https://www.cbsnews.com/news/nsa-upgraded-encryption-ai-attacks/",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/04/7479788f-44d3-476b-a592-21ccb4e7255e/thumbnail/1200x630/84891498ba5fe11c10bdba6e9629f1d1/cbsn-fusion-understanding-the-nsas-quantum-computing-security-warning-thumbnail.jpg",
-      "description": "The federal government on Wednesday urged companies that oversee sensitive national security systems to switch to upgraded encryption methods \"on an accelerated timeline.\""
-    },
-    {
-      "headline": "N.S.A. Warns of A.I.\u2019s Threat to Encryption for Messaging, Banking and More",
+      "headline": "At Private Retreat, Meta A.I. Chief Called Humans \u2018Retards\u2019 Whom A.I. Will Supplant",
       "source": "The New York Times",
       "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbUJmZEl4bzZNUE5rbDByUXRMREdvZS1mc3ZzelprRGpWQWpqVDFFRzZrV2YyOXU0UkcwWUZHd0cxLTB2TTlHXzJhOTNqMDRjSmFfcFdZQUVFTUppbDdONFlTd3hlUjBjNG1LOW5QeXBzN3VqQ2Q4VmprZ2ZOZkFuTmFTZw?oc=5",
-      "pub_date": 1798671658.0,
-      "article_url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpXdVlzc3p0OHNFSXFIM0U2dGY4N2JUdVdZYm9hS0VNYUdraTRncUZ0WUtMWEFrSk5EczM3SE9LWVRyZlhvWHVadnl4MW5KMnFtTWRubXUzTTN3cFN1ejRGbmVrVTg1Qy0yZWJtOFNSQll6YnBab1VMYWlRTUd4NEtpdmJZQQ?oc=5",
+      "pub_date": 1798576971.0,
+      "article_url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Upheaval in literary world as online sleuths hunt for AI-generated works",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORk5hZmRrOUZNaDhxOWtCZ25HLW84cHJJV0pXdjlldVc4MEVyUkpPVjdlRkw2T0Rla0loR0NfT1ZCVk1JNzRzQzRZNGZVZDdkSmpWMXp4bjhqR1JJSlAzLWhwTDd4NjBxR1RzcXE1dDY3SGswTGpGcUdUdm1VbHVDRjQta0oyajF2Y3VVU1ZJbl9Yak5tdVlJTDQ2bFRDdDVUdHRqcUNsYXpyVy1ZM1JVTXhMUi1sUy000gG-AUFVX3lxTE4zTmhVWFZibWR3NmtkbDNIU3hRLUZ6Ni1TOER5LU10SmhvbkVua09ENTd2MzIyd2xwZzYwM0d5OEt6TG9tcldUZHUyRDBDejFmVGVXRVZabHFkYVNJMjJIY253M3lGclloSk5DY09RZ1ZhVnB5UzlHVF9TTUtiSUpHZHg5b0Z0YllidVFDclZJem1QZmF4RFNabE9UYkJIelBnVmlnaTByS0hoUkdkeUphdlQ5bDN0bUR4ZWpZY0E?oc=5",
+      "pub_date": 1798703758.0,
+      "article_url": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/BREACHING-BOUNDARIES-1798703190.jpg?resize=1920%2C1440",
+      "description": "AI-detection tools are flagging numerous short stories and poems, prompting divisions within literary circles."
+    },
+    {
+      "headline": "America\u2019s Car Dealers Have Finally Run Into a Negotiator They Can\u2019t Wear Down",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcHd6UnZkdmFzUkVoSWo5QXdrd2hXOVlXREVjdkxzeUhlZHc1WWVscl9ZQV9SdVc1WE11ajdmTFlnLWIzRlhRT3hVemwwcFRNY0EzYkpCbE1vQTBJYWtKSDN6anBKOHJ5TWFBdjNFcXFidTlrbUVyN0tIVFlPam55bkNrb1NGMmxIOGwwWnZ1bENHX3Q0VzNaM2NLSGhWbzhvZGtZZ0ZBcEpxcUREUGs0SEQ1T0J6SGt3YVU3Ng?oc=5",
+      "pub_date": 1798626600.0,
+      "article_url": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "AI doesn\u2019t seem to have lifted productivity",
+      "source": "The Economist",
+      "source_url": "https://www.economist.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRjVKZUpOMFd3QkYxOVJmaU5NbXZaQkxxYUhVeU9PZnJlaTAxQTIzWWk3NjhLQ3FaX3ltRHdEdjFFeFozUzdXbVpYVk95YUtmR0dWWEVIWG1tdzlTeWx3M01vOEd2S2txb2xVQVFtRDFmR2sxbW9Hem9PMXRIcVUySGFXYzBNbmRLbzRMM0pQam0xWGJPUUd1NkUtQnRsYnhidUxz?oc=5",
+      "pub_date": 1798628911.0,
+      "article_url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+      "pub_date": 1798582408.0,
+      "article_url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
       "image": null,
       "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-31T01:14:40.561960+00:00"
+  "fetched_at": "2026-12-31T08:23:00.283194+00:00"
 }

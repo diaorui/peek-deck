@@ -15,14 +15,24 @@
       "description": "If you run an Ethereum node or validator, update your consensus client before January 7, 2027 at 06:27:35 UTC. If you run validators, update both your beacon..."
     },
     {
-      "headline": "Ethereum Researcher Flags AI Threat to Crypto Wallets",
-      "source": "Yahoo Tech",
-      "source_url": "https://tech.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORG5kYjRoRDJIUllKckJIbkhsekVUSVZjdHJZQVFmUHJXOWJXM1RYUWRUYTR2THl3emNNdHNjaGFFNjRnanNVQ3k3X0VnNEZ4dXRBSGlPdTVCcUFnVjVaSHYzMFZqQTEtcXBWbWpxT1NrcWFwelVNcHNqRF81d055UTdmSXp0ZldWSE92LURYUmFrdHdlT1kwWDBkZnc?oc=5",
-      "pub_date": 1798673220.0,
-      "article_url": "https://tech.yahoo.com/cybersecurity/articles/ethereum-researcher-flags-ai-threat-232700649.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/e00feebfa20730cf32cb236e401a205bfadc9cdbfac2f550850597572f34e149/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcryptoprowl_304%2Fb72c77643a07044f08d8a5935854fb25.jpg_up.jpg",
-      "description": "Ethereum Foundation researcher Antonio Sanso said on Wednesday that his team used artificial intelligence to develo..."
+      "headline": "Could 5 Ethereum or 10,000 XRP Eventually Become a Six-Figure Holding?",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdXA1X1N4cTFHT2huemMzczlhOUdVdkdvaWhPUm5vNGxqeWNKeHFqUGx4NW9ZSXBXWW5OYS1DS2VhRGpPY2hCb1lIQ3V1SW51ZG5TVFkzM2w2TFJ0WUxqSzNJNS1ZQTZ6eFBaNm5JVlhVMlpBVHFxMlFjYy1xZTRISjNZRnhUdUhIaTdObWpTVjhQUQ?oc=5",
+      "pub_date": 1798572090.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/could-5-ethereum-10-000-192130543.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/d78ceefc1966413deb5396de1147fbc06864075d46c0a537a24700ecefd631b5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F20051095bfa802198f57204a547fedc2.jpg",
+      "description": "Both bags cost about $7,500 today, yet one needs a market cap bigger than Bitcoin's to reach $100,000. We ran bear, base, and bull cases for 2030 to see which coin has the steeper climb, and why supply dilution changes the math."
+    },
+    {
+      "headline": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
+      "source": "The Block",
+      "source_url": "https://www.theblock.co",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRzBkZWVvWElkalU3M3Mwc1F5YkVIQTl6MUt3Y1hlT3V0Vk80TkFzcFFmbWFSQTdiSjZBVEhLU2hLd29fRGtjUFI5SVlHVnl0VEFyandER1ppTnNXSXdnSVJtUlpNN1pldjFfYTJEVENzNTc0ZE5rM1JHVnhlcjBpTXR6a19uSVpNbVE4Rk5BZFE4TFFhdWJ6ZGtId19DUzBURVNCUHdfUWt3S2dqd01feXpybm53WlkwbVl3WFk5aVRPck1aRG1aZ0RvTklqdkxBdDFObG0waGhuWHQwMHFNaVBBMG1NWkplOXFwUmYxVmRYZkxDU2JR?oc=5",
+      "pub_date": 1798645248.0,
+      "article_url": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-951165786-scaled.jpg",
+      "description": "Researchers working under the name Project ManhattAIn have withheld details of the underlying algorithm over security concerns."
     },
     {
       "headline": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
@@ -35,24 +45,14 @@
       "description": "21Shares is pulling the plug on three of its U.S. crypto exchange-traded funds, less than a year after launching them."
     },
     {
-      "headline": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
-      "source": "The Block",
-      "source_url": "https://www.theblock.co",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOVl2RnNSMXptV2RTakRIRjV1dlFLajhRaFNVdXV3X3dQQldoMGVBa3dRTHktRlhsbV9mT0t4MWpzbVhJME52VWpTa21JSU4xdVNMU0x2Q3c1UG1hQnVlN003dllybkZpWFdwcEdoWnpJMEpjMVVlNmlLdnQzb21jM2RJdTlDVjEwZENwYWY1b3dPejJUbVpsUHFZdkVYVmtHTUpZRE02and1WmdGZjdrOGVXZ1J5WG5vWTk1Uk1PX1U0QlNZT0pDQi1mQWdYV1JzeUFlZ0Z3NDZ3Zw?oc=5",
-      "pub_date": 1798561078.0,
-      "article_url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2301078477-scaled.jpg",
-      "description": "Initia plans to migrate its token and return user assets on Ethereum, citing the rising cost of defending against attacks."
-    },
-    {
-      "headline": "If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth?",
-      "source": "24/7 Wall St.",
-      "source_url": "https://247wallst.com",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQS0JjV2c4VlgzNl84a1FDWTd6RXR5T28tWmpYV2JOT3hFeml5WWFDNF9jZENBUi01OXJoWks3MU40YzJ1NUFJclNneUZYQjhISmtfOVZNYXplZUhLOWlqWnk1NkNveG1VZXI0a0JBNUVIdUdmRldnMzJBNFh0ME5Yb1FUeG0zYVkyc0dobkNKcWFXbGpjMmxaLXBMdHc1dzMweUU0YUl1LXdMTnhuMnFuY2ZLclZwVTQwRi1ITmo0Y3ZFZW1BVkxSM25IWF9HZ19QN0tzQXJTVXQ?oc=5",
-      "pub_date": 1798493580.0,
-      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/12/28/if-the-crypto-market-doubles-in-value-what-could-xrp-bitcoin-and-ethereum-be-worth/",
-      "image": "https://247wallst.com/wp-content/uploads/2026/03/shutterstock-2122180178-huge-licensed-scaled.jpg",
-      "description": "A doubled crypto market could lift Bitcoin near $110,000 or push XRP past $2, depending on dominance. Here's what each coin could be worth."
+      "headline": "Most big cryptocurrencies rise as Ethereum climbs",
+      "source": "MarketWatch",
+      "source_url": "https://www.marketwatch.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaWhtb1NDNHVPVGg3TUY3N25PMGh1VnRBZjUxQ05CNGRWUTVOcnFQUmEzQWUybzY3NjhsN29LRzlXQ0pJOU4tUzlfWEl1TFlYMUVjSU1fV2JCOVFKREFUNkJWWmlYaUtkVlFNOVlzSDlyZTFCSEx0anUySDhBX0t0VklDbEdIYWsyNEwyT2dkeUtBU1phdzg2SS1udXJJZVBiODdCODdKREMtTnozenc?oc=5",
+      "pub_date": 1798642800.0,
+      "article_url": "https://www.marketwatch.com/data-news/most-big-cryptocurrencies-rise-as-ethereum-climbs-7f620491-fa970af27adb",
+      "image": null,
+      "description": null
     },
     {
       "headline": "Current price of Ethereum for December 30, 2026",
@@ -65,46 +65,46 @@
       "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
     },
     {
-      "headline": "Most big cryptocurrencies rise as Ethereum climbs",
-      "source": "MarketWatch",
-      "source_url": "https://www.marketwatch.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaWhtb1NDNHVPVGg3TUY3N25PMGh1VnRBZjUxQ05CNGRWUTVOcnFQUmEzQWUybzY3NjhsN29LRzlXQ0pJOU4tUzlfWEl1TFlYMUVjSU1fV2JCOVFKREFUNkJWWmlYaUtkVlFNOVlzSDlyZTFCSEx0anUySDhBX0t0VklDbEdIYWsyNEwyT2dkeUtBU1phdzg2SS1udXJJZVBiODdCODdKREMtTnozenc?oc=5",
-      "pub_date": 1798642800.0,
-      "article_url": "https://www.marketwatch.com/data-news/most-big-cryptocurrencies-rise-as-ethereum-climbs-7f620491-fa970af27adb",
+      "headline": "Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures",
+      "source": "CryptoSlate",
+      "source_url": "https://cryptoslate.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPREtsQVk0VEpsckF1c0NNRDZGUUJ5ZF9COUZ4eTNRaHA0VDc0dlBKcFpac3NFRzgwUnNXUzdmNUNwZVpIOGtkM0Q5RXJoRUxUd0xXVVRaNm5MR2t0RVoyVVFUVmZCRVRJb1Z4R3hZZ1N5WVZnVHJWeFFGZGpHcXUwd2RDT3VKaWFwcHoxdkgyNGNpdG4zVG9ySy1tS0czZmpqbGZteGVsWVZuMFFhc1BNUFFxZUJXN0k?oc=5",
+      "pub_date": 1798692600.0,
+      "article_url": "https://cryptoslate.com/ethereum-could-go-quantum-resistant-while-your-wallet-keeps-accepting-vulnerable-signatures/",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/01-wallet-separate-keys.webp",
+      "description": "Ethereum\u2019s proposed account upgrades could preserve existing app spending permissions after users adopt quantum-resistant keys."
+    },
+    {
+      "headline": "If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth?",
+      "source": "24/7 Wall St.",
+      "source_url": "https://247wallst.com",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQS0JjV2c4VlgzNl84a1FDWTd6RXR5T28tWmpYV2JOT3hFeml5WWFDNF9jZENBUi01OXJoWks3MU40YzJ1NUFJclNneUZYQjhISmtfOVZNYXplZUhLOWlqWnk1NkNveG1VZXI0a0JBNUVIdUdmRldnMzJBNFh0ME5Yb1FUeG0zYVkyc0dobkNKcWFXbGpjMmxaLXBMdHc1dzMweUU0YUl1LXdMTnhuMnFuY2ZLclZwVTQwRi1ITmo0Y3ZFZW1BVkxSM25IWF9HZ19QN0tzQXJTVXQ?oc=5",
+      "pub_date": 1798493580.0,
+      "article_url": "https://247wallst.com/investing/cryptocurrency/2026/12/28/if-the-crypto-market-doubles-in-value-what-could-xrp-bitcoin-and-ethereum-be-worth/",
+      "image": "https://247wallst.com/wp-content/uploads/2026/03/shutterstock-2122180178-huge-licensed-scaled.jpg",
+      "description": "A doubled crypto market could lift Bitcoin near $110,000 or push XRP past $2, depending on dominance. Here's what each coin could be worth."
+    },
+    {
+      "headline": "Ethereum ETF Feels the Chill as ETHA Sheds $13.7 Million",
+      "source": "TipRanks",
+      "source_url": "https://www.tipranks.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbWpyUkRVcmVzU1NyeHNIRTBNTkRRU0YxNXl1NFJKSktxU3oxV1JiZmRrN0hCQzBIczZvdUZ6eW1KRWxLTWFpNFpqVWFxajFuVUJHQWVkc0p2aTc2RkJfcUZURzdGTGJwWWJhRVhaanZELXIyZUdWVVRLdm1mbUg5RVFiZWZ3eFV6UWZCZFVxX3k3a0R2VWp5LVJRd1VXMDdTaFQzag?oc=5",
+      "pub_date": 1798625045.0,
+      "article_url": "https://www.tipranks.com/news/cryptocurrencies/ethereum-etf-feels-the-chill-as-etha-sheds-13-7-million",
       "image": null,
       "description": null
     },
     {
-      "headline": "Binance\u2019s Stablecoin Outflow Streak Ends on Ethereum",
-      "source": "The Defiant",
-      "source_url": "https://thedefiant.io",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSWdVR3RZRjhtUjhWQ1hlZkkya0poT1VSWmRQQ2lRYy1ZVlJlS3dKV0dBd2RURUVxUUd5M2EzcHVnRTJaUVEyWG1tWkZmUmNQdUZxelN5dHhXVVRjeVVCWm9OTHpYenpkZW5raGh6LTNEOFRKRS10M0FfZGQyS01sZWNrRDJxYUF1XzZYVA?oc=5",
-      "pub_date": 1798636337.0,
-      "article_url": "https://thedefiant.io/news/cefi/binance-s-stablecoin-outflow-streak-ends-on-ethereum",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Cryptocurrencies Price Prediction: Ethereum, Bitcoin & Pi Network \u2013 Asian Wrap December 31",
-      "source": "FXStreet",
-      "source_url": "https://www.fxstreet.com",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaWkzRVROOEpLLV9wYV9saWhROTVMQWJ6OXlUWjZqVjVQSzlWbDFZTWtiaE5mM2JOX0JFVkxscjdKdWFDRnJfcENpZHRNSUNWSjhPSWczSGtuODNxSWRQRWpOa0xFdnd1SzVpNkhvY0E5dnRQTjZtWmo3bVBBSXJnaGtsOG5COGRGOG16X1RIQWxOM1hJdkhrdVdVLWxBWVVzdXJNNTFYTW9wUjFLRm5lU3lzVVNSNGNjQWMxQVVnVlhsSG85X21hQ01WUUo4UW1XUGdqdGFEbm5YbldB?oc=5",
-      "pub_date": 1798677000.0,
-      "article_url": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-pi-network-asian-wrap-december-31-202612310030",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Revised Ethereum EIP-8141 Plan Details Post-Quantum Accounts",
-      "source": "CoinMarketCap",
-      "source_url": "https://coinmarketcap.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc180cTA3V3VRcGl4YUJHVGE3ZU5vbHVaYU85c3g2SFpZZlBMVDd1NzFzVENFSklrM0szSzdaQ2dzUzRwY05BeDRqTXVuaFhzVVdRWGlBakMzVlB5ajRicHBRb2FCVEcyT1hTX014SUlFTlF5cDZvYm43azY1VFNuY2tkMkRMb3BSenJVemtNNHZkc0FzQThwYjVPUQ?oc=5",
-      "pub_date": 1798667100.0,
-      "article_url": "https://coinmarketcap.com/academy/article/ethereum-eip-8141-frames-post-quantum-default-account",
-      "image": "https://academy-public.coinmarketcap.com/optimized-uploads/5944089198cd44e590afc0306c7e775f.jpg",
-      "description": "Vitalik Buterin's revised Frames plan for ETH gives existing ECDSA wallets a leanSPHINCS default account, a two-key upgrade path, and cross-chain PQ addresses."
+      "headline": "Bitcoin, Ethereum Hold Up, but XRP, Dogecoin Slide After Trump Strikes Cuba: Analyst Says BTC's Next Test at This Level Will Likely Be a 'Breakout'",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNdlpLR0tSTjg0R19fbEpqOGpPbVNXMW1fZ2U3aV9FMnIzUDBhbERpbGVpNjdpOHYwZl9wWXZwZnRYRnlZdU1wTkZzVmUzemhIbF93Z011TVN6a0hYMC1NcDIyMzRjRlpXY3d2dkJqMmt6dVh0S25nVFItbTVNcjdjVGQ2X2RzQmpPYmtubndCdFdFXzJPQWtaaktSdmlBd25udG02M1IxNVo1V3MwOXNmUzRSenJFQ1ozRUpDRTdoYzFGN1ZnR2Nhc3hHNmdTVDNiNUFyN2VLeHN0TXVSMFNRb1FSc3FrUXI3SEpzSDlFX042cTZVWVY0S0pqM2ZDVkMyUGtuRUZGRnJ5MEVObTRJRkRPWHhIdjluQTBnaWVlSHV2TlgwNGdZ?oc=5",
+      "pub_date": 1798511160.0,
+      "article_url": "https://www.tradingview.com/news/benzinga:637bac20e094b:0-bitcoin-ethereum-hold-up-but-xrp-dogecoin-slide-after-trump-strikes-cuba-analyst-says-btc-s-next-test-at-this-level-will-likely-be-a-breakout/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "Leading cryptocurrencies held firm on Monday despite market anxiety over U.S. strikes on Cuba.Crypto Market Remains SteadyBitcoin rose to $49,000 late evening, but failed to sustain the momentum. Meanwhile, Ethereum touched an intraday high of $1,579.39 later in the session, while both XRP and Doge\u2026"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-31T01:14:31.797834+00:00"
+  "fetched_at": "2026-12-31T08:23:00.929844+00:00"
 }
