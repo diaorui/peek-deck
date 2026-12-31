@@ -3,13 +3,13 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-31T08:23:12.825405+00:00'
+updated: '2026-12-31T16:39:34.905672+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- videos
 - cryptocurrency
+- videos
 - social
 - news
 ---
@@ -18,9 +18,9 @@ data_types:
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 31, 2026 08:23 UTC):** Bitcoin price is $50,850.00. Price change: +5.1% (24h), +2.5% (7d), -13.2% (30d), -39.7% (90d), -42.4% (1y). Market cap is $1026.49B (rank #1). All-time high is $126,080.00 (-59.5% from current price). Crypto Fear & Greed Index is 19 (Extreme Fear). Top headline: "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000" (CNBC).
+**Summary (as of Dec 31, 2026 16:39 UTC):** Bitcoin price is $49,313.08. Price change: +1.8% (24h), -1.3% (7d), -16.4% (30d), -41.9% (90d), -44.6% (1y). Market cap is $991.15B (rank #1). All-time high is $126,080.00 (-61.0% from current price). Crypto Fear & Greed Index is 19 (Extreme Fear). Top headline: "Bitcoin Has Flunked Every Test" (WSJ).
 
-**Last Updated:** December 31, 2026 at 08:23 UTC  
+**Last Updated:** December 31, 2026 at 16:39 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,33 +40,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $50,850.00
+### $49,313.08
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** +5.1%  
-**7d:** +2.5%  
-**30d:** -13.2%  
-**90d:** -39.7%  
-**1y:** -42.4%  
+**24h:** +1.8%  
+**7d:** -1.3%  
+**30d:** -16.4%  
+**90d:** -41.9%  
+**1y:** -44.6%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $1026.49B
+**Market Cap:** $991.15B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--59.5%
+-61.0%
 
 **All-Time Low:** $67.81
-+75119.0%
++72502.9%
 
 ---
 
@@ -157,6 +157,12 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
+**[Bitcoin Has Flunked Every Test](https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee)**
+
+WSJ • 6h ago
+
+---
+
 **[The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000](https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html)**
 
 Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.
@@ -165,67 +171,63 @@ CNBC • 1d ago
 
 ---
 
-**['Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal](https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal)**
+**['NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZUJKTk9wczBDM2c2Q1hZWlF3VDBiOElaOVR0NEVwUGlkaGcyWVVpQzR2ZFVSUnVzeHJlMk5xNzFFUzdYTDcwTElFRENXNkVDa3RlT3M0aldZNGR6bGtkRHBnNjd0V05pWEt2YU9iMG1nYUFzV2RPR3VlRkIyNExEVHU5elVTZmR3cEZmdHY2NFZIcmdlQWFoWFV6YVlYazAwTUVIeE8tXzhGUGF2RTlTbWwwT2xjRzBrQWpJYWQzczJsNHAyUGo3RXFqLTZFeFNybDZsWUZlYXRzOXBLa0tWaVNZRWREZw?oc=5)**
 
-CoinDesk • 10h ago
+CoinDesk • 33m ago
+
+---
+
+**[Strategy Soars 5% as Bitcoin Tops $51,000 After US Agencies Say Encryption Assessment “Has Not Changed”](https://finance.yahoo.com/markets/crypto/articles/strategy-soars-5-bitcoin-tops-162017287.html)**
+
+Key TakeawaysStrategy stock rose 5% as bitcoin topped $51,000 after five US agencies said their view of AI-found encryption flaws hasn’t changed. The agencies’ list of encryption to replace includes bitcoin’s curve, but investors cared more that the threat hasn’t grown.
+
+Yahoo Finance • 19m ago
+
+---
+
+**[5 storylines that defined markets in 2026, from the SpaceX and Anthropic IPOs to bitcoin's bust](https://www.businessinsider.com/stock-market-2026-review-spacex-anthropic-ipos-ai-oil-bitcoin-2026-12)**
+
+Memory stocks soared, an oil shock fueled inflation, and value trounced growth. Let's recap a wild year for investors.
+
+Business Insider • 5h ago
 
 ---
 
 **[Bitcoin Stages Year-End Rally on Quantum Consensus Hopes](https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993)**
 
-WSJ • 1h ago
+WSJ • 5h ago
 
 ---
 
-**[Bitcoin is headed for its first back-to-back losing years ever: ' The depths of despair'](https://finance.yahoo.com/markets/article/bitcoin-is-headed-for-its-first-back-to-back-losing-years-ever--the-depths-of-despair-182345963.html)**
+**[Forget AI and Quantum Encryption Fears. This Crypto Investor Thinks Bitcoin Is Going to $150K.](https://www.fool.com/investing/2026/12/31/forget-ai-and-quantum-encryption-fears-this-crypto-investor-thinks-bitcoin-is-going-to-150k/)**
 
-Bitcoin is about to post back-to-back losing years for the first time.
+One Bitcoin investor believes this is a great entry point and that the cryptocurrency could more than triple from here.
 
-Yahoo Finance • 13h ago
-
----
-
-**[Current price of Bitcoin for December 30, 2026](https://fortune.com/article/price-of-bitcoin-12-30-2026/)**
-
-Bitcoin runs on a P2P network instead of being controlled by the government, a bank, etc. It lets you send value directly to someone else without a middleman.
-
-Fortune • 19h ago
+The Motley Fool • 2h ago
 
 ---
 
-**[NSA Urges Faster Post-Quantum Migration Over AI Risks](https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration)**
+**[Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report](https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079)**
 
-The NSA and four other U.S. government offices named the cryptography to replace with post-quantum standards first, including elliptic curves like bitcoin's.
+The North Korean man allegedly took part in an organized online fraud scheme targeting American and Canadian nationals.
 
-Bitcoin Magazine • 9h ago
-
----
-
-**[Bitcoin Just Recovered Above $50,000. Here’s Why](https://finance.yahoo.com/markets/crypto/articles/bitcoin-just-recovered-above-50-025001265.html)**
-
-Crypto liquidations hit $777 million as Bitcoin topped $51,000, with short sellers taking most of the losses.
-
-Yahoo Finance • 5h ago
+The Block • 7h ago
 
 ---
 
-**[Bitcoin jumps above $51,000, and ZEC and DASH steal the show](https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show)**
+**[Odds of a quantum-resistant bitcoin upgrade rise after early draft proposals (BTC-USD)](https://seekingalpha.com/news/4687835-odds-of-a-quantum-resistant-bitcoin-upgrade-rise-after-early-draft-proposals)**
 
-CoinDesk • 3h ago
+Bitcoin quantum-upgrade odds rise to 66% by end-2027 on Polymarket after three draft proposals and a developer compromise.
 
----
-
-**[Bitcoin Reclaims $50,000 on Signs of Consensus on New Security](https://www.bloomberg.com/news/articles/2026-12-31/bitcoin-reclaims-50-000-on-signs-of-consensus-on-new-security)**
-
-Bloomberg.com • 3h ago
+Seeking Alpha • 1h ago
 
 ---
 
-**[Satoshi's estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says](https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033)**
+**[Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom](https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600)**
 
-Grogan's research extends beyond the blocks covered by widely used public trackers, identifying hundreds of additional mining rewards attributed to Bitcoin's creator.
+The bitcoin price traded near $48,600 Wednesday morning after an overnight bounce from $47,640.41, leaving bitcoin 44.5% lower for 2026 after a December sell-off driven by cryptography fears.
 
-The Block • 17h ago
+Bitcoin Magazine • 1d ago
 
 ---
 
@@ -251,21 +253,13 @@ Artificial intelligence is revealing the digital currency’s greatest strength 
 
 Proposed restrictions in China could force world's largest suppliers to move manufacturing of Bitcoin miners overseas.
 
-⬆️ 6 • 💬 0 • 20h ago • [Tom's Hardware](https://www.tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas)
+⬆️ 6 • 💬 0 • 1d ago • [Tom's Hardware](https://www.tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas)
 
 ---
 
 **[Satoshi Nakamoto May Have Mined Early Bitcoin with a PS3](https://news.ycombinator.com/item?id=51126886)**
 
-⬆️ 5 • 💬 1 • 7h ago • [gizmodo.com](https://gizmodo.com/satoshi-nakamoto-may-have-mined-early-bitcoin-with-a-ps3-2000859093)
-
----
-
-**[Anthropic: Notes on a design for a Bitcoin cryptography upgrade](https://news.ycombinator.com/item?id=51038634)**
-
-Contribute to anthropics/crypto-notes development by creating an account on GitHub.
-
-⬆️ 4 • 💬 0 • 6d ago • [GitHub](https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade)
+⬆️ 5 • 💬 1 • 15h ago • [gizmodo.com](https://gizmodo.com/satoshi-nakamoto-may-have-mined-early-bitcoin-with-a-ps3-2000859093)
 
 ---
 
@@ -273,7 +267,7 @@ Contribute to anthropics/crypto-notes development by creating an account on GitH
 
 A folder of static files as a bootable x86-64 HTTPS server of a few KB. Serves https://15kb.org/ - FileSherlock/k15
 
-⬆️ 3 • 💬 2 • 4d ago • [GitHub](https://github.com/FileSherlock/k15/tree/bounty)
+⬆️ 3 • 💬 2 • 5d ago • [GitHub](https://github.com/FileSherlock/k15/tree/bounty)
 
 ---
 
@@ -293,15 +287,19 @@ The rumors of Bitcoin’s death have been greatly exaggerated… again. For some
 
 **[Bitcoin Is Almost 18. It's Having a Midlife Crisis](https://news.ycombinator.com/item?id=51129490)**
 
-⬆️ 1 • 💬 0 • 1h ago • [wsj.com](https://www.wsj.com/tech/bitcoin-is-almost-18-its-having-a-midlife-crisis-669f2558)
+⬆️ 2 • 💬 0 • 9h ago • [wsj.com](https://www.wsj.com/tech/bitcoin-is-almost-18-its-having-a-midlife-crisis-669f2558)
 
 ---
 
-**[Show HN: Experimental post-quantum Bitcoin-style blockchain in PHP 8.3 (ML-DSA)](https://news.ycombinator.com/item?id=51035103)**
+**[Google says it's adding guardrails to prevent Gemini from weakening cryptography](https://news.ycombinator.com/item?id=51083576)**
 
-Contribute to Croasdell/btc-php-quantum-proof development by creating an account on GitHub.
+⬆️ 3 • 💬 0 • 3d ago
 
-⬆️ 1 • 💬 0 • 6d ago • [GitHub](https://github.com/Croasdell/btc-php-quantum-proof)
+---
+
+**[A new prediction markets](https://news.ycombinator.com/item?id=51112188)**
+
+⬆️ 1 • 💬 1 • 1d ago
 
 ---
 
@@ -309,63 +307,23 @@ Contribute to Croasdell/btc-php-quantum-proof development by creating an account
 
 ## YouTube Videos: "bitcoin"
 
-**[THIS IS WHY BITCOIN IS PUMPING...](https://www.youtube.com/watch?v=uVnlYZDN0_o)**
-
-WEEX: https://www.weex.com/events/sports/crypto-rover-giveaway?vipCode=00dt VIP 4 + up to 45 USDT trial fund ✓My ...
-
-📺 Crypto Rover
-
-👁️ 3K • 👍 321 • 💬 20 • ⏱️ 8:40 • 2h ago
-
----
-
-**[Michael Saylor :&quot;Bitcoin Bull Run Is About To Shock The Entire World&quot;](https://www.youtube.com/watch?v=kwAgch71IV8)**
-
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
-
-📺 Crypto Nutshell
-
-👁️ 885 • 👍 36 • 💬 2 • ⏱️ 27:25 • 4h ago
-
----
-
 **[Bitcoin to $400K? Coinbase Explains What Everyone Missed](https://www.youtube.com/watch?v=OGDZB5WXgFw)**
 
 Bitcoin to $400K? Coinbase Explains What Everyone Missed Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as a new ...
 
 📺 Altcoin Daily
 
-👁️ 30K • 👍 1K • 💬 90 • ⏱️ 12:10 • 9h ago
+👁️ 41K • 👍 1K • 💬 104 • ⏱️ 12:10 • 17h ago
 
 ---
 
-**[Bitcoin Is Repeating the New Year Pattern That Preceded Two Monster Rallies](https://www.youtube.com/watch?v=6wDMSR1BwhE)**
+**[Bitcoin Breaks $50,000. Can Buyers Hold It? (BTC Price Prediction)](https://www.youtube.com/watch?v=sFDM5-O0xDo)**
 
-AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/ Play FPS Frontline ...
+Bitcoin today: I'm still looking for $52760, where I'd expect a pullback, with support at $48550. Bitcoin has now closed three 4-hour ...
 
-📺 CryptosRus Extra
+📺 TradeLean
 
-👁️ 2K • 👍 80 • 💬 5 • ⏱️ 8:07 • 7h ago
-
----
-
-**[If You Watch One Bitcoin Video Before 2027, Just Watch This](https://www.youtube.com/watch?v=715xhUPDil0)**
-
-Bitcoin is facing a brutal bear market, and the Bitcoin Boomers discuss what this downturn means for the mining industry and the ...
-
-📺 Simply Bitcoin
-
-👁️ 36K • 👍 921 • 💬 63 • ⏱️ 12:18 • 1d ago
-
----
-
-**[BITCOIN PUMP WARNING UPDATE NOW!!](https://www.youtube.com/watch?v=OAo99_7Z7yw)**
-
-Join my VIP Discord   https://jaysoncaspertrading.com Follow me on Twitter   https://twitter.com/jayson_casper Follow me on ...
-
-📺 Jayson Casper
-
-👁️ 5K • 👍 277 • 💬 27 • ⏱️ 7:38 • 6h ago
+👁️ 3K • 👍 99 • 💬 18 • ⏱️ 8:24 • 7h ago
 
 ---
 
@@ -375,37 +333,77 @@ Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as a new user on BTCC: ...
 
 📺 Altcoin Daily
 
-👁️ 74K • 👍 2K • 💬 135 • ⏱️ 10:12 • 1d ago
+👁️ 78K • 👍 2K • 💬 136 • ⏱️ 10:12 • 1d ago
 
 ---
 
-**[Wall Street Changed Its Mind on Bitcoin Over Christmas](https://www.youtube.com/watch?v=znQ3YXHwuTs)**
+**[Quantum Bitcoin hacks are a long way off, says Miller Value Partners&#39; Bill Miller IV](https://www.youtube.com/watch?v=nvgnfeBN5cw)**
 
-Join Learning Crypto: ...
+Bill Miller IV, chairman and CIO at Miller Value Partners, joins 'Squawk Box' to discuss Bitcoin's prospects in 2027, the slump in ...
 
-📺 Crypto Tips
+📺 CNBC Television
 
-👁️ 52K • 👍 1K • 💬 120 • ⏱️ 10:57 • 14h ago
-
----
-
-**[If I Had ZERO Bitcoin Going Into 2027, Here&#39;s What I&#39;d Do!](https://www.youtube.com/watch?v=y2HaUFYMftQ)**
-
-If I had zero Bitcoin and $1000 going into 2027, would I buy now, wait for $30000, or do something completely different? Here's ...
-
-📺 Davinci Jeremie
-
-👁️ 9K • 👍 249 • 💬 37 • ⏱️ 13:07 • 17h ago
+👁️ 857 • 👍 43 • 💬 10 • ⏱️ 3:36 • 3h ago
 
 ---
 
-**[Bitcoin: Dubious Speculation](https://www.youtube.com/watch?v=z_O4cqnNHv0)**
+**[THIS IS WHY BITCOIN IS PUMPING...](https://www.youtube.com/watch?v=uVnlYZDN0_o)**
 
-Into The Cryptoverse Premium SALE (Use code HOLIDAY at checkout) — Quantitative market analysis, proprietary risk metrics, ...
+WEEX: https://www.weex.com/events/sports/crypto-rover-giveaway?vipCode=00dt VIP 4 + up to 45 USDT trial fund ✓My ...
 
-📺 Benjamin Cowen
+📺 Crypto Rover
 
-👁️ 212K • 👍 7K • 💬 198 • ⏱️ 23:54 • 2d ago
+👁️ 15K • 👍 731 • 💬 52 • ⏱️ 8:40 • 10h ago
+
+---
+
+**[Bitcoin Quantum Upgrade Pump: BTC Reclaims $51K as Short Squeeze Hits | EP2232](https://www.youtube.com/watch?v=6PLREqbQ-F0)**
+
+WEEX WWFC: https://www.weex.com/events/weex-trading-competition/wwfc-2026?vipCode=8six BTCC: ...
+
+📺 Crypto Lifer
+
+👁️ 2K • 👍 244 • 2h ago
+
+---
+
+**[Bitcoin Is Repeating the New Year Pattern That Preceded Two Monster Rallies](https://www.youtube.com/watch?v=6wDMSR1BwhE)**
+
+AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/ Play FPS Frontline ...
+
+📺 CryptosRus Extra
+
+👁️ 4K • 👍 98 • 💬 15 • ⏱️ 8:07 • 16h ago
+
+---
+
+**[BITCOIN PUMP WARNING UPDATE NOW!!](https://www.youtube.com/watch?v=OAo99_7Z7yw)**
+
+Join my VIP Discord   https://jaysoncaspertrading.com Follow me on Twitter   https://twitter.com/jayson_casper Follow me on ...
+
+📺 Jayson Casper
+
+👁️ 9K • 👍 347 • 💬 39 • ⏱️ 7:38 • 15h ago
+
+---
+
+**[Michael Saylor :&quot;Bitcoin Bull Run Is About To Shock The Entire World&quot;](https://www.youtube.com/watch?v=kwAgch71IV8)**
+
+My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
+
+📺 Crypto Nutshell
+
+👁️ 5K • 👍 92 • 💬 20 • ⏱️ 27:25 • 12h ago
+
+---
+
+**[BITCOIN!!! I THINK A LOT OF PEOPLE ARE ABOUT TO GET WRECKED!!!](https://www.youtube.com/watch?v=xRFcyxcO-TU)**
+
+COINBASE https://ckenny.com/Coinbase ($155 USDC) MY FREE TRADE ALERTS https://ckenny.com/YBTM 24 hour FREE ...
+
+📺 Conor Kenny
+
+👁️ 12K • 👍 581 • 💬 75 • ⏱️ 12:26 • 9h ago
 
 ---
 
