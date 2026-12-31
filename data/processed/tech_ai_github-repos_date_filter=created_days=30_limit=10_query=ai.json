@@ -8,9 +8,9 @@
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/sculta",
       "preview_image": "https://opengraph.githubassets.com/98f3fa1c569455f899030bf727d7202d928cfe08eafa08377605c664903a09d6/wrong-nebula/sculta",
-      "stars": 42989,
-      "stars_display": "43.0k",
-      "forks": 3303,
+      "stars": 43072,
+      "stars_display": "43.1k",
+      "forks": 3306,
       "forks_display": "3.3k",
       "language": "Rust",
       "topics": [
@@ -30,10 +30,10 @@
       "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
       "url": "https://github.com/the-shop/mitnc",
       "preview_image": "https://opengraph.githubassets.com/d6324d139014965b42dc3d3dba30bc915a7f8929e75041f49c5bf958da05ddd0/the-shop/mitnc",
-      "stars": 26609,
-      "stars_display": "26.6k",
-      "forks": 772,
-      "forks_display": "772",
+      "stars": 26657,
+      "stars_display": "26.7k",
+      "forks": 774,
+      "forks_display": "774",
       "language": null,
       "topics": [],
       "updated_at": "2026-12-28T10:53:04Z"
@@ -46,9 +46,9 @@
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "preview_image": "https://opengraph.githubassets.com/08b7fe315e23a963fe158ce3589477052b4099fa598795de591850eb452051ac/51bodila/all-uncensored-ai",
-      "stars": 9960,
+      "stars": 9985,
       "stars_display": "10.0k",
-      "forks": 1101,
+      "forks": 1105,
       "forks_display": "1.1k",
       "language": "Python",
       "topics": [
@@ -68,13 +68,13 @@
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "url": "https://github.com/yetone/alma",
       "preview_image": "https://opengraph.githubassets.com/2cbf1b821e4e0020fcab3f17ae54c1fe9b7e963e8f5897c652936a24a0c7bcfc/yetone/alma",
-      "stars": 8445,
-      "stars_display": "8.4k",
-      "forks": 1370,
+      "stars": 8470,
+      "stars_display": "8.5k",
+      "forks": 1372,
       "forks_display": "1.4k",
       "language": "Go",
       "topics": [],
-      "updated_at": "2026-12-31T16:27:40Z"
+      "updated_at": "2026-12-31T22:27:43Z"
     },
     {
       "full_name": "future-agi/omega",
@@ -84,7 +84,7 @@
       "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
       "url": "https://github.com/future-agi/omega",
       "preview_image": "https://opengraph.githubassets.com/4ba4aefd23541724680d817f334c6a060f95b4123cb458c2316e4dda6765ee1d/future-agi/omega",
-      "stars": 8408,
+      "stars": 8440,
       "stars_display": "8.4k",
       "forks": 181,
       "forks_display": "181",
@@ -96,7 +96,7 @@
         "mcp",
         "multi-agent"
       ],
-      "updated_at": "2026-12-31T15:29:09Z"
+      "updated_at": "2026-12-31T19:15:49Z"
     },
     {
       "full_name": "doorlessai/explainer-video",
@@ -106,9 +106,9 @@
       "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code \u2014 $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
       "url": "https://github.com/doorlessai/explainer-video",
       "preview_image": "https://opengraph.githubassets.com/01c22ae54a1e75900f6aca8ec2d40fdb01ec278a71d9e06cd3e749e9232d585e/doorlessai/explainer-video",
-      "stars": 8202,
-      "stars_display": "8.2k",
-      "forks": 1312,
+      "stars": 8274,
+      "stars_display": "8.3k",
+      "forks": 1318,
       "forks_display": "1.3k",
       "language": "HTML",
       "topics": [
@@ -128,10 +128,10 @@
       "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "url": "https://github.com/sai2fast/zword",
       "preview_image": "https://repository-images.githubusercontent.com/1486665636/975339f9-79a4-4542-9bd7-7bb284deba36",
-      "stars": 7434,
-      "stars_display": "7.4k",
-      "forks": 949,
-      "forks_display": "949",
+      "stars": 7457,
+      "stars_display": "7.5k",
+      "forks": 952,
+      "forks_display": "952",
       "language": "Rust",
       "topics": [],
       "updated_at": "2026-12-28T21:30:58Z"
@@ -144,10 +144,10 @@
       "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
       "url": "https://github.com/Bndrwe/bob",
       "preview_image": "https://opengraph.githubassets.com/fb2b597c8b936373e8312c5ff732cad7884b32817045b86741f609feb674f311/Bndrwe/bob",
-      "stars": 5400,
+      "stars": 5424,
       "stars_display": "5.4k",
-      "forks": 516,
-      "forks_display": "516",
+      "forks": 518,
+      "forks_display": "518",
       "language": "Python",
       "topics": [
         "3d",
@@ -166,7 +166,7 @@
       "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
       "url": "https://github.com/mrnote-ai/MRNote",
       "preview_image": "https://opengraph.githubassets.com/ed28d401eccdce646081856e98dfa2a7c22e1f1438c7a0f14c61d3f9b2b9aab5/mrnote-ai/MRNote",
-      "stars": 4980,
+      "stars": 4993,
       "stars_display": "5.0k",
       "forks": 281,
       "forks_display": "281",
@@ -188,10 +188,10 @@
       "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
       "preview_image": "https://repository-images.githubusercontent.com/1518415022/a486aa0f-932e-4107-906a-5940236a38d5",
-      "stars": 3587,
-      "stars_display": "3.6k",
-      "forks": 219,
-      "forks_display": "219",
+      "stars": 3766,
+      "stars_display": "3.8k",
+      "forks": 224,
+      "forks_display": "224",
       "language": "Python",
       "topics": [
         "2d-graphics",
@@ -200,13 +200,13 @@
         "aseprite",
         "claude-code"
       ],
-      "updated_at": "2026-12-30T17:56:17Z"
+      "updated_at": "2026-12-31T18:35:43Z"
     }
   ],
   "query": "ai",
   "search_query": "ai created:>2026-12-01",
   "days": 30,
   "limit": 10,
-  "total_count": 733250,
-  "fetched_at": "2026-12-31T16:38:59.676073+00:00"
+  "total_count": 736799,
+  "fetched_at": "2026-12-31T22:29:12.677712+00:00"
 }

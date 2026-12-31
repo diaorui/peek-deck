@@ -5,106 +5,106 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "N.S.A. Warns of A.I.\u2019s Threat to Encryption for Messaging, Banking and More",
+      "headline": "Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.",
       "source": "The New York Times",
       "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbUJmZEl4bzZNUE5rbDByUXRMREdvZS1mc3ZzelprRGpWQWpqVDFFRzZrV2YyOXU0UkcwWUZHd0cxLTB2TTlHXzJhOTNqMDRjSmFfcFdZQUVFTUppbDdONFlTd3hlUjBjNG1LOW5QeXBzN3VqQ2Q4VmprZ2ZOZkFuTmFTZw?oc=5",
-      "pub_date": 1798669372.0,
-      "article_url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81RlZjclNhdkJxNnQ2cVZLOWhFOUVUV2lXV1dOY2V6RWVSTVYzZ3hYVFZDbG9jdFRqMHZIYWJUcDE1N0RFOGxzS29LRms1bnZEUkZMalFGczBSZ0F1RGVQQWFvNmYyelgzbW9NOVJMX0hpSjlCSk1zTkd3?oc=5",
+      "pub_date": 1798711281.0,
+      "article_url": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html",
       "image": null,
       "description": null
     },
     {
-      "headline": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "source": "The Hacker News",
-      "source_url": "https://thehackernews.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPZlNrQnRJczhXenFfa0ZUbFJPeHVoM3VKVGtJUWpCamEtYk8zbl9ITzBEazdKdnExSjJ3VFp3Y1o5MnhLM1BMOHdkN3NBU2dvaU9FcXd0UUg3T0JBZVdmd2VNNTh4aDBxNWo5Y252U3FkTzlJbTIwbjFiVUg0eWs?oc=5",
-      "pub_date": 1798683420.0,
-      "article_url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQbqt77OhwCGxuGimqJlbPN53vt-v2XsTxhqGXnD-Q8VLt0t56h8IKxSKkxucGI9prjoeYzuQR_8t_Hq4JPpihiyiHw9EYHum6yFeMTxHwKAAT44DcgY_CmY9vz-vlBxgzX1PInzRSIKEivj0yyTtczOT_kR3KenR1cFrxGuj6aC0bjGF8vSXSJ9UO2LE/s1700-nu-rw-lo-l85-e365/nsa-2.jpg",
-      "description": "NIST will disallow new P-256 and Ed25519 signatures and P-256 key establishment after 2027, eight years earlier than planned."
+      "headline": "Workers Aren\u2019t Ready for What\u2019s About to Happen to Their Jobs",
+      "source": "The Atlantic",
+      "source_url": "https://www.theatlantic.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MRFRZTVNqNEtSVm1NeWN4dWstaVpMODFabXM3THEtcVdSdGFOMV9BdWNENDlCOEUyTnI1UUtZeUM3YnhPbkFDZUhyN0R2Z19CVmFPM2h3NG5Jb2dScjBWekVtX1I5Q0Zpbm1DemdGODh2Y09ab2V3?oc=5",
+      "pub_date": 1798632000.0,
+      "article_url": "https://www.theatlantic.com/ideas/2026/12/future-ai-work-ceo/689964/",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "AI Threatens Encryption Standards Used by Millions of Businesses, NSA Warns",
-      "source": "Yahoo",
-      "source_url": "https://www.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFNVR2VGeF9KUjc0eEljeWtjUTZoWGNsbElWX2Q4VUo1MDZGM29oVHRWWTdseGZFelZUdDdHd0NuNWFMb3I2bVFwWWNDVk5RWERnVUtGWGRaZjVIMnJhRFpTRi1PSUNTSVZzMUtTbDhkNXI0dGw2VGJpaFhyOEQ5a0ZCNlN3aXFiNndnM3RzTUc4bFZNdnZCMzZBZG5rQQ?oc=5",
-      "pub_date": 1798732477.0,
-      "article_url": "https://www.yahoo.com/news/science/articles/ai-threatens-encryption-standards-used-155437881.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/8c0acd97cf0c29a5a4918e3f0e459e3506817de18b1911df0b944e9bacf010f6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgadget_review_articles_822%2Feff1d93f4b16188ae30a915b53ffc380.jpg",
-      "description": "NSA and AI labs warn of cryptographic flaws in DSA and legacy algorithms, urging organizations to begin post-quantum migration now."
+      "headline": "How Elon Musk Copied Anthropic\u2019s A.I. and Got Caught",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
+      "pub_date": 1798644445.0,
+      "article_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "image": null,
+      "description": null
     },
     {
-      "headline": "Google treated consent as a \u2018speed bump\u2019 in the AI race \u2013 a $1bn miscalculation",
+      "headline": "At Private Retreat, Meta A.I. Chief Called Humans \u2018Retards\u2019 Whom A.I. Will Supplant",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpXdVlzc3p0OHNFSXFIM0U2dGY4N2JUdVdZYm9hS0VNYUdraTRncUZ0WUtMWEFrSk5EczM3SE9LWVRyZlhvWHVadnl4MW5KMnFtTWRubXUzTTN3cFN1ejRGbmVrVTg1Qy0yZWJtOFNSQll6YnBab1VMYWlRTUd4NEtpdmJZQQ?oc=5",
+      "pub_date": 1798576971.0,
+      "article_url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Meta AI chief apologizes for saying AI is superior to \u2018stupid\u2019 humans, using slur",
       "source": "The Guardian",
       "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzVYc0NBbnZjTzQ2RHh2VktRSFVKUUx6S3hyV3hKc2xrdG1iNGl4Q0pxSjd1UVhFQWIza3VfZ19sNnRJbWY5U05leGlTWmEzYzFCRV9ESlJRaGtUY1lkRllVSUgtZTRxWFdXbnBlbjUtQ1dEaG1FaElnZVl4STMxS0V3?oc=5",
-      "pub_date": 1798718400.0,
-      "article_url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-      "image": "https://i.guim.co.uk/img/media/00a401016525643fcd4b8f9aa5a2454e59d835a9/291_0_2906_2325/master/2906.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=88700888809ca2b034b5d16277e92583",
-      "description": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users\u2019 consent"
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeFNSNlpoWjU3U0ZOcU84QkVjMURuaXBpQldLY0NmMEVic1ZPMHZFdHJOOEdsUDI2VU5hS21ESDVzcjYxbUhaVmJsQmx3YlhId01HTUxial9ERllxd3Z2b25VVGdQMXA1TG9UeDRPZGdrSXlhT1RRQkRXVks3RGlDUHpCNkFtRlNFOE43Yw?oc=5",
+      "pub_date": 1798660380.0,
+      "article_url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+      "image": "https://i.guim.co.uk/img/media/6c87a0eb83c3faa99eb0131a84931d0e79984580/503_0_5028_4023/master/5028.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=56d6c8511b10661b9fcf6ef547799e40",
+      "description": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out \u2018the entirety of human society\u2019"
     },
     {
-      "headline": "Hacker steals Google's powerful AI code, feds search for attacker",
-      "source": "NPR",
-      "source_url": "https://www.npr.org",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLTVxdzFQYmphdllaUHB6b2xDWDU0MTN6a29CUzZZTWhvZm1kaU4tZkpxTkJ2bE9CcncxNkJ6emluT1RUZl85YXhJb0xCdkhHaEp4UjZQb0VqSUsyWDdERC15eFZqcHpqRXNnNmNDaVMweXktRHhXWnZDUFJTRnpQd0JSRzEwSXM1aGFIWV93R0h1dmlUcG9rZWRaSnBScUw0UWY0dFFSTjFXdlFx?oc=5",
-      "pub_date": 1798651014.0,
-      "article_url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7593x4271+0+395/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0d%2F26%2F8b36db0b4d6cb005c48292ceb165%2Fap26343571520430.jpg",
-      "description": "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack"
+      "headline": "Meta AI chief apologizes after using a slur to describe \u2018stupid\u2019 humans",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHQtME5sY1o2T1VtcjRxeXV4cTRyMzItTHlOa3lldFBwcjI5V1NUNWNqWW5FY2tZMGsxSnRtdE1kajlFdjVhdEpzSGdsaWpJcHBVRmhDWXR6dHlhMzVGNUZhWUdJaXdXOXJ5TGZvODJGOG9ub0xlSEJwQnV5M3lUYzg0djdQdw?oc=5",
+      "pub_date": 1798609356.0,
+      "article_url": "https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk",
+      "image": "https://media.cnn.com/api/v1/images/stellar/prod/ap26361049027042.jpg?c=16x9&q=w_800,c_fill",
+      "description": "The head of artificial intelligence at Meta apologized on Tuesday for remarks he made at a private event, in which he reportedly used a slur to disparage human intelligence in comparison to AI."
     },
     {
-      "headline": "Google says the Gemini hack was material. It hasn\u2019t said why",
+      "headline": "Exclusive | FAA Inks Deal for Stake in AI Technology Contractor",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaklaZHJqNkwzRlV0NE1zak44Tkl5YW1oWWJaSFJlckpnSERQYzNEXzg5YU91em56Q1BxU1UzalFCTFJ4dkZ0YnFvYjNaaGRqRjFtaVVCTHl2ZnprZlp1THJTWGM1RmFYVF9rX00yQlF5dk1TRlFvcGEwZ05QMGp3S0ZXOTJUWklkVkp4cnpMZER5QjZIREREUUtzbnRoSDQ?oc=5",
+      "pub_date": 1798743600.0,
+      "article_url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
       "source": "CNBC",
       "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUnZtSzNpYjdRMEpVd0VTSjlKaGlxR2xzYjFJX1dQYXFnN1Nwcy04Q1BFaW9aZ2VDWkNkREJwSFNDZ3U1NG5aT3F3Z1VWMWRjLTd3TmFtdHJkeWVLMl9XM0JTblF4NEpaMm5zQlpTQUNSQVNwWVNjU0l5VWppR2FPc29qY2xmbEFmdFpLcHlUdzNlWGRWU0JYWnFQb9IBoAFBVV95cUxPMVktdUdyS2RUbG9USjlUMDd5SW9hd1o0My0zZ2NscUN2bVBGLWdic2VTekJFbnp6aE9zVnBaSHozM1U0YjBPdXc2Z1JJbFJpeExGNTRMa2xZRUdqSFhCNGdjajJCMUlkNWdyYnE1ZGFoV0phX0trd2lqaHhMaUlCNDNITi12VUFqanYwZWdWZEhia1drMm1tdm5MQTh2c3gw?oc=5",
-      "pub_date": 1798651235.0,
-      "article_url": null,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVBjZ0ZuUlBSckVqaW1TRTBod2M4Y1JLOV9qZl9XdGZUM3VRYTA4aF9kY1hnWmN2NjVhMHljMUM3RjN2MVZhcGl0TzgzM25jNFlTRktpUFFKaDk3Z0FhdUg4b0NrSTUycnp2YnpPa2dCOWk2UUUyN3NVTXBneHl4UGFXa3ZaTFVH0gGOAUFVX3lxTE1oZ3poWS1Nek8ybDN6MU9URFNuRWEyb0hpdHRjM3h6bWIxT3QtXzFwQjFadExpUWxBVUhtRi13TjJqZmVTdFpHVFlIblM1azBLS0VkQUZMRHhoS3JWb2ExaXBmZVVYUXMyb2JSajFGUVFNZ19jX2FuYkxsOWprQzhtbVNJSlVtWE1oT1NnZEE?oc=5",
+      "pub_date": 1798751668.0,
+      "article_url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108551470-17946086502026-11-13t221602z_198840201_rc24noan3kug_rtrmadp_0_usa-faa-ground-stop.jpeg?v=1794608746&w=1920&h=1080",
+      "description": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure."
+    },
+    {
+      "headline": "FAA strikes deal for ownership stake in air traffic AI company",
+      "source": "Politico",
+      "source_url": "https://www.politico.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JLXFhb2stQTZhcVlQZW0xOXBMNFdFbUZUbUtNMjlEc0xiaURKV0lSTnpiUlg3WG5jNk93aXd3eU5Ta01qZUlQbEtCaEFrdUFMNURtbkpxQUVzTnVYREMyeVZoMlRoUUJ4b3lMVGV0dC1hVW04bGxpV1BNSFZtQQ?oc=5",
+      "pub_date": 1798752960.0,
+      "article_url": "https://www.politico.com/news/2026/12/31/faa-stake-ai-contractor-01231919",
       "image": null,
       "description": null
     },
     {
-      "headline": "BIGGEST stories of 2026; AI, Jensen Huang, rise of leftist politicians | RISING",
-      "source": "The Hill",
-      "source_url": "https://thehill.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNHF6UXg3QzcyRFhIYTVfOVlZeGlLVXZfZEY4bnZCU1VzeWs4dkxvaXFlTTUzOGVNNDg5RUJpaVVKYlZCcmxxV2FDdXctNXRzZExMU1Y5dUpmM0EzTVVBSFFEZGFmajNCalVERmtwTGVlTWVaRnNucURYeGpfV1NJTjRSdmNoLU43M01CR25JNGs1cVRBTjNTd1NSSEo3NHRDUmRjRnQwNnpFbF82M0N6NVU3ZVMzY2ljTUFv0gHAAUFVX3lxTE5UclZXMEF3RnBSbUJQRWg4b2U2c0t6bS1oTlI2TXhXTmdmMV9fbHdsd2E3RnlTR2pkYXVaQTgxQ25CaS1WMk5mTlpvOFl3Qkwwa1MySHNBYmx3bUpWTDZMWlJERGhpLU8wOWtmQmMtNzUxdFVRc0MzOXctZVlqWURnMjJhbWtZMlpWak5Qb0ZUT3RzNUNJajR0cm1YblFUUTI2Y2I5T29CajBjZ0oyXzlqX0wyVll1OFVDQTdJOGdQQw?oc=5",
-      "pub_date": 1798731000.0,
-      "article_url": "https://thehill.com/video-clips/biggest-stories-of-2026-ai-jensen-huang-rise-of-leftist-politicians-rising-atcmppys_ts/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Private Credit Finds Opportunity in the AI Boom That Rattled It",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSVpPLTF6RXlQT24yQ0taN3JFa3RDaHVjMTU3V3NKQ3ktcExRNm1KUDlxbFYwaXdlSFRwNnBDc250YU9GTUU5eTVxY0YwV3NJc3dRVWNiOU9TUzRidWtQV2hVOV95eEZiaVRYNlZfaTYwdUtrRllta2ZHNHFrZ1NBZVIzcEkxQkVkd2lqc2R5Qk02aXJOOTFMUkd4WVJZVVFkVTBEbFRDMmw3Z19BQ29GSmZZM20?oc=5",
-      "pub_date": 1798732994.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-31/private-credit-finds-opportunity-in-the-ai-boom-that-rattled-it",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "If AI Can Make Cuba Great Again, Why Do Socialists Hate AI?",
-      "source": "Newsweek",
-      "source_url": "https://www.newsweek.com",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQWVvUkY2WEtBVVJDb3Zpc0ZUS1hoTlRsNklsQUxiRFpFQW4wUTI3U0VQd1doei1vMHFtckdjcXdRVG9XaHFsYUFQMEVWdV9oU0s3cXI0NFlUdmVVS2RwRG1IM3ZaSkFLZUVUNmRMeWl2RGw4OTBZTGxfbjA0Uk9BaUxjWHlqc18zWVE?oc=5",
-      "pub_date": 1798732800.0,
-      "article_url": "https://www.newsweek.com/why-socialists-hate-ai-cuba-grimes-alexandr-wang-12903639",
-      "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/Grimes-Cuba-1.jpg?w=1200&crop=1",
-      "description": "Untangling the strange ties between Meta\u2019s AI chief, Cuba\u2019s president, the DSA, Grimes\u2014and the end of capitalism."
-    },
-    {
-      "headline": "\u2018Our deep soul need for intimacy gets buried by AI rubble\u2019: Andrew Garfield on cults, daddies and doomsday",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbzN4NnVyQVl2bmJwUTNOYWpnOEdUY1ZNUlpQcW16VEJERS1PTFMxeHJsRDY0SE83emJ1YUM5TG80MzJ1Wl9TcVdSN056YkJweEVrT0ozTzZZYmJvWEpsV28zV2VTYlRXMndZWHRnSzJmQ2N3cHVoYkF6Tmd6WkhCWVByNmtjYjllWEt0aDhucDJadTlIOEJpd1BxcGNFU1dkRGltNjl6OHlkUQ?oc=5",
-      "pub_date": 1798693200.0,
-      "article_url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
-      "image": "https://i.guim.co.uk/img/media/9697c208d5408b1d6cde8fc9ec8eb97b13013dce/3979_809_2711_2168/master/2711.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fcc6b6606ae3f1a79f17523734ec58a4",
-      "description": "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich\u2019s extraordinary story of the tech titan\u2019s rise to power. They talk about vampirism, recipes and the \u2018glacial\u2019 speed of awareness about the AI apocalypse"
+      "headline": "Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZkpTaU9ySGxCcUtsLXN2QVN4ZkxJekR4RjBJd1pMbWlRQmZyT2RkM3Qtbnh6Z3NjZ3hzdVdMcmtWeFZ2cmFCdGxLNDdQMDVmTm4tektfM3ZKYURTcEhpYTUwU2sxY0lMQktGLXN0c1BxN1o2Sm14b0pwVDk4a19iQ21hOHVBdU5vVDFQTTRHdjR0d0N2MjFORTUwLWlCQlY1?oc=5",
+      "pub_date": 1798711322.0,
+      "article_url": "https://www.fool.com/investing/2026/12/31/wall-street-sees-up-to-74-upside-in-3-ai-stocks-for-2027/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F810176ffdcb486b070c75e9abacb13c67ea99488-2800x1600.jpg&w=1200&op=resize",
+      "description": "Three leading AI stocks have pulled back from their highs, and Wall Street sees big upside for them in the new year."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-31T16:39:28.090313+00:00"
+  "fetched_at": "2026-12-31T22:29:39.869862+00:00"
 }

@@ -9,7 +9,7 @@
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "hn_url": "https://news.ycombinator.com/item?id=51102198",
       "author": "g0xA52A2A",
-      "points": 725,
+      "points": 726,
       "num_comments": 423,
       "created_at": "2026-12-29T11:37:46Z",
       "object_id": "51102198",
@@ -23,14 +23,28 @@
       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "hn_url": "https://news.ycombinator.com/item?id=51121955",
       "author": "mraniki",
-      "points": 548,
-      "num_comments": 437,
+      "points": 557,
+      "num_comments": 440,
       "created_at": "2026-12-30T18:09:34Z",
       "object_id": "51121955",
       "image": null,
       "description": null,
       "favicon": null,
       "site_name": "nytimes.com"
+    },
+    {
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "hn_url": "https://news.ycombinator.com/item?id=51130327",
+      "author": "vrganj",
+      "points": 480,
+      "num_comments": 489,
+      "created_at": "2026-12-31T09:16:33Z",
+      "object_id": "51130327",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": "tamilguardian.com"
     },
     {
       "title": "Every \"rogue AI\" incident was prompted to go rogue",
@@ -47,40 +61,12 @@
       "site_name": "Emerald Book \u2013 Connecting You to the Black Economy"
     },
     {
-      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "hn_url": "https://news.ycombinator.com/item?id=51130327",
-      "author": "vrganj",
-      "points": 392,
-      "num_comments": 399,
-      "created_at": "2026-12-31T09:16:33Z",
-      "object_id": "51130327",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": "tamilguardian.com"
-    },
-    {
-      "title": "Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
-      "url": "https://github.com/colombo-77/trapman",
-      "hn_url": "https://news.ycombinator.com/item?id=51102137",
-      "author": "champike",
-      "points": 197,
-      "num_comments": 54,
-      "created_at": "2026-12-29T11:30:35Z",
-      "object_id": "51102137",
-      "image": "https://repository-images.githubusercontent.com/1515697284/34155312-20af-481f-8d07-46d66aea11bd",
-      "description": "Endless honeypot maze for AI attack agents. Contribute to colombo-77/Trapman development by creating an account on GitHub.",
-      "favicon": "https://github.githubassets.com/favicons/favicon.png",
-      "site_name": "GitHub"
-    },
-    {
       "title": "Nobody asked for this AI future",
       "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
       "hn_url": "https://news.ycombinator.com/item?id=51123733",
       "author": "7777777phil",
-      "points": 196,
-      "num_comments": 217,
+      "points": 200,
+      "num_comments": 229,
       "created_at": "2026-12-30T20:14:05Z",
       "object_id": "51123733",
       "image": "https://substackcdn.com/image/fetch/$s_!nuEM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc566c602-3c6b-442c-827d-95b55a459454_5251x3501.jpeg",
@@ -89,32 +75,32 @@
       "site_name": "natesilver.net"
     },
     {
+      "title": "Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "hn_url": "https://news.ycombinator.com/item?id=51102137",
+      "author": "champike",
+      "points": 200,
+      "num_comments": 60,
+      "created_at": "2026-12-29T11:30:35Z",
+      "object_id": "51102137",
+      "image": "https://repository-images.githubusercontent.com/1515697284/34155312-20af-481f-8d07-46d66aea11bd",
+      "description": "Endless honeypot maze for AI attack agents. Contribute to colombo-77/Trapman development by creating an account on GitHub.",
+      "favicon": "https://github.githubassets.com/favicons/favicon.png",
+      "site_name": "GitHub"
+    },
+    {
       "title": "California outlaws free AI tools that won't tag your pictures",
       "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
       "hn_url": "https://news.ycombinator.com/item?id=51129875",
       "author": "Brajeshwar",
-      "points": 169,
-      "num_comments": 83,
+      "points": 184,
+      "num_comments": 99,
       "created_at": "2026-12-31T08:00:01Z",
       "object_id": "51129875",
       "image": "https://media.reclaimthenet.org/images/2026/12/0AnYwyU09jLl.jpg",
       "description": "Lawmakers were warned that a screenshot can wipe the tag off a fake, and that a real photo can end up wearing one. They liked the idea anyway.",
       "favicon": "https://reclaimthenet.org/apple-touch-icon.png",
       "site_name": "Reclaim The Net: Free Speech, Privacy, Digital Rights"
-    },
-    {
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "hn_url": "https://news.ycombinator.com/item?id=51091536",
-      "author": "pluc",
-      "points": 168,
-      "num_comments": 27,
-      "created_at": "2026-12-28T18:06:20Z",
-      "object_id": "51091536",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Mistral-AI.jpg",
-      "description": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November.",
-      "favicon": "https://www.bleepstatic.com/icons/apple-touch-icon.png",
-      "site_name": "BleepingComputer"
     },
     {
       "title": "AI is making everything sound the same",
@@ -131,6 +117,20 @@
       "site_name": "thereader.mitpress.mit.edu"
     },
     {
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "hn_url": "https://news.ycombinator.com/item?id=51103500",
+      "author": "bookofjoe",
+      "points": 117,
+      "num_comments": 87,
+      "created_at": "2026-12-29T13:33:18Z",
+      "object_id": "51103500",
+      "image": "https://petapixel.com/assets/uploads/2026/12/vinylrecord-photo-deposit.jpg",
+      "description": "The idea of reconstructing sound from photos of the grooves in a vinyl record is not new, but with AI, it's possible to achieve with just an iPhone and some software.",
+      "favicon": "https://petapixel.com/assets/img/apple-touch-icon-180x180.png?ver=2.2.2119",
+      "site_name": "PetaPixel"
+    },
+    {
       "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
       "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
       "hn_url": "https://news.ycombinator.com/item?id=51113632",
@@ -145,7 +145,7 @@
       "site_name": "soullessmusic.com"
     }
   ],
-  "total_hits": 595,
+  "total_hits": 584,
   "has_metadata": true,
-  "fetched_at": "2026-12-31T16:39:04.023573+00:00"
+  "fetched_at": "2026-12-31T22:29:13.691033+00:00"
 }

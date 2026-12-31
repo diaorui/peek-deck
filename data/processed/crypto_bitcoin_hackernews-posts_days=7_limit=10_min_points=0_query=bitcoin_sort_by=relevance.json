@@ -75,6 +75,20 @@
       "site_name": "GitHub"
     },
     {
+      "title": "Bitcoin Has Flunked Every Test",
+      "url": "https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee",
+      "hn_url": "https://news.ycombinator.com/item?id=51139032",
+      "author": "bookofjoe",
+      "points": 3,
+      "num_comments": 1,
+      "created_at": "2026-12-31T21:29:22Z",
+      "object_id": "51139032",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": "wsj.com"
+    },
+    {
       "title": "Bitcoin Isn't Broken. My Strategy Was",
       "url": "https://www.dustinalper.com/blog/bitcoin-isnt-broken-my-strategy-was",
       "hn_url": "https://news.ycombinator.com/item?id=51093417",
@@ -129,23 +143,9 @@
       "description": null,
       "favicon": null,
       "site_name": null
-    },
-    {
-      "title": "A new prediction markets",
-      "url": "https://news.ycombinator.com/item?id=51112188",
-      "hn_url": "https://news.ycombinator.com/item?id=51112188",
-      "author": "sovereignSRC",
-      "points": 1,
-      "num_comments": 1,
-      "created_at": "2026-12-29T23:56:54Z",
-      "object_id": "51112188",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": null
     }
   ],
-  "total_hits": 13,
+  "total_hits": 14,
   "has_metadata": true,
-  "fetched_at": "2026-12-31T16:39:00.968419+00:00"
+  "fetched_at": "2026-12-31T22:29:14.156724+00:00"
 }

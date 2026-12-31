@@ -5,76 +5,6 @@
   "search_query": "robotics",
   "articles": [
     {
-      "headline": "Israel Plans One Million Drones in Robotics Warfare Push",
-      "source": "Bloomberg",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjREWF8yWkF2ZGg2V3BWUjdFR2x6UXRHRlQzSHFJVHVYc2dRNGp5YWwzNzZuOThrMUNvaV9ONzJrTERXVHNsWEQxaXNTQ1ZzRTNtRkRaUU9zb1I4cnM3SHg2TkRGeGZvWU5Eb3l2SkpWN0pleTVDM0h3bUZTeE5PczgzLTNLZzg4ZmVGOTJxVFVocVFfdWwzeWl0SDB3UGpOdG1SR3llQVB6U0U?oc=5",
-      "pub_date": 1798545493.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "One million drones? The IDF may be thinking too small about robotic warfare - analysis",
-      "source": "The Jerusalem Post",
-      "source_url": "https://www.jpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZaWJ6RW1uMWNPcks5WFRqZl96ZThhTjg4RlUtWk03R1hWRjF6eGU4R0o4N241WFBWSDQ5Ykx4ajRsVXp5QVhUU0YzZWJDMVBEQmxRbUIxSkplMFFpbS1HSTRCMA?oc=5",
-      "pub_date": 1798569494.0,
-      "article_url": "https://www.jpost.com/defense-and-tech/article-919697",
-      "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/734621",
-      "description": "Israel\u2019s ambitious new robotics plan is a significant step, but it may not go far enough. Just look at Ukraine"
-    },
-    {
-      "headline": "IDF inaugurates its 4th branch, focused on robotics and AI, eyes autonomous combat units",
-      "source": "The Times of Israel",
-      "source_url": "https://www.timesofisrael.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWngzT0ZSX2xzazFMMW9fMGxCU1N3TkduSFlmWndOUnJIMTN3bzA0Rm40aDFYY0FZeW9hS1VZd1hzS2xaemVCYjNFaWhZcXd5M0Z4cWQ1aGs1ZWpoeUk0M2J2bzB2bzV3azhnckxERkpIbWhaMEtqa1VJY2dOMm5YSjdoVlNhdkJYc0pqMVRNTHJfdXFBdnNrRjJsM2xGUUpmNlZwRGNmTUxxTkJhUmhLVHc2LUM3emxr0gG-AUFVX3lxTE02cGNzZV9HdTNNaldRZmJMdWRob1VraUFtbnNsVl9MRnNteW5uX2dCekxaNWJCaGQtWk5aNnlzUkhaaGM3SjBwSE9YQTN1ZC1fNjdXZTFQXzhEQ2Z6OGVyT1d3YlI2RktZTnB2bmU0N2o2c3cyM3JOUWwzUnlZZ0cwRWlCek5kQXVJcE9kRTJ4cEdpRVMwNjlfU0pBdDU2VXN1TGVWaWpsWmdYZkRYMHUxOU1FMXlTbzVRWHJSZHc?oc=5",
-      "pub_date": 1798482960.0,
-      "article_url": "https://www.timesofisrael.com/idf-inaugurates-its-4th-branch-focused-on-robotics-and-ai-eyes-autonomous-combat-units/",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "A Huntsville factory will help America catch up to China in robotics race",
-      "source": "AL.com",
-      "source_url": "https://www.al.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObndrUXlfZEs3cWh2ZXVHOVdSTUpXaml3Ri1WMzREY2NoM0lHeFppeVJUSllDc3dEX1pZRzJvcWZTdE9pTzE1dE80QWN5QWRCMEtJQUVLMkNib2plSjNGaXNmdDF1N21xUXBlcXZseUNRbzJGNURrLXYzbENLU2hKdEFhR3psZUZOTXotV1J0U2t5NW1oRmFlVHZ4U1I5eG9lb2xLdC10eDdadjQzUDh0Q1FJa3lQek5kcXZBUVFB?oc=5",
-      "pub_date": 1798722000.0,
-      "article_url": "https://www.al.com/news/huntsville/2026/12/a-huntsville-factory-will-help-america-catch-up-to-china-in-robotics-race.html",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "The Robots Are Coming: Sam Altman-Backed Delivery Firm Eyes Tel Aviv's Sidewalks",
-      "source": "Haaretz",
-      "source_url": "https://www.haaretz.com",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQZ2tlQW80T01oS3AxQlNTb3BHOWFfMkkwaEhFZUJaZjFWQlpTTUp4NW1nMFZpM0FhTExQeG9sSExiNy1IMHRNYjVsc2JzRlBITTRmZ010OUtzVEJpOTR4aFhydkZObmRjeGZvaGN1ZlRSUGVLYUdyOGZwVnVfWFlCc3dNanJaUFB3Rzh3UEE5WEVBZ3pRdlFLZEZZVzl3dUxublBCSlRxZk1CS3BoaGxaeXFmTE1WRDNTMGtfQkg5ZGMyWXRiRmFKV0l2R1M4Nl9mV2VfSWJPT2lUSEE0bzF1R0FmYXV2aHhBUG9GQk11bjRqX3NwaG52Mm5mM0Jtck1ralp0bmFnWVMyRldLaE5EVTYtaDZPRHVkemxwdA?oc=5",
-      "pub_date": 1798673700.0,
-      "article_url": "https://www.haaretz.com/israel-news/tech-news/2026-12-31/ty-article/.premium/delivery-robot-firm-backed-by-sam-altman-sets-its-sights-on-tel-aviv-sidewalks/000001a2-c947-d607-a7ff-fb5f03a10000",
-      "image": "https://img.haarets.co.il/bs/000001a2-c947-d607-a7ff-fb5f03a10000/35/c2/8089cf074376a49299dd552564ec/258110.jpg?precrop=2400,1395,x0,y224&width=1200&height=630&cmsprod",
-      "description": "Coco Robotics works with Wolt, Uber Eats and DoorDash outside Israel, has registered an Israeli subsidiary but has no known local partners yet"
-    },
-    {
-      "headline": "Nearly 20,000 trips later, what's next for DC's delivery robots",
-      "source": "WJLA",
-      "source_url": "https://wjla.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMnBFcU9RZlM1RlpZQll5QlZlWlc2UXp4LWt1aTg1dGQ3TDd6NE80TEQyZllKOXVKYnFsTEtXX1JJMDJ1cENjUlZZV1FIZVFDeGZPSVNsSFRXUGU3TU9mMzc3X1JLSnZTMGlPYWJ3bmctbWVVUndBT0lVd196QmJtYW1IQmdQQm1BZUZRSElDYjE?oc=5",
-      "pub_date": 1798684078.0,
-      "article_url": "https://wjla.com/news/local/nearly-20000-trips-later-whats-next-for-dcs-delivery-robots",
-      "image": "https://wjla.com/resources/media2/16x9/942/1320/43x0/90/35bf1b06-9cf1-474b-9ae4-e0ac4fb622a6-Screenshot20261230210321.png",
-      "description": "Nearly 20,000 trips later, what's next for DC's delivery robots"
-    },
-    {
-      "headline": "Agility Robotics (AGLT) Loses Big Ahead of 2027. Here\u2019s Why",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ0VNTU9mRnlvMHlSWnNHejZER0U5UndvaURvcGN0bEd5aTllWHFBUlBMVXJZSzZ2OGdoV2phdmZxdFVJUk42ZGxwdEM4cjB0SktVd2pFNllBNTBhSTZGN2Y3Z0VGRVNrelpSTUJfbHg2NUo0UldEMjRwTlE1UVJnekxQWXVCZTFQc3FzYWhPRVJFTFo2cHA3cGVaUnU?oc=5",
-      "pub_date": 1798597440.0,
-      "article_url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-loses-big-022436578.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/501b3daad979720042efc4073ecdfa88f9bb73c7e29a9afa823b43c2d2b888de/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F2a33a08bbcbb7905f52b9b61aa84e6a5.jpg",
-      "description": "Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Getting Dumped as 2026 Comes to a Close. Agility Robotics dropped its share price by 7.25 percent on Tuesday to close at $14.71 apiece, as investors continued to cash in on gains after its share price more than doubled this month alone. Since the start [\u2026]"
-    },
-    {
       "headline": "OpenAI-backed robot company 1X is shipping its humanoids \u2014 only to friends and family",
       "source": "Business Insider",
       "source_url": "https://www.businessinsider.com",
@@ -95,6 +25,46 @@
       "description": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company\u2019s humanoid robotics business to generate more profit than its automotive business within three to four years."
     },
     {
+      "headline": "1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3hCbVAtS2U4YjB5WkZ2eFF1X2NTaHhDdW9PTmRCRWwwTkE5X0FLcVR5Z3ZWaWJwVWMzeUxvYmhxZkdyeWxCdHhkSFhzZ0VGN19lcm85bHdSN3F5aG1MY1JVU0VkRFpubldFai11Vkw0bGRGSlQ3RjB4bE9kZXJURmNLX0NrN21KbjVNUDdLeWstTU5YbWc5TWRFdXdWRWY3QkxnMlo0WldZLVJLYlJ5ZnJGbw?oc=5",
+      "pub_date": 1798588291.0,
+      "article_url": "https://www.forbes.com/sites/johnkoetsier/2026/12/29/1x-ships-first-neo-humanoid-robots-2-days-ahead-of-deadline/",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Israel Plans One Million Drones in Robotics Warfare Push",
+      "source": "Bloomberg",
+      "source_url": "https://www.bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjREWF8yWkF2ZGg2V3BWUjdFR2x6UXRHRlQzSHFJVHVYc2dRNGp5YWwzNzZuOThrMUNvaV9ONzJrTERXVHNsWEQxaXNTQ1ZzRTNtRkRaUU9zb1I4cnM3SHg2TkRGeGZvWU5Eb3l2SkpWN0pleTVDM0h3bUZTeE5PczgzLTNLZzg4ZmVGOTJxVFVocVFfdWwzeWl0SDB3UGpOdG1SR3llQVB6U0U?oc=5",
+      "pub_date": 1798545493.0,
+      "article_url": "https://www.bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Nearly 20,000 trips later, what's next for DC's delivery robots",
+      "source": "WJLA",
+      "source_url": "https://wjla.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMnBFcU9RZlM1RlpZQll5QlZlWlc2UXp4LWt1aTg1dGQ3TDd6NE80TEQyZllKOXVKYnFsTEtXX1JJMDJ1cENjUlZZV1FIZVFDeGZPSVNsSFRXUGU3TU9mMzc3X1JLSnZTMGlPYWJ3bmctbWVVUndBT0lVd196QmJtYW1IQmdQQm1BZUZRSElDYjE?oc=5",
+      "pub_date": 1798684078.0,
+      "article_url": "https://wjla.com/news/local/nearly-20000-trips-later-whats-next-for-dcs-delivery-robots",
+      "image": "https://wjla.com/resources/media2/16x9/942/1320/43x0/90/35bf1b06-9cf1-474b-9ae4-e0ac4fb622a6-Screenshot20261230210321.png",
+      "description": "Nearly 20,000 trips later, what's next for DC's delivery robots"
+    },
+    {
+      "headline": "The Robots Are Coming: Sam Altman-Backed Delivery Firm Eyes Tel Aviv's Sidewalks",
+      "source": "Haaretz",
+      "source_url": "https://www.haaretz.com",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQZ2tlQW80T01oS3AxQlNTb3BHOWFfMkkwaEhFZUJaZjFWQlpTTUp4NW1nMFZpM0FhTExQeG9sSExiNy1IMHRNYjVsc2JzRlBITTRmZ010OUtzVEJpOTR4aFhydkZObmRjeGZvaGN1ZlRSUGVLYUdyOGZwVnVfWFlCc3dNanJaUFB3Rzh3UEE5WEVBZ3pRdlFLZEZZVzl3dUxublBCSlRxZk1CS3BoaGxaeXFmTE1WRDNTMGtfQkg5ZGMyWXRiRmFKV0l2R1M4Nl9mV2VfSWJPT2lUSEE0bzF1R0FmYXV2aHhBUG9GQk11bjRqX3NwaG52Mm5mM0Jtck1ralp0bmFnWVMyRldLaE5EVTYtaDZPRHVkemxwdA?oc=5",
+      "pub_date": 1798673700.0,
+      "article_url": "https://www.haaretz.com/israel-news/tech-news/2026-12-31/ty-article/.premium/delivery-robot-firm-backed-by-sam-altman-sets-its-sights-on-tel-aviv-sidewalks/000001a2-c947-d607-a7ff-fb5f03a10000",
+      "image": "https://img.haarets.co.il/bs/000001a2-c947-d607-a7ff-fb5f03a10000/35/c2/8089cf074376a49299dd552564ec/258110.jpg?precrop=2400,1395,x0,y224&width=1200&height=630&cmsprod",
+      "description": "Coco Robotics works with Wolt, Uber Eats and DoorDash outside Israel, has registered an Israeli subsidiary but has no known local partners yet"
+    },
+    {
       "headline": "Kraken Robotics: 2027 Should Make Investors Forget About 2026 (TSXV:PNG:CA)",
       "source": "Seeking Alpha",
       "source_url": "https://seekingalpha.com",
@@ -103,8 +73,38 @@
       "article_url": "https://seekingalpha.com/article/4981224-kraken-robotics-2027-should-make-investors-forget-about-2026",
       "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1427269366/image_1427269366.jpg?io=getty-c-og",
       "description": "Covelya expands Kraken Robotics' product portfolio and customer access, while maritime defense and autonomous underwater demand support growth."
+    },
+    {
+      "headline": "Chinese robots challenge German mechanical engineering in Baden-W\u00fcrttemberg",
+      "source": "Le Monde.fr",
+      "source_url": "https://www.lemonde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdm5Pd0xlZ2UyZ3YyS2VtdDdQQlJxUk5vNFpENlpYeHdkTjdSZ2pGeThLMGp1SnFBajZzRkoyRXhmN3ZQeUwyVWcxU293N3NMajVQekk2eDFCcVFNOEIwZU9veHZPdjVuYlVVZ1dfV01zYURSbmVMUGdrVzEwUmNYR01hdWFJZjAwaEFlLWl4Q0RuaExadGdQVFFDMnVJUl9keTVsNVJpT3FQdVpkekVBYy1TOGlpMkY0RzBtbldSQkhpbElIRzBZb1ZNeU9neEtUN2x6cjd6SExRUkF0?oc=5",
+      "pub_date": 1798509224.0,
+      "article_url": "https://www.lemonde.fr/en/economy/article/2026/12/29/in-baden-wurttemberg-chinese-robots-challenge-german-mechanical-engineering_6815107_19.html",
+      "image": "https://img.lemde.fr/2026/12/25/0/0/4000/2666/1440/960/60/0/ae914c7_upload-1-sjmlah8r4ct4-abaca-944243-002.jpg",
+      "description": "Bosch's former premises in Schw\u00e4bisch Gm\u00fcnd are now home to Estun, a sign of a major shift. In 2026, for the first time, Germany is projected to import more industrial machinery from China than it exports."
+    },
+    {
+      "headline": "Agility Robotics (AGLT) Loses Big Ahead of 2027. Here\u2019s Why",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ0VNTU9mRnlvMHlSWnNHejZER0U5UndvaURvcGN0bEd5aTllWHFBUlBMVXJZSzZ2OGdoV2phdmZxdFVJUk42ZGxwdEM4cjB0SktVd2pFNllBNTBhSTZGN2Y3Z0VGRVNrelpSTUJfbHg2NUo0UldEMjRwTlE1UVJnekxQWXVCZTFQc3FzYWhPRVJFTFo2cHA3cGVaUnU?oc=5",
+      "pub_date": 1798597440.0,
+      "article_url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-loses-big-022436578.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/501b3daad979720042efc4073ecdfa88f9bb73c7e29a9afa823b43c2d2b888de/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F2a33a08bbcbb7905f52b9b61aa84e6a5.jpg",
+      "description": "Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Getting Dumped as 2026 Comes to a Close. Agility Robotics dropped its share price by 7.25 percent on Tuesday to close at $14.71 apiece, as investors continued to cash in on gains after its share price more than doubled this month alone. Since the start [\u2026]"
+    },
+    {
+      "headline": "Disney Leaned Hard Into AI and Robots in 2026. What Comes Next?",
+      "source": "CNET",
+      "source_url": "https://www.cnet.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbXQ1RUZsOTdqbEJlQnlZY0VMc2psZF9RUWZ4T2poX3lUdEV6T1hLX25TR0NZYl9kc2tvTVN0Y2hqMXpleEFFMWRwWUNLWTlVdjNodVEwVmRNWkp1RTdjRlNJd1B4VzhWQXc?oc=5",
+      "pub_date": 1798637408.0,
+      "article_url": "https://www.cnet.com/tech/disney-ai-robots-2026-what-next/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Vilo-Vele-Anzellan-seated-1.jpg",
+      "description": "Disney unveiled AI partnerships and projects all year long, from robots to animatronics to simulated app experiences. But what's coming next?"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-31T16:39:32.803060+00:00"
+  "fetched_at": "2026-12-31T22:29:33.435837+00:00"
 }
