@@ -3,24 +3,24 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2026-12-30T20:23:07.302904+00:00'
+updated: '2026-12-31T01:14:42.366865+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
-- social
 - news
-- cryptocurrency
 - videos
+- cryptocurrency
+- social
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Dec 30, 2026 20:23 UTC):** Ethereum price is $1,563.96. Price change: +1.7% (24h), +0.3% (7d), -5.8% (30d), -41.3% (90d), -47.3% (1y). Market cap is $191.39B (rank #2). All-time high is $4,946.05 (-68.4% from current price). Top headline: "Consensus Layer upgrade for January 7, 2027: temporarily pausing automatic attester slashings" (ethereum.org).
+**Summary (as of Dec 31, 2026 01:14 UTC):** Ethereum price is $1,653.29. Price change: +6.6% (24h), +3.7% (7d), +0.0% (30d), -38.7% (90d), -45.2% (1y). Market cap is $201.72B (rank #2). All-time high is $4,946.05 (-66.7% from current price). Top headline: "Consensus Layer upgrade for January 7, 2027: temporarily pausing automatic attester slashings" (ethereum.org).
 
-**Last Updated:** December 30, 2026 at 20:23 UTC  
+**Last Updated:** December 31, 2026 at 01:14 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -38,33 +38,33 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Price
 
-### $1,563.96
+### $1,653.29
 
 ---
 
 ## Ethereum Chart
 
-**24h:** +1.7%  
-**7d:** +0.3%  
-**30d:** -5.8%  
-**90d:** -41.3%  
-**1y:** -47.3%  
+**24h:** +6.6%  
+**7d:** +3.7%  
+**30d:** +0.0%  
+**90d:** -38.7%  
+**1y:** -45.2%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $191.39B
+**Market Cap:** $201.72B
 Rank #2
 
 **Circulating Supply:** 122,349,759 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--68.4%
+-66.7%
 
 **All-Time Low:** $0.43
-+361183.1%
++380687.5%
 
 ---
 
@@ -162,27 +162,27 @@ ethereum.org • 1d ago
 
 ---
 
-**[Ethereum rises 6 spots on the Roundtable 100](https://finance.yahoo.com/markets/crypto/articles/ethereum-rises-6-spots-roundtable-182307548.html)**
+**[Ethereum Researcher Flags AI Threat to Crypto Wallets](https://tech.yahoo.com/cybersecurity/articles/ethereum-researcher-flags-ai-threat-232700649.html)**
 
-Ethereum posts a low safety score as it pushes toward a post-quantum security.
+Ethereum Foundation researcher Antonio Sanso said on Wednesday that his team used artificial intelligence to develo...
 
-Yahoo Finance • 2h ago
-
----
-
-**[21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs](https://finance.yahoo.com/markets/crypto/articles/21shares-closing-dogecoin-ethereum-solana-170102792.html)**
-
-The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand.
-
-Yahoo Finance • 3h ago
+Yahoo Tech • 1h ago
 
 ---
 
-**[Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details](https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042)**
+**[21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs](https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs)**
 
-Researchers working under the name Project ManhattAIn have withheld details of the underlying algorithm over security concerns.
+21Shares is pulling the plug on three of its U.S. crypto exchange-traded funds, less than a year after launching them.
 
-The Block • 4h ago
+Decrypt • 8h ago
+
+---
+
+**[Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum](https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994)**
+
+Initia plans to migrate its token and return user assets on Ethereum, citing the rising cost of defending against attacks.
+
+The Block • 1d ago
 
 ---
 
@@ -190,21 +190,7 @@ The Block • 4h ago
 
 A doubled crypto market could lift Bitcoin near $110,000 or push XRP past $2, depending on dominance. Here's what each coin could be worth.
 
-24/7 Wall St. • 1d ago
-
----
-
-**[Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks](https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends)**
-
-For 76 weeks straight, Tom Lee's Bitmine bought Ethereum every single week. This week, it didn't—and that was the plan.
-
-Decrypt • 1d ago
-
----
-
-**[Most big cryptocurrencies rise as Ethereum climbs](https://www.marketwatch.com/data-news/most-big-cryptocurrencies-rise-as-ethereum-climbs-7f620491-fa970af27adb)**
-
-MarketWatch • 5h ago
+24/7 Wall St. • 2d ago
 
 ---
 
@@ -212,19 +198,33 @@ MarketWatch • 5h ago
 
 Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
 
-Fortune • 7h ago
+Fortune • 11h ago
+
+---
+
+**[Most big cryptocurrencies rise as Ethereum climbs](https://www.marketwatch.com/data-news/most-big-cryptocurrencies-rise-as-ethereum-climbs-7f620491-fa970af27adb)**
+
+MarketWatch • 10h ago
 
 ---
 
 **[Binance’s Stablecoin Outflow Streak Ends on Ethereum](https://thedefiant.io/news/cefi/binance-s-stablecoin-outflow-streak-ends-on-ethereum)**
 
-The Defiant • 7h ago
+The Defiant • 12h ago
 
 ---
 
-**[ETH news: Lido pulls $400 million in ether (ETH) from Launchnodes after security scare](https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns)**
+**[Cryptocurrencies Price Prediction: Ethereum, Bitcoin & Pi Network – Asian Wrap December 31](https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-pi-network-asian-wrap-december-31-202612310030)**
 
-CoinDesk • 2d ago
+FXStreet • 44m ago
+
+---
+
+**[Revised Ethereum EIP-8141 Plan Details Post-Quantum Accounts](https://coinmarketcap.com/academy/article/ethereum-eip-8141-frames-post-quantum-default-account)**
+
+Vitalik Buterin's revised Frames plan for ETH gives existing ECDSA wallets a leanSPHINCS default account, a two-key upgrade path, and cross-chain PQ addresses.
+
+CoinMarketCap • 3h ago
 
 ---
 
@@ -238,17 +238,7 @@ My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe 
 
 📺 Crypto Nutshell
 
-👁️ 2K • 👍 85 • 💬 7 • ⏱️ 24:52 • 4h ago
-
----
-
-**[Ethereum Founder Issues DIRE WARNING To Crypto!!](https://www.youtube.com/watch?v=owcBzHztth4)**
-
-Ethereum Founder Issues DIRE WARNING To 2027 Crypto Investors Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as ...
-
-📺 Altcoin Daily
-
-👁️ 75K • 👍 2K • 💬 163 • ⏱️ 11:23 • 1d ago
+👁️ 7K • 👍 141 • 💬 9 • ⏱️ 24:52 • 8h ago
 
 ---
 
@@ -258,7 +248,17 @@ BITCOIN UPDATE: EVERYONE IS WRONG ABOUT THIS MOVE!!! - Bitcoin News Today, Ether
 
 📺 Crypto World
 
-👁️ 639 • 👍 68 • 💬 22 • ⏱️ 19:46 • 1h ago
+👁️ 6K • 👍 170 • 💬 40 • ⏱️ 19:46 • 6h ago
+
+---
+
+**[Ethereum Founder Issues DIRE WARNING To Crypto!!](https://www.youtube.com/watch?v=owcBzHztth4)**
+
+Ethereum Founder Issues DIRE WARNING To 2027 Crypto Investors Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as ...
+
+📺 Altcoin Daily
+
+👁️ 77K • 👍 2K • 💬 163 • ⏱️ 11:23 • 1d ago
 
 ---
 
@@ -268,27 +268,7 @@ Ethereum has lost about two thirds from its all-time high, and some people now t
 
 📺 More Crypto Online
 
-👁️ 7K • 👍 197 • 💬 19 • ⏱️ 9:53 • 22h ago
-
----
-
-**[The Most Bullish Crypto Charts📈Is The Comeback Next?](https://www.youtube.com/watch?v=SKGKv-_zqOo)**
-
-After a horrible year for crypto, we're ending 2026 with bullish charts only. We look at Bitcoin ETF demand, retail coming back, ...
-
-📺 Paul Barron Network
-
-👁️ 59K • 👍 1K • 💬 80 • ⏱️ 17:55 • 23h ago
-
----
-
-**[The REAL PROBLEM with the BMNR &amp; ETH Thesis (AM I BUYING?)](https://www.youtube.com/watch?v=6TAa5XhVcxI)**
-
-How much of Tom Lee's $160 trillion opportunity actually needs to come onto Ethereum for Bitmine to be worth more than $50 a ...
-
-📺 Elijah Cheng
-
-👁️ 9K • 👍 122 • 💬 25 • ⏱️ 20:30 • 1d ago
+👁️ 8K • 👍 199 • 💬 19 • ⏱️ 9:53 • 1d ago
 
 ---
 
@@ -298,17 +278,27 @@ The code and every strategy I keep checking live are in my community: https://la
 
 📺 Algovibes
 
-👁️ 13K • 👍 435 • 💬 192 • ⏱️ 8:05 • 2d ago
+👁️ 14K • 👍 442 • 💬 199 • ⏱️ 8:05 • 2d ago
 
 ---
 
-**[Michael Saylor: &quot;A TSUNAMI Is Coming For Bitcoin &amp; Ethereum” 2027 Crypto Prediction](https://www.youtube.com/watch?v=Q3TxpcVGlyA)**
+**[The REAL PROBLEM with the BMNR &amp; ETH Thesis (AM I BUYING?)](https://www.youtube.com/watch?v=6TAa5XhVcxI)**
 
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
+How much of Tom Lee's $160 trillion opportunity actually needs to come onto Ethereum for Bitmine to be worth more than $50 a ...
 
-📺 Crypto Nutshell
+📺 Elijah Cheng
 
-👁️ 8K • 👍 87 • 💬 27 • ⏱️ 21:50 • 2d ago
+👁️ 10K • 👍 126 • 💬 25 • ⏱️ 20:30 • 1d ago
+
+---
+
+**[Early Retirement With Ripple XRP Ethereum And Bitcoin Whales Are Dominating The Crypto Market](https://www.youtube.com/watch?v=Kv5ck3HN7ZA)**
+
+Crypto... at least according to a number of analysts is more than likely going to have an extremely eventful 2027. It would appear ...
+
+📺 The Modern Investor
+
+👁️ 10K • 👍 652 • 💬 73 • ⏱️ 30:23 • 2d ago
 
 ---
 
@@ -322,13 +312,21 @@ I shorted Ethereum at about 1600 instead of Bitcoin. Bitcoin had hit 50K, the to
 
 ---
 
-**[Bitcoin &amp; Ethereum Price Analysis Today | Market Trend &amp; Next Move | BTC &amp; ETH Price Prediction 2026](https://www.youtube.com/watch?v=6QSNkAxCrqA)**
+**[What Tom Lee Does After Buying 5% of Ethereum](https://www.youtube.com/watch?v=lsnIZKqjA-w)**
 
-Bitcoin & Ethereum Price Analysis Today | Market Trend & Next Move | BTC & ETH Price Prediction 2026 Premium on Telegram ...
+📺 Brian Jung
 
-📺 Profit First
+👁️ 3K • 👍 89 • ⏱️ 1:04 • 1d ago
 
-👁️ 1K • 👍 78 • ⏱️ 6:22 • 17h ago
+---
+
+**[Michael Saylor: &quot;A TSUNAMI Is Coming For Bitcoin &amp; Ethereum” 2027 Crypto Prediction](https://www.youtube.com/watch?v=Q3TxpcVGlyA)**
+
+My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
+
+📺 Crypto Nutshell
+
+👁️ 8K • 👍 88 • 💬 27 • ⏱️ 21:50 • 2d ago
 
 ---
 

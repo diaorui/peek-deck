@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-30T20:23:07.305338+00:00'
+updated: '2026-12-31T01:14:42.368787+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- social
 - news
 - videos
+- social
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 30, 2026 20:22 UTC):** Top headline: "XPeng CEO says humanoid robots could become more profitable than its cars" (TechCrunch).
+**Summary (as of Dec 31, 2026 01:14 UTC):** Top headline: "XPeng CEO says humanoid robots could become more profitable than its cars" (TechCrunch).
 
-**Last Updated:** December 30, 2026 at 20:23 UTC  
+**Last Updated:** December 31, 2026 at 01:14 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -122,13 +122,7 @@ TechCrunch • 1d ago
 
 **[Israel Plans One Million Drones in Robotics Warfare Push](https://www.bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push)**
 
-Bloomberg.com • 1d ago
-
----
-
-**[IDF inaugurates its 4th branch, focused on robotics and AI, eyes autonomous combat units](https://www.timesofisrael.com/idf-inaugurates-its-4th-branch-focused-on-robotics-and-ai-eyes-autonomous-combat-units/)**
-
-The Times of Israel • 2d ago
+Bloomberg • 1d ago
 
 ---
 
@@ -140,9 +134,17 @@ CTech by Calcalist • 2d ago
 
 ---
 
+**[One million drones? The IDF may be thinking too small about robotic warfare - analysis](https://www.jpost.com/defense-and-tech/article-919697)**
+
+Israel’s ambitious new robotics plan is a significant step, but it may not go far enough. Just look at Ukraine
+
+The Jerusalem Post • 1d ago
+
+---
+
 **[1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline](https://www.forbes.com/sites/johnkoetsier/2026/12/29/1x-ships-first-neo-humanoid-robots-2-days-ahead-of-deadline/)**
 
-Forbes • 20h ago
+Forbes • 1d ago
 
 ---
 
@@ -150,7 +152,13 @@ Forbes • 20h ago
 
 Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Getting Dumped as 2026 Comes to a Close. Agility Robotics dropped its share price by 7.25 percent on Tuesday to close at $14.71 apiece, as investors continued to cash in on gains after its share price more than doubled this month alone. Since the start […]
 
-Yahoo Finance • 17h ago
+Yahoo Finance • 22h ago
+
+---
+
+**[China Has Edge Over U.S. as It Races to Bring Robots to Battlefield](https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb)**
+
+WSJ • 2d ago
 
 ---
 
@@ -158,7 +166,7 @@ Yahoo Finance • 17h ago
 
 The AI boom has completely changed life in San Francisco, especially for job seekers
 
-The Guardian • 7h ago
+The Guardian • 12h ago
 
 ---
 
@@ -170,17 +178,11 @@ Business Insider • 1d ago
 
 ---
 
-**[China Has Edge Over U.S. as It Races to Bring Robots to Battlefield](https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb)**
+**[Disney Leaned Hard Into AI and Robots in 2026. What Comes Next?](https://www.cnet.com/tech/disney-ai-robots-2026-what-next/)**
 
-WSJ • 2d ago
+Disney unveiled AI partnerships and projects all year long, from robots to animatronics to simulated app experiences. But what's coming next?
 
----
-
-**[Legged humanoid robots must sit or lie down when stopped, new safety guide says](https://www.koreatimes.co.kr/southkorea/society/20261229/legged-humanoid-robots-must-sit-or-lie-down-when-stopped-new-safety-guide-says)**
-
-Korea issued a workplace safety guide for humanoid robots Tuesday, telling manufacturers to build machines that can avoid colliding with people and...
-
-The Korea Times • 1d ago
+CNET • 11h ago
 
 ---
 
@@ -188,71 +190,23 @@ The Korea Times • 1d ago
 
 ## YouTube Videos: "robotics"
 
-**[My robot doesn&#39;t know his own name #esp32 #robotics](https://www.youtube.com/watch?v=rr31JAfh2Gw)**
+**[How to Build a Robot That Hates Light (Simplified) #shorts](https://www.youtube.com/watch?v=NvZLPSdj85k)**
 
-Pebble's laptop does his listening, and it doesn't always hear "Pebble". So his code has a list of wrong names he still answers to: ...
-
-📺 Hollowbit labs
-
-👁️ 56K • 👍 892 • 💬 133 • ⏱️ 0:19 • 1d ago
-
----
-
-**[How to Build a Self-Balancing Robot (Simplified) #shorts](https://www.youtube.com/watch?v=fqqhlDVheGo)**
-
-Take two wheels, add some motors and a battery, and congratulations… you've built a very expensive domino. But what if we ...
+What happens when you build a robot that absolutely hates light? Using an Arduino Nano, two light-dependent resistors and ...
 
 📺 Interesting Science(IS)
 
-👁️ 25K • 👍 321 • 💬 6 • ⏱️ 0:57 • 6d ago
+👁️ 22K • 👍 508 • 💬 7 • ⏱️ 0:50 • 1d ago
 
 ---
 
-**[🎄Talking War Robots — Plans &amp; Ideas for 2027](https://www.youtube.com/watch?v=Yijw6R02in8)**
+**[Why we can&#39;t accept this $6,999 robot](https://www.youtube.com/watch?v=Tlnz6DubN-c)**
 
-Happy holidays, Commanders! In our final episode of the year, we are sharing an early sneak peek at what is in the works for ...
+We get an email from a company wanting to sell us a robot but something weird is going on…Merch at ...
 
-📺 War Robots [WR]
+📺 Evan and Katelyn Extras
 
-👁️ 19K • 👍 1K • 💬 390 • ⏱️ 8:50 • 6h ago
-
----
-
-**[This $37K Robot is Built to Remember You &amp; Never Argue? 😳 #LiaodeE1](https://www.youtube.com/watch?v=gSNAnP9vCQI)**
-
-Most people think companion robots forget you the moment you stop talking—but Yiyi (Liaode E1) works differently. Built by ...
-
-📺 Nexus Dynamics
-
-👁️ 28K • 👍 390 • 💬 34 • ⏱️ 0:58 • 2d ago
-
----
-
-**[A Robot Caught My Eye After the Toy Chase! #robot #robotics #smartrobot #ruko #shorts](https://www.youtube.com/watch?v=Xu9fxNsIOS8)**
-
-📺 Smarttoy Ruko
-
-👁️ 9K • 👍 92 • 💬 1 • ⏱️ 0:21 • 4h ago
-
----
-
-**[&#39;Even Robots Have Limits&#39; Snow Clearing Robot Flees Job In Russia](https://www.youtube.com/watch?v=wmFTSdHOyjw)**
-
-Even robots seem to have their limits when it comes to the Russian winter, as a humanoid named Syoma appeared to abandon ...
-
-📺 Firstpost
-
-👁️ 386K • 👍 4K • 💬 162 • ⏱️ 0:39 • 6d ago
-
----
-
-**[China’s Robot Fighting Championship 🤖🥊 #businessideas](https://www.youtube.com/watch?v=iIXona3tnQs)**
-
-China held the Ultimate Robot Knockout Legend, where humanoid robots stepped into the ring and fought in front of a packed ...
-
-📺 Rihards Urbens | Grab That Idea
-
-👁️ 1K • 👍 16 • ⏱️ 0:36 • 5h ago
+👁️ 223K • 👍 7K • 💬 708 • ⏱️ 6:38 • 1d ago
 
 ---
 
@@ -262,25 +216,75 @@ Humanoid robots are improving fast, but machines that can rival humans in the re
 
 📺 Sky News
 
-👁️ 90K • 👍 372 • 💬 105 • ⏱️ 5:11 • 3d ago
+👁️ 91K • 👍 375 • 💬 105 • ⏱️ 5:11 • 3d ago
 
 ---
 
-**[When Robot Avoids Hard Work!…#shorts](https://www.youtube.com/watch?v=CgpHy-44FZE)**
+**[How to Build a Humanoid Robot (Simplified) #shorts](https://www.youtube.com/watch?v=h6eikKwdCRI)**
 
-When Robot Avoids Hard Work! ❄️ | Russia's Humanoid Robot Goes Viral A surprising and amusing moment from Russia has ...
+Put two robot arms on a body, and you got a humanoid robot. Well, almost. Here are the main parts of a humanoid robot in about a ...
 
-📺 Arvind Kp09
+📺 Quack Mechanics
 
-👁️ 191K • 👍 2K • 💬 42 • ⏱️ 0:44 • 2d ago
+👁️ 19K • 👍 742 • 💬 17 • ⏱️ 1:08 • 3d ago
 
 ---
 
-**[Día 600 construyendo mi robot 🚨💀](https://www.youtube.com/watch?v=PH3fS9tv80E)**
+**[How to Build a Self-Balancing Robot (Simplified) #shorts](https://www.youtube.com/watch?v=fqqhlDVheGo)**
 
-📺 BuX VLOGS
+Take two wheels, add some motors and a battery, and congratulations… you've built a very expensive domino. But what if we ...
 
-👁️ 591K • 👍 23K • 💬 546 • ⏱️ 1:06 • 19h ago
+📺 Interesting Science(IS)
+
+👁️ 25K • 👍 324 • 💬 6 • ⏱️ 0:57 • 6d ago
+
+---
+
+**[Remember These CES Robots? Here&#39;s What They Can Do Now](https://www.youtube.com/watch?v=GFcMqjlrjMA)**
+
+With CES approaching, get caught up on everything the robots we saw last year have been up to since. You can find the products ...
+
+📺 CNET
+
+👁️ 47K • 👍 580 • 💬 49 • ⏱️ 2:31 • 3d ago
+
+---
+
+**[XPENG IRON: The Humanoid Robot Everyone Thought Was Fake #shorts #IRONRobot](https://www.youtube.com/watch?v=WJQAY94fZ4o)**
+
+XPENG's IRON humanoid robot looked so human that people suspected someone was inside the suit. To prove them wrong, the ...
+
+📺 Sachin Bhardwaj
+
+👁️ 58K • 👍 521 • 💬 85 • ⏱️ 1:09 • 2d ago
+
+---
+
+**[These robots are too good now 😳 #ishowspeed](https://www.youtube.com/watch?v=AswPvFLU4mU)**
+
+iShowSpeed was streaming when he met a robot that can actually does better high jump an dlong jump than him and this leaves ...
+
+📺 Nexxo Recaps
+
+👁️ 187K • 👍 2K • 💬 16 • ⏱️ 0:58 • 1d ago
+
+---
+
+**[How robots evolved in 2026: From helping with household chores to their own Olympics](https://www.youtube.com/watch?v=pHTfpGNdTQ0)**
+
+Humanoid robots have made significant strides in 2026. From helping with household chores to sprinting 100 meters at their own ...
+
+📺 Associated Press
+
+👁️ 17K • 👍 66 • 💬 14 • ⏱️ 1:34 • 5d ago
+
+---
+
+**[Figure AI brings 400 humanoid robots together to learn real-world household tasks](https://www.youtube.com/watch?v=4hsYY28MOo8)**
+
+📺 ExtraOrdinary
+
+👁️ 48K • 👍 2K • 💬 89 • ⏱️ 0:43 • 1d ago
 
 ---
 

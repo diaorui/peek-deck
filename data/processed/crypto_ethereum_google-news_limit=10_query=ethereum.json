@@ -15,34 +15,34 @@
       "description": "If you run an Ethereum node or validator, update your consensus client before January 7, 2027 at 06:27:35 UTC. If you run validators, update both your beacon..."
     },
     {
-      "headline": "Ethereum rises 6 spots on the Roundtable 100",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUVFYcHk4MV9xMFhpakJmQlFkS29CY016eHVVcFRtcGtsWnVPVnVpOE5OS04xSEtKeFJhb2VtWDlVNDFwUEpJU2M1bUp1TnZ2UFNERXRPUW5ISXpEY21OdVg3eEU2aDBBWXp0dXNTRzlnR1lnb2JueHdyQTZkQk9VNG53bG5oNExBdHdsT0otck5iM3BDQ0F2eWRjb1RteDg?oc=5",
-      "pub_date": 1798654987.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/ethereum-rises-6-spots-roundtable-182307548.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/3e4fb2a7604f9f765c1174f768219c03e90b699bf312c47dbe8c78977bc4d94b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2Fde7e258e62a6c29a331f0246c243e0d8.jpg",
-      "description": "Ethereum posts a low safety score as it pushes toward a post-quantum security."
+      "headline": "Ethereum Researcher Flags AI Threat to Crypto Wallets",
+      "source": "Yahoo Tech",
+      "source_url": "https://tech.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORG5kYjRoRDJIUllKckJIbkhsekVUSVZjdHJZQVFmUHJXOWJXM1RYUWRUYTR2THl3emNNdHNjaGFFNjRnanNVQ3k3X0VnNEZ4dXRBSGlPdTVCcUFnVjVaSHYzMFZqQTEtcXBWbWpxT1NrcWFwelVNcHNqRF81d055UTdmSXp0ZldWSE92LURYUmFrdHdlT1kwWDBkZnc?oc=5",
+      "pub_date": 1798673220.0,
+      "article_url": "https://tech.yahoo.com/cybersecurity/articles/ethereum-researcher-flags-ai-threat-232700649.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/e00feebfa20730cf32cb236e401a205bfadc9cdbfac2f550850597572f34e149/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcryptoprowl_304%2Fb72c77643a07044f08d8a5935854fb25.jpg_up.jpg",
+      "description": "Ethereum Foundation researcher Antonio Sanso said on Wednesday that his team used artificial intelligence to develo..."
     },
     {
       "headline": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUmxJekpLZWN5M0xmTzFQS0haSE1rdERCTXhtN1dHa1R6cDJ5Tm5BTVp4SHd0a1MxaS1BMHByRXpIZDRNdUVERW5DV1AwRlhTYXVYV1JjZzJ3czRPM1pLYnZxRUlhQk9xUDhnS0M3Z0g1Vi11cVkwbjlmaUwzYlpzLUMwOUdOMGU3N0hudUkwX21Ybnc3cTYxVWVYczQ3dnpyX1M3enVqLVQtZw?oc=5",
+      "source": "Decrypt",
+      "source_url": "https://decrypt.co",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wRW9iX3RnLXJjNjBSU0U1M2p2eVhtX0tTMHBGSEVabVY1ZG4zS25uVUV3d3duYzZlemNBY2pIU2YwU252c0E4M29jNjc4b1pBbUVRSmZ6c0l1U05HTl9XZkwwQkRxU3o5X3VkRVp6OUZfem5wLTIwbGJ5VEo?oc=5",
       "pub_date": 1798650062.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/21shares-closing-dogecoin-ethereum-solana-170102792.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/c16f49ad54c86f08d85a51731c46016566bb4f2b49e3debd512fd42a3e7226e9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdecrypt_157%2Fe2a739b83377f36c38b7286d496b6e68.png",
-      "description": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand."
+      "article_url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/dogecoin-decrypt-style-02-gID_7.png",
+      "description": "21Shares is pulling the plug on three of its U.S. crypto exchange-traded funds, less than a year after launching them."
     },
     {
-      "headline": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
+      "headline": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "source": "The Block",
       "source_url": "https://www.theblock.co",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRzBkZWVvWElkalU3M3Mwc1F5YkVIQTl6MUt3Y1hlT3V0Vk80TkFzcFFmbWFSQTdiSjZBVEhLU2hLd29fRGtjUFI5SVlHVnl0VEFyandER1ppTnNXSXdnSVJtUlpNN1pldjFfYTJEVENzNTc0ZE5rM1JHVnhlcjBpTXR6a19uSVpNbVE4Rk5BZFE4TFFhdWJ6ZGtId19DUzBURVNCUHdfUWt3S2dqd01feXpybm53WlkwbVl3WFk5aVRPck1aRG1aZ0RvTklqdkxBdDFObG0waGhuWHQwMHFNaVBBMG1NWkplOXFwUmYxVmRYZkxDU2JR?oc=5",
-      "pub_date": 1798645248.0,
-      "article_url": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-951165786-scaled.jpg",
-      "description": "Researchers working under the name Project ManhattAIn have withheld details of the underlying algorithm over security concerns."
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOVl2RnNSMXptV2RTakRIRjV1dlFLajhRaFNVdXV3X3dQQldoMGVBa3dRTHktRlhsbV9mT0t4MWpzbVhJME52VWpTa21JSU4xdVNMU0x2Q3c1UG1hQnVlN003dllybkZpWFdwcEdoWnpJMEpjMVVlNmlLdnQzb21jM2RJdTlDVjEwZENwYWY1b3dPejJUbVpsUHFZdkVYVmtHTUpZRE02and1WmdGZjdrOGVXZ1J5WG5vWTk1Uk1PX1U0QlNZT0pDQi1mQWdYV1JzeUFlZ0Z3NDZ3Zw?oc=5",
+      "pub_date": 1798561078.0,
+      "article_url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2301078477-scaled.jpg",
+      "description": "Initia plans to migrate its token and return user assets on Ethereum, citing the rising cost of defending against attacks."
     },
     {
       "headline": "If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth?",
@@ -55,14 +55,14 @@
       "description": "A doubled crypto market could lift Bitcoin near $110,000 or push XRP past $2, depending on dominance. Here's what each coin could be worth."
     },
     {
-      "headline": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
-      "source": "Decrypt",
-      "source_url": "https://decrypt.co",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVDdNTVh1NExCZS1NdHl6MVVYQWhrU1piRTVYQWxmT3ZFdS0xa0hOSzhTT2tDeEJBWk83TUg2WFpyYnRzVldoMW1sYXpxaUxJQWdCb20wYm56cFQyTnJOTmVzQWpYMDNZRDlURURiZW9ITVBydHhiSWRSdGtESTlRZDFn?oc=5",
-      "pub_date": 1798562077.0,
-      "article_url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
-      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/08/tom-lee-decrypt-style-gID_7.jpg",
-      "description": "For 76 weeks straight, Tom Lee's Bitmine bought Ethereum every single week. This week, it didn't\u2014and that was the plan."
+      "headline": "Current price of Ethereum for December 30, 2026",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LcDZma3I3MVlRLTFMVFZLeFpQSEh2cEdGckdXSzAwWEwzcmNOd1p2eE1fRVRNY3ktSHprdjJvZ0h2bXVseW9PaF9BNnViU0ZCZ0JRVnVpU1AxS2VGZTBuNWppZTE0anhC?oc=5",
+      "pub_date": 1798636500.0,
+      "article_url": "https://fortune.com/article/price-of-ethereum-12-30-2026/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-30.jpg?resize=1200,600",
+      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
     },
     {
       "headline": "Most big cryptocurrencies rise as Ethereum climbs",
@@ -75,16 +75,6 @@
       "description": null
     },
     {
-      "headline": "Current price of Ethereum for December 30, 2026",
-      "source": "Fortune",
-      "source_url": "https://fortune.com",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LcDZma3I3MVlRLTFMVFZLeFpQSEh2cEdGckdXSzAwWEwzcmNOd1p2eE1fRVRNY3ktSHprdjJvZ0h2bXVseW9PaF9BNnViU0ZCZ0JRVnVpU1AxS2VGZTBuNWppZTE0anhC?oc=5",
-      "pub_date": 1798636500.0,
-      "article_url": "https://fortune.com/article/price-of-ethereum-12-30-2026/",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-30.jpg?resize=1200,600",
-      "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
-    },
-    {
       "headline": "Binance\u2019s Stablecoin Outflow Streak Ends on Ethereum",
       "source": "The Defiant",
       "source_url": "https://thedefiant.io",
@@ -95,16 +85,26 @@
       "description": null
     },
     {
-      "headline": "ETH news: Lido pulls $400 million in ether (ETH) from Launchnodes after security scare",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdmRURkxib1JuaUNxRUZxMzQydFladFVoVjJoUEZ4b1QzT0FXdndWcGZVU1JJRW04bzViYl9OT2lXMFhOUW1vQTAzTnVWMTRGVTFaQ3Ztc2o1bHhoa251aUc3RVZkOTlhd0NqYWd4SEhlVW1URWVTbG45UkRDOFg2SDhwZmVhU3hDcDZfcnVsVlA2ckxXdGNHQWpqT1VsSHFsWHRob2pRR0JwV29XUjB4cjRTMG5CTzVfWlZiUDdHS0w?oc=5",
-      "pub_date": 1798453249.0,
-      "article_url": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
+      "headline": "Cryptocurrencies Price Prediction: Ethereum, Bitcoin & Pi Network \u2013 Asian Wrap December 31",
+      "source": "FXStreet",
+      "source_url": "https://www.fxstreet.com",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaWkzRVROOEpLLV9wYV9saWhROTVMQWJ6OXlUWjZqVjVQSzlWbDFZTWtiaE5mM2JOX0JFVkxscjdKdWFDRnJfcENpZHRNSUNWSjhPSWczSGtuODNxSWRQRWpOa0xFdnd1SzVpNkhvY0E5dnRQTjZtWmo3bVBBSXJnaGtsOG5COGRGOG16X1RIQWxOM1hJdkhrdVdVLWxBWVVzdXJNNTFYTW9wUjFLRm5lU3lzVVNSNGNjQWMxQVVnVlhsSG85X21hQ01WUUo4UW1XUGdqdGFEbm5YbldB?oc=5",
+      "pub_date": 1798677000.0,
+      "article_url": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-pi-network-asian-wrap-december-31-202612310030",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Revised Ethereum EIP-8141 Plan Details Post-Quantum Accounts",
+      "source": "CoinMarketCap",
+      "source_url": "https://coinmarketcap.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc180cTA3V3VRcGl4YUJHVGE3ZU5vbHVaYU85c3g2SFpZZlBMVDd1NzFzVENFSklrM0szSzdaQ2dzUzRwY05BeDRqTXVuaFhzVVdRWGlBakMzVlB5ajRicHBRb2FCVEcyT1hTX014SUlFTlF5cDZvYm43azY1VFNuY2tkMkRMb3BSenJVemtNNHZkc0FzQThwYjVPUQ?oc=5",
+      "pub_date": 1798667100.0,
+      "article_url": "https://coinmarketcap.com/academy/article/ethereum-eip-8141-frames-post-quantum-default-account",
+      "image": "https://academy-public.coinmarketcap.com/optimized-uploads/5944089198cd44e590afc0306c7e775f.jpg",
+      "description": "Vitalik Buterin's revised Frames plan for ETH gives existing ECDSA wallets a leanSPHINCS default account, a two-key upgrade path, and cross-chain PQ addresses."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-30T20:23:05.172646+00:00"
+  "fetched_at": "2026-12-31T01:14:31.797834+00:00"
 }

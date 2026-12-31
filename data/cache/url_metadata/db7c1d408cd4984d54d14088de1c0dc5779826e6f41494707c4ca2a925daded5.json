@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-31T01:14:31.797608+00:00",
+  "data": {
+    "url": "https://coinmarketcap.com/academy/article/ethereum-eip-8141-frames-post-quantum-default-account",
+    "title": "Revised Ethereum EIP-8141 Plan Details Post-Quantum Accounts | CoinMarketCap",
+    "description": "Vitalik Buterin's revised Frames plan for ETH gives existing ECDSA wallets a leanSPHINCS default account, a two-key upgrade path, and cross-chain PQ addresses.",
+    "image": "https://academy-public.coinmarketcap.com/optimized-uploads/5944089198cd44e590afc0306c7e775f.jpg",
+    "favicon": "https://coinmarketcap.com/academy/images/ico/favicon.ico",
+    "site_name": "CoinMarketCap Academy",
+    "author": null,
+    "keywords": null
+  }
+}
