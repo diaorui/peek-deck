@@ -3,24 +3,24 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-30T20:23:07.298619+00:00'
+updated: '2026-12-31T01:14:42.363483+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- social
 - news
-- cryptocurrency
 - videos
+- cryptocurrency
+- social
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 30, 2026 20:23 UTC):** Bitcoin price is $48,675.00. Price change: +0.6% (24h), -1.6% (7d), -18.9% (30d), -42.7% (90d), -44.8% (1y). Market cap is $973.87B (rank #1). All-time high is $126,080.00 (-61.6% from current price). Crypto Fear & Greed Index is 10 (Extreme Fear). Top headline: "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000" (CNBC).
+**Summary (as of Dec 31, 2026 01:14 UTC):** Bitcoin price is $51,462.30. Price change: +6.6% (24h), +3.1% (7d), -12.7% (30d), -39.3% (90d), -42.1% (1y). Market cap is $1035.94B (rank #1). All-time high is $126,080.00 (-59.2% from current price). Crypto Fear & Greed Index is 10 (Extreme Fear). Top headline: "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000" (CNBC).
 
-**Last Updated:** December 30, 2026 at 20:23 UTC  
+**Last Updated:** December 31, 2026 at 01:14 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,33 +40,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $48,675.00
+### $51,462.30
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** +0.6%  
-**7d:** -1.6%  
-**30d:** -18.9%  
-**90d:** -42.7%  
-**1y:** -44.8%  
+**24h:** +6.6%  
+**7d:** +3.1%  
+**30d:** -12.7%  
+**90d:** -39.3%  
+**1y:** -42.1%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $973.87B
+**Market Cap:** $1035.94B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--61.6%
+-59.2%
 
 **All-Time Low:** $67.81
-+71265.6%
++75813.6%
 
 ---
 
@@ -161,13 +161,13 @@ What is going on with Bitcoin today?
 
 Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.
 
-CNBC • 14h ago
+CNBC • 19h ago
 
 ---
 
 **[It’s ‘Over’—Coinbase CEO Suddenly Flips, Issues Serious Crypto Warning As Bitcoin Braces For 2027 Price Shock](https://www.forbes.com/sites/digital-assets/2026/12/30/its-over-coinbase-ceo-suddenly-flips-issues-serious-crypto-warning-as-bitcoin-braces-for-2027-price-shock/)**
 
-Forbes • 7h ago
+Forbes • 11h ago
 
 ---
 
@@ -175,27 +175,37 @@ Forbes • 7h ago
 
 Bitcoin is about to post back-to-back losing years for the first time.
 
-Yahoo Finance • 1h ago
+Yahoo Finance • 6h ago
 
 ---
 
-**[Bitcoin heads for worst year since FTX collapse over encryption fears](https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7?syn-25a6b1a6=1)**
+**[Bitcoin Is Almost 18. It’s Having a Midlife Crisis.](https://www.wsj.com/tech/bitcoin-is-almost-18-its-having-a-midlife-crisis-669f2558)**
 
-Financial Times • 15h ago
-
----
-
-**[One Great Chart: Bitcoin’s Annus Horribilis](https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026/card/one-great-chart-bitcoin-s-annus-horribilis-CKxCilSWLgRWe6iY0kcD)**
-
-WSJ • 9h ago
+WSJ • 2h ago
 
 ---
 
-**[New NC laws include Bitcoin ATM protections, Medicaid work requirements, restrictions on absentee ballot drop-offs, and a voter-approved income tax rate cap](https://abc11.com/story/new-laws-take-effect-january-2027-north-carolina-target-medicaid-work-requirements-bitcoin-atm-scams-absentee-ballot-drop-offs-lower-income-tax-withholdings-sports-betting-wins-ferry-tolls/20200929/)**
+**[Why Bitcoin's First Back-to-Back Annual Losses Could Be a Buying Opportunity](https://www.fool.com/investing/2026/12/30/why-bitcoin-s-first-back-to-back-annual-losses-could-be-a-buying-opportunity/)**
 
-What to know about new North Carolina laws going into effect on Jan. 1, 2027.
+Bitcoin is about to break a pattern that has held for nearly two decades. History suggests that's less scary than it sounds.
 
-ABC11 News • 22h ago
+The Motley Fool • 11h ago
+
+---
+
+**[Current price of Bitcoin for December 30, 2026](https://fortune.com/article/price-of-bitcoin-12-30-2026/)**
+
+Bitcoin runs on a P2P network instead of being controlled by the government, a bank, etc. It lets you send value directly to someone else without a middleman.
+
+Fortune • 11h ago
+
+---
+
+**[NSA Urges Faster Post-Quantum Migration Over AI Risks](https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration)**
+
+The NSA and four other U.S. government offices named the cryptography to replace with post-quantum standards first, including elliptic curves like bitcoin's.
+
+Bitcoin Magazine • 2h ago
 
 ---
 
@@ -203,21 +213,13 @@ ABC11 News • 22h ago
 
 The past five years say more about portfolio roles than about which asset is better.
 
-The Motley Fool • 6h ago
+The Motley Fool • 11h ago
 
 ---
 
-**[Here's how bitcoin and XRP bear markets keep getting deeper](https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse)**
+**[What next as bitcoin and XRP bear markets keep getting deeper?](https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse)**
 
-CoinDesk • 14h ago
-
----
-
-**[Was 2026 the year that bitcoin ran out of hype? | Nils Pratley](https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype)**
-
-Conditions were ostensibly great for the cryptocurrency, and yet it lost almost half of its value in dollar terms
-
-The Guardian • 2d ago
+CoinDesk • 19h ago
 
 ---
 
@@ -225,7 +227,7 @@ The Guardian • 2d ago
 
 Grogan's research extends beyond the blocks covered by widely used public trackers, identifying hundreds of additional mining rewards attributed to Bitcoin's creator.
 
-The Block • 5h ago
+The Block • 10h ago
 
 ---
 
@@ -243,7 +245,7 @@ Artificial intelligence is revealing the digital currency’s greatest strength 
 
 **[Is this the best time to buy Bitcoin?](https://news.ycombinator.com/item?id=51114806)**
 
-⬆️ 6 • 💬 5 • 14h ago
+⬆️ 7 • 💬 5 • 19h ago
 
 ---
 
@@ -251,7 +253,7 @@ Artificial intelligence is revealing the digital currency’s greatest strength 
 
 Proposed restrictions in China could force world's largest suppliers to move manufacturing of Bitcoin miners overseas.
 
-⬆️ 6 • 💬 0 • 8h ago • [Tom's Hardware](https://www.tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas)
+⬆️ 6 • 💬 0 • 13h ago • [Tom's Hardware](https://www.tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas)
 
 ---
 
@@ -268,6 +270,12 @@ Contribute to anthropics/crypto-notes development by creating an account on GitH
 A folder of static files as a bootable x86-64 HTTPS server of a few KB. Serves https://15kb.org/ - FileSherlock/k15
 
 ⬆️ 3 • 💬 2 • 4d ago • [GitHub](https://github.com/FileSherlock/k15/tree/bounty)
+
+---
+
+**[Satoshi Nakamoto May Have Mined Early Bitcoin with a PS3](https://news.ycombinator.com/item?id=51126886)**
+
+⬆️ 3 • 💬 1 • 32m ago • [gizmodo.com](https://gizmodo.com/satoshi-nakamoto-may-have-mined-early-bitcoin-with-a-ps3-2000859093)
 
 ---
 
@@ -289,7 +297,7 @@ Contribute to anthropics/crypto-notes development by creating an account on GitH
 
 **[Nobody Knows Anything: Forecasted 2026 Bitcoin Prices](https://news.ycombinator.com/item?id=51109582)**
 
-⬆️ 2 • 💬 2 • 23h ago • [ritholtz.com](https://ritholtz.com/2026/12/bitcoin-forecasts/)
+⬆️ 2 • 💬 2 • 1d ago • [ritholtz.com](https://ritholtz.com/2026/12/bitcoin-forecasts/)
 
 ---
 
@@ -301,25 +309,9 @@ Contribute to Croasdell/btc-php-quantum-proof development by creating an account
 
 ---
 
-**[Google says it's adding guardrails to prevent Gemini from weakening cryptography](https://news.ycombinator.com/item?id=51083576)**
-
-⬆️ 3 • 💬 0 • 2d ago
-
----
-
 ---
 
 ## YouTube Videos: "bitcoin"
-
-**[If You Watch One Bitcoin Video Before 2027, Just Watch This](https://www.youtube.com/watch?v=715xhUPDil0)**
-
-Bitcoin is facing a brutal bear market, and the Bitcoin Boomers discuss what this downturn means for the mining industry and the ...
-
-📺 Simply Bitcoin
-
-👁️ 29K • 👍 828 • 💬 69 • ⏱️ 12:18 • 23h ago
-
----
 
 **[Legendary Trader Predict Crypto Will Explode in 2027.. Here&#39;s How](https://www.youtube.com/watch?v=g40BE6OlPH0)**
 
@@ -327,7 +319,27 @@ Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as a new user on BTCC: ...
 
 📺 Altcoin Daily
 
-👁️ 58K • 👍 2K • 💬 109 • ⏱️ 10:12 • 19h ago
+👁️ 67K • 👍 2K • 💬 127 • ⏱️ 10:12 • 1d ago
+
+---
+
+**[Wall Street Changed Its Mind on Bitcoin Over Christmas](https://www.youtube.com/watch?v=znQ3YXHwuTs)**
+
+Join Learning Crypto: ...
+
+📺 Crypto Tips
+
+👁️ 31K • 👍 960 • 💬 81 • ⏱️ 10:57 • 7h ago
+
+---
+
+**[If You Watch One Bitcoin Video Before 2027, Just Watch This](https://www.youtube.com/watch?v=715xhUPDil0)**
+
+Bitcoin is facing a brutal bear market, and the Bitcoin Boomers discuss what this downturn means for the mining industry and the ...
+
+📺 Simply Bitcoin
+
+👁️ 32K • 👍 881 • 💬 60 • ⏱️ 12:18 • 1d ago
 
 ---
 
@@ -337,37 +349,57 @@ AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/
 
 📺 CryptosRUs
 
-👁️ 12K • 👍 485 • 💬 27 • ⏱️ 42:07 • 5h ago
+👁️ 15K • 👍 563 • 💬 34 • ⏱️ 42:07 • 9h ago
 
 ---
 
-**[BITCOIN UPDATE: EVERYONE IS WRONG ABOUT THIS MOVE!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=-SYULFjTJFc)**
+**[Michael Howell Called Bitcoin’s 2026 Crash - Here’s What He Expects in 2027](https://www.youtube.com/watch?v=Q3YpVD4zcZ0)**
 
-BITCOIN UPDATE: EVERYONE IS WRONG ABOUT THIS MOVE!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+Our newest crypto analyst just started building his portfolio. With the market down, which tokens is he buying first? You can see his ...
 
-📺 Crypto World
+📺 Milk Road
 
-👁️ 639 • 👍 68 • 💬 22 • ⏱️ 19:46 • 1h ago
+👁️ 9K • 👍 222 • 💬 62 • ⏱️ 44:48 • 5h ago
 
 ---
 
-**[Is The Bitcoin Bottom In? Live Bitcoin Trading](https://www.youtube.com/watch?v=3-BzUwCsVHA)**
+**[2027: The Year Bitcoin Recovers.](https://www.youtube.com/watch?v=MBtL-s8uHuI)**
 
-Is the worst over? Sign up for Market Cipher & Level Up Your Trading!: https://marketciphertrading.com?ref=63041 Sign up for ...
+2027 Is likely the year that Bitcoin recovers off bear market lows, and begins the work of constructing a new bull market.
 
 📺 Crypto Jebb
 
-👁️ 2K • 👍 94 • 💬 24 • ⏱️ 57:41 • 2h ago
+👁️ 5K • 👍 139 • 💬 13 • ⏱️ 26:59 • 1d ago
 
 ---
 
-**[Bitcoin Social Interest Hits Historic Lows](https://www.youtube.com/watch?v=xf7Fei3Tql8)**
+**[bitcoin... [buckle in]](https://www.youtube.com/watch?v=eoHxFpGUwUk)**
 
-Into The Cryptoverse Premium HOLIDAY SALE (Use Code HOLIDAY at checkout)—https://intothecryptoverse.com/ Research, ...
+Trade on Phemex Phemex Exchange ✔️ https://phemex.com/a/k/TylerS Trade on Bitunix ...
+
+📺 Tyler S
+
+👁️ 16K • 👍 507 • 💬 85 • ⏱️ 13:04 • 2d ago
+
+---
+
+**[Bitcoin: Dubious Speculation](https://www.youtube.com/watch?v=z_O4cqnNHv0)**
+
+Into The Cryptoverse Premium SALE (Use code HOLIDAY at checkout) — Quantitative market analysis, proprietary risk metrics, ...
 
 📺 Benjamin Cowen
 
-👁️ 138K • 👍 4K • 💬 234 • ⏱️ 17:44 • 1d ago
+👁️ 209K • 👍 7K • 💬 197 • ⏱️ 23:54 • 2d ago
+
+---
+
+**[Bitcoin Holders MUST WATCH (#1 Secret Chart Signal)](https://www.youtube.com/watch?v=f7NJqEGileM)**
+
+Is a stablecoin chart hinting at a turning point for Bitcoin? Nick Valdez, Chief Crypto Strategist for Verified Investing, compares ...
+
+📺 Verified Investing
+
+👁️ 11K • 👍 440 • 💬 9 • ⏱️ 21:14 • 6h ago
 
 ---
 
@@ -377,37 +409,7 @@ KALSHI: Claim Your Exclusive $50 BONUS Today! https://kalshi.com/p/bitcoinnewsal
 
 📺 Bitcoin News Alerts
 
-👁️ 7K • 👍 204 • 💬 51 • ⏱️ 11:29 • 22h ago
-
----
-
-**[Bitcoin Has Never Done This In History.. What Comes Next?](https://www.youtube.com/watch?v=ObD94aybfRM)**
-
-Unlock $14550 as a new user on Bitbase (sign-up & trading bonuses): ...
-
-📺 Altcoin Daily
-
-👁️ 76K • 👍 2K • 💬 74 • ⏱️ 10:33 • 2d ago
-
----
-
-**[Bitcoin ETFs Pull $449M in Three Days](https://www.youtube.com/watch?v=7RUFIhJeMBo)**
-
-AskClash - *AI Tools, Charts, and Intel for Crypto* ▻ https://www.askclash.ai/ Clashpad.Fun - *Launch a Token. Reward the ...
-
-📺 CryptosRUs
-
-👁️ 20K • 👍 613 • 💬 37 • ⏱️ 31:35 • 1d ago
-
----
-
-**[When Should You Sell Bitcoin? My Profit Taking Model for 2027](https://www.youtube.com/watch?v=m4D3ix9ch4I)**
-
-MAIN YOUTUBE CHANNEL: https://www.youtube.com/investanswers JOIN THE FAMILY: ...
-
-📺 InvestAnswers Clips
-
-👁️ 4K • 👍 141 • 💬 13 • ⏱️ 8:55 • 1d ago
+👁️ 7K • 👍 215 • 💬 51 • ⏱️ 11:29 • 1d ago
 
 ---
 
