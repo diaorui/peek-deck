@@ -16,7 +16,7 @@
       "num_comments": 3,
       "published_at": "2025-09-26T06:45:48.000Z",
       "github_repo": "https://github.com/opendatalab/MinerU",
-      "github_stars": 89668,
+      "github_stars": 90224,
       "project_page": "https://opendatalab.github.io/MinerU/"
     },
     {
@@ -35,7 +35,7 @@
       "num_comments": 1,
       "published_at": "2026-07-25T20:00:00.000Z",
       "github_repo": "https://github.com/google/GNM",
-      "github_stars": 11616,
+      "github_stars": 11718,
       "project_page": null
     },
     {
@@ -81,7 +81,7 @@
       "title": "Marlin: Recurrent KV Memory for Looped Language Models",
       "authors": "Konstantinos Sarantinos, Gregory Sarantinos",
       "organization_name": "SimeronAI",
-      "organization_fullname": "Simeron Technologies",
+      "organization_fullname": "Simeron AI",
       "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6b0e8f09ddec39380edbe80f/l4VUQWzlllLB6O37o-WIX.png",
       "summary": "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidden states exiting a loop lie off the input embedding manifold, and in-place updates lack key-value (KV) memory slots separating intermediate state from the prompt. We introduce Marlin, a parameter-free recurrent KV memory mechanism for looped decoding. Phase 1 projects hidden states onto the input embedding manifold via differentiable soft decoding. Phase 2 writes them into virtual prefix KV slots after the start token so subsequent loops resolve the second hop without CoT. Ablations confirm both components are necessary for post-hoc adaptation. Raw hidden states in identical prefix slots yield zero accuracy, and retrofitting in-place DiscoLoop during brief fine-tuning reaches only 1.7 to 3.7%. Across four open-weight looped models, brief Marlin fine-tuning raises unseen accuracy to 95.5 to 99.6% with 96 to 100% causal swap flips, and single-slot Marlin reaches 85.2% on Ouro without bridge supervision. Overwriting one fixed register on Markovian chains maintains 100% zero-shot accuracy up to 100 hops after short-chain training. On unseen Wikipedia relations, Marlin raises conditioned composability to 83.0%, increases e_1-masked real-entity swap sensitivity, and lowers WikiText-2 perplexity. On short prompts on an H100 GPU, four-slot decoding runs 6.3 to 7.0x faster than fixed 24-token CoT. We also document limits on GSM8K, CRUXEval, low-data Greek, sparse SOCRATES coverage, and unmasked Wikipedia swaps. Once equipped with manifold-aligned recurrent KV memory, pretrained looped Transformers execute multi-hop reasoning without explicit CoT.",
       "ai_summary": "A parameter-free recurrent key-value memory mechanism aligns hidden states to the input embedding manifold and stores them in virtual prefix slots, enabling pretrained looped Transformers to perform multi-hop reasoning without chain-of-thought.",
@@ -107,7 +107,7 @@
       "hf_url": "https://huggingface.co/papers/2612.02442",
       "arxiv_url": "https://arxiv.org/abs/2612.02442",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02442.png",
-      "upvotes": 127,
+      "upvotes": 129,
       "num_comments": 10,
       "published_at": "2026-11-30T19:00:00.000Z",
       "github_repo": "https://github.com/microsoft/FreeHand",
@@ -126,7 +126,7 @@
       "hf_url": "https://huggingface.co/papers/2612.45409",
       "arxiv_url": "https://arxiv.org/abs/2612.45409",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45409.png",
-      "upvotes": 111,
+      "upvotes": 112,
       "num_comments": 2,
       "published_at": "2026-12-27T19:00:00.000Z",
       "github_repo": "https://github.com/YiMu-VidGen/YiMu",
@@ -153,25 +153,6 @@
       "project_page": null
     },
     {
-      "id": "2612.45408",
-      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-      "authors": "Dianyi Wang, Leheyi De, Shu Yao et al. (29 authors)",
-      "organization_name": "OpenGWM",
-      "organization_fullname": "OpenGWM",
-      "organization_avatar": "/avatars/orgs/6b30a660f3d1ef25f7388b30.svg",
-      "summary": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present GWM-Elysium-v1, an Agent-Driven Real-Time Omni Streaming Interactive World Model that unifies agent-based planning with real-time audiovisual generation. At its core, we co-design the Omni Planner and Omni Streaming Renderer around a stateful multimodal reference sequence, a unified control protocol that connects high-level intentions with fine-grained generation while preserving persistent world state across interactions. To make this capability practical for real-time interaction, we transform a bidirectional base model into a few-step, controllable causal omni-streaming renderer shared across seven tasks. Furthermore, to ensure coherent and responsive interactions, we introduce segment-aligned scoring with pre-switch frame context, reducing the seam break rate from 17.5% to 0.6% across 238 multi-turn sessions, and integrate real-time serving and spatial rendering for geometrically consistent spatial streaming interactions. GWM-Elysium-v1 outperforms its bidirectional base model across all five benchmarks, surpasses specialist editors and renderers, and achieves the top ranking on RefVIE-Bench, WorldDraft, and the generalization split of SolarRenderer-Bench, ahead of leading commercial models. These results demonstrate the potential of agent-driven omni-streaming generation as a unified foundation for interactive world modeling, opening up new possibilities for live creation, conversational avatars, spatial exploration, embodied play, and immersive interactive experiences.",
-      "ai_summary": "",
-      "hf_url": "https://huggingface.co/papers/2612.45408",
-      "arxiv_url": "https://arxiv.org/abs/2612.45408",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45408.png",
-      "upvotes": 339,
-      "num_comments": 2,
-      "published_at": "2026-12-27T19:00:00.000Z",
-      "github_repo": "https://github.com/OpenGWM/GWM-Elysium",
-      "github_stars": 86,
-      "project_page": "https://opengwm.github.io/GWM-Elysium-v1"
-    },
-    {
       "id": "2612.35593",
       "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
       "authors": "Chang Nie, Xiaoyu Liu, Yuhao Ji et al. (6 authors)",
@@ -187,11 +168,30 @@
       "num_comments": 6,
       "published_at": "2026-12-20T19:00:00.000Z",
       "github_repo": "https://github.com/MiG-NJU/MiniSkydive",
-      "github_stars": 1780,
+      "github_stars": 1838,
       "project_page": "https://miniskydive.github.io/"
+    },
+    {
+      "id": "2604.27393",
+      "title": "MiniCPM-o 4.5: Towards Real-Time Full-Duplex Omni-Modal Interaction",
+      "authors": "Junbo Cui, Bokai Xu, Chongyi Wang et al. (36 authors)",
+      "organization_name": "openbmb",
+      "organization_fullname": "OpenBMB",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1670387859384-633fe7784b362488336bbfad.png",
+      "summary": "Recent progress in multimodal large language models (MLLMs) has brought AI capabilities from static offline data processing to real-time streaming interaction, yet they still remain far from human-level multimodal interaction. The key bottlenecks are no longer modality coverage or latency alone, but the interaction paradigm itself. First, perception and response are still separated into alternating phases, preventing models from incorporating new inputs for timely adjustment during generation. Second, most current models remain reactive, responding only to explicit user requests instead of acting proactively in the evolving multimodal environment. We present MiniCPM-o 4.5, our latest effort towards human-like multimodal interaction, which mitigates these gaps by real-time full-duplex omni-modal interaction. It can see, listen, and speak simultaneously in real-time, while also exhibiting proactive behaviors such as issuing reminders or comments based on its continuous understanding of the live scene. The key technique behind MiniCPM-o 4.5 is Omni-Flow, a unified streaming framework that aligns omni-modal inputs and outputs along a shared temporal axis. This formulation converts conventional turn-based interaction into a full-duplex, time-aligned process, enabling simultaneous perception and response and allowing proactive behavior to arise within the same framework. With a total of 9B parameters, MiniCPM-o 4.5 approaches Gemini 2.5 Flash in vision-language capabilities, delivering state-of-the-art open-source performance at its scale. It also surpasses Qwen3-Omni-30B-A3B in omni-modal understanding and delivers better speech generation, with significantly higher computation efficiency. Driven by its efficient architecture design and inference optimization, the model can perform real-time full-duplex omni-modal interaction on edge devices with less than 12GB RAM cost.",
+      "ai_summary": "MiniCPM-o 4.5 enables real-time full-duplex multimodal interaction through Omni-Flow, a unified streaming framework that aligns inputs and outputs temporally for simultaneous perception and response.",
+      "hf_url": "https://huggingface.co/papers/2604.27393",
+      "arxiv_url": "https://arxiv.org/abs/2604.27393",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2604.27393.png",
+      "upvotes": 70,
+      "num_comments": 4,
+      "published_at": "2026-04-29T20:00:00.000Z",
+      "github_repo": "https://github.com/OpenBMB/MiniCPM-o",
+      "github_stars": 27896,
+      "project_page": "https://huggingface.co/openbmb/MiniCPM-o-4_5"
     }
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-31T08:22:45.664287+00:00"
+  "fetched_at": "2026-12-31T16:39:09.897574+00:00"
 }

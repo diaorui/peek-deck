@@ -1,0 +1,13 @@
+{
+  "cached_at": "2026-12-31T16:39:19.883922+00:00",
+  "data": {
+    "url": "https://blog.ethereum.org/2026/12/31/disallow-new-0x00-validators",
+    "title": "0x00 Validators Are Going Away, Starting with Hegot\u00e1 | Ethereum Foundation Blog",
+    "description": "Ethereum is retiring `0x00` (BLS) withdrawal credentials. Starting with the Hegot\u00e1 network upgrade, expected in 2027, Ethereum will no longer create validators...",
+    "image": "https://blog.ethereum.org/images/eth-org.jpeg",
+    "favicon": "https://blog.ethereum.org/images/favicon.png",
+    "site_name": "Ethereum Foundation Blog",
+    "author": null,
+    "keywords": null
+  }
+}

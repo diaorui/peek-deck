@@ -10,19 +10,29 @@
       "source_url": "https://blog.ethereum.org",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zcHo3TkpVQWR0VjJCdHBHZ0U2LXRDZ1BQQUpNOUJiVTh6Y1ZHY2wzRkRYRGNpZnZDZzVBblg0YUx0TFZmU3VSSmsxUkdWY2VFemtJMVNsc3VNQzI1ZUI2eWdaSFo?oc=5",
       "pub_date": 1798549678.0,
-      "article_url": "https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727",
-      "image": "https://blog.ethereum.org/images/eth-org.jpeg",
-      "description": "If you run an Ethereum node or validator, update your consensus client before January 7, 2027 at 06:27:35 UTC. If you run validators, update both your beacon..."
+      "article_url": null,
+      "image": null,
+      "description": null
     },
     {
-      "headline": "Could 5 Ethereum or 10,000 XRP Eventually Become a Six-Figure Holding?",
+      "headline": "0x00 Validators Are Going Away, Starting with Hegot\u00e1",
+      "source": "ethereum.org",
+      "source_url": "https://blog.ethereum.org",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UdzlDYU5jbFZweV94US1UdjIxVHVFYjgybTVZcGJUVUEyS1NfMXNXdUQtWE1OVUZXU2VoS1hmdHgyUjJGT21VeTZsTGFxeG5hdng4Ti12cHJKSGJERG15eVd4dXRyX0JaN1VlOFJFVklSclE?oc=5",
+      "pub_date": 1798731413.0,
+      "article_url": "https://blog.ethereum.org/2026/12/31/disallow-new-0x00-validators",
+      "image": "https://blog.ethereum.org/images/eth-org.jpeg",
+      "description": "Ethereum is retiring `0x00` (BLS) withdrawal credentials. Starting with the Hegot\u00e1 network upgrade, expected in 2027, Ethereum will no longer create validators..."
+    },
+    {
+      "headline": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdXA1X1N4cTFHT2huemMzczlhOUdVdkdvaWhPUm5vNGxqeWNKeHFqUGx4NW9ZSXBXWW5OYS1DS2VhRGpPY2hCb1lIQ3V1SW51ZG5TVFkzM2w2TFJ0WUxqSzNJNS1ZQTZ6eFBaNm5JVlhVMlpBVHFxMlFjYy1xZTRISjNZRnhUdUhIaTdObWpTVjhQUQ?oc=5",
-      "pub_date": 1798572090.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/could-5-ethereum-10-000-192130543.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/d78ceefc1966413deb5396de1147fbc06864075d46c0a537a24700ecefd631b5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F20051095bfa802198f57204a547fedc2.jpg",
-      "description": "Both bags cost about $7,500 today, yet one needs a market cap bigger than Bitcoin's to reach $100,000. We ran bear, base, and bull cases for 2030 to see which coin has the steeper climb, and why supply dilution changes the math."
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVllXUTk0ZTJQajhHY19wSG5JT0piTWVhb0ptZy1XYjFXT0NVY2FqTE9tWFcyV2dLM19WdmRET1puQXA2UGVJVVV3MnFQNkxGVUZ0WTVSekljb3pKOWxHR3NYajVhWTZpY2dnUllPVmZRbE9zQUw5Mm1ZdWxzQ293LVdmcENuZXVReHFr?oc=5",
+      "pub_date": 1798562077.0,
+      "article_url": "https://finance.yahoo.com/news/bitmine-leans-buybacks-yield-ethereum-163437615.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/52ed222be8e7d840c0b91a6c01d99767a71bccaabb4f10eaeec4a682120eb0cc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdecrypt_157%2Fd02e29ccfa5cb5b78875eaaeaf83fb21.jpg",
+      "description": "Having hit its self-imposed 5% cap on Ethereum's supply, the Tom Lee-led treasury company ended a 76-week buying streak\u2014pivoting to share buybacks and staking yield."
     },
     {
       "headline": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
@@ -35,44 +45,34 @@
       "description": "Researchers working under the name Project ManhattAIn have withheld details of the underlying algorithm over security concerns."
     },
     {
-      "headline": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-      "source": "Decrypt",
-      "source_url": "https://decrypt.co",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wRW9iX3RnLXJjNjBSU0U1M2p2eVhtX0tTMHBGSEVabVY1ZG4zS25uVUV3d3duYzZlemNBY2pIU2YwU252c0E4M29jNjc4b1pBbUVRSmZ6c0l1U05HTl9XZkwwQkRxU3o5X3VkRVp6OUZfem5wLTIwbGJ5VEo?oc=5",
-      "pub_date": 1798650062.0,
-      "article_url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
-      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/dogecoin-decrypt-style-02-gID_7.png",
-      "description": "21Shares is pulling the plug on three of its U.S. crypto exchange-traded funds, less than a year after launching them."
-    },
-    {
-      "headline": "Most big cryptocurrencies rise as Ethereum climbs",
-      "source": "MarketWatch",
-      "source_url": "https://www.marketwatch.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaWhtb1NDNHVPVGg3TUY3N25PMGh1VnRBZjUxQ05CNGRWUTVOcnFQUmEzQWUybzY3NjhsN29LRzlXQ0pJOU4tUzlfWEl1TFlYMUVjSU1fV2JCOVFKREFUNkJWWmlYaUtkVlFNOVlzSDlyZTFCSEx0anUySDhBX0t0VklDbEdIYWsyNEwyT2dkeUtBU1phdzg2SS1udXJJZVBiODdCODdKREMtTnozenc?oc=5",
-      "pub_date": 1798642800.0,
-      "article_url": "https://www.marketwatch.com/data-news/most-big-cryptocurrencies-rise-as-ethereum-climbs-7f620491-fa970af27adb",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Current price of Ethereum for December 30, 2026",
+      "headline": "Current price of Ethereum for December 31, 2026",
       "source": "Fortune",
       "source_url": "https://fortune.com",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LcDZma3I3MVlRLTFMVFZLeFpQSEh2cEdGckdXSzAwWEwzcmNOd1p2eE1fRVRNY3ktSHprdjJvZ0h2bXVseW9PaF9BNnViU0ZCZ0JRVnVpU1AxS2VGZTBuNWppZTE0anhC?oc=5",
-      "pub_date": 1798636500.0,
-      "article_url": "https://fortune.com/article/price-of-ethereum-12-30-2026/",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-30.jpg?resize=1200,600",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQYXMyeUQ3cTBpYzlLd0M5SGNiZ0NjYTAwUjkwLWI3YnJBQno3b0ZHYUszVnVDTEFOOUZNYk5aVFkxNTRySjZoT3NfMm92YjQ4NUthODU2ZUdHSmpLX3B2RjRIdjRvbU5N?oc=5",
+      "pub_date": 1798725600.0,
+      "article_url": "https://fortune.com/article/price-of-ethereum-12-31-2026/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-31.jpg?resize=1200,600",
       "description": "Ethereum isn\u2019t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank."
     },
     {
-      "headline": "Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures",
-      "source": "CryptoSlate",
-      "source_url": "https://cryptoslate.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPREtsQVk0VEpsckF1c0NNRDZGUUJ5ZF9COUZ4eTNRaHA0VDc0dlBKcFpac3NFRzgwUnNXUzdmNUNwZVpIOGtkM0Q5RXJoRUxUd0xXVVRaNm5MR2t0RVoyVVFUVmZCRVRJb1Z4R3hZZ1N5WVZnVHJWeFFGZGpHcXUwd2RDT3VKaWFwcHoxdkgyNGNpdG4zVG9ySy1tS0czZmpqbGZteGVsWVZuMFFhc1BNUFFxZUJXN0k?oc=5",
-      "pub_date": 1798692600.0,
-      "article_url": "https://cryptoslate.com/ethereum-could-go-quantum-resistant-while-your-wallet-keeps-accepting-vulnerable-signatures/",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/01-wallet-separate-keys.webp",
-      "description": "Ethereum\u2019s proposed account upgrades could preserve existing app spending permissions after users adopt quantum-resistant keys."
+      "headline": "Could 5 Ethereum or 10,000 XRP Eventually Become a Six-Figure Holding?",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdXA1X1N4cTFHT2huemMzczlhOUdVdkdvaWhPUm5vNGxqeWNKeHFqUGx4NW9ZSXBXWW5OYS1DS2VhRGpPY2hCb1lIQ3V1SW51ZG5TVFkzM2w2TFJ0WUxqSzNJNS1ZQTZ6eFBaNm5JVlhVMlpBVHFxMlFjYy1xZTRISjNZRnhUdUhIaTdObWpTVjhQUQ?oc=5",
+      "pub_date": 1798572090.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/could-5-ethereum-10-000-192130543.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/d78ceefc1966413deb5396de1147fbc06864075d46c0a537a24700ecefd631b5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F20051095bfa802198f57204a547fedc2.jpg",
+      "description": "Both bags cost about $7,500 today, yet one needs a market cap bigger than Bitcoin's to reach $100,000. We ran bear, base, and bull cases for 2030 to see which coin has the steeper climb, and why supply dilution changes the math."
+    },
+    {
+      "headline": "Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC\u2019s Path to $100,000 in 2027",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOX1N0VXVwSGZOaDVYN2szcTV6N01XZ0NlMkhlZUd6WGtTNVFQQjUzR05tejI1blR0aGNfOGRmd3R0MldlY3AxbVhOWjExaUlXTktsTFJKUkwtMVgyVktJRENiYkNTVTFZTGJSaHl6VTlFZFJvaDdUVFpHbEJ5NDNkeGN3ei1LR2lrN1R2c2loSzRXZnU1eS1uRFlmbWhMY19DWjF3bmRVaUh2X1h2SkJVdWpBNk5XQkwxYktxdFY2QXAtUkFMTFluOEJHWEljeEtFZ0k2RXRIUDVudXpWLWxkeU5wWC1HeXpDazVRQXNQcVdkSFNTWXBWNzZFSHhXZUNhaHB6dVdrdw?oc=5",
+      "pub_date": 1798682040.0,
+      "article_url": "https://www.tradingview.com/news/benzinga:4ce0ecc1f094b:0-bitcoin-ethereum-xrp-and-dogecoin-rise-following-quantum-upgrade-agreement-analyst-maps-btc-s-path-to-100-000-in-2027/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "Leading cryptocurrencies rallied late Wednesday as investors assessed progress on quantum-resistant network upgrades.Crypto Market LiftsBitcoin breached resistance around $49,500, rallying to an intraday peak of $51,700. Ethereum also saw a late-evening spike, climbing to a four-week peak of $1,650\u2026"
     },
     {
       "headline": "If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth?",
@@ -85,26 +85,26 @@
       "description": "A doubled crypto market could lift Bitcoin near $110,000 or push XRP past $2, depending on dominance. Here's what each coin could be worth."
     },
     {
-      "headline": "Ethereum ETF Feels the Chill as ETHA Sheds $13.7 Million",
-      "source": "TipRanks",
-      "source_url": "https://www.tipranks.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbWpyUkRVcmVzU1NyeHNIRTBNTkRRU0YxNXl1NFJKSktxU3oxV1JiZmRrN0hCQzBIczZvdUZ6eW1KRWxLTWFpNFpqVWFxajFuVUJHQWVkc0p2aTc2RkJfcUZURzdGTGJwWWJhRVhaanZELXIyZUdWVVRLdm1mbUg5RVFiZWZ3eFV6UWZCZFVxX3k3a0R2VWp5LVJRd1VXMDdTaFQzag?oc=5",
-      "pub_date": 1798625045.0,
-      "article_url": "https://www.tipranks.com/news/cryptocurrencies/ethereum-etf-feels-the-chill-as-etha-sheds-13-7-million",
-      "image": null,
-      "description": null
+      "headline": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+      "source": "Decrypt",
+      "source_url": "https://decrypt.co",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wRW9iX3RnLXJjNjBSU0U1M2p2eVhtX0tTMHBGSEVabVY1ZG4zS25uVUV3d3duYzZlemNBY2pIU2YwU252c0E4M29jNjc4b1pBbUVRSmZ6c0l1U05HTl9XZkwwQkRxU3o5X3VkRVp6OUZfem5wLTIwbGJ5VEo?oc=5",
+      "pub_date": 1798650062.0,
+      "article_url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/dogecoin-decrypt-style-02-gID_7.png",
+      "description": "21Shares is pulling the plug on three of its U.S. crypto exchange-traded funds, less than a year after launching them."
     },
     {
-      "headline": "Bitcoin, Ethereum Hold Up, but XRP, Dogecoin Slide After Trump Strikes Cuba: Analyst Says BTC's Next Test at This Level Will Likely Be a 'Breakout'",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNdlpLR0tSTjg0R19fbEpqOGpPbVNXMW1fZ2U3aV9FMnIzUDBhbERpbGVpNjdpOHYwZl9wWXZwZnRYRnlZdU1wTkZzVmUzemhIbF93Z011TVN6a0hYMC1NcDIyMzRjRlpXY3d2dkJqMmt6dVh0S25nVFItbTVNcjdjVGQ2X2RzQmpPYmtubndCdFdFXzJPQWtaaktSdmlBd25udG02M1IxNVo1V3MwOXNmUzRSenJFQ1ozRUpDRTdoYzFGN1ZnR2Nhc3hHNmdTVDNiNUFyN2VLeHN0TXVSMFNRb1FSc3FrUXI3SEpzSDlFX042cTZVWVY0S0pqM2ZDVkMyUGtuRUZGRnJ5MEVObTRJRkRPWHhIdjluQTBnaWVlSHV2TlgwNGdZ?oc=5",
-      "pub_date": 1798511160.0,
-      "article_url": "https://www.tradingview.com/news/benzinga:637bac20e094b:0-bitcoin-ethereum-hold-up-but-xrp-dogecoin-slide-after-trump-strikes-cuba-analyst-says-btc-s-next-test-at-this-level-will-likely-be-a-breakout/",
-      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "description": "Leading cryptocurrencies held firm on Monday despite market anxiety over U.S. strikes on Cuba.Crypto Market Remains SteadyBitcoin rose to $49,000 late evening, but failed to sustain the momentum. Meanwhile, Ethereum touched an intraday high of $1,579.39 later in the session, while both XRP and Doge\u2026"
+      "headline": "Why faster internet cut the payoff from an Ethereum home node upgrade",
+      "source": "CryptoSlate",
+      "source_url": "https://cryptoslate.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdXp4Y0pmWVN3NDdXQ2pqVVdZcDQxUVVEZjBFUXZway03TEZsWFlXQUZfR0prNG9BVWVObDBDTFJvM3A3QjRQZmJ3cjZ3Z1hHVmE2Sm1Ga0RiY1Y0dGVIZVdILXJhOHJucVppZ0dPRlFqbHJUWEQxZ1RKaUxlYVAyS2owMVU1MG12VXVmM0Q5aHgwNkdqcDRMdklB?oc=5",
+      "pub_date": 1798728342.0,
+      "article_url": "https://cryptoslate.com/why-faster-internet-cut-the-payoff-from-an-ethereum-home-node-upgrade/",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/597158-5bf30-ethereum-block-letterbox.webp",
+      "description": "Csaba Kiraly\u2019s Ethereum network test found fewer repeat block downloads on a simulated home connection, with mixed results at higher speeds."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-31T08:23:00.929844+00:00"
+  "fetched_at": "2026-12-31T16:39:23.454436+00:00"
 }

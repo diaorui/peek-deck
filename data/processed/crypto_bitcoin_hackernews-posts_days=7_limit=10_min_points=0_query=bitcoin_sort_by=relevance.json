@@ -61,20 +61,6 @@
       "site_name": "gizmodo.com"
     },
     {
-      "title": "Anthropic: Notes on a design for a Bitcoin cryptography upgrade",
-      "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade",
-      "hn_url": "https://news.ycombinator.com/item?id=51038634",
-      "author": "sheepscreek",
-      "points": 4,
-      "num_comments": 0,
-      "created_at": "2026-12-24T15:13:59Z",
-      "object_id": "51038634",
-      "image": "https://opengraph.githubassets.com/b287b3f146653696bfc5018f7fc2577c072eea5acb7f70b9fb5916574e6e1928/anthropics/crypto-notes",
-      "description": "Contribute to anthropics/crypto-notes development by creating an account on GitHub.",
-      "favicon": "https://github.githubassets.com/favicons/favicon.png",
-      "site_name": "GitHub"
-    },
-    {
       "title": "I don't believe in Security updates. $180 USD in Bitcoin if you prove me wrong",
       "url": "https://github.com/FileSherlock/k15/tree/bounty",
       "hn_url": "https://news.ycombinator.com/item?id=51061244",
@@ -121,7 +107,7 @@
       "url": "https://www.wsj.com/tech/bitcoin-is-almost-18-its-having-a-midlife-crisis-669f2558",
       "hn_url": "https://news.ycombinator.com/item?id=51129490",
       "author": "1vuio0pswjnm7",
-      "points": 1,
+      "points": 2,
       "num_comments": 0,
       "created_at": "2026-12-31T06:51:08Z",
       "object_id": "51129490",
@@ -131,21 +117,35 @@
       "site_name": "wsj.com"
     },
     {
-      "title": "Show HN: Experimental post-quantum Bitcoin-style blockchain in PHP 8.3 (ML-DSA)",
-      "url": "https://github.com/Croasdell/btc-php-quantum-proof",
-      "hn_url": "https://news.ycombinator.com/item?id=51035103",
-      "author": "iancroasdell",
-      "points": 1,
+      "title": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://news.ycombinator.com/item?id=51083576",
+      "hn_url": "https://news.ycombinator.com/item?id=51083576",
+      "author": "babytech",
+      "points": 3,
       "num_comments": 0,
-      "created_at": "2026-12-24T09:03:04Z",
-      "object_id": "51035103",
-      "image": "https://opengraph.githubassets.com/06883a2620876c6e13f9872f89a4b1323871745595d040703b6eada44d5c96b0/Croasdell/btc-php-quantum-proof",
-      "description": "Contribute to Croasdell/btc-php-quantum-proof development by creating an account on GitHub.",
-      "favicon": "https://github.githubassets.com/favicons/favicon.png",
-      "site_name": "GitHub"
+      "created_at": "2026-12-28T08:02:03Z",
+      "object_id": "51083576",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": null
+    },
+    {
+      "title": "A new prediction markets",
+      "url": "https://news.ycombinator.com/item?id=51112188",
+      "hn_url": "https://news.ycombinator.com/item?id=51112188",
+      "author": "sovereignSRC",
+      "points": 1,
+      "num_comments": 1,
+      "created_at": "2026-12-29T23:56:54Z",
+      "object_id": "51112188",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": null
     }
   ],
-  "total_hits": 15,
+  "total_hits": 13,
   "has_metadata": true,
-  "fetched_at": "2026-12-31T08:22:36.192129+00:00"
+  "fetched_at": "2026-12-31T16:39:00.968419+00:00"
 }
