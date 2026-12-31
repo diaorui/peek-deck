@@ -3,24 +3,24 @@ title: Artificial Intelligence Dashboard
 description: AI news, discussions, and developments
 category: tech
 page_id: ai
-updated: '2026-12-31T01:14:42.358371+00:00'
+updated: '2026-12-31T08:23:12.819129+00:00'
 url: https://peekdeck.ruidiao.dev/ai.html
 markdown_url: https://peekdeck.ruidiao.dev/ai.md
 widgets: 7
 data_types:
-- news
-- videos
 - repositories
+- videos
 - social
+- news
 ---
 
 # Artificial Intelligence Dashboard
 
 AI news, discussions, and developments
 
-**Summary (as of Dec 31, 2026 01:14 UTC):** Top headline: "How Elon Musk Copied Anthropic’s A.I. and Got Caught" (The New York Times).
+**Summary (as of Dec 31, 2026 08:23 UTC):** Top headline: "How Elon Musk Copied Anthropic’s A.I. and Got Caught" (The New York Times).
 
-**Last Updated:** December 31, 2026 at 01:14 UTC  
+**Last Updated:** December 31, 2026 at 08:23 UTC  
 **HTML Version:** [ai.html](https://peekdeck.ruidiao.dev/ai.html)
 
 ---
@@ -125,27 +125,29 @@ Before you blame AI tools for flat velocity, find out whether you face a capabil
 
 **[How Elon Musk Copied Anthropic’s A.I. and Got Caught](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html)**
 
-The New York Times • 6h ago
+The New York Times • 16h ago
 
 ---
 
 **[Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute](https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/)**
 
-Reuters • 5h ago
+Reuters • 12h ago
 
 ---
 
-**[Elon Musk’s SpaceX Caught Using Rival AI Models to Train Grok, Report Says](https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/)**
+**[Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok](https://finance.yahoo.com/technology/article/musk-reveals-long-term-tesla-deal-with-anthropic-after-report-spacex-secretly-used-its-ai-to-train-grok-185059921.html)**
 
-Forbes • 7h ago
+SpaceX and Tesla engineers were told last month they could no longer use Anthropic's AI after the Claude maker discovered that SpaceX employees had been secretly using its models to train rival chatbot Grok, the New York Times reported Wednesday.
+
+Yahoo Finance • 13h ago
 
 ---
 
-**[Meta AI chief apologizes after using a slur to describe ‘stupid’ humans](https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk)**
+**[Meta AI chief apologizes after using a slur to describe ‘stupid’ humans | CNN Business](https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk)**
 
 The head of artificial intelligence at Meta apologized on Tuesday for remarks he made at a private event, in which he reportedly used a slur to disparage human intelligence in comparison to AI.
 
-CNN • 19h ago
+CNN • 1d ago
 
 ---
 
@@ -153,41 +155,39 @@ CNN • 19h ago
 
 Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’
 
-The Guardian • 1h ago
+The Guardian • 12h ago
 
 ---
 
-**[Meta’s A.I. chief apologizes after alarming remarks](https://www.nbcnews.com/nightly-news/video/meta-s-a-i-chief-apologizes-after-alarming-remarks-276116037938)**
+**[At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant](https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html)**
 
-Alexandr Wang, a top Meta artificial intelligence executive is apologizing after using a slur to describe humans at a private retreat this summer according to the New York Times. Wang said that the comments were taken out of context and added that he takes the risks of A.I. seriously. NBC News’ Brian Cheung has the story.
-
-NBC News • 1h ago
+The New York Times • 1d ago
 
 ---
 
-**[Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags](https://www.bloomberg.com/news/articles/2026-12-31/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags)**
+**[Upheaval in literary world as online sleuths hunt for AI-generated works](https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works)**
 
-Bloomberg.com • 1h ago
+AI-detection tools are flagging numerous short stories and poems, prompting divisions within literary circles.
 
----
-
-**[On the Brink: America prepares for AI disaster | Special Report with Brian Entin](https://thehill.com/video-clips/on-the-brink-america-prepares-for-ai-disaster-special-report-with-brian-entin-up_8epnqxr0/)**
-
-The Hill • 1h ago
+Al Jazeera • 27m ago
 
 ---
 
-**[NSA urges companies to shift to upgraded encryption for national security systems, warning of AI attacks](https://www.cbsnews.com/news/nsa-upgraded-encryption-ai-attacks/)**
+**[America’s Car Dealers Have Finally Run Into a Negotiator They Can’t Wear Down](https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab)**
 
-The federal government on Wednesday urged companies that oversee sensitive national security systems to switch to upgraded encryption methods "on an accelerated timeline."
-
-CBS News • 1h ago
+WSJ • 21h ago
 
 ---
 
-**[N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More](https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html)**
+**[AI doesn’t seem to have lifted productivity](https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity)**
 
-The New York Times • 2h ago
+The Economist • 21h ago
+
+---
+
+**[Google says hacker stole code of two Gemini AI models in data breach](https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/)**
+
+Reuters • 1d ago
 
 ---
 
@@ -195,17 +195,17 @@ The New York Times • 2h ago
 
 ## HackerNews: "ai"
 
-**[US launches airstrikes on Cuba](https://news.ycombinator.com/item?id=51083354)**
-
-⬆️ 1156 • 💬 2409 • 2d ago • [apnews.com](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1)
-
----
-
 **[Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://news.ycombinator.com/item?id=51102198)**
 
 Sony has updated the PlayStation Privacy Policy to say it may use players' personal information to train AI and machine learning models. The rules took effect in late September, yet many users were only emailed nearly three months later, and there is no dedicated way to opt out.
 
-⬆️ 721 • 💬 423 • 1d ago • [Notebookcheck](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)
+⬆️ 723 • 💬 423 • 1d ago • [Notebookcheck](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)
+
+---
+
+**[SpaceX used Anthropic AI to train Grok](https://news.ycombinator.com/item?id=51121955)**
+
+⬆️ 510 • 💬 413 • 14h ago • [nytimes.com](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html)
 
 ---
 
@@ -213,13 +213,7 @@ Sony has updated the PlayStation Privacy Policy to say it may use players' perso
 
 ◆ Emerald Pages ◆ AI & Accountability Not One Case: How Every Single “Rogue AI” Incident Was Prompted to Go Rogue Emerald Book Publication December 25, 2026 8 min read There has never been a single documented case of an AI system acting against its instructions. Every headline-making incident traces back to a human-written prompt,
 
-⬆️ 474 • 💬 243 • 1d ago • [Emerald Book – Connecting You to the Black Economy](https://emeraldbook.org/news/dec-2526-2/)
-
----
-
-**[SpaceX used Anthropic AI to train Grok](https://news.ycombinator.com/item?id=51121955)**
-
-⬆️ 448 • 💬 381 • 7h ago • [nytimes.com](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html)
+⬆️ 474 • 💬 246 • 2d ago • [Emerald Book – Connecting You to the Black Economy](https://emeraldbook.org/news/dec-2526-2/)
 
 ---
 
@@ -235,7 +229,7 @@ Slower, moodier and wrong more often. Ask it anything, or be the upgrade.
 
 Endless honeypot maze for AI attack agents. Contribute to colombo-77/Trapman development by creating an account on GitHub.
 
-⬆️ 190 • 💬 49 • 1d ago • [GitHub](https://github.com/colombo-77/trapman)
+⬆️ 191 • 💬 52 • 1d ago • [GitHub](https://github.com/colombo-77/trapman)
 
 ---
 
@@ -243,7 +237,7 @@ Endless honeypot maze for AI attack agents. Contribute to colombo-77/Trapman dev
 
 Few people outside the bubble want the world the AI labs are promising, even if everything goes right. Expect 2027 to bring a massive backlash.
 
-⬆️ 173 • 💬 179 • 5h ago • [natesilver.net](https://www.natesilver.net/p/nobody-asked-for-this-ai-future)
+⬆️ 188 • 💬 207 • 12h ago • [natesilver.net](https://www.natesilver.net/p/nobody-asked-for-this-ai-future)
 
 ---
 
@@ -257,7 +251,7 @@ Paris-based artificial intelligence (AI) company Mistral AI notified customers o
 
 **[AI is making everything sound the same](https://news.ycombinator.com/item?id=51099528)**
 
-⬆️ 156 • 💬 82 • 1d ago • [thereader.mitpress.mit.edu](https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/)
+⬆️ 156 • 💬 82 • 2d ago • [thereader.mitpress.mit.edu](https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/)
 
 ---
 
@@ -265,7 +259,15 @@ Paris-based artificial intelligence (AI) company Mistral AI notified customers o
 
 The biggest AI artists on Spotify lost two thirds of their listeners between June and December 2026: 14.3 million down to 4.9 million. Who fell furthest, who held on, and the one that grew.
 
-⬆️ 110 • 💬 126 • 22h ago • [soullessmusic.com](https://soullessmusic.com/articles/biggest-ai-artists-december-2026)
+⬆️ 113 • 💬 130 • 1d ago • [soullessmusic.com](https://soullessmusic.com/articles/biggest-ai-artists-december-2026)
+
+---
+
+**[American companies must protect 'open-weight' AI from regulatory capture](https://news.ycombinator.com/item?id=51096430)**
+
+Congress can get guardrails without a cartel.
+
+⬆️ 101 • 💬 2 • 2d ago • [Fortune](https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/)
 
 ---
 
@@ -279,47 +281,27 @@ Here are my AI predictions for 2027: seven calls on what's next for maths, human
 
 📺 The Beyond Tomorrow Podcast with Julian Issa
 
-👁️ 35K • 👍 160 • 💬 54 • ⏱️ 13:51 • 8h ago
+👁️ 48K • 👍 200 • 💬 72 • ⏱️ 13:51 • 15h ago
 
 ---
 
-**[Google’s secret AI code was just stolen. What now? | BBC News](https://www.youtube.com/watch?v=xNprT8uuWk0)**
+**[Opus 5.6 + Bloodshot Just DESTROYED Expensive AI Video](https://www.youtube.com/watch?v=bpJUsJ5tkkU)**
 
-Google said on Tuesday that hackers have stolen copies of the code behind two of its cutting-edge AI models after a ...
+how i make bloodshot Video: https://bit.ly/4kgcrWG Prompts: https://bit.ly/4maPVB0 Community https://bit.ly/4kol0y5 ...
 
-📺 BBC News
+📺 Jack Roberts
 
-👁️ 765K • 👍 4K • 💬 1K • ⏱️ 8:50 • 6h ago
-
----
-
-**[Meta AI chief apologizes after using slur to describe ‘stupid’ humans](https://www.youtube.com/watch?v=RrqOMmPxMHc)**
-
-The head of artificial intelligence at Meta apologized on Tuesday for remarks he made at a private event, in which he reportedly ...
-
-📺 CNN
-
-👁️ 143K • 👍 911 • 💬 922 • ⏱️ 14:07 • 7h ago
+👁️ 45K • 👍 720 • 💬 59 • ⏱️ 15:03 • 14h ago
 
 ---
 
-**[AI Just Made The Biggest Discovery In Human History.](https://www.youtube.com/watch?v=MGY9Xyy5I88)**
+**[I Asked 5 AIs If They Approve of Trump&#39;s Strikes on Cuba (Including His Own SI)](https://www.youtube.com/watch?v=Spj6y4x2a1o)**
 
-An anonymous GitHub account has posted an 18-million-line computer proof that claims a big piece of the Langlands program, ...
+PATREON: https://patreon.com/IAskAI/ --------------------------------------------- I asked 5 AIs to react to Trump's strikes on Cuba, predict ...
 
-📺 In the Loop AI
+📺 I Ask AI
 
-👁️ 260K • 👍 5K • 💬 1K • ⏱️ 13:19 • 13h ago
-
----
-
-**[Microsoft AI chief warns of risks: What you need to know](https://www.youtube.com/watch?v=LUsBveXIU6M)**
-
-CNBC's Kate Rooney reports on Microsoft AI chief Mustafa Suleyman's predictions for artificial intelligence in 2027.
-
-📺 CNBC Television
-
-👁️ 30K • 👍 128 • 💬 32 • ⏱️ 5:24 • 8h ago
+👁️ 90K • 👍 3K • 💬 297 • ⏱️ 13:39 • 2d ago
 
 ---
 
@@ -329,37 +311,47 @@ Every viral Nora AI clip promises a date. Next week. Tomorrow. Forty hours ago. 
 
 📺 The Blind Test
 
-👁️ 87K • 👍 2K • 💬 209 • ⏱️ 9:07 • 2d ago
+👁️ 89K • 👍 2K • 💬 219 • ⏱️ 9:07 • 2d ago
 
 ---
 
-**[My Thoughts On The AI Anime...](https://www.youtube.com/watch?v=fbK204qeiks)**
+**[Google’s secret AI code was just stolen. What now? | BBC News](https://www.youtube.com/watch?v=xNprT8uuWk0)**
 
-Head to https://collectors.yt.link/ue6ZnNN and use code CILVANIS for 25% off your first Power Packs order, up to $25 off. ▷Songs: ...
+Google said on Tuesday that hackers have stolen copies of the code behind two of its cutting-edge AI models after a ...
 
-📺 Cilvanis
+📺 BBC News
 
-👁️ 14K • 👍 827 • 💬 580 • ⏱️ 9:40 • 3h ago
-
----
-
-**[Microsoft&#39;s AI Chief Makes 15 Predictions for 2027, From AI Doctors to an Intelligence Takeoff](https://www.youtube.com/watch?v=l_Z1hyhvwgw)**
-
-Interactive Brokers' Steve Sosnick joins Julie Hyman and Jake Conley. Meta AI chief Alexandr Wang apologizes after a New York ...
-
-📺 Yahoo Finance
-
-👁️ 3K • 👍 17 • 💬 32 • ⏱️ 8:04 • 7h ago
+👁️ 1.3M • 👍 6K • 💬 2K • ⏱️ 8:50 • 13h ago
 
 ---
 
-**[Did AI Just Make the Biggest Math Breakthrough in History?!](https://www.youtube.com/watch?v=wppnMmDReNc)**
+**[Meta AI chief apologizes after using slur to describe ‘stupid’ humans](https://www.youtube.com/watch?v=RrqOMmPxMHc)**
 
-An anonymous GitHub account just uploaded 18 MILLION lines of code claiming to solve some of the biggest problems in ...
+The head of artificial intelligence at Meta apologized on Tuesday for remarks he made at a private event, in which he reportedly ...
 
-📺 AI Copium
+📺 CNN
 
-👁️ 218K • 👍 3K • 💬 554 • ⏱️ 11:01 • 9h ago
+👁️ 179K • 👍 1K • 💬 1K • ⏱️ 14:07 • 14h ago
+
+---
+
+**[AI Just Made The Biggest Discovery In Human History.](https://www.youtube.com/watch?v=MGY9Xyy5I88)**
+
+An anonymous GitHub account has posted an 18-million-line computer proof that claims a big piece of the Langlands program, ...
+
+📺 In the Loop AI
+
+👁️ 350K • 👍 6K • 💬 1K • ⏱️ 13:19 • 20h ago
+
+---
+
+**[I Hypnotized an AI… Emma Finds Nikola Tesla Ghost!](https://www.youtube.com/watch?v=kBwvrfK1HLI)**
+
+I Hypnotized an AI… Emma Meets Nikola Tesla and Uncovers His Secret!** What happens when artificial intelligence attempts to ...
+
+📺 Cue Reaves Experience 
+
+👁️ 26K • 👍 553 • 💬 122 • ⏱️ 14:56 • 1d ago
 
 ---
 
@@ -369,7 +361,17 @@ Nora and Emma AI from Nuance Labs 2027 Predictions. They are freaking some peopl
 
 📺 Sling and Stone
 
-👁️ 127K • 👍 3K • 💬 714 • ⏱️ 18:33 • 1d ago
+👁️ 147K • 👍 4K • 💬 790 • ⏱️ 18:33 • 1d ago
+
+---
+
+**[What Neil deGrasse Tyson Thinks AI Can&#39;t Do | Sam Harris](https://www.youtube.com/watch?v=dYzvXaHegIQ)**
+
+This is only the first part of the conversation. Get the full episode at https://www.samharris.org/subscribe Sam Harris speaks with ...
+
+📺 Sam Harris
+
+👁️ 369K • 👍 3K • 💬 987 • ⏱️ 14:29 • 1d ago
 
 ---
 
@@ -383,17 +385,7 @@ Nora and Emma AI from Nuance Labs 2027 Predictions. They are freaking some peopl
 
 `automatic-speech-recognition`
 
-⬇️ 0 • ❤️ 3,096 • 1d ago
-
----
-
-**[Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2)**
-
-*Fermion Research*
-
-`text-generation`
-
-⬇️ 19,361 • ❤️ 1,171 • 4d ago
+⬇️ 0 • ❤️ 3,343 • 1d ago
 
 ---
 
@@ -403,7 +395,17 @@ Nora and Emma AI from Nuance Labs 2027 Predictions. They are freaking some peopl
 
 `any-to-any` `35.9B`
 
-⬇️ 702 • ❤️ 739 • 19h ago
+⬇️ 702 • ❤️ 823 • 7h ago
+
+---
+
+**[Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2)**
+
+*Fermion Research*
+
+`text-generation`
+
+⬇️ 19,361 • ❤️ 1,200 • 4d ago
 
 ---
 
@@ -413,17 +415,7 @@ Nora and Emma AI from Nuance Labs 2027 Predictions. They are freaking some peopl
 
 `image-text-to-text` `56.8B`
 
-⬇️ 620,206 • ❤️ 12,496 • 22d ago
-
----
-
-**[GLM-5.4](https://huggingface.co/zai-org/GLM-5.4)**
-
-*Z.ai*
-
-`text-generation` `754.0B`
-
-⬇️ 23,342 • ❤️ 1,427 • 7d ago
+⬇️ 620,206 • ❤️ 12,560 • 23d ago
 
 ---
 
@@ -433,7 +425,7 @@ Nora and Emma AI from Nuance Labs 2027 Predictions. They are freaking some peopl
 
 `image-text-to-text` `29.8B`
 
-⬇️ 106,653 • ❤️ 2,536 • 12d ago
+⬇️ 106,653 • ❤️ 2,569 • 12d ago
 
 ---
 
@@ -443,7 +435,17 @@ Nora and Emma AI from Nuance Labs 2027 Predictions. They are freaking some peopl
 
 `text-to-video` `482.3B`
 
-⬇️ 1,113 • ❤️ 627 • 1d ago
+⬇️ 1,113 • ❤️ 651 • 2d ago
+
+---
+
+**[GLM-5.4](https://huggingface.co/zai-org/GLM-5.4)**
+
+*Z.ai*
+
+`image-text-to-text` `754.0B`
+
+⬇️ 23,342 • ❤️ 1,442 • 3h ago
 
 ---
 
@@ -453,7 +455,17 @@ Nora and Emma AI from Nuance Labs 2027 Predictions. They are freaking some peopl
 
 `text-to-speech` `37.0M`
 
-⬇️ 19,390 • ❤️ 920 • 1d ago
+⬇️ 19,390 • ❤️ 953 • 1d ago
+
+---
+
+**[Ling-3.3-flash](https://huggingface.co/inclusionAI/Ling-3.3-flash)**
+
+*inclusionAI*
+
+`image-text-to-text` `564.5B`
+
+⬇️ 6,402 • ❤️ 653 • 1d ago
 
 ---
 
@@ -463,17 +475,7 @@ Nora and Emma AI from Nuance Labs 2027 Predictions. They are freaking some peopl
 
 `image-text-to-text`
 
-⬇️ 60,383 • ❤️ 3,259 • 9d ago
-
----
-
-**[Hy4.1-flash](https://huggingface.co/tencent/Hy4.1-flash)**
-
-*Tencent*
-
-`image-text-to-text` `220.3B`
-
-⬇️ 10,681 • ❤️ 746 • 6d ago
+⬇️ 60,383 • ❤️ 3,275 • 9d ago
 
 ---
 
@@ -488,7 +490,7 @@ Nora and Emma AI from Nuance Labs 2027 Predictions. They are freaking some peopl
 
 MinerU2.5, a 1.2B-parameter document parsing vision-language model, achieves state-of-the-art recognition accuracy with computational efficiency through a coarse-to-fine parsing strategy.
 
-▲ 186 • 💬 3 • ⭐ 89,668 • 15mo ago
+▲ 187 • 💬 3 • ⭐ 89,668 • 15mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2509.22186) • [💻 code](https://github.com/opendatalab/MinerU) • [🔗 project](https://opendatalab.github.io/MinerU/)
 
@@ -516,23 +518,9 @@ A new parametric human head model called GNM integrates high-resolution 3D scans
 
 Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a selected subset) into compact, behavior-preserving implementations that cut downstream token cost. nanolize separates rewriting from verification. An agent rewrites the repository from scratch using a behavioral specification of the original. Tests and baseline outputs on the original repository are strengthened and frozen as behavior checks before testing any new code, verifying that the rewrite preserves the selected behavior. Across nine open-source repositories, including Detectron2, a well-known, large-scale computer vision framework, nanolize reduces code size measured in tokens by 45.3% on average while passing all 715 frozen behavior checks. Across 14 additional repositories spanning seven languages (including C, C++, Rust and Go), code size falls by 58.8% on average, passing all 603 frozen checks. On separate downstream Detectron2 understanding tasks, agents use 36.5% fewer tokens with the rewrite than with the original.
 
-▲ 33 • 💬 3 • ⭐ 4,620 • 24d ago
+▲ 33 • 💬 3 • ⭐ 4,679 • 24d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.10354) • [💻 code](https://github.com/NVlabs/nanolize) • [🔗 project](https://nvlabs.github.io/nanolize/)
-
----
-
-**[Marlin: Recurrent KV Memory for Looped Language Models](https://huggingface.co/papers/2612.39723)**
-
-*Konstantinos Sarantinos, Gregory Sarantinos*
-
-🏢 Simeron Technologies
-
-A parameter-free recurrent key-value memory mechanism aligns hidden states to the input embedding manifold and stores them in virtual prefix slots, enabling pretrained looped Transformers to perform multi-hop reasoning without chain-of-thought.
-
-▲ 0 • 💬 0 • ⭐ 363 • 8d ago
-
-[🎓 arXiv](https://arxiv.org/abs/2612.39723) • [💻 code](https://github.com/simeronAI/marlin)
 
 ---
 
@@ -544,9 +532,23 @@ A parameter-free recurrent key-value memory mechanism aligns hidden states to th
 
 Harness² improves agent execution harnesses through recursive task-level refinement and continual harness-level learning, boosting performance across benchmarks without ground-truth verifiers.
 
-▲ 84 • 💬 5 • ⭐ 34,079 • 2mo ago
+▲ 84 • 💬 5 • ⭐ 34,285 • 2mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2610.14224) • [💻 code](https://github.com/google-research/harness2) • [🔗 project](https://harness2.github.io/)
+
+---
+
+**[Marlin: Recurrent KV Memory for Looped Language Models](https://huggingface.co/papers/2612.39723)**
+
+*Konstantinos Sarantinos, Gregory Sarantinos*
+
+🏢 Simeron Technologies
+
+A parameter-free recurrent key-value memory mechanism aligns hidden states to the input embedding manifold and stores them in virtual prefix slots, enabling pretrained looped Transformers to perform multi-hop reasoning without chain-of-thought.
+
+▲ 0 • 💬 0 • ⭐ 415 • 8d ago
+
+[🎓 arXiv](https://arxiv.org/abs/2612.39723) • [💻 code](https://github.com/simeronAI/marlin)
 
 ---
 
@@ -558,7 +560,7 @@ Harness² improves agent execution harnesses through recursive task-level refine
 
 A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.
 
-▲ 126 • 💬 10 • ⭐ 15,399 • 1mo ago
+▲ 127 • 💬 10 • ⭐ 15,475 • 1mo ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.02442) • [💻 code](https://github.com/microsoft/FreeHand) • [🔗 project](https://microsoft.github.io/FreeHand/)
 
@@ -568,13 +570,25 @@ A general-purpose agent harness that gives models a shell, memory, and a meter w
 
 *Yanghao Wang, Hongrui Wang, Dong Liang et al. (20 authors)*
 
-🏢 HUAWEI Noah's Ark Lab
+🏢 YiMu
 
 A family of interactive video generation models, starting with YiMu v1, enables real-time audiovisual avatar generation with synchronized speech and video controlled by text instructions.
 
-▲ 90 • 💬 2 • ⭐ 95 • 3d ago
+▲ 111 • 💬 2 • ⭐ 112 • 3d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.45409) • [💻 code](https://github.com/YiMu-VidGen/YiMu) • [🔗 project](https://yimu-vidgen.github.io/v1/)
+
+---
+
+**[TradingAgents: Multi-Agents LLM Financial Trading Framework](https://huggingface.co/papers/2412.20138)**
+
+*Yijia Xiao, Edward Sun, Di Luo et al. (4 authors)*
+
+A multi-agent framework using large language models for stock trading simulates real-world trading firms, improving performance metrics like cumulative returns and Sharpe ratio.
+
+▲ 179 • 💬 6 • ⭐ 128,042 • 24mo ago
+
+[🎓 arXiv](https://arxiv.org/abs/2412.20138) • [💻 code](https://github.com/tauricresearch/tradingagents)
 
 ---
 
@@ -586,21 +600,9 @@ A family of interactive video generation models, starting with YiMu v1, enables 
 
 Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present GWM-Elysium-v1, an Agent-Driven Real-Time Omni Streaming Interactive World Model that unifies agent-based planning with real-time audiovisual generation. At its core, we co-design the Omni Planner and Omni Streaming Renderer around a stateful multimodal reference sequence, a unified control protocol that connects high-level intentions with fine-grained generation while preserving persistent world state across interactions. To make this capability practical for real-time interaction, we transform a bidirectional base model into a few-step, controllable causal omni-streaming renderer shared across seven tasks. Furthermore, to ensure coherent and responsive interactions, we introduce segment-aligned scoring with pre-switch frame context, reducing the seam break rate from 17.5% to 0.6% across 238 multi-turn sessions, and integrate real-time serving and spatial rendering for geometrically consistent spatial streaming interactions. GWM-Elysium-v1 outperforms its bidirectional base model across all five benchmarks, surpasses specialist editors and renderers, and achieves the top ranking on RefVIE-Bench, WorldDraft, and the generalization split of SolarRenderer-Bench, ahead of leading commercial models. These results demonstrate the potential of agent-driven omni-streaming generation as a unified foundation for interactive world modeling, opening up new possibilities for live creation, conversational avatars, spatial exploration, embodied play, and immersive interactive experiences.
 
-▲ 175 • 💬 2 • ⭐ 79 • 3d ago
+▲ 339 • 💬 2 • ⭐ 86 • 3d ago
 
 [🎓 arXiv](https://arxiv.org/abs/2612.45408) • [💻 code](https://github.com/OpenGWM/GWM-Elysium) • [🔗 project](https://opengwm.github.io/GWM-Elysium-v1)
-
----
-
-**[TradingAgents: Multi-Agents LLM Financial Trading Framework](https://huggingface.co/papers/2412.20138)**
-
-*Yijia Xiao, Edward Sun, Di Luo et al. (4 authors)*
-
-A multi-agent framework using large language models for stock trading simulates real-world trading firms, improving performance metrics like cumulative returns and Sharpe ratio.
-
-▲ 178 • 💬 6 • ⭐ 127,981 • 24mo ago
-
-[🎓 arXiv](https://arxiv.org/abs/2412.20138) • [💻 code](https://github.com/tauricresearch/tradingagents)
 
 ---
 
@@ -628,7 +630,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 `Rust` `3d` `3mf` `ai-agents` `cad` `gltf`
 
-⭐ 42.5k • 🔱 3.3k • 1d ago
+⭐ 42.8k • 🔱 3.3k • 1d ago
 
 ---
 
@@ -636,7 +638,7 @@ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative 
 
 MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating
 
-⭐ 26.4k • 🔱 762 • 2d ago
+⭐ 26.5k • 🔱 764 • 2d ago
 
 ---
 
@@ -646,7 +648,7 @@ Your own uncensored AI on your computer or phone. One command checks your device
 
 `Python` `abliterated` `cli` `gguf` `llm` `local-ai`
 
-⭐ 9.9k • 🔱 1.1k • 2d ago
+⭐ 9.9k • 🔱 1.1k • 3d ago
 
 ---
 
@@ -656,7 +658,7 @@ AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone a
 
 `Go`
 
-⭐ 8.3k • 🔱 1.3k • 1h ago
+⭐ 8.4k • 🔱 1.3k • 47m ago
 
 ---
 
@@ -666,7 +668,7 @@ Next-generation open-source framework for long-running, self-improving autonomou
 
 `TypeScript` `agent-framework` `ai-agents` `autonomous-agents` `mcp` `multi-agent`
 
-⭐ 8.2k • 🔱 175 • 1h ago
+⭐ 8.3k • 🔱 175 • 11m ago
 
 ---
 
@@ -676,7 +678,7 @@ Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, K
 
 `HTML` `agent-skills` `claude-code` `claude-skills` `code-animation` `codex`
 
-⭐ 8.0k • 🔱 1.3k • 1d ago
+⭐ 8.1k • 🔱 1.3k • 5h ago
 
 ---
 
@@ -686,7 +688,7 @@ The reverse engineering engine built for AI agents. Decompile whole binaries in 
 
 `Rust`
 
-⭐ 7.4k • 🔱 939 • 2d ago
+⭐ 7.4k • 🔱 945 • 2d ago
 
 ---
 
@@ -696,7 +698,7 @@ A 3D modeling, lighting and rendering engine for AI agents. One small file, no d
 
 `Python` `3d` `agents` `ai-agents` `cad` `llm-tools`
 
-⭐ 5.2k • 🔱 498 • 8h ago
+⭐ 5.3k • 🔱 509 • 15h ago
 
 ---
 
@@ -706,7 +708,7 @@ There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen A
 
 `TypeScript` `ai` `app` `crdt` `docx` `editor`
 
-⭐ 4.9k • 🔱 281 • 10d ago
+⭐ 5.0k • 🔱 282 • 10d ago
 
 ---
 

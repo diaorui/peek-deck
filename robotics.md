@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-31T01:14:42.368787+00:00'
+updated: '2026-12-31T08:23:12.832169+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- news
 - videos
 - social
+- news
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 31, 2026 01:14 UTC):** Top headline: "XPeng CEO says humanoid robots could become more profitable than its cars" (TechCrunch).
+**Summary (as of Dec 31, 2026 08:22 UTC):** Top headline: "XPeng CEO says humanoid robots could become more profitable than its cars" (TechCrunch).
 
-**Last Updated:** December 31, 2026 at 01:14 UTC  
+**Last Updated:** December 31, 2026 at 08:23 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -122,15 +122,7 @@ TechCrunch • 1d ago
 
 **[Israel Plans One Million Drones in Robotics Warfare Push](https://www.bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push)**
 
-Bloomberg • 1d ago
-
----
-
-**[IDF plans to deploy 10,000 ground robots and 1,000 autonomous naval vessels](https://www.calcalistech.com/ctechnews/article/hjjvjmlg7e)**
-
-A new robotics division will oversee an accelerated procurement drive designed to make autonomous systems an integral part of the military. The plan includes establishing a dedicated robotic unit within every IDF division and tripling the pace of technological development.
-
-CTech by Calcalist • 2d ago
+Bloomberg.com • 1d ago
 
 ---
 
@@ -142,9 +134,11 @@ The Jerusalem Post • 1d ago
 
 ---
 
-**[1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline](https://www.forbes.com/sites/johnkoetsier/2026/12/29/1x-ships-first-neo-humanoid-robots-2-days-ahead-of-deadline/)**
+**[IDF plans to deploy 10,000 ground robots and 1,000 autonomous naval vessels](https://www.calcalistech.com/ctechnews/article/hjjvjmlg7e)**
 
-Forbes • 1d ago
+A new robotics division will oversee an accelerated procurement drive designed to make autonomous systems an integral part of the military. The plan includes establishing a dedicated robotic unit within every IDF division and tripling the pace of technological development.
+
+CTech by Calcalist • 2d ago
 
 ---
 
@@ -152,13 +146,21 @@ Forbes • 1d ago
 
 Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Getting Dumped as 2026 Comes to a Close. Agility Robotics dropped its share price by 7.25 percent on Tuesday to close at $14.71 apiece, as investors continued to cash in on gains after its share price more than doubled this month alone. Since the start […]
 
-Yahoo Finance • 22h ago
+Yahoo Finance • 1d ago
 
 ---
 
-**[China Has Edge Over U.S. as It Races to Bring Robots to Battlefield](https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb)**
+**[1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline](https://www.forbes.com/sites/johnkoetsier/2026/12/29/1x-ships-first-neo-humanoid-robots-2-days-ahead-of-deadline/)**
 
-WSJ • 2d ago
+Forbes • 1d ago
+
+---
+
+**[Robots can now pinpoint their location without GPS – just by looking around](https://newatlas.com/robotics/meridian-gps-free-navigation-system-robots/)**
+
+If dropped in the middle of an unfamiliar town with nothing but an aerial map, many people could figure out where they were within a few minutes. Scientists have now given robots this ability.
+
+New Atlas • 2d ago
 
 ---
 
@@ -166,7 +168,15 @@ WSJ • 2d ago
 
 The AI boom has completely changed life in San Francisco, especially for job seekers
 
-The Guardian • 12h ago
+The Guardian • 19h ago
+
+---
+
+**[Disney Leaned Hard Into AI and Robots in 2026. What Comes Next?](https://www.cnet.com/tech/disney-ai-robots-2026-what-next/)**
+
+Disney unveiled AI partnerships and projects all year long, from robots to animatronics to simulated app experiences. But what's coming next?
+
+CNET • 18h ago
 
 ---
 
@@ -178,37 +188,9 @@ Business Insider • 1d ago
 
 ---
 
-**[Disney Leaned Hard Into AI and Robots in 2026. What Comes Next?](https://www.cnet.com/tech/disney-ai-robots-2026-what-next/)**
-
-Disney unveiled AI partnerships and projects all year long, from robots to animatronics to simulated app experiences. But what's coming next?
-
-CNET • 11h ago
-
----
-
 ---
 
 ## YouTube Videos: "robotics"
-
-**[How to Build a Robot That Hates Light (Simplified) #shorts](https://www.youtube.com/watch?v=NvZLPSdj85k)**
-
-What happens when you build a robot that absolutely hates light? Using an Arduino Nano, two light-dependent resistors and ...
-
-📺 Interesting Science(IS)
-
-👁️ 22K • 👍 508 • 💬 7 • ⏱️ 0:50 • 1d ago
-
----
-
-**[Why we can&#39;t accept this $6,999 robot](https://www.youtube.com/watch?v=Tlnz6DubN-c)**
-
-We get an email from a company wanting to sell us a robot but something weird is going on…Merch at ...
-
-📺 Evan and Katelyn Extras
-
-👁️ 223K • 👍 7K • 💬 708 • ⏱️ 6:38 • 1d ago
-
----
 
 **[The jobs humanoid robots could soon be doing in factories and warehouses](https://www.youtube.com/watch?v=et8BModEVFg)**
 
@@ -216,67 +198,63 @@ Humanoid robots are improving fast, but machines that can rival humans in the re
 
 📺 Sky News
 
-👁️ 91K • 👍 375 • 💬 105 • ⏱️ 5:11 • 3d ago
+👁️ 91K • 👍 377 • 💬 109 • ⏱️ 5:11 • 4d ago
 
 ---
 
-**[How to Build a Humanoid Robot (Simplified) #shorts](https://www.youtube.com/watch?v=h6eikKwdCRI)**
+**[My robot doesn&#39;t know his own name #esp32 #robotics](https://www.youtube.com/watch?v=rr31JAfh2Gw)**
 
-Put two robot arms on a body, and you got a humanoid robot. Well, almost. Here are the main parts of a humanoid robot in about a ...
+Pebble's laptop does his listening, and it doesn't always hear "Pebble". So his code has a list of wrong names he still answers to: ...
 
-📺 Quack Mechanics
+📺 Hollowbit labs
 
-👁️ 19K • 👍 742 • 💬 17 • ⏱️ 1:08 • 3d ago
-
----
-
-**[How to Build a Self-Balancing Robot (Simplified) #shorts](https://www.youtube.com/watch?v=fqqhlDVheGo)**
-
-Take two wheels, add some motors and a battery, and congratulations… you've built a very expensive domino. But what if we ...
-
-📺 Interesting Science(IS)
-
-👁️ 25K • 👍 324 • 💬 6 • ⏱️ 0:57 • 6d ago
+👁️ 63K • 👍 938 • 💬 146 • ⏱️ 0:19 • 1d ago
 
 ---
 
-**[Remember These CES Robots? Here&#39;s What They Can Do Now](https://www.youtube.com/watch?v=GFcMqjlrjMA)**
+**[Millions of robots are coming for humans and nobody’s talking about it.](https://www.youtube.com/watch?v=E4DunhBgdcI)**
 
-With CES approaching, get caught up on everything the robots we saw last year have been up to since. You can find the products ...
+📺 IDK Show
 
-📺 CNET
-
-👁️ 47K • 👍 580 • 💬 49 • ⏱️ 2:31 • 3d ago
+👁️ 100K • 👍 1K • 💬 131 • ⏱️ 1:18 • 4d ago
 
 ---
 
-**[XPENG IRON: The Humanoid Robot Everyone Thought Was Fake #shorts #IRONRobot](https://www.youtube.com/watch?v=WJQAY94fZ4o)**
+**[🎄Talking War Robots — Plans &amp; Ideas for 2027](https://www.youtube.com/watch?v=Yijw6R02in8)**
 
-XPENG's IRON humanoid robot looked so human that people suspected someone was inside the suit. To prove them wrong, the ...
+Happy holidays, Commanders! In our final episode of the year, we are sharing an early sneak peek at what is in the works for ...
 
-📺 Sachin Bhardwaj
+📺 War Robots [WR]
 
-👁️ 58K • 👍 521 • 💬 85 • ⏱️ 1:09 • 2d ago
-
----
-
-**[These robots are too good now 😳 #ishowspeed](https://www.youtube.com/watch?v=AswPvFLU4mU)**
-
-iShowSpeed was streaming when he met a robot that can actually does better high jump an dlong jump than him and this leaves ...
-
-📺 Nexxo Recaps
-
-👁️ 187K • 👍 2K • 💬 16 • ⏱️ 0:58 • 1d ago
+👁️ 36K • 👍 2K • 💬 583 • ⏱️ 8:50 • 18h ago
 
 ---
 
-**[How robots evolved in 2026: From helping with household chores to their own Olympics](https://www.youtube.com/watch?v=pHTfpGNdTQ0)**
+**[A Robot Caught My Eye After the Toy Chase! #robot #robotics #smartrobot #ruko #shorts](https://www.youtube.com/watch?v=Xu9fxNsIOS8)**
 
-Humanoid robots have made significant strides in 2026. From helping with household chores to sprinting 100 meters at their own ...
+📺 Smarttoy Ruko
 
-📺 Associated Press
+👁️ 35K • 👍 217 • 💬 1 • ⏱️ 0:21 • 16h ago
 
-👁️ 17K • 👍 66 • 💬 14 • ⏱️ 1:34 • 5d ago
+---
+
+**[The Tokyo Robots Supervised From Manila](https://www.youtube.com/watch?v=iQ6AQratR2U)**
+
+When a bottle falls over in a Tokyo convenience store, somebody in Manila puts on a VR headset and stands it back up. When a ...
+
+📺 Sam's POV
+
+👁️ 396K • 👍 11K • 💬 565 • ⏱️ 1:55 • 2d ago
+
+---
+
+**[THIS HOME ROBOT JUST RAN ACROSS A SALT DESERT](https://www.youtube.com/watch?v=lUaBlgkjIdE)**
+
+A home robot just went for a run across the Bonneville Salt Flats in Utah, and it stayed on its feet the whole way. In 2025, the same ...
+
+📺 DON BARBAROSSA
+
+👁️ 50K • 👍 790 • 💬 63 • ⏱️ 0:26 • 1d ago
 
 ---
 
@@ -285,6 +263,26 @@ Humanoid robots have made significant strides in 2026. From helping with househo
 📺 ExtraOrdinary
 
 👁️ 48K • 👍 2K • 💬 89 • ⏱️ 0:43 • 1d ago
+
+---
+
+**[This Robot Cut His Hair… and Gave Him a Mullet](https://www.youtube.com/watch?v=gNy1yxtV4Xw)**
+
+This robot cuts hair with real SCISSORS... and on its first dry run, it ripped his hair out. Original build: Stuff Made Here ...
+
+📺 AwesomeBuilds
+
+👁️ 40K • 👍 658 • 💬 6 • ⏱️ 0:46 • 2d ago
+
+---
+
+**[What happens when an AI robot starts making decisions beyond human control? 🤖](https://www.youtube.com/watch?v=IZO0lNwOoBI)**
+
+What happens when an AI robot starts making decisions beyond human control? In Part 2, the story takes a darker turn.
+
+📺 AMIT KISHOR
+
+👁️ 199K • 👍 2K • 💬 47 • ⏱️ 1:23 • 3d ago
 
 ---
 
