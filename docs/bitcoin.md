@@ -3,24 +3,24 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2026-12-31T22:29:42.357930+00:00'
+updated: '2027-01-01T03:07:28.733795+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- videos
-- news
 - social
+- news
 - cryptocurrency
+- videos
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Dec 31, 2026 22:29 UTC):** Bitcoin price is $49,508.80. Price change: -0.8% (24h), -0.6% (7d), -15.9% (30d), -41.5% (90d), -44.2% (1y). Market cap is $998.31B (rank #1). All-time high is $126,080.00 (-60.7% from current price). Crypto Fear & Greed Index is 19 (Extreme Fear). Top headline: "Bitcoin Has Flunked Every Test" (WSJ).
+**Summary (as of Jan 01, 2027 03:07 UTC):** Bitcoin price is $48,956.43. Price change: -3.9% (24h), +0.1% (7d), -6.6% (30d), -42.9% (90d), -45.1% (1y). Market cap is $992.26B (rank #1). All-time high is $126,080.00 (-60.9% from current price). Crypto Fear & Greed Index is 19 (Extreme Fear). Top headline: "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes" (CoinDesk).
 
-**Last Updated:** December 31, 2026 at 22:29 UTC  
+**Last Updated:** January 01, 2027 at 03:07 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,33 +40,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $49,508.80
+### $48,956.43
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** -0.8%  
-**7d:** -0.6%  
-**30d:** -15.9%  
-**90d:** -41.5%  
-**1y:** -44.2%  
+**24h:** -3.9%  
+**7d:** +0.1%  
+**30d:** -6.6%  
+**90d:** -42.9%  
+**1y:** -45.1%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $998.31B
+**Market Cap:** $992.26B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--60.7%
+-60.9%
 
 **All-Time Low:** $67.81
-+73055.9%
++72612.0%
 
 ---
 
@@ -157,39 +157,57 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
-**[Bitcoin Has Flunked Every Test](https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee)**
-
-WSJ • 11h ago
-
----
-
 **['NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes](https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes)**
 
-CoinDesk • 49m ago
+CoinDesk • 5h ago
 
 ---
 
-**[The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared.](https://www.businessinsider.com/stock-market-recap-2026-sp500-dow-dollar-oil-bitcoin-bonds-2026-12)**
+**[Bitcoin Has Flunked Every Test](https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee)**
 
-The Iran war sent oil prices soaring, the Fed went back to hiking rates, and bitcoin sank. See how 2026 played out in charts.
-
-Business Insider • 1h ago
+WSJ • 16h ago
 
 ---
 
-**[Bitcoin Fell Below $50,000. I Still Think It Will Top $100K by the End of 2027.](https://www.fool.com/investing/2026/12/31/bitcoin-fell-below-usd50-000-i-still-think-it-will-top-usd100k-by-the-end-of-2027/)**
+**[Bitcoin Enters 2027 Facing Two Major Technological Threats — Cybersecurity Experts Explain Why One Is Already Here](https://finance.yahoo.com/markets/crypto/articles/bitcoin-enters-2027-facing-two-110005913.html)**
 
-Longtime Bitcoin investors have seen this story before: a crash and then a spectacular recovery.
+As 2026 draws to a close, mounting anxieties over AI and quantum computing vulnerabilities continue to cast a shadow over Bitcoin (CRYPTO: BTC). Whether 2027 will see these headwinds ease remains uncertain. Risk Exposure Stays Elevated Dr. Garfield Jones, former Homeland Security strategist at the Cybersecurity and Infrastructure Security Agency—a federal agency that helps protect U.S. government networks and shares alerts, patches, and tools with businesses and state teams—told Benzinga that Bi
 
-The Motley Fool • 1h ago
+Yahoo Finance • 1d ago
 
 ---
 
-**[Claude Predicts How Much Bitcoin Could Gain in the Next Halving Cycle](https://finance.yahoo.com/markets/crypto/articles/claude-predicts-much-bitcoin-could-205645025.html)**
+**[Want to Invest in 2026’s Losers? Consider Gold, Bitcoin, Bonds, Natural Gas.](https://www.barrons.com/articles/stocks-investing-bitcoin-gold-china-09a90429)**
 
-Banks keep slashing their Bitcoin targets while an AI model sketches a far bolder peak for the 2028 halving cycle. Quantum threats, ETF outflows, and one make-or-break price level will decide whether that vision holds up.
+Barron's • 6h ago
 
-Yahoo Finance • 1h ago
+---
+
+**[5 storylines that defined markets in 2026, from the SpaceX and Anthropic IPOs to bitcoin's bust](https://www.businessinsider.com/stock-market-2026-review-spacex-anthropic-ipos-ai-oil-bitcoin-2026-12)**
+
+Memory stocks soared, an oil shock fueled inflation, and value trounced growth. Let's recap a wild year for investors.
+
+Business Insider • 16h ago
+
+---
+
+**[Bitcoin Pares Gains From Year-End Quantum Rally](https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993)**
+
+WSJ • 7h ago
+
+---
+
+**[Bitcoin Reclaims $50,000 on Signs of Consensus on New Security](https://www.bloomberg.com/news/articles/2026-12-31/bitcoin-reclaims-50-000-on-signs-of-consensus-on-new-security)**
+
+Bloomberg.com • 10h ago
+
+---
+
+**[Bitcoin Briefly Tops $51,000 as Short Sellers Get Squeezed, Zcash and Dash Rally](https://finance.yahoo.com/markets/crypto/articles/bitcoin-briefly-tops-51-000-134300355.html)**
+
+Bitcoin (CRYPTO: $BTC) briefly climbed above $51,000 early Thursday, wiping out nearly $350 million in bets against...
+
+Yahoo Finance • 13h ago
 
 ---
 
@@ -201,31 +219,11 @@ CNBC • 1d ago
 
 ---
 
-**[Bitcoin Pares Gains From Year-End Quantum Rally](https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993)**
+**[CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments](https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106)**
 
-WSJ • 3h ago
+Bitcoin could struggle to reach even $74,000 if there are delays over its post-quantum upgrade, the firm said.
 
----
-
-**[Bitcoin Reclaims $50,000 on Signs of Consensus on New Security](https://www.bloomberg.com/news/articles/2026-12-31/bitcoin-reclaims-50-000-on-signs-of-consensus-on-new-security)**
-
-Bloomberg • 5h ago
-
----
-
-**[Bitcoin Briefly Tops $51,000 as Short Sellers Get Squeezed, Zcash and Dash Rally](https://finance.yahoo.com/markets/crypto/articles/bitcoin-briefly-tops-51-000-134300355.html)**
-
-Bitcoin (CRYPTO: $BTC) briefly climbed above $51,000 early Thursday, wiping out nearly $350 million in bets against...
-
-Yahoo Finance • 8h ago
-
----
-
-**[How AI and Quantum Fears Crashed Bitcoin in 2026](https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026)**
-
-In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened.
-
-Decrypt • 6h ago
+The Block • 8h ago
 
 ---
 
@@ -247,6 +245,12 @@ Artificial intelligence is revealing the digital currency’s greatest strength 
 
 ---
 
+**[Bitcoin Has Flunked Every Test](https://news.ycombinator.com/item?id=51139032)**
+
+⬆️ 6 • 💬 2 • 5h ago • [wsj.com](https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee)
+
+---
+
 **[China plans to ban Bitcoin mining hardware production, sales, and storage](https://news.ycombinator.com/item?id=51117830)**
 
 Proposed restrictions in China could force world's largest suppliers to move manufacturing of Bitcoin miners overseas.
@@ -257,7 +261,7 @@ Proposed restrictions in China could force world's largest suppliers to move man
 
 **[Satoshi Nakamoto May Have Mined Early Bitcoin with a PS3](https://news.ycombinator.com/item?id=51126886)**
 
-⬆️ 5 • 💬 1 • 21h ago • [gizmodo.com](https://gizmodo.com/satoshi-nakamoto-may-have-mined-early-bitcoin-with-a-ps3-2000859093)
+⬆️ 5 • 💬 1 • 1d ago • [gizmodo.com](https://gizmodo.com/satoshi-nakamoto-may-have-mined-early-bitcoin-with-a-ps3-2000859093)
 
 ---
 
@@ -266,12 +270,6 @@ Proposed restrictions in China could force world's largest suppliers to move man
 A folder of static files as a bootable x86-64 HTTPS server of a few KB. Serves https://15kb.org/ - FileSherlock/k15
 
 ⬆️ 3 • 💬 2 • 5d ago • [GitHub](https://github.com/FileSherlock/k15/tree/bounty)
-
----
-
-**[Bitcoin Has Flunked Every Test](https://news.ycombinator.com/item?id=51139032)**
-
-⬆️ 3 • 💬 1 • 1h ago • [wsj.com](https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee)
 
 ---
 
@@ -291,7 +289,7 @@ The rumors of Bitcoin’s death have been greatly exaggerated… again. For some
 
 **[Bitcoin Is Almost 18. It's Having a Midlife Crisis](https://news.ycombinator.com/item?id=51129490)**
 
-⬆️ 2 • 💬 0 • 15h ago • [wsj.com](https://www.wsj.com/tech/bitcoin-is-almost-18-its-having-a-midlife-crisis-669f2558)
+⬆️ 2 • 💬 0 • 20h ago • [wsj.com](https://www.wsj.com/tech/bitcoin-is-almost-18-its-having-a-midlife-crisis-669f2558)
 
 ---
 
@@ -305,83 +303,23 @@ The rumors of Bitcoin’s death have been greatly exaggerated… again. For some
 
 ## YouTube Videos: "bitcoin"
 
-**[Bitcoin Breakout: Is $52,000 Next?](https://www.youtube.com/watch?v=i0XD73W1NRQ)**
-
-Pro Trader Drew Dosek breaks down Bitcoin's inverse head and shoulders breakout, the level bulls need to see it close above, ...
-
-📺 Verified Investing
-
-👁️ 3K • 👍 142 • 💬 3 • ⏱️ 11:57 • 2h ago
-
----
-
-**[Bitcoin to $400K? Coinbase Explains What Everyone Missed](https://www.youtube.com/watch?v=OGDZB5WXgFw)**
-
-Bitcoin to $400K? Coinbase Explains What Everyone Missed Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as a new ...
-
-📺 Altcoin Daily
-
-👁️ 49K • 👍 1K • 💬 111 • ⏱️ 12:10 • 23h ago
-
----
-
 **[Bitcoin&#39;s 4 Year Cycle Was RIGHT. Here&#39;s What&#39;s NEXT (2027)](https://www.youtube.com/watch?v=VxsrRm7emdU)**
 
 Is the Bitcoin bear market over yet? The 4 year cycle called for a down year in 2026 and we got one, so here's what history, the ...
 
 📺 Digital Asset News
 
-👁️ 1K • 👍 177 • 💬 6 • ⏱️ 34:43 • 1h ago
+👁️ 7K • 👍 311 • 💬 30 • ⏱️ 34:43 • 5h ago
 
 ---
 
-**[Legendary Trader Predict Crypto Will Explode in 2027.. Here&#39;s How](https://www.youtube.com/watch?v=g40BE6OlPH0)**
+**[Bitcoin Breakout: Is $52,000 Next?](https://www.youtube.com/watch?v=i0XD73W1NRQ)**
 
-Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as a new user on BTCC: ...
+Pro Trader Drew Dosek breaks down Bitcoin's inverse head and shoulders breakout, the level bulls need to see it close above, ...
 
-📺 Altcoin Daily
+📺 Verified Investing
 
-👁️ 83K • 👍 2K • 💬 142 • ⏱️ 10:12 • 1d ago
-
----
-
-**[BITCOIN UPDATE: THIS CHANGES EVERYTHING (for now)!!!](https://www.youtube.com/watch?v=O564LhosmKQ)**
-
-Bitcoin got to 51.7k, US stocks opened red and we gave it all back, so yeah, bit of a letdown. We did still set a new high though, ...
-
-📺 BroFi
-
-👁️ 656 • 👍 36 • 💬 1 • ⏱️ 22:01 • 3h ago
-
----
-
-**[We Just Got News That No Bitcoin Or Crypto Investor Wants To Hear And It Will Change The Market](https://www.youtube.com/watch?v=LGzRUYHRehU)**
-
-I'm not sure if everyone noticed but something insane was just announced in the crypto market and its going to literally affect every ...
-
-📺 Money Rules - Investing Tips 
-
-👁️ 19K • 👍 1K • 💬 240 • ⏱️ 24:54 • 9h ago
-
----
-
-**[Quantum Bitcoin hacks are a long way off, says Miller Value Partners&#39; Bill Miller IV](https://www.youtube.com/watch?v=nvgnfeBN5cw)**
-
-Bill Miller IV, chairman and CIO at Miller Value Partners, joins 'Squawk Box' to discuss Bitcoin's prospects in 2027, the slump in ...
-
-📺 CNBC Television
-
-👁️ 6K • 👍 65 • 💬 17 • ⏱️ 3:36 • 9h ago
-
----
-
-**[Michael Saylor :&quot;Bitcoin Bull Run Is About To Shock The Entire World&quot;](https://www.youtube.com/watch?v=kwAgch71IV8)**
-
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
-
-📺 Crypto Nutshell
-
-👁️ 9K • 👍 102 • 💬 23 • ⏱️ 27:25 • 18h ago
+👁️ 8K • 👍 177 • 💬 4 • ⏱️ 11:57 • 7h ago
 
 ---
 
@@ -391,7 +329,57 @@ Sign up for my free newsletter → https://www.joeconsorti.com/home#newsletter G
 
 📺 Joe Consorti
 
-👁️ 11K • 👍 628 • 💬 71 • ⏱️ 14:37 • 8h ago
+👁️ 14K • 👍 701 • 💬 81 • ⏱️ 14:37 • 13h ago
+
+---
+
+**[Bitcoin to $400K? Coinbase Explains What Everyone Missed](https://www.youtube.com/watch?v=OGDZB5WXgFw)**
+
+Bitcoin to $400K? Coinbase Explains What Everyone Missed Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as a new ...
+
+📺 Altcoin Daily
+
+👁️ 53K • 👍 1K • 💬 114 • ⏱️ 12:10 • 1d ago
+
+---
+
+**[Crypto Expert’s Bold Bitcoin Prediction for 2027 + The AI Threat](https://www.youtube.com/watch?v=LMCXk4Txf_Q)**
+
+I've been through three Bitcoin bear markets, and what matters to me is whether the fundamentals are still intact. I sit down with ...
+
+📺 Anthony Scaramucci
+
+👁️ 26K • 👍 492 • 💬 97 • ⏱️ 34:18 • 10h ago
+
+---
+
+**[3 Signs Suggest Bitcoin’s Sell-Off Is Setting Up Its Next Major Rally](https://www.youtube.com/watch?v=kNhKwjMLqcI)**
+
+Our newest crypto analyst just started building his portfolio. With the market down, which tokens is he buying first? You can see his ...
+
+📺 Milk Road
+
+👁️ 7K • 👍 106 • 💬 20 • ⏱️ 43:20 • 7h ago
+
+---
+
+**[BITCOIN LIQUIDATIONS: DON&#39;T GET TRAPPED (Prepare Now)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=wilP_FJ9f0c)**
+
+BITCOIN LIQUIDATIONS: DON'T GET TRAPPED (Prepare Now)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+
+📺 Crypto World
+
+👁️ 6K • 👍 182 • 💬 38 • ⏱️ 24:45 • 5h ago
+
+---
+
+**[Legendary Trader Predict Crypto Will Explode in 2027.. Here&#39;s How](https://www.youtube.com/watch?v=g40BE6OlPH0)**
+
+Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as a new user on BTCC: ...
+
+📺 Altcoin Daily
+
+👁️ 87K • 👍 2K • 💬 146 • ⏱️ 10:12 • 2d ago
 
 ---
 
@@ -401,7 +389,17 @@ Coinbase's Christmas Day hack saw an estimated $86 million stolen from corporate
 
 📺 Simply Bitcoin
 
-👁️ 40K • 👍 1K • 💬 67 • ⏱️ 14:18 • 1d ago
+👁️ 40K • 👍 2K • 💬 67 • ⏱️ 14:18 • 2d ago
+
+---
+
+**[If You Watch One Bitcoin Video Before 2027, Just Watch This](https://www.youtube.com/watch?v=715xhUPDil0)**
+
+Bitcoin is facing a brutal bear market, and the Bitcoin Boomers discuss what this downturn means for the mining industry and the ...
+
+📺 Simply Bitcoin
+
+👁️ 39K • 👍 973 • 💬 69 • ⏱️ 12:18 • 2d ago
 
 ---
 

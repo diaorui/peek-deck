@@ -5,34 +5,14 @@
   "search_query": "robotics",
   "articles": [
     {
-      "headline": "OpenAI-backed robot company 1X is shipping its humanoids \u2014 only to friends and family",
-      "source": "Business Insider",
-      "source_url": "https://www.businessinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMEtVNUhZZEs2dHV3VlBmVFFhTDgwT2tEVk40bkRXRXk1ZmkyaWlBTldBdkwzLXk5MXprdmVsSGM5T0IzQzZJVnJaeHU1bnVKQjBnN2FGbDBhSzVkUldJWUh0bWhOcm1LY0kybGhsWWNXRjQtaGVNdzE1eC0wQi1XeF8zMTdlSkxKUDNBUW0xVUdTNjNON0MzOHBlS1M3anRKajZnMDNVVS1PNW8?oc=5",
-      "pub_date": 1798585680.0,
-      "article_url": "https://www.businessinsider.com/1x-shipping-household-neo-robot-to-friends-and-family-teleoperation-2026-12",
-      "image": "https://i.insider.com/6b342cb10d57e526fdfcf684?width=1200&format=jpeg",
-      "description": "The robotics startup says it has begun sending deliveries of its Neo robot, and ditched its plan to have human operators remotely control them."
-    },
-    {
-      "headline": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOFhqOGxCRDRfT05HU2d3UWczY1pGM1NuM1pObGhzeEpNNkViUGJKNnFrYnZQTzFHd0JKa29WUVRTTHhVd2tacWphZ1B3dnVIV0FsX3AwSlhMREhreG8tWjVROURDdUFtY29lUDVpQklPUlhkWVpsemN2TGxHZUthQnJsUmR3YkVodGE1Y0hPLXJtWTl4d2hxMUVTT0tGc1VXXzBpWUZiZGEyVXlW?oc=5",
-      "pub_date": 1798575300.0,
-      "article_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
-      "description": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company\u2019s humanoid robotics business to generate more profit than its automotive business within three to four years."
-    },
-    {
-      "headline": "1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3hCbVAtS2U4YjB5WkZ2eFF1X2NTaHhDdW9PTmRCRWwwTkE5X0FLcVR5Z3ZWaWJwVWMzeUxvYmhxZkdyeWxCdHhkSFhzZ0VGN19lcm85bHdSN3F5aG1MY1JVU0VkRFpubldFai11Vkw0bGRGSlQ3RjB4bE9kZXJURmNLX0NrN21KbjVNUDdLeWstTU5YbWc5TWRFdXdWRWY3QkxnMlo0WldZLVJLYlJ5ZnJGbw?oc=5",
-      "pub_date": 1798588291.0,
-      "article_url": "https://www.forbes.com/sites/johnkoetsier/2026/12/29/1x-ships-first-neo-humanoid-robots-2-days-ahead-of-deadline/",
-      "image": null,
-      "description": null
+      "headline": "Xiaomi robots fold 3,294 boxes in 20-hour factory run powered by new foundation model",
+      "source": "Interesting Engineering",
+      "source_url": "https://interestingengineering.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaDRaanpoRWlIb0VhdDFWR1JVd2VkNjFfWENsLXVoZ0Q4akxyVVdaenZBd0lXeFNJbWZYX0FXRUdjck1iaFNWSVR6dWNZclJUN2dIdG9iM0o1aXhVRDF0NzAxZ0JlTmJoaFRjWjRzRG9oSWRaS3NxTnZGb0pJekl0N3FnSjZZNXkwTHdFeG56UmhVTVF5cDRwMVNUeUhHbXZvWGRPT1JB?oc=5",
+      "pub_date": 1798671180.0,
+      "article_url": "https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/xiaomi-robotics-2.jpg",
+      "description": "Xiaomi's new generalist robot model is designed to handle a wider range of tasks in diverse settings and operate reliably in the real world."
     },
     {
       "headline": "Israel Plans One Million Drones in Robotics Warfare Push",
@@ -43,6 +23,26 @@
       "article_url": "https://www.bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push",
       "image": null,
       "description": null
+    },
+    {
+      "headline": "Agility Robotics (AGLT) Loses Big Ahead of 2027. Here\u2019s Why",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ0VNTU9mRnlvMHlSWnNHejZER0U5UndvaURvcGN0bEd5aTllWHFBUlBMVXJZSzZ2OGdoV2phdmZxdFVJUk42ZGxwdEM4cjB0SktVd2pFNllBNTBhSTZGN2Y3Z0VGRVNrelpSTUJfbHg2NUo0UldEMjRwTlE1UVJnekxQWXVCZTFQc3FzYWhPRVJFTFo2cHA3cGVaUnU?oc=5",
+      "pub_date": 1798598489.0,
+      "article_url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-loses-big-022436578.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/501b3daad979720042efc4073ecdfa88f9bb73c7e29a9afa823b43c2d2b888de/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F2a33a08bbcbb7905f52b9b61aa84e6a5.jpg",
+      "description": "Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Getting Dumped as 2026 Comes to a Close. Agility Robotics dropped its share price by 7.25 percent on Tuesday to close at $14.71 apiece, as investors continued to cash in on gains after its share price more than doubled this month alone. Since the start [\u2026]"
+    },
+    {
+      "headline": "OpenAI-backed robot company 1X is shipping its humanoids \u2014 only to friends and family",
+      "source": "Business Insider",
+      "source_url": "https://www.businessinsider.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMEtVNUhZZEs2dHV3VlBmVFFhTDgwT2tEVk40bkRXRXk1ZmkyaWlBTldBdkwzLXk5MXprdmVsSGM5T0IzQzZJVnJaeHU1bnVKQjBnN2FGbDBhSzVkUldJWUh0bWhOcm1LY0kybGhsWWNXRjQtaGVNdzE1eC0wQi1XeF8zMTdlSkxKUDNBUW0xVUdTNjNON0MzOHBlS1M3anRKajZnMDNVVS1PNW8?oc=5",
+      "pub_date": 1798585680.0,
+      "article_url": "https://www.businessinsider.com/1x-shipping-household-neo-robot-to-friends-and-family-teleoperation-2026-12",
+      "image": "https://i.insider.com/6b342cb10d57e526fdfcf684?width=1200&format=jpeg",
+      "description": "The robotics startup says it has begun sending deliveries of its Neo robot, and ditched its plan to have human operators remotely control them."
     },
     {
       "headline": "Nearly 20,000 trips later, what's next for DC's delivery robots",
@@ -65,6 +65,16 @@
       "description": "Coco Robotics works with Wolt, Uber Eats and DoorDash outside Israel, has registered an Israeli subsidiary but has no known local partners yet"
     },
     {
+      "headline": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOFhqOGxCRDRfT05HU2d3UWczY1pGM1NuM1pObGhzeEpNNkViUGJKNnFrYnZQTzFHd0JKa29WUVRTTHhVd2tacWphZ1B3dnVIV0FsX3AwSlhMREhreG8tWjVROURDdUFtY29lUDVpQklPUlhkWVpsemN2TGxHZUthQnJsUmR3YkVodGE1Y0hPLXJtWTl4d2hxMUVTT0tGc1VXXzBpWUZiZGEyVXlW?oc=5",
+      "pub_date": 1798575300.0,
+      "article_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
+      "description": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company\u2019s humanoid robotics business to generate more profit than its automotive business within three to four years."
+    },
+    {
       "headline": "Kraken Robotics: 2027 Should Make Investors Forget About 2026 (TSXV:PNG:CA)",
       "source": "Seeking Alpha",
       "source_url": "https://seekingalpha.com",
@@ -75,6 +85,16 @@
       "description": "Covelya expands Kraken Robotics' product portfolio and customer access, while maritime defense and autonomous underwater demand support growth."
     },
     {
+      "headline": "1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3hCbVAtS2U4YjB5WkZ2eFF1X2NTaHhDdW9PTmRCRWwwTkE5X0FLcVR5Z3ZWaWJwVWMzeUxvYmhxZkdyeWxCdHhkSFhzZ0VGN19lcm85bHdSN3F5aG1MY1JVU0VkRFpubldFai11Vkw0bGRGSlQ3RjB4bE9kZXJURmNLX0NrN21KbjVNUDdLeWstTU5YbWc5TWRFdXdWRWY3QkxnMlo0WldZLVJLYlJ5ZnJGbw?oc=5",
+      "pub_date": 1798588291.0,
+      "article_url": "https://www.forbes.com/sites/johnkoetsier/2026/12/29/1x-ships-first-neo-humanoid-robots-2-days-ahead-of-deadline/",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "Chinese robots challenge German mechanical engineering in Baden-W\u00fcrttemberg",
       "source": "Le Monde.fr",
       "source_url": "https://www.lemonde.fr",
@@ -83,28 +103,8 @@
       "article_url": "https://www.lemonde.fr/en/economy/article/2026/12/29/in-baden-wurttemberg-chinese-robots-challenge-german-mechanical-engineering_6815107_19.html",
       "image": "https://img.lemde.fr/2026/12/25/0/0/4000/2666/1440/960/60/0/ae914c7_upload-1-sjmlah8r4ct4-abaca-944243-002.jpg",
       "description": "Bosch's former premises in Schw\u00e4bisch Gm\u00fcnd are now home to Estun, a sign of a major shift. In 2026, for the first time, Germany is projected to import more industrial machinery from China than it exports."
-    },
-    {
-      "headline": "Agility Robotics (AGLT) Loses Big Ahead of 2027. Here\u2019s Why",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ0VNTU9mRnlvMHlSWnNHejZER0U5UndvaURvcGN0bEd5aTllWHFBUlBMVXJZSzZ2OGdoV2phdmZxdFVJUk42ZGxwdEM4cjB0SktVd2pFNllBNTBhSTZGN2Y3Z0VGRVNrelpSTUJfbHg2NUo0UldEMjRwTlE1UVJnekxQWXVCZTFQc3FzYWhPRVJFTFo2cHA3cGVaUnU?oc=5",
-      "pub_date": 1798597440.0,
-      "article_url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-loses-big-022436578.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/501b3daad979720042efc4073ecdfa88f9bb73c7e29a9afa823b43c2d2b888de/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F2a33a08bbcbb7905f52b9b61aa84e6a5.jpg",
-      "description": "Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Getting Dumped as 2026 Comes to a Close. Agility Robotics dropped its share price by 7.25 percent on Tuesday to close at $14.71 apiece, as investors continued to cash in on gains after its share price more than doubled this month alone. Since the start [\u2026]"
-    },
-    {
-      "headline": "Disney Leaned Hard Into AI and Robots in 2026. What Comes Next?",
-      "source": "CNET",
-      "source_url": "https://www.cnet.com",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbXQ1RUZsOTdqbEJlQnlZY0VMc2psZF9RUWZ4T2poX3lUdEV6T1hLX25TR0NZYl9kc2tvTVN0Y2hqMXpleEFFMWRwWUNLWTlVdjNodVEwVmRNWkp1RTdjRlNJd1B4VzhWQXc?oc=5",
-      "pub_date": 1798637408.0,
-      "article_url": "https://www.cnet.com/tech/disney-ai-robots-2026-what-next/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Vilo-Vele-Anzellan-seated-1.jpg",
-      "description": "Disney unveiled AI partnerships and projects all year long, from robots to animatronics to simulated app experiences. But what's coming next?"
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-31T22:29:33.435837+00:00"
+  "fetched_at": "2027-01-01T03:07:21.264895+00:00"
 }

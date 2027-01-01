@@ -16,7 +16,7 @@
       "num_comments": 3,
       "published_at": "2025-09-26T06:45:48.000Z",
       "github_repo": "https://github.com/opendatalab/MinerU",
-      "github_stars": 90224,
+      "github_stars": 90593,
       "project_page": "https://opendatalab.github.io/MinerU/"
     },
     {
@@ -35,7 +35,7 @@
       "num_comments": 1,
       "published_at": "2026-07-25T20:00:00.000Z",
       "github_repo": "https://github.com/google/GNM",
-      "github_stars": 11718,
+      "github_stars": 11782,
       "project_page": null
     },
     {
@@ -69,7 +69,7 @@
       "hf_url": "https://huggingface.co/papers/2610.14224",
       "arxiv_url": "https://arxiv.org/abs/2610.14224",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2610.14224.png",
-      "upvotes": 84,
+      "upvotes": 85,
       "num_comments": 5,
       "published_at": "2026-10-08T20:00:00.000Z",
       "github_repo": "https://github.com/google-research/harness2",
@@ -127,11 +127,30 @@
       "arxiv_url": "https://arxiv.org/abs/2612.48821",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48821.png",
       "upvotes": 50,
-      "num_comments": 1,
+      "num_comments": 2,
       "published_at": "2026-12-29T19:00:00.000Z",
       "github_repo": "https://github.com/Accio-org/SkyCUA",
       "github_stars": 78,
       "project_page": "https://accio-org.github.io/SkyCUA"
+    },
+    {
+      "id": "2509.18154",
+      "title": "MiniCPM-V 4.5: Cooking Efficient MLLMs via Architecture, Data, and\n  Training Recipe",
+      "authors": "Tianyu Yu, Zefan Wang, Chongyi Wang et al. (34 authors)",
+      "organization_name": null,
+      "organization_fullname": null,
+      "organization_avatar": null,
+      "summary": "Multimodal Large Language Models (MLLMs) are undergoing rapid progress and\nrepresent the frontier of AI development. However, their training and inference\nefficiency have emerged as a core bottleneck in making MLLMs more accessible\nand scalable. To address the challenges, we present MiniCPM-V 4.5, an 8B\nparameter model designed for high efficiency and strong performance. We\nintroduce three core improvements in model architecture, data strategy and\ntraining method: a unified 3D-Resampler model architecture for highly compact\nencoding over images and videos, a unified learning paradigm for document\nknowledge and text recognition without heavy data engineering, and a hybrid\nreinforcement learning strategy for proficiency in both short and long\nreasoning modes. Comprehensive experimental results in OpenCompass evaluation\nshow that MiniCPM-V 4.5 surpasses widely used proprietary models such as\nGPT-4o-latest, and significantly larger open-source models such as Qwen2.5-VL\n72B. Notably, the strong performance is achieved with remarkable efficiency.\nFor example, on the widely adopted VideoMME benchmark, MiniCPM-V 4.5 achieves\nstate-of-the-art performance among models under 30B size, using just 46.7\\% GPU\nmemory cost and 8.7\\% inference time of Qwen2.5-VL 7B.",
+      "ai_summary": "MiniCPM-V 4.5, a 8B parameter multimodal large language model, achieves high performance and efficiency through a unified 3D-Resampler architecture, a unified learning paradigm, and a hybrid reinforcement learning strategy.",
+      "hf_url": "https://huggingface.co/papers/2509.18154",
+      "arxiv_url": "https://arxiv.org/abs/2509.18154",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2509.18154.png",
+      "upvotes": 64,
+      "num_comments": 4,
+      "published_at": "2025-09-16T15:41:48.000Z",
+      "github_repo": "https://github.com/OpenBMB/MiniCPM-V",
+      "github_stars": 28051,
+      "project_page": null
     },
     {
       "id": "2412.20138",
@@ -151,25 +170,6 @@
       "github_repo": "https://github.com/tauricresearch/tradingagents",
       "github_stars": 128089,
       "project_page": null
-    },
-    {
-      "id": "2612.35593",
-      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-      "authors": "Chang Nie, Xiaoyu Liu, Yuhao Ji et al. (6 authors)",
-      "organization_name": "nanjinguniv",
-      "organization_fullname": "Nanjing University",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/638f706ef1256a80d42880f9/6M6-JzwJGiLxjIJzvCflf.png",
-      "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning. Third, we pair a compact rolling context with on-demand recall of raw interaction history, bounding context length without losing memory details. Coupling these designs enables responsive desktop collaboration and reliable long-horizon computer use. We conduct experiments to validate the effectiveness of MiniSkydive. On desktop tasks, MiniSkydive matches deliberative CUAs on OSWorld-Verified with 18.4% fewer steps while surpassing the real-time CUA Freefall by 28.1%. On our controlled real-time benchmark Skydive-Arena, we reveal a clear gap between current open-source agents and closed-source Skydive, yet MiniSkydive still surpasses the real-time CUA Open-Skydive by 22.6% in normalized score. For streaming interaction on OmniInteract, it outperforms all full-duplex and omni-modal baselines (e.g., Gemini 2.5 Flash Live and MiniCPM-o 4.5) by at least 12.9% in Global IA-QTF1, delivering a more responsive and reliable user experience.",
-      "ai_summary": "",
-      "hf_url": "https://huggingface.co/papers/2612.35593",
-      "arxiv_url": "https://arxiv.org/abs/2612.35593",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.35593.png",
-      "upvotes": 96,
-      "num_comments": 6,
-      "published_at": "2026-12-20T19:00:00.000Z",
-      "github_repo": "https://github.com/MiG-NJU/MiniSkydive",
-      "github_stars": 1838,
-      "project_page": "https://miniskydive.github.io/"
     },
     {
       "id": "2612.45409",
@@ -193,5 +193,5 @@
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2026-12-31T22:29:24.293243+00:00"
+  "fetched_at": "2027-01-01T03:07:10.488856+00:00"
 }

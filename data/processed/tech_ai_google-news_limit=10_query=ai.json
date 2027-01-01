@@ -5,12 +5,12 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.",
+      "headline": "How Elon Musk Copied Anthropic\u2019s A.I. and Got Caught",
       "source": "The New York Times",
       "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81RlZjclNhdkJxNnQ2cVZLOWhFOUVUV2lXV1dOY2V6RWVSTVYzZ3hYVFZDbG9jdFRqMHZIYWJUcDE1N0RFOGxzS29LRms1bnZEUkZMalFGczBSZ0F1RGVQQWFvNmYyelgzbW9NOVJMX0hpSjlCSk1zTkd3?oc=5",
-      "pub_date": 1798711281.0,
-      "article_url": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
+      "pub_date": 1798644445.0,
+      "article_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "image": null,
       "description": null
     },
@@ -25,14 +25,54 @@
       "description": null
     },
     {
-      "headline": "How Elon Musk Copied Anthropic\u2019s A.I. and Got Caught",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
-      "pub_date": 1798644445.0,
-      "article_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "image": null,
-      "description": null
+      "headline": "Denver restaurant owner says AI images suspected in dine-and-dash",
+      "source": "CBS News",
+      "source_url": "https://www.cbsnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaUhMY0NWNUVhdmlkM21udmQwVFFpOFdfcnM0aHJod3dXWEJDQ0JOSTdudFVJNTB4U19KcnBBd1pLSXpBMVlUbC01MlFBc1RlVzllMTFvWk5rRm01dFRPRV8tbE9XMmxrU2luUkZPeTN6UWl5cFlJVXRmZzhacDZndkhB?oc=5",
+      "pub_date": 1798767060.0,
+      "article_url": "https://www.cbsnews.com/colorado/news/denver-restaurant-dine-dash-ai-images/",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2027/01/01/96900913-68b3-4e2f-a9f9-736ffef76e5c/thumbnail/1200x630/79b242e3054a8169d418cae52baa9d1a/toan-lee-owner-now-pho.jpg",
+      "description": "Imagine serving a table of customers, only to realize they've left without paying."
+    },
+    {
+      "headline": "My Top 3 Under-the-Radar AI Stocks for 2027",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORXJIazI3U2M1TG1QRHVLMnFTOFVoeGJSTGhvNHFwQkNKVDFtMk5pZDUyQ3doMW5UblFsRWZfbkJWc3RDZFVHaFVtenpITzRIT0lST05IaFVvd0t5V0J2Vno3ZUlGRXR5Z0Z6bEgxUWg5dTN3cEsyS0VGWlZiTnZSMDZ2WFFGbGs4eDl5QQ?oc=5",
+      "pub_date": 1798734062.0,
+      "article_url": "https://finance.yahoo.com/technology/ai/articles/top-3-under-radar-ai-162102018.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/d4032b6d6cb33e81741a18bc2082003212bfd1141a065ec5b5fad86cd908967b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F980dd2b361c6ca0b3c90155901dfb947.jpg",
+      "description": "Cerebras, SentinelOne, and GitLab are three under-the-radar stocks that could have big years in 2027."
+    },
+    {
+      "headline": "Is Nvidia Still the Best AI Stock to Own?",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORjlUb1RYbUZNdHlQaWJKVWlDQzJNam4xZmRsX2NlYWJIQ3pDMmswY0pMbVUxbmZ1blZrQW1uMkNnbnhoYjBvWElPbjFTZDdDcUowTmJaWXJoVGVicDFCeVQ3R0hNZzdkT3g1MlFMck42MlJySEYwdC1LWHBTQ0UzS0ZmX0NUTXltMjRn?oc=5",
+      "pub_date": 1798742102.0,
+      "article_url": "https://www.fool.com/investing/2026/12/31/is-nvidia-still-the-best-ai-stock-to-own/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe729a1e6a73e552425f25f88f0969f27046fb4e5-2000x1200.png&w=1200&op=resize",
+      "description": "The chip giant may be mired in controversy right now, but it continues to push the envelope in AI."
+    },
+    {
+      "headline": "Michael Burry Thinks AI\u2019s Biggest Boom Is Already Over \u2014 Nvidia Is at the Center of His Warning",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMXMwMncyUWEyMlY4UU5ybThxMjloV081NjFBTmpoVk12aFFiSzFPel80OEt4SWJfNVJIR2Q1ZVJBZXpUT2NBWWJVbnN5bjVadkw5THVUcElsaEF6ZmVMU2N6RDJCbWJnVnJjNUNEam5vQUVJTGMteXNlTlJXN2RlLWQ1U3Y0SUxWcG5yX1YwX1VHb08yRnFobEVqRQ?oc=5",
+      "pub_date": 1798771396.0,
+      "article_url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/72012827ff5eaffcb1e684bc3aab47ef3ed7c611eb10e8fbfd5059aca18d6b39/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2Fc0d4e1bbc2883f2bb8d2b3aabf0233e2.jpg",
+      "description": "Quick Read Michael Burry warned that Nvidia and the broader AI industry could face years of losses as massive infrastructure spending, complex financing arrangements and questions about future demand expose weaknesses in the AI boom. Burry argues that AI companies..."
+    },
+    {
+      "headline": "Exclusive: Meta AI Chief Apologizes to Employees Over Leaked Remarks",
+      "source": "The Information",
+      "source_url": "https://www.theinformation.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTmlJazJJYnUzUjJtSXF6b01TZFN5ZGIweDM3NzdmTDNRRUNVdkQ5MW54bUFjRk00ZUNTUDZRZ09QeFl5UGRTNFFtTmVvZnFQVlVmYkR5RXNXU0RIVmNxOUMwZ3hxX1dtNFdIZWc2cEM4eDNTWElUdlVpd0VUZkZFWUhaT0JMMkpvV0RIUGFTMXd3WUlMQzRDZ1liVTU3bnZTR0E?oc=5",
+      "pub_date": 1798741680.0,
+      "article_url": "https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks",
+      "image": "https://tii.imgix.net/global/defaults/article_image_unavailable.jpg",
+      "description": "Meta Platforms\u2019 Chief AI Officer Alexandr Wang told employees that he doesn\u2019t believe humans are \u201cstupid or replaceable\u201d in an internal apology over remarks he made at a private AI gathering that were  reported  by The New York Times. \n\n \u201cI wouldn\u2019t be here helping build personal superintelligence if I didn\u2019t believe in its positive impact on the world,\u201d Wang wrote in a Wednesday post to"
     },
     {
       "headline": "At Private Retreat, Meta A.I. Chief Called Humans \u2018Retards\u2019 Whom A.I. Will Supplant",
@@ -45,66 +85,26 @@
       "description": null
     },
     {
-      "headline": "Meta AI chief apologizes for saying AI is superior to \u2018stupid\u2019 humans, using slur",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeFNSNlpoWjU3U0ZOcU84QkVjMURuaXBpQldLY0NmMEVic1ZPMHZFdHJOOEdsUDI2VU5hS21ESDVzcjYxbUhaVmJsQmx3YlhId01HTUxial9ERllxd3Z2b25VVGdQMXA1TG9UeDRPZGdrSXlhT1RRQkRXVks3RGlDUHpCNkFtRlNFOE43Yw?oc=5",
-      "pub_date": 1798660380.0,
-      "article_url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
-      "image": "https://i.guim.co.uk/img/media/6c87a0eb83c3faa99eb0131a84931d0e79984580/503_0_5028_4023/master/5028.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=56d6c8511b10661b9fcf6ef547799e40",
-      "description": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out \u2018the entirety of human society\u2019"
-    },
-    {
-      "headline": "Meta AI chief apologizes after using a slur to describe \u2018stupid\u2019 humans",
-      "source": "CNN",
-      "source_url": "https://www.cnn.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHQtME5sY1o2T1VtcjRxeXV4cTRyMzItTHlOa3lldFBwcjI5V1NUNWNqWW5FY2tZMGsxSnRtdE1kajlFdjVhdEpzSGdsaWpJcHBVRmhDWXR6dHlhMzVGNUZhWUdJaXdXOXJ5TGZvODJGOG9ub0xlSEJwQnV5M3lUYzg0djdQdw?oc=5",
-      "pub_date": 1798609356.0,
-      "article_url": "https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk",
-      "image": "https://media.cnn.com/api/v1/images/stellar/prod/ap26361049027042.jpg?c=16x9&q=w_800,c_fill",
-      "description": "The head of artificial intelligence at Meta apologized on Tuesday for remarks he made at a private event, in which he reportedly used a slur to disparage human intelligence in comparison to AI."
-    },
-    {
-      "headline": "Exclusive | FAA Inks Deal for Stake in AI Technology Contractor",
-      "source": "WSJ",
-      "source_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaklaZHJqNkwzRlV0NE1zak44Tkl5YW1oWWJaSFJlckpnSERQYzNEXzg5YU91em56Q1BxU1UzalFCTFJ4dkZ0YnFvYjNaaGRqRjFtaVVCTHl2ZnprZlp1THJTWGM1RmFYVF9rX00yQlF5dk1TRlFvcGEwZ05QMGp3S0ZXOTJUWklkVkp4cnpMZER5QjZIREREUUtzbnRoSDQ?oc=5",
-      "pub_date": 1798743600.0,
-      "article_url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411",
+      "headline": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kVklUZ212UmpWMDBONjdjTXRtb2FVdlZhS0FqRkhtQVo2MXl5TUtOVFItbWxZbFpkZUJHRVVFSDRQaHljekczc29Ia0t1ZzlaZE5EMU5BelgwRGlHUTFzNk5GV0tEY2l3dVkwM2VDaVhXNnlmU2lLUGJCM08?oc=5",
+      "pub_date": 1798766656.0,
+      "article_url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
       "image": null,
       "description": null
     },
     {
-      "headline": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVBjZ0ZuUlBSckVqaW1TRTBod2M4Y1JLOV9qZl9XdGZUM3VRYTA4aF9kY1hnWmN2NjVhMHljMUM3RjN2MVZhcGl0TzgzM25jNFlTRktpUFFKaDk3Z0FhdUg4b0NrSTUycnp2YnpPa2dCOWk2UUUyN3NVTXBneHl4UGFXa3ZaTFVH0gGOAUFVX3lxTE1oZ3poWS1Nek8ybDN6MU9URFNuRWEyb0hpdHRjM3h6bWIxT3QtXzFwQjFadExpUWxBVUhtRi13TjJqZmVTdFpHVFlIblM1azBLS0VkQUZMRHhoS3JWb2ExaXBmZVVYUXMyb2JSajFGUVFNZ19jX2FuYkxsOWprQzhtbVNJSlVtWE1oT1NnZEE?oc=5",
-      "pub_date": 1798751668.0,
-      "article_url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108551470-17946086502026-11-13t221602z_198840201_rc24noan3kug_rtrmadp_0_usa-faa-ground-stop.jpeg?v=1794608746&w=1920&h=1080",
-      "description": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure."
-    },
-    {
-      "headline": "FAA strikes deal for ownership stake in air traffic AI company",
-      "source": "Politico",
-      "source_url": "https://www.politico.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JLXFhb2stQTZhcVlQZW0xOXBMNFdFbUZUbUtNMjlEc0xiaURKV0lSTnpiUlg3WG5jNk93aXd3eU5Ta01qZUlQbEtCaEFrdUFMNURtbkpxQUVzTnVYREMyeVZoMlRoUUJ4b3lMVGV0dC1hVW04bGxpV1BNSFZtQQ?oc=5",
-      "pub_date": 1798752960.0,
-      "article_url": "https://www.politico.com/news/2026/12/31/faa-stake-ai-contractor-01231919",
+      "headline": "An \u201cAI Chernobyl\u201d looks horrifyingly plausible",
+      "source": "The Economist",
+      "source_url": "https://www.economist.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY3NOUEhuZ3F5MUlKQzd2V0t2MFBmWEdmQkFaQ285VnBVTUxLTl8ySjItNmJGQm9wcjhUbmtvZng4YUFUSC1rSHdPOGV4VDF3RFYyT19faGt5SHdHX2RHMEI2dHBkbFgxQUlsNlhoMnpKcGpjNTl0Vjl0VzUzUTNKbWRLUGY3cllnRVpqTEpNSmN4dTQ?oc=5",
+      "pub_date": 1798628976.0,
+      "article_url": "https://www.economist.com/leaders/2026/12/30/an-ai-chernobyl-looks-horrifyingly-plausible",
       "image": null,
       "description": null
-    },
-    {
-      "headline": "Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027",
-      "source": "The Motley Fool",
-      "source_url": "https://www.fool.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZkpTaU9ySGxCcUtsLXN2QVN4ZkxJekR4RjBJd1pMbWlRQmZyT2RkM3Qtbnh6Z3NjZ3hzdVdMcmtWeFZ2cmFCdGxLNDdQMDVmTm4tektfM3ZKYURTcEhpYTUwU2sxY0lMQktGLXN0c1BxN1o2Sm14b0pwVDk4a19iQ21hOHVBdU5vVDFQTTRHdjR0d0N2MjFORTUwLWlCQlY1?oc=5",
-      "pub_date": 1798711322.0,
-      "article_url": "https://www.fool.com/investing/2026/12/31/wall-street-sees-up-to-74-upside-in-3-ai-stocks-for-2027/",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F810176ffdcb486b070c75e9abacb13c67ea99488-2800x1600.jpg&w=1200&op=resize",
-      "description": "Three leading AI stocks have pulled back from their highs, and Wall Street sees big upside for them in the new year."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2026-12-31T22:29:39.869862+00:00"
+  "fetched_at": "2027-01-01T03:07:26.543530+00:00"
 }

@@ -33,6 +33,20 @@
       "site_name": null
     },
     {
+      "title": "Bitcoin Has Flunked Every Test",
+      "url": "https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee",
+      "hn_url": "https://news.ycombinator.com/item?id=51139032",
+      "author": "bookofjoe",
+      "points": 6,
+      "num_comments": 2,
+      "created_at": "2026-12-31T21:29:22Z",
+      "object_id": "51139032",
+      "image": null,
+      "description": null,
+      "favicon": null,
+      "site_name": "wsj.com"
+    },
+    {
       "title": "China plans to ban Bitcoin mining hardware production, sales, and storage",
       "url": "https://www.tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas",
       "hn_url": "https://news.ycombinator.com/item?id=51117830",
@@ -73,20 +87,6 @@
       "description": "A folder of static files as a bootable x86-64 HTTPS server of a few KB. Serves https://15kb.org/ - FileSherlock/k15",
       "favicon": "https://github.githubassets.com/favicons/favicon.png",
       "site_name": "GitHub"
-    },
-    {
-      "title": "Bitcoin Has Flunked Every Test",
-      "url": "https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee",
-      "hn_url": "https://news.ycombinator.com/item?id=51139032",
-      "author": "bookofjoe",
-      "points": 3,
-      "num_comments": 1,
-      "created_at": "2026-12-31T21:29:22Z",
-      "object_id": "51139032",
-      "image": null,
-      "description": null,
-      "favicon": null,
-      "site_name": "wsj.com"
     },
     {
       "title": "Bitcoin Isn't Broken. My Strategy Was",
@@ -147,5 +147,5 @@
   ],
   "total_hits": 14,
   "has_metadata": true,
-  "fetched_at": "2026-12-31T22:29:14.156724+00:00"
+  "fetched_at": "2027-01-01T03:07:00.960263+00:00"
 }

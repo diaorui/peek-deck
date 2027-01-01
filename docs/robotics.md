@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2026-12-31T22:29:42.367648+00:00'
+updated: '2027-01-01T03:07:28.742238+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- videos
-- news
 - social
+- news
+- videos
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Dec 31, 2026 22:29 UTC):** Top headline: "OpenAI-backed robot company 1X is shipping its humanoids — only to friends and family" (Business Insider).
+**Summary (as of Jan 01, 2027 03:07 UTC):** Top headline: "Xiaomi robots fold 3,294 boxes in 20-hour factory run powered by new foundation model" (Interesting Engineering).
 
-**Last Updated:** December 31, 2026 at 22:29 UTC  
+**Last Updated:** January 01, 2027 at 03:07 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -112,11 +112,49 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
+**[Xiaomi robots fold 3,294 boxes in 20-hour factory run powered by new foundation model](https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model)**
+
+Xiaomi's new generalist robot model is designed to handle a wider range of tasks in diverse settings and operate reliably in the real world.
+
+Interesting Engineering • 1d ago
+
+---
+
+**[Israel Plans One Million Drones in Robotics Warfare Push](https://www.bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push)**
+
+Bloomberg • 2d ago
+
+---
+
+**[Agility Robotics (AGLT) Loses Big Ahead of 2027. Here’s Why](https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-loses-big-022436578.html)**
+
+Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Getting Dumped as 2026 Comes to a Close. Agility Robotics dropped its share price by 7.25 percent on Tuesday to close at $14.71 apiece, as investors continued to cash in on gains after its share price more than doubled this month alone. Since the start […]
+
+Yahoo Finance • 2d ago
+
+---
+
 **[OpenAI-backed robot company 1X is shipping its humanoids — only to friends and family](https://www.businessinsider.com/1x-shipping-household-neo-robot-to-friends-and-family-teleoperation-2026-12)**
 
 The robotics startup says it has begun sending deliveries of its Neo robot, and ditched its plan to have human operators remotely control them.
 
-Business Insider • 1d ago
+Business Insider • 2d ago
+
+---
+
+**[Nearly 20,000 trips later, what's next for DC's delivery robots](https://wjla.com/news/local/nearly-20000-trips-later-whats-next-for-dcs-delivery-robots)**
+
+Nearly 20,000 trips later, what's next for DC's delivery robots
+
+WJLA • 1d ago
+
+---
+
+**[The Robots Are Coming: Sam Altman-Backed Delivery Firm Eyes Tel Aviv's Sidewalks](https://www.haaretz.com/israel-news/tech-news/2026-12-31/ty-article/.premium/delivery-robot-firm-backed-by-sam-altman-sets-its-sights-on-tel-aviv-sidewalks/000001a2-c947-d607-a7ff-fb5f03a10000)**
+
+Coco Robotics works with Wolt, Uber Eats and DoorDash outside Israel, has registered an Israeli subsidiary but has no known local partners yet
+
+Haaretz • 1d ago
 
 ---
 
@@ -128,39 +166,17 @@ TechCrunch • 2d ago
 
 ---
 
-**[1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline](https://www.forbes.com/sites/johnkoetsier/2026/12/29/1x-ships-first-neo-humanoid-robots-2-days-ahead-of-deadline/)**
-
-Forbes • 1d ago
-
----
-
-**[Israel Plans One Million Drones in Robotics Warfare Push](https://www.bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push)**
-
-Bloomberg • 2d ago
-
----
-
-**[Nearly 20,000 trips later, what's next for DC's delivery robots](https://wjla.com/news/local/nearly-20000-trips-later-whats-next-for-dcs-delivery-robots)**
-
-Nearly 20,000 trips later, what's next for DC's delivery robots
-
-WJLA • 20h ago
-
----
-
-**[The Robots Are Coming: Sam Altman-Backed Delivery Firm Eyes Tel Aviv's Sidewalks](https://www.haaretz.com/israel-news/tech-news/2026-12-31/ty-article/.premium/delivery-robot-firm-backed-by-sam-altman-sets-its-sights-on-tel-aviv-sidewalks/000001a2-c947-d607-a7ff-fb5f03a10000)**
-
-Coco Robotics works with Wolt, Uber Eats and DoorDash outside Israel, has registered an Israeli subsidiary but has no known local partners yet
-
-Haaretz • 22h ago
-
----
-
 **[Kraken Robotics: 2027 Should Make Investors Forget About 2026 (TSXV:PNG:CA)](https://seekingalpha.com/article/4981224-kraken-robotics-2027-should-make-investors-forget-about-2026)**
 
 Covelya expands Kraken Robotics' product portfolio and customer access, while maritime defense and autonomous underwater demand support growth.
 
-Seeking Alpha • 16h ago
+Seeking Alpha • 21h ago
+
+---
+
+**[1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline](https://www.forbes.com/sites/johnkoetsier/2026/12/29/1x-ships-first-neo-humanoid-robots-2-days-ahead-of-deadline/)**
+
+Forbes • 2d ago
 
 ---
 
@@ -168,23 +184,7 @@ Seeking Alpha • 16h ago
 
 Bosch's former premises in Schwäbisch Gmünd are now home to Estun, a sign of a major shift. In 2026, for the first time, Germany is projected to import more industrial machinery from China than it exports.
 
-Le Monde.fr • 2d ago
-
----
-
-**[Agility Robotics (AGLT) Loses Big Ahead of 2027. Here’s Why](https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-loses-big-022436578.html)**
-
-Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Getting Dumped as 2026 Comes to a Close. Agility Robotics dropped its share price by 7.25 percent on Tuesday to close at $14.71 apiece, as investors continued to cash in on gains after its share price more than doubled this month alone. Since the start […]
-
-Yahoo Finance • 1d ago
-
----
-
-**[Disney Leaned Hard Into AI and Robots in 2026. What Comes Next?](https://www.cnet.com/tech/disney-ai-robots-2026-what-next/)**
-
-Disney unveiled AI partnerships and projects all year long, from robots to animatronics to simulated app experiences. But what's coming next?
-
-CNET • 1d ago
+Le Monde.fr • 3d ago
 
 ---
 
@@ -198,7 +198,27 @@ Tesla unveiled its new generation of humanoid "Optimus" robots in a shocking soc
 
 📺 New York Post
 
-👁️ 43K • 👍 994 • 💬 559 • ⏱️ 2:24 • 4h ago
+👁️ 116K • 👍 1K • 💬 675 • ⏱️ 2:24 • 9h ago
+
+---
+
+**[Tesla Optimus Gen 3: Is Anyone Still Controlling These Robots?](https://www.youtube.com/watch?v=BqmjLbVe8M4)**
+
+Is Tesla Optimus Gen 3 really autonomous, and when can you buy one? Tesla has shown its new humanoid robots playing soccer ...
+
+📺 Superintelligence, Explored
+
+👁️ 6K • 👍 60 • 💬 59 • ⏱️ 8:55 • 6h ago
+
+---
+
+**[Tesla Optimus Gen 3 Robot Revealed – No Human Control!](https://www.youtube.com/watch?v=gvsNVVB2nx4)**
+
+Tesla officially reveals its Optimus Gen 3 humanoid robot in an impressive new autonomous demonstration. Watch as the latest ...
+
+📺 DPCcars
+
+👁️ 3K • 👍 40 • 💬 8 • ⏱️ 2:04 • 7h ago
 
 ---
 
@@ -208,7 +228,7 @@ Elon Musk is shaking up the robotics industry once again! Tesla's new Optimus ro
 
 📺 El Futuro Ahora
 
-👁️ 18K • 👍 135 • 💬 6 • ⏱️ 22:08 • 1d ago
+👁️ 23K • 👍 148 • 💬 8 • ⏱️ 22:08 • 1d ago
 
 ---
 
@@ -218,7 +238,7 @@ No motors, no batteries - just cardboard, straws and string. Tip: thin cardboard
 
 📺 Genius For Free
 
-👁️ 259K • 👍 2K • 💬 18 • ⏱️ 0:44 • 3d ago
+👁️ 282K • 👍 2K • 💬 21 • ⏱️ 0:44 • 3d ago
 
 ---
 
@@ -228,7 +248,7 @@ Humanoid robots are improving fast, but machines that can rival humans in the re
 
 📺 Sky News
 
-👁️ 93K • 👍 383 • 💬 110 • ⏱️ 5:11 • 4d ago
+👁️ 95K • 👍 385 • 💬 110 • ⏱️ 5:11 • 4d ago
 
 ---
 
@@ -238,7 +258,7 @@ Sharing Unitree dexterous hand skills for everyone to use. Easy to get started w
 
 📺 Unitree Robotics
 
-👁️ 265K • 👍 380 • 💬 44 • ⏱️ 0:23 • 3d ago
+👁️ 285K • 👍 386 • 💬 44 • ⏱️ 0:23 • 3d ago
 
 ---
 
@@ -248,7 +268,7 @@ Harvested Robotics is a Hyderabad-based agritech startup building at the interse
 
 📺 RuntimeBRT
 
-👁️ 76K • 👍 566 • 💬 68 • ⏱️ 17:45 • 2d ago
+👁️ 78K • 👍 571 • 💬 68 • ⏱️ 17:45 • 2d ago
 
 ---
 
@@ -258,7 +278,7 @@ With CES approaching, get caught up on everything the robots we saw last year ha
 
 📺 CNET
 
-👁️ 50K • 👍 604 • 💬 51 • ⏱️ 2:31 • 4d ago
+👁️ 50K • 👍 606 • 💬 51 • ⏱️ 2:31 • 4d ago
 
 ---
 
@@ -268,27 +288,7 @@ Put two robot arms on a body, and you got a humanoid robot. Well, almost. Here a
 
 📺 Quack Mechanics
 
-👁️ 21K • 👍 811 • 💬 17 • ⏱️ 1:08 • 4d ago
-
----
-
-**[How robots evolved in 2026: From helping with household chores to their own Olympics](https://www.youtube.com/watch?v=pHTfpGNdTQ0)**
-
-Humanoid robots have made significant strides in 2026. From helping with household chores to sprinting 100 meters at their own ...
-
-📺 Associated Press
-
-👁️ 17K • 👍 66 • 💬 14 • ⏱️ 1:34 • 6d ago
-
----
-
-**[This Humanoid Robot Can Do Martial Arts – AGIBOT NORA](https://www.youtube.com/watch?v=m8UJdzXeYWQ)**
-
-AGIBOT NORA performs an incredible martial arts routine, showcasing remarkably humanlike movements, high kicks and ...
-
-📺 DPCcars
-
-👁️ 16K • 👍 161 • 💬 32 • ⏱️ 1:55 • 2d ago
+👁️ 22K • 👍 822 • 💬 18 • ⏱️ 1:08 • 4d ago
 
 ---
 
