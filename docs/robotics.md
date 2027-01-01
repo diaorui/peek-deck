@@ -3,13 +3,13 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2027-01-01T03:07:28.742238+00:00'
+updated: '2027-01-01T11:40:39.181055+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- social
 - news
+- social
 - videos
 ---
 
@@ -17,9 +17,9 @@ data_types:
 
 Robotics research and industry news
 
-**Summary (as of Jan 01, 2027 03:07 UTC):** Top headline: "Xiaomi robots fold 3,294 boxes in 20-hour factory run powered by new foundation model" (Interesting Engineering).
+**Summary (as of Jan 01, 2027 11:40 UTC):** Top headline: "OpenAI-backed robot company 1X is shipping its humanoids — only to friends and family" (Business Insider).
 
-**Last Updated:** January 01, 2027 at 03:07 UTC  
+**Last Updated:** January 01, 2027 at 11:40 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -112,11 +112,27 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
-**[Xiaomi robots fold 3,294 boxes in 20-hour factory run powered by new foundation model](https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model)**
+**[OpenAI-backed robot company 1X is shipping its humanoids — only to friends and family](https://www.businessinsider.com/1x-shipping-household-neo-robot-to-friends-and-family-teleoperation-2026-12)**
 
-Xiaomi's new generalist robot model is designed to handle a wider range of tasks in diverse settings and operate reliably in the real world.
+The robotics startup says it has begun sending deliveries of its Neo robot, and ditched its plan to have human operators remotely control them.
 
-Interesting Engineering • 1d ago
+Business Insider • 2d ago
+
+---
+
+**[Video: Tesla debuts Optimus Gen 3, says robots operate autonomously](https://interestingengineering.com/ai-robotics/tesla-optimus-gen-3-humanoid-robot-soccer)**
+
+Tesla has unveiled Optimus Gen 3, showcasing its humanoid robots playing soccer autonomously in newly released videos.
+
+Interesting Engineering • 14h ago
+
+---
+
+**[XPeng CEO says humanoid robots could become more profitable than its cars](https://finance.yahoo.com/technology/ai/articles/xpeng-ceo-says-humanoid-robots-201500792.html)**
+
+XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.
+
+Yahoo Finance • 2d ago
 
 ---
 
@@ -134,11 +150,11 @@ Yahoo Finance • 2d ago
 
 ---
 
-**[OpenAI-backed robot company 1X is shipping its humanoids — only to friends and family](https://www.businessinsider.com/1x-shipping-household-neo-robot-to-friends-and-family-teleoperation-2026-12)**
+**[Where the Robotics Boom Goes in 2027, According to 9 VCs](https://www.businessinsider.com/7-robotics-and-physical-ai-trends-watch-2027-according-vcs-2026-12)**
 
-The robotics startup says it has begun sending deliveries of its Neo robot, and ditched its plan to have human operators remotely control them.
+In 2027, VCs expect more robots to move into paying jobs and humanoid hype to cool. One investor predicts Waymo will go public while IPOs stay scarce.
 
-Business Insider • 2d ago
+Business Insider • 3d ago
 
 ---
 
@@ -150,6 +166,12 @@ WJLA • 1d ago
 
 ---
 
+**[A Huntsville factory will help America catch up to China in robotics race](https://www.al.com/news/huntsville/2026/12/a-huntsville-factory-will-help-america-catch-up-to-china-in-robotics-race.html)**
+
+AL.com • 22h ago
+
+---
+
 **[The Robots Are Coming: Sam Altman-Backed Delivery Firm Eyes Tel Aviv's Sidewalks](https://www.haaretz.com/israel-news/tech-news/2026-12-31/ty-article/.premium/delivery-robot-firm-backed-by-sam-altman-sets-its-sights-on-tel-aviv-sidewalks/000001a2-c947-d607-a7ff-fb5f03a10000)**
 
 Coco Robotics works with Wolt, Uber Eats and DoorDash outside Israel, has registered an Israeli subsidiary but has no known local partners yet
@@ -158,33 +180,9 @@ Haaretz • 1d ago
 
 ---
 
-**[XPeng CEO says humanoid robots could become more profitable than its cars](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)**
-
-XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.
-
-TechCrunch • 2d ago
-
----
-
-**[Kraken Robotics: 2027 Should Make Investors Forget About 2026 (TSXV:PNG:CA)](https://seekingalpha.com/article/4981224-kraken-robotics-2027-should-make-investors-forget-about-2026)**
-
-Covelya expands Kraken Robotics' product portfolio and customer access, while maritime defense and autonomous underwater demand support growth.
+**[Industrial stocks see December gains led by building products and robotics companies (XLI)](https://seekingalpha.com/news/4687820-industrial-stocks-see-december-gains-led-by-building-products-and-robotics-companies)**
 
 Seeking Alpha • 21h ago
-
----
-
-**[1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline](https://www.forbes.com/sites/johnkoetsier/2026/12/29/1x-ships-first-neo-humanoid-robots-2-days-ahead-of-deadline/)**
-
-Forbes • 2d ago
-
----
-
-**[Chinese robots challenge German mechanical engineering in Baden-Württemberg](https://www.lemonde.fr/en/economy/article/2026/12/29/in-baden-wurttemberg-chinese-robots-challenge-german-mechanical-engineering_6815107_19.html)**
-
-Bosch's former premises in Schwäbisch Gmünd are now home to Estun, a sign of a major shift. In 2026, for the first time, Germany is projected to import more industrial machinery from China than it exports.
-
-Le Monde.fr • 3d ago
 
 ---
 
@@ -192,23 +190,23 @@ Le Monde.fr • 3d ago
 
 ## YouTube Videos: "robotics"
 
-**[Tesla Unveils Human-Like &#39;Optimus&#39; Robots With Shocking Soccer Demo](https://www.youtube.com/watch?v=3TueWahuJQM)**
-
-Tesla unveiled its new generation of humanoid "Optimus" robots in a shocking soccer demonstration that showed the robots ...
-
-📺 New York Post
-
-👁️ 116K • 👍 1K • 💬 675 • ⏱️ 2:24 • 9h ago
-
----
-
 **[Tesla Optimus Gen 3: Is Anyone Still Controlling These Robots?](https://www.youtube.com/watch?v=BqmjLbVe8M4)**
 
 Is Tesla Optimus Gen 3 really autonomous, and when can you buy one? Tesla has shown its new humanoid robots playing soccer ...
 
 📺 Superintelligence, Explored
 
-👁️ 6K • 👍 60 • 💬 59 • ⏱️ 8:55 • 6h ago
+👁️ 15K • 👍 80 • 💬 99 • ⏱️ 8:55 • 14h ago
+
+---
+
+**[Optimus Gen 3 | Tesla](https://www.youtube.com/watch?v=QdqXwaX1sqg)**
+
+Everything you see is autonomous & no teleop, running fully based on the cameras & the AI compute on the bot itself. Join us ...
+
+📺 Tesla
+
+👁️ 3.3M • 👍 66K • 💬 8K • ⏱️ 2:39 • 17h ago
 
 ---
 
@@ -218,17 +216,17 @@ Tesla officially reveals its Optimus Gen 3 humanoid robot in an impressive new a
 
 📺 DPCcars
 
-👁️ 3K • 👍 40 • 💬 8 • ⏱️ 2:04 • 7h ago
+👁️ 17K • 👍 62 • 💬 31 • ⏱️ 2:04 • 16h ago
 
 ---
 
-**[Elon Musk Just Shocked China — Tesla&#39;s New Robot Is 30% Faster](https://www.youtube.com/watch?v=xfqXU-jG2bk)**
+**[Every AI Robot Coming in 2027 (More Human Than Ever)](https://www.youtube.com/watch?v=X0551hwh404)**
 
-Elon Musk is shaking up the robotics industry once again! Tesla's new Optimus robot is reportedly 30% faster, raising the stakes in ...
+Which AI robots could actually reach your home in 2027? We follow 28 robots month by month, separating confirmed events from ...
 
-📺 El Futuro Ahora
+📺 The AI Nexus
 
-👁️ 23K • 👍 148 • 💬 8 • ⏱️ 22:08 • 1d ago
+👁️ 262K • 👍 1K • 💬 88 • ⏱️ 19:44 • 3d ago
 
 ---
 
@@ -238,7 +236,7 @@ No motors, no batteries - just cardboard, straws and string. Tip: thin cardboard
 
 📺 Genius For Free
 
-👁️ 282K • 👍 2K • 💬 21 • ⏱️ 0:44 • 3d ago
+👁️ 313K • 👍 3K • 💬 23 • ⏱️ 0:44 • 3d ago
 
 ---
 
@@ -248,7 +246,17 @@ Humanoid robots are improving fast, but machines that can rival humans in the re
 
 📺 Sky News
 
-👁️ 95K • 👍 385 • 💬 110 • ⏱️ 5:11 • 4d ago
+👁️ 96K • 👍 387 • 💬 111 • ⏱️ 5:11 • 5d ago
+
+---
+
+**[All New 2027 Tesla Optimus Gen 3 robot - World Premiere and First Look](https://www.youtube.com/watch?v=xnLcGFhSt4k)**
+
+Have a look at the all new Tesla Optimus Gen 3 humanoid robot. Tesla has officially revealed the Optimus Gen 3 humanoid robot ...
+
+📺 REC Anything
+
+👁️ 44K • 👍 473 • 💬 136 • ⏱️ 5:30 • 9h ago
 
 ---
 
@@ -258,17 +266,7 @@ Sharing Unitree dexterous hand skills for everyone to use. Easy to get started w
 
 📺 Unitree Robotics
 
-👁️ 285K • 👍 386 • 💬 44 • ⏱️ 0:23 • 3d ago
-
----
-
-**[This Indian Robot Zaps Weeds With Lasers](https://www.youtube.com/watch?v=7gk10N5AjjU)**
-
-Harvested Robotics is a Hyderabad-based agritech startup building at the intersection of physical AI, robotics, and precision ...
-
-📺 RuntimeBRT
-
-👁️ 78K • 👍 571 • 💬 68 • ⏱️ 17:45 • 2d ago
+👁️ 313K • 👍 389 • 💬 44 • ⏱️ 0:23 • 4d ago
 
 ---
 
@@ -278,7 +276,7 @@ With CES approaching, get caught up on everything the robots we saw last year ha
 
 📺 CNET
 
-👁️ 50K • 👍 606 • 💬 51 • ⏱️ 2:31 • 4d ago
+👁️ 51K • 👍 608 • 💬 52 • ⏱️ 2:31 • 4d ago
 
 ---
 
@@ -288,7 +286,7 @@ Put two robot arms on a body, and you got a humanoid robot. Well, almost. Here a
 
 📺 Quack Mechanics
 
-👁️ 22K • 👍 822 • 💬 18 • ⏱️ 1:08 • 4d ago
+👁️ 22K • 👍 841 • 💬 18 • ⏱️ 1:08 • 4d ago
 
 ---
 

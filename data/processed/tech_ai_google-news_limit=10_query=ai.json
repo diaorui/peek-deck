@@ -5,12 +5,72 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "How Elon Musk Copied Anthropic\u2019s A.I. and Got Caught",
+      "headline": "Man-made viruses, weight-loss jabs and AI diagnostics \u2013 my health predictions for 2027 | Devi Sridhar",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVC14WV9keWJGam02bjk0bWZiZGxvTDJXNndxaGRUTF85cnNuazEzWjZrLW9UZXlGNFQxRkptQzFLbjZHZFVRYVB5a3lHWktGSGRqQ0xMdTJIQ0tIM3hmMzFETkVyVmMwSG5QQkY1dERCZmhnZmpUVW9FODN4eER6UVJmRk9QbXVlQmIyQzQ1ZVZaSkFUbWN4UEVDbkQ0REhXVE91OFA4ZHZMT0F4dzJYT0FKekx1LUVRQmlyRjdKbmNlRm8?oc=5",
+      "pub_date": 1798799580.0,
+      "article_url": "https://www.theguardian.com/commentisfree/2027/jan/01/man-made-viruses-wight-loss-jabs-ai-diagnostics-health-predictions-2027",
+      "image": "https://i.guim.co.uk/img/media/6b3ca1740577485e0ba1f1a1c5ee94603a8df4da/139_0_1668_1334/master/1668.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=0d7345972b9699f48fedea102d365539",
+      "description": "My projections are about more than physical and mental wellbeing \u2013 they raise serious questions about the direction the world is heading in, says public health expert Devi Sridhar"
+    },
+    {
+      "headline": "Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.",
       "source": "The New York Times",
       "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
-      "pub_date": 1798644445.0,
-      "article_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81RlZjclNhdkJxNnQ2cVZLOWhFOUVUV2lXV1dOY2V6RWVSTVYzZ3hYVFZDbG9jdFRqMHZIYWJUcDE1N0RFOGxzS29LRms1bnZEUkZMalFGczBSZ0F1RGVQQWFvNmYyelgzbW9NOVJMX0hpSjlCSk1zTkd3?oc=5",
+      "pub_date": 1798711281.0,
+      "article_url": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "New laws restricting AI for kids raise First Amendment concerns",
+      "source": "USA Today",
+      "source_url": "https://www.usatoday.com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR0V3X0NMNGFPNURrTFJYbnlQaFlfTjRBM09JeldfU3Y0S3hBdkkxeDFMNDFGMmRLVFZabDZram56djVFQUNOc2JpQUpRbTY3MWhOZmppYWVCV1g5RWRUTjRjLTVGWXluYWFYZHktUEtzVlN6NjNMUjdiSDY5RHJneEY3QTlWZWxfa2tmaHZuZWZOeWhJa0ZCZVdNZDJDSm5zZHllaWNkd0Nhd21wQU53MHFpajR1QnFWeUZxc3RZMzJMZkE3SVhVM25n?oc=5",
+      "pub_date": 1798801380.0,
+      "article_url": "https://www.usatoday.com/story/news/nation/2027/01/01/new-laws-restricting-ai-for-kids-raise-first-amendment-concerns/93359847007/",
+      "image": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/09/28/USAT/91995055007-20260922-t-173911-z-923223508-rc-28-ciafg-66-z-rtrmadp-3-aisafetykids-1.JPG?crop=2131,1199,x0,y639&width=2131&height=1199&format=pjpg&auto=webp",
+      "description": "Laws restricting AI for kids go into effect in several states on Jan. 1, 2027, raising concerns about the line between child safety and free speech."
+    },
+    {
+      "headline": "AI's astonishing leaps in 2026: smarter, cheaper and way too fast",
+      "source": "Axios",
+      "source_url": "https://www.axios.com",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WWGl0bzRZeUpfUHBaaWVpdjB2dmNxczU4NlU1cW5vRWJkWVE0alpmR3liZXFwZnMtNTRLNTdPTUNaUFJrUDlmMnJoTnBqOW1CVzhDamdGWS1xZHdtRlhBNnQ5LXZ6a2ZvcmdnckRJT2NJZw?oc=5",
+      "pub_date": 1798802511.0,
+      "article_url": "https://www.axios.com/2027/01/01/ai-2026-progress-year-in-review",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Can AI make beer production better? A Philly brewer is collaborating with Penn State students to find out",
+      "source": "WHYY",
+      "source_url": "https://whyy.org",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPXzZUSHBTX0FoRUh0NzNtWTNReE1Dc3I4N3JPTFdxZ1FHalAtX0xqWkxzRDVpeWtOMmhVcWIzY2taSTNkRWRTNTVsSlpYUTZQSENwYXZqNlhMTEtEdGUxUzA2VVBGMGNkRXRfekpnYk13Z2VMelJsUzNLNVV1cllqdzVNMi1wSHNHS3lDZ0hfWU1wTHo1VFJhVg?oc=5",
+      "pub_date": 1798799654.0,
+      "article_url": "https://whyy.org/articles/philadelphia-yards-brewery-penn-state-artificial-intelligence-beer/",
+      "image": "https://d1fw4rghwibahr.cloudfront.net/wp-content/uploads/2026/12/yards-brewing-philadelphia-neal-goss-ES-123026.jpg",
+      "description": "At breweries, flawed cans can lead to a costly mess. A group of Penn State Abington students found an AI solution."
+    },
+    {
+      "headline": "World rings in 2027 after a year of new wars, political upheaval and AI threats",
+      "source": "NBC News",
+      "source_url": "https://www.nbcnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV0lvOW1Ldk13ZHRXMnFkSURDQkdFMjI3WDNvbjNfVDZBRHNmd3l0T1dYTzk5Z2pFRDcyVHpwSjdReUFGUHJKSkljNFltWFY0cElPdVhtcjVvQ2J1ZUhqVjFCUVJoQWFfZkRqYXM4cUJYUHplc2JvQ0poc3ctTGFXUTVCNFhWMHJFVnBreFNVQ0h6TWZWeDBuVkJFbDBOS19HWEkyTEM3amRKQUNiS1ZZckZMSXJCYnNISlVqU0FOTHE?oc=5",
+      "pub_date": 1798796880.0,
+      "article_url": "https://www.nbcnews.com/world/north-america/new-year-eve-day-iran-war-ukraine-russia-ai-political-upheaval-trump-rcna617207",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261231-new-yrs-rs-169a1c.jpg",
+      "description": "As always, the Pacific nation of Kiribati was the first to welcome 2027. Then Auckland in New Zealand rang in the new year with a spectacular fireworks display."
+    },
+    {
+      "headline": "An \u201cAI Chernobyl\u201d looks horrifyingly plausible",
+      "source": "The Economist",
+      "source_url": "https://www.economist.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY3NOUEhuZ3F5MUlKQzd2V0t2MFBmWEdmQkFaQ285VnBVTUxLTl8ySjItNmJGQm9wcjhUbmtvZng4YUFUSC1rSHdPOGV4VDF3RFYyT19faGt5SHdHX2RHMEI2dHBkbFgxQUlsNlhoMnpKcGpjNTl0Vjl0VzUzUTNKbWRLUGY3cllnRVpqTEpNSmN4dTQ?oc=5",
+      "pub_date": 1798628976.0,
+      "article_url": "https://www.economist.com/leaders/2026/12/30/an-ai-chernobyl-looks-horrifyingly-plausible",
       "image": null,
       "description": null
     },
@@ -25,86 +85,26 @@
       "description": null
     },
     {
-      "headline": "Denver restaurant owner says AI images suspected in dine-and-dash",
-      "source": "CBS News",
-      "source_url": "https://www.cbsnews.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaUhMY0NWNUVhdmlkM21udmQwVFFpOFdfcnM0aHJod3dXWEJDQ0JOSTdudFVJNTB4U19KcnBBd1pLSXpBMVlUbC01MlFBc1RlVzllMTFvWk5rRm01dFRPRV8tbE9XMmxrU2luUkZPeTN6UWl5cFlJVXRmZzhacDZndkhB?oc=5",
-      "pub_date": 1798767060.0,
-      "article_url": "https://www.cbsnews.com/colorado/news/denver-restaurant-dine-dash-ai-images/",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2027/01/01/96900913-68b3-4e2f-a9f9-736ffef76e5c/thumbnail/1200x630/79b242e3054a8169d418cae52baa9d1a/toan-lee-owner-now-pho.jpg",
-      "description": "Imagine serving a table of customers, only to realize they've left without paying."
+      "headline": "China calls for strict controls on AI to curb 'extreme risks' in new draft law - ABC News",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "source_url": "https://abcnews.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVHNLX0c0eXZvVTZOcU9SSzFzTFRlVVNfNXQ4VUZfVGJmR3pDWGZ1NGN1LVFjRER3bDZLZngxQUNtQ05Ha1JlVVhKVHhMVXdwMEJhRXZ1Nm0taFMtMzZFTkkzeFlILS0ydU9sVUpLVUR2dWFsd21LNUNIZl8yS1BBRXlwWUpFSDd0YjB1OVlLeVRRX1dheHN0WlRpRlN0X1XSAaQBQVVfeXFMTW1mOG9oQzhjMllFRGloNUdPY0VtZGVhbndFZ0E0MmFHV0xkRkxYT3RqQ3lmNWJJYnBvQUViMHlrNmo3SG1qQVRPbk8zUGZmeE1OdTkxZ3dQX2dGUlpnRGpPbmZDcV9SVWJiSHdwd1hodUpGZWRUaFp3QXZaRG9VMkdsYjVSQXVNa0UwdHZkZVk0MDk5WEZ0RUowV2N4empPVlFBZVU?oc=5",
+      "pub_date": 1798792870.0,
+      "article_url": "https://abcnews.com/Business/wireStory/china-calls-strict-controls-ai-curb-extreme-risks-139296001",
+      "image": "https://i.abcnewsfe.com/a/91e49507-3718-4d16-af76-9e57c5093315/wirestory_e34d158cbfe2de7c2b17d6243a0eba77_16x9.jpg?w=1600",
+      "description": "China has released a draft proposal for a new law to regulate artificial intelligence that sets penalties for misuse and requires companies to control their models"
     },
     {
-      "headline": "My Top 3 Under-the-Radar AI Stocks for 2027",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORXJIazI3U2M1TG1QRHVLMnFTOFVoeGJSTGhvNHFwQkNKVDFtMk5pZDUyQ3doMW5UblFsRWZfbkJWc3RDZFVHaFVtenpITzRIT0lST05IaFVvd0t5V0J2Vno3ZUlGRXR5Z0Z6bEgxUWg5dTN3cEsyS0VGWlZiTnZSMDZ2WFFGbGs4eDl5QQ?oc=5",
-      "pub_date": 1798734062.0,
-      "article_url": "https://finance.yahoo.com/technology/ai/articles/top-3-under-radar-ai-162102018.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/d4032b6d6cb33e81741a18bc2082003212bfd1141a065ec5b5fad86cd908967b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F980dd2b361c6ca0b3c90155901dfb947.jpg",
-      "description": "Cerebras, SentinelOne, and GitLab are three under-the-radar stocks that could have big years in 2027."
-    },
-    {
-      "headline": "Is Nvidia Still the Best AI Stock to Own?",
-      "source": "The Motley Fool",
-      "source_url": "https://www.fool.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORjlUb1RYbUZNdHlQaWJKVWlDQzJNam4xZmRsX2NlYWJIQ3pDMmswY0pMbVUxbmZ1blZrQW1uMkNnbnhoYjBvWElPbjFTZDdDcUowTmJaWXJoVGVicDFCeVQ3R0hNZzdkT3g1MlFMck42MlJySEYwdC1LWHBTQ0UzS0ZmX0NUTXltMjRn?oc=5",
-      "pub_date": 1798742102.0,
-      "article_url": "https://www.fool.com/investing/2026/12/31/is-nvidia-still-the-best-ai-stock-to-own/",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe729a1e6a73e552425f25f88f0969f27046fb4e5-2000x1200.png&w=1200&op=resize",
-      "description": "The chip giant may be mired in controversy right now, but it continues to push the envelope in AI."
-    },
-    {
-      "headline": "Michael Burry Thinks AI\u2019s Biggest Boom Is Already Over \u2014 Nvidia Is at the Center of His Warning",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMXMwMncyUWEyMlY4UU5ybThxMjloV081NjFBTmpoVk12aFFiSzFPel80OEt4SWJfNVJIR2Q1ZVJBZXpUT2NBWWJVbnN5bjVadkw5THVUcElsaEF6ZmVMU2N6RDJCbWJnVnJjNUNEam5vQUVJTGMteXNlTlJXN2RlLWQ1U3Y0SUxWcG5yX1YwX1VHb08yRnFobEVqRQ?oc=5",
-      "pub_date": 1798771396.0,
-      "article_url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/72012827ff5eaffcb1e684bc3aab47ef3ed7c611eb10e8fbfd5059aca18d6b39/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2Fc0d4e1bbc2883f2bb8d2b3aabf0233e2.jpg",
-      "description": "Quick Read Michael Burry warned that Nvidia and the broader AI industry could face years of losses as massive infrastructure spending, complex financing arrangements and questions about future demand expose weaknesses in the AI boom. Burry argues that AI companies..."
-    },
-    {
-      "headline": "Exclusive: Meta AI Chief Apologizes to Employees Over Leaked Remarks",
-      "source": "The Information",
-      "source_url": "https://www.theinformation.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTmlJazJJYnUzUjJtSXF6b01TZFN5ZGIweDM3NzdmTDNRRUNVdkQ5MW54bUFjRk00ZUNTUDZRZ09QeFl5UGRTNFFtTmVvZnFQVlVmYkR5RXNXU0RIVmNxOUMwZ3hxX1dtNFdIZWc2cEM4eDNTWElUdlVpd0VUZkZFWUhaT0JMMkpvV0RIUGFTMXd3WUlMQzRDZ1liVTU3bnZTR0E?oc=5",
-      "pub_date": 1798741680.0,
-      "article_url": "https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks",
-      "image": "https://tii.imgix.net/global/defaults/article_image_unavailable.jpg",
-      "description": "Meta Platforms\u2019 Chief AI Officer Alexandr Wang told employees that he doesn\u2019t believe humans are \u201cstupid or replaceable\u201d in an internal apology over remarks he made at a private AI gathering that were  reported  by The New York Times. \n\n \u201cI wouldn\u2019t be here helping build personal superintelligence if I didn\u2019t believe in its positive impact on the world,\u201d Wang wrote in a Wednesday post to"
-    },
-    {
-      "headline": "At Private Retreat, Meta A.I. Chief Called Humans \u2018Retards\u2019 Whom A.I. Will Supplant",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpXdVlzc3p0OHNFSXFIM0U2dGY4N2JUdVdZYm9hS0VNYUdraTRncUZ0WUtMWEFrSk5EczM3SE9LWVRyZlhvWHVadnl4MW5KMnFtTWRubXUzTTN3cFN1ejRGbmVrVTg1Qy0yZWJtOFNSQll6YnBab1VMYWlRTUd4NEtpdmJZQQ?oc=5",
-      "pub_date": 1798576971.0,
-      "article_url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
-      "source": "The New York Times",
-      "source_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kVklUZ212UmpWMDBONjdjTXRtb2FVdlZhS0FqRkhtQVo2MXl5TUtOVFItbWxZbFpkZUJHRVVFSDRQaHljekczc29Ia0t1ZzlaZE5EMU5BelgwRGlHUTFzNk5GV0tEY2l3dVkwM2VDaVhXNnlmU2lLUGJCM08?oc=5",
-      "pub_date": 1798766656.0,
-      "article_url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "An \u201cAI Chernobyl\u201d looks horrifyingly plausible",
-      "source": "The Economist",
-      "source_url": "https://www.economist.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY3NOUEhuZ3F5MUlKQzd2V0t2MFBmWEdmQkFaQ285VnBVTUxLTl8ySjItNmJGQm9wcjhUbmtvZng4YUFUSC1rSHdPOGV4VDF3RFYyT19faGt5SHdHX2RHMEI2dHBkbFgxQUlsNlhoMnpKcGpjNTl0Vjl0VzUzUTNKbWRLUGY3cllnRVpqTEpNSmN4dTQ?oc=5",
-      "pub_date": 1798628976.0,
-      "article_url": "https://www.economist.com/leaders/2026/12/30/an-ai-chernobyl-looks-horrifyingly-plausible",
+      "headline": "Why China is worried about AI\u2019s encryption threat",
+      "source": "Financial Times",
+      "source_url": "https://www.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcU5QRHJoUnZ2N3RZeGxTSHlTcTZHZnFDZjYyVDJndU9fR2FObk04NDJGN1R4cm11R0RrTENIODVIMjY4RWpWZExZcjJJVldPZXlTZE5tWjFUVFZfWkxLTHpFUl8tZlAtbHlHOXdUQUFoVGJvUHdueUVqWFZhZTZ2ZnlqSnA?oc=5",
+      "pub_date": 1798765217.0,
+      "article_url": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
       "image": null,
       "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2027-01-01T03:07:26.543530+00:00"
+  "fetched_at": "2027-01-01T11:40:35.963961+00:00"
 }

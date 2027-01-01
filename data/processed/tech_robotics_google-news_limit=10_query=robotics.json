@@ -5,14 +5,34 @@
   "search_query": "robotics",
   "articles": [
     {
-      "headline": "Xiaomi robots fold 3,294 boxes in 20-hour factory run powered by new foundation model",
+      "headline": "OpenAI-backed robot company 1X is shipping its humanoids \u2014 only to friends and family",
+      "source": "Business Insider",
+      "source_url": "https://www.businessinsider.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMEtVNUhZZEs2dHV3VlBmVFFhTDgwT2tEVk40bkRXRXk1ZmkyaWlBTldBdkwzLXk5MXprdmVsSGM5T0IzQzZJVnJaeHU1bnVKQjBnN2FGbDBhSzVkUldJWUh0bWhOcm1LY0kybGhsWWNXRjQtaGVNdzE1eC0wQi1XeF8zMTdlSkxKUDNBUW0xVUdTNjNON0MzOHBlS1M3anRKajZnMDNVVS1PNW8?oc=5",
+      "pub_date": 1798585680.0,
+      "article_url": "https://www.businessinsider.com/1x-shipping-household-neo-robot-to-friends-and-family-teleoperation-2026-12",
+      "image": "https://i.insider.com/6b342cb10d57e526fdfcf684?width=1200&format=jpeg",
+      "description": "The robotics startup says it has begun sending deliveries of its Neo robot, and ditched its plan to have human operators remotely control them."
+    },
+    {
+      "headline": "Video: Tesla debuts Optimus Gen 3, says robots operate autonomously",
       "source": "Interesting Engineering",
       "source_url": "https://interestingengineering.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaDRaanpoRWlIb0VhdDFWR1JVd2VkNjFfWENsLXVoZ0Q4akxyVVdaenZBd0lXeFNJbWZYX0FXRUdjck1iaFNWSVR6dWNZclJUN2dIdG9iM0o1aXhVRDF0NzAxZ0JlTmJoaFRjWjRzRG9oSWRaS3NxTnZGb0pJekl0N3FnSjZZNXkwTHdFeG56UmhVTVF5cDRwMVNUeUhHbXZvWGRPT1JB?oc=5",
-      "pub_date": 1798671180.0,
-      "article_url": "https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model",
-      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/xiaomi-robotics-2.jpg",
-      "description": "Xiaomi's new generalist robot model is designed to handle a wider range of tasks in diverse settings and operate reliably in the real world."
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR2lHYWZHU1VoZzdGRlpINkVqOUh5YVNpSlR4UmlkNWVKc3ZtZ2VFdHlUQ2RHNFBFOHN6N2tRaTZ1WGE0MXFmd1IxVURCa3BRQ2RaT2hKVS1aWlp1Q0ZYS20yR0xSeUJKdHRIWHBXZ2xVODgxcVQ2RnctYU51d2dUdUtrZTN3NHBLVFVCdTA1OW9xQQ?oc=5",
+      "pub_date": 1798750440.0,
+      "article_url": "https://interestingengineering.com/ai-robotics/tesla-optimus-gen-3-humanoid-robot-soccer",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/optimus-gen-3-1.jpg",
+      "description": "Tesla has unveiled Optimus Gen 3, showcasing its humanoid robots playing soccer autonomously in newly released videos."
+    },
+    {
+      "headline": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTWtQbkExbkNqdTl3ZGtucXI4cWdYdE9xaHZ2Q0pOM0xqS2UyM3BtckVlekdybldCQ1c2OEFCSnVYcmZnVU80UEY3YW9FNHBTTXZWaWJoNVlfYUIwNUtRa3ljejFFYkNKYXBpS1V3NC00WGd6TzJ5ejJWcEpIekxGQUJTTmJDc0JTUnB2MHNXWW9wT2xyV2NJQ0NR?oc=5",
+      "pub_date": 1798575300.0,
+      "article_url": "https://finance.yahoo.com/technology/ai/articles/xpeng-ceo-says-humanoid-robots-201500792.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/a178c154cdf7b8eba4124609c3b1a229461e237f90f90ef071789130f3518a15/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftechcrunch_finance_785%2F8d14b887ba394b41be702c5c2b814597_up.jpg",
+      "description": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company\u2019s humanoid robotics business to generate more profit than its automotive business within three to four years."
     },
     {
       "headline": "Israel Plans One Million Drones in Robotics Warfare Push",
@@ -35,14 +55,14 @@
       "description": "Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Getting Dumped as 2026 Comes to a Close. Agility Robotics dropped its share price by 7.25 percent on Tuesday to close at $14.71 apiece, as investors continued to cash in on gains after its share price more than doubled this month alone. Since the start [\u2026]"
     },
     {
-      "headline": "OpenAI-backed robot company 1X is shipping its humanoids \u2014 only to friends and family",
+      "headline": "Where the Robotics Boom Goes in 2027, According to 9 VCs",
       "source": "Business Insider",
       "source_url": "https://www.businessinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMEtVNUhZZEs2dHV3VlBmVFFhTDgwT2tEVk40bkRXRXk1ZmkyaWlBTldBdkwzLXk5MXprdmVsSGM5T0IzQzZJVnJaeHU1bnVKQjBnN2FGbDBhSzVkUldJWUh0bWhOcm1LY0kybGhsWWNXRjQtaGVNdzE1eC0wQi1XeF8zMTdlSkxKUDNBUW0xVUdTNjNON0MzOHBlS1M3anRKajZnMDNVVS1PNW8?oc=5",
-      "pub_date": 1798585680.0,
-      "article_url": "https://www.businessinsider.com/1x-shipping-household-neo-robot-to-friends-and-family-teleoperation-2026-12",
-      "image": "https://i.insider.com/6b342cb10d57e526fdfcf684?width=1200&format=jpeg",
-      "description": "The robotics startup says it has begun sending deliveries of its Neo robot, and ditched its plan to have human operators remotely control them."
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSm16eE9ieE5ISV9PLXZXQjFxQ3hDaV8zWW5HYUFxcFIwV0VaeE9walh0Zm02QUxzTUVxcnplT0l1dlZOOGJhWnpJUFBSX29fREpKVzFuLUNPZ3JaLVQxSHFLSURsekZVaGJzbVQyN0V0SWk2M1dzWXhRQl9xU2dvMU1GWVNWcnRuUDZVOVNTUFlRNWRXMWlVakp1Zy1idVU?oc=5",
+      "pub_date": 1798538400.0,
+      "article_url": "https://www.businessinsider.com/7-robotics-and-physical-ai-trends-watch-2027-according-vcs-2026-12",
+      "image": "https://i.insider.com/6b25b13855deaf2aeb0a8ba1?width=1200&format=jpeg",
+      "description": "In 2027, VCs expect more robots to move into paying jobs and humanoid hype to cool. One investor predicts Waymo will go public while IPOs stay scarce."
     },
     {
       "headline": "Nearly 20,000 trips later, what's next for DC's delivery robots",
@@ -55,6 +75,16 @@
       "description": "Nearly 20,000 trips later, what's next for DC's delivery robots"
     },
     {
+      "headline": "A Huntsville factory will help America catch up to China in robotics race",
+      "source": "AL.com",
+      "source_url": "https://www.al.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObndrUXlfZEs3cWh2ZXVHOVdSTUpXaml3Ri1WMzREY2NoM0lHeFppeVJUSllDc3dEX1pZRzJvcWZTdE9pTzE1dE80QWN5QWRCMEtJQUVLMkNib2plSjNGaXNmdDF1N21xUXBlcXZseUNRbzJGNURrLXYzbENLU2hKdEFhR3psZUZOTXotV1J0U2t5NW1oRmFlVHZ4U1I5eG9lb2xLdC10eDdadjQzUDh0Q1FJa3lQek5kcXZBUVFB?oc=5",
+      "pub_date": 1798722000.0,
+      "article_url": "https://www.al.com/news/huntsville/2026/12/a-huntsville-factory-will-help-america-catch-up-to-china-in-robotics-race.html",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "The Robots Are Coming: Sam Altman-Backed Delivery Firm Eyes Tel Aviv's Sidewalks",
       "source": "Haaretz",
       "source_url": "https://www.haaretz.com",
@@ -65,46 +95,16 @@
       "description": "Coco Robotics works with Wolt, Uber Eats and DoorDash outside Israel, has registered an Israeli subsidiary but has no known local partners yet"
     },
     {
-      "headline": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOFhqOGxCRDRfT05HU2d3UWczY1pGM1NuM1pObGhzeEpNNkViUGJKNnFrYnZQTzFHd0JKa29WUVRTTHhVd2tacWphZ1B3dnVIV0FsX3AwSlhMREhreG8tWjVROURDdUFtY29lUDVpQklPUlhkWVpsemN2TGxHZUthQnJsUmR3YkVodGE1Y0hPLXJtWTl4d2hxMUVTT0tGc1VXXzBpWUZiZGEyVXlW?oc=5",
-      "pub_date": 1798575300.0,
-      "article_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
-      "description": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company\u2019s humanoid robotics business to generate more profit than its automotive business within three to four years."
-    },
-    {
-      "headline": "Kraken Robotics: 2027 Should Make Investors Forget About 2026 (TSXV:PNG:CA)",
+      "headline": "Industrial stocks see December gains led by building products and robotics companies (XLI)",
       "source": "Seeking Alpha",
       "source_url": "https://seekingalpha.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGtaUG5Qak5HaGRlcVMzamFZME50WnRCSldNVXBqZnhUSUlGTWNtODFEVWVXbmI0MlZUMWVVOGd1SFd4d2s0OWNydFRNNXZZX3AzOFI4LThrQzgyZWVJRW03WGpGVjBiRnZiUVNvcnlyZ3FzTmJIeHAtTnVoQ2QtWllwRWVRX3FwUXo4UnZxT2tyazZqYWt4bTlRQ0RybFhncUpv?oc=5",
-      "pub_date": 1798695064.0,
-      "article_url": "https://seekingalpha.com/article/4981224-kraken-robotics-2027-should-make-investors-forget-about-2026",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1427269366/image_1427269366.jpg?io=getty-c-og",
-      "description": "Covelya expands Kraken Robotics' product portfolio and customer access, while maritime defense and autonomous underwater demand support growth."
-    },
-    {
-      "headline": "1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3hCbVAtS2U4YjB5WkZ2eFF1X2NTaHhDdW9PTmRCRWwwTkE5X0FLcVR5Z3ZWaWJwVWMzeUxvYmhxZkdyeWxCdHhkSFhzZ0VGN19lcm85bHdSN3F5aG1MY1JVU0VkRFpubldFai11Vkw0bGRGSlQ3RjB4bE9kZXJURmNLX0NrN21KbjVNUDdLeWstTU5YbWc5TWRFdXdWRWY3QkxnMlo0WldZLVJLYlJ5ZnJGbw?oc=5",
-      "pub_date": 1798588291.0,
-      "article_url": "https://www.forbes.com/sites/johnkoetsier/2026/12/29/1x-ships-first-neo-humanoid-robots-2-days-ahead-of-deadline/",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY3JLbHZreXh3LUNMZ1k1VUNuazh2VjYxd0R1MzU1emVzWU5OQUc0ckpUdi1ocTZvTkVCTE55MmIwbkZYQ0VrX1dCYmdyRWxqLVVQdENKdG8wUGZNWXRaV001eFBLY1hsQWxnZWRVQ010RlNObXhHVHlqdGlJbEw4cFA1Uzk4REFLd1RaMEF6UjhqSE5tZnpZOVBCcm00NmRpVVB4bk1Mbm1FWG96SW9Pem9yeVdjOENhdEJaNVVYNA?oc=5",
+      "pub_date": 1798726837.0,
+      "article_url": "https://seekingalpha.com/news/4687820-industrial-stocks-see-december-gains-led-by-building-products-and-robotics-companies",
       "image": null,
       "description": null
-    },
-    {
-      "headline": "Chinese robots challenge German mechanical engineering in Baden-W\u00fcrttemberg",
-      "source": "Le Monde.fr",
-      "source_url": "https://www.lemonde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdm5Pd0xlZ2UyZ3YyS2VtdDdQQlJxUk5vNFpENlpYeHdkTjdSZ2pGeThLMGp1SnFBajZzRkoyRXhmN3ZQeUwyVWcxU293N3NMajVQekk2eDFCcVFNOEIwZU9veHZPdjVuYlVVZ1dfV01zYURSbmVMUGdrVzEwUmNYR01hdWFJZjAwaEFlLWl4Q0RuaExadGdQVFFDMnVJUl9keTVsNVJpT3FQdVpkekVBYy1TOGlpMkY0RzBtbldSQkhpbElIRzBZb1ZNeU9neEtUN2x6cjd6SExRUkF0?oc=5",
-      "pub_date": 1798509224.0,
-      "article_url": "https://www.lemonde.fr/en/economy/article/2026/12/29/in-baden-wurttemberg-chinese-robots-challenge-german-mechanical-engineering_6815107_19.html",
-      "image": "https://img.lemde.fr/2026/12/25/0/0/4000/2666/1440/960/60/0/ae914c7_upload-1-sjmlah8r4ct4-abaca-944243-002.jpg",
-      "description": "Bosch's former premises in Schw\u00e4bisch Gm\u00fcnd are now home to Estun, a sign of a major shift. In 2026, for the first time, Germany is projected to import more industrial machinery from China than it exports."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2027-01-01T03:07:21.264895+00:00"
+  "fetched_at": "2027-01-01T11:40:37.173675+00:00"
 }
