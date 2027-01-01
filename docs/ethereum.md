@@ -3,14 +3,14 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2027-01-01T11:40:39.179078+00:00'
+updated: '2027-01-01T19:31:56.741527+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
 - cryptocurrency
-- news
 - social
+- news
 - videos
 ---
 
@@ -18,9 +18,9 @@ data_types:
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Jan 01, 2027 11:40 UTC):** Ethereum price is $1,568.51. Price change: -1.5% (24h), +2.2% (7d), +0.1% (30d), -40.8% (90d), -48.3% (1y). Market cap is $197.49B (rank #2). All-time high is $4,946.05 (-67.4% from current price). Top headline: "0x00 Validators Are Going Away, Starting with Heze" (ethereum.org).
+**Summary (as of Jan 01, 2027 19:31 UTC):** Ethereum price is $1,568.51. Price change: +1.6% (24h), +2.1% (7d), -0.0% (30d), -40.8% (90d), -48.4% (1y). Market cap is $197.13B (rank #2). All-time high is $4,946.05 (-67.4% from current price). Top headline: "0x00 Validators Are Going Away, Starting with Heze" (ethereum.org).
 
-**Last Updated:** January 01, 2027 at 11:40 UTC  
+**Last Updated:** January 01, 2027 at 19:31 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -44,17 +44,17 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Chart
 
-**24h:** -1.5%  
-**7d:** +2.2%  
-**30d:** +0.1%  
+**24h:** +1.6%  
+**7d:** +2.1%  
+**30d:** -0.0%  
 **90d:** -40.8%  
-**1y:** -48.3%  
+**1y:** -48.4%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $197.49B
+**Market Cap:** $197.13B
 Rank #2
 
 **Circulating Supply:** 122,355,551 ETH
@@ -64,7 +64,7 @@ No max supply
 -67.4%
 
 **All-Time Low:** $0.43
-+372691.8%
++372010.4%
 
 ---
 
@@ -158,23 +158,13 @@ Why Ethereum should become post-quantum and post-AI in 2027, and what that means
 
 Ethereum is retiring `0x00` (BLS) withdrawal credentials. Starting with the Hegotá network upgrade, expected in 2027, Ethereum will no longer create validators...
 
-ethereum.org • 20h ago
+ethereum.org • 1d ago
 
 ---
 
-**[Ethereum Lost 46% in 2026. Whales Are Now Buying the Wreckage](https://finance.yahoo.com/markets/crypto/articles/ethereum-lost-46-2026-whales-081524598.html)**
+**[Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are 'ticking time bombs' — claims pools could be drained in days, BN254 hashing 'cooked, even burnt to a crisp'](https://news.google.com/rss/articles/CBMi5gJBVV95cUxNNmxLOGgxQmVMNnVhR3RvTXhiS0pLUFRSWmItdGRNWC0xTjh0N2dhaVZSOU50VEl0M0FMOEdlaU5WZGMxRDRQYlZHQ2xyV0tNd1BTRlBzS2F4SE5TcFBNbUdYN3ZBQlZHNDlwYmVobHpMenRUcDFPN2NGc3liLUxoU3haUk83UmZyNVdTQkRmRTFqUFR1RDdRWm9lNzF3Mlp4eC00Ynk5RmNrLWt1ZWFGZDQ4VWFoaWZ1UHAzeVgwMXFJSFU3RVl3SzN0SmlVQk90b28wMWpPUzVZeXNFSHpFRTRacEpkUVJaakJHWlMzMWhoUjZwNUlXVnhzekxydUpoeDNLdjZmQUZaRzNxcDBTMXJSSG5kWFhaYmQ5WnRaS0VIZWgtbXFQT3RTTi12RFpnZ1pFMW4zNEY2SVNqOUh4V0swaUp2S3RTN1FrSTkzRXlvVk5lQXcwY1I2SnpDMko3ZGJmV3Vn?oc=5)**
 
-Ethereum whales are buying ETH after the altcoin dropped 46% in 2026, while others sell and ETF demand stays thin.
-
-Yahoo Finance • 3h ago
-
----
-
-**[Bitcoin vs. Ethereum vs. XRP: What $100 Invested Every New Year Since 2018 Is Worth Today](https://finance.yahoo.com/markets/crypto/articles/bitcoin-vs-ethereum-vs-xrp-093216154.html)**
-
-Nine $100 Bitcoin purchases grew to about $3,237 by New Year’s Eve. Ethereum finished close behind, with two purchases accounting for three-quarters of its value.…
-
-Yahoo Finance • 2h ago
+Tom's Hardware • 6h ago
 
 ---
 
@@ -182,23 +172,19 @@ Yahoo Finance • 2h ago
 
 A separate $10,000 in XRP or Ethereum could land far apart by 2029. Here's what bear, central and bull scenarios require from each coin.
 
-24/7 Wall St. • 14h ago
+24/7 Wall St. • 22h ago
 
 ---
 
-**[Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details](https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042)**
+**[21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs](https://news.google.com/rss/articles/CBMifEFVX3lxTE5wRW9iX3RnLXJjNjBSU0U1M2p2eVhtX0tTMHBGSEVabVY1ZG4zS25uVUV3d3duYzZlemNBY2pIU2YwU252c0E4M29jNjc4b1pBbUVRSmZ6c0l1U05HTl9XZkwwQkRxU3o5X3VkRVp6OUZfem5wLTIwbGJ5VEo?oc=5)**
 
-Researchers working under the name Project ManhattAIn have withheld details of the underlying algorithm over security concerns.
-
-The Block • 1d ago
+Decrypt • 2d ago
 
 ---
 
-**[21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs](https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs)**
+**[Ethereum Whales Buy the Dip After 47% Drop in 2026 as $1,660 Test Looms](https://www.tipranks.com/news/ethereum-whales-buy-the-dip-after-47-drop-in-2026-as-1660-test-looms)**
 
-21Shares is pulling the plug on three of its U.S. crypto exchange-traded funds, less than a year after launching them.
-
-Decrypt • 1d ago
+TipRanks • 6h ago
 
 ---
 
@@ -206,29 +192,33 @@ Decrypt • 1d ago
 
 Csaba Kiraly’s Ethereum network test found fewer repeat block downloads on a simulated home connection, with mixed results at higher speeds.
 
-CryptoSlate • 20h ago
+CryptoSlate • 1d ago
 
 ---
 
-**[Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to $100,000 in 2027](https://www.tradingview.com/news/benzinga:4ce0ecc1f094b:0-bitcoin-ethereum-xrp-and-dogecoin-rise-following-quantum-upgrade-agreement-analyst-maps-btc-s-path-to-100-000-in-2027/)**
+**[Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details](https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042)**
 
-Leading cryptocurrencies rallied late Wednesday as investors assessed progress on quantum-resistant network upgrades.Crypto Market LiftsBitcoin breached resistance around $49,500, rallying to an intraday peak of $51,700. Ethereum also saw a late-evening spike, climbing to a four-week peak of $1,650…
+Researchers working under the name Project ManhattAIn have withheld details of the underlying algorithm over security concerns.
+
+The Block • 2d ago
+
+---
+
+**[Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVllXUTk0ZTJQajhHY19wSG5JT0piTWVhb0ptZy1XYjFXT0NVY2FqTE9tWFcyV2dLM19WdmRET1puQXA2UGVJVVV3MnFQNkxGVUZ0WTVSekljb3pKOWxHR3NYajVhWTZpY2dnUllPVmZRbE9zQUw5Mm1ZdWxzQ293LVdmcENuZXVReHFr?oc=5)**
+
+Yahoo Finance • 3d ago
+
+---
+
+**[Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to $100,000 in 2027](https://news.google.com/rss/articles/CBMihwJBVV95cUxOX1N0VXVwSGZOaDVYN2szcTV6N01XZ0NlMkhlZUd6WGtTNVFQQjUzR05tejI1blR0aGNfOGRmd3R0MldlY3AxbVhOWjExaUlXTktsTFJKUkwtMVgyVktJRENiYkNTVTFZTGJSaHl6VTlFZFJvaDdUVFpHbEJ5NDNkeGN3ei1LR2lrN1R2c2loSzRXZnU1eS1uRFlmbWhMY19DWjF3bmRVaUh2X1h2SkJVdWpBNk5XQkwxYktxdFY2QXAtUkFMTFluOEJHWEljeEtFZ0k2RXRIUDVudXpWLWxkeU5wWC1HeXpDazVRQXNQcVdkSFNTWXBWNzZFSHhXZUNhaHB6dVdrdw?oc=5)**
 
 TradingView • 1d ago
 
 ---
 
-**[Current price of Ethereum for December 31, 2026](https://fortune.com/article/price-of-ethereum-12-31-2026/)**
+**[Bitcoin vs. Ethereum vs. XRP: What $100 Invested Every New Year Since 2018 Is Worth Today](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1E1bnJuUWxOcXlJRU1HR1J6RzR5WWF5blRZXzNBWXhMZXozbWlMeWlpWWVSakhsdnhyWnlJbXVOancxQ0ZyR3VGbERMTmNWemRKWWpwUjcyaGFub1Z0U0VfdHdtMzBvbU1sMlBvMk1wOHdHNllSTWVXLVB2aFFrY3hMbzYtR1A3blpyRXVCWFdPbkJBbENJ?oc=5)**
 
-Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
-
-Fortune • 18h ago
-
----
-
-**[Fidelity’s Ethereum ETF Draws Fresh Cash as ETH Slides 41% in Three Months](https://www.tipranks.com/news/cryptocurrencies/fidelitys-ethereum-etf-draws-fresh-cash-as-eth-slides-41-in-three-months)**
-
-TipRanks • 1d ago
+CCN.com • 9h ago
 
 ---
 
@@ -236,23 +226,23 @@ TipRanks • 1d ago
 
 ## YouTube Videos: "ethereum"
 
+**[2027 Becoming Crypto Show-Me Story After Bitcoin, Ethereum Plunge](https://www.youtube.com/watch?v=mTzWY3xdSGM)**
+
+Cryptocurrencies saw a rough 2026 when it came to price action, with quantum computing concerns adding pressure into 2027.
+
+📺 Schwab Network
+
+👁️ 350 • 👍 15 • 💬 1 • ⏱️ 7:15 • 1h ago
+
+---
+
 **[Tom Lee :&quot;This is Why ETH Is Going To $60,000 Per Coin, 1 ETH Will Be Huge!&quot;](https://www.youtube.com/watch?v=UjnwQhjzgcM)**
 
 My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
 
 📺 Crypto Nutshell
 
-👁️ 13K • 👍 216 • 💬 27 • ⏱️ 24:52 • 1d ago
-
----
-
-**[ETH 3.0 IS COMING! Vitalik Just Dropped a MASSIVE Bombshell!](https://www.youtube.com/watch?v=ZlVkVu7Fyjo)**
-
-Ethereum (ETH) and Bitcoin (BTC) are rallying as major quantum-resistant developments emerge, while Tom Lee's BitMine ...
-
-📺 Big Time Trades
-
-👁️ 6K • 👍 140 • 💬 16 • ⏱️ 18:23 • 1d ago
+👁️ 14K • 👍 224 • 💬 28 • ⏱️ 24:52 • 2d ago
 
 ---
 
@@ -262,27 +252,37 @@ Buy your Ethereum, Bitcoin and other crypto currency on the best exchanges: Coin
 
 📺 Basty ETH
 
-👁️ 106 • 👍 3 • ⏱️ 15:02 • 14h ago
+👁️ 380 • 👍 7 • ⏱️ 15:02 • 22h ago
 
 ---
 
-**[BITCOIN LIQUIDATIONS: DON&#39;T GET TRAPPED (Prepare Now)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=wilP_FJ9f0c)**
+**[ETH 3.0 IS COMING! Vitalik Just Dropped a MASSIVE Bombshell!](https://www.youtube.com/watch?v=ZlVkVu7Fyjo)**
 
-BITCOIN LIQUIDATIONS: DON'T GET TRAPPED (Prepare Now)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+Ethereum (ETH) and Bitcoin (BTC) are rallying as major quantum-resistant developments emerge, while Tom Lee's BitMine ...
 
-📺 Crypto World
+📺 Big Time Trades
 
-👁️ 11K • 👍 234 • 💬 43 • ⏱️ 24:45 • 14h ago
+👁️ 6K • 👍 146 • 💬 16 • ⏱️ 18:23 • 1d ago
 
 ---
 
-**[Legendary Trader Predict Crypto Will Explode in 2027.. Here&#39;s How](https://www.youtube.com/watch?v=g40BE6OlPH0)**
+**[Ethereum Ended 2026 Down 46%](https://www.youtube.com/watch?v=p0YSGDRt9Dc)**
 
-Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as a new user on BTCC: ...
+Ethereum ended 2026 down 46% (from 2972 to 1600). The last time it crashed this hard was 2022 (-67%) - and the very next year ...
 
-📺 Altcoin Daily
+📺 Chart Mastery | Crypto Levels
 
-👁️ 89K • 👍 2K • 💬 157 • ⏱️ 10:12 • 2d ago
+👁️ 153 • 👍 1 • ⏱️ 0:23 • 4h ago
+
+---
+
+**[Forecast! Crypto Boom In 2027? Charts Say &quot;Bitcoin $60K&quot;...Then $35K Risk (ETH, SOL, ZEC, HYPE)](https://www.youtube.com/watch?v=aaqDCHVBqao)**
+
+Bitcoin, Ethereum and Solana top Gareth Soloway's crypto watch list for 2027, and in this video he builds each chart from a blank ...
+
+📺 Gareth Soloway
+
+👁️ 13K • 👍 1K • 💬 79 • ⏱️ 13:17 • 2h ago
 
 ---
 
@@ -292,7 +292,27 @@ Ethereum has lost about two thirds from its all-time high, and some people now t
 
 📺 More Crypto Online
 
-👁️ 9K • 👍 208 • 💬 20 • ⏱️ 9:53 • 2d ago
+👁️ 9K • 👍 209 • 💬 20 • ⏱️ 9:53 • 2d ago
+
+---
+
+**[BITCOIN LIQUIDATIONS: DON&#39;T GET TRAPPED (Prepare Now)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=wilP_FJ9f0c)**
+
+BITCOIN LIQUIDATIONS: DON'T GET TRAPPED (Prepare Now)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
+
+📺 Crypto World
+
+👁️ 13K • 👍 265 • 💬 48 • ⏱️ 24:45 • 21h ago
+
+---
+
+**[Ethereum Confirms a Double Bottom. What&#39;s Next? (ETH Price Prediction)](https://www.youtube.com/watch?v=zi0904_wZ8M)**
+
+Ethereum confirmed its double bottom: the 4-hour and the daily candle closed above Tuesday's high at $1588, and overnight ...
+
+📺 TradeLean
+
+👁️ 2K • 👍 23 • 💬 9 • ⏱️ 8:20 • 1d ago
 
 ---
 
@@ -302,37 +322,7 @@ After a horrible year for crypto, we're ending 2026 with bullish charts only. We
 
 📺 Paul Barron Network
 
-👁️ 71K • 👍 2K • 💬 84 • ⏱️ 17:55 • 2d ago
-
----
-
-**[Bittensor, Ethereum privacy, Bitcoin ETFs, Aave loans and TRON upgrade](https://www.youtube.com/watch?v=ypSSoV4e5F0)**
-
-Bittensor, Ethereum privacy, Bitcoin ETFs, Aave loans and TRON upgrade Arisk links Bittensor attack wallets to 19 incidents ...
-
-📺 The Coin Daily
-
-👁️ 797 • 👍 4 • ⏱️ 7:41 • 18h ago
-
----
-
-**[Cardano&#39;s BIG Move to Compete with Ethereum](https://www.youtube.com/watch?v=v_COSOX5LAs)**
-
-cardano #ada #crypto Cardano new partner chain developments are expanding the network infrastructure. We analyze how these ...
-
-📺 Crypto Dossier
-
-👁️ 3K • 👍 174 • 💬 17 • ⏱️ 13:38 • 17h ago
-
----
-
-**[BMNR Stock: Is Ethereum &amp; Crypto About to Make a COMEBACK in 2027?](https://www.youtube.com/watch?v=6uxn3_ofQzM)**
-
-BMNR STOCK: IS ETHEREUM & CRYPTO ABOUT TO MAKE A COMEBACK IN 2027? Crypto had a difficult 2026, with Bitcoin ...
-
-📺 Darren Steves
-
-👁️ 174 • 👍 5 • 💬 2 • ⏱️ 20:32 • 17h ago
+👁️ 72K • 👍 2K • 💬 84 • ⏱️ 17:55 • 2d ago
 
 ---
 

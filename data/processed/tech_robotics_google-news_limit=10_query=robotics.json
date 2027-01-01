@@ -5,42 +5,82 @@
   "search_query": "robotics",
   "articles": [
     {
-      "headline": "OpenAI-backed robot company 1X is shipping its humanoids \u2014 only to friends and family",
+      "headline": "Tesla posts the first videos of its new Optimus humanoids playing a soccer match",
       "source": "Business Insider",
       "source_url": "https://www.businessinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMEtVNUhZZEs2dHV3VlBmVFFhTDgwT2tEVk40bkRXRXk1ZmkyaWlBTldBdkwzLXk5MXprdmVsSGM5T0IzQzZJVnJaeHU1bnVKQjBnN2FGbDBhSzVkUldJWUh0bWhOcm1LY0kybGhsWWNXRjQtaGVNdzE1eC0wQi1XeF8zMTdlSkxKUDNBUW0xVUdTNjNON0MzOHBlS1M3anRKajZnMDNVVS1PNW8?oc=5",
-      "pub_date": 1798585680.0,
-      "article_url": "https://www.businessinsider.com/1x-shipping-household-neo-robot-to-friends-and-family-teleoperation-2026-12",
-      "image": "https://i.insider.com/6b342cb10d57e526fdfcf684?width=1200&format=jpeg",
-      "description": "The robotics startup says it has begun sending deliveries of its Neo robot, and ditched its plan to have human operators remotely control them."
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUDd4ZGp1ZkdpYlFpbXdkaXMtQjNEVFRLbS1hZ0M0bWYxellYUTByVm5mM1VQTnB0M3Z3R1gtUmN2QzJVUnhmOEJnZC1MRGNubXpQSF9HOFBoWWF1RmxlREJRN2dnSDZ5LTU3RHhITjlDQXlCdW9XMVRPRW5zSmhRMHY5XzV1NGNDby1KMXRrQnpBS1lDN2t6VHVWdUY?oc=5",
+      "pub_date": 1798796353.0,
+      "article_url": "https://www.businessinsider.com/tesla-optimus-humanoid-robot-soccer-match-deterity-video-2026-12",
+      "image": "https://i.insider.com/6b36b65c3b3f4da208659644?width=1200&format=jpeg",
+      "description": "Tesla's latest peek of the Optimus Gen 3 humanoid shows the robots picking up items, stepping inside a car, and playing soccer."
     },
     {
-      "headline": "Video: Tesla debuts Optimus Gen 3, says robots operate autonomously",
+      "headline": "Two Tesla Optimus Gen 3 robots play a three-minute football match",
+      "source": "The Next Web",
+      "source_url": "https://thenextweb.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGZmhFVGYtY3FZLXFRcjRVbzJIVm5fYzZuYmptMWl4QW1GVXctZnpzTmlCTGJyS3gza2RvVWVwOWxVYXA2eE5zT3BEbHQ5NFYwWWdrenBVMmRxLWZsekRuUDZhQVJzQnRnc2tzeUZSY21tX2NoRUptQw?oc=5",
+      "pub_date": 1798821633.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "'Every week... they get faster, they get smarter': Tesla showcases its Optimus Gen 3 robots for the first time, as they play soccer, carry sofas, and pick up apples",
+      "source": "TechRadar",
+      "source_url": "https://www.techradar.com",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQNTlGcGJleGRCWHdQYmhMZXlKSjlMWnd5clQ2bW9LaUNVS1dBTDRDd1BFNlZjLXRFUVVzTU0zUGRMOGFIb3lDdVJSSXhiaGhlelFKVmJFRlJZWXFMX0wwNU9keEZtaFFUWFpaOEVjVXljR0ExbkN3TmM1X2R5bHhITHNSZ3cyLWlKbUNuNFNqNDBVbFc3Q0d0M2tETHVuSVQtNFM3RmdIZWVDUkt5bGs3by1CdlFvWkpWNTBFTTh6MzJUbFZ6akJZcXp2RlFLVDBjRjdfOWR5S1BsUTBfNThRMGJnbElWRXhTRXpvbzljWjBZVFEwdXlfWFBZLVF1VUdlUm5nV01OR1BCVU5zLXBacHFSalNtVG02SjhRME1JdmJDZlU?oc=5",
+      "pub_date": 1798806600.0,
+      "article_url": null,
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Xiaomi robots fold 3,294 boxes in 20 hours using new foundation model",
       "source": "Interesting Engineering",
       "source_url": "https://interestingengineering.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR2lHYWZHU1VoZzdGRlpINkVqOUh5YVNpSlR4UmlkNWVKc3ZtZ2VFdHlUQ2RHNFBFOHN6N2tRaTZ1WGE0MXFmd1IxVURCa3BRQ2RaT2hKVS1aWlp1Q0ZYS20yR0xSeUJKdHRIWHBXZ2xVODgxcVQ2RnctYU51d2dUdUtrZTN3NHBLVFVCdTA1OW9xQQ?oc=5",
-      "pub_date": 1798750440.0,
-      "article_url": "https://interestingengineering.com/ai-robotics/tesla-optimus-gen-3-humanoid-robot-soccer",
-      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/optimus-gen-3-1.jpg",
-      "description": "Tesla has unveiled Optimus Gen 3, showcasing its humanoid robots playing soccer autonomously in newly released videos."
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaDRaanpoRWlIb0VhdDFWR1JVd2VkNjFfWENsLXVoZ0Q4akxyVVdaenZBd0lXeFNJbWZYX0FXRUdjck1iaFNWSVR6dWNZclJUN2dIdG9iM0o1aXhVRDF0NzAxZ0JlTmJoaFRjWjRzRG9oSWRaS3NxTnZGb0pJekl0N3FnSjZZNXkwTHdFeG56UmhVTVF5cDRwMVNUeUhHbXZvWGRPT1JB?oc=5",
+      "pub_date": 1798671180.0,
+      "article_url": null,
+      "image": null,
+      "description": null
     },
     {
-      "headline": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTWtQbkExbkNqdTl3ZGtucXI4cWdYdE9xaHZ2Q0pOM0xqS2UyM3BtckVlekdybldCQ1c2OEFCSnVYcmZnVU80UEY3YW9FNHBTTXZWaWJoNVlfYUIwNUtRa3ljejFFYkNKYXBpS1V3NC00WGd6TzJ5ejJWcEpIekxGQUJTTmJDc0JTUnB2MHNXWW9wT2xyV2NJQ0NR?oc=5",
-      "pub_date": 1798575300.0,
-      "article_url": "https://finance.yahoo.com/technology/ai/articles/xpeng-ceo-says-humanoid-robots-201500792.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/a178c154cdf7b8eba4124609c3b1a229461e237f90f90ef071789130f3518a15/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftechcrunch_finance_785%2F8d14b887ba394b41be702c5c2b814597_up.jpg",
-      "description": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company\u2019s humanoid robotics business to generate more profit than its automotive business within three to four years."
+      "headline": "Video Friday: Feeling the Board Is the Best Way to Learn Ollies",
+      "source": "IEEE Spectrum",
+      "source_url": "https://spectrum.ieee.org",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pM3NNa3BOVmNLemZaLVBqMU8tZEdYVzY1RzF1SzJocUlPUDBmZ2dtZ2dtYXhvLWVoeGpiV00xbUg0RkpZcXBSalNQWEgtTU9lOWxaUXZybU9ubUlDd3hkMzhfQS12RFJ3R2c?oc=5",
+      "pub_date": 1798826689.0,
+      "article_url": "https://spectrum.ieee.org/video-friday-skateboarding-robot",
+      "image": "https://spectrum.ieee.org/media-library/image.png?id=69052242&width=1200&height=600&coordinates=0%2C60%2C0%2C60",
+      "description": "Your weekly selection of awesome robot videos"
     },
     {
-      "headline": "Israel Plans One Million Drones in Robotics Warfare Push",
-      "source": "Bloomberg",
-      "source_url": "https://www.bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjREWF8yWkF2ZGg2V3BWUjdFR2x6UXRHRlQzSHFJVHVYc2dRNGp5YWwzNzZuOThrMUNvaV9ONzJrTERXVHNsWEQxaXNTQ1ZzRTNtRkRaUU9zb1I4cnM3SHg2TkRGeGZvWU5Eb3l2SkpWN0pleTVDM0h3bUZTeE5PczgzLTNLZzg4ZmVGOTJxVFVocVFfdWwzeWl0SDB3UGpOdG1SR3llQVB6U0U?oc=5",
-      "pub_date": 1798545493.0,
-      "article_url": "https://www.bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push",
+      "headline": "Physical AI\u2019s big year came with warning signs of a possible slowdown",
+      "source": "Ars Technica",
+      "source_url": "https://arstechnica.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc2U1LWpFdjhNc21ZaHdIeldwbGxpc3RHcF9qY2Q1aHc5NjN5RENDUmlBZzdVZ3NnTUFHeldobXJWaVcwaUFPaXY5NzlnRDhPSkt5bjZyY1l5MUtOMzF2QWI4bXpwdEFMN1l0eXlsTmJ0X3V2aTYxampyWllmZGtFOWQ1cTl0V1V6Z255Zy1qUlpkSXdXN0dXdFBNMGZFZklTcGNCQjBxQVBXcDQ?oc=5",
+      "pub_date": 1798804859.0,
+      "article_url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
+      "description": "Physical AI trends to watch are remaking work, war, and robotics supply chains."
+    },
+    {
+      "headline": "AI in 2027: Experts predict job losses and robot advances",
+      "source": "Euronews.com",
+      "source_url": "https://www.euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNFl6QVB6MFBBbmJ0WUwzR2xXMHBTZGZFZ2NZeGdUeUZxcDFJOHhDVF9lUjJQZGM0ZHpYM1E0SlQ3Z3NHWUt4cHFUaUZjanhVTlludENKZ3BQVkhaU2Z1eHZFWVpfNkFTSDlFdG52RWNUZmFXLTVpTHp1UlJ5ZDdReUJqelM0QU9XYVRPdlVPR3V1ZUV5NGdCcEs1QjQ3UndkZEpXa0NHWVRVQUZZZmlYVzNGMmE?oc=5",
+      "pub_date": 1798809061.0,
+      "article_url": "https://www.euronews.com/2027/01/01/from-job-losses-to-humanoid-robots-seven-things-experts-predict-for-ai-in-2027",
+      "image": "https://images.euronews.com/articles/stories/10/05/48/69/1200x675_cmsv2_13f87247-754e-50f9-87dd-072319578b9b-10054869.jpg",
+      "description": "Could artificial intelligence take over most office tasks, run its own businesses or outperform doctors at diagnosing diseases? Here's what technology leaders, scientists and economists expect in 2027."
+    },
+    {
+      "headline": "The Robots Are Coming: Sam Altman-Backed Delivery Firm Eyes Tel Aviv's Sidewalks",
+      "source": "Haaretz",
+      "source_url": "https://www.haaretz.com",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQZ2tlQW80T01oS3AxQlNTb3BHOWFfMkkwaEhFZUJaZjFWQlpTTUp4NW1nMFZpM0FhTExQeG9sSExiNy1IMHRNYjVsc2JzRlBITTRmZ010OUtzVEJpOTR4aFhydkZObmRjeGZvaGN1ZlRSUGVLYUdyOGZwVnVfWFlCc3dNanJaUFB3Rzh3UEE5WEVBZ3pRdlFLZEZZVzl3dUxublBCSlRxZk1CS3BoaGxaeXFmTE1WRDNTMGtfQkg5ZGMyWXRiRmFKV0l2R1M4Nl9mV2VfSWJPT2lUSEE0bzF1R0FmYXV2aHhBUG9GQk11bjRqX3NwaG52Mm5mM0Jtck1ralp0bmFnWVMyRldLaE5EVTYtaDZPRHVkemxwdA?oc=5",
+      "pub_date": 1798673700.0,
+      "article_url": null,
       "image": null,
       "description": null
     },
@@ -49,62 +89,22 @@
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ0VNTU9mRnlvMHlSWnNHejZER0U5UndvaURvcGN0bEd5aTllWHFBUlBMVXJZSzZ2OGdoV2phdmZxdFVJUk42ZGxwdEM4cjB0SktVd2pFNllBNTBhSTZGN2Y3Z0VGRVNrelpSTUJfbHg2NUo0UldEMjRwTlE1UVJnekxQWXVCZTFQc3FzYWhPRVJFTFo2cHA3cGVaUnU?oc=5",
-      "pub_date": 1798598489.0,
-      "article_url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-loses-big-022436578.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/501b3daad979720042efc4073ecdfa88f9bb73c7e29a9afa823b43c2d2b888de/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F2a33a08bbcbb7905f52b9b61aa84e6a5.jpg",
-      "description": "Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Getting Dumped as 2026 Comes to a Close. Agility Robotics dropped its share price by 7.25 percent on Tuesday to close at $14.71 apiece, as investors continued to cash in on gains after its share price more than doubled this month alone. Since the start [\u2026]"
-    },
-    {
-      "headline": "Where the Robotics Boom Goes in 2027, According to 9 VCs",
-      "source": "Business Insider",
-      "source_url": "https://www.businessinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSm16eE9ieE5ISV9PLXZXQjFxQ3hDaV8zWW5HYUFxcFIwV0VaeE9walh0Zm02QUxzTUVxcnplT0l1dlZOOGJhWnpJUFBSX29fREpKVzFuLUNPZ3JaLVQxSHFLSURsekZVaGJzbVQyN0V0SWk2M1dzWXhRQl9xU2dvMU1GWVNWcnRuUDZVOVNTUFlRNWRXMWlVakp1Zy1idVU?oc=5",
-      "pub_date": 1798538400.0,
-      "article_url": "https://www.businessinsider.com/7-robotics-and-physical-ai-trends-watch-2027-according-vcs-2026-12",
-      "image": "https://i.insider.com/6b25b13855deaf2aeb0a8ba1?width=1200&format=jpeg",
-      "description": "In 2027, VCs expect more robots to move into paying jobs and humanoid hype to cool. One investor predicts Waymo will go public while IPOs stay scarce."
-    },
-    {
-      "headline": "Nearly 20,000 trips later, what's next for DC's delivery robots",
-      "source": "WJLA",
-      "source_url": "https://wjla.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMnBFcU9RZlM1RlpZQll5QlZlWlc2UXp4LWt1aTg1dGQ3TDd6NE80TEQyZllKOXVKYnFsTEtXX1JJMDJ1cENjUlZZV1FIZVFDeGZPSVNsSFRXUGU3TU9mMzc3X1JLSnZTMGlPYWJ3bmctbWVVUndBT0lVd196QmJtYW1IQmdQQm1BZUZRSElDYjE?oc=5",
-      "pub_date": 1798684078.0,
-      "article_url": "https://wjla.com/news/local/nearly-20000-trips-later-whats-next-for-dcs-delivery-robots",
-      "image": "https://wjla.com/resources/media2/16x9/942/1320/43x0/90/35bf1b06-9cf1-474b-9ae4-e0ac4fb622a6-Screenshot20261230210321.png",
-      "description": "Nearly 20,000 trips later, what's next for DC's delivery robots"
-    },
-    {
-      "headline": "A Huntsville factory will help America catch up to China in robotics race",
-      "source": "AL.com",
-      "source_url": "https://www.al.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObndrUXlfZEs3cWh2ZXVHOVdSTUpXaml3Ri1WMzREY2NoM0lHeFppeVJUSllDc3dEX1pZRzJvcWZTdE9pTzE1dE80QWN5QWRCMEtJQUVLMkNib2plSjNGaXNmdDF1N21xUXBlcXZseUNRbzJGNURrLXYzbENLU2hKdEFhR3psZUZOTXotV1J0U2t5NW1oRmFlVHZ4U1I5eG9lb2xLdC10eDdadjQzUDh0Q1FJa3lQek5kcXZBUVFB?oc=5",
-      "pub_date": 1798722000.0,
-      "article_url": "https://www.al.com/news/huntsville/2026/12/a-huntsville-factory-will-help-america-catch-up-to-china-in-robotics-race.html",
+      "pub_date": 1798597440.0,
+      "article_url": null,
       "image": null,
       "description": null
     },
     {
-      "headline": "The Robots Are Coming: Sam Altman-Backed Delivery Firm Eyes Tel Aviv's Sidewalks",
-      "source": "Haaretz",
-      "source_url": "https://www.haaretz.com",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQZ2tlQW80T01oS3AxQlNTb3BHOWFfMkkwaEhFZUJaZjFWQlpTTUp4NW1nMFZpM0FhTExQeG9sSExiNy1IMHRNYjVsc2JzRlBITTRmZ010OUtzVEJpOTR4aFhydkZObmRjeGZvaGN1ZlRSUGVLYUdyOGZwVnVfWFlCc3dNanJaUFB3Rzh3UEE5WEVBZ3pRdlFLZEZZVzl3dUxublBCSlRxZk1CS3BoaGxaeXFmTE1WRDNTMGtfQkg5ZGMyWXRiRmFKV0l2R1M4Nl9mV2VfSWJPT2lUSEE0bzF1R0FmYXV2aHhBUG9GQk11bjRqX3NwaG52Mm5mM0Jtck1ralp0bmFnWVMyRldLaE5EVTYtaDZPRHVkemxwdA?oc=5",
-      "pub_date": 1798673700.0,
-      "article_url": "https://www.haaretz.com/israel-news/tech-news/2026-12-31/ty-article/.premium/delivery-robot-firm-backed-by-sam-altman-sets-its-sights-on-tel-aviv-sidewalks/000001a2-c947-d607-a7ff-fb5f03a10000",
-      "image": "https://img.haarets.co.il/bs/000001a2-c947-d607-a7ff-fb5f03a10000/35/c2/8089cf074376a49299dd552564ec/258110.jpg?precrop=2400,1395,x0,y224&width=1200&height=630&cmsprod",
-      "description": "Coco Robotics works with Wolt, Uber Eats and DoorDash outside Israel, has registered an Israeli subsidiary but has no known local partners yet"
-    },
-    {
-      "headline": "Industrial stocks see December gains led by building products and robotics companies (XLI)",
-      "source": "Seeking Alpha",
-      "source_url": "https://seekingalpha.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY3JLbHZreXh3LUNMZ1k1VUNuazh2VjYxd0R1MzU1emVzWU5OQUc0ckpUdi1ocTZvTkVCTE55MmIwbkZYQ0VrX1dCYmdyRWxqLVVQdENKdG8wUGZNWXRaV001eFBLY1hsQWxnZWRVQ010RlNObXhHVHlqdGlJbEw4cFA1Uzk4REFLd1RaMEF6UjhqSE5tZnpZOVBCcm00NmRpVVB4bk1Mbm1FWG96SW9Pem9yeVdjOENhdEJaNVVYNA?oc=5",
-      "pub_date": 1798726837.0,
-      "article_url": "https://seekingalpha.com/news/4687820-industrial-stocks-see-december-gains-led-by-building-products-and-robotics-companies",
+      "headline": "1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3hCbVAtS2U4YjB5WkZ2eFF1X2NTaHhDdW9PTmRCRWwwTkE5X0FLcVR5Z3ZWaWJwVWMzeUxvYmhxZkdyeWxCdHhkSFhzZ0VGN19lcm85bHdSN3F5aG1MY1JVU0VkRFpubldFai11Vkw0bGRGSlQ3RjB4bE9kZXJURmNLX0NrN21KbjVNUDdLeWstTU5YbWc5TWRFdXdWRWY3QkxnMlo0WldZLVJLYlJ5ZnJGbw?oc=5",
+      "pub_date": 1798588291.0,
+      "article_url": "https://www.forbes.com/sites/johnkoetsier/2026/12/29/1x-ships-first-neo-humanoid-robots-2-days-ahead-of-deadline/",
       "image": null,
       "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2027-01-01T11:40:37.173675+00:00"
+  "fetched_at": "2027-01-01T19:31:28.848018+00:00"
 }

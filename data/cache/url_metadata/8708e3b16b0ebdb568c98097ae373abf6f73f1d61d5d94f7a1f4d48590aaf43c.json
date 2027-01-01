@@ -1,0 +1,13 @@
+{
+  "cached_at": "2027-01-01T19:31:40.461198+00:00",
+  "data": {
+    "url": "https://seal.aldianapps.com",
+    "title": "ProofSeal | Tamper-Proof Bitcoin Timestamping & Remote e-Sign Vault",
+    "description": "Compute SHA-256 hashes locally with zero file uploads, anchor proof to Bitcoin OpenTimestamps (.ots), and send remote e-Sign links without monthly subscriptions.",
+    "image": "https://seal.aldianapps.com/og-image.png",
+    "favicon": "https://seal.aldianapps.com/apple-touch-icon.png",
+    "site_name": "ProofSeal - Aldian Apps",
+    "author": null,
+    "keywords": "bitcoin opentimestamps,zero upload document timestamping,sha256 proof of existence,remote esign without subscription,ots file verifier,timestamp dokumen bitcoin"
+  }
+}
