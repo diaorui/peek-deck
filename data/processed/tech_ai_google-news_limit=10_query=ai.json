@@ -10,7 +10,7 @@
       "source_url": "https://www.nytimes.com",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONGtlRnBuSVl1eVQxYm83SjRobHVHdnRFajNnZ09mWEZPR1g3SFlSdTBuQzlpUThFajRKSllvci1meHZTcVFBRXJQdVpsOXp5MU1mWE9rV3FSRXcwR0hoUlhYVGU1ZGVVZ1ZFVlZJNllUN1lKdnRhUkl0bGZrRHJrWmpfV0hHQmhoY1duQQ?oc=5",
       "pub_date": 1798797625.0,
-      "article_url": null,
+      "article_url": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
       "image": null,
       "description": null
     },
@@ -20,77 +20,57 @@
       "source_url": "https://www.cnbc.com",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5",
       "pub_date": 1798801201.0,
-      "article_url": null,
+      "article_url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108105292-1740089513450-gettyimages-2200914039-mms18520_x5vokfi1.jpeg?v=1740089599&w=1920&h=1080",
+      "description": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements."
+    },
+    {
+      "headline": "New York\u2019s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5",
+      "pub_date": 1798803832.0,
+      "article_url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
       "image": null,
       "description": null
     },
     {
-      "headline": "China proposes law to curb runaway AI models, raising hope of US safety pact",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHM4dlp5QUFIVHRXU0V3QlY5TmJGZW9rWWVaS0thYzkybTlhelVMMmd1TUFlY1cxOFMyNzFVcVpmbXZaRENSLVVaWFJtZXNZVTJwMzd0dXNDTGpIX1RuTlV4MzBvSkxjR1MydGpEZG92MTVYVUE3MzlBMW1IY3c1eE9FRDhxNTkwbl9MeGg3ckkyeFJUZmNSSlpBcFVCdw?oc=5",
-      "pub_date": 1798828380.0,
-      "article_url": null,
+      "headline": "New 2027 laws in N.Y. address AI, social media and more",
+      "source": "CBS News",
+      "source_url": "https://www.cbsnews.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkdvTHdtYkFRMHc1Rk93bEtQNGF1dEhJTlNkUS1PbzdpU1Q2SUdjdHdWT1p6YXgycmtwclZRcVh2VmhqbWNZZWNTaFJXRUpIODBJZ29OeGtZUW9NeGtsWnM1dlI2UnIxOWlWRmdSN0Y4cWVWaEtucGYwbWVBTTZBYXZ6YVF2Q2s4bGFwWk56amw1Y2FNR0VF?oc=5",
+      "pub_date": 1798845420.0,
+      "article_url": "https://www.cbsnews.com/newyork/video/new-2027-laws-in-n-y-address-ai-social-media-and-more/",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2027/01/01/50ffac18-7cc7-4cf0-b700-688a609a17f0/thumbnail/1200x630/b5ec8f4de4ed9af94a1971d0f08af370/1f843d916c9312b50d23267d3ec35ce2.jpg",
+      "description": "It's the start of a new year, which means some new laws are now in effect in New York state."
+    },
+    {
+      "headline": "Five Democratic governors call for checks on AI development in op-ed",
+      "source": "The Hill",
+      "source_url": "https://thehill.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcVlCRFJXdHdTWjY2bnJ0b1FDMC01QVZaendjaFFCTm4xdjUwaGhlb1JEN2hfR25GUlByajdvQk9GbE1zY2ZBQzVtanI2allMSFdfV2lsY3ZEWF8wSThFSEVGa3JMc2w4ejRSbHZvYmo5N0FGYVI0QnZyaTFxUEJkbFlxSktvaU5FN0hmSmtrLXMtQdIBlwFBVV95cUxPM0dNRXJ4OG01dEVaQ0NGZ3p4U0pRZklpdnV3R0tuNWQ5SF9HNEpwT1pQdmlzSTNuZWk1bVdEeEdPOE5ERUVCY0F1Y21xTFgtMUlncGJjSHBTZXlvaFhBS2RNWUNHYlQxZ2N0ZmltVUtNb0NZN2NHaDd6VVlIcWlvcGcyamhrNmxFcnhpY1hDVE1wRjkzMFY0?oc=5",
+      "pub_date": 1798846080.0,
+      "article_url": "https://thehill.com/policy/technology/6312131-democratic-governors-demand-ai-guardrails/",
       "image": null,
       "description": null
     },
     {
-      "headline": "China calls for strict controls on AI to curb \u2018extreme risks\u2019 in new draft law",
-      "source": "AP News",
-      "source_url": "https://apnews.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ?oc=5",
-      "pub_date": 1798786980.0,
-      "article_url": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77",
+      "headline": "Roxane Gay\u2019s Literary Magazine Removed Works Flagged as Using A.I., Critics Say",
+      "source": "The New York Times",
+      "source_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMjRBak1DWEc0UVVKdkFzSXVNdlZpM3VTSWdEZHF3ZFN3TWxOdWhYZjVpeEVZaFdUbHA4V0xsd3hSMDdRUXV1Yld1NlV4dEt0Rno4Q2pLcndyODUxb1NOaEpiV3ZKQm1HaTZ1LWFBdzVVRU14MXlNRXhTZVZ3MHREOWY2MHV0Tzl4bmc?oc=5",
+      "pub_date": 1798847592.0,
+      "article_url": "https://www.nytimes.com/2027/01/01/books/roxane-gay-rumpus-ai-writing-removal.html",
       "image": null,
       "description": null
     },
     {
-      "headline": "China\u2019s AI Work Badges Record Conversations and Score Workers With AI",
-      "source": "Yahoo",
-      "source_url": "https://www.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORFBFbDNaWGNEQ3ZsU19Ib2pLXzF3WWVrZXFjUE93Vk9MMGNkaXR0OW1XSlFsM0NoUVFiYk12Q2hTNkRCaUJZbHhQbEwyTUZ2ek1tTk1qeFhzS0tFVHpMZWVfOVI3SGhEcEZNM19hb0FQVU80UWFqdk0xR0V6ek42amd1MXYxRVFBMXJGd2VOX2o?oc=5",
-      "pub_date": 1798828082.0,
-      "article_url": "https://www.yahoo.com/news/articles/china-ai-badges-record-conversations-182802561.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/71373e9b57a07696bd1997eab006ce92248fa18742c4315f8908e49fd374b6d5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgadget_review_articles_822%2F1f15504825da407544e776a12092a28d.jpg",
-      "description": "AI work badges in Chinese workplaces record conversations, track location, and score employees, raising unresolved questions under China's privacy law."
-    },
-    {
-      "headline": "These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue",
-      "source": "The Motley Fool",
-      "source_url": "https://www.fool.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX1g4UURKSktjLXMyZmVaaEtncW5SMnJvZEdMYnlhbmUtdDQ0amxJS1Q0eG1MSGl1RG0tWG9KeFRxNHRKZWZjaEVzWjdyX1ZOTnJRcGdUVVFSWGRfOUgzeWprdEtNZ2NLaDhkMFoya1M1XzQyUnVSM1FxTzgzajJkYU01VGphZ25Pd05FVTlTb2hUVlRkMTlGYjJuT3lyMm1tVUVaWTdXcWRLVXZVT090LUJySXRyOGNMOFE?oc=5",
-      "pub_date": 1798815602.0,
-      "article_url": "https://www.fool.com/investing/2027/01/01/these-3-ai-stocks-could-be-2027-s-biggest-winners-if-nvidia-s-woes-continue/",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F98c4ccef9eacd8dcb5edbdac15d5c02a6e3a0663-1280x720.png&w=1200&op=resize",
-      "description": "Nvidia's struggles open the door for Alphabet, Broadcom, and AMD in 2027."
-    },
-    {
-      "headline": "President Trump's Portfolio Sells Broadcom Stock and Buys an AI Stock That Could Soar More Than 60%",
-      "source": "The Motley Fool",
-      "source_url": "https://www.fool.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQjVvaGtxNzNWb3FfRzRmTzlkc203VGt5cXBzUi1TdEYtREVQbWw4dWJDTzhmN2VFTmItcEFYRGVROHdON01UWEhLUTlJV2I4ZElHWEtEVlNtYmhNSlpVTHJVNE5FU09oRUxJbjk4RjZSdVRnNzI5QTlNeWpXYnZaMnhLdkVMWXlMTnFoNnVKSnQ2dDVoZV96aVdtX0VuNmdoMUE?oc=5",
-      "pub_date": 1798797422.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
-      "source": "The Motley Fool",
-      "source_url": "https://www.fool.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSTBYZUd6RXBfTzItTHltcm5oR1hkc1hoUXlHSVZtX2VRSnp6MlYxemdUTFBDOF8wNnBnM3B1UUc1R082NzFSTjg4cGs1SU9zMTNNRFdzN2stWG1Fa0ZOZ3VDTFF0TXpuT0IteF92bjhkUnpoOWFBbjU1MWZrMk9Yak82TDJNUHV1Y0QyYWdPWnhKdUY4SUVieXpFNUFSOFRWX2QzdWVBNnNQcjRWVGlNa1YxNmFacGdvOFpZSjlGUTFqdw?oc=5",
-      "pub_date": 1798830003.0,
-      "article_url": "https://www.fool.com/investing/2027/01/01/oracle-vs-alphabet-which-is-the-better-ai-cloud-stock-to-own-for-the-next-3-years/",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F3ffc8014c49beb6262daed823785fc54b75639e7-1290x860.jpg&w=1200&op=resize",
-      "description": "Cloud demand is booming for both, but only one of these businesses is funding its AI build-out from strength."
-    },
-    {
-      "headline": "A 'glut' of compute and Nvidia problems: The AI trends a top JPMorgan investor will be watching in 2027",
-      "source": "Business Insider",
-      "source_url": "https://www.businessinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeDE4TWRvaThXOTYtcG5XYUVfSFVNS2xxZmxlTXFYMVJSSkVjLV9OMkRZOTVTekFXS1FpYWtnOWhYcnFwTlpKZ1VKM0ZBbndCOWNscDdVbWRLajV5Sk1WWHFwVVA0M1FUNjlEOGt1bFBoVXd2WEV3eXluNGtqMmVJankxaTdWdnBzM2k5THFielRmZF8ycDNnZ0lwVQ?oc=5",
-      "pub_date": 1798827660.0,
-      "article_url": null,
+      "headline": "Law Firms Feared an AI Bust. Instead They Got a Boom.",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVkpCby1RS29iXzR1NGluMDdidUl1MjRjNVVSeEt3TUQtZ3pLSjhKSWk3UUo4Rm1yd0pTLTJHLUNCY0Z6MHV0ZldWak84SEtlRXg3eFhzdXRRNDhmRUxnVnF3UVVZbGZUQmxhRXYtRFVPeFdydW5CYVBILUVoVkdNc2poMy1mVUhHVlBZTHZaQXR6dw?oc=5",
+      "pub_date": 1798834080.0,
+      "article_url": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb",
       "image": null,
       "description": null
     },
@@ -99,12 +79,32 @@
       "source": "The Washington Post",
       "source_url": "https://www.washingtonpost.com",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUzRyYXNITk8xM1pqS3laYW5FdjB0V01lNWxMZGJJY1VlXzJfWUgyTXNCUnlZMnlKUHZCWFhTOEN2Vy04em9EZlNMVEF6Zjc1Z01oV0pOM3ZyZk1ISzQ1SFBhd1V3dzd6ZFRuN3Bhb09kcGlfZFhnaklad05Hd2dVY1cyeVJLekQxQktYU1JSOHVScE9RbWRsYnMzYzhSaEtQTDdYTUZyY2xHbld6QmhSWGh2U2V3N1QtR2ww?oc=5",
-      "pub_date": 1798828373.0,
+      "pub_date": 1798830001.0,
       "article_url": "https://www.washingtonpost.com/style/power/2027/01/01/americans-are-preparing-ai-doomsday-members-congress-not-so-much/",
       "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/OD34BG57XVHBJODVG45EQYUFHM.jpg&w=1440",
       "description": "One lawmaker bought a generator. Otherwise, no barricades, extra ammo or stockpiling wheat."
+    },
+    {
+      "headline": "Jeff Bezos says a 3-day workweek and more single-income households are on the way thanks to AI",
+      "source": "Fortune",
+      "source_url": "https://fortune.com",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPN2pTU0pkX0lZZUZjVE5wMjUtYnZHcmtDeGNHODA0akFfQ0x0ZTl5cWY5amoxUm03aGFjVk9ZTjBkcWdkWV84QUFZRW9YY2Qxand5S25CUEVaZmFBZXJWNWFWUW45NjVBM3JDYzZSeHBXNnZCQ3dXT0xzdlBEbUIwTVFneHhvQ0lFeHE5WGw4WjZOQWRDRWlKLU9QV3dFNUtXMVVzajZKajNRUUIxUnl1cVdJWFJnLUhPZjJWMnBwYnpWRi1BeDJvM3RRR1hvN1RPYTVvMF9NcW5wTXhy?oc=5",
+      "pub_date": 1798821000.0,
+      "article_url": "https://fortune.com/article/amazon-billioniare-jeff-bezos-predicts-three-day-workweek-single-income-households-thanks-to-artifical-intelligence/",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/10/GettyImages-2282053641-e1791556482586.jpg?resize=1200,600",
+      "description": "Even after Amazon cut 30,000 jobs, Jeff Bezos predicts AI will boost productivity so much that fewer people will need to work, creating a labor shortage."
+    },
+    {
+      "headline": "Hakeem Jeffries calls for pause of advanced AI models",
+      "source": "Financial Times",
+      "source_url": "https://www.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcVdOUThKTmJPZDMxMlQwNVpkSFNKNTlRemZYd0Z3N0RmYjdvLVUwU3dSZ3NxZUN5TWR2QWN6Wkd1T2toVFNBLUZBNFFJYS1rMUpLeEhxVmZ0RTdhTWMxbWJmMWdBUDRKRFZNTU54ZHBhbEJWU2JNVHlGVFZfLVAxN2xFN0s?oc=5",
+      "pub_date": 1798818308.0,
+      "article_url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
+      "image": null,
+      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2027-01-01T19:31:21.545101+00:00"
+  "fetched_at": "2027-01-02T01:06:09.927134+00:00"
 }

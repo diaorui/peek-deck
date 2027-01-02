@@ -5,12 +5,52 @@
   "search_query": "bitcoin",
   "articles": [
     {
+      "headline": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+      "source": "Decrypt",
+      "source_url": "https://decrypt.co",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRENxdkpDUWRZTVF4UEZGSUtJb1RQM0IwV3Z1a2VVR3JjTmc4d1JhaWJ5VzZrZ1BNTjMzemc0aUVrYlBkOWFSUW1TLURqS20xcHVNRUhSc3pzQTMzeWZVeTNLTEIzeGxnVV9MTUdNcENKMTNUSHdFb2pkY0wxZ1g4V2YzVGY?oc=5",
+      "pub_date": 1798826463.0,
+      "article_url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/07/satoshi-nakamoto-decrypt-style-02-gID_7.jpg",
+      "description": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved in 2026."
+    },
+    {
       "headline": "Bitcoin Has Flunked Every Test",
       "source": "WSJ",
       "source_url": "https://www.wsj.com",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY1VVdEtDNDlkS1ZfSmtSamVhQ1RwemRGODAxbDlWSmVzQXdPODhBZzJ5N3RzeXhla2FiaFNhVl9yYmR2N3JFbllYMkxNMUg2YXBfM2wxQmNYTjhSbDRPTWltTGVubWJVaXFqUzc0bnNkODBuanJyVE5uRmFNUjhtYS1iT1I?oc=5",
       "pub_date": 1798713000.0,
-      "article_url": null,
+      "article_url": "https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Bitcoin ends 2026 down 43.7%, its worst year since 2022",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3dUVHhmVjM1clVoeThEeVhNS1hqUi1YSDZLMGZBbnNfYlpHZFJuVlhhaFhFa0NLN3JHYjRqaWx3aG55YmVUXzdIWVBVOGp0WVlaTlByZzVBLXJ2ZDZ4eU94ZHp4dEkzR3h4T2wyeWxtUXFna1pHVjduV2VPNmw2Y3pFYVBsRVBvVnF4Yk0zQ3k1dkJo?oc=5",
+      "pub_date": 1798820786.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-ends-2026-down-43-162626802.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/4d1e83a64eff9365492103945f910a2e384e0248cb8bc3fa41b34f52f75a26e7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcryptonews_us_711%2F4f35369c2c3c3a37e3377775bdc4b8fd.jpg_up.jpg",
+      "description": "Bitcoin ended 2026 at $49,383 on Binance, down 43.7% from its 2025 close of $87,648. It was the largest annual loss for the largest cryptocurrency since 2022.The figures use Binance\u2019s BTC/USDT daily closes, taken at 00:00 UTC. December alone took 17.2% off the price, from a November 30 close of ..."
+    },
+    {
+      "headline": "The boldest bitcoin predictions for 2027 are in \u2014 from $25,000 to $150,000",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ybm9TZjFYNjAycHd4c0gtcVc5c2ZzOWk1UW45bGZVLVp4NXBSVjJsNHdyQ2tiZ2hIZW9PUWduQ05nbEJjNVdRbGZfSDljcDgyc04yQ3o4anRjT01KTW5yV1R2R1Z3amJlS253Q3VxMjlxb1FyQ3fSAXtBVV95cUxNZnlqVC1WYVA0eG5XcGptUnJBUUlGR3g5dHVmaDFoQll4eXFzQkszNGFlcHVGRm1veW1JcDQ3LXRHSkpESXIzTzdWSlhKUTNveFdlUFVkQ0U0LUpWQkR0UDlxRXFOdnhzekRkc2RXRm03MUp5Njc0SzlPWDA?oc=5",
+      "pub_date": 1798610783.0,
+      "article_url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108373743-1791342277720-gettyimages-2296543585-img_3420.jpeg?v=1793320464&w=1920&h=1080",
+      "description": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market."
+    },
+    {
+      "headline": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "source": "MarketWatch",
+      "source_url": "https://www.marketwatch.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLS10S3pKOGhTWkczVHp1a2pJb1RXd0lOVnRFSXY2a2w0RnRVdGZGaXFPQjF3aDV2NGxPeHNNaHd2ME9kdHNkbUdCUnZFOEZOc2ZEdGFZS3NXVWFqZktiUWh4VnFPRXd3M1NXcmctS3FxX3U5aDRjWjY3T2lrQ1VVbndsN3puc2kzWTFJUGtEU0xfMDlOeUN1WHYwd3Mycnp3elpJT1prUEZ6OFZ2YTFOWUxwUm85NzFBYUM4?oc=5",
+      "pub_date": 1798851420.0,
+      "article_url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67",
       "image": null,
       "description": null
     },
@@ -20,57 +60,7 @@
       "source_url": "https://www.coindesk.com",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZUJKTk9wczBDM2c2Q1hZWlF3VDBiOElaOVR0NEVwUGlkaGcyWVVpQzR2ZFVSUnVzeHJlMk5xNzFFUzdYTDcwTElFRENXNkVDa3RlT3M0aldZNGR6bGtkRHBnNjd0V05pWEt2YU9iMG1nYUFzV2RPR3VlRkIyNExEVHU5elVTZmR3cEZmdHY2NFZIcmdlQWFoWFV6YVlYazAwTUVIeE8tXzhGUGF2RTlTbWwwT2xjRzBrQWpJYWQzczJsNHAyUGo3RXFqLTZFeFNybDZsWUZlYXRzOXBLa0tWaVNZRWREZw?oc=5",
       "pub_date": 1798753232.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
-      "source": "Decrypt",
-      "source_url": "https://decrypt.co",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRENxdkpDUWRZTVF4UEZGSUtJb1RQM0IwV3Z1a2VVR3JjTmc4d1JhaWJ5VzZrZ1BNTjMzemc0aUVrYlBkOWFSUW1TLURqS20xcHVNRUhSc3pzQTMzeWZVeTNLTEIzeGxnVV9MTUdNcENKMTNUSHdFb2pkY0wxZ1g4V2YzVGY?oc=5",
-      "pub_date": 1798826463.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Is Strategy (MSTR) A Bargain After Bitcoin\u2019s 45% Slide?",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeHdJa3lUTmhpSjR6ZWk5dHNONFU5UERIQUg5R2MwZjBJSjRBRFVMVmNXaFc1LXdnTmdlbkM3LWN3NzJ1dExjdzVBTWxSTGQ5V284ZloycTZzd0lXMDN0dmR3M3FQMjYyYTkwekQ5OE52eFBFU1lXekN3d0wxR3Nvb3dnRTZ2ZmdYWDVRMGszWGwySDBBSXNGZXFLTTdzZw?oc=5",
-      "pub_date": 1798823303.0,
-      "article_url": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-bargain-bitcoin-45-170823895.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/92b869571ca5b7ab086f3ea98c1d96ba3f25cf704f8d08d3e44d25e323a8f1b6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Ff9563a7ba9d7550a7453b52641b98e31.jpg",
-      "description": "Bitcoin's roughly 45% slide in 2026 has turned Strategy (MSTR) into a high-stakes case study, as its payout structure leans heavily on future bitcoin performance and an early February earnings update. Recent moves in Strategy have mirrored that tension between bitcoin exposure and balance sheet risk. The share price closed at US$64.10 after a 1 day share price gain of 2.69%, yet the 30 day share price return is down 24.93% and the year to date share price return is down 59.21%, with a 1 year..."
-    },
-    {
-      "headline": "Bitcoin Starts 2027 Below $50K as ETFs Post Record $7.29B Annual Outflows",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM01VNzRza2tnMXh4Q2lCQlliaUlLUkN4SlFvb3FUeUdSUkhIRndMemxpQmNuWmhZbzdKUVdKVlgzSVJhbE5WNEc3Y19tSG9pd010MGNpeWV5NENob2JXYTJUTzJWT1lvbTJoNVpINzlqX2lua2lydHF2c293Wlo0eHB2ZkhPTXdsNHFaek5uU3NmRXFMYV9nOWxR?oc=5",
-      "pub_date": 1798828380.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Better Buy in 2027: XRP, Solana, or Bitcoin?",
-      "source": "The Motley Fool",
-      "source_url": "https://www.fool.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3FTMXc0LVk3NmpuRGVDa29vZlhwdjE2Q2NZMlRBVURFWUZGUHBaX0FOdWt0THg5WFl3MEdLQ1FDUW5NZjA5NzAxdmMxaTgtUUdwb0JXRV8wTFlMYmZDZzdXTmw2TGhsZUxXUmpfWHgwZXNDc0lHOThYMk1WSFpuMTRZOU5IajU5ZHdV?oc=5",
-      "pub_date": 1798714922.0,
-      "article_url": null,
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared.",
-      "source": "Business Insider",
-      "source_url": "https://www.businessinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1FpTzV3WVhhRUFEVVBOSndPUXZOVUdQV0lIeTF1WjItWllua3YteXl0QV9xQ3FhNmlIcG85SXVWRkxIeElyZWxPU2J1SU41RUpaSXo0LXdmRDNsX1ZGQXM4dGtXeFdsd0xmMXNnNGNXYmZtT09MNlh0dl9xOXhFNzZORlBDSWtvMW1kU2lRcE5hX0o3Yk1yYlFYMmRDMms?oc=5",
-      "pub_date": 1798750860.0,
-      "article_url": null,
+      "article_url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
       "image": null,
       "description": null
     },
@@ -80,31 +70,41 @@
       "source_url": "https://www.barchart.com",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLU5sTjFIV0RwY2xuLS1uc1J6SDI4NlVPU3o2VVpMNnZ4ZGdPaTdjLW85enRWa1BISTJsUWdYbGE0dHIxMk9adndyZW9fZmRJc0ZwNm9iUm0xV05OVGZNdlRfRHNhY3RBU3ZHNTFMdW1HalJoQjNNM0RkSUttMS00LUg0d0tReldTekVuWDJhT1Y0bWI2VFZPdktPYW13OTByUzFJeHEzUklybVJyc3pMbDJkQTN0Vmd4a1EzSzZWNA?oc=5",
       "pub_date": 1798653950.0,
-      "article_url": null,
+      "article_url": "https://www.barchart.com/story/news/9482846/strategys-ceo-says-it-bought-too-much-bitcoin-now-a-6-billion-debt-cliff-looms",
       "image": null,
       "description": null
     },
     {
-      "headline": "Want to Invest in 2026\u2019s Losers? Consider Gold, Bitcoin, Bonds, Natural Gas.",
-      "source": "Barron's",
-      "source_url": "https://www.barrons.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdEhFSGVSYnI0dWRQYVluYTBjU3gtMVhwQld6WFhsNU9lX0V2TzhaUFZZZngzSnZCbUZ4dU44NEtHSzkwX0ZzbE9vV01JWGhmVW0tOHpiZUtIendFTHRNemtaZlR1RmV5X2JZWEJ2TGJQTnI5X05tUzRMM1J2ZmRSbmNkZw?oc=5",
-      "pub_date": 1798748160.0,
-      "article_url": null,
+      "headline": "It Will \u2018Destroy Our Wealth\u2019\u2014Trump Issues Serious $16.1 Trillion Fed Warning As Traders Brace For A 2027 Bitcoin Price Earthquake",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPQUtoOUtqU1lpckVNMWZKTGdCcUx5TTZ0Y3lkN1JVTEg1aThMX1hFVEtnaWl2ZDUxUVE0U2FobnNYWTF3VnNsOVRibXljeWFVY0RiTXJzTU9VNWpoRVAtdkR4RzRjVHRodFhZakVrS3RSYWR1WW05SHFMb0pmMTJZclFaM0twOF9UNFRLeDVWdVlCSW5veWFKZXpVRzhmNVlfb0UzbFFnRU96bElpdEZBYldVTEsyNTdLek4zUWRWRnY4Qko3eUV1QmtDdU9LaGRmbVVZTVRaTmpHbDJhYXNEUTRtU1A3Z0tVeElMUGIwNTFoTTlxZnFKUWYzdWhsMmg1NVM5cGV0WENfSm9sUVE?oc=5",
+      "pub_date": 1798806618.0,
+      "article_url": "https://www.forbes.com/sites/digital-assets/2027/01/01/it-will-destroy-our-wealth-trump-issues-serious-161-trillion-fed-warning-as-traders-brace-for-a-2027-bitcoin-price-earthquake/",
       "image": null,
       "description": null
     },
     {
-      "headline": "Bitcoin Is Struggling To Hold $50,000. But The 'Godfather Of Crypto' Says It Could Hit $1 Million By 2037.",
-      "source": "International Business Times",
-      "source_url": "https://www.ibtimes.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xMWhxNmg3UDlEbFBFN21ELWs2alU0LUxONmhtLWRadzdTT0xjMS13V0lCNV9BOGR1empjYTdpSDlNbnc3M1ZJV3B2NjQtSTJDN3ZjZVYwV1BYYnBRdWlyV0hOMkI5c3Z1YmRSYjVUUU5XeGI3WXc?oc=5",
-      "pub_date": 1798801517.0,
-      "article_url": "https://www.ibtimes.com/michael-terpin-bitcoin-million-2037-3811386",
-      "image": "https://d.ibtimes.com/en/full/4570108/bitcoin.jpg",
-      "description": "Michael Terpin, the \"Godfather of Crypto,\" predicts Bitcoin could recover in 2027 and reach $1 million by 2037 despite risks of steep crashes."
+      "headline": "Bitcoin kicks off 2027 with losses as new year heralds more rate pain",
+      "source": "Investing.com",
+      "source_url": "https://www.investing.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT3hVSUY5LTdEY3RJX3lMbUFib1V0TWYyTXp2U0l4OW9MZWNDdEZ0Qkg2VFYtMWN1bkpWZHBReUdIaFktTXJmRDNGT20tOEdydGR0VDZUa2YtZDBvaERpZnRWOWtNUi1QUU1LX3NzUzd3dGdESXl3U0VpSGx5X2pFb19QeURvdTZIZHRQUmltX2x4V0RZQ3J2NTlrV3JnM0MxTGJyX2NLZTB2ZUZ1b3BsMUpUeW0?oc=5",
+      "pub_date": 1798845445.0,
+      "article_url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Has Buying Bitcoin on New Year\u2019s Day Historically Paid Off?",
+      "source": "24/7 Wall St.",
+      "source_url": "https://247wallst.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdmJxOU9tUkVzQXg4dWk5dzZBZW0wRmFLMkVKR3NTa3R1U2dINXFiU2JxbHRhc090cEZTV3cyTk9DY0Q3c0V3NFRSNUUtdVlCaEk3Nzd3ZlllZS1idTY4Zm9LUTBQcDNaOURQMDB2ck56S2ZtRlVKZUpuREx5QXpSS0tINmFnVmtDb1ZaZXRYZ3JTbWtBUWF1Vkh5WjBwdjJHV0ZWclZ0NXY3azVqeWlBaHl5dzJ3aE0?oc=5",
+      "pub_date": 1798824540.0,
+      "article_url": "https://247wallst.com/investing/cryptocurrency/2027/01/01/has-buying-bitcoin-on-new-years-day-historically-paid-off/",
+      "image": "https://247wallst.com/wp-content/uploads/2026/04/shutterstock-1050057539-huge-licensed-scaled.jpg",
+      "description": "See what $1,000 in Bitcoin bought on New Year's Day became by year-end from 2014 to 2026, including the deep drops and five losing years."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2027-01-01T19:31:19.096106+00:00"
+  "fetched_at": "2027-01-02T01:06:00.098978+00:00"
 }

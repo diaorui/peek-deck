@@ -3,24 +3,24 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2027-01-01T19:31:56.737437+00:00'
+updated: '2027-01-02T01:06:12.325830+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- cryptocurrency
 - social
 - news
 - videos
+- cryptocurrency
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Jan 01, 2027 19:31 UTC):** Bitcoin price is $48,717.96. Price change: -0.3% (24h), -0.4% (7d), -7.0% (30d), -43.2% (90d), -45.4% (1y). Market cap is $987.10B (rank #1). All-time high is $126,080.00 (-61.1% from current price). Crypto Fear & Greed Index is 19 (Extreme Fear). Top headline: "Bitcoin Has Flunked Every Test" (WSJ).
+**Summary (as of Jan 02, 2027 01:06 UTC):** Bitcoin price is $46,850.00. Price change: -4.9% (24h), -4.8% (7d), +3.1% (30d), -45.3% (90d), -48.3% (1y). Market cap is $942.03B (rank #1). All-time high is $126,080.00 (-62.9% from current price). Crypto Fear & Greed Index is 19 (Extreme Fear). Top headline: "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026" (Decrypt).
 
-**Last Updated:** January 01, 2027 at 19:31 UTC  
+**Last Updated:** January 02, 2027 at 01:06 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,33 +40,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $48,717.96
+### $46,850.00
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** -0.3%  
-**7d:** -0.4%  
-**30d:** -7.0%  
-**90d:** -43.2%  
-**1y:** -45.4%  
+**24h:** -4.9%  
+**7d:** -4.8%  
+**30d:** +3.1%  
+**90d:** -45.3%  
+**1y:** -48.3%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $987.10B
+**Market Cap:** $942.03B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--61.1%
+-62.9%
 
 **All-Time Low:** $67.81
-+72234.5%
++68931.1%
 
 ---
 
@@ -157,67 +157,71 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
-**[Bitcoin Has Flunked Every Test](https://news.google.com/rss/articles/CBMihAFBVV95cUxPY1VVdEtDNDlkS1ZfSmtSamVhQ1RwemRGODAxbDlWSmVzQXdPODhBZzJ5N3RzeXhla2FiaFNhVl9yYmR2N3JFbllYMkxNMUg2YXBfM2wxQmNYTjhSbDRPTWltTGVubWJVaXFqUzc0bnNkODBuanJyVE5uRmFNUjhtYS1iT1I?oc=5)**
+**[Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026](https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026)**
+
+From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved in 2026.
+
+Decrypt • 7h ago
+
+---
+
+**[Bitcoin Has Flunked Every Test](https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee)**
 
 WSJ • 1d ago
 
 ---
 
-**['NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZUJKTk9wczBDM2c2Q1hZWlF3VDBiOElaOVR0NEVwUGlkaGcyWVVpQzR2ZFVSUnVzeHJlMk5xNzFFUzdYTDcwTElFRENXNkVDa3RlT3M0aldZNGR6bGtkRHBnNjd0V05pWEt2YU9iMG1nYUFzV2RPR3VlRkIyNExEVHU5elVTZmR3cEZmdHY2NFZIcmdlQWFoWFV6YVlYazAwTUVIeE8tXzhGUGF2RTlTbWwwT2xjRzBrQWpJYWQzczJsNHAyUGo3RXFqLTZFeFNybDZsWUZlYXRzOXBLa0tWaVNZRWREZw?oc=5)**
+**[Bitcoin ends 2026 down 43.7%, its worst year since 2022](https://finance.yahoo.com/markets/crypto/articles/bitcoin-ends-2026-down-43-162626802.html)**
 
-CoinDesk • 21h ago
+Bitcoin ended 2026 at $49,383 on Binance, down 43.7% from its 2025 close of $87,648. It was the largest annual loss for the largest cryptocurrency since 2022.The figures use Binance’s BTC/USDT daily closes, taken at 00:00 UTC. December alone took 17.2% off the price, from a November 30 close of ...
 
----
-
-**[Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026](https://news.google.com/rss/articles/CBMihAFBVV95cUxPRENxdkpDUWRZTVF4UEZGSUtJb1RQM0IwV3Z1a2VVR3JjTmc4d1JhaWJ5VzZrZ1BNTjMzemc0aUVrYlBkOWFSUW1TLURqS20xcHVNRUhSc3pzQTMzeWZVeTNLTEIzeGxnVV9MTUdNcENKMTNUSHdFb2pkY0wxZ1g4V2YzVGY?oc=5)**
-
-Decrypt • 1h ago
+Yahoo Finance • 8h ago
 
 ---
 
-**[Is Strategy (MSTR) A Bargain After Bitcoin’s 45% Slide?](https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-bargain-bitcoin-45-170823895.html)**
+**[The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000](https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html)**
 
-Bitcoin's roughly 45% slide in 2026 has turned Strategy (MSTR) into a high-stakes case study, as its payout structure leans heavily on future bitcoin performance and an early February earnings update. Recent moves in Strategy have mirrored that tension between bitcoin exposure and balance sheet risk. The share price closed at US$64.10 after a 1 day share price gain of 2.69%, yet the 30 day share price return is down 24.93% and the year to date share price return is down 59.21%, with a 1 year...
+Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.
 
-Yahoo Finance • 2h ago
-
----
-
-**[Bitcoin Starts 2027 Below $50K as ETFs Post Record $7.29B Annual Outflows](https://news.google.com/rss/articles/CBMimgFBVV95cUxNM01VNzRza2tnMXh4Q2lCQlliaUlLUkN4SlFvb3FUeUdSUkhIRndMemxpQmNuWmhZbzdKUVdKVlgzSVJhbE5WNEc3Y19tSG9pd010MGNpeWV5NENob2JXYTJUTzJWT1lvbTJoNVpINzlqX2lua2lydHF2c293Wlo0eHB2ZkhPTXdsNHFaek5uU3NmRXFMYV9nOWxR?oc=5)**
-
-Yahoo Finance • 58m ago
+CNBC • 2d ago
 
 ---
 
-**[Better Buy in 2027: XRP, Solana, or Bitcoin?](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3FTMXc0LVk3NmpuRGVDa29vZlhwdjE2Q2NZMlRBVURFWUZGUHBaX0FOdWt0THg5WFl3MEdLQ1FDUW5NZjA5NzAxdmMxaTgtUUdwb0JXRV8wTFlMYmZDZzdXTmw2TGhsZUxXUmpfWHgwZXNDc0lHOThYMk1WSFpuMTRZOU5IajU5ZHdV?oc=5)**
+**[Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran](https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67)**
 
-The Motley Fool • 1d ago
-
----
-
-**[The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1FpTzV3WVhhRUFEVVBOSndPUXZOVUdQV0lIeTF1WjItWllua3YteXl0QV9xQ3FhNmlIcG85SXVWRkxIeElyZWxPU2J1SU41RUpaSXo0LXdmRDNsX1ZGQXM4dGtXeFdsd0xmMXNnNGNXYmZtT09MNlh0dl9xOXhFNzZORlBDSWtvMW1kU2lRcE5hX0o3Yk1yYlFYMmRDMms?oc=5)**
-
-Business Insider • 22h ago
+MarketWatch • 9m ago
 
 ---
 
-**[Strategy’s CEO Says It Bought Too Much Bitcoin. Now a $6 Billion Debt Cliff Looms.](https://news.google.com/rss/articles/CBMivwFBVV95cUxPLU5sTjFIV0RwY2xuLS1uc1J6SDI4NlVPU3o2VVpMNnZ4ZGdPaTdjLW85enRWa1BISTJsUWdYbGE0dHIxMk9adndyZW9fZmRJc0ZwNm9iUm0xV05OVGZNdlRfRHNhY3RBU3ZHNTFMdW1HalJoQjNNM0RkSUttMS00LUg0d0tReldTekVuWDJhT1Y0bWI2VFZPdktPYW13OTByUzFJeHEzUklybVJyc3pMbDJkQTN0Vmd4a1EzSzZWNA?oc=5)**
+**['NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes](https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes)**
+
+CoinDesk • 1d ago
+
+---
+
+**[Strategy’s CEO Says It Bought Too Much Bitcoin. Now a $6 Billion Debt Cliff Looms.](https://www.barchart.com/story/news/9482846/strategys-ceo-says-it-bought-too-much-bitcoin-now-a-6-billion-debt-cliff-looms)**
 
 Barchart.com • 2d ago
 
 ---
 
-**[Want to Invest in 2026’s Losers? Consider Gold, Bitcoin, Bonds, Natural Gas.](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdEhFSGVSYnI0dWRQYVluYTBjU3gtMVhwQld6WFhsNU9lX0V2TzhaUFZZZngzSnZCbUZ4dU44NEtHSzkwX0ZzbE9vV01JWGhmVW0tOHpiZUtIendFTHRNemtaZlR1RmV5X2JZWEJ2TGJQTnI5X05tUzRMM1J2ZmRSbmNkZw?oc=5)**
+**[It Will ‘Destroy Our Wealth’—Trump Issues Serious $16.1 Trillion Fed Warning As Traders Brace For A 2027 Bitcoin Price Earthquake](https://www.forbes.com/sites/digital-assets/2027/01/01/it-will-destroy-our-wealth-trump-issues-serious-161-trillion-fed-warning-as-traders-brace-for-a-2027-bitcoin-price-earthquake/)**
 
-Barron's • 23h ago
+Forbes • 12h ago
 
 ---
 
-**[Bitcoin Is Struggling To Hold $50,000. But The 'Godfather Of Crypto' Says It Could Hit $1 Million By 2037.](https://www.ibtimes.com/michael-terpin-bitcoin-million-2037-3811386)**
+**[Bitcoin kicks off 2027 with losses as new year heralds more rate pain](https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642)**
 
-Michael Terpin, the "Godfather of Crypto," predicts Bitcoin could recover in 2027 and reach $1 million by 2037 despite risks of steep crashes.
+Investing.com • 1h ago
 
-International Business Times • 8h ago
+---
+
+**[Has Buying Bitcoin on New Year’s Day Historically Paid Off?](https://247wallst.com/investing/cryptocurrency/2027/01/01/has-buying-bitcoin-on-new-years-day-historically-paid-off/)**
+
+See what $1,000 in Bitcoin bought on New Year's Day became by year-end from 2014 to 2026, including the deep drops and five losing years.
+
+24/7 Wall St. • 7h ago
 
 ---
 
@@ -233,7 +237,7 @@ International Business Times • 8h ago
 
 **[Bitcoin Has Flunked Every Test](https://news.ycombinator.com/item?id=51139032)**
 
-⬆️ 7 • 💬 2 • 22h ago • [wsj.com](https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee)
+⬆️ 7 • 💬 2 • 1d ago • [wsj.com](https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee)
 
 ---
 
@@ -247,7 +251,7 @@ Proposed restrictions in China could force world's largest suppliers to move man
 
 **[Satoshi Nakamoto May Have Mined Early Bitcoin with a PS3](https://news.ycombinator.com/item?id=51126886)**
 
-⬆️ 5 • 💬 1 • 1d ago • [gizmodo.com](https://gizmodo.com/satoshi-nakamoto-may-have-mined-early-bitcoin-with-a-ps3-2000859093)
+⬆️ 5 • 💬 1 • 2d ago • [gizmodo.com](https://gizmodo.com/satoshi-nakamoto-may-have-mined-early-bitcoin-with-a-ps3-2000859093)
 
 ---
 
@@ -263,19 +267,19 @@ A folder of static files as a bootable x86-64 HTTPS server of a few KB. Serves h
 
 The rumors of Bitcoin’s death have been greatly exaggerated… again. For something that’s died so many times, Bitcoin has done more for my net worth than any ...
 
-⬆️ 3 • 💬 0 • 3d ago • [dustinalper.com](https://www.dustinalper.com/blog/bitcoin-isnt-broken-my-strategy-was)
+⬆️ 3 • 💬 0 • 4d ago • [dustinalper.com](https://www.dustinalper.com/blog/bitcoin-isnt-broken-my-strategy-was)
 
 ---
 
 **[Bitcoin will recover soon](https://news.ycombinator.com/item?id=51142351)**
 
-⬆️ 2 • 💬 2 • 16h ago • [asiaviewnews.com](https://www.asiaviewnews.com/gigabots/Threads?p=140083)
+⬆️ 2 • 💬 2 • 21h ago • [asiaviewnews.com](https://www.asiaviewnews.com/gigabots/Threads?p=140083)
 
 ---
 
 **[Nobody Knows Anything: Forecasted 2026 Bitcoin Prices](https://news.ycombinator.com/item?id=51109582)**
 
-⬆️ 2 • 💬 2 • 2d ago • [ritholtz.com](https://ritholtz.com/2026/12/bitcoin-forecasts/)
+⬆️ 2 • 💬 2 • 3d ago • [ritholtz.com](https://ritholtz.com/2026/12/bitcoin-forecasts/)
 
 ---
 
@@ -289,7 +293,7 @@ The rumors of Bitcoin’s death have been greatly exaggerated… again. For some
 
 Compute SHA-256 hashes locally with zero file uploads, anchor proof to Bitcoin OpenTimestamps (.ots), and send remote e-Sign links without monthly subscriptions.
 
-⬆️ 1 • 💬 0 • 16h ago • [ProofSeal - Aldian Apps](https://seal.aldianapps.com)
+⬆️ 1 • 💬 0 • 21h ago • [ProofSeal - Aldian Apps](https://seal.aldianapps.com)
 
 ---
 
@@ -297,13 +301,43 @@ Compute SHA-256 hashes locally with zero file uploads, anchor proof to Bitcoin O
 
 ## YouTube Videos: "bitcoin"
 
+**[LEAKED: Bitcoin Has a Michael Saylor Problem Nobody Wants to Talk About....](https://www.youtube.com/watch?v=W0uMWEbTdF0)**
+
+Michael Saylor wants to be Bitcoin's central bank. His company, Strategy, already owns one out of every 25 Bitcoin that will ever ...
+
+📺 Simply Bitcoin
+
+👁️ 19K • 👍 759 • 💬 69 • ⏱️ 12:45 • 6h ago
+
+---
+
+**[🚨 TRUTH ABOUT BITCOIN IN 2027..?!?!?!](https://www.youtube.com/watch?v=PCqUO3-nj2s)**
+
+Join my WhatsApp group - BULLISH - for free here: https://whatsapp.com/channel/0029Vb9bFvbGJP8AW6sW3s1o Will you ...
+
+📺 BRITISH HODL'S BITCOIN CHANNEL
+
+👁️ 8K • 👍 358 • 💬 53 • ⏱️ 23:06 • 5h ago
+
+---
+
 **[I Dedicated my Life To Crypto, Here&#39;s My 2027 Bitcoin Prediction](https://www.youtube.com/watch?v=xrS6Kr15xSY)**
 
 My 2027 Crypto Market Prediction & price targets Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as a new user on ...
 
 📺 Altcoin Daily
 
-👁️ 62K • 👍 2K • 💬 292 • ⏱️ 14:43 • 18h ago
+👁️ 75K • 👍 2K • 💬 321 • ⏱️ 14:43 • 1d ago
+
+---
+
+**[Bitcoin $30K FLOOR - Michael Saylor Says Strategy Is Keeping BTC From Crashing](https://www.youtube.com/watch?v=V8hqe0u4fZI)**
+
+KALSHI: Claim Your Exclusive $50 BONUS Today! https://kalshi.com/p/bitcoinnewsalerts Michael Saylor fires back at critics ...
+
+📺 Bitcoin News Alerts
+
+👁️ 4K • 👍 152 • 💬 40 • ⏱️ 14:53 • 6h ago
 
 ---
 
@@ -313,27 +347,17 @@ Bitcoin, Ethereum and Solana top Gareth Soloway's crypto watch list for 2027, an
 
 📺 Gareth Soloway
 
-👁️ 13K • 👍 1K • 💬 79 • ⏱️ 13:17 • 2h ago
+👁️ 46K • 👍 2K • 💬 139 • ⏱️ 13:17 • 8h ago
 
 ---
 
-**[Bitcoin Is Fixing the Only Unfixable Bug](https://www.youtube.com/watch?v=WHR9BNhXrug)**
+**[THE ULTIMATE CASE FOR BITCOIN IN 2027](https://www.youtube.com/watch?v=QHdFI9Rk20E)**
 
-About 1400 bugs have been reported in Bitcoin Core, and the scariest ones were fixed. One potential bug is different: if a ...
+Disclaimer: none of this is financial advice. Follow me on X for updates: http://www.X.com/AdamBLiv If you need an 8 minute ...
 
-📺 Joe Burnett
+📺 Adam Livingston
 
-👁️ 4K • 👍 169 • 💬 20 • ⏱️ 13:36 • 5h ago
-
----
-
-**[The Bitcoin Singularity Starts in 2027. You Are NOT Ready!](https://www.youtube.com/watch?v=0yk2L_R277I)**
-
-Bitcoin's 2027 outlook could be radically different as the three forces that crushed BTC in 2026 begin to reverse. From Federal ...
-
-📺 Simply Bitcoin
-
-👁️ 38K • 👍 1K • 💬 97 • ⏱️ 15:57 • 21h ago
+👁️ 4K • 👍 242 • 💬 45 • ⏱️ 8:01 • 6h ago
 
 ---
 
@@ -343,57 +367,37 @@ The catalyst for Bitcoin's next bull market is going to hurt, and in this video 
 
 📺 Mitchell Askew
 
-👁️ 7K • 👍 240 • 💬 27 • ⏱️ 17:56 • 22h ago
+👁️ 9K • 👍 269 • 💬 43 • ⏱️ 17:56 • 1d ago
 
 ---
 
-**[THIS CHART PREDICTS BITCOIN&#39;s PRICE IN 2027](https://www.youtube.com/watch?v=aNC4_DjobVs)**
+**[The Bitcoin Singularity Starts in 2027. You Are NOT Ready!](https://www.youtube.com/watch?v=0yk2L_R277I)**
 
-WEEX: https://www.weex.com/events/sports/crypto-rover-giveaway?vipCode=00dt VIP 4 + up to 45 USDT trial fund ✓My ...
-
-📺 Crypto Rover
-
-👁️ 11K • 👍 619 • 💬 30 • ⏱️ 7:37 • 8h ago
-
----
-
-**[Crypto Expert’s Bold Bitcoin Prediction for 2027 + The AI Threat](https://www.youtube.com/watch?v=LMCXk4Txf_Q)**
-
-I've been through three Bitcoin bear markets, and what matters to me is whether the fundamentals are still intact. I sit down with ...
-
-📺 Anthony Scaramucci
-
-👁️ 44K • 👍 733 • 💬 159 • ⏱️ 34:18 • 1d ago
-
----
-
-**[Legendary Trader Predict Crypto Will Explode in 2027.. Here&#39;s How](https://www.youtube.com/watch?v=g40BE6OlPH0)**
-
-Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as a new user on BTCC: ...
-
-📺 Altcoin Daily
-
-👁️ 92K • 👍 2K • 💬 160 • ⏱️ 10:12 • 2d ago
-
----
-
-**[If You Watch One Bitcoin Video Before 2027, Just Watch This](https://www.youtube.com/watch?v=715xhUPDil0)**
-
-Bitcoin is facing a brutal bear market, and the Bitcoin Boomers discuss what this downturn means for the mining industry and the ...
+Bitcoin's 2027 outlook could be radically different as the three forces that crushed BTC in 2026 begin to reverse. From Federal ...
 
 📺 Simply Bitcoin
 
-👁️ 40K • 👍 987 • 💬 70 • ⏱️ 12:18 • 2d ago
+👁️ 42K • 👍 2K • 💬 116 • ⏱️ 15:57 • 1d ago
 
 ---
 
-**[Donald Trumps Latest Move CONFIRMED Bitcoin is About To Do The UNTHINKABLE in 2027!](https://www.youtube.com/watch?v=_KnGfykCxEs)**
+**[Bitcoin CRASHES 60% – What Has Gone Wrong?](https://www.youtube.com/watch?v=148i7EV0QdE)**
 
-Monday, it was about drones. Tuesday, it was about a free Cuba. And when a reporter asked for evidence of a planned attack, the ...
+If you would like to support the Channel: https://www.buymeacoffee.com/JoeBlogs https://www.patreon.com/joeblogsYT YouTube ...
 
-📺 Simply Bitcoin
+📺 Joe Blogs
 
-👁️ 38K • 👍 2K • 💬 124 • ⏱️ 16:03 • 1d ago
+👁️ 36K • 👍 1K • 💬 346 • ⏱️ 9:37 • 7h ago
+
+---
+
+**[Bitcoin in 2027: Recovery Year or One More Crash?](https://www.youtube.com/watch?v=qj4zEwhtBCc)**
+
+Bitcoin is pulling back together with the Nasdaq. In this video, I look at what decides whether the top is in, why we should be ...
+
+📺 More Crypto Online
+
+👁️ 3K • 👍 227 • 💬 15 • ⏱️ 12:09 • 3h ago
 
 ---
 

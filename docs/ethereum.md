@@ -3,24 +3,24 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2027-01-01T19:31:56.741527+00:00'
+updated: '2027-01-02T01:06:12.332348+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
-- cryptocurrency
 - social
 - news
 - videos
+- cryptocurrency
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Jan 01, 2027 19:31 UTC):** Ethereum price is $1,568.51. Price change: +1.6% (24h), +2.1% (7d), -0.0% (30d), -40.8% (90d), -48.4% (1y). Market cap is $197.13B (rank #2). All-time high is $4,946.05 (-67.4% from current price). Top headline: "0x00 Validators Are Going Away, Starting with Heze" (ethereum.org).
+**Summary (as of Jan 02, 2027 01:05 UTC):** Ethereum price is $1,568.51. Price change: -3.4% (24h), -2.4% (7d), +9.0% (30d), -43.2% (90d), -50.8% (1y). Market cap is $187.90B (rank #2). All-time high is $4,946.05 (-69.0% from current price). Top headline: "0x00 Validators Are Going Away, Starting with Heze" (ethereum.org).
 
-**Last Updated:** January 01, 2027 at 19:31 UTC  
+**Last Updated:** January 02, 2027 at 01:06 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -44,27 +44,27 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Chart
 
-**24h:** +1.6%  
-**7d:** +2.1%  
-**30d:** -0.0%  
-**90d:** -40.8%  
-**1y:** -48.4%  
+**24h:** -3.4%  
+**7d:** -2.4%  
+**30d:** +9.0%  
+**90d:** -43.2%  
+**1y:** -50.8%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $197.13B
+**Market Cap:** $187.90B
 Rank #2
 
 **Circulating Supply:** 122,355,551 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--67.4%
+-69.0%
 
 **All-Time Low:** $0.43
-+372010.4%
++354573.1%
 
 ---
 
@@ -162,9 +162,11 @@ ethereum.org • 1d ago
 
 ---
 
-**[Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are 'ticking time bombs' — claims pools could be drained in days, BN254 hashing 'cooked, even burnt to a crisp'](https://news.google.com/rss/articles/CBMi5gJBVV95cUxNNmxLOGgxQmVMNnVhR3RvTXhiS0pLUFRSWmItdGRNWC0xTjh0N2dhaVZSOU50VEl0M0FMOEdlaU5WZGMxRDRQYlZHQ2xyV0tNd1BTRlBzS2F4SE5TcFBNbUdYN3ZBQlZHNDlwYmVobHpMenRUcDFPN2NGc3liLUxoU3haUk83UmZyNVdTQkRmRTFqUFR1RDdRWm9lNzF3Mlp4eC00Ynk5RmNrLWt1ZWFGZDQ4VWFoaWZ1UHAzeVgwMXFJSFU3RVl3SzN0SmlVQk90b28wMWpPUzVZeXNFSHpFRTRacEpkUVJaakJHWlMzMWhoUjZwNUlXVnhzekxydUpoeDNLdjZmQUZaRzNxcDBTMXJSSG5kWFhaYmQ5WnRaS0VIZWgtbXFQT3RTTi12RFpnZ1pFMW4zNEY2SVNqOUh4V0swaUp2S3RTN1FrSTkzRXlvVk5lQXcwY1I2SnpDMko3ZGJmV3Vn?oc=5)**
+**[Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are 'ticking time bombs' — claims pools could be drained in days, BN254 hashing 'cooked, even burnt to a crisp'](https://www.tomshardware.com/tech-industry/cyber-security/ethereum-foundation-researcher-warns-crypto-privacy-pools-with-half-a-billion-dollars-are-ticking-time-bombs-claims-pools-could-be-drained-in-days-bn254-hashing-cooked-even-burnt-to-a-crisp)**
 
-Tom's Hardware • 6h ago
+Ethereum developer advises users of Tornado Cash, Railgun, and Privacy Pools to withdraw their funds — BN254 hashing "cooked, even burnt to a crisp."
+
+Tom's Hardware • 11h ago
 
 ---
 
@@ -172,11 +174,13 @@ Tom's Hardware • 6h ago
 
 A separate $10,000 in XRP or Ethereum could land far apart by 2029. Here's what bear, central and bull scenarios require from each coin.
 
-24/7 Wall St. • 22h ago
+24/7 Wall St. • 1d ago
 
 ---
 
-**[21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs](https://news.google.com/rss/articles/CBMifEFVX3lxTE5wRW9iX3RnLXJjNjBSU0U1M2p2eVhtX0tTMHBGSEVabVY1ZG4zS25uVUV3d3duYzZlemNBY2pIU2YwU252c0E4M29jNjc4b1pBbUVRSmZ6c0l1U05HTl9XZkwwQkRxU3o5X3VkRVp6OUZfem5wLTIwbGJ5VEo?oc=5)**
+**[21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs](https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs)**
+
+21Shares is pulling the plug on three of its U.S. crypto exchange-traded funds, less than a year after launching them.
 
 Decrypt • 2d ago
 
@@ -184,15 +188,7 @@ Decrypt • 2d ago
 
 **[Ethereum Whales Buy the Dip After 47% Drop in 2026 as $1,660 Test Looms](https://www.tipranks.com/news/ethereum-whales-buy-the-dip-after-47-drop-in-2026-as-1660-test-looms)**
 
-TipRanks • 6h ago
-
----
-
-**[Why faster internet cut the payoff from an Ethereum home node upgrade](https://cryptoslate.com/why-faster-internet-cut-the-payoff-from-an-ethereum-home-node-upgrade/)**
-
-Csaba Kiraly’s Ethereum network test found fewer repeat block downloads on a simulated home connection, with mixed results at higher speeds.
-
-CryptoSlate • 1d ago
+TipRanks • 11h ago
 
 ---
 
@@ -204,21 +200,33 @@ The Block • 2d ago
 
 ---
 
-**[Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVllXUTk0ZTJQajhHY19wSG5JT0piTWVhb0ptZy1XYjFXT0NVY2FqTE9tWFcyV2dLM19WdmRET1puQXA2UGVJVVV3MnFQNkxGVUZ0WTVSekljb3pKOWxHR3NYajVhWTZpY2dnUllPVmZRbE9zQUw5Mm1ZdWxzQ293LVdmcENuZXVReHFr?oc=5)**
+**[Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks](https://finance.yahoo.com/news/bitmine-leans-buybacks-yield-ethereum-163437615.html)**
+
+Having hit its self-imposed 5% cap on Ethereum's supply, the Tom Lee-led treasury company ended a 76-week buying streak—pivoting to share buybacks and staking yield.
 
 Yahoo Finance • 3d ago
 
 ---
 
-**[Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to $100,000 in 2027](https://news.google.com/rss/articles/CBMihwJBVV95cUxOX1N0VXVwSGZOaDVYN2szcTV6N01XZ0NlMkhlZUd6WGtTNVFQQjUzR05tejI1blR0aGNfOGRmd3R0MldlY3AxbVhOWjExaUlXTktsTFJKUkwtMVgyVktJRENiYkNTVTFZTGJSaHl6VTlFZFJvaDdUVFpHbEJ5NDNkeGN3ei1LR2lrN1R2c2loSzRXZnU1eS1uRFlmbWhMY19DWjF3bmRVaUh2X1h2SkJVdWpBNk5XQkwxYktxdFY2QXAtUkFMTFluOEJHWEljeEtFZ0k2RXRIUDVudXpWLWxkeU5wWC1HeXpDazVRQXNQcVdkSFNTWXBWNzZFSHhXZUNhaHB6dVdrdw?oc=5)**
+**[Bitcoin vs. Ethereum vs. XRP: What $100 Invested Every New Year Since 2018 Is Worth Today](https://www.ccn.com/news/crypto/bitcoin-ethereum-xrp-100-invested-new-year-since-2018-today/)**
 
-TradingView • 1d ago
+CCN.com • 15h ago
 
 ---
 
-**[Bitcoin vs. Ethereum vs. XRP: What $100 Invested Every New Year Since 2018 Is Worth Today](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1E1bnJuUWxOcXlJRU1HR1J6RzR5WWF5blRZXzNBWXhMZXozbWlMeWlpWWVSakhsdnhyWnlJbXVOancxQ0ZyR3VGbERMTmNWemRKWWpwUjcyaGFub1Z0U0VfdHdtMzBvbU1sMlBvMk1wOHdHNllSTWVXLVB2aFFrY3hMbzYtR1A3blpyRXVCWFdPbkJBbENJ?oc=5)**
+**[Why an old Ethereum deposit file could cost a new validator its entire stake](https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/)**
 
-CCN.com • 9h ago
+Barnabas Busa warns that Ethereum’s Heze upgrade could strand pending deposits for new validators using legacy 0x00 withdrawal credentials.
+
+CryptoSlate • 4h ago
+
+---
+
+**[Current price of Ethereum for December 30, 2026](https://fortune.com/article/price-of-ethereum-12-30-2026/)**
+
+Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
+
+Fortune • 2d ago
 
 ---
 
@@ -232,27 +240,7 @@ Cryptocurrencies saw a rough 2026 when it came to price action, with quantum com
 
 📺 Schwab Network
 
-👁️ 350 • 👍 15 • 💬 1 • ⏱️ 7:15 • 1h ago
-
----
-
-**[Tom Lee :&quot;This is Why ETH Is Going To $60,000 Per Coin, 1 ETH Will Be Huge!&quot;](https://www.youtube.com/watch?v=UjnwQhjzgcM)**
-
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
-
-📺 Crypto Nutshell
-
-👁️ 14K • 👍 224 • 💬 28 • ⏱️ 24:52 • 2d ago
-
----
-
-**[Vitalik Buterin Ethereum Upgrade, Bitmine Tom Lee &amp; Coinbase Brian Armstrong](https://www.youtube.com/watch?v=S_kYVsyd4VI)**
-
-Buy your Ethereum, Bitcoin and other crypto currency on the best exchanges: Coinbase: Bitcoin, Ethereum ...
-
-📺 Basty ETH
-
-👁️ 380 • 👍 7 • ⏱️ 15:02 • 22h ago
+👁️ 5K • 👍 32 • 💬 19 • ⏱️ 7:15 • 7h ago
 
 ---
 
@@ -262,47 +250,27 @@ Ethereum (ETH) and Bitcoin (BTC) are rallying as major quantum-resistant develop
 
 📺 Big Time Trades
 
-👁️ 6K • 👍 146 • 💬 16 • ⏱️ 18:23 • 1d ago
+👁️ 6K • 👍 149 • 💬 16 • ⏱️ 18:23 • 1d ago
 
 ---
 
-**[Ethereum Ended 2026 Down 46%](https://www.youtube.com/watch?v=p0YSGDRt9Dc)**
+**[Tom Lee :&quot;This is Why ETH Is Going To $60,000 Per Coin, 1 ETH Will Be Huge!&quot;](https://www.youtube.com/watch?v=UjnwQhjzgcM)**
 
-Ethereum ended 2026 down 46% (from 2972 to 1600). The last time it crashed this hard was 2022 (-67%) - and the very next year ...
+My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
 
-📺 Chart Mastery | Crypto Levels
+📺 Crypto Nutshell
 
-👁️ 153 • 👍 1 • ⏱️ 0:23 • 4h ago
-
----
-
-**[Forecast! Crypto Boom In 2027? Charts Say &quot;Bitcoin $60K&quot;...Then $35K Risk (ETH, SOL, ZEC, HYPE)](https://www.youtube.com/watch?v=aaqDCHVBqao)**
-
-Bitcoin, Ethereum and Solana top Gareth Soloway's crypto watch list for 2027, and in this video he builds each chart from a blank ...
-
-📺 Gareth Soloway
-
-👁️ 13K • 👍 1K • 💬 79 • ⏱️ 13:17 • 2h ago
+👁️ 15K • 👍 226 • 💬 29 • ⏱️ 24:52 • 2d ago
 
 ---
 
-**[Could Ethereum Really Fall to $200?](https://www.youtube.com/watch?v=0p-0sIGcnX4)**
+**[Vitalik Buterin Ethereum Upgrade, Bitmine Tom Lee &amp; Coinbase Brian Armstrong](https://www.youtube.com/watch?v=S_kYVsyd4VI)**
 
-Ethereum has lost about two thirds from its all-time high, and some people now talk about $200 or $300. So could Ethereum really ...
+Buy your Ethereum, Bitcoin and other crypto currency on the best exchanges: Coinbase: Bitcoin, Ethereum ...
 
-📺 More Crypto Online
+📺 Basty ETH
 
-👁️ 9K • 👍 209 • 💬 20 • ⏱️ 9:53 • 2d ago
-
----
-
-**[BITCOIN LIQUIDATIONS: DON&#39;T GET TRAPPED (Prepare Now)!!! - Bitcoin News Today, Ethereum &amp; Altcoins](https://www.youtube.com/watch?v=wilP_FJ9f0c)**
-
-BITCOIN LIQUIDATIONS: DON'T GET TRAPPED (Prepare Now)!!! - Bitcoin News Today, Ethereum & Altcoins *LBANK* ...
-
-📺 Crypto World
-
-👁️ 13K • 👍 265 • 💬 48 • ⏱️ 24:45 • 21h ago
+👁️ 616 • 👍 7 • ⏱️ 15:02 • 1d ago
 
 ---
 
@@ -312,17 +280,57 @@ Ethereum confirmed its double bottom: the 4-hour and the daily candle closed abo
 
 📺 TradeLean
 
-👁️ 2K • 👍 23 • 💬 9 • ⏱️ 8:20 • 1d ago
+👁️ 2K • 👍 25 • 💬 9 • ⏱️ 8:20 • 1d ago
 
 ---
 
-**[The Most Bullish Crypto Charts📈Is The Comeback Next?](https://www.youtube.com/watch?v=SKGKv-_zqOo)**
+**[Ethereum 2027 Price Prediction: Last Time This Happened, It Went 5x!!](https://www.youtube.com/watch?v=rVs9G_DaYeE)**
 
-After a horrible year for crypto, we're ending 2026 with bullish charts only. We look at Bitcoin ETF demand, retail coming back, ...
+CoinGPT - my AI Trade Agent: reads any chart in seconds, shows you the levels that matter and tells you when to wait, free to start ...
 
-📺 Paul Barron Network
+📺 Marzell Crypto
 
-👁️ 72K • 👍 2K • 💬 84 • ⏱️ 17:55 • 2d ago
+👁️ 244 • 👍 11 • 💬 1 • ⏱️ 3:52 • 4h ago
+
+---
+
+**[Ethereum Lost $1,600 Again — Leverage Is Leaving #Shorts](https://www.youtube.com/watch?v=KfIh3Z5tp24)**
+
+WHAT: As of 22:13 UTC on Friday, Jan 1, 2027, Ethereum traded at 1569.84 USDT on Binance (Finnhub), down 2.15% on the day ...
+
+📺 ChartPulse Daily
+
+👁️ 28 • 👍 2 • 💬 2 • ⏱️ 0:59 • 2h ago
+
+---
+
+**[The Vision of Ethereum 3.0](https://www.youtube.com/watch?v=ppkFQPL0V94)**
+
+A massive shift is coming to the Ethereum protocol. While not an official name, 'Ethereum 3.0' captures the scale of the next wave ...
+
+📺 Satoshi Minutes
+
+👁️ 261 • ⏱️ 0:31 • 14h ago
+
+---
+
+**[WHY ETHEREUM TICKS EVERY TWELVE SECONDS](https://www.youtube.com/watch?v=jmpoM957RBU)**
+
+Ethereum #Staking #Blockchain Ethereum divides time into twelve-second slots with one block proposer each, grouped into ...
+
+📺 Yield
+
+👁️ 4 • ⏱️ 0:20 • 7h ago
+
+---
+
+**[How Strong Is Bitcoin Against Ethereum Right Now?](https://www.youtube.com/watch?v=OxLdW_yay5E)**
+
+On Jan 10, 2018, the BTC/ETH price ratio was 12.05. On Jan 1, 2027 it reads 30.68, with Bitcoin at $49466.20 and Ethereum at ...
+
+📺 OMIRUS ECOSYSTEM
+
+👁️ 40 • ⏱️ 0:54 • 9h ago
 
 ---
 
