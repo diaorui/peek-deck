@@ -5,7 +5,7 @@
   "search_query": "ai",
   "articles": [
     {
-      "headline": "AI mob bosses and the first kill by a robot: 2027\u2019s most troubling tech predictions",
+      "headline": "AI mob bosses and the first kill by a robot: 2027\u2019s most troubling tech predictions | AI (artificial intelligence)",
       "source": "The Guardian",
       "source_url": "https://www.theguardian.com",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbnNPc2lFdHdEU2dNOXlsYlUxTmVYSDJZaTlBUXpMcnBvMkZ0ZTl0ZDREQUY0aFNmMW93X0dtVjZ2emlTaXFSdGQzWlRtLWJDdlA1UkVhN1ctS0t5bHEzTENqeXN1c3Y1S0M5Qk8tSkRRYklLdEdxQjh1QUxmdUZia2kwT3MzSFZkeVQ5eGZGNzBmMktiX3VJTjlMdGhOOU9VLUYyaUl6Y0NVQQ?oc=5",
@@ -15,24 +15,44 @@
       "description": "From credit card outages to life losing meaning, experts are forecasting a turbulent year \u2013 but it could also bring breakthroughs in medicine and ethical AI"
     },
     {
-      "headline": "AI in 2027: Experts predict job losses and robot advances",
-      "source": "Euronews.com",
-      "source_url": "https://www.euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNFl6QVB6MFBBbmJ0WUwzR2xXMHBTZGZFZ2NZeGdUeUZxcDFJOHhDVF9lUjJQZGM0ZHpYM1E0SlQ3Z3NHWUt4cHFUaUZjanhVTlludENKZ3BQVkhaU2Z1eHZFWVpfNkFTSDlFdG52RWNUZmFXLTVpTHp1UlJ5ZDdReUJqelM0QU9XYVRPdlVPR3V1ZUV5NGdCcEs1QjQ3UndkZEpXa0NHWVRVQUZZZmlYVzNGMmE?oc=5",
-      "pub_date": 1798809061.0,
-      "article_url": "https://www.euronews.com/2027/01/01/from-job-losses-to-humanoid-robots-seven-things-experts-predict-for-ai-in-2027",
-      "image": "https://images.euronews.com/articles/stories/10/05/48/69/1200x675_cmsv2_13f87247-754e-50f9-87dd-072319578b9b-10054869.jpg",
-      "description": "Could artificial intelligence take over most office tasks, run its own businesses or outperform doctors at diagnosing diseases? Here's what technology leaders, scientists and economists expect in 2027."
+      "headline": "If AI is about to break encryption, here are 3 things you can do to protect yourself",
+      "source": "Fast Company",
+      "source_url": "https://www.fastcompany.com",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOWd0LUdZbFZjM21PR2RmUkMyWEs5d2UwWnFxN0p1dnJPX3I0ZUtlaGJHMGRpN19JUjFZLWFLdUFsM1U4MGlfbHU5djhsdTBLdVZETjZUaW9tcjBlRExVd3I2cXAxUTRwb2FURmpRYk9Pem1XeWFFNkhRRElFeHUweUpQVmh6aUU0aEdQcW9UTVRveWE4c1ZvU3Vmc0UxdGJ6dEdUSFNsZVZuSUpkRHRhZEtETTEwTXdpazRWOG5aUjVSRHJYc2NsVUtYY2ZaQjhXWFF3VDEyNVdaMWM3cW9RYzQ2RmxMLWNKWEFUc19WS3U?oc=5",
+      "pub_date": 1798884204.0,
+      "article_url": "https://www.fastcompany.com/91655599/ai-is-about-to-break-encryption-here-are-3-things-you-can-do-to-protect-yourself-update-browser-apps-cloud-storage-quantum",
+      "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2027/01/p-91655599-how-to-protect-yourself-if-AI-breaks-encryption.jpg",
+      "description": "The NSA and all the major tech companies are warning that our data may no longer be safe, even in the cloud."
     },
     {
-      "headline": "Opinion | Entering 2027 with AI at our disposal \u2014 and at our heels",
-      "source": "The Boston Globe",
-      "source_url": "https://www.bostonglobe.com",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLWJsOGtxTlI2b19RdGcxaHlmYmNCbURFLTk0MVdJYmhpUHVzT1hORXltbUhvZ3VLQW9mdkhRZTFJUlFCbEd0TFNsV1dhTGk1SzhlUEhrd3NEVEJFUVp0dXdSOFhRYk11ZGFEVl9QS2NtOHI0dTFsaGdhdzNvd2dWbw?oc=5",
-      "pub_date": 1798874476.0,
-      "article_url": "https://www.bostonglobe.com/2027/01/02/opinion/letters-ai-predictions-2027/",
-      "image": "https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/SNS357CZ7VF6LALJ2HDMK5SVLA.jpeg?auth=a94f92ff365e6f98232b26e52d488bc04a8f69315a004898725d1e9c5f1983e5&width=1440",
-      "description": "Readers share their takes on Gary Marcus's forecast of what he expects to see in artificial intelligence this year."
+      "headline": "How companies decide which decisions to hand to AI",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CcExHTTExQVdvQnY1NF8tNUMxbXNRYkJxRWhhU2tBcmJZWGxlX1RBWWJMQnkybGo5RnpDejR4UE1GZXo2cjFLSU5iQWdYNGRMckNQQUhSVFQ0UFVpeUhFSndRNFFDUmxPeHg2MnM3STBoRWpzSUNPbjhzd9IBgAFBVV95cUxOLTdpZVZJUXRvYUhLUXVieXdiT3lrdVBCQ1JWQlFIUWVWNk9zUXc3QmlOd3JWaDlqNlNFX1JCd1RPRmE3Q2hsYTBpRjRSUjk2bS1BOEJQN2hXa1JpbndHTm5ieF81UUx6bVVuVjJ3cnhlaS1iZ0RTM01TVXM5dS02Ng?oc=5",
+      "pub_date": 1798902001.0,
+      "article_url": "https://www.cnbc.com/2027/01/02/ai-decision-making-human-oversight.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108362690-1789418223926-gettyimages-2222717096-tl2025-06-051copy.jpeg?v=1789418346&w=1920&h=1080",
+      "description": "Routine, reversible decisions are moving towards AI, but companies are still leaving high-stakes decisions to human judgment and verification"
+    },
+    {
+      "headline": "3 Dividend Stocks That Could Be Big Winners From the AI Boom in 2027.",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVVJqck5QdGZXLXYyZkxYM2tzYUlEZWhZNVVteWdZcVhUdFZoQ2t6X19ydnJYZlhhRlFBTHdFMGlEM0J4NUJoS1VCdnNoZXJ1SXpjYjRsalN1b09mWFBXOXN6S0lmRzBWU19zOFUzVktBb0hvUmRMeVRONU1jdXJwUjVlQVIzZUFXRkZkZkZKQkVObnYtMDRTMlFkbDZKT0VqM1hZVHhNZlNXLVN5Y0NFQw?oc=5",
+      "pub_date": 1798899721.0,
+      "article_url": "https://www.fool.com/investing/2027/01/02/3-dividend-stocks-that-could-be-big-winners-from-the-ai-boom-in-2027/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F669a7fea9a5d2443a6bec72d1cf91d0b21104a80-1672x941.png&w=1200&op=resize",
+      "description": "The AI boom is creating tremendous growth opportunities for companies that supply the infrastructure needed to support this rapidly expanding technology."
+    },
+    {
+      "headline": "Xbox CEO Gets Hyped About An AI-Filled 2027\u2014Players, Less So",
+      "source": "Forbes",
+      "source_url": "https://www.forbes.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS3hLdVB5eFI5cGw0c3pFcy11TkljTFhMN1VUVVFRYVlTX3Z5cmtwSWdCMXdsOWRPeUwxQkpYT3FQMHRQWVN5cWZVQlFEWHFjM1ROWHZrT3RDRlRHN2E1cmdYOEd5ZU9PRE5Ycm9FNHQyVFFKeUI2THFTRF80LV9DV1NiVU8tZEZmb3VZb0xGX3lLandzTER5SXpCXzVjNV9OUkxVSTJNbWNILThNWHlr?oc=5",
+      "pub_date": 1798900688.0,
+      "article_url": "https://www.forbes.com/sites/paultassi/2027/01/02/xbox-ceo-gets-hyped-about-an-ai-filled-2027-players-less-so/",
+      "image": null,
+      "description": null
     },
     {
       "headline": "A.I. Coaxes Us to Turn Off Our Brains. We May Not Be Able to Turn Them Back On.",
@@ -45,66 +65,46 @@
       "description": null
     },
     {
-      "headline": "3 AI resolutions for 2027",
-      "source": "Fast Company",
-      "source_url": "https://www.fastcompany.com",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBicldrU210Zy0wX29aOFk2TkRWQlNCUDJ3eVU5Mmh3QjdZUTRjUlVsd1Bsa0UyWGNuaF8xWjRlRGwzVG0xaVdIN2RxUWg1N21MSHNCdnNxRjNMdFpBeWI0TERsRHpBUnBZQVJsTHZVcw?oc=5",
-      "pub_date": 1798870156.0,
-      "article_url": "https://www.fastcompany.com/91659130/3-ai-resolutions-for-2027",
-      "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2027/01/p-91659130-AI-resolutions-for-2027.jpg",
-      "description": "Most of us picked up a questionable AI habit in 2026. A workplace psychologist explains how to replace them."
-    },
-    {
-      "headline": "Ronan Keating says live shows a 'trump card' in AI world",
-      "source": "Yahoo",
-      "source_url": "https://www.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYTZYb3Q3ZnVIY0JRNFFiZlJrS1dqX2lXUkN1eWNPRXhBNnBGRzRoVXc5WmNBVTl6YnVaMnlSb3hybFhVSUF4YlhfVnRvcngwck9lTXpqc1BZQXozd3I5VEd6dWZyQzVaMEYtMHlOMEVYTThMdDNPUWNOLWpOMFlSLXZBTWJQN2tINHlTX1JnbS1rZHhnLXJ4b2tVanRTbkZkZnVKdFpmQQ?oc=5",
-      "pub_date": 1798873200.0,
-      "article_url": "https://www.yahoo.com/entertainment/music/concerts/articles/ronan-keating-says-live-shows-070054088.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/53f6495cc64cc510d4c439754bbb275fb4dc3ee7b5431b1fb93e8a9c3d487f96/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F4ef6eb002e8ea4ef251da60764626849.jpg_up.jpg",
-      "description": "The pop star speaks to the BBC as he starts a world tour to venues including Margate's Dreamland."
-    },
-    {
-      "headline": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
-      "source": "PBS",
-      "source_url": "https://www.pbs.org",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeExrWXltcjc0c3liQUp2SmVDMHRMdUZ0SlZFUENMV2N4TUVlRUc0aUZsX3VHdDRKSWdkc3BwaVllMlF6al9uRmE2bUFnYmJtTFc0b3V2MngtRlhjZ2h2UXR4ZzdvWFFCd3FCeUlEaGJoRXN1d3I4ZThtaDZ6UllRbzZ3ODJlYi1rYW5idUV0c1BTNlRkWkFfRGFWekNRNTNFY1EtUXJPaG5PeWJ6bG1zbw?oc=5",
-      "pub_date": 1798816972.0,
-      "article_url": "https://www.pbs.org/newshour/world/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law",
+      "headline": "Iran, AI and Insulin: House Democrats plot their first 25 votes back in power",
+      "source": "Axios",
+      "source_url": "https://www.axios.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdWVLdTU0aE9fcTYzWkhRMEJYM2JmMHdtYTVEOHZVN3RhN2hvVWNMcW5CbFJrQmxYQ0VmRlFEQWI4ZmdhMS1MMDFHT09INVNacXE5RkxtbUw1X3I5bkNaWEFWeExfQWk5YkVLNHFjY1FYbUxBS21wajNSUXlzVXQyaUdRUWVWT1pI?oc=5",
+      "pub_date": 1798863076.0,
+      "article_url": "https://www.axios.com/2027/01/02/house-democrats-2027-congress-legislative-agenda",
       "image": null,
       "description": null
     },
     {
-      "headline": "China proposes law to curb runaway AI models, raising hope of US safety pact",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHM4dlp5QUFIVHRXU0V3QlY5TmJGZW9rWWVaS0thYzkybTlhelVMMmd1TUFlY1cxOFMyNzFVcVpmbXZaRENSLVVaWFJtZXNZVTJwMzd0dXNDTGpIX1RuTlV4MzBvSkxjR1MydGpEZG92MTVYVUE3MzlBMW1IY3c1eE9FRDhxNTkwbl9MeGg3ckkyeFJUZmNSSlpBcFVCdw?oc=5",
-      "pub_date": 1798843260.0,
-      "article_url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
-      "image": "https://i.guim.co.uk/img/media/22011b3a86b7ea84b7af025ffded64c9c9f57009/1004_0_5300_4240/master/5300.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f1641027ee06c09305a438e49071989f",
-      "description": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing"
+      "headline": "AI Companies Face Backlash Over Mishandling of User Data",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNREprdlZMcHV4NU5tc0dYU0o3Mk5RWUx6RWlWdDZhRVpRSHpUMXoxTTYxRnJlUklhcmladlF5c0d2Z01OZ2RMOTlBdndkVHQxUUhSRDFOSUx2OXVOeG1KbzlPWUkxQ2NnaXY4YXdJcmhIQ3JFWHh4Q1NfR0F2NkNiVWx1b3F4RV8zdTZEaFFkam5hTnJPSWg3RA?oc=5",
+      "pub_date": 1798863720.0,
+      "article_url": "https://www.wsj.com/tech/ai/ai-companies-face-backlash-over-mishandling-of-user-data-e7187356",
+      "image": null,
+      "description": null
     },
     {
       "headline": "US restricts China's access to AI chips following Nvidia scandal",
       "source": "Reuters",
       "source_url": "https://www.reuters.com",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
-      "pub_date": 1798868946.0,
+      "pub_date": 1798813860.0,
       "article_url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
       "image": null,
       "description": null
     },
     {
-      "headline": "Law Firms Feared an AI Bust. Instead They Got a Boom.",
-      "source": "WSJ",
-      "source_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVkpCby1RS29iXzR1NGluMDdidUl1MjRjNVVSeEt3TUQtZ3pLSjhKSWk3UUo4Rm1yd0pTLTJHLUNCY0Z6MHV0ZldWak84SEtlRXg3eFhzdXRRNDhmRUxnVnF3UVVZbGZUQmxhRXYtRFVPeFdydW5CYVBILUVoVkdNc2poMy1mVUhHVlBZTHZaQXR6dw?oc=5",
-      "pub_date": 1798834080.0,
-      "article_url": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb",
-      "image": null,
-      "description": null
+      "headline": "Opinion | AI is not your friend. Remember these 4 tips.",
+      "source": "The Washington Post",
+      "source_url": "https://www.washingtonpost.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORXl0YlBxbzZfaE5CUEFSa0Z2OTQzamQ3cXVndXV4NVh2ZHVGT250Z01wTVpPMExVVEhZOXAteUxSNW5MSXN2M0dCdzNwVmlhQXJzX3BaTjI5d3dvV3ozYng5Q3RscGp1QklsdFV6djZncDYxcDdoU1NyRmdMNERLUUZJdXZrZWxhUmdXaU9zQ0E4QWp0RXNiWFF2VXdYRzdvYTJ1QzU5UWpzQ19YM1E?oc=5",
+      "pub_date": 1798834500.0,
+      "article_url": "https://www.washingtonpost.com/opinions/2027/01/01/protect-yourself-treat-ai-like-impersonal-tool-that-it-is/",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/FSYKJFIHTNH6TCAQUW4OVS7LWI.png&w=1440",
+      "description": "That text or simulation is not a you, it's an it."
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2027-01-02T08:09:38.450644+00:00"
+  "fetched_at": "2027-01-02T15:39:14.608894+00:00"
 }

@@ -5,14 +5,24 @@
   "search_query": "robotics",
   "articles": [
     {
-      "headline": "Tesla posts the first videos of its new Optimus humanoids playing a soccer match",
-      "source": "Business Insider",
-      "source_url": "https://www.businessinsider.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUDd4ZGp1ZkdpYlFpbXdkaXMtQjNEVFRLbS1hZ0M0bWYxellYUTByVm5mM1VQTnB0M3Z3R1gtUmN2QzJVUnhmOEJnZC1MRGNubXpQSF9HOFBoWWF1RmxlREJRN2dnSDZ5LTU3RHhITjlDQXlCdW9XMVRPRW5zSmhRMHY5XzV1NGNDby1KMXRrQnpBS1lDN2t6VHVWdUY?oc=5",
-      "pub_date": 1798796353.0,
-      "article_url": "https://www.businessinsider.com/tesla-optimus-humanoid-robot-soccer-match-deterity-video-2026-12",
-      "image": "https://i.insider.com/6b36b65c3b3f4da208659644?width=1200&format=jpeg",
-      "description": "Tesla's latest peek of the Optimus Gen 3 humanoid shows the robots picking up items, stepping inside a car, and playing soccer."
+      "headline": "Meet Nova, the AI guard dog designed to keep vulnerable people safe",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMms2VXZhUzZKYmtLS0VUTTV2aXVITThKRkhiRHkzWDhHcWNUNEJLdjk4MWNRYi14MF9QN2RPc2ZxMW10dWZ6Y1hTejUtX19EcnptbWVvdElxaXFwa0NIcFQ1VjhGWEk0NkN4MjlmdVlNa0NLUUsyaVVLY2lZT3ozdzhRZ3JoT1c3QjE1QWhuQW5UeWZaSm40dHBmV1dVaUxvbWlxSnBZYw?oc=5",
+      "pub_date": 1798894920.0,
+      "article_url": "https://www.theguardian.com/technology/2027/jan/02/ai-guard-dog-keep-people-safe-care-homes-watch-danger",
+      "image": "https://i.guim.co.uk/img/media/804c47f0fd1f6c7db43a6c7ad869db9fc7eb6488/264_84_812_649/master/812.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2e0c6b72f802c8abdacfde3de1635004",
+      "description": "Developers hope robot companion, which can help prevent falls, may eventually spot signs of sepsis and cognitive decline"
+    },
+    {
+      "headline": "Venture Capitalists\u2019 Road Ahead: Consolidation, Consumer AI and a Robotics Boom",
+      "source": "WSJ",
+      "source_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeF8zakcwNXdRM09xTWRLZGp1ZHZVRUIwUEJFN0pnWXh5U2t5VTNiT3RWSjVhSTZuRllXU1k1ajA0X29NTkxyUEtxSi1URFdfZjdjc1RzVmVLci05UU94WnMzcjh5SUJsRmh5MmE4TFVEczh6R2FCY1IydDhOLUdIbmhKZWh6RmduRWx4ZUIzVGhHNzdtR0J6LU5SQTcybnBYTWtCdFYxbE14OEk1Y0dlaWtSd05JLXFtTjFlZ2FDU29aNEE?oc=5",
+      "pub_date": 1798815600.0,
+      "article_url": "https://www.wsj.com/pro/venture-capital/venture-capitalists-road-ahead-consolidation-consumer-ai-and-a-robotics-boom-24b0526c",
+      "image": null,
+      "description": null
     },
     {
       "headline": "AI in 2027: Experts predict job losses and robot advances",
@@ -25,14 +35,24 @@
       "description": "Could artificial intelligence take over most office tasks, run its own businesses or outperform doctors at diagnosing diseases? Here's what technology leaders, scientists and economists expect in 2027."
     },
     {
-      "headline": "Two Tesla Optimus Gen 3 robots play a three-minute football match",
-      "source": "The Next Web",
-      "source_url": "https://thenextweb.com",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGZmhFVGYtY3FZLXFRcjRVbzJIVm5fYzZuYmptMWl4QW1GVXctZnpzTmlCTGJyS3gza2RvVWVwOWxVYXA2eE5zT3BEbHQ5NFYwWWdrenBVMmRxLWZsekRuUDZhQVJzQnRnc2tzeUZSY21tX2NoRUptQw?oc=5",
-      "pub_date": 1798821633.0,
-      "article_url": "https://thenextweb.com/news/tesla-optimus-gen-3-robots-football-video",
-      "image": "https://media.thenextweb.com/2027/01/two-tesla-optimus-robots-display-white-brick-wall.jpg",
-      "description": "\u2018We could not have hoped for better praise,\u2019 Tesla\u2019s AI chief wrote, after viewers said the Optimus Gen 3 players were people in robot suits."
+      "headline": "Physical AI\u2019s big year came with warning signs of a possible slowdown",
+      "source": "Ars Technica",
+      "source_url": "https://arstechnica.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc2U1LWpFdjhNc21ZaHdIeldwbGxpc3RHcF9qY2Q1aHc5NjN5RENDUmlBZzdVZ3NnTUFHeldobXJWaVcwaUFPaXY5NzlnRDhPSkt5bjZyY1l5MUtOMzF2QWI4bXpwdEFMN1l0eXlsTmJ0X3V2aTYxampyWllmZGtFOWQ1cTl0V1V6Z255Zy1qUlpkSXdXN0dXdFBNMGZFZklTcGNCQjBxQVBXcDQ?oc=5",
+      "pub_date": 1798804859.0,
+      "article_url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
+      "description": "Physical AI trends to watch are remaking work, war, and robotics supply chains."
+    },
+    {
+      "headline": "Tesla is teaching its Optimus robots how to play soccer",
+      "source": "Mashable",
+      "source_url": "https://mashable.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lVE85WFFwYlk3Y05FZVUxWndZejZDSy1vQnNJejVrcHEtTURiTndSRkd6T2FXcXNVV09fQkgzWXQ4VnFCU2pDX0kxb2paeENtSDJGRXBxclFTenE3eVhfMTVIQURjWkVJWVlzVjVWbmhBVklmN2JDcXI5cw?oc=5",
+      "pub_date": 1798822732.0,
+      "article_url": "https://mashable.com/tech/tesla-robots-play-soccer-unitree-robots-dance",
+      "image": "https://helios-i.mashable.com/imagery/articles/04oOSvVGwvFRu6BX12jZGhS/hero-image.fill.size_1200x675.v1798821877.jpg",
+      "description": "Wtf, did that robot just nutmeg me?"
     },
     {
       "headline": "The art of insulting robots",
@@ -45,16 +65,6 @@
       "description": null
     },
     {
-      "headline": "Physical AI\u2019s big year came with warning signs of a possible slowdown",
-      "source": "Ars Technica",
-      "source_url": "https://arstechnica.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc2U1LWpFdjhNc21ZaHdIeldwbGxpc3RHcF9qY2Q1aHc5NjN5RENDUmlBZzdVZ3NnTUFHeldobXJWaVcwaUFPaXY5NzlnRDhPSkt5bjZyY1l5MUtOMzF2QWI4bXpwdEFMN1l0eXlsTmJ0X3V2aTYxampyWllmZGtFOWQ1cTl0V1V6Z255Zy1qUlpkSXdXN0dXdFBNMGZFZklTcGNCQjBxQVBXcDQ?oc=5",
-      "pub_date": 1798804859.0,
-      "article_url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
-      "description": "Physical AI trends to watch are remaking work, war, and robotics supply chains."
-    },
-    {
       "headline": "SPACs are back, and robot makers are lining up to use them",
       "source": "TechCrunch",
       "source_url": "https://techcrunch.com",
@@ -65,6 +75,16 @@
       "description": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026."
     },
     {
+      "headline": "Two Tesla Optimus Gen 3 robots play a three-minute football match",
+      "source": "The Next Web",
+      "source_url": "https://thenextweb.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGZmhFVGYtY3FZLXFRcjRVbzJIVm5fYzZuYmptMWl4QW1GVXctZnpzTmlCTGJyS3gza2RvVWVwOWxVYXA2eE5zT3BEbHQ5NFYwWWdrenBVMmRxLWZsekRuUDZhQVJzQnRnc2tzeUZSY21tX2NoRUptQw?oc=5",
+      "pub_date": 1798821633.0,
+      "article_url": "https://thenextweb.com/news/tesla-optimus-gen-3-robots-football-video",
+      "image": "https://media.thenextweb.com/2027/01/two-tesla-optimus-robots-display-white-brick-wall.jpg",
+      "description": "\u2018We could not have hoped for better praise,\u2019 Tesla\u2019s AI chief wrote, after viewers said the Optimus Gen 3 players were people in robot suits."
+    },
+    {
       "headline": "The Robots Are Coming: Sam Altman-Backed Delivery Firm Eyes Tel Aviv's Sidewalks",
       "source": "Haaretz",
       "source_url": "https://www.haaretz.com",
@@ -73,26 +93,6 @@
       "article_url": "https://www.haaretz.com/israel-news/tech-news/2026-12-31/ty-article/.premium/delivery-robot-firm-backed-by-sam-altman-sets-its-sights-on-tel-aviv-sidewalks/000001a2-c947-d607-a7ff-fb5f03a10000",
       "image": "https://img.haarets.co.il/bs/000001a2-c947-d607-a7ff-fb5f03a10000/35/c2/8089cf074376a49299dd552564ec/258110.jpg?precrop=2400,1395,x0,y224&width=1200&height=630&cmsprod",
       "description": "Coco Robotics works with Wolt, Uber Eats and DoorDash outside Israel, has registered an Israeli subsidiary but has no known local partners yet"
-    },
-    {
-      "headline": "China\u2019s robotics industry eyes its \u2018ChatGPT moment\u2019 as AI advances accelerate",
-      "source": "South China Morning Post",
-      "source_url": "https://www.scmp.com",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVjJoNWJWNXZlOW9PTkx5NUVnRXhYclpSdktJLUhPb1NWR0o2bXJGRnhOMUFwMDE3YnVyenJPNHNYcFVVeDRLenR0TnlQeWs2cU9WbW44QzZTSzF6emxlUlZfZ2RrNGpTc3pkQ29LZEc2OUJLZ3AwYlZhUzJSWWQ5eThfUHFPSVVMTEY4TlN0TFBMYWtmeG9sZ1hUSlBNSVJRdERpT3p0b0pUS2J5dmJZNnJLckJEWThOWU5mSjROSFNLcmVnTlNVRVFZZ2psVVc0?oc=5",
-      "pub_date": 1798869616.0,
-      "article_url": "https://www.scmp.com/tech/tech-trends/article/3380030/chinas-robotics-industry-eyes-its-chatgpt-moment-2027-ai-breakthroughs-accelerate",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3hCbVAtS2U4YjB5WkZ2eFF1X2NTaHhDdW9PTmRCRWwwTkE5X0FLcVR5Z3ZWaWJwVWMzeUxvYmhxZkdyeWxCdHhkSFhzZ0VGN19lcm85bHdSN3F5aG1MY1JVU0VkRFpubldFai11Vkw0bGRGSlQ3RjB4bE9kZXJURmNLX0NrN21KbjVNUDdLeWstTU5YbWc5TWRFdXdWRWY3QkxnMlo0WldZLVJLYlJ5ZnJGbw?oc=5",
-      "pub_date": 1798588291.0,
-      "article_url": "https://www.forbes.com/sites/johnkoetsier/2026/12/29/1x-ships-first-neo-humanoid-robots-2-days-ahead-of-deadline/",
-      "image": null,
-      "description": null
     },
     {
       "headline": "Industrial stocks see December gains led by building products and robotics companies (XLI)",
@@ -106,5 +106,5 @@
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2027-01-02T08:09:44.004008+00:00"
+  "fetched_at": "2027-01-02T15:39:09.050353+00:00"
 }
