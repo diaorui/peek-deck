@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2027-01-02T08:09:45.730312+00:00'
+updated: '2027-01-02T15:39:16.829750+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
-- social
 - news
 - videos
+- social
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Jan 02, 2027 08:09 UTC):** Top headline: "Tesla posts the first videos of its new Optimus humanoids playing a soccer match" (Business Insider).
+**Summary (as of Jan 02, 2027 15:39 UTC):** Top headline: "Meet Nova, the AI guard dog designed to keep vulnerable people safe" (The Guardian).
 
-**Last Updated:** January 02, 2027 at 08:09 UTC  
+**Last Updated:** January 02, 2027 at 15:39 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -112,11 +112,17 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 ## Google News: "robotics"
 
-**[Tesla posts the first videos of its new Optimus humanoids playing a soccer match](https://www.businessinsider.com/tesla-optimus-humanoid-robot-soccer-match-deterity-video-2026-12)**
+**[Meet Nova, the AI guard dog designed to keep vulnerable people safe](https://www.theguardian.com/technology/2027/jan/02/ai-guard-dog-keep-people-safe-care-homes-watch-danger)**
 
-Tesla's latest peek of the Optimus Gen 3 humanoid shows the robots picking up items, stepping inside a car, and playing soccer.
+Developers hope robot companion, which can help prevent falls, may eventually spot signs of sepsis and cognitive decline
 
-Business Insider • 22h ago
+The Guardian • 2h ago
+
+---
+
+**[Venture Capitalists’ Road Ahead: Consolidation, Consumer AI and a Robotics Boom](https://www.wsj.com/pro/venture-capital/venture-capitalists-road-ahead-consolidation-consumer-ai-and-a-robotics-boom-24b0526c)**
+
+WSJ • 1d ago
 
 ---
 
@@ -124,21 +130,7 @@ Business Insider • 22h ago
 
 Could artificial intelligence take over most office tasks, run its own businesses or outperform doctors at diagnosing diseases? Here's what technology leaders, scientists and economists expect in 2027.
 
-Euronews.com • 18h ago
-
----
-
-**[Two Tesla Optimus Gen 3 robots play a three-minute football match](https://thenextweb.com/news/tesla-optimus-gen-3-robots-football-video)**
-
-‘We could not have hoped for better praise,’ Tesla’s AI chief wrote, after viewers said the Optimus Gen 3 players were people in robot suits.
-
-The Next Web • 15h ago
-
----
-
-**[The art of insulting robots](https://www.ft.com/content/06b4408f-1d04-43d2-bc71-84f54618f3dd?syn-25a6b1a6=1)**
-
-Financial Times • 3h ago
+Euronews.com • 1d ago
 
 ---
 
@@ -146,7 +138,21 @@ Financial Times • 3h ago
 
 Physical AI trends to watch are remaking work, war, and robotics supply chains.
 
-Ars Technica • 20h ago
+Ars Technica • 1d ago
+
+---
+
+**[Tesla is teaching its Optimus robots how to play soccer](https://mashable.com/tech/tesla-robots-play-soccer-unitree-robots-dance)**
+
+Wtf, did that robot just nutmeg me?
+
+Mashable • 22h ago
+
+---
+
+**[The art of insulting robots](https://www.ft.com/content/06b4408f-1d04-43d2-bc71-84f54618f3dd?syn-25a6b1a6=1)**
+
+Financial Times • 10h ago
 
 ---
 
@@ -154,7 +160,15 @@ Ars Technica • 20h ago
 
 Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.
 
-TechCrunch • 15h ago
+TechCrunch • 22h ago
+
+---
+
+**[Two Tesla Optimus Gen 3 robots play a three-minute football match](https://thenextweb.com/news/tesla-optimus-gen-3-robots-football-video)**
+
+‘We could not have hoped for better praise,’ Tesla’s AI chief wrote, after viewers said the Optimus Gen 3 players were people in robot suits.
+
+The Next Web • 22h ago
 
 ---
 
@@ -166,21 +180,9 @@ Haaretz • 2d ago
 
 ---
 
-**[China’s robotics industry eyes its ‘ChatGPT moment’ as AI advances accelerate](https://www.scmp.com/tech/tech-trends/article/3380030/chinas-robotics-industry-eyes-its-chatgpt-moment-2027-ai-breakthroughs-accelerate)**
-
-South China Morning Post • 2h ago
-
----
-
-**[1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline](https://www.forbes.com/sites/johnkoetsier/2026/12/29/1x-ships-first-neo-humanoid-robots-2-days-ahead-of-deadline/)**
-
-Forbes • 3d ago
-
----
-
 **[Industrial stocks see December gains led by building products and robotics companies (XLI)](https://seekingalpha.com/news/4687820-industrial-stocks-see-december-gains-led-by-building-products-and-robotics-companies)**
 
-Seeking Alpha • 1d ago
+Seeking Alpha • 2d ago
 
 ---
 
@@ -194,7 +196,7 @@ Everything you see is autonomous & no teleop, running fully based on the cameras
 
 📺 Tesla
 
-👁️ 5.5M • 👍 90K • 💬 11K • ⏱️ 2:39 • 1d ago
+👁️ 5.8M • 👍 94K • 💬 11K • ⏱️ 2:39 • 1d ago
 
 ---
 
@@ -204,37 +206,7 @@ Which AI robots could actually reach your home in 2027? We follow 28 robots mont
 
 📺 The AI Nexus
 
-👁️ 286K • 👍 1K • 💬 106 • ⏱️ 19:44 • 4d ago
-
----
-
-**[Elon Musk Just Shocked China — Tesla&#39;s New Robot Is 30% Faster](https://www.youtube.com/watch?v=xfqXU-jG2bk)**
-
-Elon Musk is shaking up the robotics industry once again! Tesla's new Optimus robot is reportedly 30% faster, raising the stakes in ...
-
-📺 El Futuro Ahora
-
-👁️ 32K • 👍 209 • 💬 10 • ⏱️ 22:08 • 2d ago
-
----
-
-**[Turn Cardboard Into a Robot Hand 🤖](https://www.youtube.com/watch?v=6I2lwTW9M_g)**
-
-No motors, no batteries - just cardboard, straws and string. Tip: thin cardboard bends best, and wide straws make threading ...
-
-📺 Genius For Free
-
-👁️ 446K • 👍 4K • 💬 25 • ⏱️ 0:44 • 4d ago
-
----
-
-**[Every AI Robot Entering Real Life in 2027 (It&#39;s Already Begun)](https://www.youtube.com/watch?v=siPf2mlv8fk)**
-
-Which AI robots could you meet in 2027? From the $20000 1X NEO home robot to Boston Dynamics' Atlas, we explore where ...
-
-📺 The AI Nexus
-
-👁️ 28K • 👍 165 • 💬 7 • ⏱️ 33:59 • 1d ago
+👁️ 290K • 👍 1K • 💬 109 • ⏱️ 19:44 • 4d ago
 
 ---
 
@@ -244,37 +216,27 @@ Humanoid robots are improving fast, but machines that can rival humans in the re
 
 📺 Sky News
 
-👁️ 98K • 👍 395 • 💬 112 • ⏱️ 5:11 • 6d ago
+👁️ 99K • 👍 401 • 💬 112 • ⏱️ 5:11 • 6d ago
 
 ---
 
-**[Tesla Optimus Gen 3 vs. The World: The 2027 Humanoid Robot Race](https://www.youtube.com/watch?v=_7lYBWlHvQ4)**
+**[The ANTI-EVERYTHING Robot: RAVANA in War Robots](https://www.youtube.com/watch?v=EpoyXkJXr3c)**
 
-2027 just started, and the humanoid robotics race is already looking radically different. Tesla has finally unveiled its long-awaited ...
+War Robots Gameplay: RAVANA with Harmattan - the Anti Everything Robot! My War Robots Creator Link: ...
 
-📺 Kalil 4.0
+📺 Manni-Gaming
 
-👁️ 7K • 👍 58 • 💬 12 • ⏱️ 12:44 • 23h ago
-
----
-
-**[Tesla Optimus Gen 3 Robot Revealed – No Human Control!](https://www.youtube.com/watch?v=gvsNVVB2nx4)**
-
-Tesla officially reveals its Optimus Gen 3 humanoid robot in an impressive new autonomous demonstration. Watch as the latest ...
-
-📺 DPCcars
-
-👁️ 53K • 👍 93 • 💬 123 • ⏱️ 2:04 • 1d ago
+👁️ 4K • 👍 256 • 💬 43 • ⏱️ 11:44 • 3h ago
 
 ---
 
-**[WATCH: Humanoid Robot Goes HAYWIRE, Kicks Person Repeatedly](https://www.youtube.com/watch?v=S9UOhQ-vTNo)**
+**[Turn Cardboard Into a Robot Hand 🤖](https://www.youtube.com/watch?v=6I2lwTW9M_g)**
 
-A humanoid robot being developed for rental as an Airbnb cleaner had an awkward mishap during a demonstration in Norway, ...
+No motors, no batteries - just cardboard, straws and string. Tip: thin cardboard bends best, and wide straws make threading ...
 
-📺 New York Post
+📺 Genius For Free
 
-👁️ 51K • 👍 961 • 💬 468 • ⏱️ 1:49 • 2d ago
+👁️ 513K • 👍 5K • 💬 29 • ⏱️ 0:44 • 4d ago
 
 ---
 
@@ -284,7 +246,47 @@ Put two robot arms on a body, and you got a humanoid robot. Well, almost. Here a
 
 📺 Quack Mechanics
 
-👁️ 24K • 👍 882 • 💬 19 • ⏱️ 1:08 • 5d ago
+👁️ 25K • 👍 899 • 💬 20 • ⏱️ 1:08 • 6d ago
+
+---
+
+**[WATCH: Humanoid Robot Goes HAYWIRE, Kicks Person Repeatedly](https://www.youtube.com/watch?v=S9UOhQ-vTNo)**
+
+A humanoid robot being developed for rental as an Airbnb cleaner had an awkward mishap during a demonstration in Norway, ...
+
+📺 New York Post
+
+👁️ 53K • 👍 983 • 💬 479 • ⏱️ 1:49 • 2d ago
+
+---
+
+**[Fully Open Source: Unitree Dex5-S Pen Spinning and New Teleoperation Skills](https://www.youtube.com/watch?v=JhUED_pOjqc)**
+
+Sharing Unitree dexterous hand skills for everyone to use. Easy to get started with great results. Let's all have fun together!
+
+📺 Unitree Robotics
+
+👁️ 479K • 👍 393 • 💬 48 • ⏱️ 0:23 • 5d ago
+
+---
+
+**[Remember These CES Robots? Here&#39;s What They Can Do Now](https://www.youtube.com/watch?v=GFcMqjlrjMA)**
+
+With CES approaching, get caught up on everything the robots we saw last year have been up to since. You can find the products ...
+
+📺 CNET
+
+👁️ 52K • 👍 616 • 💬 54 • ⏱️ 2:31 • 6d ago
+
+---
+
+**[Tesla showcases humanoid robots amid growing fears over AI-related job losses | #AJ shorts](https://www.youtube.com/watch?v=K3eMjghEmOU)**
+
+From playing football to moving furniture and stacking shelves, Tesla's new humanoid robots are demonstrating their abilities as ...
+
+📺 Al Jazeera English
+
+👁️ 131K • 👍 2K • 💬 435 • ⏱️ 0:53 • 1d ago
 
 ---
 

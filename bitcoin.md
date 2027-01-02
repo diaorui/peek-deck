@@ -3,7 +3,7 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2027-01-02T08:09:45.725474+00:00'
+updated: '2027-01-02T15:39:16.821203+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
@@ -18,9 +18,9 @@ data_types:
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Jan 02, 2027 08:09 UTC):** Bitcoin price is $46,850.00. Price change: -5.1% (24h), -4.6% (7d), +3.3% (30d), -45.2% (90d), -48.2% (1y). Market cap is $944.23B (rank #1). All-time high is $126,080.00 (-62.8% from current price). Crypto Fear & Greed Index is 12 (Extreme Fear). Top headline: "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran" (MarketWatch).
+**Summary (as of Jan 02, 2027 15:39 UTC):** Bitcoin price is $46,367.08. Price change: -5.9% (24h), -6.1% (7d), +1.7% (30d), -46.1% (90d), -49.0% (1y). Market cap is $941.63B (rank #1). All-time high is $126,080.00 (-62.9% from current price). Crypto Fear & Greed Index is 12 (Extreme Fear). Top headline: "Bitcoin price news: BTC falls 4% on fresh wave of attacks against Iran" (CoinDesk).
 
-**Last Updated:** January 02, 2027 at 08:09 UTC  
+**Last Updated:** January 02, 2027 at 15:39 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -40,33 +40,33 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Price
 
-### $46,850.00
+### $46,367.08
 
 ---
 
 ## Bitcoin Chart
 
-**24h:** -5.1%  
-**7d:** -4.6%  
-**30d:** +3.3%  
-**90d:** -45.2%  
-**1y:** -48.2%  
+**24h:** -5.9%  
+**7d:** -6.1%  
+**30d:** +1.7%  
+**90d:** -46.1%  
+**1y:** -49.0%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $944.23B
+**Market Cap:** $941.63B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--62.8%
+-62.9%
 
 **All-Time Low:** $67.81
-+69093.3%
++68903.1%
 
 ---
 
@@ -157,43 +157,51 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
-**[Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran](https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67)**
-
-MarketWatch • 5h ago
-
----
-
 **[Bitcoin price news: BTC falls 4% on fresh wave of attacks against Iran](https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran)**
 
-CoinDesk • 5h ago
+CoinDesk • 12h ago
 
 ---
 
-**[US Says It’s Giving Nearly $475 Million of the Crypto It Seized From Iran to Terrorism Victims](https://gizmodo.com/us-says-its-giving-nearly-475-million-of-the-crypto-it-seized-from-iran-to-terrorism-victims-2000859408)**
+**[Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback?](https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-jan-1-220509211.html)**
 
-Gizmodo • 9h ago
+Traders weigh January catalysts, including inflation data and the Fed decision, as crypto stays pressured by macro uncertainty, today, Jan. 1, 2027.
 
----
-
-**[Better Buy in 2027: XRP, Solana, or Bitcoin?](https://www.fool.com/investing/2026/12/31/better-buy-in-2027-xrp-solana-or-bitcoin/)**
-
-The cheapest-looking cryptocurrency token may not offer the best opportunity.
-
-The Motley Fool • 1d ago
+Yahoo Finance • 17h ago
 
 ---
 
-**[Peter Schiff Says Bitcoin's New Year's Plunge Is An 'Ominous Start' To 2027, Warns BTC Could Be Headed For 'Another Disastrous Year'](https://finance.yahoo.com/markets/crypto/articles/peter-schiff-says-bitcoins-years-074401993.html)**
+**[Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran](https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67)**
 
-Schiff argued that Bitcoin's New Year's Day decline was unusual by historical standards, while noting that investors who ignored his earlier warnings could still have an opportunity to exit before further losses.
+MarketWatch • 13h ago
 
-Yahoo Finance • 25m ago
+---
+
+**[Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026](https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026)**
+
+From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved in 2026.
+
+Decrypt • 21h ago
+
+---
+
+**[Bitcoin ETF Selling Falls 75%. Is a Relief Coming?](https://finance.yahoo.com/markets/crypto/articles/bitcoin-etf-selling-falls-75-132319802.html)**
+
+Bitcoin ETF outflows fell 75% in December as Wall Street resumed buying. Are investors returning to buy BTC?
+
+Yahoo Finance • 2h ago
 
 ---
 
 **[Bitcoin Has Flunked Every Test](https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee)**
 
-WSJ • 1d ago
+WSJ • 2d ago
+
+---
+
+**['NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes](https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes)**
+
+CoinDesk • 1d ago
 
 ---
 
@@ -205,25 +213,17 @@ CNBC • 3d ago
 
 ---
 
-**[El Salvador Buys 1 More Bitcoin, Holdings Reach 7,883.37 BTC Worth About $372 Million](https://www.tradingview.com/news/binance_news:150bf7d62094b:0-el-salvador-buys-1-more-bitcoin-holdings-reach-7-883-37-btc-worth-about-372-million/)**
+**[US Says It’s Giving Nearly $475 Million of the Crypto It Seized From Iran to Terrorism Victims](https://gizmodo.com/us-says-its-giving-nearly-475-million-of-the-crypto-it-seized-from-iran-to-terrorism-victims-2000859408)**
 
-El Salvador added one bitcoin worth $47,500 to its reserves.According to Odaily, Onchain Lens said on X that the country accumulated 31 bitcoin worth $1.46 million over the past 30 days and now holds 7,883.37 bitcoin, valued at about $372 million.
+Gizmodo • 16h ago
+
+---
+
+**[First Satoshi-Era Bitcoin Wallets Awaken at 2027’s Start](https://www.tradingview.com/news/u_today:bb3f69b46094b:0-first-satoshi-era-bitcoin-wallets-awaken-at-2027-s-start/)**
+
+The first batch of Satoshi-era Bitcoin wallets has been activated in 2027. On-chain data shows that two Bitcoin addresses from the Satoshi era were activated in the last 24 hours."Satoshi era" refers to the period between 2009 and 2011, when Bitcoin's pseudonymous creator, Satoshi Nakamoto, was act…
 
 TradingView • 5h ago
-
----
-
-**[Bitcoin kicks off 2027 with losses as new year heralds more rate pain](https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642)**
-
-Investing.com • 8h ago
-
----
-
-**[Has Buying Bitcoin on New Year’s Day Historically Paid Off?](https://247wallst.com/investing/cryptocurrency/2027/01/01/has-buying-bitcoin-on-new-years-day-historically-paid-off/)**
-
-See what $1,000 in Bitcoin bought on New Year's Day became by year-end from 2014 to 2026, including the deep drops and five losing years.
-
-24/7 Wall St. • 14h ago
 
 ---
 
@@ -247,21 +247,13 @@ See what $1,000 in Bitcoin bought on New Year's Day became by year-end from 2014
 
 Proposed restrictions in China could force world's largest suppliers to move manufacturing of Bitcoin miners overseas.
 
-⬆️ 6 • 💬 0 • 2d ago • [Tom's Hardware](https://www.tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas)
+⬆️ 6 • 💬 0 • 3d ago • [Tom's Hardware](https://www.tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas)
 
 ---
 
 **[Satoshi Nakamoto May Have Mined Early Bitcoin with a PS3](https://news.ycombinator.com/item?id=51126886)**
 
 ⬆️ 5 • 💬 1 • 2d ago • [gizmodo.com](https://gizmodo.com/satoshi-nakamoto-may-have-mined-early-bitcoin-with-a-ps3-2000859093)
-
----
-
-**[I don't believe in Security updates. $180 USD in Bitcoin if you prove me wrong](https://news.ycombinator.com/item?id=51061244)**
-
-A folder of static files as a bootable x86-64 HTTPS server of a few KB. Serves https://15kb.org/ - FileSherlock/k15
-
-⬆️ 3 • 💬 2 • 6d ago • [GitHub](https://github.com/FileSherlock/k15/tree/bounty)
 
 ---
 
@@ -299,6 +291,12 @@ Compute SHA-256 hashes locally with zero file uploads, anchor proof to Bitcoin O
 
 ---
 
+**[Google says it's adding guardrails to prevent Gemini from weakening cryptography](https://news.ycombinator.com/item?id=51083576)**
+
+⬆️ 3 • 💬 0 • 5d ago
+
+---
+
 ---
 
 ## YouTube Videos: "bitcoin"
@@ -309,7 +307,7 @@ Welcome back to the channel! ➡️ Trezor Sale: https://aaronbtc.com/TrezorSale
 
 📺 Aaron Bennett
 
-👁️ 18K • 👍 384 • 💬 115 • ⏱️ 11:11 • 5h ago
+👁️ 29K • 👍 589 • 💬 192 • ⏱️ 11:11 • 13h ago
 
 ---
 
@@ -319,7 +317,7 @@ Lawrence Lepard, George Bodine, and the Bitcoin Boomers panel discuss Bitcoin's 
 
 📺 Simply Bitcoin
 
-👁️ 7K • 👍 250 • 💬 32 • ⏱️ 8:10 • 7h ago
+👁️ 12K • 👍 364 • 💬 48 • ⏱️ 8:10 • 15h ago
 
 ---
 
@@ -329,17 +327,7 @@ My 2027 Crypto Market Prediction & price targets Unlock 15% Deposit Bonus (plus 
 
 📺 Altcoin Daily
 
-👁️ 84K • 👍 3K • 💬 334 • ⏱️ 14:43 • 1d ago
-
----
-
-**[LEAKED: Bitcoin Has a Michael Saylor Problem Nobody Wants to Talk About....](https://www.youtube.com/watch?v=W0uMWEbTdF0)**
-
-Michael Saylor wants to be Bitcoin's central bank. His company, Strategy, already owns one out of every 25 Bitcoin that will ever ...
-
-📺 Simply Bitcoin
-
-👁️ 37K • 👍 1K • 💬 110 • ⏱️ 12:45 • 13h ago
+👁️ 91K • 👍 3K • 💬 347 • ⏱️ 14:43 • 1d ago
 
 ---
 
@@ -349,37 +337,17 @@ KALSHI: Claim Your Exclusive $50 BONUS Today! https://kalshi.com/p/bitcoinnewsal
 
 📺 Bitcoin News Alerts
 
-👁️ 6K • 👍 192 • 💬 53 • ⏱️ 14:53 • 13h ago
+👁️ 7K • 👍 203 • 💬 55 • ⏱️ 14:53 • 21h ago
 
 ---
 
-**[THE ULTIMATE CASE FOR BITCOIN IN 2027](https://www.youtube.com/watch?v=QHdFI9Rk20E)**
+**[EVERYONE IS PANICKING ABOUT BITCOIN… BUT HERE’S WHAT I THINK HAPPENS NEXT!!!!](https://www.youtube.com/watch?v=pZA8d3P-Lis)**
 
-Disclaimer: none of this is financial advice. Follow me on X for updates: http://www.X.com/AdamBLiv If you need an 8 minute ...
+COINBASE https://ckenny.com/Coinbase ($155 USDC) MY FREE TRADE ALERTS https://ckenny.com/YBTM 24 hour FREE ...
 
-📺 Adam Livingston
+📺 Conor Kenny
 
-👁️ 6K • 👍 329 • 💬 55 • ⏱️ 8:01 • 13h ago
-
----
-
-**[The Bitcoin Singularity Starts in 2027. You Are NOT Ready!](https://www.youtube.com/watch?v=0yk2L_R277I)**
-
-Bitcoin's 2027 outlook could be radically different as the three forces that crushed BTC in 2026 begin to reverse. From Federal ...
-
-📺 Simply Bitcoin
-
-👁️ 44K • 👍 2K • 💬 116 • ⏱️ 15:57 • 1d ago
-
----
-
-**[🚨 TRUTH ABOUT BITCOIN IN 2027..?!?!?!](https://www.youtube.com/watch?v=PCqUO3-nj2s)**
-
-Join my WhatsApp group - BULLISH - for free here: https://whatsapp.com/channel/0029Vb9bFvbGJP8AW6sW3s1o Will you ...
-
-📺 BRITISH HODL'S BITCOIN CHANNEL
-
-👁️ 12K • 👍 476 • 💬 72 • ⏱️ 23:06 • 12h ago
+👁️ 17K • 👍 497 • 💬 139 • ⏱️ 12:48 • 10h ago
 
 ---
 
@@ -389,17 +357,45 @@ Bitcoin, Ethereum and Solana top Gareth Soloway's crypto watch list for 2027, an
 
 📺 Gareth Soloway
 
-👁️ 62K • 👍 2K • 💬 155 • ⏱️ 13:17 • 15h ago
+👁️ 71K • 👍 3K • 💬 169 • ⏱️ 13:17 • 22h ago
 
 ---
 
-**[This Could Send Bitcoin to $800,000 (But You Won&#39;t Like It)](https://www.youtube.com/watch?v=XmzQpOZzHIk)**
+**[🚀🚀🚀 GET READY BULLS! In 2027 the Bitcoin Bear Market will End and the New BTC Bull market Will Start](https://www.youtube.com/watch?v=MfroErIx5gg)**
 
-The catalyst for Bitcoin's next bull market is going to hurt, and in this video I break down the three step playbook that could send ...
+Thank you for taking the time to watch. If you want to support these videos, you can do so by following this link. Tips and Donations ...
 
-📺 Mitchell Askew
+📺 Doctor of Pump & Dump
 
-👁️ 10K • 👍 285 • 💬 43 • ⏱️ 17:56 • 1d ago
+👁️ 14K • 👍 675 • ⏱️ 35:08 • 20h ago
+
+---
+
+**[Bitcoin, AI and Your Money — 7 Questions That Define 2027](https://www.youtube.com/watch?v=VSGk9mRgZys)**
+
+Where is Bitcoin headed in 2027? Is your money safe from AI? And when will the Federal Reserve finally turn the money printer ...
+
+📺 Rob Wallace | Bitcoin News
+
+👁️ 3K • 👍 77 • 💬 4 • ⏱️ 33:27 • 1d ago
+
+---
+
+**[🔴 LIVE | Bitcoin &amp; Gold | Reversal Trading Setup | 6:00 PM -11:00 PM | 02 JANUARY 2027](https://www.youtube.com/watch?v=1XJPqjKxb5U)**
+
+LIVE | Bitcoin & Gold | Reversal Trading Setup| 6:00 PM -11:00 PM | 02 JANUARY 2027 #BitcoinTrading #GoldTrading ...
+
+📺 The Reversal Trader
+
+👁️ 8K • 👍 545 • 9h ago
+
+---
+
+**[No Human can do this 🤯 #satoshi #threadguy #bitcoin #cryptok #viralshorts](https://www.youtube.com/watch?v=TN4rxzGC838)**
+
+📺 Modmax 
+
+👁️ 19K • 👍 205 • 💬 43 • ⏱️ 0:25 • 23h ago
 
 ---
 
