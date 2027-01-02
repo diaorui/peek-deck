@@ -3,24 +3,24 @@ title: Ethereum Dashboard
 description: Live Ethereum monitoring dashboard
 category: crypto
 page_id: ethereum
-updated: '2027-01-02T15:39:16.826739+00:00'
+updated: '2027-01-02T20:32:08.190524+00:00'
 url: https://peekdeck.ruidiao.dev/ethereum.html
 markdown_url: https://peekdeck.ruidiao.dev/ethereum.md
 widgets: 6
 data_types:
-- social
 - news
-- videos
 - cryptocurrency
+- social
+- videos
 ---
 
 # Ethereum Dashboard
 
 Live Ethereum monitoring dashboard
 
-**Summary (as of Jan 02, 2027 15:39 UTC):** Ethereum price is $1,500.00. Price change: -8.5% (24h), -6.3% (7d), +4.6% (30d), -45.5% (90d), -52.7% (1y). Market cap is $184.97B (rank #2). All-time high is $4,946.05 (-69.4% from current price). Top headline: "0x00 Validators Are Going Away, Starting with Heze" (ethereum.org).
+**Summary (as of Jan 02, 2027 20:32 UTC):** Ethereum price is $1,500.00. Price change: -4.6% (24h), -5.0% (7d), +6.1% (30d), -44.7% (90d), -52.1% (1y). Market cap is $183.49B (rank #2). All-time high is $4,946.05 (-69.7% from current price). Top headline: "0x00 Validators Are Going Away, Starting with Heze" (ethereum.org).
 
-**Last Updated:** January 02, 2027 at 15:39 UTC  
+**Last Updated:** January 02, 2027 at 20:32 UTC  
 **HTML Version:** [ethereum.html](https://peekdeck.ruidiao.dev/ethereum.html)
 
 ---
@@ -44,27 +44,27 @@ Live Ethereum monitoring dashboard
 
 ## Ethereum Chart
 
-**24h:** -8.5%  
-**7d:** -6.3%  
-**30d:** +4.6%  
-**90d:** -45.5%  
-**1y:** -52.7%  
+**24h:** -4.6%  
+**7d:** -5.0%  
+**30d:** +6.1%  
+**90d:** -44.7%  
+**1y:** -52.1%  
 
 ---
 
 ## Ethereum Market Stats
 
-**Market Cap:** $184.97B
+**Market Cap:** $183.49B
 Rank #2
 
 **Circulating Supply:** 122,358,481 ETH
 No max supply
 
 **All-Time High:** $4,946.05
--69.4%
+-69.7%
 
 **All-Time Low:** $0.43
-+349044.0%
++346297.9%
 
 ---
 
@@ -170,17 +170,35 @@ Tom's Hardware • 1d ago
 
 ---
 
-**[21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs](https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs)**
+**[Post-Quantum Crypto 101: What Every Holder Should Know Heading Into 2027](https://news.google.com/rss/articles/CBMijAFBVV95cUxONVdRZjhxVWFDeDhGVTdZNzBjTjIyNXVZWHFjRkFydDZ3UVpXVDFYcmJXNGZHZWZWMWFHdkppM2NjWThkd1J4ZEs3MmlRb0otVVdtVE00aEhKYnRQMmpqRXFQQ1JFcC1tdk5vb3BNR25razlNRmFwZTkyMnRMVG53X21LZW5xTTBlTlhMMg?oc=5)**
 
-21Shares is pulling the plug on three of its U.S. crypto exchange-traded funds, less than a year after launching them.
-
-Decrypt • 2d ago
+Decrypt • 4h ago
 
 ---
 
-**[Celo Led Tracked Ethereum L2s in 2026 Daily Active Addresses](https://thedefiant.io/news/blockchains/celo-led-tracked-ethereum-l2s-in-2026-daily-active-addresses)**
+**[$470 million in staked ETH hangs in the balance as Ethereum readies quantum shift](https://www.coindesk.com/business/2027/01/02/ethereum-s-push-to-guard-against-quantum-threats-could-lock-up-about-usd470-million-in-ether)**
 
-The Defiant • 3h ago
+CoinDesk • 2h ago
+
+---
+
+**[Why Has TRON Held Up Better Than Ethereum During the Crypto Selloff?](https://247wallst.com/investing/cryptocurrency/2027/01/02/why-has-tron-held-up-better-than-ethereum-during-the-crypto-selloff/)**
+
+TRON has fallen less than Ethereum in the recent crypto selloff. Discover how supply, stablecoins, and fund selling may help explain why.
+
+24/7 Wall St. • 2h ago
+
+---
+
+**[Ethereum’s Staking Entry Queue Drops to Nearly Zero](https://thedefiant.io/news/blockchains/ethereum-s-staking-entry-queue-drops-to-nearly-zero)**
+
+The Defiant • 19h ago
+
+---
+
+**[ETHUSD: Understanding What Really Moves Ethereum's Price for CRYPTO:ETHUSD by BrightRally_Research](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV1Nxb1BsdnZtY3VqR0V2cVZZWEdZR0VDZktZMi1IMFpnWUhCQnBPVVJBN25qbTU2b1FfQU1BOWlpZVFZYXM0emVKcUVvelRXZFFLS05qdmZucC1BcmNTZTZDYzd6Z2s4aHBzNDBrVnZJaEI2R3Z6ZnZOeldZWWNEVHRLcExJX3VPU0NfcHR6NmtlVGJGYWFRdFc0dmpoZEZ6bllFUzhEcnJLUQ?oc=5)**
+
+TradingView • 3h ago
 
 ---
 
@@ -190,41 +208,17 @@ TipRanks • 1d ago
 
 ---
 
-**[What Could $10,000 in XRP or Ethereum Be Worth by 2029?](https://247wallst.com/investing/cryptocurrency/2026/12/31/what-could-10000-in-xrp-or-ethereum-be-worth-by-2029/)**
+**[Ethereum’s stablecoin lead grew by $6 billion as Tron lost $3 billion in USDT](https://cryptoslate.com/ethereums-stablecoin-lead-grew-by-6-billion-as-tron-lost-3-billion-in-usdt/)**
 
-A separate $10,000 in XRP or Ethereum could land far apart by 2029. Here's what bear, central and bull scenarios require from each coin.
+Ethereum’s stablecoin lead over Tron grew by about $6 billion in the 30 days to Jan. 1. Falling USDT balances on Tron explain almost half the change.
 
-24/7 Wall St. • 1d ago
+CryptoSlate • 5h ago
 
 ---
 
 **[Bitcoin vs. Ethereum vs. XRP: What $100 Invested Every New Year Since 2018 Is Worth Today](https://www.ccn.com/news/crypto/bitcoin-ethereum-xrp-100-invested-new-year-since-2018-today/)**
 
 CCN.com • 1d ago
-
----
-
-**[Why an old Ethereum deposit file could cost a new validator its entire stake](https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/)**
-
-Barnabas Busa warns that Ethereum’s Heze upgrade could strand pending deposits for new validators using legacy 0x00 withdrawal credentials.
-
-CryptoSlate • 19h ago
-
----
-
-**[Current price of Ethereum for December 31, 2026](https://fortune.com/article/price-of-ethereum-12-31-2026/)**
-
-Ethereum isn’t just digital money; it's a decentralized computing platform, meaning users can build and run apps on it without oversight of a company or bank.
-
-Fortune • 1d ago
-
----
-
-**[Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details](https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042)**
-
-Researchers working under the name Project ManhattAIn have withheld details of the underlying algorithm over security concerns.
-
-The Block • 2d ago
 
 ---
 
@@ -238,7 +232,7 @@ Ethereum has lost about two thirds from its all-time high, and some people now t
 
 📺 More Crypto Online
 
-👁️ 2K • 👍 143 • 💬 23 • ⏱️ 13:37 • 3h ago
+👁️ 7K • 👍 219 • 💬 14 • ⏱️ 13:37 • 8h ago
 
 ---
 
@@ -248,7 +242,7 @@ Cryptocurrencies saw a rough 2026 when it came to price action, with quantum com
 
 📺 Schwab Network
 
-👁️ 8K • 👍 51 • 💬 21 • ⏱️ 7:15 • 21h ago
+👁️ 9K • 👍 53 • 💬 22 • ⏱️ 7:15 • 1d ago
 
 ---
 
@@ -258,37 +252,7 @@ ETHEREUM ETH PRICE PREDICTION 2026 Join my Premium Trading Group: https://whop.c
 
 📺 Cilinix Crypto
 
-👁️ 296 • 👍 15 • ⏱️ 4:36 • 4h ago
-
----
-
-**[🚀 Ethereum Wants To Triple This - ETH Crypto Analysis](https://www.youtube.com/watch?v=TBqyKdvdLb8)**
-
-Try Premium for 7 days: https://the-bitcoin-strategy.com/r/NZkKInPc Data: Ethereum Foundation blog (Dec 29, 2026) and the ...
-
-📺 Bitcoin Strategy
-
-👁️ 2K • 👍 22 • 💬 1 • ⏱️ 10:06 • 22h ago
-
----
-
-**[Ethereum Ended 2026 Down 46%](https://www.youtube.com/watch?v=p0YSGDRt9Dc)**
-
-Ethereum ended 2026 down 46% (from 2972 to 1600). The last time it crashed this hard was 2022 (-67%) - and the very next year ...
-
-📺 Chart Mastery | Crypto Levels
-
-👁️ 222 • 👍 1 • ⏱️ 0:23 • 1d ago
-
----
-
-**[Tom Lee :&quot;This is Why ETH Is Going To $60,000 Per Coin, 1 ETH Will Be Huge!&quot;](https://www.youtube.com/watch?v=UjnwQhjzgcM)**
-
-My FREE Daily 5-Min Crypto Newsletter: https://www.cryptonutshell.com/subscribe ⮕ Cold Storage Wallet: ...
-
-📺 Crypto Nutshell
-
-👁️ 16K • 👍 230 • 💬 29 • ⏱️ 24:52 • 2d ago
+👁️ 590 • 👍 15 • ⏱️ 4:36 • 9h ago
 
 ---
 
@@ -298,27 +262,7 @@ CoinGPT - my AI Trade Agent: reads any chart in seconds, shows you the levels th
 
 📺 Marzell Crypto
 
-👁️ 1K • 👍 19 • 💬 2 • ⏱️ 3:52 • 18h ago
-
----
-
-**[I Dedicated my Life To Crypto, Here&#39;s My 2027 Bitcoin Prediction](https://www.youtube.com/watch?v=xrS6Kr15xSY)**
-
-My 2027 Crypto Market Prediction & price targets Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as a new user on ...
-
-📺 Altcoin Daily
-
-👁️ 91K • 👍 3K • 💬 347 • ⏱️ 14:43 • 1d ago
-
----
-
-**[Vitalik Buterin Ethereum Upgrade, Bitmine Tom Lee &amp; Coinbase Brian Armstrong](https://www.youtube.com/watch?v=S_kYVsyd4VI)**
-
-Buy your Ethereum, Bitcoin and other crypto currency on the best exchanges: Coinbase: Bitcoin, Ethereum ...
-
-📺 Basty ETH
-
-👁️ 849 • 👍 8 • ⏱️ 15:02 • 1d ago
+👁️ 1K • 👍 20 • 💬 2 • ⏱️ 3:52 • 23h ago
 
 ---
 
@@ -328,7 +272,57 @@ Ethereum (ETH) and Bitcoin (BTC) are rallying as major quantum-resistant develop
 
 📺 Big Time Trades
 
-👁️ 7K • 👍 153 • 💬 16 • ⏱️ 18:23 • 2d ago
+👁️ 7K • 👍 154 • 💬 16 • ⏱️ 18:23 • 2d ago
+
+---
+
+**[Vitalik Just Challenged Ethereum&#39;s BIGGEST Investment Narrative](https://www.youtube.com/watch?v=TaKbu8S-fuo)**
+
+Vitalik Buterin is questioning Ethereum's famous "Ultrasound Money" narrative. Instead of relying on ETH burns to create ...
+
+📺 Lark Davis
+
+👁️ 644 • 👍 20 • 💬 1 • ⏱️ 0:31 • 4h ago
+
+---
+
+**[Why Is Ethereum Down More Than Bitcoin Today?](https://www.youtube.com/watch?v=uCtLgC9lVFM)**
+
+Ether, the coin of the Ethereum network, fell more than 8% after the first reports of new strikes on Iran. Bitcoin fell less than 6% in ...
+
+📺 Stocks Untangled
+
+👁️ 11 • ⏱️ 1:14 • 31m ago
+
+---
+
+**[Forecast! Crypto Boom In 2027? Charts Say &quot;Bitcoin $60K&quot;...Then $35K Risk (ETH, SOL, ZEC, HYPE)](https://www.youtube.com/watch?v=aaqDCHVBqao)**
+
+Bitcoin, Ethereum and Solana top Gareth Soloway's crypto watch list for 2027, and in this video he builds each chart from a blank ...
+
+📺 Gareth Soloway
+
+👁️ 78K • 👍 3K • 💬 170 • ⏱️ 13:17 • 1d ago
+
+---
+
+**[I Dedicated my Life To Crypto, Here&#39;s My 2027 Bitcoin Prediction](https://www.youtube.com/watch?v=xrS6Kr15xSY)**
+
+My 2027 Crypto Market Prediction & price targets Unlock 15% Deposit Bonus (plus VIP 5 for 3 months) as a new user on ...
+
+📺 Altcoin Daily
+
+👁️ 98K • 👍 3K • 💬 353 • ⏱️ 14:43 • 1d ago
+
+---
+
+**[Ethereum Ended 2026 Down 46%](https://www.youtube.com/watch?v=p0YSGDRt9Dc)**
+
+Ethereum ended 2026 down 46% (from 2972 to 1600). The last time it crashed this hard was 2022 (-67%) - and the very next year ...
+
+📺 Chart Mastery | Crypto Levels
+
+👁️ 224 • 👍 1 • ⏱️ 0:23 • 1d ago
 
 ---
 

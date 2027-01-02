@@ -3,23 +3,23 @@ title: Robotics Dashboard
 description: Robotics research and industry news
 category: tech
 page_id: robotics
-updated: '2027-01-02T15:39:16.829750+00:00'
+updated: '2027-01-02T20:32:08.193952+00:00'
 url: https://peekdeck.ruidiao.dev/robotics.html
 markdown_url: https://peekdeck.ruidiao.dev/robotics.md
 widgets: 3
 data_types:
 - news
-- videos
 - social
+- videos
 ---
 
 # Robotics Dashboard
 
 Robotics research and industry news
 
-**Summary (as of Jan 02, 2027 15:39 UTC):** Top headline: "Meet Nova, the AI guard dog designed to keep vulnerable people safe" (The Guardian).
+**Summary (as of Jan 02, 2027 20:32 UTC):** Top headline: "Meet Nova, the AI guard dog designed to keep vulnerable people safe" (The Guardian).
 
-**Last Updated:** January 02, 2027 at 15:39 UTC  
+**Last Updated:** January 02, 2027 at 20:32 UTC  
 **HTML Version:** [robotics.html](https://peekdeck.ruidiao.dev/robotics.html)
 
 ---
@@ -116,13 +116,25 @@ Apple's HALO system, reported this week, runs on a stock Unitree G1, no custom l
 
 Developers hope robot companion, which can help prevent falls, may eventually spot signs of sepsis and cognitive decline
 
-The Guardian • 2h ago
+The Guardian • 7h ago
+
+---
+
+**[Toward a Photonic Future for Robotics | Features | Jan 2027](https://www.photonics.com/Articles/Toward-a-Photonic-Future-for-Robotics/p5/a72759)**
+
+Photonics Spectra • 1d ago
 
 ---
 
 **[Venture Capitalists’ Road Ahead: Consolidation, Consumer AI and a Robotics Boom](https://www.wsj.com/pro/venture-capital/venture-capitalists-road-ahead-consolidation-consumer-ai-and-a-robotics-boom-24b0526c)**
 
 WSJ • 1d ago
+
+---
+
+**[China’s robotics industry eyes its ‘ChatGPT moment’ as AI advances accelerate](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVjJoNWJWNXZlOW9PTkx5NUVnRXhYclpSdktJLUhPb1NWR0o2bXJGRnhOMUFwMDE3YnVyenJPNHNYcFVVeDRLenR0TnlQeWs2cU9WbW44QzZTSzF6emxlUlZfZ2RrNGpTc3pkQ29LZEc2OUJLZ3AwYlZhUzJSWWQ5eThfUHFPSVVMTEY4TlN0TFBMYWtmeG9sZ1hUSlBNSVJRdERpT3p0b0pUS2J5dmJZNnJLckJEWThOWU5mSjROSFNLcmVnTlNVRVFZZ2psVVc00gHQAUFVX3lxTFBoT1h0T2t5a2hVVkVwZkliRFhORkF4QkhzMmc2b1pnbVlmdGtqSXp3aWJwalpMeVRpTk80RTctTU10OGMtODY1MElpeGd4MmhKT0NJVjA4NWdjb1c3Y243U1BjYlUtSkdrYVhPdjd6Q25ZQUk2UFRwN0o0RkpXN3c0d2ZPdTh0RUZDUkplRTdRNDVYWTQyTWJvZFo0MjYybk5kOTV1NHFOY1dnVkxKNUFNR2c4U0FtUkxlRGJLdTYwRnI2YUVUbkUxNTVmYTVudHM?oc=5)**
+
+South China Morning Post • 14h ago
 
 ---
 
@@ -142,25 +154,25 @@ Ars Technica • 1d ago
 
 ---
 
+**[The art of insulting robots](https://www.ft.com/content/06b4408f-1d04-43d2-bc71-84f54618f3dd?syn-25a6b1a6=1)**
+
+Financial Times • 15h ago
+
+---
+
+**[Tesla Dropped a Two-Minute “Optimus Gen 3” Video Showing Robots Playing Soccer, Carrying a Couch, and Picking Up an Apple](https://tech.yahoo.com/ai/meta-ai/articles/tesla-dropped-two-minute-optimus-161612893.html)**
+
+Tesla Optimus Gen 3 soccer video claims full autonomy, but no independent audit confirms the robots operated without remote control.
+
+Yahoo Tech • 1d ago
+
+---
+
 **[Tesla is teaching its Optimus robots how to play soccer](https://mashable.com/tech/tesla-robots-play-soccer-unitree-robots-dance)**
 
 Wtf, did that robot just nutmeg me?
 
-Mashable • 22h ago
-
----
-
-**[The art of insulting robots](https://www.ft.com/content/06b4408f-1d04-43d2-bc71-84f54618f3dd?syn-25a6b1a6=1)**
-
-Financial Times • 10h ago
-
----
-
-**[SPACs are back, and robot makers are lining up to use them](https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/)**
-
-Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.
-
-TechCrunch • 22h ago
+Mashable • 1d ago
 
 ---
 
@@ -168,21 +180,7 @@ TechCrunch • 22h ago
 
 ‘We could not have hoped for better praise,’ Tesla’s AI chief wrote, after viewers said the Optimus Gen 3 players were people in robot suits.
 
-The Next Web • 22h ago
-
----
-
-**[The Robots Are Coming: Sam Altman-Backed Delivery Firm Eyes Tel Aviv's Sidewalks](https://www.haaretz.com/israel-news/tech-news/2026-12-31/ty-article/.premium/delivery-robot-firm-backed-by-sam-altman-sets-its-sights-on-tel-aviv-sidewalks/000001a2-c947-d607-a7ff-fb5f03a10000)**
-
-Coco Robotics works with Wolt, Uber Eats and DoorDash outside Israel, has registered an Israeli subsidiary but has no known local partners yet
-
-Haaretz • 2d ago
-
----
-
-**[Industrial stocks see December gains led by building products and robotics companies (XLI)](https://seekingalpha.com/news/4687820-industrial-stocks-see-december-gains-led-by-building-products-and-robotics-companies)**
-
-Seeking Alpha • 2d ago
+The Next Web • 1d ago
 
 ---
 
@@ -190,23 +188,23 @@ Seeking Alpha • 2d ago
 
 ## YouTube Videos: "robotics"
 
-**[Optimus Gen 3 | Tesla](https://www.youtube.com/watch?v=QdqXwaX1sqg)**
-
-Everything you see is autonomous & no teleop, running fully based on the cameras & the AI compute on the bot itself. Join us ...
-
-📺 Tesla
-
-👁️ 5.8M • 👍 94K • 💬 11K • ⏱️ 2:39 • 1d ago
-
----
-
 **[Every AI Robot Coming in 2027 (More Human Than Ever)](https://www.youtube.com/watch?v=X0551hwh404)**
 
 Which AI robots could actually reach your home in 2027? We follow 28 robots month by month, separating confirmed events from ...
 
 📺 The AI Nexus
 
-👁️ 290K • 👍 1K • 💬 109 • ⏱️ 19:44 • 4d ago
+👁️ 295K • 👍 1K • 💬 113 • ⏱️ 19:44 • 5d ago
+
+---
+
+**[Tesla’s robots are getting scary good..](https://www.youtube.com/watch?v=wYTufPnRi3I)**
+
+Asmongold's Twitch: https://www.twitch.tv/zackrawrr ▻ Asmongold's X: https://x.com/asmongold ▻ Asmongold's Kick: ...
+
+📺 Asmongold TV  
+
+👁️ 911K • 👍 29K • 💬 4K • ⏱️ 20:01 • 23h ago
 
 ---
 
@@ -216,27 +214,17 @@ Humanoid robots are improving fast, but machines that can rival humans in the re
 
 📺 Sky News
 
-👁️ 99K • 👍 401 • 💬 112 • ⏱️ 5:11 • 6d ago
+👁️ 100K • 👍 402 • 💬 113 • ⏱️ 5:11 • 6d ago
 
 ---
 
-**[The ANTI-EVERYTHING Robot: RAVANA in War Robots](https://www.youtube.com/watch?v=EpoyXkJXr3c)**
+**[🤖 Arduino Hand Mirrors Every Human Gesture](https://www.youtube.com/watch?v=_co_we3kDp4)**
 
-War Robots Gameplay: RAVANA with Harmattan - the Anti Everything Robot! My War Robots Creator Link: ...
+Witness the precision of a custom 3D-printed robotic hand as it perfectly synchronizes with human movements. This impressive ...
 
-📺 Manni-Gaming
+📺 B_S_TECHNICAL
 
-👁️ 4K • 👍 256 • 💬 43 • ⏱️ 11:44 • 3h ago
-
----
-
-**[Turn Cardboard Into a Robot Hand 🤖](https://www.youtube.com/watch?v=6I2lwTW9M_g)**
-
-No motors, no batteries - just cardboard, straws and string. Tip: thin cardboard bends best, and wide straws make threading ...
-
-📺 Genius For Free
-
-👁️ 513K • 👍 5K • 💬 29 • ⏱️ 0:44 • 4d ago
+👁️ 135K • 👍 621 • 💬 10 • ⏱️ 0:11 • 4d ago
 
 ---
 
@@ -246,7 +234,17 @@ Put two robot arms on a body, and you got a humanoid robot. Well, almost. Here a
 
 📺 Quack Mechanics
 
-👁️ 25K • 👍 899 • 💬 20 • ⏱️ 1:08 • 6d ago
+👁️ 25K • 👍 903 • 💬 20 • ⏱️ 1:08 • 6d ago
+
+---
+
+**[Tesla just reveal their Optimus gen 3 robot 🤯](https://www.youtube.com/watch?v=3_Rinjf1HuY)**
+
+Everything you see is a 100% AI and nothing is programmed.
+
+📺 BestInTESLA
+
+👁️ 91K • 👍 962 • 💬 347 • ⏱️ 2:39 • 2d ago
 
 ---
 
@@ -256,17 +254,7 @@ A humanoid robot being developed for rental as an Airbnb cleaner had an awkward 
 
 📺 New York Post
 
-👁️ 53K • 👍 983 • 💬 479 • ⏱️ 1:49 • 2d ago
-
----
-
-**[Fully Open Source: Unitree Dex5-S Pen Spinning and New Teleoperation Skills](https://www.youtube.com/watch?v=JhUED_pOjqc)**
-
-Sharing Unitree dexterous hand skills for everyone to use. Easy to get started with great results. Let's all have fun together!
-
-📺 Unitree Robotics
-
-👁️ 479K • 👍 393 • 💬 48 • ⏱️ 0:23 • 5d ago
+👁️ 54K • 👍 1K • 💬 489 • ⏱️ 1:49 • 3d ago
 
 ---
 
@@ -276,7 +264,17 @@ With CES approaching, get caught up on everything the robots we saw last year ha
 
 📺 CNET
 
-👁️ 52K • 👍 616 • 💬 54 • ⏱️ 2:31 • 6d ago
+👁️ 53K • 👍 619 • 💬 54 • ⏱️ 2:31 • 6d ago
+
+---
+
+**[Fully Open Source: Unitree Dex5-S Pen Spinning and New Teleoperation Skills](https://www.youtube.com/watch?v=JhUED_pOjqc)**
+
+Sharing Unitree dexterous hand skills for everyone to use. Easy to get started with great results. Let's all have fun together!
+
+📺 Unitree Robotics
+
+👁️ 503K • 👍 395 • 💬 48 • ⏱️ 0:23 • 5d ago
 
 ---
 
@@ -286,7 +284,7 @@ From playing football to moving furniture and stacking shelves, Tesla's new huma
 
 📺 Al Jazeera English
 
-👁️ 131K • 👍 2K • 💬 435 • ⏱️ 0:53 • 1d ago
+👁️ 135K • 👍 2K • 💬 442 • ⏱️ 0:53 • 1d ago
 
 ---
 
