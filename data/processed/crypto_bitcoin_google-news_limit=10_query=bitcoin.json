@@ -5,14 +5,54 @@
   "search_query": "bitcoin",
   "articles": [
     {
-      "headline": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
-      "source": "Decrypt",
-      "source_url": "https://decrypt.co",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRENxdkpDUWRZTVF4UEZGSUtJb1RQM0IwV3Z1a2VVR3JjTmc4d1JhaWJ5VzZrZ1BNTjMzemc0aUVrYlBkOWFSUW1TLURqS20xcHVNRUhSc3pzQTMzeWZVeTNLTEIzeGxnVV9MTUdNcENKMTNUSHdFb2pkY0wxZ1g4V2YzVGY?oc=5",
-      "pub_date": 1798826463.0,
-      "article_url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
-      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/07/satoshi-nakamoto-decrypt-style-02-gID_7.jpg",
-      "description": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved in 2026."
+      "headline": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "source": "MarketWatch",
+      "source_url": "https://www.marketwatch.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLS10S3pKOGhTWkczVHp1a2pJb1RXd0lOVnRFSXY2a2w0RnRVdGZGaXFPQjF3aDV2NGxPeHNNaHd2ME9kdHNkbUdCUnZFOEZOc2ZEdGFZS3NXVWFqZktiUWh4VnFPRXd3M1NXcmctS3FxX3U5aDRjWjY3T2lrQ1VVbndsN3puc2kzWTFJUGtEU0xfMDlOeUN1WHYwd3Mycnp3elpJT1prUEZ6OFZ2YTFOWUxwUm85NzFBYUM4?oc=5",
+      "pub_date": 1798856760.0,
+      "article_url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Bitcoin price news: BTC falls 4% on fresh wave of attacks against Iran",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS00yZnY2d1g2WE5UTVdsTWlhV3d2R0hyTnhnS0ZIbTZGLW5TODMxa2hTX1RJZzM2V0FFZWg0T1FXQ2tkV1ExVjR5QS1CZXliUG02U1JzbERNUjNzZEQ2WmFGWnFmTlRJMUJobnU0MjZ4VDhrdXh2b1NPT29rU3gzc1ZMNmFJSmFKdERXZ2h1S0tSTVhHcE5KTmt1RTh3b2tnN1lVUDdKM3FvRDdmM2c?oc=5",
+      "pub_date": 1798857900.0,
+      "article_url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "US Says It\u2019s Giving Nearly $475 Million of the Crypto It Seized From Iran to Terrorism Victims",
+      "source": "Gizmodo",
+      "source_url": "https://gizmodo.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMWw4UWl5VDZaV0hPRXBxUEJLZDh0NmZ3d3U4Ylh1R1VRUjV6SzlRX2ZRZU1qTnRUdWMtRW9mcmNQalJXU1g4LTJ0OFI1VThvZ0laZ0FiSTRscHY0SDJmZFpiRFlWZi1ET2NMVWpGRUJTXzRhdDFaVGp0OFpXWENMS1FLTmlKZUVpYl9meWhJSDJ3QTZzZGs5WnE0WndCb25pU0NjQ0U5LXJzbEpKc0kweEJyNHltLXJFR0JZWkZlbl8?oc=5",
+      "pub_date": 1798843922.0,
+      "article_url": "https://gizmodo.com/us-says-its-giving-nearly-475-million-of-the-crypto-it-seized-from-iran-to-terrorism-victims-2000859408",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Better Buy in 2027: XRP, Solana, or Bitcoin?",
+      "source": "The Motley Fool",
+      "source_url": "https://www.fool.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3FTMXc0LVk3NmpuRGVDa29vZlhwdjE2Q2NZMlRBVURFWUZGUHBaX0FOdWt0THg5WFl3MEdLQ1FDUW5NZjA5NzAxdmMxaTgtUUdwb0JXRV8wTFlMYmZDZzdXTmw2TGhsZUxXUmpfWHgwZXNDc0lHOThYMk1WSFpuMTRZOU5IajU5ZHdV?oc=5",
+      "pub_date": 1798714922.0,
+      "article_url": "https://www.fool.com/investing/2026/12/31/better-buy-in-2027-xrp-solana-or-bitcoin/",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F1d1fb15805389939eeed5cca96937b43ab03bd1b-1300x872.jpg&w=1200&op=resize",
+      "description": "The cheapest-looking cryptocurrency token may not offer the best opportunity."
+    },
+    {
+      "headline": "Peter Schiff Says Bitcoin's New Year's Plunge Is An 'Ominous Start' To 2027, Warns BTC Could Be Headed For 'Another Disastrous Year'",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSjhESDhGMXdNZUpqbENGOTkwRmFuNmhqOFR2ZnBJeWR3cXN0NHY4WU5XSkhsWmlEd1liakRhXzBEa2pFd3UyemdFRE1EMWJZWXRyUWlSS1ZaR0FDODcyUTZnWDdnaEV6RWZhUXh1emFiNVl3VzBaM0RJR0stZU9mNVVERjR2RnhJb1lBeG9hSVYxZ0lEbUZ6WDJOV0NnQQ?oc=5",
+      "pub_date": 1798875840.0,
+      "article_url": "https://finance.yahoo.com/markets/crypto/articles/peter-schiff-says-bitcoins-years-074401993.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/264b5150b380ded0425dd55097f54902935c153286d6aa841e9ad1e10741fb97/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F36ebecc3b59fd220f3aa4f3a1238b00e",
+      "description": "Schiff argued that Bitcoin's New Year's Day decline was unusual by historical standards, while noting that investors who ignored his earlier warnings could still have an opportunity to exit before further losses."
     },
     {
       "headline": "Bitcoin Has Flunked Every Test",
@@ -25,16 +65,6 @@
       "description": null
     },
     {
-      "headline": "Bitcoin ends 2026 down 43.7%, its worst year since 2022",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3dUVHhmVjM1clVoeThEeVhNS1hqUi1YSDZLMGZBbnNfYlpHZFJuVlhhaFhFa0NLN3JHYjRqaWx3aG55YmVUXzdIWVBVOGp0WVlaTlByZzVBLXJ2ZDZ4eU94ZHp4dEkzR3h4T2wyeWxtUXFna1pHVjduV2VPNmw2Y3pFYVBsRVBvVnF4Yk0zQ3k1dkJo?oc=5",
-      "pub_date": 1798820786.0,
-      "article_url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-ends-2026-down-43-162626802.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/4d1e83a64eff9365492103945f910a2e384e0248cb8bc3fa41b34f52f75a26e7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcryptonews_us_711%2F4f35369c2c3c3a37e3377775bdc4b8fd.jpg_up.jpg",
-      "description": "Bitcoin ended 2026 at $49,383 on Binance, down 43.7% from its 2025 close of $87,648. It was the largest annual loss for the largest cryptocurrency since 2022.The figures use Binance\u2019s BTC/USDT daily closes, taken at 00:00 UTC. December alone took 17.2% off the price, from a November 30 close of ..."
-    },
-    {
       "headline": "The boldest bitcoin predictions for 2027 are in \u2014 from $25,000 to $150,000",
       "source": "CNBC",
       "source_url": "https://www.cnbc.com",
@@ -45,44 +75,14 @@
       "description": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market."
     },
     {
-      "headline": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-      "source": "MarketWatch",
-      "source_url": "https://www.marketwatch.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLS10S3pKOGhTWkczVHp1a2pJb1RXd0lOVnRFSXY2a2w0RnRVdGZGaXFPQjF3aDV2NGxPeHNNaHd2ME9kdHNkbUdCUnZFOEZOc2ZEdGFZS3NXVWFqZktiUWh4VnFPRXd3M1NXcmctS3FxX3U5aDRjWjY3T2lrQ1VVbndsN3puc2kzWTFJUGtEU0xfMDlOeUN1WHYwd3Mycnp3elpJT1prUEZ6OFZ2YTFOWUxwUm85NzFBYUM4?oc=5",
-      "pub_date": 1798851420.0,
-      "article_url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
-      "source": "CoinDesk",
-      "source_url": "https://www.coindesk.com",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZUJKTk9wczBDM2c2Q1hZWlF3VDBiOElaOVR0NEVwUGlkaGcyWVVpQzR2ZFVSUnVzeHJlMk5xNzFFUzdYTDcwTElFRENXNkVDa3RlT3M0aldZNGR6bGtkRHBnNjd0V05pWEt2YU9iMG1nYUFzV2RPR3VlRkIyNExEVHU5elVTZmR3cEZmdHY2NFZIcmdlQWFoWFV6YVlYazAwTUVIeE8tXzhGUGF2RTlTbWwwT2xjRzBrQWpJYWQzczJsNHAyUGo3RXFqLTZFeFNybDZsWUZlYXRzOXBLa0tWaVNZRWREZw?oc=5",
-      "pub_date": 1798753232.0,
-      "article_url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "Strategy\u2019s CEO Says It Bought Too Much Bitcoin. Now a $6 Billion Debt Cliff Looms.",
-      "source": "Barchart.com",
-      "source_url": "https://www.barchart.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLU5sTjFIV0RwY2xuLS1uc1J6SDI4NlVPU3o2VVpMNnZ4ZGdPaTdjLW85enRWa1BISTJsUWdYbGE0dHIxMk9adndyZW9fZmRJc0ZwNm9iUm0xV05OVGZNdlRfRHNhY3RBU3ZHNTFMdW1HalJoQjNNM0RkSUttMS00LUg0d0tReldTekVuWDJhT1Y0bWI2VFZPdktPYW13OTByUzFJeHEzUklybVJyc3pMbDJkQTN0Vmd4a1EzSzZWNA?oc=5",
-      "pub_date": 1798653950.0,
-      "article_url": "https://www.barchart.com/story/news/9482846/strategys-ceo-says-it-bought-too-much-bitcoin-now-a-6-billion-debt-cliff-looms",
-      "image": null,
-      "description": null
-    },
-    {
-      "headline": "It Will \u2018Destroy Our Wealth\u2019\u2014Trump Issues Serious $16.1 Trillion Fed Warning As Traders Brace For A 2027 Bitcoin Price Earthquake",
-      "source": "Forbes",
-      "source_url": "https://www.forbes.com",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPQUtoOUtqU1lpckVNMWZKTGdCcUx5TTZ0Y3lkN1JVTEg1aThMX1hFVEtnaWl2ZDUxUVE0U2FobnNYWTF3VnNsOVRibXljeWFVY0RiTXJzTU9VNWpoRVAtdkR4RzRjVHRodFhZakVrS3RSYWR1WW05SHFMb0pmMTJZclFaM0twOF9UNFRLeDVWdVlCSW5veWFKZXpVRzhmNVlfb0UzbFFnRU96bElpdEZBYldVTEsyNTdLek4zUWRWRnY4Qko3eUV1QmtDdU9LaGRmbVVZTVRaTmpHbDJhYXNEUTRtU1A3Z0tVeElMUGIwNTFoTTlxZnFKUWYzdWhsMmg1NVM5cGV0WENfSm9sUVE?oc=5",
-      "pub_date": 1798806618.0,
-      "article_url": "https://www.forbes.com/sites/digital-assets/2027/01/01/it-will-destroy-our-wealth-trump-issues-serious-161-trillion-fed-warning-as-traders-brace-for-a-2027-bitcoin-price-earthquake/",
-      "image": null,
-      "description": null
+      "headline": "El Salvador Buys 1 More Bitcoin, Holdings Reach 7,883.37 BTC Worth About $372 Million",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcGZEYnRLRm1zMjZkeF9HWVo1dnVlek9rN083S3dMRFo0NVFlcDNuOWJpdHZyc05XSE9TcWZBZWI5NkJvTmxXVG16QmJLYm9rY0EzQUpfdWY2MXVzX2FIVnd6YjF3eGcwenh4SzBSVG5URWVmdG5NNWlKZHA2NmhSM05fZmx4SHJJcF93VDQ5djdZZi1wRW42aG9fNDVuUXdEZkNWUXZmRzRzbzdXLXhpSDdkYXo4bFA0TVo2RV9pRHA0NzctYTJaN3BITHVGM005bnhSaHV1Wl9jQkVjTXlz?oc=5",
+      "pub_date": 1798857180.0,
+      "article_url": "https://www.tradingview.com/news/binance_news:150bf7d62094b:0-el-salvador-buys-1-more-bitcoin-holdings-reach-7-883-37-btc-worth-about-372-million/",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "description": "El Salvador added one bitcoin worth $47,500 to its reserves.According to Odaily, Onchain Lens said on X that the country accumulated 31 bitcoin worth $1.46 million over the past 30 days and now holds 7,883.37 bitcoin, valued at about $372 million."
     },
     {
       "headline": "Bitcoin kicks off 2027 with losses as new year heralds more rate pain",
@@ -106,5 +106,5 @@
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2027-01-02T01:06:00.098978+00:00"
+  "fetched_at": "2027-01-02T08:09:40.825001+00:00"
 }

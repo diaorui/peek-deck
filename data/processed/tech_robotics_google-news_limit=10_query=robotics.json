@@ -5,16 +5,6 @@
   "search_query": "robotics",
   "articles": [
     {
-      "headline": "Physical AI\u2019s big year came with warning signs of a possible slowdown",
-      "source": "Ars Technica",
-      "source_url": "https://arstechnica.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc2U1LWpFdjhNc21ZaHdIeldwbGxpc3RHcF9qY2Q1aHc5NjN5RENDUmlBZzdVZ3NnTUFHeldobXJWaVcwaUFPaXY5NzlnRDhPSkt5bjZyY1l5MUtOMzF2QWI4bXpwdEFMN1l0eXlsTmJ0X3V2aTYxampyWllmZGtFOWQ1cTl0V1V6Z255Zy1qUlpkSXdXN0dXdFBNMGZFZklTcGNCQjBxQVBXcDQ?oc=5",
-      "pub_date": 1798804859.0,
-      "article_url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
-      "description": "Physical AI trends to watch are remaking work, war, and robotics supply chains."
-    },
-    {
       "headline": "Tesla posts the first videos of its new Optimus humanoids playing a soccer match",
       "source": "Business Insider",
       "source_url": "https://www.businessinsider.com",
@@ -23,36 +13,6 @@
       "article_url": "https://www.businessinsider.com/tesla-optimus-humanoid-robot-soccer-match-deterity-video-2026-12",
       "image": "https://i.insider.com/6b36b65c3b3f4da208659644?width=1200&format=jpeg",
       "description": "Tesla's latest peek of the Optimus Gen 3 humanoid shows the robots picking up items, stepping inside a car, and playing soccer."
-    },
-    {
-      "headline": "Two Tesla Optimus Gen 3 robots play a three-minute football match",
-      "source": "The Next Web",
-      "source_url": "https://thenextweb.com",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGZmhFVGYtY3FZLXFRcjRVbzJIVm5fYzZuYmptMWl4QW1GVXctZnpzTmlCTGJyS3gza2RvVWVwOWxVYXA2eE5zT3BEbHQ5NFYwWWdrenBVMmRxLWZsekRuUDZhQVJzQnRnc2tzeUZSY21tX2NoRUptQw?oc=5",
-      "pub_date": 1798821633.0,
-      "article_url": "https://thenextweb.com/news/tesla-optimus-gen-3-robots-football-video",
-      "image": "https://media.thenextweb.com/2027/01/two-tesla-optimus-robots-display-white-brick-wall.jpg",
-      "description": "\u2018We could not have hoped for better praise,\u2019 Tesla\u2019s AI chief wrote, after viewers said the Optimus Gen 3 players were people in robot suits."
-    },
-    {
-      "headline": "Tesla is teaching its Optimus robots how to play soccer",
-      "source": "Mashable",
-      "source_url": "https://mashable.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lVE85WFFwYlk3Y05FZVUxWndZejZDSy1vQnNJejVrcHEtTURiTndSRkd6T2FXcXNVV09fQkgzWXQ4VnFCU2pDX0kxb2paeENtSDJGRXBxclFTenE3eVhfMTVIQURjWkVJWVlzVjVWbmhBVklmN2JDcXI5cw?oc=5",
-      "pub_date": 1798822896.0,
-      "article_url": "https://mashable.com/tech/tesla-robots-play-soccer-unitree-robots-dance",
-      "image": "https://helios-i.mashable.com/imagery/articles/04oOSvVGwvFRu6BX12jZGhS/hero-image.fill.size_1200x675.v1798821877.jpg",
-      "description": "Wtf, did that robot just nutmeg me?"
-    },
-    {
-      "headline": "SPACs are back, and robot makers are lining up to use them",
-      "source": "TechCrunch",
-      "source_url": "https://techcrunch.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTXRXWldFZUZ2eHpkelBnUjZ6YXE1cDVmelZqT2ZuVTNyVUhXaWpSc3NLblZDaDJ0VDR6T0FkQktLLVU4WFhKVXFKYk1vbVllYUctNEdmb3FQOHctREhsX05jWnZFMjBCMXMzVUs0UUl1bVhwdmdPZ2hYak5jZE13a2QzQ3JWb2M5emFNQlkxWXJ3NlotZ2Zj?oc=5",
-      "pub_date": 1798822800.0,
-      "article_url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
-      "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
-      "description": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026."
     },
     {
       "headline": "AI in 2027: Experts predict job losses and robot advances",
@@ -65,14 +25,44 @@
       "description": "Could artificial intelligence take over most office tasks, run its own businesses or outperform doctors at diagnosing diseases? Here's what technology leaders, scientists and economists expect in 2027."
     },
     {
-      "headline": "Amazon.com (AMZN) Starts Delivery Robot Trials In Austin",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUWt2X2N5VGFpVDFiUkVPSXFhZmZXWE1GcEt6VGRma1ZmNlMxOVdXUUpqUlVFSS0teVpodVpWNTAxdGdrS183YkNaZkNHeGpDTDZYSFJPQlVCSk1BMzJ4RnpqT1pvTVJ5Tm5iMDJnaEZGTXRIekg0V1E3dzJWckV5Q3VBdVZoWTc2SVUzeEFUOVpMQ1YxYy1uMEVNOA?oc=5",
-      "pub_date": 1798762200.0,
-      "article_url": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-starts-delivery-001018241.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/96f8be9abbf823f706e5f63d63bd6a35d2a0539551c262b81bf6cc6a8398376c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F2292b802eaf1e7d4ac12a1e00159451c.jpg",
-      "description": "Amazon.com (NasdaqGS:AMZN) is linked to Jeff Bezos' new AI venture, Prometheus, which is targeting much faster engineering cycles. Prometheus is using AI tools that Bezos has publicly endorsed to automate and compress complex hardware and software design work. Amazon is preparing supervised delivery robot trials in Austin, Texas, which investors view as a key test of its logistics automation push. Analysts suggest Amazon's positioning as a leading robotics play and Bezos' backing of..."
+      "headline": "Two Tesla Optimus Gen 3 robots play a three-minute football match",
+      "source": "The Next Web",
+      "source_url": "https://thenextweb.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGZmhFVGYtY3FZLXFRcjRVbzJIVm5fYzZuYmptMWl4QW1GVXctZnpzTmlCTGJyS3gza2RvVWVwOWxVYXA2eE5zT3BEbHQ5NFYwWWdrenBVMmRxLWZsekRuUDZhQVJzQnRnc2tzeUZSY21tX2NoRUptQw?oc=5",
+      "pub_date": 1798821633.0,
+      "article_url": "https://thenextweb.com/news/tesla-optimus-gen-3-robots-football-video",
+      "image": "https://media.thenextweb.com/2027/01/two-tesla-optimus-robots-display-white-brick-wall.jpg",
+      "description": "\u2018We could not have hoped for better praise,\u2019 Tesla\u2019s AI chief wrote, after viewers said the Optimus Gen 3 players were people in robot suits."
+    },
+    {
+      "headline": "The art of insulting robots",
+      "source": "Financial Times",
+      "source_url": "https://www.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaktDWmdWXzg4Sk1rZXVZX0szOHZZS2VCcDZMa1dVQmxDbnBkUmlEZWg0U2lseEdGREg5UWVXdXlqY0oxYjcwVUtVbldyZmtoOHJQSTVPdkxSVXpRbDg2NHFQWndveXBLdm5YWGlCOF93XzBXYVpLUkx3bHpMRnN2QW1aU3I?oc=5",
+      "pub_date": 1798866030.0,
+      "article_url": "https://www.ft.com/content/06b4408f-1d04-43d2-bc71-84f54618f3dd?syn-25a6b1a6=1",
+      "image": null,
+      "description": null
+    },
+    {
+      "headline": "Physical AI\u2019s big year came with warning signs of a possible slowdown",
+      "source": "Ars Technica",
+      "source_url": "https://arstechnica.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc2U1LWpFdjhNc21ZaHdIeldwbGxpc3RHcF9qY2Q1aHc5NjN5RENDUmlBZzdVZ3NnTUFHeldobXJWaVcwaUFPaXY5NzlnRDhPSkt5bjZyY1l5MUtOMzF2QWI4bXpwdEFMN1l0eXlsTmJ0X3V2aTYxampyWllmZGtFOWQ1cTl0V1V6Z255Zy1qUlpkSXdXN0dXdFBNMGZFZklTcGNCQjBxQVBXcDQ?oc=5",
+      "pub_date": 1798804859.0,
+      "article_url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
+      "description": "Physical AI trends to watch are remaking work, war, and robotics supply chains."
+    },
+    {
+      "headline": "SPACs are back, and robot makers are lining up to use them",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTXRXWldFZUZ2eHpkelBnUjZ6YXE1cDVmelZqT2ZuVTNyVUhXaWpSc3NLblZDaDJ0VDR6T0FkQktLLVU4WFhKVXFKYk1vbVllYUctNEdmb3FQOHctREhsX05jWnZFMjBCMXMzVUs0UUl1bVhwdmdPZ2hYak5jZE13a2QzQ3JWb2M5emFNQlkxWXJ3NlotZ2Zj?oc=5",
+      "pub_date": 1798822800.0,
+      "article_url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
+      "description": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026."
     },
     {
       "headline": "The Robots Are Coming: Sam Altman-Backed Delivery Firm Eyes Tel Aviv's Sidewalks",
@@ -85,6 +75,16 @@
       "description": "Coco Robotics works with Wolt, Uber Eats and DoorDash outside Israel, has registered an Israeli subsidiary but has no known local partners yet"
     },
     {
+      "headline": "China\u2019s robotics industry eyes its \u2018ChatGPT moment\u2019 as AI advances accelerate",
+      "source": "South China Morning Post",
+      "source_url": "https://www.scmp.com",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVjJoNWJWNXZlOW9PTkx5NUVnRXhYclpSdktJLUhPb1NWR0o2bXJGRnhOMUFwMDE3YnVyenJPNHNYcFVVeDRLenR0TnlQeWs2cU9WbW44QzZTSzF6emxlUlZfZ2RrNGpTc3pkQ29LZEc2OUJLZ3AwYlZhUzJSWWQ5eThfUHFPSVVMTEY4TlN0TFBMYWtmeG9sZ1hUSlBNSVJRdERpT3p0b0pUS2J5dmJZNnJLckJEWThOWU5mSjROSFNLcmVnTlNVRVFZZ2psVVc0?oc=5",
+      "pub_date": 1798869616.0,
+      "article_url": "https://www.scmp.com/tech/tech-trends/article/3380030/chinas-robotics-industry-eyes-its-chatgpt-moment-2027-ai-breakthroughs-accelerate",
+      "image": null,
+      "description": null
+    },
+    {
       "headline": "1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline",
       "source": "Forbes",
       "source_url": "https://www.forbes.com",
@@ -95,16 +95,16 @@
       "description": null
     },
     {
-      "headline": "Humanoid Robots Will Take Over CES 2027. The 1 Stock I'd Buy Before the Show -- and the 1 I'd Avoid.",
-      "source": "The Motley Fool",
-      "source_url": "https://www.fool.com",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNDU4b05uNEJFeUota2lrYmpkU1pWcjJmZ0p1bUtvTHFFam16NGFqYlVnOHNMZ29NUFYydWxrWjY5UW0ySk5MaklpREw3OXZmbk1DQk5EamNScFQyS1VQM2tiUXV4S0szWVNWaE92QVZPYjg2SXE3bm9xTnBrVFJSQjFITEhhS093X0ZzUldLWDd2MGl6Zi1Td2RoNlU5VnhiSFgyUXFfWS1jSV8xTmU5REQtTGtRbmdRdk5jRnU5OEp4NXNGbElNaHZyWl9Pc29zcmc?oc=5",
-      "pub_date": 1798804802.0,
-      "article_url": "https://www.fool.com/investing/2027/01/01/humanoid-robots-will-take-over-ces-2027-the-1-stock-id-buy-before-the-show-and-the-1-id-avoid/",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F558f5d05d9d859f4d93d20f6267ddca5774f44db-3000x1999.jpg&w=1200&op=resize",
-      "description": "A newly public humanoid robot maker already has customers and repeat orders. Tesla's robot won't start shipping until the end of 2027."
+      "headline": "Industrial stocks see December gains led by building products and robotics companies (XLI)",
+      "source": "Seeking Alpha",
+      "source_url": "https://seekingalpha.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY3JLbHZreXh3LUNMZ1k1VUNuazh2VjYxd0R1MzU1emVzWU5OQUc0ckpUdi1ocTZvTkVCTE55MmIwbkZYQ0VrX1dCYmdyRWxqLVVQdENKdG8wUGZNWXRaV001eFBLY1hsQWxnZWRVQ010RlNObXhHVHlqdGlJbEw4cFA1Uzk4REFLd1RaMEF6UjhqSE5tZnpZOVBCcm00NmRpVVB4bk1Mbm1FWG96SW9Pem9yeVdjOENhdEJaNVVYNA?oc=5",
+      "pub_date": 1798726837.0,
+      "article_url": "https://seekingalpha.com/news/4687820-industrial-stocks-see-december-gains-led-by-building-products-and-robotics-companies",
+      "image": null,
+      "description": null
     }
   ],
   "has_metadata": true,
-  "fetched_at": "2027-01-02T01:05:57.081691+00:00"
+  "fetched_at": "2027-01-02T08:09:44.004008+00:00"
 }
