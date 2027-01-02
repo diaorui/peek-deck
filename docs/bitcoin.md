@@ -3,24 +3,24 @@ title: Bitcoin Dashboard
 description: Live Bitcoin monitoring dashboard
 category: crypto
 page_id: bitcoin
-updated: '2027-01-02T15:39:16.821203+00:00'
+updated: '2027-01-02T20:32:08.184182+00:00'
 url: https://peekdeck.ruidiao.dev/bitcoin.html
 markdown_url: https://peekdeck.ruidiao.dev/bitcoin.md
 widgets: 8
 data_types:
-- social
 - news
-- videos
 - cryptocurrency
+- social
+- videos
 ---
 
 # Bitcoin Dashboard
 
 Live Bitcoin monitoring dashboard
 
-**Summary (as of Jan 02, 2027 15:39 UTC):** Bitcoin price is $46,367.08. Price change: -5.9% (24h), -6.1% (7d), +1.7% (30d), -46.1% (90d), -49.0% (1y). Market cap is $941.63B (rank #1). All-time high is $126,080.00 (-62.9% from current price). Crypto Fear & Greed Index is 12 (Extreme Fear). Top headline: "Bitcoin price news: BTC falls 4% on fresh wave of attacks against Iran" (CoinDesk).
+**Summary (as of Jan 02, 2027 20:31 UTC):** Bitcoin price is $46,367.08. Price change: -1.7% (24h), -4.5% (7d), +3.4% (30d), -45.2% (90d), -48.1% (1y). Market cap is $946.79B (rank #1). All-time high is $126,080.00 (-62.7% from current price). Crypto Fear & Greed Index is 12 (Extreme Fear). Top headline: "Bitcoin Has Flunked Every Test" (WSJ).
 
-**Last Updated:** January 02, 2027 at 15:39 UTC  
+**Last Updated:** January 02, 2027 at 20:32 UTC  
 **HTML Version:** [bitcoin.html](https://peekdeck.ruidiao.dev/bitcoin.html)
 
 ---
@@ -46,27 +46,27 @@ Live Bitcoin monitoring dashboard
 
 ## Bitcoin Chart
 
-**24h:** -5.9%  
-**7d:** -6.1%  
-**30d:** +1.7%  
-**90d:** -46.1%  
-**1y:** -49.0%  
+**24h:** -1.7%  
+**7d:** -4.5%  
+**30d:** +3.4%  
+**90d:** -45.2%  
+**1y:** -48.1%  
 
 ---
 
 ## Bitcoin Market Stats
 
-**Market Cap:** $941.63B
+**Market Cap:** $946.79B
 Rank #1
 
 **Circulating Supply:** 20,124,391 BTC
 95.8% of max
 
 **All-Time High:** $126,080.00
--62.9%
+-62.7%
 
 **All-Time Low:** $67.81
-+68903.1%
++69280.6%
 
 ---
 
@@ -157,23 +157,9 @@ What is going on with Bitcoin today?
 
 ## Google News: "bitcoin"
 
-**[Bitcoin price news: BTC falls 4% on fresh wave of attacks against Iran](https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran)**
+**[Bitcoin Has Flunked Every Test](https://news.google.com/rss/articles/CBMihAFBVV95cUxPY1VVdEtDNDlkS1ZfSmtSamVhQ1RwemRGODAxbDlWSmVzQXdPODhBZzJ5N3RzeXhla2FiaFNhVl9yYmR2N3JFbllYMkxNMUg2YXBfM2wxQmNYTjhSbDRPTWltTGVubWJVaXFqUzc0bnNkODBuanJyVE5uRmFNUjhtYS1iT1I?oc=5)**
 
-CoinDesk • 12h ago
-
----
-
-**[Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback?](https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-jan-1-220509211.html)**
-
-Traders weigh January catalysts, including inflation data and the Fed decision, as crypto stays pressured by macro uncertainty, today, Jan. 1, 2027.
-
-Yahoo Finance • 17h ago
-
----
-
-**[Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran](https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67)**
-
-MarketWatch • 13h ago
+WSJ • 2d ago
 
 ---
 
@@ -181,49 +167,63 @@ MarketWatch • 13h ago
 
 From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved in 2026.
 
-Decrypt • 21h ago
+Decrypt • 1d ago
 
 ---
 
-**[Bitcoin ETF Selling Falls 75%. Is a Relief Coming?](https://finance.yahoo.com/markets/crypto/articles/bitcoin-etf-selling-falls-75-132319802.html)**
+**[Bitcoin to Rally 400%? Tim Draper Makes a Bullish BTC Price Prediction for 2027](https://finance.yahoo.com/markets/crypto/articles/bitcoin-rally-400-tim-draper-200141412.html)**
 
-Bitcoin ETF outflows fell 75% in December as Wall Street resumed buying. Are investors returning to buy BTC?
+Tim Draper says hyperinflation will send Bitcoin soaring by December, but the official inflation numbers tell a different story. We checked the math on what that leap would demand from the market and from the Fed.
 
-Yahoo Finance • 2h ago
+Yahoo Finance • 30m ago
 
 ---
 
-**[Bitcoin Has Flunked Every Test](https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee)**
+**[Could the US-Iran Conflict Trigger a Deeper Bitcoin Selloff?](https://finance.yahoo.com/markets/crypto/articles/could-us-iran-conflict-trigger-170248521.html)**
 
-WSJ • 2d ago
+Bitcoin slid while stock, oil, and bond markets sat dark for the holiday, leaving crypto as the only place to sell. Three signals waiting when those markets reopen may decide whether the drop deepens or fades.
+
+Yahoo Finance • 3h ago
+
+---
+
+**[US Says It’s Giving Nearly $475 Million of the Crypto It Seized From Iran to Terrorism Victims](https://gizmodo.com/us-says-its-giving-nearly-475-million-of-the-crypto-it-seized-from-iran-to-terrorism-victims-2000859408)**
+
+Gizmodo • 21h ago
+
+---
+
+**[Oil briefly touches $100 in weekend trading as Iran threatens Gulf oil terminals](https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67)**
+
+MarketWatch • 1h ago
+
+---
+
+**[Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback?](https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-jan-1-220509211.html)**
+
+Traders weigh January catalysts, including inflation data and the Fed decision, as crypto stays pressured by macro uncertainty, today, Jan. 1, 2027.
+
+Yahoo Finance • 22h ago
+
+---
+
+**[Bitcoin price news: BTC falls 4% on fresh wave of attacks against Iran](https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran)**
+
+CoinDesk • 17h ago
+
+---
+
+**[Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran](https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-47000-iran)**
+
+The bitcoin price fell below $47,000 on Jan. 1, 2027, after new U.S. and Israeli strikes on Iran, following a year-end jump in oil prices and Treasury yields.
+
+Bitcoin Magazine • 18h ago
 
 ---
 
 **['NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes](https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes)**
 
 CoinDesk • 1d ago
-
----
-
-**[The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000](https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html)**
-
-Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.
-
-CNBC • 3d ago
-
----
-
-**[US Says It’s Giving Nearly $475 Million of the Crypto It Seized From Iran to Terrorism Victims](https://gizmodo.com/us-says-its-giving-nearly-475-million-of-the-crypto-it-seized-from-iran-to-terrorism-victims-2000859408)**
-
-Gizmodo • 16h ago
-
----
-
-**[First Satoshi-Era Bitcoin Wallets Awaken at 2027’s Start](https://www.tradingview.com/news/u_today:bb3f69b46094b:0-first-satoshi-era-bitcoin-wallets-awaken-at-2027-s-start/)**
-
-The first batch of Satoshi-era Bitcoin wallets has been activated in 2027. On-chain data shows that two Bitcoin addresses from the Satoshi era were activated in the last 24 hours."Satoshi era" refers to the period between 2009 and 2011, when Bitcoin's pseudonymous creator, Satoshi Nakamoto, was act…
-
-TradingView • 5h ago
 
 ---
 
@@ -261,7 +261,7 @@ Proposed restrictions in China could force world's largest suppliers to move man
 
 The rumors of Bitcoin’s death have been greatly exaggerated… again. For something that’s died so many times, Bitcoin has done more for my net worth than any ...
 
-⬆️ 3 • 💬 0 • 4d ago • [dustinalper.com](https://www.dustinalper.com/blog/bitcoin-isnt-broken-my-strategy-was)
+⬆️ 3 • 💬 0 • 5d ago • [dustinalper.com](https://www.dustinalper.com/blog/bitcoin-isnt-broken-my-strategy-was)
 
 ---
 
@@ -307,7 +307,7 @@ Welcome back to the channel! ➡️ Trezor Sale: https://aaronbtc.com/TrezorSale
 
 📺 Aaron Bennett
 
-👁️ 29K • 👍 589 • 💬 192 • ⏱️ 11:11 • 13h ago
+👁️ 33K • 👍 645 • 💬 210 • ⏱️ 11:11 • 17h ago
 
 ---
 
@@ -317,7 +317,17 @@ Lawrence Lepard, George Bodine, and the Bitcoin Boomers panel discuss Bitcoin's 
 
 📺 Simply Bitcoin
 
-👁️ 12K • 👍 364 • 💬 48 • ⏱️ 8:10 • 15h ago
+👁️ 15K • 👍 404 • 💬 50 • ⏱️ 8:10 • 20h ago
+
+---
+
+**[&quot;Bitcoin Is On Sale&quot; Interest Rates Rising Will Make &quot;Bitcoin Out Run The NASDAQ&quot; Forcing Printing](https://www.youtube.com/watch?v=Uc9jRq8y8Wk)**
+
+I dont think many crypto investors know whats coming. The richest people on the planet havent slowed down their accumlation of ...
+
+📺 Money Rules - Investing Tips 
+
+👁️ 12K • 👍 824 • 💬 87 • ⏱️ 17:42 • 8h ago
 
 ---
 
@@ -327,27 +337,37 @@ My 2027 Crypto Market Prediction & price targets Unlock 15% Deposit Bonus (plus 
 
 📺 Altcoin Daily
 
-👁️ 91K • 👍 3K • 💬 347 • ⏱️ 14:43 • 1d ago
+👁️ 98K • 👍 3K • 💬 353 • ⏱️ 14:43 • 1d ago
 
 ---
 
-**[Bitcoin $30K FLOOR - Michael Saylor Says Strategy Is Keeping BTC From Crashing](https://www.youtube.com/watch?v=V8hqe0u4fZI)**
+**[Bitcoin: New Iran Strikes Shake the Markets](https://www.youtube.com/watch?v=Kir9MYl5CBs)**
 
-KALSHI: Claim Your Exclusive $50 BONUS Today! https://kalshi.com/p/bitcoinnewsalerts Michael Saylor fires back at critics ...
+Join the Crypto Kids Club: https://t.me/CryptoKidsClubBot WEEX: https://cryptokid.io/WEEX-Bonus Create Your Account!
 
-📺 Bitcoin News Alerts
+📺 Crypto Kid
 
-👁️ 7K • 👍 203 • 💬 55 • ⏱️ 14:53 • 21h ago
+👁️ 5K • 👍 184 • 💬 14 • ⏱️ 11:31 • 7h ago
 
 ---
 
-**[EVERYONE IS PANICKING ABOUT BITCOIN… BUT HERE’S WHAT I THINK HAPPENS NEXT!!!!](https://www.youtube.com/watch?v=pZA8d3P-Lis)**
+**[Bitcoin bajo 47.000: tres claves para la próxima semana](https://www.youtube.com/watch?v=E5VZostoRfs)**
 
-COINBASE https://ckenny.com/Coinbase ($155 USDC) MY FREE TRADE ALERTS https://ckenny.com/YBTM 24 hour FREE ...
+ABIERTO EL PLAZO PARA LA EDICIÓN DE ENERO DE CRECETRADER DESDE CERO+: consulta la formación y matricúlate en ...
 
-📺 Conor Kenny
+📺 Bitcoin hoy
 
-👁️ 17K • 👍 497 • 💬 139 • ⏱️ 12:48 • 10h ago
+👁️ 2K • 👍 429 • 💬 39 • ⏱️ 23:25 • 1h ago
+
+---
+
+**[THE ULTIMATE CASE FOR BITCOIN IN 2027](https://www.youtube.com/watch?v=QHdFI9Rk20E)**
+
+Disclaimer: none of this is financial advice. Follow me on X for updates: http://www.X.com/AdamBLiv If you need an 8 minute ...
+
+📺 Adam Livingston
+
+👁️ 9K • 👍 423 • 💬 78 • ⏱️ 8:01 • 1d ago
 
 ---
 
@@ -357,45 +377,27 @@ Bitcoin, Ethereum and Solana top Gareth Soloway's crypto watch list for 2027, an
 
 📺 Gareth Soloway
 
-👁️ 71K • 👍 3K • 💬 169 • ⏱️ 13:17 • 22h ago
+👁️ 78K • 👍 3K • 💬 170 • ⏱️ 13:17 • 1d ago
 
 ---
 
-**[🚀🚀🚀 GET READY BULLS! In 2027 the Bitcoin Bear Market will End and the New BTC Bull market Will Start](https://www.youtube.com/watch?v=MfroErIx5gg)**
+**[EVERYONE IS PANICKING ABOUT BITCOIN… BUT HERE’S WHAT I THINK HAPPENS NEXT!!!!](https://www.youtube.com/watch?v=pZA8d3P-Lis)**
 
-Thank you for taking the time to watch. If you want to support these videos, you can do so by following this link. Tips and Donations ...
+COINBASE https://ckenny.com/Coinbase ($155 USDC) MY FREE TRADE ALERTS https://ckenny.com/YBTM 24 hour FREE ...
 
-📺 Doctor of Pump & Dump
+📺 Conor Kenny
 
-👁️ 14K • 👍 675 • ⏱️ 35:08 • 20h ago
-
----
-
-**[Bitcoin, AI and Your Money — 7 Questions That Define 2027](https://www.youtube.com/watch?v=VSGk9mRgZys)**
-
-Where is Bitcoin headed in 2027? Is your money safe from AI? And when will the Federal Reserve finally turn the money printer ...
-
-📺 Rob Wallace | Bitcoin News
-
-👁️ 3K • 👍 77 • 💬 4 • ⏱️ 33:27 • 1d ago
+👁️ 22K • 👍 565 • 💬 147 • ⏱️ 12:48 • 15h ago
 
 ---
 
-**[🔴 LIVE | Bitcoin &amp; Gold | Reversal Trading Setup | 6:00 PM -11:00 PM | 02 JANUARY 2027](https://www.youtube.com/watch?v=1XJPqjKxb5U)**
+**[Donald Trumps Latest Move CONFIRMED Bitcoin is About To Do The UNTHINKABLE in 2027!](https://www.youtube.com/watch?v=_KnGfykCxEs)**
 
-LIVE | Bitcoin & Gold | Reversal Trading Setup| 6:00 PM -11:00 PM | 02 JANUARY 2027 #BitcoinTrading #GoldTrading ...
+Monday, it was about drones. Tuesday, it was about a free Cuba. And when a reporter asked for evidence of a planned attack, the ...
 
-📺 The Reversal Trader
+📺 Simply Bitcoin
 
-👁️ 8K • 👍 545 • 9h ago
-
----
-
-**[No Human can do this 🤯 #satoshi #threadguy #bitcoin #cryptok #viralshorts](https://www.youtube.com/watch?v=TN4rxzGC838)**
-
-📺 Modmax 
-
-👁️ 19K • 👍 205 • 💬 43 • ⏱️ 0:25 • 23h ago
+👁️ 40K • 👍 2K • 💬 119 • ⏱️ 16:03 • 2d ago
 
 ---
 

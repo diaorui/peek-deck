@@ -31,8 +31,8 @@
       "hf_url": "https://huggingface.co/papers/2612.48821",
       "arxiv_url": "https://arxiv.org/abs/2612.48821",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48821.png",
-      "upvotes": 121,
-      "num_comments": 4,
+      "upvotes": 128,
+      "num_comments": 5,
       "published_at": "2026-12-29T19:00:00.000Z",
       "github_repo": "https://github.com/Accio-org/SkyCUA",
       "github_stars": 1353,
@@ -77,25 +77,6 @@
       "project_page": "https://nvlabs.github.io/nanolize/"
     },
     {
-      "id": "2604.27393",
-      "title": "MiniCPM-o 4.5: Towards Real-Time Full-Duplex Omni-Modal Interaction",
-      "authors": "Junbo Cui, Bokai Xu, Chongyi Wang et al. (36 authors)",
-      "organization_name": "openbmb",
-      "organization_fullname": "OpenBMB",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1670387859384-633fe7784b362488336bbfad.png",
-      "summary": "Recent progress in multimodal large language models (MLLMs) has brought AI capabilities from static offline data processing to real-time streaming interaction, yet they still remain far from human-level multimodal interaction. The key bottlenecks are no longer modality coverage or latency alone, but the interaction paradigm itself. First, perception and response are still separated into alternating phases, preventing models from incorporating new inputs for timely adjustment during generation. Second, most current models remain reactive, responding only to explicit user requests instead of acting proactively in the evolving multimodal environment. We present MiniCPM-o 4.5, our latest effort towards human-like multimodal interaction, which mitigates these gaps by real-time full-duplex omni-modal interaction. It can see, listen, and speak simultaneously in real-time, while also exhibiting proactive behaviors such as issuing reminders or comments based on its continuous understanding of the live scene. The key technique behind MiniCPM-o 4.5 is Omni-Flow, a unified streaming framework that aligns omni-modal inputs and outputs along a shared temporal axis. This formulation converts conventional turn-based interaction into a full-duplex, time-aligned process, enabling simultaneous perception and response and allowing proactive behavior to arise within the same framework. With a total of 9B parameters, MiniCPM-o 4.5 approaches Gemini 2.5 Flash in vision-language capabilities, delivering state-of-the-art open-source performance at its scale. It also surpasses Qwen3-Omni-30B-A3B in omni-modal understanding and delivers better speech generation, with significantly higher computation efficiency. Driven by its efficient architecture design and inference optimization, the model can perform real-time full-duplex omni-modal interaction on edge devices with less than 12GB RAM cost.",
-      "ai_summary": "MiniCPM-o 4.5 enables real-time full-duplex multimodal interaction through Omni-Flow, a unified streaming framework that aligns inputs and outputs temporally for simultaneous perception and response.",
-      "hf_url": "https://huggingface.co/papers/2604.27393",
-      "arxiv_url": "https://arxiv.org/abs/2604.27393",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2604.27393.png",
-      "upvotes": 70,
-      "num_comments": 4,
-      "published_at": "2026-04-29T20:00:00.000Z",
-      "github_repo": "https://github.com/OpenBMB/MiniCPM-o",
-      "github_stars": 28413,
-      "project_page": "https://huggingface.co/openbmb/MiniCPM-o-4_5"
-    },
-    {
       "id": "2509.18154",
       "title": "MiniCPM-V 4.5: Cooking Efficient MLLMs via Architecture, Data, and\n  Training Recipe",
       "authors": "Tianyu Yu, Zefan Wang, Chongyi Wang et al. (34 authors)",
@@ -115,6 +96,25 @@
       "project_page": null
     },
     {
+      "id": "2604.27393",
+      "title": "MiniCPM-o 4.5: Towards Real-Time Full-Duplex Omni-Modal Interaction",
+      "authors": "Junbo Cui, Bokai Xu, Chongyi Wang et al. (36 authors)",
+      "organization_name": "openbmb",
+      "organization_fullname": "OpenBMB",
+      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1670387859384-633fe7784b362488336bbfad.png",
+      "summary": "Recent progress in multimodal large language models (MLLMs) has brought AI capabilities from static offline data processing to real-time streaming interaction, yet they still remain far from human-level multimodal interaction. The key bottlenecks are no longer modality coverage or latency alone, but the interaction paradigm itself. First, perception and response are still separated into alternating phases, preventing models from incorporating new inputs for timely adjustment during generation. Second, most current models remain reactive, responding only to explicit user requests instead of acting proactively in the evolving multimodal environment. We present MiniCPM-o 4.5, our latest effort towards human-like multimodal interaction, which mitigates these gaps by real-time full-duplex omni-modal interaction. It can see, listen, and speak simultaneously in real-time, while also exhibiting proactive behaviors such as issuing reminders or comments based on its continuous understanding of the live scene. The key technique behind MiniCPM-o 4.5 is Omni-Flow, a unified streaming framework that aligns omni-modal inputs and outputs along a shared temporal axis. This formulation converts conventional turn-based interaction into a full-duplex, time-aligned process, enabling simultaneous perception and response and allowing proactive behavior to arise within the same framework. With a total of 9B parameters, MiniCPM-o 4.5 approaches Gemini 2.5 Flash in vision-language capabilities, delivering state-of-the-art open-source performance at its scale. It also surpasses Qwen3-Omni-30B-A3B in omni-modal understanding and delivers better speech generation, with significantly higher computation efficiency. Driven by its efficient architecture design and inference optimization, the model can perform real-time full-duplex omni-modal interaction on edge devices with less than 12GB RAM cost.",
+      "ai_summary": "MiniCPM-o 4.5 enables real-time full-duplex multimodal interaction through Omni-Flow, a unified streaming framework that aligns inputs and outputs temporally for simultaneous perception and response.",
+      "hf_url": "https://huggingface.co/papers/2604.27393",
+      "arxiv_url": "https://arxiv.org/abs/2604.27393",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2604.27393.png",
+      "upvotes": 70,
+      "num_comments": 4,
+      "published_at": "2026-04-29T20:00:00.000Z",
+      "github_repo": "https://github.com/OpenBMB/MiniCPM-o",
+      "github_stars": 28505,
+      "project_page": "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+    },
+    {
       "id": "2610.14224",
       "title": "Harness^2: Recursive Agent Harnessing for an Open World",
       "authors": "Ruiyao Xu, Yanfei Chen, Zhongying CuiZhu et al. (9 authors)",
@@ -130,8 +130,27 @@
       "num_comments": 5,
       "published_at": "2026-10-08T20:00:00.000Z",
       "github_repo": "https://github.com/google-research/harness2",
-      "github_stars": 34565,
+      "github_stars": 34625,
       "project_page": "https://harness2.github.io/"
+    },
+    {
+      "id": "2508.04660",
+      "title": "Multi-module GRPO: Composing Policy Gradients and Prompt Optimization\n  for Language Model Programs",
+      "authors": "Noah Ziems, Dilara Soylu, Lakshya A Agrawal et al. (13 authors)",
+      "organization_name": null,
+      "organization_fullname": null,
+      "organization_avatar": null,
+      "summary": "Group Relative Policy Optimization (GRPO) has proven to be an effective tool\nfor post-training language models (LMs). However, AI systems are increasingly\nexpressed as modular programs that mix together multiple LM calls with distinct\nprompt templates and other tools, and it is not clear how best to leverage GRPO\nto improve these systems. We begin to address this challenge by defining\nmmGRPO, a simple multi-module generalization of GRPO that groups LM calls by\nmodule across rollouts and handles variable-length and interrupted\ntrajectories. We find that mmGRPO, composed with automatic prompt optimization,\nimproves accuracy by 11% on average across classification, many-hop search, and\nprivacy-preserving delegation tasks against the post-trained LM, and by 5%\nagainst prompt optimization on its own. We open-source mmGRPO in DSPy as the\ndspy.GRPO optimizer.",
+      "ai_summary": "mmGRPO, a multi-module extension of GRPO, enhances accuracy in modular AI systems by optimizing LM calls and prompts across various tasks.",
+      "hf_url": "https://huggingface.co/papers/2508.04660",
+      "arxiv_url": "https://arxiv.org/abs/2508.04660",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2508.04660.png",
+      "upvotes": 7,
+      "num_comments": 0,
+      "published_at": "2025-08-06T13:28:31.000Z",
+      "github_repo": "https://github.com/stanfordnlp/dspy",
+      "github_stars": 40391,
+      "project_page": "https://dspy.ai"
     },
     {
       "id": "2612.02442",
@@ -151,25 +170,6 @@
       "github_repo": "https://github.com/microsoft/FreeHand",
       "github_stars": 15712,
       "project_page": "https://microsoft.github.io/FreeHand/"
-    },
-    {
-      "id": "2612.39723",
-      "title": "Marlin: Recurrent KV Memory for Looped Language Models",
-      "authors": "Konstantinos Sarantinos, Gregory Sarantinos",
-      "organization_name": "SimeronAI",
-      "organization_fullname": "Simeron AI",
-      "organization_avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/6b0e8f09ddec39380edbe80f/l4VUQWzlllLB6O37o-WIX.png",
-      "summary": "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidden states exiting a loop lie off the input embedding manifold, and in-place updates lack key-value (KV) memory slots separating intermediate state from the prompt. We introduce Marlin, a parameter-free recurrent KV memory mechanism for looped decoding. Phase 1 projects hidden states onto the input embedding manifold via differentiable soft decoding. Phase 2 writes them into virtual prefix KV slots after the start token so subsequent loops resolve the second hop without CoT. Ablations confirm both components are necessary for post-hoc adaptation. Raw hidden states in identical prefix slots yield zero accuracy, and retrofitting in-place DiscoLoop during brief fine-tuning reaches only 1.7 to 3.7%. Across four open-weight looped models, brief Marlin fine-tuning raises unseen accuracy to 95.5 to 99.6% with 96 to 100% causal swap flips, and single-slot Marlin reaches 85.2% on Ouro without bridge supervision. Overwriting one fixed register on Markovian chains maintains 100% zero-shot accuracy up to 100 hops after short-chain training. On unseen Wikipedia relations, Marlin raises conditioned composability to 83.0%, increases e_1-masked real-entity swap sensitivity, and lowers WikiText-2 perplexity. On short prompts on an H100 GPU, four-slot decoding runs 6.3 to 7.0x faster than fixed 24-token CoT. We also document limits on GSM8K, CRUXEval, low-data Greek, sparse SOCRATES coverage, and unmasked Wikipedia swaps. Once equipped with manifold-aligned recurrent KV memory, pretrained looped Transformers execute multi-hop reasoning without explicit CoT.",
-      "ai_summary": "A parameter-free recurrent key-value memory mechanism aligns hidden states to the input embedding manifold and stores them in virtual prefix slots, enabling pretrained looped Transformers to perform multi-hop reasoning without chain-of-thought.",
-      "hf_url": "https://huggingface.co/papers/2612.39723",
-      "arxiv_url": "https://arxiv.org/abs/2612.39723",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39723.png",
-      "upvotes": 2,
-      "num_comments": 0,
-      "published_at": "2026-12-22T19:00:00.000Z",
-      "github_repo": "https://github.com/simeronAI/marlin",
-      "github_stars": 469,
-      "project_page": null
     },
     {
       "id": "2412.20138",
@@ -193,5 +193,5 @@
   ],
   "limit": 10,
   "sort": "trending",
-  "fetched_at": "2027-01-02T15:38:41.194803+00:00"
+  "fetched_at": "2027-01-02T20:31:46.545902+00:00"
 }
